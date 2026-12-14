@@ -894,3 +894,7 @@ User said «выгружай». GitHub connector unsupported. Rechecked keys: ne
 
 ### V09 — повторная авторизация подтверждена, выгрузка возобновлена
 Автор показал Deploy key KeyDep22 с Read/write. SHA256 публичного ключа совпал с новым служебным V09ключом; SSH ls-remote успешно подтвердил main `546d1e0f3ae635aa082f7ce95d1d94118866877f`. Прерывание ответа произошло после проверки доступа, до начала выгрузки; поэтому не считать прерванную попытку загрузкой. Перед новым push дополнен актуальный русскоязычный раздел замечаний и обновлена шапка до V09. Итог ниже дописывается только после проверки GitHub.
+
+
+### V09 GitHub sync — verified uploaded assets
+User authorized replacement SSH deploykey. All current project changes through V09 uploaded incrementally, preserving prior history. Asset commit `621c3dd977c5d276b2d09890207a8690380bebb8`; 44 new/changed files copied, 761 current unique LFS objects confirmed remotely downloadable, 18 new unique objects. Full inventory hashes checked against Git blobs/LFS pointers; local Git fsck, canonical LFS pointers and new LFS payload SHA256 checks passed. Unchanged source hashes reused from verified inventory after size/mtime comparison. Final receipt commit follows this asset commit; exact final SHA is in local `backup/V09_SYNC_STATUS.json` and user reply. See `backup/V09_SYNC_VERIFICATION.json`. Full remote payload redownload not performed. No game/runtime acceptance implied. Private deploykey remains temporary under /tmp and is NOT backed up.
