@@ -1,0 +1,12 @@
+import bpy,json
+from pathlib import Path
+O=Path('/home/user/design/v03');s=bpy.context.scene;rig=bpy.data.objects['army_male_04_rig'];r=json.loads((O/'engineering_report.json').read_text());removed=[]
+for o in list(bpy.data.objects):
+ if any(t in o.name for t in ['shoulder_adjuster','terminal_data_cable','cable_keeper']):removed.append(o.name);bpy.data.objects.remove(o,do_unlink=True)
+# Re-route cable into a fixed chest-side dock; never leave a free endpoint above the shoulder.
+col=bpy.data.collections['V03_ENGINEERED_HELMET_AND_ATTACHMENTS'];cu=bpy.data.curves.new('Terminal cable routed on carrier','CURVE');cu.dimensions='3D';cu.bevel_depth=.075;cu.bevel_resolution=2;sp=cu.splines.new('POLY');pts=[(-3.45,-6.5,57.1),(-4,-6.2,58),(-4.6,-5.6,58.7),(-4.8,-5.55,58.7)];sp.points.add(len(pts)-1)
+for p,v in zip(sp.points,pts):p.co=(*v,1)
+o=bpy.data.objects.new('V03_routed_terminal_cable',cu);col.objects.link(o);cu.materials.append(bpy.data.materials['V02_edge_elastomer']);bpy.ops.object.select_all(action='DESELECT');o.select_set(True);bpy.context.view_layer.objects.active=o;bpy.ops.object.convert(target='MESH');vg=o.vertex_groups.new(name='ValveBiped.Bip01_Spine2');vg.add(list(range(len(o.data.vertices))),1,'REPLACE');mod=o.modifiers.new('V03_skin_to_ValveBiped','ARMATURE');mod.object=rig;o['v03_bound']=True;o['weight_policy']='rigid chest-mounted data cable with both endpoints on carrier'
+r['weights']=[x for x in r['weights'] if x['object'] not in removed];r['weights'].append({'object':o.name,'vertices':len(o.data.vertices),'unweighted':0,'bad_sum_1e-5':0,'max_influences':1,'invalid_bone_groups':[],'policy':o['weight_policy'],'rig':rig.name});r['weight_summary']['objects']=len(r['weights']);r['corrections'].append('Final visual contact pass: removed redundant detached shoulder adjustment frames and old cable keepers after lowering straps; cable re-routed to chest dock, no free shoulder endpoint.')
+r['open_visual_issues']=['At 90-degree knee flex, protector-to-garment contact and patellar tracking are not accepted as final. Rigid calf mounting preserves shape but does not establish anatomically correct tracking at all angles.','Source garment joint regions retain flagged edge strain and need local deformation/topology review.','Full clearance/collision testing and actual GMod runtime remain outstanding.']
+(O/'engineering_report.json').write_text(json.dumps(r,indent=2));bpy.ops.wm.save_as_mainfile(filepath=str(O/'human_engineering_v03.blend'),compress=True);print('FINAL_CONTACT_PASS_DONE',removed,flush=True)
