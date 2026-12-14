@@ -1,14 +1,14 @@
 {
   "repository": "DrStrasse/GroennerlandBackUpRepo",
-  "asset_commit": "57ee0b8878c9dc064abdc300cd9ff26d2620f824",
-  "previous_commit": "6485e0c2fe90380f53811269aec59aa4cb083972",
-  "file_count": 3704,
-  "source_bytes": 5252579995,
-  "changed_files_copied": 69,
-  "changed_bytes_copied": 382266270,
-  "new_unique_lfs_objects": 33,
-  "all_current_lfs_objects_available": 1030,
-  "all_current_lfs_bytes": 4214719639,
+  "asset_commit": "64288fe7c3ef21ca0ac84a89e7b6962e2384d2b8",
+  "previous_commit": "8ccf9d480caaac02f8c7bbead4a75a99e9c2c404",
+  "file_count": 4356,
+  "source_bytes": 6092453880,
+  "changed_files_copied": 654,
+  "changed_bytes_copied": 840090467,
+  "new_unique_lfs_objects": 63,
+  "all_current_lfs_objects_available": 1093,
+  "all_current_lfs_bytes": 4687872121,
   "checks": [
     "Remote main matched uploaded asset commit",
     "All current LFS objects reported downloadable by authenticated remote batch API",
@@ -19,11 +19,11 @@
     "Full LFS payloads not all downloaded a second time",
     "Unchanged source hashes reused from previous verified inventory after source size and nanosecond mtime matched prior preserved staging copy",
     "Source/GMod runtime acceptance not part of backup",
-    "V14 is a visual correction iteration, not author acceptance; structured Source exports still represent V11",
+    "V15 is a visual correction iteration, not author acceptance; legacy source/ still represents V11; current compile/v15 contains newly exported diagnostic candidates, not production-ready models",
     "Rank16 emblem remains a provisional reconstruction",
     "Historical construction adapted to author canon; not an exact historical reproduction",
     "Crowbar cached; rootless Wine GUI initialization not validated; no matching studiomdl compilation",
     "No face shape keys in V10/V11 office/parade masters; VTA integration is pending"
   ],
-  "verified_at": "2026-12-14T20:36:06Z"
+  "verified_at": "2026-12-14T21:45:37Z"
 }

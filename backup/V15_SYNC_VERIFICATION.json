@@ -1,0 +1,29 @@
+{
+  "repository": "DrStrasse/GroennerlandBackUpRepo",
+  "asset_commit": "64288fe7c3ef21ca0ac84a89e7b6962e2384d2b8",
+  "previous_commit": "8ccf9d480caaac02f8c7bbead4a75a99e9c2c404",
+  "file_count": 4356,
+  "source_bytes": 6092453880,
+  "changed_files_copied": 654,
+  "changed_bytes_copied": 840090467,
+  "new_unique_lfs_objects": 63,
+  "all_current_lfs_objects_available": 1093,
+  "all_current_lfs_bytes": 4687872121,
+  "checks": [
+    "Remote main matched uploaded asset commit",
+    "All current LFS objects reported downloadable by authenticated remote batch API",
+    "Local git fsck and all canonical LFS pointer checks passed; every new local LFS payload SHA256 verified",
+    "Every inventory SHA256 matches committed Git content or its LFS pointer"
+  ],
+  "limitations": [
+    "Full LFS payloads not all downloaded a second time",
+    "Unchanged source hashes reused from previous verified inventory after source size and nanosecond mtime matched prior preserved staging copy",
+    "Source/GMod runtime acceptance not part of backup",
+    "V15 is a visual correction iteration, not author acceptance; legacy source/ still represents V11; current compile/v15 contains newly exported diagnostic candidates, not production-ready models",
+    "Rank16 emblem remains a provisional reconstruction",
+    "Historical construction adapted to author canon; not an exact historical reproduction",
+    "Crowbar cached; rootless Wine GUI initialization not validated; no matching studiomdl compilation",
+    "No face shape keys in V10/V11 office/parade masters; VTA integration is pending"
+  ],
+  "verified_at": "2026-12-14T21:45:37Z"
+}
