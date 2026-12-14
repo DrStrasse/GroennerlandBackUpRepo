@@ -1,0 +1,421 @@
+{
+  "stage": "MANUAL_DIAGNOSTIC_COMPILATION_INPUTS",
+  "variants": [
+    {
+      "variant": "cyborg_core_field",
+      "source_master": "design/v15/cyborg_core_field.blend",
+      "qc": "modelsrc/cyborgs/core/field/uniform_diagnostic.qc",
+      "modelname": "groennerland/cyborgs/core/field.mdl",
+      "cdmaterials": "models/groennerland/cyborgs/core/field/",
+      "expected_runtime_companions": [
+        "models/groennerland/cyborgs/core/field.mdl",
+        "models/groennerland/cyborgs/core/field.vvd",
+        "models/groennerland/cyborgs/core/field.dx90.vtx"
+      ],
+      "static_inputs_pass": false,
+      "errors": [
+        "body.smd: degenerate_triangles=48"
+      ],
+      "warnings": [
+        "body.smd: UV-degenerate triangles 52"
+      ],
+      "blockers": [
+        "Static reference sequence only; no production locomotion/activity set",
+        "No integrated flex/VTA or game eye tracking in these diagnostic QCs",
+        "No newly validated ragdoll / PHY",
+        "Diagnostic palette and braid reduction, not final normal bake / LOD",
+        "Compiler execution and game tests not performed here",
+        "Core cyborg design only; departmental variants not fabricated"
+      ],
+      "production_ready": false,
+      "compiled": false,
+      "rank_bodygroups": 0,
+      "bones": 75,
+      "aggregate_all_states_triangles": 37239,
+      "aggregate_all_states_split_vertices_upper_bound": 24601,
+      "weight_corners_normalized": 318
+    },
+    {
+      "variant": "cyborg_core_parade",
+      "source_master": "design/v05/cyborg_parade.blend",
+      "qc": "modelsrc/cyborgs/core/parade/uniform_diagnostic.qc",
+      "modelname": "groennerland/cyborgs/core/parade.mdl",
+      "cdmaterials": "models/groennerland/cyborgs/core/parade/",
+      "expected_runtime_companions": [
+        "models/groennerland/cyborgs/core/parade.mdl",
+        "models/groennerland/cyborgs/core/parade.vvd",
+        "models/groennerland/cyborgs/core/parade.dx90.vtx"
+      ],
+      "static_inputs_pass": true,
+      "errors": [],
+      "warnings": [],
+      "blockers": [
+        "Static reference sequence only; no production locomotion/activity set",
+        "No integrated flex/VTA or game eye tracking in these diagnostic QCs",
+        "No newly validated ragdoll / PHY",
+        "Diagnostic palette and braid reduction, not final normal bake / LOD",
+        "Compiler execution and game tests not performed here",
+        "Core cyborg design only; departmental variants not fabricated"
+      ],
+      "production_ready": false,
+      "compiled": false,
+      "rank_bodygroups": 0,
+      "bones": 75,
+      "aggregate_all_states_triangles": 30811,
+      "aggregate_all_states_split_vertices_upper_bound": 16387,
+      "weight_corners_normalized": 0
+    },
+    {
+      "variant": "male04_army_field",
+      "source_master": "design/v04/human_mounts_v04.blend",
+      "qc": "modelsrc/humans/male_04/army/field/uniform_diagnostic.qc",
+      "modelname": "groennerland/humans/male_04/army/field.mdl",
+      "cdmaterials": "models/groennerland/humans/male_04/army/field/",
+      "expected_runtime_companions": [
+        "models/groennerland/humans/male_04/army/field.mdl",
+        "models/groennerland/humans/male_04/army/field.vvd",
+        "models/groennerland/humans/male_04/army/field.dx90.vtx"
+      ],
+      "static_inputs_pass": false,
+      "errors": [
+        "body.smd: degenerate_triangles=32",
+        "Per-SMD review budget exceeded: body.smd"
+      ],
+      "warnings": [
+        "Aggregate all-state split vertices exceed conservative 65536 review target; branch/compiler evaluation needed"
+      ],
+      "blockers": [
+        "Static reference sequence only; no production locomotion/activity set",
+        "No integrated flex/VTA or game eye tracking in these diagnostic QCs",
+        "No newly validated ragdoll / PHY",
+        "Diagnostic palette and braid reduction, not final normal bake / LOD",
+        "Compiler execution and game tests not performed here",
+        "Field armor / gear / rank variants currently exported merged for fit-check, not final separate gear bodygroups"
+      ],
+      "production_ready": false,
+      "compiled": false,
+      "rank_bodygroups": 0,
+      "bones": 58,
+      "aggregate_all_states_triangles": 63760,
+      "aggregate_all_states_split_vertices_upper_bound": 108001,
+      "weight_corners_normalized": 1188
+    },
+    {
+      "variant": "male04_army_office",
+      "source_master": "design/v15/male04_army_office.blend",
+      "qc": "modelsrc/humans/male_04/army/office/uniform_diagnostic.qc",
+      "modelname": "groennerland/humans/male_04/army/office.mdl",
+      "cdmaterials": "models/groennerland/humans/male_04/army/office/",
+      "expected_runtime_companions": [
+        "models/groennerland/humans/male_04/army/office.mdl",
+        "models/groennerland/humans/male_04/army/office.vvd",
+        "models/groennerland/humans/male_04/army/office.dx90.vtx"
+      ],
+      "static_inputs_pass": true,
+      "errors": [],
+      "warnings": [
+        "Aggregate all-state triangles exceed conservative 65536 review target; not a universal per-MDL cap"
+      ],
+      "blockers": [
+        "Static reference sequence only; no production locomotion/activity set",
+        "No integrated flex/VTA or game eye tracking in these diagnostic QCs",
+        "No newly validated ragdoll / PHY",
+        "Diagnostic palette and braid reduction, not final normal bake / LOD",
+        "Compiler execution and game tests not performed here"
+      ],
+      "production_ready": false,
+      "compiled": false,
+      "rank_bodygroups": 17,
+      "bones": 58,
+      "aggregate_all_states_triangles": 82156,
+      "aggregate_all_states_split_vertices_upper_bound": 50563,
+      "weight_corners_normalized": 369
+    },
+    {
+      "variant": "male04_army_parade",
+      "source_master": "design/v15/male04_army_parade.blend",
+      "qc": "modelsrc/humans/male_04/army/parade/uniform_diagnostic.qc",
+      "modelname": "groennerland/humans/male_04/army/parade.mdl",
+      "cdmaterials": "models/groennerland/humans/male_04/army/parade/",
+      "expected_runtime_companions": [
+        "models/groennerland/humans/male_04/army/parade.mdl",
+        "models/groennerland/humans/male_04/army/parade.vvd",
+        "models/groennerland/humans/male_04/army/parade.dx90.vtx"
+      ],
+      "static_inputs_pass": true,
+      "errors": [],
+      "warnings": [
+        "Aggregate all-state triangles exceed conservative 65536 review target; not a universal per-MDL cap"
+      ],
+      "blockers": [
+        "Static reference sequence only; no production locomotion/activity set",
+        "No integrated flex/VTA or game eye tracking in these diagnostic QCs",
+        "No newly validated ragdoll / PHY",
+        "Diagnostic palette and braid reduction, not final normal bake / LOD",
+        "Compiler execution and game tests not performed here"
+      ],
+      "production_ready": false,
+      "compiled": false,
+      "rank_bodygroups": 17,
+      "bones": 58,
+      "aggregate_all_states_triangles": 88668,
+      "aggregate_all_states_split_vertices_upper_bound": 56285,
+      "weight_corners_normalized": 1701
+    },
+    {
+      "variant": "male04_fg_office",
+      "source_master": "design/v15/male04_fg_office.blend",
+      "qc": "modelsrc/humans/male_04/fg/office/uniform_diagnostic.qc",
+      "modelname": "groennerland/humans/male_04/fg/office.mdl",
+      "cdmaterials": "models/groennerland/humans/male_04/fg/office/",
+      "expected_runtime_companions": [
+        "models/groennerland/humans/male_04/fg/office.mdl",
+        "models/groennerland/humans/male_04/fg/office.vvd",
+        "models/groennerland/humans/male_04/fg/office.dx90.vtx"
+      ],
+      "static_inputs_pass": true,
+      "errors": [],
+      "warnings": [
+        "body.smd: UV-degenerate triangles 128",
+        "Aggregate all-state triangles exceed conservative 65536 review target; not a universal per-MDL cap"
+      ],
+      "blockers": [
+        "Static reference sequence only; no production locomotion/activity set",
+        "No integrated flex/VTA or game eye tracking in these diagnostic QCs",
+        "No newly validated ragdoll / PHY",
+        "Diagnostic palette and braid reduction, not final normal bake / LOD",
+        "Compiler execution and game tests not performed here"
+      ],
+      "production_ready": false,
+      "compiled": false,
+      "rank_bodygroups": 17,
+      "bones": 58,
+      "aggregate_all_states_triangles": 83308,
+      "aggregate_all_states_split_vertices_upper_bound": 51229,
+      "weight_corners_normalized": 441
+    },
+    {
+      "variant": "male04_fg_parade",
+      "source_master": "design/v15/male04_fg_parade.blend",
+      "qc": "modelsrc/humans/male_04/fg/parade/uniform_diagnostic.qc",
+      "modelname": "groennerland/humans/male_04/fg/parade.mdl",
+      "cdmaterials": "models/groennerland/humans/male_04/fg/parade/",
+      "expected_runtime_companions": [
+        "models/groennerland/humans/male_04/fg/parade.mdl",
+        "models/groennerland/humans/male_04/fg/parade.vvd",
+        "models/groennerland/humans/male_04/fg/parade.dx90.vtx"
+      ],
+      "static_inputs_pass": true,
+      "errors": [],
+      "warnings": [
+        "body.smd: UV-degenerate triangles 128",
+        "Aggregate all-state triangles exceed conservative 65536 review target; not a universal per-MDL cap"
+      ],
+      "blockers": [
+        "Static reference sequence only; no production locomotion/activity set",
+        "No integrated flex/VTA or game eye tracking in these diagnostic QCs",
+        "No newly validated ragdoll / PHY",
+        "Diagnostic palette and braid reduction, not final normal bake / LOD",
+        "Compiler execution and game tests not performed here"
+      ],
+      "production_ready": false,
+      "compiled": false,
+      "rank_bodygroups": 17,
+      "bones": 58,
+      "aggregate_all_states_triangles": 89820,
+      "aggregate_all_states_split_vertices_upper_bound": 56951,
+      "weight_corners_normalized": 1773
+    },
+    {
+      "variant": "male04_orpo_office",
+      "source_master": "design/v15/male04_orpo_office.blend",
+      "qc": "modelsrc/humans/male_04/orpo/office/uniform_diagnostic.qc",
+      "modelname": "groennerland/humans/male_04/orpo/office.mdl",
+      "cdmaterials": "models/groennerland/humans/male_04/orpo/office/",
+      "expected_runtime_companions": [
+        "models/groennerland/humans/male_04/orpo/office.mdl",
+        "models/groennerland/humans/male_04/orpo/office.vvd",
+        "models/groennerland/humans/male_04/orpo/office.dx90.vtx"
+      ],
+      "static_inputs_pass": true,
+      "errors": [],
+      "warnings": [
+        "Aggregate all-state triangles exceed conservative 65536 review target; not a universal per-MDL cap"
+      ],
+      "blockers": [
+        "Static reference sequence only; no production locomotion/activity set",
+        "No integrated flex/VTA or game eye tracking in these diagnostic QCs",
+        "No newly validated ragdoll / PHY",
+        "Diagnostic palette and braid reduction, not final normal bake / LOD",
+        "Compiler execution and game tests not performed here"
+      ],
+      "production_ready": false,
+      "compiled": false,
+      "rank_bodygroups": 17,
+      "bones": 58,
+      "aggregate_all_states_triangles": 82156,
+      "aggregate_all_states_split_vertices_upper_bound": 50563,
+      "weight_corners_normalized": 369
+    },
+    {
+      "variant": "male04_orpo_parade",
+      "source_master": "design/v15/male04_orpo_parade.blend",
+      "qc": "modelsrc/humans/male_04/orpo/parade/uniform_diagnostic.qc",
+      "modelname": "groennerland/humans/male_04/orpo/parade.mdl",
+      "cdmaterials": "models/groennerland/humans/male_04/orpo/parade/",
+      "expected_runtime_companions": [
+        "models/groennerland/humans/male_04/orpo/parade.mdl",
+        "models/groennerland/humans/male_04/orpo/parade.vvd",
+        "models/groennerland/humans/male_04/orpo/parade.dx90.vtx"
+      ],
+      "static_inputs_pass": true,
+      "errors": [],
+      "warnings": [
+        "Aggregate all-state triangles exceed conservative 65536 review target; not a universal per-MDL cap"
+      ],
+      "blockers": [
+        "Static reference sequence only; no production locomotion/activity set",
+        "No integrated flex/VTA or game eye tracking in these diagnostic QCs",
+        "No newly validated ragdoll / PHY",
+        "Diagnostic palette and braid reduction, not final normal bake / LOD",
+        "Compiler execution and game tests not performed here"
+      ],
+      "production_ready": false,
+      "compiled": false,
+      "rank_bodygroups": 17,
+      "bones": 58,
+      "aggregate_all_states_triangles": 88668,
+      "aggregate_all_states_split_vertices_upper_bound": 56285,
+      "weight_corners_normalized": 1701
+    },
+    {
+      "variant": "male04_sec_office",
+      "source_master": "design/v15/male04_sec_office.blend",
+      "qc": "modelsrc/humans/male_04/sec/office/uniform_diagnostic.qc",
+      "modelname": "groennerland/humans/male_04/sec/office.mdl",
+      "cdmaterials": "models/groennerland/humans/male_04/sec/office/",
+      "expected_runtime_companions": [
+        "models/groennerland/humans/male_04/sec/office.mdl",
+        "models/groennerland/humans/male_04/sec/office.vvd",
+        "models/groennerland/humans/male_04/sec/office.dx90.vtx"
+      ],
+      "static_inputs_pass": true,
+      "errors": [],
+      "warnings": [
+        "Aggregate all-state triangles exceed conservative 65536 review target; not a universal per-MDL cap"
+      ],
+      "blockers": [
+        "Static reference sequence only; no production locomotion/activity set",
+        "No integrated flex/VTA or game eye tracking in these diagnostic QCs",
+        "No newly validated ragdoll / PHY",
+        "Diagnostic palette and braid reduction, not final normal bake / LOD",
+        "Compiler execution and game tests not performed here"
+      ],
+      "production_ready": false,
+      "compiled": false,
+      "rank_bodygroups": 17,
+      "bones": 58,
+      "aggregate_all_states_triangles": 82156,
+      "aggregate_all_states_split_vertices_upper_bound": 50563,
+      "weight_corners_normalized": 369
+    },
+    {
+      "variant": "male04_sec_parade",
+      "source_master": "design/v15/male04_sec_parade.blend",
+      "qc": "modelsrc/humans/male_04/sec/parade/uniform_diagnostic.qc",
+      "modelname": "groennerland/humans/male_04/sec/parade.mdl",
+      "cdmaterials": "models/groennerland/humans/male_04/sec/parade/",
+      "expected_runtime_companions": [
+        "models/groennerland/humans/male_04/sec/parade.mdl",
+        "models/groennerland/humans/male_04/sec/parade.vvd",
+        "models/groennerland/humans/male_04/sec/parade.dx90.vtx"
+      ],
+      "static_inputs_pass": true,
+      "errors": [],
+      "warnings": [
+        "Aggregate all-state triangles exceed conservative 65536 review target; not a universal per-MDL cap"
+      ],
+      "blockers": [
+        "Static reference sequence only; no production locomotion/activity set",
+        "No integrated flex/VTA or game eye tracking in these diagnostic QCs",
+        "No newly validated ragdoll / PHY",
+        "Diagnostic palette and braid reduction, not final normal bake / LOD",
+        "Compiler execution and game tests not performed here"
+      ],
+      "production_ready": false,
+      "compiled": false,
+      "rank_bodygroups": 17,
+      "bones": 58,
+      "aggregate_all_states_triangles": 88668,
+      "aggregate_all_states_split_vertices_upper_bound": 56285,
+      "weight_corners_normalized": 1701
+    },
+    {
+      "variant": "male07_fg_parade",
+      "source_master": "design/v15/male07_fg_parade.blend",
+      "qc": "modelsrc/humans/male_07/fg/parade/uniform_diagnostic.qc",
+      "modelname": "groennerland/humans/male_07/fg/parade.mdl",
+      "cdmaterials": "models/groennerland/humans/male_07/fg/parade/",
+      "expected_runtime_companions": [
+        "models/groennerland/humans/male_07/fg/parade.mdl",
+        "models/groennerland/humans/male_07/fg/parade.vvd",
+        "models/groennerland/humans/male_07/fg/parade.dx90.vtx"
+      ],
+      "static_inputs_pass": true,
+      "errors": [],
+      "warnings": [
+        "body.smd: UV-degenerate triangles 128",
+        "Aggregate all-state triangles exceed conservative 65536 review target; not a universal per-MDL cap"
+      ],
+      "blockers": [
+        "Static reference sequence only; no production locomotion/activity set",
+        "No integrated flex/VTA or game eye tracking in these diagnostic QCs",
+        "No newly validated ragdoll / PHY",
+        "Diagnostic palette and braid reduction, not final normal bake / LOD",
+        "Compiler execution and game tests not performed here"
+      ],
+      "production_ready": false,
+      "compiled": false,
+      "rank_bodygroups": 17,
+      "bones": 58,
+      "aggregate_all_states_triangles": 89748,
+      "aggregate_all_states_split_vertices_upper_bound": 56892,
+      "weight_corners_normalized": 1768
+    },
+    {
+      "variant": "male09_fg_parade",
+      "source_master": "design/v15/male09_fg_parade.blend",
+      "qc": "modelsrc/humans/male_09/fg/parade/uniform_diagnostic.qc",
+      "modelname": "groennerland/humans/male_09/fg/parade.mdl",
+      "cdmaterials": "models/groennerland/humans/male_09/fg/parade/",
+      "expected_runtime_companions": [
+        "models/groennerland/humans/male_09/fg/parade.mdl",
+        "models/groennerland/humans/male_09/fg/parade.vvd",
+        "models/groennerland/humans/male_09/fg/parade.dx90.vtx"
+      ],
+      "static_inputs_pass": true,
+      "errors": [],
+      "warnings": [
+        "body.smd: UV-degenerate triangles 128",
+        "Aggregate all-state triangles exceed conservative 65536 review target; not a universal per-MDL cap"
+      ],
+      "blockers": [
+        "Static reference sequence only; no production locomotion/activity set",
+        "No integrated flex/VTA or game eye tracking in these diagnostic QCs",
+        "No newly validated ragdoll / PHY",
+        "Diagnostic palette and braid reduction, not final normal bake / LOD",
+        "Compiler execution and game tests not performed here"
+      ],
+      "production_ready": false,
+      "compiled": false,
+      "rank_bodygroups": 17,
+      "bones": 58,
+      "aggregate_all_states_triangles": 89912,
+      "aggregate_all_states_split_vertices_upper_bound": 57009,
+      "weight_corners_normalized": 1768
+    }
+  ],
+  "production_ready_models": [],
+  "compiled_models": [],
+  "note": "No original MDL copied and relabeled as a new compiled result. New candidates have actual SMD and real mipmapped VTF files."
+}

@@ -1,0 +1,17 @@
+{
+  "initial_observed_failures": [
+    "A visual check after the initial SMD-only roundtrip found independent accessory offsets lost: BST subtracts top-parent location. All thirteen were subsequently re-exported with common rig parenting preserving world transforms, and every SMD is now bidirectionally checked against evaluated export-scene coordinates. The original masters were not modified.",
+    "V01 cyborg field had an unweighted derived panel: cyborg_split_abdominal_-1. New V15 copy repairs 86 vertices in ten objects; not motion acceptance.",
+    "First full validation observed 48 zero-area triangles in cyborg field and 32 in old merged human field export; initial human field split-vertex upper bound 108001.",
+    "Early category split mistakenly included wehrmachtbody in gear; final re-export explicitly protects body geometry before accessory-only reduction."
+  ],
+  "fixes": [
+    "Zero-area faces removed from export SMD only. Counts in per-run status may be zero after an idempotent rerun; initial observations retained here and in root reports/V15_FIRST_VALIDATION.json.",
+    "Human field re-exported with protected 6516-triangle body, five optional gear categories, accessory-only simplification; no master overwritten. Final aggregate after transform fix: 28920 triangles / 53048 split-vertex upper bound. Earlier 43264 count belonged to the offset-broken export and is obsolete."
+  ],
+  "limitations": [
+    "Categories are initial name-based assembly, not final contact/animation acceptance.",
+    "FG rim has 128 UV degenerates. Diagnostic palette and static eye bake are not final materials or eye tracking.",
+    "No compiler run and no new MDL/VVD/VTX/PHY. Production ready set remains empty."
+  ]
+}

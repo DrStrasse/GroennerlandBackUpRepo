@@ -1,3 +1,16 @@
+# Current iteration: V15 — read this before legacy notes below
+
+- Canonical record: `GROENNERLAND_MEMORY.md`. Current visual masters: `design/v15/`: eight male04 department office/parade variants, genuine male07/male09 FG parade, plus repaired V15 cyborg field copy. V14 construction and accepted V13 cap are retained. Exact cap badge front preserved; only rear thickness extended into supporting cloth. Saved-master audit is static, not animation acceptance.
+- All V15 SMD exports must carry successful bidirectional `export_scene_coordinate_checks` against their evaluated Blender export scene. The first SMD-only roundtrip missed BST top-parent-origin subtraction on unparented props; the corrected exporter parents meshes to the common rig with preserved world transforms. Do not regenerate it from the obsolete bootstrap.
+- Current Source candidates: `compile/v15/`, not stale `source/` V11. Thirteen actual diagnostic exports: ten current human office/parade, one V04 human field, two cyborg core forms. Read `README.md`, `index.json`, `paths.csv`, per-QC status and roundtrip results. No production-ready model or newly compiled MDL is claimed. `release/ready` remains empty.
+- Field human export protects original body; accessories only receive export-local simplification and category bodygroups. Name-based categories are provisional; inspect membership/contact rather than assuming final assembly. Full seventeen independent paired rank groups exist on office/parade, not field.
+- V01 cyborg field had unweighted derived panels. `rig_cyborg_field_v15.py` repaired 86 vertices in ten objects in a NEW V15 file via nearest-triangle barycentric suit weights; geometry/materials unchanged. Motion/contact is NOT accepted. Initial error and first failed validation are retained under reports/.
+- Native compilation helpers: `compile_all.py` requires actual matching compiler/game and explicit diagnostic acknowledgment. `collect_compiled.py` checks actual binary companions; manual Crowbar run needs explicit `--allow-manual`. No compiler is bundled as a fictional replacement. Crowbar is a frontend.
+- Real male07/09 heads are converted to common garment bind; native male09 hand skeleton is not blindly applied. Male06 identity remains blocked. VTA/flex, tracking eyes, activities, ragdoll, bake and final LOD are still pending.
+- Latest upload process: `scripts/sync_github_v15.py`; consult `backup/V15_SYNC_STATUS.json` and verification receipt, not an assumed commit. Tools archives and restore instructions below remain relevant. SSH private credentials intentionally are NOT archived.
+
+## Legacy handoff (historical; V15 above overrides current-path statements)
+
 # Latest visual iteration: V14
 
 See `design/v14/README.md`, `gallery.html`, `audit.json` and canonical memory. Author positively assessed V13 cap; preserve it. V14 removes rejected false pocket welts (permitted no-pocket choice), clips/caps old closure ends below the throat opening, and fixes collar palette: uniform outer tunic cloth, dark inner neck facing, no rectangular spill. New Blender copies only. Source exports remain V11, stale for V14; no newly compiled MDL. Do not describe this visual correction as animation / physics / runtime acceptance.

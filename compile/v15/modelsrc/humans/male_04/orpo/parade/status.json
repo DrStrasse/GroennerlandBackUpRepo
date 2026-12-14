@@ -1,0 +1,483 @@
+{
+  "variant": "male04_orpo_parade",
+  "source_master": "design/v15/male04_orpo_parade.blend",
+  "qc": "modelsrc/humans/male_04/orpo/parade/uniform_diagnostic.qc",
+  "modelname": "groennerland/humans/male_04/orpo/parade.mdl",
+  "cdmaterials": "models/groennerland/humans/male_04/orpo/parade/",
+  "expected_runtime_companions": [
+    "models/groennerland/humans/male_04/orpo/parade.mdl",
+    "models/groennerland/humans/male_04/orpo/parade.vvd",
+    "models/groennerland/humans/male_04/orpo/parade.dx90.vtx"
+  ],
+  "static_inputs_pass": true,
+  "errors": [],
+  "warnings": [
+    "Aggregate all-state triangles exceed conservative 65536 review target; not a universal per-MDL cap"
+  ],
+  "blockers": [
+    "Static reference sequence only; no production locomotion/activity set",
+    "No integrated flex/VTA or game eye tracking in these diagnostic QCs",
+    "No newly validated ragdoll / PHY",
+    "Diagnostic palette and braid reduction, not final normal bake / LOD",
+    "Compiler execution and game tests not performed here"
+  ],
+  "production_ready": false,
+  "compiled": false,
+  "rank_bodygroups": 17,
+  "bones": 58,
+  "aggregate_all_states_triangles": 88668,
+  "aggregate_all_states_split_vertices_upper_bound": 56342,
+  "export_scene_coordinate_checks": [
+    {
+      "smd": "body.smd",
+      "max_export_to_scene": 7.867813110351562e-06,
+      "max_scene_to_export": 7.867813110351562e-06,
+      "pass": true
+    },
+    {
+      "smd": "rank_00.smd",
+      "max_export_to_scene": 4.805479875358287e-06,
+      "max_scene_to_export": 4.805479875358287e-06,
+      "pass": true
+    },
+    {
+      "smd": "rank_01.smd",
+      "max_export_to_scene": 4.805479875358287e-06,
+      "max_scene_to_export": 4.805479875358287e-06,
+      "pass": true
+    },
+    {
+      "smd": "rank_02.smd",
+      "max_export_to_scene": 4.805479875358287e-06,
+      "max_scene_to_export": 4.805479875358287e-06,
+      "pass": true
+    },
+    {
+      "smd": "rank_03.smd",
+      "max_export_to_scene": 4.805479875358287e-06,
+      "max_scene_to_export": 4.805479875358287e-06,
+      "pass": true
+    },
+    {
+      "smd": "rank_04.smd",
+      "max_export_to_scene": 4.805479875358287e-06,
+      "max_scene_to_export": 4.805479875358287e-06,
+      "pass": true
+    },
+    {
+      "smd": "rank_05.smd",
+      "max_export_to_scene": 4.805479875358287e-06,
+      "max_scene_to_export": 4.805479875358287e-06,
+      "pass": true
+    },
+    {
+      "smd": "rank_06.smd",
+      "max_export_to_scene": 4.805479875358287e-06,
+      "max_scene_to_export": 4.805479875358287e-06,
+      "pass": true
+    },
+    {
+      "smd": "rank_07.smd",
+      "max_export_to_scene": 4.805479875358287e-06,
+      "max_scene_to_export": 4.805479875358287e-06,
+      "pass": true
+    },
+    {
+      "smd": "rank_08.smd",
+      "max_export_to_scene": 4.805479875358287e-06,
+      "max_scene_to_export": 4.805479875358287e-06,
+      "pass": true
+    },
+    {
+      "smd": "rank_09.smd",
+      "max_export_to_scene": 5.4066372285888065e-06,
+      "max_scene_to_export": 5.4066372285888065e-06,
+      "pass": true
+    },
+    {
+      "smd": "rank_10.smd",
+      "max_export_to_scene": 5.4066372285888065e-06,
+      "max_scene_to_export": 5.4066372285888065e-06,
+      "pass": true
+    },
+    {
+      "smd": "rank_11.smd",
+      "max_export_to_scene": 5.4066372285888065e-06,
+      "max_scene_to_export": 5.4066372285888065e-06,
+      "pass": true
+    },
+    {
+      "smd": "rank_12.smd",
+      "max_export_to_scene": 5.4066372285888065e-06,
+      "max_scene_to_export": 5.4066372285888065e-06,
+      "pass": true
+    },
+    {
+      "smd": "rank_13.smd",
+      "max_export_to_scene": 5.4066372285888065e-06,
+      "max_scene_to_export": 5.4066372285888065e-06,
+      "pass": true
+    },
+    {
+      "smd": "rank_14.smd",
+      "max_export_to_scene": 5.4066372285888065e-06,
+      "max_scene_to_export": 5.4066372285888065e-06,
+      "pass": true
+    },
+    {
+      "smd": "rank_15.smd",
+      "max_export_to_scene": 5.4066372285888065e-06,
+      "max_scene_to_export": 5.4066372285888065e-06,
+      "pass": true
+    },
+    {
+      "smd": "rank_16.smd",
+      "max_export_to_scene": 4.951133632857818e-06,
+      "max_scene_to_export": 4.951133632857818e-06,
+      "pass": true
+    }
+  ],
+  "field_gear_bodygroups": [],
+  "export_zero_area_triangles_removed": {
+    "body.smd": 0,
+    "rank_00.smd": 0,
+    "rank_01.smd": 0,
+    "rank_02.smd": 0,
+    "rank_03.smd": 0,
+    "rank_04.smd": 0,
+    "rank_05.smd": 0,
+    "rank_06.smd": 0,
+    "rank_07.smd": 0,
+    "rank_08.smd": 0,
+    "rank_09.smd": 0,
+    "rank_10.smd": 0,
+    "rank_11.smd": 0,
+    "rank_12.smd": 0,
+    "rank_13.smd": 0,
+    "rank_14.smd": 0,
+    "rank_15.smd": 0,
+    "rank_16.smd": 0
+  },
+  "weight_corners_normalized": 1701,
+  "textures": [
+    {
+      "file": "palette.vtf",
+      "width": 256,
+      "height": 256,
+      "mips": 9
+    },
+    {
+      "file": "tex_00.vtf",
+      "width": 1024,
+      "height": 512,
+      "mips": 11
+    },
+    {
+      "file": "tex_01.vtf",
+      "width": 256,
+      "height": 128,
+      "mips": 9
+    },
+    {
+      "file": "tex_02.vtf",
+      "width": 256,
+      "height": 256,
+      "mips": 9
+    },
+    {
+      "file": "tex_03.vtf",
+      "width": 256,
+      "height": 256,
+      "mips": 9
+    }
+  ],
+  "meshes": [
+    {
+      "file": "idle.smd",
+      "bones": 58,
+      "triangles": 0,
+      "materials": [],
+      "bad_weights": 0,
+      "bad_bone_indices": 0,
+      "degenerate_triangles": 0,
+      "degenerate_uv_triangles": 0,
+      "nonfinite": 0
+    },
+    {
+      "file": "body.smd",
+      "bones": 58,
+      "triangles": 20992,
+      "materials": [
+        "palette",
+        "tex_00",
+        "tex_01",
+        "tex_02",
+        "tex_03"
+      ],
+      "bad_weights": 0,
+      "bad_bone_indices": 0,
+      "degenerate_triangles": 0,
+      "degenerate_uv_triangles": 0,
+      "nonfinite": 0,
+      "unique_positions": 10875,
+      "split_vertices_upper_bound": 17272
+    },
+    {
+      "file": "rank_00.smd",
+      "bones": 58,
+      "triangles": 3048,
+      "materials": [
+        "palette"
+      ],
+      "bad_weights": 0,
+      "bad_bone_indices": 0,
+      "degenerate_triangles": 0,
+      "degenerate_uv_triangles": 0,
+      "nonfinite": 0,
+      "unique_positions": 1532,
+      "split_vertices_upper_bound": 1532
+    },
+    {
+      "file": "rank_01.smd",
+      "bones": 58,
+      "triangles": 3072,
+      "materials": [
+        "palette"
+      ],
+      "bad_weights": 0,
+      "bad_bone_indices": 0,
+      "degenerate_triangles": 0,
+      "degenerate_uv_triangles": 0,
+      "nonfinite": 0,
+      "unique_positions": 1548,
+      "split_vertices_upper_bound": 1548
+    },
+    {
+      "file": "rank_02.smd",
+      "bones": 58,
+      "triangles": 3096,
+      "materials": [
+        "palette"
+      ],
+      "bad_weights": 0,
+      "bad_bone_indices": 0,
+      "degenerate_triangles": 0,
+      "degenerate_uv_triangles": 0,
+      "nonfinite": 0,
+      "unique_positions": 1564,
+      "split_vertices_upper_bound": 1564
+    },
+    {
+      "file": "rank_03.smd",
+      "bones": 58,
+      "triangles": 3120,
+      "materials": [
+        "palette"
+      ],
+      "bad_weights": 0,
+      "bad_bone_indices": 0,
+      "degenerate_triangles": 0,
+      "degenerate_uv_triangles": 0,
+      "nonfinite": 0,
+      "unique_positions": 1580,
+      "split_vertices_upper_bound": 1580
+    },
+    {
+      "file": "rank_04.smd",
+      "bones": 58,
+      "triangles": 3220,
+      "materials": [
+        "palette"
+      ],
+      "bad_weights": 0,
+      "bad_bone_indices": 0,
+      "degenerate_triangles": 0,
+      "degenerate_uv_triangles": 0,
+      "nonfinite": 0,
+      "unique_positions": 1630,
+      "split_vertices_upper_bound": 1630
+    },
+    {
+      "file": "rank_05.smd",
+      "bones": 58,
+      "triangles": 3368,
+      "materials": [
+        "palette"
+      ],
+      "bad_weights": 0,
+      "bad_bone_indices": 0,
+      "degenerate_triangles": 0,
+      "degenerate_uv_triangles": 0,
+      "nonfinite": 0,
+      "unique_positions": 1712,
+      "split_vertices_upper_bound": 1712
+    },
+    {
+      "file": "rank_06.smd",
+      "bones": 58,
+      "triangles": 3516,
+      "materials": [
+        "palette"
+      ],
+      "bad_weights": 0,
+      "bad_bone_indices": 0,
+      "degenerate_triangles": 0,
+      "degenerate_uv_triangles": 0,
+      "nonfinite": 0,
+      "unique_positions": 1794,
+      "split_vertices_upper_bound": 1794
+    },
+    {
+      "file": "rank_07.smd",
+      "bones": 58,
+      "triangles": 3344,
+      "materials": [
+        "palette"
+      ],
+      "bad_weights": 0,
+      "bad_bone_indices": 0,
+      "degenerate_triangles": 0,
+      "degenerate_uv_triangles": 0,
+      "nonfinite": 0,
+      "unique_positions": 1696,
+      "split_vertices_upper_bound": 1696
+    },
+    {
+      "file": "rank_08.smd",
+      "bones": 58,
+      "triangles": 3492,
+      "materials": [
+        "palette"
+      ],
+      "bad_weights": 0,
+      "bad_bone_indices": 0,
+      "degenerate_triangles": 0,
+      "degenerate_uv_triangles": 0,
+      "nonfinite": 0,
+      "unique_positions": 1778,
+      "split_vertices_upper_bound": 1778
+    },
+    {
+      "file": "rank_09.smd",
+      "bones": 58,
+      "triangles": 4800,
+      "materials": [
+        "palette"
+      ],
+      "bad_weights": 0,
+      "bad_bone_indices": 0,
+      "degenerate_triangles": 0,
+      "degenerate_uv_triangles": 0,
+      "nonfinite": 0,
+      "unique_positions": 2580,
+      "split_vertices_upper_bound": 3101
+    },
+    {
+      "file": "rank_10.smd",
+      "bones": 58,
+      "triangles": 4800,
+      "materials": [
+        "palette"
+      ],
+      "bad_weights": 0,
+      "bad_bone_indices": 0,
+      "degenerate_triangles": 0,
+      "degenerate_uv_triangles": 0,
+      "nonfinite": 0,
+      "unique_positions": 2544,
+      "split_vertices_upper_bound": 2987
+    },
+    {
+      "file": "rank_11.smd",
+      "bones": 58,
+      "triangles": 4800,
+      "materials": [
+        "palette"
+      ],
+      "bad_weights": 0,
+      "bad_bone_indices": 0,
+      "degenerate_triangles": 0,
+      "degenerate_uv_triangles": 0,
+      "nonfinite": 0,
+      "unique_positions": 2556,
+      "split_vertices_upper_bound": 3034
+    },
+    {
+      "file": "rank_12.smd",
+      "bones": 58,
+      "triangles": 4800,
+      "materials": [
+        "palette"
+      ],
+      "bad_weights": 0,
+      "bad_bone_indices": 0,
+      "degenerate_triangles": 0,
+      "degenerate_uv_triangles": 0,
+      "nonfinite": 0,
+      "unique_positions": 2568,
+      "split_vertices_upper_bound": 3069
+    },
+    {
+      "file": "rank_13.smd",
+      "bones": 58,
+      "triangles": 4800,
+      "materials": [
+        "palette"
+      ],
+      "bad_weights": 0,
+      "bad_bone_indices": 0,
+      "degenerate_triangles": 0,
+      "degenerate_uv_triangles": 0,
+      "nonfinite": 0,
+      "unique_positions": 2540,
+      "split_vertices_upper_bound": 2859
+    },
+    {
+      "file": "rank_14.smd",
+      "bones": 58,
+      "triangles": 4800,
+      "materials": [
+        "palette"
+      ],
+      "bad_weights": 0,
+      "bad_bone_indices": 0,
+      "degenerate_triangles": 0,
+      "degenerate_uv_triangles": 0,
+      "nonfinite": 0,
+      "unique_positions": 2552,
+      "split_vertices_upper_bound": 2899
+    },
+    {
+      "file": "rank_15.smd",
+      "bones": 58,
+      "triangles": 4800,
+      "materials": [
+        "palette"
+      ],
+      "bad_weights": 0,
+      "bad_bone_indices": 0,
+      "degenerate_triangles": 0,
+      "degenerate_uv_triangles": 0,
+      "nonfinite": 0,
+      "unique_positions": 2564,
+      "split_vertices_upper_bound": 2934
+    },
+    {
+      "file": "rank_16.smd",
+      "bones": 58,
+      "triangles": 4800,
+      "materials": [
+        "palette"
+      ],
+      "bad_weights": 0,
+      "bad_bone_indices": 0,
+      "degenerate_triangles": 0,
+      "degenerate_uv_triangles": 0,
+      "nonfinite": 0,
+      "unique_positions": 2572,
+      "split_vertices_upper_bound": 3353
+    }
+  ],
+  "smd_roundtrip_pass": true,
+  "vtf_decoded_with_SourceIO": 5
+}

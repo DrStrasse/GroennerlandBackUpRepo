@@ -1,0 +1,38 @@
+V15_EXPORTED male04_fg_office
+V15_EXPORTED male04_fg_parade
+V15_EXPORTED male04_orpo_office
+V15_EXPORTED male04_orpo_parade
+V15_EXPORTED male04_army_office
+V15_EXPORTED male04_army_parade
+V15_EXPORTED male04_sec_office
+V15_EXPORTED male04_sec_parade
+V15_EXPORTED male07_fg_parade
+V15_EXPORTED male09_fg_parade
+V15_EXPORTED male04_army_field
+Traceback (most recent call last):
+  File "/home/user/scripts/run_exports_v15.py", line 11, in <module>
+    if r.returncode or 'Traceback' in text or 'V15_LAYOUT_EXPORT_COMPLETE '+tag not in text:raise RuntimeError('Source export failed; inspect '+str(log.relative_to(R)))
+                                                                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Source export failed; inspect compile/v15/export_logs/cyborg_core_field.log
+V15_EXPORTED cyborg_core_field
+V15_EXPORTED cyborg_core_parade
+V15_ALL_EXPORTS_COMPLETE
+V15_EXPORTED male04_army_field
+V15_ALL_EXPORTS_COMPLETE
+V15_EXPORTED male04_army_field
+V15_ALL_EXPORTS_COMPLETE
+V15_EXPORTED male04_army_field
+V15_ALL_EXPORTS_COMPLETE
+V15_EXPORTED male04_fg_office
+V15_EXPORTED male04_fg_parade
+V15_EXPORTED male04_orpo_office
+V15_EXPORTED male04_orpo_parade
+V15_EXPORTED male04_army_office
+V15_EXPORTED male04_army_parade
+V15_EXPORTED male04_sec_office
+V15_EXPORTED male04_sec_parade
+V15_EXPORTED male07_fg_parade
+V15_EXPORTED male09_fg_parade
+V15_EXPORTED cyborg_core_field
+V15_EXPORTED cyborg_core_parade
+V15_ALL_EXPORTS_COMPLETE

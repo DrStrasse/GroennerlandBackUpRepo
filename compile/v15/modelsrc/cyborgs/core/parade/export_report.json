@@ -1,0 +1,106 @@
+{
+  "variant": "cyborg_core_parade",
+  "purpose": "Compilation diagnostic candidate, NOT production LOD/bake/runtime acceptance",
+  "exporter": "Blender Source Tools",
+  "bones": 75,
+  "rank_reduction": [
+    {
+      "name": "V05_C_center_service_seam",
+      "triangles_before": 828,
+      "triangles_after": 330,
+      "kind": "export-only old curve/detail simplification"
+    },
+    {
+      "name": "V05_C_fitted_sternum_casing",
+      "triangles_before": 2600,
+      "triangles_after": 1040,
+      "kind": "export-only old curve/detail simplification"
+    },
+    {
+      "name": "V05_C_fitted_sternum_casing_seal",
+      "triangles_before": 1200,
+      "triangles_after": 480,
+      "kind": "export-only old curve/detail simplification"
+    },
+    {
+      "name": "V05_C_rear_service_cover",
+      "triangles_before": 2600,
+      "triangles_after": 1040,
+      "kind": "export-only old curve/detail simplification"
+    },
+    {
+      "name": "V05_C_rear_service_cover_seal",
+      "triangles_before": 1200,
+      "triangles_after": 480,
+      "kind": "export-only old curve/detail simplification"
+    }
+  ],
+  "blockers": [
+    "No studiomdl runtime in this sandbox: compilation not executed",
+    "Eyes baked static for diagnostic view, no engine eyeball tracking",
+    "Source flex/VTA wiring and production animation not included in this diagnostic QC",
+    "Rank braid diagnostic decimation, final high-to-low normal bake and LOD review pending",
+    "Simple ragdoll physics remains separate pending verified convex hulls",
+    "Palette shader approximates Blender materials, not render parity"
+  ],
+  "bodygroups": [],
+  "field_parts": [],
+  "export_scene_coordinate_checks": [
+    {
+      "smd": "body.smd",
+      "max_export_to_scene": 9.5367431640625e-06,
+      "max_scene_to_export": 9.5367431640625e-06,
+      "pass": true
+    }
+  ],
+  "layout": {
+    "rel": "cyborgs/core/parade",
+    "runtime": "models/groennerland/cyborgs/core/parade",
+    "modelname": "groennerland/cyborgs/core/parade.mdl"
+  },
+  "source_master": "/home/user/design/v05/cyborg_parade.blend",
+  "static_reference_only": true,
+  "independent_rank_bodygroups": false,
+  "texture_map": {
+    "cwtc_cwtc_supersoldierv2_eyeball_r_preview": {
+      "material": "tex_00",
+      "source_image": "eye_static_0",
+      "file": "tex_00.png"
+    },
+    "cwtc_cwtc_supersoldierv2_eyeball_l_preview": {
+      "material": "tex_01",
+      "source_image": "eye_static_1",
+      "file": "tex_01.png"
+    }
+  },
+  "flat_colors": {
+    "V05_C_technical_graphite": [
+      0.014000000432133675,
+      0.02199999988079071,
+      0.019999999552965164
+    ],
+    "V05_C_boots_and_gloves": [
+      0.012000000104308128,
+      0.017000000923871994,
+      0.01600000075995922
+    ],
+    "V05_C_enamel_grey_green": [
+      0.0949999988079071,
+      0.14000000059604645,
+      0.11999999731779099
+    ],
+    "V05_C_joint_elastomer": [
+      0.008999999612569809,
+      0.013000000268220901,
+      0.014000000432133675
+    ],
+    "V05_C_status_inlay": [
+      0.10000000149011612,
+      0.3100000023841858,
+      0.38999998569488525
+    ]
+  },
+  "source_materials": 3,
+  "master_blend_unchanged": true,
+  "export_input_mesh_vertices": 16004
+}

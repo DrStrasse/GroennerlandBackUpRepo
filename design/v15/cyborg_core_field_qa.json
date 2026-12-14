@@ -1,0 +1,64 @@
+{
+  "source": "design/v01/cyborg_field.blend",
+  "repairs": [
+    {
+      "object": "cyborg_split_abdominal_-1",
+      "vertices_fixed": 8,
+      "max_transfer_distance": 3.1013615131378174
+    },
+    {
+      "object": "cyborg_split_abdominal_1",
+      "vertices_fixed": 8,
+      "max_transfer_distance": 1.2813031673431396
+    },
+    {
+      "object": "cyborg_sternum_shell",
+      "vertices_fixed": 14,
+      "max_transfer_distance": 5.403448581695557
+    },
+    {
+      "object": "V01_cyborg_optic",
+      "vertices_fixed": 8,
+      "max_transfer_distance": 6.467066287994385
+    },
+    {
+      "object": "V01_cyborg_optic.001",
+      "vertices_fixed": 8,
+      "max_transfer_distance": 6.467059135437012
+    },
+    {
+      "object": "V01_cyborg_recessed_service_slot",
+      "vertices_fixed": 8,
+      "max_transfer_distance": 4.253730773925781
+    },
+    {
+      "object": "V01_cyborg_recessed_service_slot.001",
+      "vertices_fixed": 8,
+      "max_transfer_distance": 4.110536098480225
+    },
+    {
+      "object": "V01_cyborg_recessed_service_slot.002",
+      "vertices_fixed": 8,
+      "max_transfer_distance": 3.588873863220215
+    },
+    {
+      "object": "V01_cyborg_sternum_spine",
+      "vertices_fixed": 8,
+      "max_transfer_distance": 4.880547523498535
+    },
+    {
+      "object": "V01_cyborg_visor",
+      "vertices_fixed": 8,
+      "max_transfer_distance": 6.960399150848389
+    }
+  ],
+  "unweighted_or_bad_remaining": 0,
+  "geometry_and_materials_unchanged": true,
+  "method": "Only missing/bad weights repaired from nearest original weighted suit triangles, barycentrically, normalized top3; armature added where absent. No original V01 overwritten.",
+  "not_validated": [
+    "Articulation/contact in motion",
+    "Separate final armor/gear bodygroups",
+    "Production physics, LOD and bake"
+  ],
+  "compiled": false
+}

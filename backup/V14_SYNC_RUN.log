@@ -1,0 +1,154 @@
+"*.deb" already supported
+"*.msi" already supported
+"*.whl" already supported
+"*.tar.gz" already supported
+"*.tar.xz" already supported
+Updated Git hooks.
+Git LFS initialized.
+HASHED 100/3704 COPIED 2
+HASHED 200/3704 COPIED 2
+HASHED 300/3704 COPIED 2
+HASHED 400/3704 COPIED 3
+HASHED 500/3704 COPIED 3
+HASHED 600/3704 COPIED 3
+HASHED 700/3704 COPIED 3
+HASHED 800/3704 COPIED 3
+HASHED 900/3704 COPIED 3
+HASHED 1000/3704 COPIED 3
+HASHED 1100/3704 COPIED 3
+HASHED 1200/3704 COPIED 3
+HASHED 1300/3704 COPIED 3
+HASHED 1400/3704 COPIED 28
+HASHED 1500/3704 COPIED 59
+HASHED 1600/3704 COPIED 59
+HASHED 1700/3704 COPIED 59
+HASHED 1800/3704 COPIED 59
+HASHED 1900/3704 COPIED 59
+HASHED 2000/3704 COPIED 59
+HASHED 2100/3704 COPIED 59
+HASHED 2200/3704 COPIED 59
+HASHED 2300/3704 COPIED 59
+HASHED 2400/3704 COPIED 59
+HASHED 2500/3704 COPIED 59
+HASHED 2600/3704 COPIED 59
+HASHED 2700/3704 COPIED 61
+HASHED 2800/3704 COPIED 64
+HASHED 2900/3704 COPIED 66
+HASHED 3000/3704 COPIED 66
+HASHED 3100/3704 COPIED 66
+HASHED 3200/3704 COPIED 66
+HASHED 3300/3704 COPIED 66
+HASHED 3400/3704 COPIED 66
+HASHED 3500/3704 COPIED 66
+HASHED 3600/3704 COPIED 66
+HASHED 3700/3704 COPIED 69
+"design/v10/V10_Working_models.zip" already supported
+"design/v11/V11_Source_workbench.zip" already supported
+"design/v11/V11_Working_models.zip" already supported
+"design/v13/v13_masters.zip" already supported
+Tracking "design/v14/v14_masters.zip"
+"forces_output/army/army_workbench.blend" already supported
+"forces_output/cwtc/cwtc_workbench.blend" already supported
+"forces_output/orpo/orpo_workbench.blend" already supported
+Tracking "google_drive/CWTC SuperSoldier.zip"
+"google_drive/GroennerOfficersUndScientists.zip" already supported
+Tracking "google_drive/Groennerland Wehrmacht.zip"
+"groenner_output/AGroenner_workbench.blend" already supported
+"output/Groenner_SMD_workbench.blend" already supported
+"output/Groenner_SMD_workbench.blend1" already supported
+"tools/packages/blender/blender-4.5.9-linux-x64.tar.xz" already supported
+"tools/packages/blender/blender-4.5.9.tar.xz" already supported
+"tools/packages/wine/libwine_10.0~repack-6_amd64.deb" already supported
+"tools/packages/wine/wine-mono-9.4.0-x86.msi" already supported
+[main 57ee0b8] Back up V14 collar painting and clean pocketless tunic corrections, Blender masters, actual renders, construction-panel audit and QA notes
+ 72 files changed, 11978 insertions(+), 17 deletions(-)
+ create mode 100644 backup/V13_SYNC_RUN.log
+ create mode 100644 backup/V13_SYNC_STATUS.json
+ create mode 100644 design/v14/README.md
+ create mode 100644 design/v14/army_office.blend
+ create mode 100644 design/v14/army_office_collar.png
+ create mode 100644 design/v14/army_office_front.png
+ create mode 100644 design/v14/army_office_qa.json
+ create mode 100644 design/v14/army_parade.blend
+ create mode 100644 design/v14/army_parade_collar.png
+ create mode 100644 design/v14/army_parade_front.png
+ create mode 100644 design/v14/army_parade_qa.json
+ create mode 100644 design/v14/audit.json
+ create mode 100644 design/v14/audit.log
+ create mode 100644 design/v14/audit_checker_material_count_failure.log
+ create mode 100644 design/v14/audit_final.log
+ create mode 100644 design/v14/batch.log
+ create mode 100644 design/v14/closure_batch.log
+ create mode 100644 design/v14/closure_prototype.log
+ create mode 100644 design/v14/fg_office.blend
+ create mode 100644 design/v14/fg_office_before_front.png
+ create mode 100644 design/v14/fg_office_collar.png
+ create mode 100644 design/v14/fg_office_collar_back.png
+ create mode 100644 design/v14/fg_office_front.png
+ create mode 100644 design/v14/fg_office_full.png
+ create mode 100644 design/v14/fg_office_qa.json
+ create mode 100644 design/v14/fg_parade.blend
+ create mode 100644 design/v14/fg_parade_collar.png
+ create mode 100644 design/v14/fg_parade_front.png
+ create mode 100644 design/v14/fg_parade_full.png
+ create mode 100644 design/v14/fg_parade_qa.json
+ create mode 100644 design/v14/gallery.html
+ create mode 100644 design/v14/inspect.log
+ create mode 100644 design/v14/internal_collar_before_closure_fix.png
+ create mode 100644 design/v14/internal_collar_review.jpg
+ create mode 100644 design/v14/internal_front_review.jpg
+ create mode 100644 design/v14/manifest.json
+ create mode 100644 design/v14/orpo_office.blend
+ create mode 100644 design/v14/orpo_office_collar.png
+ create mode 100644 design/v14/orpo_office_front.png
+ create mode 100644 design/v14/orpo_office_qa.json
+ create mode 100644 design/v14/orpo_parade.blend
+ create mode 100644 design/v14/orpo_parade_collar.png
+ create mode 100644 design/v14/orpo_parade_front.png
+ create mode 100644 design/v14/orpo_parade_qa.json
+ create mode 100644 design/v14/prototype.log
+ create mode 100644 design/v14/sec_office.blend
+ create mode 100644 design/v14/sec_office_collar.png
+ create mode 100644 design/v14/sec_office_front.png
+ create mode 100644 design/v14/sec_office_qa.json
+ create mode 100644 design/v14/sec_parade.blend
+ create mode 100644 design/v14/sec_parade_collar.png
+ create mode 100644 design/v14/sec_parade_front.png
+ create mode 100644 design/v14/sec_parade_full.png
+ create mode 100644 design/v14/sec_parade_qa.json
+ create mode 100644 design/v14/status.json
+ create mode 100644 design/v14/tunic_before.json
+ create mode 100644 design/v14/uv_islands.json
+ create mode 100644 design/v14/v14_masters.zip
+ create mode 100644 reports/V14_STATUS.json
+ create mode 100644 scripts/analyze_tunic_uv_v14.py
+ create mode 100644 scripts/audit_tunic_v14.py
+ create mode 100644 scripts/fix_tunic_v14.py
+ create mode 100644 scripts/inspect_tunic_v14.py
+ create mode 100644 scripts/package_v14.py
+ create mode 100644 scripts/sync_github_v14.py
+ create mode 100644 scripts/trim_closure_v14.py
+V14_ASSET_COMMIT 57ee0b8878c9dc064abdc300cd9ff26d2620f824
+Uploading LFS objects: 100% (33/33), 377 MB | 47 MB/s, done.
+To github.com:DrStrasse/GroennerlandBackUpRepo.git
+   6485e0c..57ee0b8  main -> main
+REMOTE_LFS_AVAILABLE 100/1030
+REMOTE_LFS_AVAILABLE 200/1030
+REMOTE_LFS_AVAILABLE 300/1030
+REMOTE_LFS_AVAILABLE 400/1030
+REMOTE_LFS_AVAILABLE 500/1030
+REMOTE_LFS_AVAILABLE 600/1030
+REMOTE_LFS_AVAILABLE 700/1030
+REMOTE_LFS_AVAILABLE 800/1030
+REMOTE_LFS_AVAILABLE 900/1030
+REMOTE_LFS_AVAILABLE 1000/1030
+REMOTE_LFS_AVAILABLE 1030/1030
+Git LFS fsck OK
+MANIFEST_COMMITTED_HASHES_OK 3704 plain 2374 lfs_paths 1330
+[main 8ccf9d4] Record verified V14 remote backup, full inventory and sync receipt
+ 5 files changed, 50 insertions(+), 17 deletions(-)
+ create mode 100644 backup/V14_SYNC_VERIFICATION.json
+To github.com:DrStrasse/GroennerlandBackUpRepo.git
+   57ee0b8..8ccf9d4  main -> main
+MANIFEST_COMMITTED_HASHES_OK 3704 plain 2374 lfs_paths 1330
+V14_GITHUB_SYNC_VERIFIED 8ccf9d480caaac02f8c7bbead4a75a99e9c2c404

@@ -1,0 +1,18 @@
+{
+  "version": "V15",
+  "stage": "MANUAL_DIAGNOSTIC_COMPILATION_INPUTS",
+  "variants": 13,
+  "static_pass": 13,
+  "scene_smd_checks": 188,
+  "scene_smd_max_distance": 9.5367431640625e-06,
+  "smd_roundtrip_pass": 13,
+  "smd_roundtrip_max_distance": 0,
+  "smd_roundtrip_bad_weights": 0,
+  "vtf_decoded": 72,
+  "manual_archive": "compile/v15/manual_sources_v15.zip",
+  "archive_bytes": 101074772,
+  "archive_sha256": "61aeda63cee80319a64ecf07db5ebf963b5e79f5357d4ef00e399bf8869d2127",
+  "compiled_models": [],
+  "production_ready": [],
+  "note": "Scene-coordinate checks are after explicit diagnostic reductions. Neither static audit nor SMD roundtrip is Source engine/animation acceptance."
+}

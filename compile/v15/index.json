@@ -1,0 +1,2229 @@
+{
+  "stage": "MANUAL_DIAGNOSTIC_COMPILATION_INPUTS",
+  "variants": [
+    {
+      "variant": "cyborg_core_field",
+      "source_master": "design/v15/cyborg_core_field.blend",
+      "qc": "modelsrc/cyborgs/core/field/uniform_diagnostic.qc",
+      "modelname": "groennerland/cyborgs/core/field.mdl",
+      "cdmaterials": "models/groennerland/cyborgs/core/field/",
+      "expected_runtime_companions": [
+        "models/groennerland/cyborgs/core/field.mdl",
+        "models/groennerland/cyborgs/core/field.vvd",
+        "models/groennerland/cyborgs/core/field.dx90.vtx"
+      ],
+      "static_inputs_pass": true,
+      "errors": [],
+      "warnings": [
+        "body.smd: UV-degenerate triangles 4"
+      ],
+      "blockers": [
+        "Static reference sequence only; no production locomotion/activity set",
+        "No integrated flex/VTA or game eye tracking in these diagnostic QCs",
+        "No newly validated ragdoll / PHY",
+        "Diagnostic palette and braid reduction, not final normal bake / LOD",
+        "Compiler execution and game tests not performed here",
+        "Core cyborg design only; departmental variants not fabricated"
+      ],
+      "production_ready": false,
+      "compiled": false,
+      "rank_bodygroups": 0,
+      "bones": 75,
+      "aggregate_all_states_triangles": 37191,
+      "aggregate_all_states_split_vertices_upper_bound": 24572,
+      "export_scene_coordinate_checks": [
+        {
+          "smd": "body.smd",
+          "max_export_to_scene": 9.5367431640625e-06,
+          "max_scene_to_export": 9.5367431640625e-06,
+          "pass": true
+        }
+      ],
+      "field_gear_bodygroups": [],
+      "export_zero_area_triangles_removed": {
+        "body.smd": 48
+      },
+      "weight_corners_normalized": 318,
+      "smd_roundtrip_pass": true,
+      "vtf_decoded_with_SourceIO": 6
+    },
+    {
+      "variant": "cyborg_core_parade",
+      "source_master": "design/v05/cyborg_parade.blend",
+      "qc": "modelsrc/cyborgs/core/parade/uniform_diagnostic.qc",
+      "modelname": "groennerland/cyborgs/core/parade.mdl",
+      "cdmaterials": "models/groennerland/cyborgs/core/parade/",
+      "expected_runtime_companions": [
+        "models/groennerland/cyborgs/core/parade.mdl",
+        "models/groennerland/cyborgs/core/parade.vvd",
+        "models/groennerland/cyborgs/core/parade.dx90.vtx"
+      ],
+      "static_inputs_pass": true,
+      "errors": [],
+      "warnings": [],
+      "blockers": [
+        "Static reference sequence only; no production locomotion/activity set",
+        "No integrated flex/VTA or game eye tracking in these diagnostic QCs",
+        "No newly validated ragdoll / PHY",
+        "Diagnostic palette and braid reduction, not final normal bake / LOD",
+        "Compiler execution and game tests not performed here",
+        "Core cyborg design only; departmental variants not fabricated"
+      ],
+      "production_ready": false,
+      "compiled": false,
+      "rank_bodygroups": 0,
+      "bones": 75,
+      "aggregate_all_states_triangles": 30811,
+      "aggregate_all_states_split_vertices_upper_bound": 17007,
+      "export_scene_coordinate_checks": [
+        {
+          "smd": "body.smd",
+          "max_export_to_scene": 9.5367431640625e-06,
+          "max_scene_to_export": 9.5367431640625e-06,
+          "pass": true
+        }
+      ],
+      "field_gear_bodygroups": [],
+      "export_zero_area_triangles_removed": {
+        "body.smd": 0
+      },
+      "weight_corners_normalized": 0,
+      "smd_roundtrip_pass": true,
+      "vtf_decoded_with_SourceIO": 3
+    },
+    {
+      "variant": "male04_army_field",
+      "source_master": "design/v04/human_mounts_v04.blend",
+      "qc": "modelsrc/humans/male_04/army/field/uniform_diagnostic.qc",
+      "modelname": "groennerland/humans/male_04/army/field.mdl",
+      "cdmaterials": "models/groennerland/humans/male_04/army/field/",
+      "expected_runtime_companions": [
+        "models/groennerland/humans/male_04/army/field.mdl",
+        "models/groennerland/humans/male_04/army/field.vvd",
+        "models/groennerland/humans/male_04/army/field.dx90.vtx"
+      ],
+      "static_inputs_pass": true,
+      "errors": [],
+      "warnings": [],
+      "blockers": [
+        "Static reference sequence only; no production locomotion/activity set",
+        "No integrated flex/VTA or game eye tracking in these diagnostic QCs",
+        "No newly validated ragdoll / PHY",
+        "Diagnostic palette and braid reduction, not final normal bake / LOD",
+        "Compiler execution and game tests not performed here",
+        "Field gear category bodygroups are an initial fit-check split; contact/LOD and full 17 new rank groups remain pending"
+      ],
+      "production_ready": false,
+      "compiled": false,
+      "rank_bodygroups": 0,
+      "bones": 58,
+      "aggregate_all_states_triangles": 28920,
+      "aggregate_all_states_split_vertices_upper_bound": 53048,
+      "export_scene_coordinate_checks": [
+        {
+          "smd": "body.smd",
+          "max_export_to_scene": 7.878642463765573e-06,
+          "max_scene_to_export": 7.878642463765573e-06,
+          "pass": true
+        },
+        {
+          "smd": "part_belt.smd",
+          "max_export_to_scene": 1.0662403155947686e-06,
+          "max_scene_to_export": 1.0662403155947686e-06,
+          "pass": true
+        },
+        {
+          "smd": "part_gear.smd",
+          "max_export_to_scene": 1.5266238051481196e-06,
+          "max_scene_to_export": 1.5266238051481196e-06,
+          "pass": true
+        },
+        {
+          "smd": "part_helmet.smd",
+          "max_export_to_scene": 1.0662403155947686e-06,
+          "max_scene_to_export": 1.0662403155947686e-06,
+          "pass": true
+        },
+        {
+          "smd": "part_knee.smd",
+          "max_export_to_scene": 2.5259996618842706e-06,
+          "max_scene_to_export": 2.5259996618842706e-06,
+          "pass": true
+        },
+        {
+          "smd": "part_vest.smd",
+          "max_export_to_scene": 1.5266238051481196e-06,
+          "max_scene_to_export": 1.5266238051481196e-06,
+          "pass": true
+        }
+      ],
+      "field_gear_bodygroups": [
+        {
+          "category": "belt",
+          "smd": "part_belt.smd",
+          "objects": [
+            "army_male_04_officer_belt",
+            "army_male_04_officer_holster",
+            "V02_pouch_backing_-1",
+            "V02_pouch_backing_1",
+            "V02_pouch_clasp_-1_cross",
+            "V02_pouch_clasp_-1_cross.001",
+            "V02_pouch_clasp_-1_left",
+            "V02_pouch_clasp_-1_pin",
+            "V02_pouch_clasp_-1_right",
+            "V02_pouch_clasp_1_cross",
+            "V02_pouch_clasp_1_cross.001",
+            "V02_pouch_clasp_1_left",
+            "V02_pouch_clasp_1_pin",
+            "V02_pouch_clasp_1_right",
+            "V02_pouch_closure_-1",
+            "V02_pouch_closure_1",
+            "V02_pouch_flap_-1",
+            "V02_pouch_flap_1",
+            "V02_pouch_seam",
+            "V02_pouch_seam.001",
+            "V02_pouch_seam.002",
+            "V02_pouch_seam.003",
+            "V02_utility_pouch_-1",
+            "V02_utility_pouch_1",
+            "V04_pouch_attachment_-1",
+            "V04_pouch_attachment_-1.001",
+            "V04_pouch_attachment_1",
+            "V04_pouch_attachment_1.001"
+          ]
+        },
+        {
+          "category": "gear",
+          "smd": "part_gear.smd",
+          "objects": [
+            "V02_front_bound_edge",
+            "V02_front_multicurve_insert",
+            "V02_front_textile_envelope",
+            "V02_id_patch",
+            "V02_lower_retention_tab_-1",
+            "V02_lower_retention_tab_1",
+            "V02_modular_web_loop",
+            "V02_modular_web_loop.001",
+            "V02_modular_web_loop.002",
+            "V02_modular_web_loop.003",
+            "V02_modular_web_loop.004",
+            "V02_modular_web_loop.005",
+            "V02_modular_web_loop.006",
+            "V02_modular_web_loop.007",
+            "V02_modular_web_loop.008",
+            "V02_modular_web_loop.009",
+            "V02_modular_web_loop.010",
+            "V02_modular_web_loop.011",
+            "V02_modular_web_loop.012",
+            "V02_modular_web_loop.013",
+            "V02_modular_web_loop.014",
+            "V02_modular_web_loop.015",
+            "V02_modular_web_loop.016",
+            "V02_modular_web_loop.017",
+            "V02_quick_release_body_-1",
+            "V02_quick_release_body_1",
+            "V02_rear_plate_bag",
+            "V02_rear_retrieval_handle",
+            "V02_release_pull_-1",
+            "V02_release_pull_1",
+            "V02_side_adjuster_-1_cross",
+            "V02_side_adjuster_-1_cross.001",
+            "V02_side_adjuster_-1_left",
+            "V02_side_adjuster_-1_pin",
+            "V02_side_adjuster_-1_right",
+            "V02_side_adjuster_1_cross",
+            "V02_side_adjuster_1_cross.001",
+            "V02_side_adjuster_1_left",
+            "V02_side_adjuster_1_pin",
+            "V02_side_adjuster_1_right",
+            "V02_side_cummerbund_-1",
+            "V02_side_cummerbund_-1.001",
+            "V02_side_cummerbund_1",
+            "V02_side_cummerbund_1.001",
+            "V02_terminal_bumper",
+            "V02_terminal_case",
+            "V02_terminal_display",
+            "V02_terminal_key",
+            "V02_terminal_key.001",
+            "V02_terminal_key.002",
+            "V02_terminal_label",
+            "V02_terminal_mount",
+            "V02_unit_mark",
+            "V02_upper_retention_tab_-1",
+            "V02_upper_retention_tab_1",
+            "V02_web_bartack",
+            "V02_web_bartack.001",
+            "V02_web_bartack.002",
+            "V02_web_bartack.003",
+            "V02_web_bartack.004",
+            "V02_web_bartack.005",
+            "V02_web_bartack.006",
+            "V02_web_bartack.007",
+            "V02_web_bartack.008",
+            "V02_web_bartack.009",
+            "V02_web_bartack.010",
+            "V02_web_bartack.011",
+            "V02_web_bartack.012",
+            "V02_web_bartack.013",
+            "V02_web_bartack.014",
+            "V02_web_bartack.015",
+            "V02_web_bartack.016",
+            "V02_web_bartack.017",
+            "V02_web_bartack.018",
+            "V02_web_bartack.019",
+            "V02_web_bartack.020",
+            "V02_web_bartack.021",
+            "V02_web_bartack.022",
+            "V02_web_bartack.023",
+            "V02_web_bartack.024",
+            "V02_web_bartack.025",
+            "V02_web_bartack.026",
+            "V02_web_bartack.027",
+            "V02_web_bartack.028",
+            "V02_web_bartack.029",
+            "V02_web_bartack.030",
+            "V02_web_bartack.031",
+            "V02_web_bartack.032",
+            "V02_web_bartack.033",
+            "V02_web_bartack.034",
+            "V02_web_bartack.035",
+            "V03_load_strap_-1",
+            "V03_load_strap_1",
+            "V03_routed_terminal_cable",
+            "V04_attachment_bartack",
+            "V04_attachment_bartack.001",
+            "V04_attachment_bartack.002",
+            "V04_attachment_bartack.003",
+            "V04_attachment_bartack.004",
+            "V04_attachment_bartack.005",
+            "V04_attachment_bartack.006",
+            "V04_attachment_bartack.007",
+            "V04_optic_bezel",
+            "V04_optic_lens",
+            "V04_optic_mount_bridge",
+            "V04_optic_mount_bridge.001"
+          ]
+        },
+        {
+          "category": "helmet",
+          "smd": "part_helmet.smd",
+          "objects": [
+            "army_male_04_stahlhelm_04_male",
+            "V03_helmet_buckle_latch_-1",
+            "V03_helmet_buckle_latch_1",
+            "V03_helmet_chin_saddle",
+            "V03_helmet_front_anchor_rivet_-1",
+            "V03_helmet_front_anchor_rivet_1",
+            "V03_helmet_front_suspension_-1",
+            "V03_helmet_front_suspension_1",
+            "V03_helmet_front_web_anchor_-1",
+            "V03_helmet_front_web_anchor_1",
+            "V03_helmet_jaw_branch_-1",
+            "V03_helmet_jaw_branch_1",
+            "V03_helmet_liner_pad_-1",
+            "V03_helmet_liner_pad_-1.001",
+            "V03_helmet_liner_pad_1",
+            "V03_helmet_liner_pad_1.001",
+            "V03_helmet_rear_anchor_rivet_-1",
+            "V03_helmet_rear_anchor_rivet_1",
+            "V03_helmet_rear_suspension_-1",
+            "V03_helmet_rear_suspension_1",
+            "V03_helmet_rear_web_anchor_-1",
+            "V03_helmet_rear_web_anchor_1",
+            "V03_helmet_side_buckle_-1",
+            "V03_helmet_side_buckle_1",
+            "V04_helmet_conformal_saddle",
+            "V04_helmet_optic_housing"
+          ]
+        },
+        {
+          "category": "knee",
+          "smd": "part_knee.smd",
+          "objects": [
+            "V02_knee_L_adjuster_cross",
+            "V02_knee_L_adjuster_cross.001",
+            "V02_knee_L_adjuster_cross.002",
+            "V02_knee_L_adjuster_cross.003",
+            "V02_knee_L_adjuster_left",
+            "V02_knee_L_adjuster_left.001",
+            "V02_knee_L_adjuster_pin",
+            "V02_knee_L_adjuster_pin.001",
+            "V02_knee_L_adjuster_right",
+            "V02_knee_L_adjuster_right.001",
+            "V02_knee_L_anatomical_cup",
+            "V02_knee_L_anchor_lug",
+            "V02_knee_L_anchor_lug.001",
+            "V02_knee_L_anchor_lug.002",
+            "V02_knee_L_anchor_lug.003",
+            "V02_knee_L_anchor_pin",
+            "V02_knee_L_anchor_pin.001",
+            "V02_knee_L_anchor_pin.002",
+            "V02_knee_L_anchor_pin.003",
+            "V02_knee_L_band_stitch",
+            "V02_knee_L_band_stitch.001",
+            "V02_knee_L_band_stitch.002",
+            "V02_knee_L_band_stitch.003",
+            "V02_knee_L_edge_gasket",
+            "V02_knee_L_elastic_band",
+            "V02_knee_L_elastic_band.001",
+            "V02_knee_L_moulded_rib",
+            "V02_knee_L_moulded_rib.001",
+            "V02_knee_L_part_mark",
+            "V02_knee_L_soft_backing",
+            "V02_knee_L_strap_tail",
+            "V02_knee_L_strap_tail.001",
+            "V02_knee_R_adjuster_cross",
+            "V02_knee_R_adjuster_cross.001",
+            "V02_knee_R_adjuster_cross.002",
+            "V02_knee_R_adjuster_cross.003",
+            "V02_knee_R_adjuster_left",
+            "V02_knee_R_adjuster_left.001",
+            "V02_knee_R_adjuster_pin",
+            "V02_knee_R_adjuster_pin.001",
+            "V02_knee_R_adjuster_right",
+            "V02_knee_R_adjuster_right.001",
+            "V02_knee_R_anatomical_cup",
+            "V02_knee_R_anchor_lug",
+            "V02_knee_R_anchor_lug.001",
+            "V02_knee_R_anchor_lug.002",
+            "V02_knee_R_anchor_lug.003",
+            "V02_knee_R_anchor_pin",
+            "V02_knee_R_anchor_pin.001",
+            "V02_knee_R_anchor_pin.002",
+            "V02_knee_R_anchor_pin.003",
+            "V02_knee_R_band_stitch",
+            "V02_knee_R_band_stitch.001",
+            "V02_knee_R_band_stitch.002",
+            "V02_knee_R_band_stitch.003",
+            "V02_knee_R_edge_gasket",
+            "V02_knee_R_elastic_band",
+            "V02_knee_R_elastic_band.001",
+            "V02_knee_R_moulded_rib",
+            "V02_knee_R_moulded_rib.001",
+            "V02_knee_R_part_mark",
+            "V02_knee_R_soft_backing",
+            "V02_knee_R_strap_tail",
+            "V02_knee_R_strap_tail.001",
+            "V03_knee_L_shin_mount_link",
+            "V03_knee_L_shin_mount_link.001",
+            "V03_knee_R_shin_mount_link",
+            "V03_knee_R_shin_mount_link.001"
+          ]
+        },
+        {
+          "category": "vest",
+          "smd": "part_vest.smd",
+          "objects": [
+            "V02_carrier_stitch",
+            "V02_carrier_stitch.001",
+            "V02_carrier_stitch.002",
+            "V02_carrier_stitch.003",
+            "V02_carrier_stitch.004",
+            "V02_carrier_stitch.005",
+            "V02_carrier_stitch.006",
+            "V02_carrier_stitch.007",
+            "V02_carrier_stitch.008",
+            "V02_carrier_stitch.009",
+            "V02_carrier_stitch.010",
+            "V02_carrier_stitch.011",
+            "V02_carrier_stitch.012",
+            "V02_carrier_stitch.013",
+            "V02_carrier_stitch.014",
+            "V02_carrier_stitch.015",
+            "V02_carrier_stitch.016",
+            "V02_carrier_stitch.017",
+            "V02_carrier_stitch.018",
+            "V02_carrier_stitch.019",
+            "V02_carrier_stitch.020",
+            "V02_carrier_stitch.021",
+            "V02_carrier_stitch.022",
+            "V02_carrier_stitch.023",
+            "V02_carrier_stitch.024",
+            "V02_carrier_stitch.025",
+            "V02_carrier_stitch.026",
+            "V02_carrier_stitch.027",
+            "V02_carrier_stitch.028",
+            "V02_carrier_stitch.029",
+            "V02_carrier_stitch.030",
+            "V02_carrier_stitch.031",
+            "V02_carrier_stitch.032",
+            "V02_carrier_stitch.033",
+            "V02_carrier_stitch.034",
+            "V02_carrier_stitch.035",
+            "V02_carrier_stitch.036",
+            "V02_carrier_stitch.037",
+            "V02_carrier_stitch.038",
+            "V02_carrier_stitch.039",
+            "V02_carrier_stitch.040",
+            "V02_carrier_stitch.041",
+            "V02_carrier_stitch.042",
+            "V02_carrier_stitch.043",
+            "V02_carrier_stitch.044",
+            "V02_carrier_stitch.045",
+            "V02_carrier_stitch.046",
+            "V02_carrier_stitch.047",
+            "V02_carrier_stitch.048",
+            "V02_carrier_stitch.049",
+            "V02_carrier_stitch.050",
+            "V02_carrier_stitch.051",
+            "V02_carrier_stitch.052",
+            "V02_carrier_stitch.053",
+            "V02_carrier_stitch.054",
+            "V02_carrier_stitch.055",
+            "V02_carrier_stitch.056",
+            "V02_carrier_stitch.057",
+            "V02_carrier_stitch.058",
+            "V02_carrier_stitch.059",
+            "V02_carrier_stitch.060",
+            "V02_carrier_stitch.061",
+            "V02_carrier_stitch.062",
+            "V02_carrier_stitch.063",
+            "V02_carrier_stitch.064",
+            "V02_carrier_stitch.065",
+            "V02_carrier_stitch.066",
+            "V02_carrier_stitch.067",
+            "V02_carrier_stitch.068",
+            "V02_carrier_stitch.069",
+            "V02_carrier_stitch.070",
+            "V02_carrier_stitch.071",
+            "V02_carrier_stitch.072",
+            "V02_carrier_stitch.073",
+            "V02_carrier_stitch.074",
+            "V02_carrier_stitch.075",
+            "V02_carrier_stitch.076",
+            "V02_carrier_stitch.077",
+            "V02_carrier_stitch.078",
+            "V02_carrier_stitch.079",
+            "V02_carrier_stitch.080",
+            "V02_carrier_stitch.081",
+            "V02_carrier_stitch.082",
+            "V02_carrier_stitch.083",
+            "V02_carrier_stitch.084",
+            "V02_carrier_stitch.085",
+            "V02_carrier_stitch.086",
+            "V02_carrier_stitch.087",
+            "V02_carrier_stitch.088",
+            "V02_carrier_stitch.089",
+            "V02_carrier_stitch.090",
+            "V02_carrier_stitch.091",
+            "V02_carrier_stitch.092",
+            "V02_carrier_stitch.093",
+            "V02_carrier_stitch.094",
+            "V02_carrier_stitch.095",
+            "V02_carrier_stitch.096",
+            "V02_carrier_stitch.097",
+            "V02_carrier_stitch.098",
+            "V02_carrier_stitch.099",
+            "V02_carrier_stitch.100",
+            "V02_carrier_stitch.101",
+            "V02_carrier_stitch.102",
+            "V02_carrier_stitch.103",
+            "V02_carrier_stitch.104",
+            "V02_carrier_stitch.105",
+            "V02_carrier_stitch.106",
+            "V02_carrier_stitch.107",
+            "V02_carrier_stitch.108",
+            "V02_carrier_stitch.109",
+            "V02_carrier_stitch.110",
+            "V02_carrier_stitch.111",
+            "V02_carrier_stitch.112",
+            "V02_carrier_stitch.113",
+            "V02_carrier_stitch.114",
+            "V02_carrier_stitch.115",
+            "V02_carrier_stitch.116",
+            "V02_carrier_stitch.117",
+            "V02_carrier_stitch.118",
+            "V02_carrier_stitch.119",
+            "V02_carrier_stitch.120",
+            "V02_carrier_stitch.121",
+            "V02_carrier_stitch.122",
+            "V02_carrier_stitch.123",
+            "V02_carrier_stitch.124",
+            "V02_carrier_stitch.125",
+            "V02_carrier_stitch.126",
+            "V02_carrier_stitch.127",
+            "V02_carrier_stitch.128",
+            "V02_carrier_stitch.129",
+            "V02_carrier_stitch.130",
+            "V02_carrier_stitch.131",
+            "V02_carrier_stitch.132",
+            "V02_carrier_stitch.133",
+            "V02_carrier_stitch.134",
+            "V02_carrier_stitch.135",
+            "V02_carrier_stitch.136",
+            "V02_carrier_stitch.137",
+            "V02_carrier_stitch.138",
+            "V02_carrier_stitch.139",
+            "V02_carrier_stitch.140",
+            "V02_carrier_stitch.141",
+            "V02_carrier_stitch.142",
+            "V02_carrier_stitch.143",
+            "V02_carrier_stitch.144",
+            "V02_carrier_stitch.145",
+            "V03_padded_shoulder_-1",
+            "V03_padded_shoulder_1"
+          ]
+        }
+      ],
+      "export_zero_area_triangles_removed": {
+        "body.smd": 0,
+        "part_belt.smd": 0,
+        "part_gear.smd": 0,
+        "part_helmet.smd": 0,
+        "part_knee.smd": 0,
+        "part_vest.smd": 0
+      },
+      "weight_corners_normalized": 508,
+      "smd_roundtrip_pass": true,
+      "vtf_decoded_with_SourceIO": 5
+    },
+    {
+      "variant": "male04_army_office",
+      "source_master": "design/v15/male04_army_office.blend",
+      "qc": "modelsrc/humans/male_04/army/office/uniform_diagnostic.qc",
+      "modelname": "groennerland/humans/male_04/army/office.mdl",
+      "cdmaterials": "models/groennerland/humans/male_04/army/office/",
+      "expected_runtime_companions": [
+        "models/groennerland/humans/male_04/army/office.mdl",
+        "models/groennerland/humans/male_04/army/office.vvd",
+        "models/groennerland/humans/male_04/army/office.dx90.vtx"
+      ],
+      "static_inputs_pass": true,
+      "errors": [],
+      "warnings": [
+        "Aggregate all-state triangles exceed conservative 65536 review target; not a universal per-MDL cap"
+      ],
+      "blockers": [
+        "Static reference sequence only; no production locomotion/activity set",
+        "No integrated flex/VTA or game eye tracking in these diagnostic QCs",
+        "No newly validated ragdoll / PHY",
+        "Diagnostic palette and braid reduction, not final normal bake / LOD",
+        "Compiler execution and game tests not performed here"
+      ],
+      "production_ready": false,
+      "compiled": false,
+      "rank_bodygroups": 17,
+      "bones": 58,
+      "aggregate_all_states_triangles": 82156,
+      "aggregate_all_states_split_vertices_upper_bound": 50564,
+      "export_scene_coordinate_checks": [
+        {
+          "smd": "body.smd",
+          "max_export_to_scene": 7.867813110351562e-06,
+          "max_scene_to_export": 7.867813110351562e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_00.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_01.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_02.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_03.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_04.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_05.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_06.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_07.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_08.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_09.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_10.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_11.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_12.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_13.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_14.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_15.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_16.smd",
+          "max_export_to_scene": 4.951133632857818e-06,
+          "max_scene_to_export": 4.951133632857818e-06,
+          "pass": true
+        }
+      ],
+      "field_gear_bodygroups": [],
+      "export_zero_area_triangles_removed": {
+        "body.smd": 0,
+        "rank_00.smd": 0,
+        "rank_01.smd": 0,
+        "rank_02.smd": 0,
+        "rank_03.smd": 0,
+        "rank_04.smd": 0,
+        "rank_05.smd": 0,
+        "rank_06.smd": 0,
+        "rank_07.smd": 0,
+        "rank_08.smd": 0,
+        "rank_09.smd": 0,
+        "rank_10.smd": 0,
+        "rank_11.smd": 0,
+        "rank_12.smd": 0,
+        "rank_13.smd": 0,
+        "rank_14.smd": 0,
+        "rank_15.smd": 0,
+        "rank_16.smd": 0
+      },
+      "weight_corners_normalized": 369,
+      "smd_roundtrip_pass": true,
+      "vtf_decoded_with_SourceIO": 6
+    },
+    {
+      "variant": "male04_army_parade",
+      "source_master": "design/v15/male04_army_parade.blend",
+      "qc": "modelsrc/humans/male_04/army/parade/uniform_diagnostic.qc",
+      "modelname": "groennerland/humans/male_04/army/parade.mdl",
+      "cdmaterials": "models/groennerland/humans/male_04/army/parade/",
+      "expected_runtime_companions": [
+        "models/groennerland/humans/male_04/army/parade.mdl",
+        "models/groennerland/humans/male_04/army/parade.vvd",
+        "models/groennerland/humans/male_04/army/parade.dx90.vtx"
+      ],
+      "static_inputs_pass": true,
+      "errors": [],
+      "warnings": [
+        "Aggregate all-state triangles exceed conservative 65536 review target; not a universal per-MDL cap"
+      ],
+      "blockers": [
+        "Static reference sequence only; no production locomotion/activity set",
+        "No integrated flex/VTA or game eye tracking in these diagnostic QCs",
+        "No newly validated ragdoll / PHY",
+        "Diagnostic palette and braid reduction, not final normal bake / LOD",
+        "Compiler execution and game tests not performed here"
+      ],
+      "production_ready": false,
+      "compiled": false,
+      "rank_bodygroups": 17,
+      "bones": 58,
+      "aggregate_all_states_triangles": 88668,
+      "aggregate_all_states_split_vertices_upper_bound": 56342,
+      "export_scene_coordinate_checks": [
+        {
+          "smd": "body.smd",
+          "max_export_to_scene": 7.867813110351562e-06,
+          "max_scene_to_export": 7.867813110351562e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_00.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_01.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_02.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_03.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_04.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_05.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_06.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_07.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_08.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_09.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_10.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_11.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_12.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_13.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_14.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_15.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_16.smd",
+          "max_export_to_scene": 4.951133632857818e-06,
+          "max_scene_to_export": 4.951133632857818e-06,
+          "pass": true
+        }
+      ],
+      "field_gear_bodygroups": [],
+      "export_zero_area_triangles_removed": {
+        "body.smd": 0,
+        "rank_00.smd": 0,
+        "rank_01.smd": 0,
+        "rank_02.smd": 0,
+        "rank_03.smd": 0,
+        "rank_04.smd": 0,
+        "rank_05.smd": 0,
+        "rank_06.smd": 0,
+        "rank_07.smd": 0,
+        "rank_08.smd": 0,
+        "rank_09.smd": 0,
+        "rank_10.smd": 0,
+        "rank_11.smd": 0,
+        "rank_12.smd": 0,
+        "rank_13.smd": 0,
+        "rank_14.smd": 0,
+        "rank_15.smd": 0,
+        "rank_16.smd": 0
+      },
+      "weight_corners_normalized": 1701,
+      "smd_roundtrip_pass": true,
+      "vtf_decoded_with_SourceIO": 5
+    },
+    {
+      "variant": "male04_fg_office",
+      "source_master": "design/v15/male04_fg_office.blend",
+      "qc": "modelsrc/humans/male_04/fg/office/uniform_diagnostic.qc",
+      "modelname": "groennerland/humans/male_04/fg/office.mdl",
+      "cdmaterials": "models/groennerland/humans/male_04/fg/office/",
+      "expected_runtime_companions": [
+        "models/groennerland/humans/male_04/fg/office.mdl",
+        "models/groennerland/humans/male_04/fg/office.vvd",
+        "models/groennerland/humans/male_04/fg/office.dx90.vtx"
+      ],
+      "static_inputs_pass": true,
+      "errors": [],
+      "warnings": [
+        "body.smd: UV-degenerate triangles 128",
+        "Aggregate all-state triangles exceed conservative 65536 review target; not a universal per-MDL cap"
+      ],
+      "blockers": [
+        "Static reference sequence only; no production locomotion/activity set",
+        "No integrated flex/VTA or game eye tracking in these diagnostic QCs",
+        "No newly validated ragdoll / PHY",
+        "Diagnostic palette and braid reduction, not final normal bake / LOD",
+        "Compiler execution and game tests not performed here"
+      ],
+      "production_ready": false,
+      "compiled": false,
+      "rank_bodygroups": 17,
+      "bones": 58,
+      "aggregate_all_states_triangles": 83308,
+      "aggregate_all_states_split_vertices_upper_bound": 51230,
+      "export_scene_coordinate_checks": [
+        {
+          "smd": "body.smd",
+          "max_export_to_scene": 7.867813110351562e-06,
+          "max_scene_to_export": 7.867813110351562e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_00.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_01.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_02.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_03.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_04.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_05.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_06.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_07.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_08.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_09.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_10.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_11.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_12.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_13.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_14.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_15.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_16.smd",
+          "max_export_to_scene": 4.951133632857818e-06,
+          "max_scene_to_export": 4.951133632857818e-06,
+          "pass": true
+        }
+      ],
+      "field_gear_bodygroups": [],
+      "export_zero_area_triangles_removed": {
+        "body.smd": 0,
+        "rank_00.smd": 0,
+        "rank_01.smd": 0,
+        "rank_02.smd": 0,
+        "rank_03.smd": 0,
+        "rank_04.smd": 0,
+        "rank_05.smd": 0,
+        "rank_06.smd": 0,
+        "rank_07.smd": 0,
+        "rank_08.smd": 0,
+        "rank_09.smd": 0,
+        "rank_10.smd": 0,
+        "rank_11.smd": 0,
+        "rank_12.smd": 0,
+        "rank_13.smd": 0,
+        "rank_14.smd": 0,
+        "rank_15.smd": 0,
+        "rank_16.smd": 0
+      },
+      "weight_corners_normalized": 441,
+      "smd_roundtrip_pass": true,
+      "vtf_decoded_with_SourceIO": 7
+    },
+    {
+      "variant": "male04_fg_parade",
+      "source_master": "design/v15/male04_fg_parade.blend",
+      "qc": "modelsrc/humans/male_04/fg/parade/uniform_diagnostic.qc",
+      "modelname": "groennerland/humans/male_04/fg/parade.mdl",
+      "cdmaterials": "models/groennerland/humans/male_04/fg/parade/",
+      "expected_runtime_companions": [
+        "models/groennerland/humans/male_04/fg/parade.mdl",
+        "models/groennerland/humans/male_04/fg/parade.vvd",
+        "models/groennerland/humans/male_04/fg/parade.dx90.vtx"
+      ],
+      "static_inputs_pass": true,
+      "errors": [],
+      "warnings": [
+        "body.smd: UV-degenerate triangles 128",
+        "Aggregate all-state triangles exceed conservative 65536 review target; not a universal per-MDL cap"
+      ],
+      "blockers": [
+        "Static reference sequence only; no production locomotion/activity set",
+        "No integrated flex/VTA or game eye tracking in these diagnostic QCs",
+        "No newly validated ragdoll / PHY",
+        "Diagnostic palette and braid reduction, not final normal bake / LOD",
+        "Compiler execution and game tests not performed here"
+      ],
+      "production_ready": false,
+      "compiled": false,
+      "rank_bodygroups": 17,
+      "bones": 58,
+      "aggregate_all_states_triangles": 89820,
+      "aggregate_all_states_split_vertices_upper_bound": 57008,
+      "export_scene_coordinate_checks": [
+        {
+          "smd": "body.smd",
+          "max_export_to_scene": 7.867813110351562e-06,
+          "max_scene_to_export": 7.867813110351562e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_00.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_01.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_02.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_03.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_04.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_05.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_06.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_07.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_08.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_09.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_10.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_11.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_12.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_13.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_14.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_15.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_16.smd",
+          "max_export_to_scene": 4.951133632857818e-06,
+          "max_scene_to_export": 4.951133632857818e-06,
+          "pass": true
+        }
+      ],
+      "field_gear_bodygroups": [],
+      "export_zero_area_triangles_removed": {
+        "body.smd": 0,
+        "rank_00.smd": 0,
+        "rank_01.smd": 0,
+        "rank_02.smd": 0,
+        "rank_03.smd": 0,
+        "rank_04.smd": 0,
+        "rank_05.smd": 0,
+        "rank_06.smd": 0,
+        "rank_07.smd": 0,
+        "rank_08.smd": 0,
+        "rank_09.smd": 0,
+        "rank_10.smd": 0,
+        "rank_11.smd": 0,
+        "rank_12.smd": 0,
+        "rank_13.smd": 0,
+        "rank_14.smd": 0,
+        "rank_15.smd": 0,
+        "rank_16.smd": 0
+      },
+      "weight_corners_normalized": 1773,
+      "smd_roundtrip_pass": true,
+      "vtf_decoded_with_SourceIO": 6
+    },
+    {
+      "variant": "male04_orpo_office",
+      "source_master": "design/v15/male04_orpo_office.blend",
+      "qc": "modelsrc/humans/male_04/orpo/office/uniform_diagnostic.qc",
+      "modelname": "groennerland/humans/male_04/orpo/office.mdl",
+      "cdmaterials": "models/groennerland/humans/male_04/orpo/office/",
+      "expected_runtime_companions": [
+        "models/groennerland/humans/male_04/orpo/office.mdl",
+        "models/groennerland/humans/male_04/orpo/office.vvd",
+        "models/groennerland/humans/male_04/orpo/office.dx90.vtx"
+      ],
+      "static_inputs_pass": true,
+      "errors": [],
+      "warnings": [
+        "Aggregate all-state triangles exceed conservative 65536 review target; not a universal per-MDL cap"
+      ],
+      "blockers": [
+        "Static reference sequence only; no production locomotion/activity set",
+        "No integrated flex/VTA or game eye tracking in these diagnostic QCs",
+        "No newly validated ragdoll / PHY",
+        "Diagnostic palette and braid reduction, not final normal bake / LOD",
+        "Compiler execution and game tests not performed here"
+      ],
+      "production_ready": false,
+      "compiled": false,
+      "rank_bodygroups": 17,
+      "bones": 58,
+      "aggregate_all_states_triangles": 82156,
+      "aggregate_all_states_split_vertices_upper_bound": 50564,
+      "export_scene_coordinate_checks": [
+        {
+          "smd": "body.smd",
+          "max_export_to_scene": 7.867813110351562e-06,
+          "max_scene_to_export": 7.867813110351562e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_00.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_01.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_02.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_03.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_04.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_05.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_06.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_07.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_08.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_09.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_10.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_11.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_12.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_13.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_14.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_15.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_16.smd",
+          "max_export_to_scene": 4.951133632857818e-06,
+          "max_scene_to_export": 4.951133632857818e-06,
+          "pass": true
+        }
+      ],
+      "field_gear_bodygroups": [],
+      "export_zero_area_triangles_removed": {
+        "body.smd": 0,
+        "rank_00.smd": 0,
+        "rank_01.smd": 0,
+        "rank_02.smd": 0,
+        "rank_03.smd": 0,
+        "rank_04.smd": 0,
+        "rank_05.smd": 0,
+        "rank_06.smd": 0,
+        "rank_07.smd": 0,
+        "rank_08.smd": 0,
+        "rank_09.smd": 0,
+        "rank_10.smd": 0,
+        "rank_11.smd": 0,
+        "rank_12.smd": 0,
+        "rank_13.smd": 0,
+        "rank_14.smd": 0,
+        "rank_15.smd": 0,
+        "rank_16.smd": 0
+      },
+      "weight_corners_normalized": 369,
+      "smd_roundtrip_pass": true,
+      "vtf_decoded_with_SourceIO": 6
+    },
+    {
+      "variant": "male04_orpo_parade",
+      "source_master": "design/v15/male04_orpo_parade.blend",
+      "qc": "modelsrc/humans/male_04/orpo/parade/uniform_diagnostic.qc",
+      "modelname": "groennerland/humans/male_04/orpo/parade.mdl",
+      "cdmaterials": "models/groennerland/humans/male_04/orpo/parade/",
+      "expected_runtime_companions": [
+        "models/groennerland/humans/male_04/orpo/parade.mdl",
+        "models/groennerland/humans/male_04/orpo/parade.vvd",
+        "models/groennerland/humans/male_04/orpo/parade.dx90.vtx"
+      ],
+      "static_inputs_pass": true,
+      "errors": [],
+      "warnings": [
+        "Aggregate all-state triangles exceed conservative 65536 review target; not a universal per-MDL cap"
+      ],
+      "blockers": [
+        "Static reference sequence only; no production locomotion/activity set",
+        "No integrated flex/VTA or game eye tracking in these diagnostic QCs",
+        "No newly validated ragdoll / PHY",
+        "Diagnostic palette and braid reduction, not final normal bake / LOD",
+        "Compiler execution and game tests not performed here"
+      ],
+      "production_ready": false,
+      "compiled": false,
+      "rank_bodygroups": 17,
+      "bones": 58,
+      "aggregate_all_states_triangles": 88668,
+      "aggregate_all_states_split_vertices_upper_bound": 56342,
+      "export_scene_coordinate_checks": [
+        {
+          "smd": "body.smd",
+          "max_export_to_scene": 7.867813110351562e-06,
+          "max_scene_to_export": 7.867813110351562e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_00.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_01.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_02.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_03.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_04.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_05.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_06.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_07.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_08.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_09.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_10.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_11.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_12.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_13.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_14.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_15.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_16.smd",
+          "max_export_to_scene": 4.951133632857818e-06,
+          "max_scene_to_export": 4.951133632857818e-06,
+          "pass": true
+        }
+      ],
+      "field_gear_bodygroups": [],
+      "export_zero_area_triangles_removed": {
+        "body.smd": 0,
+        "rank_00.smd": 0,
+        "rank_01.smd": 0,
+        "rank_02.smd": 0,
+        "rank_03.smd": 0,
+        "rank_04.smd": 0,
+        "rank_05.smd": 0,
+        "rank_06.smd": 0,
+        "rank_07.smd": 0,
+        "rank_08.smd": 0,
+        "rank_09.smd": 0,
+        "rank_10.smd": 0,
+        "rank_11.smd": 0,
+        "rank_12.smd": 0,
+        "rank_13.smd": 0,
+        "rank_14.smd": 0,
+        "rank_15.smd": 0,
+        "rank_16.smd": 0
+      },
+      "weight_corners_normalized": 1701,
+      "smd_roundtrip_pass": true,
+      "vtf_decoded_with_SourceIO": 5
+    },
+    {
+      "variant": "male04_sec_office",
+      "source_master": "design/v15/male04_sec_office.blend",
+      "qc": "modelsrc/humans/male_04/sec/office/uniform_diagnostic.qc",
+      "modelname": "groennerland/humans/male_04/sec/office.mdl",
+      "cdmaterials": "models/groennerland/humans/male_04/sec/office/",
+      "expected_runtime_companions": [
+        "models/groennerland/humans/male_04/sec/office.mdl",
+        "models/groennerland/humans/male_04/sec/office.vvd",
+        "models/groennerland/humans/male_04/sec/office.dx90.vtx"
+      ],
+      "static_inputs_pass": true,
+      "errors": [],
+      "warnings": [
+        "Aggregate all-state triangles exceed conservative 65536 review target; not a universal per-MDL cap"
+      ],
+      "blockers": [
+        "Static reference sequence only; no production locomotion/activity set",
+        "No integrated flex/VTA or game eye tracking in these diagnostic QCs",
+        "No newly validated ragdoll / PHY",
+        "Diagnostic palette and braid reduction, not final normal bake / LOD",
+        "Compiler execution and game tests not performed here"
+      ],
+      "production_ready": false,
+      "compiled": false,
+      "rank_bodygroups": 17,
+      "bones": 58,
+      "aggregate_all_states_triangles": 82156,
+      "aggregate_all_states_split_vertices_upper_bound": 50564,
+      "export_scene_coordinate_checks": [
+        {
+          "smd": "body.smd",
+          "max_export_to_scene": 7.867813110351562e-06,
+          "max_scene_to_export": 7.867813110351562e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_00.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_01.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_02.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_03.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_04.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_05.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_06.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_07.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_08.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_09.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_10.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_11.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_12.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_13.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_14.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_15.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_16.smd",
+          "max_export_to_scene": 4.951133632857818e-06,
+          "max_scene_to_export": 4.951133632857818e-06,
+          "pass": true
+        }
+      ],
+      "field_gear_bodygroups": [],
+      "export_zero_area_triangles_removed": {
+        "body.smd": 0,
+        "rank_00.smd": 0,
+        "rank_01.smd": 0,
+        "rank_02.smd": 0,
+        "rank_03.smd": 0,
+        "rank_04.smd": 0,
+        "rank_05.smd": 0,
+        "rank_06.smd": 0,
+        "rank_07.smd": 0,
+        "rank_08.smd": 0,
+        "rank_09.smd": 0,
+        "rank_10.smd": 0,
+        "rank_11.smd": 0,
+        "rank_12.smd": 0,
+        "rank_13.smd": 0,
+        "rank_14.smd": 0,
+        "rank_15.smd": 0,
+        "rank_16.smd": 0
+      },
+      "weight_corners_normalized": 369,
+      "smd_roundtrip_pass": true,
+      "vtf_decoded_with_SourceIO": 6
+    },
+    {
+      "variant": "male04_sec_parade",
+      "source_master": "design/v15/male04_sec_parade.blend",
+      "qc": "modelsrc/humans/male_04/sec/parade/uniform_diagnostic.qc",
+      "modelname": "groennerland/humans/male_04/sec/parade.mdl",
+      "cdmaterials": "models/groennerland/humans/male_04/sec/parade/",
+      "expected_runtime_companions": [
+        "models/groennerland/humans/male_04/sec/parade.mdl",
+        "models/groennerland/humans/male_04/sec/parade.vvd",
+        "models/groennerland/humans/male_04/sec/parade.dx90.vtx"
+      ],
+      "static_inputs_pass": true,
+      "errors": [],
+      "warnings": [
+        "Aggregate all-state triangles exceed conservative 65536 review target; not a universal per-MDL cap"
+      ],
+      "blockers": [
+        "Static reference sequence only; no production locomotion/activity set",
+        "No integrated flex/VTA or game eye tracking in these diagnostic QCs",
+        "No newly validated ragdoll / PHY",
+        "Diagnostic palette and braid reduction, not final normal bake / LOD",
+        "Compiler execution and game tests not performed here"
+      ],
+      "production_ready": false,
+      "compiled": false,
+      "rank_bodygroups": 17,
+      "bones": 58,
+      "aggregate_all_states_triangles": 88668,
+      "aggregate_all_states_split_vertices_upper_bound": 56342,
+      "export_scene_coordinate_checks": [
+        {
+          "smd": "body.smd",
+          "max_export_to_scene": 7.867813110351562e-06,
+          "max_scene_to_export": 7.867813110351562e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_00.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_01.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_02.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_03.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_04.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_05.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_06.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_07.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_08.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_09.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_10.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_11.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_12.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_13.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_14.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_15.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_16.smd",
+          "max_export_to_scene": 4.951133632857818e-06,
+          "max_scene_to_export": 4.951133632857818e-06,
+          "pass": true
+        }
+      ],
+      "field_gear_bodygroups": [],
+      "export_zero_area_triangles_removed": {
+        "body.smd": 0,
+        "rank_00.smd": 0,
+        "rank_01.smd": 0,
+        "rank_02.smd": 0,
+        "rank_03.smd": 0,
+        "rank_04.smd": 0,
+        "rank_05.smd": 0,
+        "rank_06.smd": 0,
+        "rank_07.smd": 0,
+        "rank_08.smd": 0,
+        "rank_09.smd": 0,
+        "rank_10.smd": 0,
+        "rank_11.smd": 0,
+        "rank_12.smd": 0,
+        "rank_13.smd": 0,
+        "rank_14.smd": 0,
+        "rank_15.smd": 0,
+        "rank_16.smd": 0
+      },
+      "weight_corners_normalized": 1701,
+      "smd_roundtrip_pass": true,
+      "vtf_decoded_with_SourceIO": 5
+    },
+    {
+      "variant": "male07_fg_parade",
+      "source_master": "design/v15/male07_fg_parade.blend",
+      "qc": "modelsrc/humans/male_07/fg/parade/uniform_diagnostic.qc",
+      "modelname": "groennerland/humans/male_07/fg/parade.mdl",
+      "cdmaterials": "models/groennerland/humans/male_07/fg/parade/",
+      "expected_runtime_companions": [
+        "models/groennerland/humans/male_07/fg/parade.mdl",
+        "models/groennerland/humans/male_07/fg/parade.vvd",
+        "models/groennerland/humans/male_07/fg/parade.dx90.vtx"
+      ],
+      "static_inputs_pass": true,
+      "errors": [],
+      "warnings": [
+        "body.smd: UV-degenerate triangles 128",
+        "Aggregate all-state triangles exceed conservative 65536 review target; not a universal per-MDL cap"
+      ],
+      "blockers": [
+        "Static reference sequence only; no production locomotion/activity set",
+        "No integrated flex/VTA or game eye tracking in these diagnostic QCs",
+        "No newly validated ragdoll / PHY",
+        "Diagnostic palette and braid reduction, not final normal bake / LOD",
+        "Compiler execution and game tests not performed here"
+      ],
+      "production_ready": false,
+      "compiled": false,
+      "rank_bodygroups": 17,
+      "bones": 58,
+      "aggregate_all_states_triangles": 89748,
+      "aggregate_all_states_split_vertices_upper_bound": 56949,
+      "export_scene_coordinate_checks": [
+        {
+          "smd": "body.smd",
+          "max_export_to_scene": 7.867813110351562e-06,
+          "max_scene_to_export": 7.867813110351562e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_00.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_01.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_02.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_03.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_04.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_05.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_06.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_07.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_08.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_09.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_10.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_11.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_12.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_13.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_14.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_15.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_16.smd",
+          "max_export_to_scene": 4.951133632857818e-06,
+          "max_scene_to_export": 4.951133632857818e-06,
+          "pass": true
+        }
+      ],
+      "field_gear_bodygroups": [],
+      "export_zero_area_triangles_removed": {
+        "body.smd": 0,
+        "rank_00.smd": 0,
+        "rank_01.smd": 0,
+        "rank_02.smd": 0,
+        "rank_03.smd": 0,
+        "rank_04.smd": 0,
+        "rank_05.smd": 0,
+        "rank_06.smd": 0,
+        "rank_07.smd": 0,
+        "rank_08.smd": 0,
+        "rank_09.smd": 0,
+        "rank_10.smd": 0,
+        "rank_11.smd": 0,
+        "rank_12.smd": 0,
+        "rank_13.smd": 0,
+        "rank_14.smd": 0,
+        "rank_15.smd": 0,
+        "rank_16.smd": 0
+      },
+      "weight_corners_normalized": 1768,
+      "smd_roundtrip_pass": true,
+      "vtf_decoded_with_SourceIO": 6
+    },
+    {
+      "variant": "male09_fg_parade",
+      "source_master": "design/v15/male09_fg_parade.blend",
+      "qc": "modelsrc/humans/male_09/fg/parade/uniform_diagnostic.qc",
+      "modelname": "groennerland/humans/male_09/fg/parade.mdl",
+      "cdmaterials": "models/groennerland/humans/male_09/fg/parade/",
+      "expected_runtime_companions": [
+        "models/groennerland/humans/male_09/fg/parade.mdl",
+        "models/groennerland/humans/male_09/fg/parade.vvd",
+        "models/groennerland/humans/male_09/fg/parade.dx90.vtx"
+      ],
+      "static_inputs_pass": true,
+      "errors": [],
+      "warnings": [
+        "body.smd: UV-degenerate triangles 128",
+        "Aggregate all-state triangles exceed conservative 65536 review target; not a universal per-MDL cap"
+      ],
+      "blockers": [
+        "Static reference sequence only; no production locomotion/activity set",
+        "No integrated flex/VTA or game eye tracking in these diagnostic QCs",
+        "No newly validated ragdoll / PHY",
+        "Diagnostic palette and braid reduction, not final normal bake / LOD",
+        "Compiler execution and game tests not performed here"
+      ],
+      "production_ready": false,
+      "compiled": false,
+      "rank_bodygroups": 17,
+      "bones": 58,
+      "aggregate_all_states_triangles": 89912,
+      "aggregate_all_states_split_vertices_upper_bound": 57066,
+      "export_scene_coordinate_checks": [
+        {
+          "smd": "body.smd",
+          "max_export_to_scene": 7.867813110351562e-06,
+          "max_scene_to_export": 7.867813110351562e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_00.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_01.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_02.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_03.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_04.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_05.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_06.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_07.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_08.smd",
+          "max_export_to_scene": 4.805479875358287e-06,
+          "max_scene_to_export": 4.805479875358287e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_09.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_10.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_11.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_12.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_13.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_14.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_15.smd",
+          "max_export_to_scene": 5.4066372285888065e-06,
+          "max_scene_to_export": 5.4066372285888065e-06,
+          "pass": true
+        },
+        {
+          "smd": "rank_16.smd",
+          "max_export_to_scene": 4.951133632857818e-06,
+          "max_scene_to_export": 4.951133632857818e-06,
+          "pass": true
+        }
+      ],
+      "field_gear_bodygroups": [],
+      "export_zero_area_triangles_removed": {
+        "body.smd": 0,
+        "rank_00.smd": 0,
+        "rank_01.smd": 0,
+        "rank_02.smd": 0,
+        "rank_03.smd": 0,
+        "rank_04.smd": 0,
+        "rank_05.smd": 0,
+        "rank_06.smd": 0,
+        "rank_07.smd": 0,
+        "rank_08.smd": 0,
+        "rank_09.smd": 0,
+        "rank_10.smd": 0,
+        "rank_11.smd": 0,
+        "rank_12.smd": 0,
+        "rank_13.smd": 0,
+        "rank_14.smd": 0,
+        "rank_15.smd": 0,
+        "rank_16.smd": 0
+      },
+      "weight_corners_normalized": 1768,
+      "smd_roundtrip_pass": true,
+      "vtf_decoded_with_SourceIO": 6
+    }
+  ],
+  "production_ready_models": [],
+  "compiled_models": [],
+  "note": "No original MDL copied and relabeled as a new compiled result. New candidates have actual SMD and real mipmapped VTF files.",
+  "roundtrip_scope": "Body plus rank16 where present and all five human field gear groups; SMD only, not MDL. All 72 VTF decoded with SourceIO."
+}

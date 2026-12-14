@@ -1,0 +1,94 @@
+{
+  "variant": "cyborg_core_parade",
+  "source_master": "design/v05/cyborg_parade.blend",
+  "qc": "modelsrc/cyborgs/core/parade/uniform_diagnostic.qc",
+  "modelname": "groennerland/cyborgs/core/parade.mdl",
+  "cdmaterials": "models/groennerland/cyborgs/core/parade/",
+  "expected_runtime_companions": [
+    "models/groennerland/cyborgs/core/parade.mdl",
+    "models/groennerland/cyborgs/core/parade.vvd",
+    "models/groennerland/cyborgs/core/parade.dx90.vtx"
+  ],
+  "static_inputs_pass": true,
+  "errors": [],
+  "warnings": [],
+  "blockers": [
+    "Static reference sequence only; no production locomotion/activity set",
+    "No integrated flex/VTA or game eye tracking in these diagnostic QCs",
+    "No newly validated ragdoll / PHY",
+    "Diagnostic palette and braid reduction, not final normal bake / LOD",
+    "Compiler execution and game tests not performed here",
+    "Core cyborg design only; departmental variants not fabricated"
+  ],
+  "production_ready": false,
+  "compiled": false,
+  "rank_bodygroups": 0,
+  "bones": 75,
+  "aggregate_all_states_triangles": 30811,
+  "aggregate_all_states_split_vertices_upper_bound": 17007,
+  "export_scene_coordinate_checks": [
+    {
+      "smd": "body.smd",
+      "max_export_to_scene": 9.5367431640625e-06,
+      "max_scene_to_export": 9.5367431640625e-06,
+      "pass": true
+    }
+  ],
+  "field_gear_bodygroups": [],
+  "export_zero_area_triangles_removed": {
+    "body.smd": 0
+  },
+  "weight_corners_normalized": 0,
+  "textures": [
+    {
+      "file": "palette.vtf",
+      "width": 256,
+      "height": 256,
+      "mips": 9
+    },
+    {
+      "file": "tex_00.vtf",
+      "width": 256,
+      "height": 256,
+      "mips": 9
+    },
+    {
+      "file": "tex_01.vtf",
+      "width": 256,
+      "height": 256,
+      "mips": 9
+    }
+  ],
+  "meshes": [
+    {
+      "file": "idle.smd",
+      "bones": 75,
+      "triangles": 0,
+      "materials": [],
+      "bad_weights": 0,
+      "bad_bone_indices": 0,
+      "degenerate_triangles": 0,
+      "degenerate_uv_triangles": 0,
+      "nonfinite": 0
+    },
+    {
+      "file": "body.smd",
+      "bones": 75,
+      "triangles": 30811,
+      "materials": [
+        "palette",
+        "tex_00",
+        "tex_01"
+      ],
+      "bad_weights": 0,
+      "bad_bone_indices": 0,
+      "degenerate_triangles": 0,
+      "degenerate_uv_triangles": 0,
+      "nonfinite": 0,
+      "unique_positions": 16004,
+      "split_vertices_upper_bound": 17007
+    }
+  ],
+  "smd_roundtrip_pass": true,
+  "vtf_decoded_with_SourceIO": 3
+}
