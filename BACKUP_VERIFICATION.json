@@ -1,14 +1,14 @@
 {
   "repository": "DrStrasse/GroennerlandBackUpRepo",
-  "asset_commit": "de3ed3a29974f1c1f6cc79cacab8bd87b4f877ff",
-  "previous_commit": "b39ed00d8a9b874ee09e8142b8916b58c1da44ca",
-  "file_count": 2664,
-  "source_bytes": 2748713920,
-  "changed_files_copied": 54,
-  "changed_bytes_copied": 130805307,
-  "new_unique_lfs_objects": 18,
-  "all_current_lfs_objects_available": 779,
-  "all_current_lfs_bytes": 2233150816,
+  "asset_commit": "a931027f0050b6883b172ad51dc8111fd7d8399a",
+  "previous_commit": "c8da064f4e8458a7ee3b0310cbe0ead7c0073d04",
+  "file_count": 3088,
+  "source_bytes": 3429423112,
+  "changed_files_copied": 425,
+  "changed_bytes_copied": 680867752,
+  "new_unique_lfs_objects": 62,
+  "all_current_lfs_objects_available": 841,
+  "all_current_lfs_bytes": 2664130176,
   "checks": [
     "Remote main matched uploaded asset commit",
     "All current LFS objects reported downloadable by authenticated remote batch API",
@@ -19,9 +19,11 @@
     "Full LFS payloads not all downloaded a second time",
     "Unchanged source hashes reused from previous verified inventory after source size and nanosecond mtime matched prior preserved staging copy",
     "Source/GMod runtime acceptance not part of backup",
-    "V10 visual quality not yet explicitly approved by author",
+    "V11 visual quality not yet explicitly approved by author",
     "Rank16 emblem remains a provisional reconstruction",
-    "Historical construction adapted to author canon; not an exact historical reproduction"
+    "Historical construction adapted to author canon; not an exact historical reproduction",
+    "Crowbar downloaded, not executed; no studiomdl compilation",
+    "No face shape keys in V10/V11 masters; VTA integration is pending"
   ],
-  "verified_at": "2026-12-14T17:07:23Z"
+  "verified_at": "2026-12-14T18:26:27Z"
 }
