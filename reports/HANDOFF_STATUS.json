@@ -1,0 +1,23 @@
+{
+  "stage": "V12_HANDOFF_LOCAL_CHECKED",
+  "new_visual_models_created": false,
+  "tool_files_locked": 107,
+  "tool_bytes_locked": 765054981,
+  "blender_archive_official_hash_verified": true,
+  "recovery_package_verification": "passed",
+  "blender_version_command": "passed",
+  "wine_version_command": "passed: wine 10.0 Debian",
+  "rootless_windows_gui": "failed: relocated NLS/DLL paths; not claimed working",
+  "docker_image": "not built or tested",
+  "matching_studiomdl": "absent external dependency",
+  "structured_source_variants": 8,
+  "static_source_checks": "passed with explicit warnings and production blockers",
+  "male_source_identities_audited": 6,
+  "male06_identity": "blocked: source QC declares male07",
+  "male09_bind": "meaningful deviations require review",
+  "field_component_objects_inventoried": 268,
+  "new_compiled_models": 0,
+  "release_ready": false,
+  "ready_index": "release/ready/index.json",
+  "compiled_companion_checker_negative_test": "passed: absent binaries/log rejected; no fake output created"
+}

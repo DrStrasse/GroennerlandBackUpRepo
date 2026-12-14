@@ -1,0 +1,71 @@
+{
+  "revision": "v12_handoff",
+  "engine": "Source 1 / Garrys Mod target, compiler branch still external",
+  "variants": [
+    {
+      "variant": "army_office",
+      "qc": "source/modelsrc/humans/male_04/army/office/uniform.qc",
+      "modelname": "groennerland/humans/male_04/army/office.mdl",
+      "materials": "release/candidate_addon/materials/models/groennerland/humans/male_04/army/office",
+      "compiled": false,
+      "ready": false
+    },
+    {
+      "variant": "army_parade",
+      "qc": "source/modelsrc/humans/male_04/army/parade/uniform.qc",
+      "modelname": "groennerland/humans/male_04/army/parade.mdl",
+      "materials": "release/candidate_addon/materials/models/groennerland/humans/male_04/army/parade",
+      "compiled": false,
+      "ready": false
+    },
+    {
+      "variant": "fg_office",
+      "qc": "source/modelsrc/humans/male_04/fg/office/uniform.qc",
+      "modelname": "groennerland/humans/male_04/fg/office.mdl",
+      "materials": "release/candidate_addon/materials/models/groennerland/humans/male_04/fg/office",
+      "compiled": false,
+      "ready": false
+    },
+    {
+      "variant": "fg_parade",
+      "qc": "source/modelsrc/humans/male_04/fg/parade/uniform.qc",
+      "modelname": "groennerland/humans/male_04/fg/parade.mdl",
+      "materials": "release/candidate_addon/materials/models/groennerland/humans/male_04/fg/parade",
+      "compiled": false,
+      "ready": false
+    },
+    {
+      "variant": "orpo_office",
+      "qc": "source/modelsrc/humans/male_04/orpo/office/uniform.qc",
+      "modelname": "groennerland/humans/male_04/orpo/office.mdl",
+      "materials": "release/candidate_addon/materials/models/groennerland/humans/male_04/orpo/office",
+      "compiled": false,
+      "ready": false
+    },
+    {
+      "variant": "orpo_parade",
+      "qc": "source/modelsrc/humans/male_04/orpo/parade/uniform.qc",
+      "modelname": "groennerland/humans/male_04/orpo/parade.mdl",
+      "materials": "release/candidate_addon/materials/models/groennerland/humans/male_04/orpo/parade",
+      "compiled": false,
+      "ready": false
+    },
+    {
+      "variant": "sec_office",
+      "qc": "source/modelsrc/humans/male_04/sec/office/uniform.qc",
+      "modelname": "groennerland/humans/male_04/sec/office.mdl",
+      "materials": "release/candidate_addon/materials/models/groennerland/humans/male_04/sec/office",
+      "compiled": false,
+      "ready": false
+    },
+    {
+      "variant": "sec_parade",
+      "qc": "source/modelsrc/humans/male_04/sec/parade/uniform.qc",
+      "modelname": "groennerland/humans/male_04/sec/parade.mdl",
+      "materials": "release/candidate_addon/materials/models/groennerland/humans/male_04/sec/parade",
+      "compiled": false,
+      "ready": false
+    }
+  ],
+  "do_not_assume_male_05_to_09_compatible": true
+}

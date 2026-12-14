@@ -1,0 +1,2406 @@
+[
+  {
+    "variant": "army_office",
+    "qc": "source/modelsrc/humans/male_04/army/office/uniform.qc",
+    "status": "STATIC_INPUTS_VALID_NOT_RELEASE_READY",
+    "errors": [],
+    "warnings": [
+      "Single-mip diagnostic texture: models/groennerland/humans/male_04/army/office/palette",
+      "Single-mip diagnostic texture: models/groennerland/humans/male_04/army/office/tex_00",
+      "Single-mip diagnostic texture: models/groennerland/humans/male_04/army/office/tex_01",
+      "Single-mip diagnostic texture: models/groennerland/humans/male_04/army/office/tex_02",
+      "Single-mip diagnostic texture: models/groennerland/humans/male_04/army/office/tex_03",
+      "Single-mip diagnostic texture: models/groennerland/humans/male_04/army/office/tex_04",
+      "Project all-variant triangle review target exceeded; not claimed as universal per-MDL engine cap"
+    ],
+    "compiled": false,
+    "runtime_accepted": false,
+    "release_ready": false,
+    "aggregate_triangles_all_states": 82374,
+    "active_triangles_one_rank_max": 19498,
+    "aggregate_split_vertices_upper_bound": 51656,
+    "bodyparts": 18,
+    "group_combinations": 131072,
+    "materials": 6,
+    "bones_including_implicit_root_estimate": 59,
+    "known_blockers": [
+      "VTA/flex not integrated; 0 shape keys in V11 office/parade masters",
+      "Static baked eyes, no game tracking",
+      "Diagnostic braid reduction, not final normal bake/LOD",
+      "All-variant aggregate triangle budget requires review before adding armor"
+    ],
+    "meshes": [
+      {
+        "triangles": 0,
+        "materials": [],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 0,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "anim/idle.smd"
+      },
+      {
+        "triangles": 14698,
+        "materials": [
+          "palette",
+          "tex_00",
+          "tex_01",
+          "tex_02",
+          "tex_03",
+          "tex_04"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 12586,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/body.smd"
+      },
+      {
+        "triangles": 3048,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1532,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_00.smd"
+      },
+      {
+        "triangles": 3072,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1548,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_01.smd"
+      },
+      {
+        "triangles": 3096,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1564,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_02.smd"
+      },
+      {
+        "triangles": 3120,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1580,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_03.smd"
+      },
+      {
+        "triangles": 3220,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1630,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_04.smd"
+      },
+      {
+        "triangles": 3368,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1712,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_05.smd"
+      },
+      {
+        "triangles": 3516,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1794,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_06.smd"
+      },
+      {
+        "triangles": 3344,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1696,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_07.smd"
+      },
+      {
+        "triangles": 3492,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1778,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_08.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 3101,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_09.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 2987,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_10.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 3034,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_11.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 3069,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_12.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 2859,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_13.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 2899,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_14.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 2934,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_15.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 3353,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_16.smd"
+      }
+    ],
+    "textures": [
+      {
+        "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/army/office/palette.vtf",
+        "width": 256,
+        "height": 256,
+        "mips": 1
+      },
+      {
+        "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/army/office/tex_00.vtf",
+        "width": 1024,
+        "height": 1024,
+        "mips": 1
+      },
+      {
+        "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/army/office/tex_01.vtf",
+        "width": 1024,
+        "height": 512,
+        "mips": 1
+      },
+      {
+        "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/army/office/tex_02.vtf",
+        "width": 256,
+        "height": 128,
+        "mips": 1
+      },
+      {
+        "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/army/office/tex_03.vtf",
+        "width": 256,
+        "height": 256,
+        "mips": 1
+      },
+      {
+        "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/army/office/tex_04.vtf",
+        "width": 256,
+        "height": 256,
+        "mips": 1
+      }
+    ]
+  },
+  {
+    "variant": "army_parade",
+    "qc": "source/modelsrc/humans/male_04/army/parade/uniform.qc",
+    "status": "STATIC_INPUTS_VALID_NOT_RELEASE_READY",
+    "errors": [],
+    "warnings": [
+      "Single-mip diagnostic texture: models/groennerland/humans/male_04/army/parade/palette",
+      "Single-mip diagnostic texture: models/groennerland/humans/male_04/army/parade/tex_00",
+      "Single-mip diagnostic texture: models/groennerland/humans/male_04/army/parade/tex_01",
+      "Single-mip diagnostic texture: models/groennerland/humans/male_04/army/parade/tex_02",
+      "Single-mip diagnostic texture: models/groennerland/humans/male_04/army/parade/tex_03",
+      "Project all-variant triangle review target exceeded; not claimed as universal per-MDL engine cap"
+    ],
+    "compiled": false,
+    "runtime_accepted": false,
+    "release_ready": false,
+    "aggregate_triangles_all_states": 87454,
+    "active_triangles_one_rank_max": 24578,
+    "aggregate_split_vertices_upper_bound": 56630,
+    "bodyparts": 18,
+    "group_combinations": 131072,
+    "materials": 5,
+    "bones_including_implicit_root_estimate": 59,
+    "known_blockers": [
+      "VTA/flex not integrated; 0 shape keys in V11 office/parade masters",
+      "Static baked eyes, no game tracking",
+      "Diagnostic braid reduction, not final normal bake/LOD",
+      "All-variant aggregate triangle budget requires review before adding armor"
+    ],
+    "meshes": [
+      {
+        "triangles": 0,
+        "materials": [],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 0,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "anim/idle.smd"
+      },
+      {
+        "triangles": 19778,
+        "materials": [
+          "palette",
+          "tex_00",
+          "tex_01",
+          "tex_02",
+          "tex_03"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 17560,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/body.smd"
+      },
+      {
+        "triangles": 3048,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1532,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_00.smd"
+      },
+      {
+        "triangles": 3072,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1548,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_01.smd"
+      },
+      {
+        "triangles": 3096,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1564,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_02.smd"
+      },
+      {
+        "triangles": 3120,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1580,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_03.smd"
+      },
+      {
+        "triangles": 3220,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1630,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_04.smd"
+      },
+      {
+        "triangles": 3368,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1712,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_05.smd"
+      },
+      {
+        "triangles": 3516,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1794,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_06.smd"
+      },
+      {
+        "triangles": 3344,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1696,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_07.smd"
+      },
+      {
+        "triangles": 3492,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1778,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_08.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 3101,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_09.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 2987,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_10.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 3034,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_11.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 3069,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_12.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 2859,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_13.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 2899,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_14.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 2934,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_15.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 3353,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_16.smd"
+      }
+    ],
+    "textures": [
+      {
+        "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/army/parade/palette.vtf",
+        "width": 256,
+        "height": 256,
+        "mips": 1
+      },
+      {
+        "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/army/parade/tex_00.vtf",
+        "width": 1024,
+        "height": 512,
+        "mips": 1
+      },
+      {
+        "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/army/parade/tex_01.vtf",
+        "width": 256,
+        "height": 128,
+        "mips": 1
+      },
+      {
+        "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/army/parade/tex_02.vtf",
+        "width": 256,
+        "height": 256,
+        "mips": 1
+      },
+      {
+        "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/army/parade/tex_03.vtf",
+        "width": 256,
+        "height": 256,
+        "mips": 1
+      }
+    ]
+  },
+  {
+    "variant": "fg_office",
+    "qc": "source/modelsrc/humans/male_04/fg/office/uniform.qc",
+    "status": "STATIC_INPUTS_VALID_NOT_RELEASE_READY",
+    "errors": [],
+    "warnings": [
+      "Single-mip diagnostic texture: models/groennerland/humans/male_04/fg/office/palette",
+      "Single-mip diagnostic texture: models/groennerland/humans/male_04/fg/office/tex_00",
+      "Single-mip diagnostic texture: models/groennerland/humans/male_04/fg/office/tex_01",
+      "Single-mip diagnostic texture: models/groennerland/humans/male_04/fg/office/tex_02",
+      "Single-mip diagnostic texture: models/groennerland/humans/male_04/fg/office/tex_03",
+      "Single-mip diagnostic texture: models/groennerland/humans/male_04/fg/office/tex_04",
+      "Single-mip diagnostic texture: models/groennerland/humans/male_04/fg/office/tex_05",
+      "Project all-variant triangle review target exceeded; not claimed as universal per-MDL engine cap",
+      "128 degenerate UV triangles require final unwrap/tangent review"
+    ],
+    "compiled": false,
+    "runtime_accepted": false,
+    "release_ready": false,
+    "aggregate_triangles_all_states": 83526,
+    "active_triangles_one_rank_max": 20650,
+    "aggregate_split_vertices_upper_bound": 52322,
+    "bodyparts": 18,
+    "group_combinations": 131072,
+    "materials": 7,
+    "bones_including_implicit_root_estimate": 59,
+    "known_blockers": [
+      "VTA/flex not integrated; 0 shape keys in V11 office/parade masters",
+      "Static baked eyes, no game tracking",
+      "Diagnostic braid reduction, not final normal bake/LOD",
+      "All-variant aggregate triangle budget requires review before adding armor",
+      "Original FG armband has 128 degenerate-UV triangles pending unwrap"
+    ],
+    "meshes": [
+      {
+        "triangles": 0,
+        "materials": [],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 0,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "anim/idle.smd"
+      },
+      {
+        "triangles": 15850,
+        "materials": [
+          "palette",
+          "tex_00",
+          "tex_01",
+          "tex_02",
+          "tex_03",
+          "tex_04",
+          "tex_05"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 128,
+        "split_vertices_upper_bound": 13252,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/body.smd"
+      },
+      {
+        "triangles": 3048,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1532,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_00.smd"
+      },
+      {
+        "triangles": 3072,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1548,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_01.smd"
+      },
+      {
+        "triangles": 3096,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1564,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_02.smd"
+      },
+      {
+        "triangles": 3120,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1580,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_03.smd"
+      },
+      {
+        "triangles": 3220,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1630,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_04.smd"
+      },
+      {
+        "triangles": 3368,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1712,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_05.smd"
+      },
+      {
+        "triangles": 3516,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1794,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_06.smd"
+      },
+      {
+        "triangles": 3344,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1696,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_07.smd"
+      },
+      {
+        "triangles": 3492,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1778,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_08.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 3101,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_09.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 2987,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_10.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 3034,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_11.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 3069,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_12.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 2859,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_13.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 2899,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_14.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 2934,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_15.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 3353,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_16.smd"
+      }
+    ],
+    "textures": [
+      {
+        "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/fg/office/palette.vtf",
+        "width": 256,
+        "height": 256,
+        "mips": 1
+      },
+      {
+        "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/fg/office/tex_00.vtf",
+        "width": 1024,
+        "height": 1024,
+        "mips": 1
+      },
+      {
+        "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/fg/office/tex_01.vtf",
+        "width": 1024,
+        "height": 512,
+        "mips": 1
+      },
+      {
+        "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/fg/office/tex_02.vtf",
+        "width": 256,
+        "height": 128,
+        "mips": 1
+      },
+      {
+        "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/fg/office/tex_03.vtf",
+        "width": 256,
+        "height": 256,
+        "mips": 1
+      },
+      {
+        "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/fg/office/tex_04.vtf",
+        "width": 256,
+        "height": 256,
+        "mips": 1
+      },
+      {
+        "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/fg/office/tex_05.vtf",
+        "width": 1024,
+        "height": 1024,
+        "mips": 1
+      }
+    ]
+  },
+  {
+    "variant": "fg_parade",
+    "qc": "source/modelsrc/humans/male_04/fg/parade/uniform.qc",
+    "status": "STATIC_INPUTS_VALID_NOT_RELEASE_READY",
+    "errors": [],
+    "warnings": [
+      "Single-mip diagnostic texture: models/groennerland/humans/male_04/fg/parade/palette",
+      "Single-mip diagnostic texture: models/groennerland/humans/male_04/fg/parade/tex_00",
+      "Single-mip diagnostic texture: models/groennerland/humans/male_04/fg/parade/tex_01",
+      "Single-mip diagnostic texture: models/groennerland/humans/male_04/fg/parade/tex_02",
+      "Single-mip diagnostic texture: models/groennerland/humans/male_04/fg/parade/tex_03",
+      "Single-mip diagnostic texture: models/groennerland/humans/male_04/fg/parade/tex_04",
+      "Project all-variant triangle review target exceeded; not claimed as universal per-MDL engine cap",
+      "128 degenerate UV triangles require final unwrap/tangent review"
+    ],
+    "compiled": false,
+    "runtime_accepted": false,
+    "release_ready": false,
+    "aggregate_triangles_all_states": 88606,
+    "active_triangles_one_rank_max": 25730,
+    "aggregate_split_vertices_upper_bound": 57296,
+    "bodyparts": 18,
+    "group_combinations": 131072,
+    "materials": 6,
+    "bones_including_implicit_root_estimate": 59,
+    "known_blockers": [
+      "VTA/flex not integrated; 0 shape keys in V11 office/parade masters",
+      "Static baked eyes, no game tracking",
+      "Diagnostic braid reduction, not final normal bake/LOD",
+      "All-variant aggregate triangle budget requires review before adding armor",
+      "Original FG armband has 128 degenerate-UV triangles pending unwrap"
+    ],
+    "meshes": [
+      {
+        "triangles": 0,
+        "materials": [],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 0,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "anim/idle.smd"
+      },
+      {
+        "triangles": 20930,
+        "materials": [
+          "palette",
+          "tex_00",
+          "tex_01",
+          "tex_02",
+          "tex_03",
+          "tex_04"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 128,
+        "split_vertices_upper_bound": 18226,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/body.smd"
+      },
+      {
+        "triangles": 3048,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1532,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_00.smd"
+      },
+      {
+        "triangles": 3072,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1548,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_01.smd"
+      },
+      {
+        "triangles": 3096,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1564,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_02.smd"
+      },
+      {
+        "triangles": 3120,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1580,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_03.smd"
+      },
+      {
+        "triangles": 3220,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1630,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_04.smd"
+      },
+      {
+        "triangles": 3368,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1712,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_05.smd"
+      },
+      {
+        "triangles": 3516,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1794,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_06.smd"
+      },
+      {
+        "triangles": 3344,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1696,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_07.smd"
+      },
+      {
+        "triangles": 3492,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1778,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_08.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 3101,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_09.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 2987,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_10.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 3034,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_11.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 3069,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_12.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 2859,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_13.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 2899,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_14.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 2934,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_15.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 3353,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_16.smd"
+      }
+    ],
+    "textures": [
+      {
+        "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/fg/parade/palette.vtf",
+        "width": 256,
+        "height": 256,
+        "mips": 1
+      },
+      {
+        "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/fg/parade/tex_00.vtf",
+        "width": 1024,
+        "height": 512,
+        "mips": 1
+      },
+      {
+        "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/fg/parade/tex_01.vtf",
+        "width": 256,
+        "height": 128,
+        "mips": 1
+      },
+      {
+        "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/fg/parade/tex_02.vtf",
+        "width": 256,
+        "height": 256,
+        "mips": 1
+      },
+      {
+        "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/fg/parade/tex_03.vtf",
+        "width": 256,
+        "height": 256,
+        "mips": 1
+      },
+      {
+        "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/fg/parade/tex_04.vtf",
+        "width": 1024,
+        "height": 1024,
+        "mips": 1
+      }
+    ]
+  },
+  {
+    "variant": "orpo_office",
+    "qc": "source/modelsrc/humans/male_04/orpo/office/uniform.qc",
+    "status": "STATIC_INPUTS_VALID_NOT_RELEASE_READY",
+    "errors": [],
+    "warnings": [
+      "Single-mip diagnostic texture: models/groennerland/humans/male_04/orpo/office/palette",
+      "Single-mip diagnostic texture: models/groennerland/humans/male_04/orpo/office/tex_00",
+      "Single-mip diagnostic texture: models/groennerland/humans/male_04/orpo/office/tex_01",
+      "Single-mip diagnostic texture: models/groennerland/humans/male_04/orpo/office/tex_02",
+      "Single-mip diagnostic texture: models/groennerland/humans/male_04/orpo/office/tex_03",
+      "Single-mip diagnostic texture: models/groennerland/humans/male_04/orpo/office/tex_04",
+      "Project all-variant triangle review target exceeded; not claimed as universal per-MDL engine cap"
+    ],
+    "compiled": false,
+    "runtime_accepted": false,
+    "release_ready": false,
+    "aggregate_triangles_all_states": 82374,
+    "active_triangles_one_rank_max": 19498,
+    "aggregate_split_vertices_upper_bound": 51656,
+    "bodyparts": 18,
+    "group_combinations": 131072,
+    "materials": 6,
+    "bones_including_implicit_root_estimate": 59,
+    "known_blockers": [
+      "VTA/flex not integrated; 0 shape keys in V11 office/parade masters",
+      "Static baked eyes, no game tracking",
+      "Diagnostic braid reduction, not final normal bake/LOD",
+      "All-variant aggregate triangle budget requires review before adding armor"
+    ],
+    "meshes": [
+      {
+        "triangles": 0,
+        "materials": [],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 0,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "anim/idle.smd"
+      },
+      {
+        "triangles": 14698,
+        "materials": [
+          "palette",
+          "tex_00",
+          "tex_01",
+          "tex_02",
+          "tex_03",
+          "tex_04"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 12586,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/body.smd"
+      },
+      {
+        "triangles": 3048,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1532,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_00.smd"
+      },
+      {
+        "triangles": 3072,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1548,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_01.smd"
+      },
+      {
+        "triangles": 3096,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1564,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_02.smd"
+      },
+      {
+        "triangles": 3120,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1580,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_03.smd"
+      },
+      {
+        "triangles": 3220,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1630,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_04.smd"
+      },
+      {
+        "triangles": 3368,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1712,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_05.smd"
+      },
+      {
+        "triangles": 3516,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1794,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_06.smd"
+      },
+      {
+        "triangles": 3344,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1696,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_07.smd"
+      },
+      {
+        "triangles": 3492,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1778,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_08.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 3101,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_09.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 2987,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_10.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 3034,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_11.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 3069,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_12.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 2859,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_13.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 2899,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_14.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 2934,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_15.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 3353,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_16.smd"
+      }
+    ],
+    "textures": [
+      {
+        "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/orpo/office/palette.vtf",
+        "width": 256,
+        "height": 256,
+        "mips": 1
+      },
+      {
+        "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/orpo/office/tex_00.vtf",
+        "width": 1024,
+        "height": 1024,
+        "mips": 1
+      },
+      {
+        "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/orpo/office/tex_01.vtf",
+        "width": 1024,
+        "height": 512,
+        "mips": 1
+      },
+      {
+        "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/orpo/office/tex_02.vtf",
+        "width": 256,
+        "height": 128,
+        "mips": 1
+      },
+      {
+        "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/orpo/office/tex_03.vtf",
+        "width": 256,
+        "height": 256,
+        "mips": 1
+      },
+      {
+        "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/orpo/office/tex_04.vtf",
+        "width": 256,
+        "height": 256,
+        "mips": 1
+      }
+    ]
+  },
+  {
+    "variant": "orpo_parade",
+    "qc": "source/modelsrc/humans/male_04/orpo/parade/uniform.qc",
+    "status": "STATIC_INPUTS_VALID_NOT_RELEASE_READY",
+    "errors": [],
+    "warnings": [
+      "Single-mip diagnostic texture: models/groennerland/humans/male_04/orpo/parade/palette",
+      "Single-mip diagnostic texture: models/groennerland/humans/male_04/orpo/parade/tex_00",
+      "Single-mip diagnostic texture: models/groennerland/humans/male_04/orpo/parade/tex_01",
+      "Single-mip diagnostic texture: models/groennerland/humans/male_04/orpo/parade/tex_02",
+      "Single-mip diagnostic texture: models/groennerland/humans/male_04/orpo/parade/tex_03",
+      "Project all-variant triangle review target exceeded; not claimed as universal per-MDL engine cap"
+    ],
+    "compiled": false,
+    "runtime_accepted": false,
+    "release_ready": false,
+    "aggregate_triangles_all_states": 87454,
+    "active_triangles_one_rank_max": 24578,
+    "aggregate_split_vertices_upper_bound": 56630,
+    "bodyparts": 18,
+    "group_combinations": 131072,
+    "materials": 5,
+    "bones_including_implicit_root_estimate": 59,
+    "known_blockers": [
+      "VTA/flex not integrated; 0 shape keys in V11 office/parade masters",
+      "Static baked eyes, no game tracking",
+      "Diagnostic braid reduction, not final normal bake/LOD",
+      "All-variant aggregate triangle budget requires review before adding armor"
+    ],
+    "meshes": [
+      {
+        "triangles": 0,
+        "materials": [],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 0,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "anim/idle.smd"
+      },
+      {
+        "triangles": 19778,
+        "materials": [
+          "palette",
+          "tex_00",
+          "tex_01",
+          "tex_02",
+          "tex_03"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 17560,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/body.smd"
+      },
+      {
+        "triangles": 3048,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1532,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_00.smd"
+      },
+      {
+        "triangles": 3072,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1548,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_01.smd"
+      },
+      {
+        "triangles": 3096,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1564,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_02.smd"
+      },
+      {
+        "triangles": 3120,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1580,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_03.smd"
+      },
+      {
+        "triangles": 3220,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1630,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_04.smd"
+      },
+      {
+        "triangles": 3368,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1712,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_05.smd"
+      },
+      {
+        "triangles": 3516,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1794,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_06.smd"
+      },
+      {
+        "triangles": 3344,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1696,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_07.smd"
+      },
+      {
+        "triangles": 3492,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1778,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_08.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 3101,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_09.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 2987,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_10.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 3034,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_11.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 3069,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_12.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 2859,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_13.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 2899,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_14.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 2934,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_15.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 3353,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_16.smd"
+      }
+    ],
+    "textures": [
+      {
+        "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/orpo/parade/palette.vtf",
+        "width": 256,
+        "height": 256,
+        "mips": 1
+      },
+      {
+        "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/orpo/parade/tex_00.vtf",
+        "width": 1024,
+        "height": 512,
+        "mips": 1
+      },
+      {
+        "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/orpo/parade/tex_01.vtf",
+        "width": 256,
+        "height": 128,
+        "mips": 1
+      },
+      {
+        "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/orpo/parade/tex_02.vtf",
+        "width": 256,
+        "height": 256,
+        "mips": 1
+      },
+      {
+        "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/orpo/parade/tex_03.vtf",
+        "width": 256,
+        "height": 256,
+        "mips": 1
+      }
+    ]
+  },
+  {
+    "variant": "sec_office",
+    "qc": "source/modelsrc/humans/male_04/sec/office/uniform.qc",
+    "status": "STATIC_INPUTS_VALID_NOT_RELEASE_READY",
+    "errors": [],
+    "warnings": [
+      "Single-mip diagnostic texture: models/groennerland/humans/male_04/sec/office/palette",
+      "Single-mip diagnostic texture: models/groennerland/humans/male_04/sec/office/tex_00",
+      "Single-mip diagnostic texture: models/groennerland/humans/male_04/sec/office/tex_01",
+      "Single-mip diagnostic texture: models/groennerland/humans/male_04/sec/office/tex_02",
+      "Single-mip diagnostic texture: models/groennerland/humans/male_04/sec/office/tex_03",
+      "Single-mip diagnostic texture: models/groennerland/humans/male_04/sec/office/tex_04",
+      "Project all-variant triangle review target exceeded; not claimed as universal per-MDL engine cap"
+    ],
+    "compiled": false,
+    "runtime_accepted": false,
+    "release_ready": false,
+    "aggregate_triangles_all_states": 82374,
+    "active_triangles_one_rank_max": 19498,
+    "aggregate_split_vertices_upper_bound": 51656,
+    "bodyparts": 18,
+    "group_combinations": 131072,
+    "materials": 6,
+    "bones_including_implicit_root_estimate": 59,
+    "known_blockers": [
+      "VTA/flex not integrated; 0 shape keys in V11 office/parade masters",
+      "Static baked eyes, no game tracking",
+      "Diagnostic braid reduction, not final normal bake/LOD",
+      "All-variant aggregate triangle budget requires review before adding armor"
+    ],
+    "meshes": [
+      {
+        "triangles": 0,
+        "materials": [],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 0,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "anim/idle.smd"
+      },
+      {
+        "triangles": 14698,
+        "materials": [
+          "palette",
+          "tex_00",
+          "tex_01",
+          "tex_02",
+          "tex_03",
+          "tex_04"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 12586,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/body.smd"
+      },
+      {
+        "triangles": 3048,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1532,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_00.smd"
+      },
+      {
+        "triangles": 3072,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1548,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_01.smd"
+      },
+      {
+        "triangles": 3096,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1564,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_02.smd"
+      },
+      {
+        "triangles": 3120,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1580,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_03.smd"
+      },
+      {
+        "triangles": 3220,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1630,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_04.smd"
+      },
+      {
+        "triangles": 3368,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1712,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_05.smd"
+      },
+      {
+        "triangles": 3516,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1794,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_06.smd"
+      },
+      {
+        "triangles": 3344,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1696,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_07.smd"
+      },
+      {
+        "triangles": 3492,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1778,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_08.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 3101,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_09.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 2987,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_10.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 3034,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_11.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 3069,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_12.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 2859,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_13.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 2899,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_14.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 2934,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_15.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 3353,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_16.smd"
+      }
+    ],
+    "textures": [
+      {
+        "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/sec/office/palette.vtf",
+        "width": 256,
+        "height": 256,
+        "mips": 1
+      },
+      {
+        "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/sec/office/tex_00.vtf",
+        "width": 1024,
+        "height": 1024,
+        "mips": 1
+      },
+      {
+        "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/sec/office/tex_01.vtf",
+        "width": 1024,
+        "height": 512,
+        "mips": 1
+      },
+      {
+        "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/sec/office/tex_02.vtf",
+        "width": 256,
+        "height": 128,
+        "mips": 1
+      },
+      {
+        "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/sec/office/tex_03.vtf",
+        "width": 256,
+        "height": 256,
+        "mips": 1
+      },
+      {
+        "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/sec/office/tex_04.vtf",
+        "width": 256,
+        "height": 256,
+        "mips": 1
+      }
+    ]
+  },
+  {
+    "variant": "sec_parade",
+    "qc": "source/modelsrc/humans/male_04/sec/parade/uniform.qc",
+    "status": "STATIC_INPUTS_VALID_NOT_RELEASE_READY",
+    "errors": [],
+    "warnings": [
+      "Single-mip diagnostic texture: models/groennerland/humans/male_04/sec/parade/palette",
+      "Single-mip diagnostic texture: models/groennerland/humans/male_04/sec/parade/tex_00",
+      "Single-mip diagnostic texture: models/groennerland/humans/male_04/sec/parade/tex_01",
+      "Single-mip diagnostic texture: models/groennerland/humans/male_04/sec/parade/tex_02",
+      "Single-mip diagnostic texture: models/groennerland/humans/male_04/sec/parade/tex_03",
+      "Project all-variant triangle review target exceeded; not claimed as universal per-MDL engine cap"
+    ],
+    "compiled": false,
+    "runtime_accepted": false,
+    "release_ready": false,
+    "aggregate_triangles_all_states": 87454,
+    "active_triangles_one_rank_max": 24578,
+    "aggregate_split_vertices_upper_bound": 56630,
+    "bodyparts": 18,
+    "group_combinations": 131072,
+    "materials": 5,
+    "bones_including_implicit_root_estimate": 59,
+    "known_blockers": [
+      "VTA/flex not integrated; 0 shape keys in V11 office/parade masters",
+      "Static baked eyes, no game tracking",
+      "Diagnostic braid reduction, not final normal bake/LOD",
+      "All-variant aggregate triangle budget requires review before adding armor"
+    ],
+    "meshes": [
+      {
+        "triangles": 0,
+        "materials": [],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 0,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "anim/idle.smd"
+      },
+      {
+        "triangles": 19778,
+        "materials": [
+          "palette",
+          "tex_00",
+          "tex_01",
+          "tex_02",
+          "tex_03"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 17560,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/body.smd"
+      },
+      {
+        "triangles": 3048,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1532,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_00.smd"
+      },
+      {
+        "triangles": 3072,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1548,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_01.smd"
+      },
+      {
+        "triangles": 3096,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1564,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_02.smd"
+      },
+      {
+        "triangles": 3120,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1580,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_03.smd"
+      },
+      {
+        "triangles": 3220,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1630,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_04.smd"
+      },
+      {
+        "triangles": 3368,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1712,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_05.smd"
+      },
+      {
+        "triangles": 3516,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1794,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_06.smd"
+      },
+      {
+        "triangles": 3344,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1696,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_07.smd"
+      },
+      {
+        "triangles": 3492,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 1778,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_08.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 3101,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_09.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 2987,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_10.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 3034,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_11.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 3069,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_12.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 2859,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_13.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 2899,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_14.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 2934,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_15.smd"
+      },
+      {
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "degenerate_uv": 0,
+        "split_vertices_upper_bound": 3353,
+        "bone_count": 58,
+        "skeleton_sha256": "bcc9d23d365158ee614ed5b988a3273eff7a6439c607f7e162b58b59f4d8c200",
+        "file": "mesh/rank_16.smd"
+      }
+    ],
+    "textures": [
+      {
+        "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/sec/parade/palette.vtf",
+        "width": 256,
+        "height": 256,
+        "mips": 1
+      },
+      {
+        "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/sec/parade/tex_00.vtf",
+        "width": 1024,
+        "height": 512,
+        "mips": 1
+      },
+      {
+        "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/sec/parade/tex_01.vtf",
+        "width": 256,
+        "height": 128,
+        "mips": 1
+      },
+      {
+        "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/sec/parade/tex_02.vtf",
+        "width": 256,
+        "height": 256,
+        "mips": 1
+      },
+      {
+        "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/sec/parade/tex_03.vtf",
+        "width": 256,
+        "height": 256,
+        "mips": 1
+      }
+    ]
+  }
+]

@@ -1,0 +1,5582 @@
+{
+  "master": "design/v04/human_mounts_v04.blend",
+  "scope": "Read-only inventory of real field parts; no new fitting/compilation/runtime acceptance",
+  "bones": 58,
+  "rest_signature": [
+    [
+      "ValveBiped.Bip01_Pelvis",
+      null,
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.0,
+        -0.533612,
+        0.0,
+        1.0,
+        0.0,
+        38.566914,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    [
+      "ValveBiped.Bip01_Spine",
+      "ValveBiped.Bip01_Pelvis",
+      [
+        0.0,
+        -0.0,
+        1.0,
+        0.0,
+        0.08309,
+        -0.996542,
+        -0.0,
+        2.448287,
+        0.996542,
+        0.08309,
+        -0.0,
+        41.912045,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    [
+      "ValveBiped.Bip01_Spine1",
+      "ValveBiped.Bip01_Spine",
+      [
+        0.0,
+        -0.0,
+        1.0,
+        1e-06,
+        0.111781,
+        -0.993733,
+        -0.0,
+        2.780331,
+        0.993733,
+        0.111781,
+        -0.0,
+        45.894062,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    [
+      "ValveBiped.Bip01_Spine2",
+      "ValveBiped.Bip01_Spine1",
+      [
+        0.0,
+        -0.0,
+        1.0,
+        2e-06,
+        0.014695,
+        -0.999892,
+        -0.0,
+        3.173814,
+        0.999892,
+        0.014695,
+        -0.0,
+        49.3923,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    [
+      "ValveBiped.Bip01_Spine4",
+      "ValveBiped.Bip01_Spine2",
+      [
+        0.0,
+        -0.0,
+        1.0,
+        3e-06,
+        -0.17087,
+        -0.985294,
+        -0.0,
+        3.304977,
+        0.985294,
+        -0.17087,
+        -0.0,
+        58.312805,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    [
+      "ValveBiped.Bip01_Neck1",
+      "ValveBiped.Bip01_Spine4",
+      [
+        0.0,
+        3e-06,
+        -1.0,
+        3e-06,
+        -0.546198,
+        0.837657,
+        2e-06,
+        2.740025,
+        0.837657,
+        0.546197,
+        2e-06,
+        61.570553,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    [
+      "ValveBiped.Bip01_Head1",
+      "ValveBiped.Bip01_Neck1",
+      [
+        0.0,
+        3e-06,
+        -1.0,
+        3e-06,
+        -0.171935,
+        0.985109,
+        3e-06,
+        0.772622,
+        0.985109,
+        0.171934,
+        1e-06,
+        64.587784,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    [
+      "ValveBiped.forward",
+      "ValveBiped.Bip01_Head1",
+      [
+        -3e-06,
+        1.0,
+        1e-06,
+        -5e-06,
+        -0.997442,
+        -3e-06,
+        0.071481,
+        -2.526566,
+        0.071481,
+        -1e-06,
+        0.997442,
+        66.042221,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    [
+      "ValveBiped.Bip01_R_Clavicle",
+      "ValveBiped.Bip01_Spine4",
+      [
+        -0.959872,
+        -0.279286,
+        -0.025395,
+        -1.937661,
+        -0.005507,
+        -0.071766,
+        0.997406,
+        1.989527,
+        -0.280385,
+        0.957522,
+        0.067348,
+        60.174953,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    [
+      "ValveBiped.Bip01_R_UpperArm",
+      "ValveBiped.Bip01_R_Clavicle",
+      [
+        -0.644905,
+        0.030322,
+        0.763661,
+        -7.723854,
+        0.046972,
+        0.998896,
+        5e-06,
+        1.956163,
+        -0.762818,
+        0.035874,
+        -0.645617,
+        58.484585,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    [
+      "ValveBiped.Bip01_R_Forearm",
+      "ValveBiped.Bip01_R_UpperArm",
+      [
+        -0.645558,
+        -0.008635,
+        0.763662,
+        -15.264442,
+        -0.013381,
+        0.999911,
+        -6e-06,
+        2.505457,
+        -0.763594,
+        -0.010223,
+        -0.645616,
+        49.565285,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    [
+      "ValveBiped.Bip01_R_Hand",
+      "ValveBiped.Bip01_R_Forearm",
+      [
+        -0.674515,
+        -0.737916,
+        0.022589,
+        -22.676563,
+        0.022622,
+        0.009925,
+        0.999695,
+        2.351876,
+        -0.737915,
+        0.67482,
+        0.009999,
+        40.797943,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    [
+      "ValveBiped.Anim_Attachment_RH",
+      "ValveBiped.Bip01_R_Hand",
+      [
+        0.737994,
+        -0.02259,
+        -0.674429,
+        -23.217995,
+        -0.009925,
+        -0.999695,
+        0.022625,
+        2.395432,
+        -0.674735,
+        -0.010004,
+        -0.737993,
+        37.667633,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    [
+      "ValveBiped.Bip01_R_Finger4",
+      "ValveBiped.Bip01_R_Hand",
+      [
+        0.139855,
+        -0.878428,
+        0.456952,
+        -25.155191,
+        0.164545,
+        0.475689,
+        0.864087,
+        3.630635,
+        -0.976404,
+        -0.045658,
+        0.211068,
+        37.872307,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    [
+      "ValveBiped.Bip01_R_Finger41",
+      "ValveBiped.Bip01_R_Finger4",
+      [
+        0.505876,
+        -0.735351,
+        0.450942,
+        -24.971621,
+        -0.043278,
+        0.500473,
+        0.86467,
+        3.846603,
+        -0.86152,
+        -0.456931,
+        0.221353,
+        36.590721,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    [
+      "ValveBiped.Bip01_R_Finger42",
+      "ValveBiped.Bip01_R_Finger41",
+      [
+        0.67145,
+        -0.591186,
+        0.446827,
+        -24.602657,
+        -0.157709,
+        0.475154,
+        0.865654,
+        3.815046,
+        -0.724074,
+        -0.651712,
+        0.225807,
+        35.962349,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    [
+      "ValveBiped.Bip01_R_Finger3",
+      "ValveBiped.Bip01_R_Hand",
+      [
+        0.071156,
+        -0.982737,
+        0.170777,
+        -25.363111,
+        0.087585,
+        0.176705,
+        0.980359,
+        2.872487,
+        -0.993612,
+        -0.054801,
+        0.098647,
+        37.927147,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    [
+      "ValveBiped.Bip01_R_Finger31",
+      "ValveBiped.Bip01_R_Finger3",
+      [
+        0.310997,
+        -0.935273,
+        0.168953,
+        -25.253586,
+        0.047303,
+        0.19278,
+        0.980101,
+        3.00728,
+        -0.949233,
+        -0.296817,
+        0.104196,
+        36.397877,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    [
+      "ValveBiped.Bip01_R_Finger32",
+      "ValveBiped.Bip01_R_Finger31",
+      [
+        0.674717,
+        -0.71998,
+        0.16244,
+        -24.881544,
+        -0.028038,
+        0.194924,
+        0.980418,
+        3.063875,
+        -0.737544,
+        -0.666058,
+        0.111332,
+        35.262299,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    [
+      "ValveBiped.Bip01_R_Finger2",
+      "ValveBiped.Bip01_R_Hand",
+      [
+        -0.151566,
+        -0.986728,
+        -0.058272,
+        -25.268763,
+        0.039717,
+        -0.064985,
+        0.997096,
+        2.008338,
+        -0.987649,
+        0.148811,
+        0.04904,
+        37.893867,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    [
+      "ValveBiped.Bip01_R_Finger21",
+      "ValveBiped.Bip01_R_Finger2",
+      [
+        0.211562,
+        -0.975523,
+        -0.059961,
+        -25.529394,
+        0.068311,
+        -0.04644,
+        0.996583,
+        2.076632,
+        -0.974974,
+        -0.214935,
+        0.056814,
+        36.195522,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    [
+      "ValveBiped.Bip01_R_Finger22",
+      "ValveBiped.Bip01_R_Finger21",
+      [
+        0.415794,
+        -0.907355,
+        -0.061818,
+        -25.273577,
+        0.081135,
+        -0.030693,
+        0.996231,
+        2.159236,
+        -0.905833,
+        -0.419242,
+        0.060856,
+        35.016594,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    [
+      "ValveBiped.Bip01_R_Finger1",
+      "ValveBiped.Bip01_R_Hand",
+      [
+        -0.207689,
+        -0.922363,
+        -0.325749,
+        -25.200254,
+        -0.024097,
+        -0.328085,
+        0.944341,
+        1.106858,
+        -0.977898,
+        0.203979,
+        0.045913,
+        37.835926,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    [
+      "ValveBiped.Bip01_R_Finger11",
+      "ValveBiped.Bip01_R_Finger1",
+      [
+        0.131158,
+        -0.936004,
+        -0.326639,
+        -25.557365,
+        0.100212,
+        -0.31528,
+        0.943693,
+        1.065436,
+        -0.986284,
+        -0.156506,
+        0.052448,
+        36.154518,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    [
+      "ValveBiped.Bip01_R_Finger12",
+      "ValveBiped.Bip01_R_Finger11",
+      [
+        0.35231,
+        -0.876484,
+        -0.328105,
+        -25.413124,
+        0.17746,
+        -0.281658,
+        0.942962,
+        1.175637,
+        -0.918904,
+        -0.390441,
+        0.05631,
+        35.069935,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    [
+      "ValveBiped.Bip01_R_Finger0",
+      "ValveBiped.Bip01_R_Hand",
+      [
+        0.027626,
+        -0.310273,
+        0.950246,
+        -22.984491,
+        -0.616755,
+        0.74281,
+        0.260472,
+        1.048612,
+        -0.78667,
+        -0.593265,
+        -0.170842,
+        39.947155,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    [
+      "ValveBiped.Bip01_R_Finger01",
+      "ValveBiped.Bip01_R_Finger0",
+      [
+        -0.037403,
+        -0.308459,
+        0.950502,
+        -22.935055,
+        -0.430768,
+        0.863233,
+        0.263187,
+        -0.05526,
+        -0.901688,
+        -0.399602,
+        -0.165162,
+        38.5392,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    [
+      "ValveBiped.Bip01_R_Finger02",
+      "ValveBiped.Bip01_R_Finger01",
+      [
+        -0.135316,
+        -0.275095,
+        0.951847,
+        -22.980202,
+        -0.093752,
+        0.959927,
+        0.264102,
+        -0.575205,
+        -0.986357,
+        -0.0535,
+        -0.155685,
+        37.450871,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    [
+      "ValveBiped.Bip01_R_Wrist",
+      "ValveBiped.Bip01_R_Forearm",
+      [
+        -0.645559,
+        -0.008516,
+        0.763663,
+        -22.676563,
+        -0.013377,
+        0.999911,
+        -0.000157,
+        2.351877,
+        -0.763593,
+        -0.010317,
+        -0.645616,
+        40.797943,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    [
+      "ValveBiped.Bip01_L_Clavicle",
+      "ValveBiped.Bip01_Spine4",
+      [
+        0.959855,
+        0.280447,
+        -0.00534,
+        1.937661,
+        -0.005563,
+        -0.0,
+        -0.999985,
+        1.98953,
+        -0.280443,
+        0.95987,
+        0.00156,
+        60.17495,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    [
+      "ValveBiped.Bip01_L_UpperArm",
+      "ValveBiped.Bip01_L_Clavicle",
+      [
+        0.644901,
+        -0.030338,
+        0.763663,
+        7.723855,
+        0.046983,
+        0.998896,
+        7e-06,
+        1.956165,
+        -0.76282,
+        0.035875,
+        0.645615,
+        58.484573,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    [
+      "ValveBiped.Bip01_L_Forearm",
+      "ValveBiped.Bip01_L_UpperArm",
+      [
+        0.645557,
+        0.008632,
+        0.763664,
+        15.264413,
+        -0.013365,
+        0.999911,
+        -5e-06,
+        2.505466,
+        -0.763596,
+        -0.010204,
+        0.645614,
+        49.565262,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    [
+      "ValveBiped.Bip01_L_Hand",
+      "ValveBiped.Bip01_L_Forearm",
+      [
+        0.674522,
+        0.738071,
+        0.016469,
+        22.676462,
+        0.02263,
+        0.001626,
+        -0.999743,
+        2.351892,
+        -0.737908,
+        0.674721,
+        -0.015606,
+        40.797886,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    [
+      "ValveBiped.Anim_Attachment_LH",
+      "ValveBiped.Bip01_L_Hand",
+      [
+        0.738206,
+        0.016471,
+        0.674374,
+        23.217619,
+        0.001629,
+        -0.999743,
+        0.022635,
+        2.409658,
+        0.674573,
+        -0.01561,
+        -0.738043,
+        37.667751,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    [
+      "ValveBiped.Bip01_L_Finger4",
+      "ValveBiped.Bip01_L_Hand",
+      [
+        -0.139858,
+        0.880864,
+        0.452237,
+        25.15517,
+        0.164576,
+        0.471052,
+        -0.866617,
+        3.630664,
+        -0.976399,
+        -0.046776,
+        -0.21085,
+        37.872292,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    [
+      "ValveBiped.Bip01_L_Finger41",
+      "ValveBiped.Bip01_L_Finger4",
+      [
+        -0.505868,
+        0.73754,
+        0.447361,
+        24.9716,
+        -0.043209,
+        0.496297,
+        -0.867077,
+        3.846679,
+        -0.861528,
+        -0.457957,
+        -0.219192,
+        36.590714,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    [
+      "ValveBiped.Bip01_L_Finger42",
+      "ValveBiped.Bip01_L_Finger41",
+      [
+        -0.671462,
+        0.593274,
+        0.444034,
+        24.602633,
+        -0.157674,
+        0.471102,
+        -0.867872,
+        3.815158,
+        -0.72407,
+        -0.652756,
+        -0.222783,
+        35.962345,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    [
+      "ValveBiped.Bip01_L_Finger3",
+      "ValveBiped.Bip01_L_Hand",
+      [
+        -0.071164,
+        0.983699,
+        0.165142,
+        25.36307,
+        0.087612,
+        0.171086,
+        -0.981353,
+        2.872503,
+        -0.993609,
+        -0.055369,
+        -0.098359,
+        37.927097,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    [
+      "ValveBiped.Bip01_L_Finger31",
+      "ValveBiped.Bip01_L_Finger3",
+      [
+        -0.310998,
+        0.936196,
+        0.163758,
+        25.253555,
+        0.047347,
+        0.18735,
+        -0.981152,
+        3.007355,
+        -0.94923,
+        -0.297384,
+        -0.102591,
+        36.397827,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    [
+      "ValveBiped.Bip01_L_Finger32",
+      "ValveBiped.Bip01_L_Finger31",
+      [
+        -0.674723,
+        0.720786,
+        0.158797,
+        24.881517,
+        -0.027992,
+        0.190007,
+        -0.981384,
+        3.064008,
+        -0.73754,
+        -0.666608,
+        -0.108026,
+        35.262245,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    [
+      "ValveBiped.Bip01_L_Finger2",
+      "ValveBiped.Bip01_L_Hand",
+      [
+        0.151562,
+        0.986303,
+        -0.065081,
+        25.268684,
+        0.039742,
+        -0.071869,
+        -0.996622,
+        2.008361,
+        -0.987648,
+        0.148463,
+        -0.05009,
+        37.89378,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    [
+      "ValveBiped.Bip01_L_Finger21",
+      "ValveBiped.Bip01_L_Finger2",
+      [
+        -0.211565,
+        0.975116,
+        -0.066248,
+        25.52931,
+        0.06835,
+        -0.052856,
+        -0.99626,
+        2.076706,
+        -0.974971,
+        -0.215302,
+        -0.055467,
+        36.195438,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    [
+      "ValveBiped.Bip01_L_Finger22",
+      "ValveBiped.Bip01_L_Finger21",
+      [
+        -0.415783,
+        0.906953,
+        -0.067535,
+        25.273495,
+        0.081192,
+        -0.036945,
+        -0.996014,
+        2.15936,
+        -0.905833,
+        -0.419608,
+        -0.058276,
+        35.016514,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    [
+      "ValveBiped.Bip01_L_Finger1",
+      "ValveBiped.Bip01_L_Hand",
+      [
+        0.207684,
+        0.92,
+        -0.332366,
+        25.200144,
+        -0.024072,
+        -0.334865,
+        -0.941959,
+        1.10688,
+        -0.9779,
+        0.203631,
+        -0.047399,
+        37.835796,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    [
+      "ValveBiped.Bip01_L_Finger11",
+      "ValveBiped.Bip01_L_Finger1",
+      [
+        -0.131164,
+        0.933796,
+        -0.332898,
+        25.557262,
+        0.100252,
+        -0.321584,
+        -0.941559,
+        1.065501,
+        -0.986279,
+        -0.156873,
+        -0.051434,
+        36.154366,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    [
+      "ValveBiped.Bip01_L_Finger12",
+      "ValveBiped.Bip01_L_Finger11",
+      [
+        -0.352303,
+        0.874324,
+        -0.333826,
+        25.413023,
+        0.177503,
+        -0.287797,
+        -0.941098,
+        1.175738,
+        -0.918899,
+        -0.390807,
+        -0.053803,
+        35.069794,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    [
+      "ValveBiped.Bip01_L_Finger0",
+      "ValveBiped.Bip01_L_Hand",
+      [
+        -0.027649,
+        0.314836,
+        0.948743,
+        22.984388,
+        -0.616733,
+        0.741562,
+        -0.264057,
+        1.048644,
+        -0.786687,
+        -0.592422,
+        0.173666,
+        39.947044,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    [
+      "ValveBiped.Bip01_L_Finger01",
+      "ValveBiped.Bip01_L_Finger0",
+      [
+        0.037384,
+        0.312911,
+        0.949046,
+        22.934904,
+        -0.430753,
+        0.861994,
+        -0.267242,
+        -0.055182,
+        -0.901695,
+        -0.398814,
+        0.167012,
+        38.539051,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    [
+      "ValveBiped.Bip01_L_Finger02",
+      "ValveBiped.Bip01_L_Finger01",
+      [
+        0.135316,
+        0.279272,
+        0.95063,
+        22.980034,
+        -0.09372,
+        0.95876,
+        -0.26832,
+        -0.575094,
+        -0.98636,
+        -0.052785,
+        0.155909,
+        37.450699,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    [
+      "ValveBiped.Bip01_L_Wrist",
+      "ValveBiped.Bip01_L_Forearm",
+      [
+        0.645558,
+        0.009611,
+        0.763651,
+        22.676517,
+        -0.013384,
+        0.99991,
+        -0.001271,
+        2.351892,
+        -0.763594,
+        -0.0094,
+        0.645628,
+        40.797894,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    [
+      "ValveBiped.Bip01_R_Thigh",
+      "ValveBiped.Bip01_Pelvis",
+      [
+        -0.005215,
+        0.00027,
+        0.999986,
+        -3.890447,
+        0.051815,
+        0.998657,
+        0.0,
+        -0.533612,
+        -0.998643,
+        0.051814,
+        -0.005222,
+        38.566914,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    [
+      "ValveBiped.Bip01_R_Calf",
+      "ValveBiped.Bip01_R_Thigh",
+      [
+        -0.005202,
+        0.000449,
+        0.999986,
+        -3.98352,
+        0.086156,
+        0.996281,
+        1e-06,
+        0.391199,
+        -0.996268,
+        0.086155,
+        -0.005222,
+        20.742949,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    [
+      "ValveBiped.Bip01_R_Foot",
+      "ValveBiped.Bip01_R_Calf",
+      [
+        -0.043649,
+        0.034211,
+        0.998461,
+        -4.06949,
+        -0.832911,
+        0.550639,
+        -0.055279,
+        1.811253,
+        -0.551683,
+        -0.834042,
+        0.00446,
+        4.279095,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    [
+      "ValveBiped.Bip01_R_Toe0",
+      "ValveBiped.Bip01_R_Foot",
+      [
+        -0.052335,
+        -0.076691,
+        0.99568,
+        -4.369787,
+        -0.998629,
+        0.004035,
+        -0.05218,
+        -3.918709,
+        -1.6e-05,
+        -0.997047,
+        -0.076797,
+        0.483819,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    [
+      "ValveBiped.Bip01_L_Thigh",
+      "ValveBiped.Bip01_Pelvis",
+      [
+        0.005215,
+        -0.00027,
+        0.999986,
+        3.890447,
+        0.051815,
+        0.998656,
+        -0.0,
+        -0.533612,
+        -0.998643,
+        0.051814,
+        0.005222,
+        38.566914,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    [
+      "ValveBiped.Bip01_L_Calf",
+      "ValveBiped.Bip01_L_Thigh",
+      [
+        0.005203,
+        -0.000449,
+        0.999986,
+        3.98353,
+        0.086192,
+        0.996278,
+        -1e-06,
+        0.391195,
+        -0.996265,
+        0.086191,
+        0.005222,
+        20.742975,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    [
+      "ValveBiped.Bip01_L_Foot",
+      "ValveBiped.Bip01_L_Calf",
+      [
+        0.043652,
+        -0.023532,
+        0.99877,
+        4.06951,
+        -0.83292,
+        0.551185,
+        0.04939,
+        1.811246,
+        -0.551669,
+        -0.834051,
+        0.00446,
+        4.279142,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    [
+      "ValveBiped.Bip01_L_Toe0",
+      "ValveBiped.Bip01_L_Foot",
+      [
+        0.052337,
+        -0.002835,
+        0.998625,
+        4.369806,
+        -0.998629,
+        -0.00014,
+        0.052337,
+        -3.918715,
+        -8e-06,
+        -0.999996,
+        -0.002839,
+        0.483857,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  ],
+  "parts": [
+    {
+      "object": "army_male_04_officer_belt",
+      "type": "MESH",
+      "category": "belt",
+      "visible": true,
+      "triangles_base_mesh": 234,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine": 160.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "army_male_04_officer_holster",
+      "type": "MESH",
+      "category": "holster",
+      "visible": true,
+      "triangles_base_mesh": 1532,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine": 814.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "army_male_04_stahlhelm_04_male",
+      "type": "MESH",
+      "category": "helmet",
+      "visible": true,
+      "triangles_base_mesh": 710,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Head1": 357.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.001",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.002",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.003",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.004",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.005",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.006",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.007",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.008",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.009",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.010",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.011",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.012",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.013",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.014",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.015",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.016",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.017",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.018",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.019",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.020",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.021",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.022",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.023",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.024",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.025",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.026",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.027",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.028",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.029",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.030",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.031",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.032",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.033",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.034",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.035",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.036",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.037",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.038",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.039",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.040",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.041",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.042",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.043",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.044",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.045",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.046",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.047",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.048",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.049",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.050",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.051",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.052",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.053",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.054",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.055",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.056",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.057",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.058",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.059",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.060",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.061",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.062",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.063",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.064",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.065",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.066",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.067",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.068",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.069",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.070",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.071",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.072",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.073",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.074",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.075",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.076",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.077",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.078",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.079",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.080",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.081",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.082",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.083",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.084",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.085",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.086",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.087",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.088",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.089",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.090",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.091",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.092",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.093",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.094",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.095",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.096",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.097",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.098",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.099",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.100",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.101",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.102",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.103",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.104",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.105",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.106",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.107",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.108",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.109",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.110",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.111",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.112",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.113",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.114",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.115",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.116",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.117",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.118",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.119",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.120",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.121",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.122",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.123",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.124",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.125",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.126",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.127",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.128",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.129",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.130",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.131",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.132",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.133",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.134",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.135",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.136",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.137",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.138",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.139",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.140",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.141",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.142",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.143",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.144",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_carrier_stitch.145",
+      "type": "MESH",
+      "category": "vest",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_knee_L_adjuster_cross",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 188,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_L_Calf": 96.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_knee_L_adjuster_cross.001",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 188,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_L_Calf": 96.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_knee_L_adjuster_cross.002",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 188,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_L_Calf": 96.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_knee_L_adjuster_cross.003",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 188,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_L_Calf": 96.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_knee_L_adjuster_left",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 188,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_L_Calf": 96.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_knee_L_adjuster_left.001",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 188,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_L_Calf": 96.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_knee_L_adjuster_pin",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 188,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_L_Calf": 96.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_knee_L_adjuster_pin.001",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 188,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_L_Calf": 96.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_knee_L_adjuster_right",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 188,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_L_Calf": 96.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_knee_L_adjuster_right.001",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 188,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_L_Calf": 96.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_knee_L_anatomical_cup",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 520,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_L_Calf": 262.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": false
+    },
+    {
+      "object": "V02_knee_L_anchor_lug",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 188,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_L_Calf": 96.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_knee_L_anchor_lug.001",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 188,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_L_Calf": 96.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_knee_L_anchor_lug.002",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 188,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_L_Calf": 96.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_knee_L_anchor_lug.003",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 188,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_L_Calf": 96.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_knee_L_anchor_pin",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 188,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_L_Calf": 96.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_knee_L_anchor_pin.001",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 188,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_L_Calf": 96.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_knee_L_anchor_pin.002",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 188,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_L_Calf": 96.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_knee_L_anchor_pin.003",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 188,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_L_Calf": 96.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_knee_L_band_stitch",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 448,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_L_Calf": 232.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_knee_L_band_stitch.001",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 448,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_L_Calf": 232.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_knee_L_band_stitch.002",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 448,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_L_Calf": 232.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_knee_L_band_stitch.003",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 448,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_L_Calf": 232.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_knee_L_edge_gasket",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 432,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_L_Calf": 218.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": false
+    },
+    {
+      "object": "V02_knee_L_elastic_band",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 2332,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_L_Calf": 1168.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": false
+    },
+    {
+      "object": "V02_knee_L_elastic_band.001",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 2396,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_L_Calf": 1200.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": false
+    },
+    {
+      "object": "V02_knee_L_moulded_rib",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 64,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_L_Calf": 40.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_knee_L_moulded_rib.001",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 64,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_L_Calf": 40.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_knee_L_part_mark",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 788,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_L_Calf": 800.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_knee_L_soft_backing",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 496,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_L_Calf": 250.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": false
+    },
+    {
+      "object": "V02_knee_L_strap_tail",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 188,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_L_Calf": 96.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_knee_L_strap_tail.001",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 188,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_L_Calf": 96.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_knee_R_adjuster_cross",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 188,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_R_Calf": 96.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_knee_R_adjuster_cross.001",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 188,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_R_Calf": 96.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_knee_R_adjuster_cross.002",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 188,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_R_Calf": 96.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_knee_R_adjuster_cross.003",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 188,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_R_Calf": 96.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_knee_R_adjuster_left",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 188,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_R_Calf": 96.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_knee_R_adjuster_left.001",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 188,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_R_Calf": 96.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_knee_R_adjuster_pin",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 188,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_R_Calf": 96.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_knee_R_adjuster_pin.001",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 188,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_R_Calf": 96.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_knee_R_adjuster_right",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 188,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_R_Calf": 96.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_knee_R_adjuster_right.001",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 188,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_R_Calf": 96.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_knee_R_anatomical_cup",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 520,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_R_Calf": 262.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": false
+    },
+    {
+      "object": "V02_knee_R_anchor_lug",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 188,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_R_Calf": 96.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_knee_R_anchor_lug.001",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 188,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_R_Calf": 96.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_knee_R_anchor_lug.002",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 188,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_R_Calf": 96.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_knee_R_anchor_lug.003",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 188,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_R_Calf": 96.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_knee_R_anchor_pin",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 188,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_R_Calf": 96.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_knee_R_anchor_pin.001",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 188,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_R_Calf": 96.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_knee_R_anchor_pin.002",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 188,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_R_Calf": 96.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_knee_R_anchor_pin.003",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 188,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_R_Calf": 96.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_knee_R_band_stitch",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 448,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_R_Calf": 232.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_knee_R_band_stitch.001",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 448,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_R_Calf": 232.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_knee_R_band_stitch.002",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 448,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_R_Calf": 232.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_knee_R_band_stitch.003",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 448,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_R_Calf": 232.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_knee_R_edge_gasket",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 432,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_R_Calf": 218.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": false
+    },
+    {
+      "object": "V02_knee_R_elastic_band",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 2364,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_R_Calf": 1184.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": false
+    },
+    {
+      "object": "V02_knee_R_elastic_band.001",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 2460,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_R_Calf": 1232.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": false
+    },
+    {
+      "object": "V02_knee_R_moulded_rib",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 64,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_R_Calf": 40.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_knee_R_moulded_rib.001",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 64,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_R_Calf": 40.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_knee_R_part_mark",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 788,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_R_Calf": 800.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_knee_R_soft_backing",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 496,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_R_Calf": 250.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": false
+    },
+    {
+      "object": "V02_knee_R_strap_tail",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 188,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_R_Calf": 96.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_knee_R_strap_tail.001",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 188,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_R_Calf": 96.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_pouch_backing_-1",
+      "type": "MESH",
+      "category": "pouch",
+      "visible": true,
+      "triangles_base_mesh": 188,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 96.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_pouch_backing_1",
+      "type": "MESH",
+      "category": "pouch",
+      "visible": true,
+      "triangles_base_mesh": 188,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 96.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_pouch_clasp_-1_cross",
+      "type": "MESH",
+      "category": "pouch",
+      "visible": true,
+      "triangles_base_mesh": 188,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 96.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_pouch_clasp_-1_cross.001",
+      "type": "MESH",
+      "category": "pouch",
+      "visible": true,
+      "triangles_base_mesh": 188,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 96.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_pouch_clasp_-1_left",
+      "type": "MESH",
+      "category": "pouch",
+      "visible": true,
+      "triangles_base_mesh": 188,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 96.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_pouch_clasp_-1_pin",
+      "type": "MESH",
+      "category": "pouch",
+      "visible": true,
+      "triangles_base_mesh": 188,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 96.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_pouch_clasp_-1_right",
+      "type": "MESH",
+      "category": "pouch",
+      "visible": true,
+      "triangles_base_mesh": 188,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 96.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_pouch_clasp_1_cross",
+      "type": "MESH",
+      "category": "pouch",
+      "visible": true,
+      "triangles_base_mesh": 188,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 96.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_pouch_clasp_1_cross.001",
+      "type": "MESH",
+      "category": "pouch",
+      "visible": true,
+      "triangles_base_mesh": 188,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 96.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_pouch_clasp_1_left",
+      "type": "MESH",
+      "category": "pouch",
+      "visible": true,
+      "triangles_base_mesh": 188,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 96.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_pouch_clasp_1_pin",
+      "type": "MESH",
+      "category": "pouch",
+      "visible": true,
+      "triangles_base_mesh": 188,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 96.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_pouch_clasp_1_right",
+      "type": "MESH",
+      "category": "pouch",
+      "visible": true,
+      "triangles_base_mesh": 188,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 96.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_pouch_closure_-1",
+      "type": "MESH",
+      "category": "pouch",
+      "visible": true,
+      "triangles_base_mesh": 52,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 28.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": false
+    },
+    {
+      "object": "V02_pouch_closure_1",
+      "type": "MESH",
+      "category": "pouch",
+      "visible": true,
+      "triangles_base_mesh": 52,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 28.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": false
+    },
+    {
+      "object": "V02_pouch_flap_-1",
+      "type": "MESH",
+      "category": "pouch",
+      "visible": true,
+      "triangles_base_mesh": 164,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 84.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": false
+    },
+    {
+      "object": "V02_pouch_flap_1",
+      "type": "MESH",
+      "category": "pouch",
+      "visible": true,
+      "triangles_base_mesh": 164,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 84.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": false
+    },
+    {
+      "object": "V02_pouch_seam",
+      "type": "MESH",
+      "category": "pouch",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_pouch_seam.001",
+      "type": "MESH",
+      "category": "pouch",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_pouch_seam.002",
+      "type": "MESH",
+      "category": "pouch",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_pouch_seam.003",
+      "type": "MESH",
+      "category": "pouch",
+      "visible": true,
+      "triangles_base_mesh": 16,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 16.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V02_utility_pouch_-1",
+      "type": "MESH",
+      "category": "pouch",
+      "visible": true,
+      "triangles_base_mesh": 236,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 120.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": false
+    },
+    {
+      "object": "V02_utility_pouch_1",
+      "type": "MESH",
+      "category": "pouch",
+      "visible": true,
+      "triangles_base_mesh": 236,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 120.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": false
+    },
+    {
+      "object": "V03_helmet_buckle_latch_-1",
+      "type": "MESH",
+      "category": "helmet",
+      "visible": true,
+      "triangles_base_mesh": 108,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Head1": 56.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V03_helmet_buckle_latch_1",
+      "type": "MESH",
+      "category": "helmet",
+      "visible": true,
+      "triangles_base_mesh": 108,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Head1": 56.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V03_helmet_chin_saddle",
+      "type": "MESH",
+      "category": "helmet",
+      "visible": true,
+      "triangles_base_mesh": 660,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Head1": 332.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": false
+    },
+    {
+      "object": "V03_helmet_front_anchor_rivet_-1",
+      "type": "MESH",
+      "category": "helmet",
+      "visible": true,
+      "triangles_base_mesh": 108,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Head1": 56.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V03_helmet_front_anchor_rivet_1",
+      "type": "MESH",
+      "category": "helmet",
+      "visible": true,
+      "triangles_base_mesh": 108,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Head1": 56.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V03_helmet_front_suspension_-1",
+      "type": "MESH",
+      "category": "helmet",
+      "visible": true,
+      "triangles_base_mesh": 372,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Head1": 188.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": false
+    },
+    {
+      "object": "V03_helmet_front_suspension_1",
+      "type": "MESH",
+      "category": "helmet",
+      "visible": true,
+      "triangles_base_mesh": 372,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Head1": 188.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": false
+    },
+    {
+      "object": "V03_helmet_front_web_anchor_-1",
+      "type": "MESH",
+      "category": "helmet",
+      "visible": true,
+      "triangles_base_mesh": 108,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Head1": 56.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V03_helmet_front_web_anchor_1",
+      "type": "MESH",
+      "category": "helmet",
+      "visible": true,
+      "triangles_base_mesh": 108,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Head1": 56.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V03_helmet_jaw_branch_-1",
+      "type": "MESH",
+      "category": "helmet",
+      "visible": true,
+      "triangles_base_mesh": 372,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Head1": 188.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": false
+    },
+    {
+      "object": "V03_helmet_jaw_branch_1",
+      "type": "MESH",
+      "category": "helmet",
+      "visible": true,
+      "triangles_base_mesh": 372,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Head1": 188.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": false
+    },
+    {
+      "object": "V03_helmet_liner_pad_-1",
+      "type": "MESH",
+      "category": "helmet",
+      "visible": true,
+      "triangles_base_mesh": 108,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Head1": 56.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V03_helmet_liner_pad_-1.001",
+      "type": "MESH",
+      "category": "helmet",
+      "visible": true,
+      "triangles_base_mesh": 108,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Head1": 56.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V03_helmet_liner_pad_1",
+      "type": "MESH",
+      "category": "helmet",
+      "visible": true,
+      "triangles_base_mesh": 108,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Head1": 56.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V03_helmet_liner_pad_1.001",
+      "type": "MESH",
+      "category": "helmet",
+      "visible": true,
+      "triangles_base_mesh": 108,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Head1": 56.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V03_helmet_rear_anchor_rivet_-1",
+      "type": "MESH",
+      "category": "helmet",
+      "visible": true,
+      "triangles_base_mesh": 108,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Head1": 56.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V03_helmet_rear_anchor_rivet_1",
+      "type": "MESH",
+      "category": "helmet",
+      "visible": true,
+      "triangles_base_mesh": 108,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Head1": 56.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V03_helmet_rear_suspension_-1",
+      "type": "MESH",
+      "category": "helmet",
+      "visible": true,
+      "triangles_base_mesh": 372,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Head1": 188.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": false
+    },
+    {
+      "object": "V03_helmet_rear_suspension_1",
+      "type": "MESH",
+      "category": "helmet",
+      "visible": true,
+      "triangles_base_mesh": 372,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Head1": 188.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": false
+    },
+    {
+      "object": "V03_helmet_rear_web_anchor_-1",
+      "type": "MESH",
+      "category": "helmet",
+      "visible": true,
+      "triangles_base_mesh": 108,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Head1": 56.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V03_helmet_rear_web_anchor_1",
+      "type": "MESH",
+      "category": "helmet",
+      "visible": true,
+      "triangles_base_mesh": 108,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Head1": 56.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V03_helmet_side_buckle_-1",
+      "type": "MESH",
+      "category": "helmet",
+      "visible": true,
+      "triangles_base_mesh": 108,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Head1": 56.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V03_helmet_side_buckle_1",
+      "type": "MESH",
+      "category": "helmet",
+      "visible": true,
+      "triangles_base_mesh": 108,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Head1": 56.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": true
+    },
+    {
+      "object": "V03_knee_L_shin_mount_link",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 372,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_L_Calf": 188.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": false
+    },
+    {
+      "object": "V03_knee_L_shin_mount_link.001",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 372,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_L_Calf": 188.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": false
+    },
+    {
+      "object": "V03_knee_R_shin_mount_link",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 372,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_R_Calf": 188.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": false
+    },
+    {
+      "object": "V03_knee_R_shin_mount_link.001",
+      "type": "MESH",
+      "category": "knee",
+      "visible": true,
+      "triangles_base_mesh": 372,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_R_Calf": 188.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": false
+    },
+    {
+      "object": "V04_helmet_conformal_saddle",
+      "type": "MESH",
+      "category": "helmet",
+      "visible": true,
+      "triangles_base_mesh": 216,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Head1": 110.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": false
+    },
+    {
+      "object": "V04_helmet_optic_housing",
+      "type": "MESH",
+      "category": "helmet",
+      "visible": true,
+      "triangles_base_mesh": 316,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Head1": 160.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": false
+    },
+    {
+      "object": "V04_pouch_attachment_-1",
+      "type": "MESH",
+      "category": "pouch",
+      "visible": true,
+      "triangles_base_mesh": 156,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 80.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": false
+    },
+    {
+      "object": "V04_pouch_attachment_-1.001",
+      "type": "MESH",
+      "category": "pouch",
+      "visible": true,
+      "triangles_base_mesh": 156,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 80.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": false
+    },
+    {
+      "object": "V04_pouch_attachment_1",
+      "type": "MESH",
+      "category": "pouch",
+      "visible": true,
+      "triangles_base_mesh": 156,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 80.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": false
+    },
+    {
+      "object": "V04_pouch_attachment_1.001",
+      "type": "MESH",
+      "category": "pouch",
+      "visible": true,
+      "triangles_base_mesh": 156,
+      "armature_targets": [
+        "army_male_04_rig"
+      ],
+      "bone_weight_totals": {
+        "ValveBiped.Bip01_Spine2": 80.0
+      },
+      "bad_weights_base": 0,
+      "unweighted_base": 0,
+      "has_uv": false
+    }
+  ],
+  "categories_present": [
+    "belt",
+    "helmet",
+    "holster",
+    "knee",
+    "pouch",
+    "vest"
+  ],
+  "no_automatic_officer_rig_compatibility_claim": true
+}

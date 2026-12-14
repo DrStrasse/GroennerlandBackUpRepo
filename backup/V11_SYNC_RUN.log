@@ -1,0 +1,491 @@
+Updated Git hooks.
+Git LFS initialized.
+HASHED 100/3088 COPIED 1
+HASHED 200/3088 COPIED 1
+HASHED 300/3088 COPIED 1
+HASHED 400/3088 COPIED 1
+HASHED 500/3088 COPIED 1
+HASHED 600/3088 COPIED 46
+HASHED 700/3088 COPIED 146
+HASHED 800/3088 COPIED 246
+HASHED 900/3088 COPIED 346
+HASHED 1000/3088 COPIED 407
+HASHED 1100/3088 COPIED 407
+HASHED 1200/3088 COPIED 407
+HASHED 1300/3088 COPIED 407
+HASHED 1400/3088 COPIED 407
+HASHED 1500/3088 COPIED 407
+HASHED 1600/3088 COPIED 407
+HASHED 1700/3088 COPIED 407
+HASHED 1800/3088 COPIED 407
+HASHED 1900/3088 COPIED 407
+HASHED 2000/3088 COPIED 407
+HASHED 2100/3088 COPIED 407
+HASHED 2200/3088 COPIED 407
+HASHED 2300/3088 COPIED 416
+HASHED 2400/3088 COPIED 423
+HASHED 2500/3088 COPIED 423
+HASHED 2600/3088 COPIED 423
+HASHED 2700/3088 COPIED 423
+HASHED 2800/3088 COPIED 423
+HASHED 2900/3088 COPIED 423
+HASHED 3000/3088 COPIED 423
+"design/v10/V10_Working_models.zip" already supported
+Tracking "design/v11/V11_Source_workbench.zip"
+Tracking "design/v11/V11_Working_models.zip"
+"forces_output/army/army_workbench.blend" already supported
+"forces_output/cwtc/cwtc_workbench.blend" already supported
+"forces_output/orpo/orpo_workbench.blend" already supported
+Tracking "google_drive/CWTC SuperSoldier.zip"
+"google_drive/GroennerOfficersUndScientists.zip" already supported
+Tracking "google_drive/Groennerland Wehrmacht.zip"
+"groenner_output/AGroenner_workbench.blend" already supported
+"output/Groenner_SMD_workbench.blend" already supported
+"output/Groenner_SMD_workbench.blend1" already supported
+[main a931027] Back up all new V11 department uniforms, throat cleanup, Source workbenches, Crowbar and author notes
+ 428 files changed, 2776792 insertions(+), 15 deletions(-)
+ create mode 100644 backup/V10_SYNC_STATUS.json
+ create mode 100644 design/v11/MASTER_VERIFICATION.json
+ create mode 100644 design/v11/Preview.html
+ create mode 100644 design/v11/README.md
+ create mode 100644 design/v11/RELEASE_VERIFICATION.json
+ create mode 100644 design/v11/SOURCE_STATUS.md
+ create mode 100644 design/v11/V11_Source_workbench.zip
+ create mode 100644 design/v11/V11_Working_models.zip
+ create mode 100644 design/v11/army_office.blend
+ create mode 100644 design/v11/army_office_build.json
+ create mode 100644 design/v11/army_office_full.png
+ create mode 100644 design/v11/army_office_neck_clean.png
+ create mode 100644 design/v11/army_office_upper.png
+ create mode 100644 design/v11/army_parade.blend
+ create mode 100644 design/v11/army_parade_build.json
+ create mode 100644 design/v11/army_parade_full.png
+ create mode 100644 design/v11/army_parade_upper.png
+ create mode 100644 design/v11/crowbar_release.json
+ create mode 100644 design/v11/departments_pipeline.log
+ create mode 100644 design/v11/fg_office.blend
+ create mode 100644 design/v11/fg_office.log
+ create mode 100644 design/v11/fg_office_build.json
+ create mode 100644 design/v11/fg_office_full.png
+ create mode 100644 design/v11/fg_office_mp_side.png
+ create mode 100644 design/v11/fg_office_upper.png
+ create mode 100644 design/v11/fg_parade.blend
+ create mode 100644 design/v11/fg_parade_build.json
+ create mode 100644 design/v11/fg_parade_full.png
+ create mode 100644 design/v11/fg_parade_mp_side.png
+ create mode 100644 design/v11/fg_parade_upper.png
+ create mode 100644 design/v11/inspect.log
+ create mode 100644 design/v11/masters_audit.log
+ create mode 100644 design/v11/neck_before.png
+ create mode 100644 design/v11/neck_close_before.png
+ create mode 100644 design/v11/neck_close_no_edges.png
+ create mode 100644 design/v11/neck_components.json
+ create mode 100644 design/v11/neck_diagnosis.log
+ create mode 100644 design/v11/orpo_office.blend
+ create mode 100644 design/v11/orpo_office_build.json
+ create mode 100644 design/v11/orpo_office_full.png
+ create mode 100644 design/v11/orpo_office_upper.png
+ create mode 100644 design/v11/orpo_parade.blend
+ create mode 100644 design/v11/orpo_parade_build.json
+ create mode 100644 design/v11/orpo_parade_full.png
+ create mode 100644 design/v11/orpo_parade_upper.png
+ create mode 100644 design/v11/scene_inventory.json
+ create mode 100644 design/v11/sec_office.blend
+ create mode 100644 design/v11/sec_office_build.json
+ create mode 100644 design/v11/sec_office_full.png
+ create mode 100644 design/v11/sec_office_upper.png
+ create mode 100644 design/v11/sec_parade.blend
+ create mode 100644 design/v11/sec_parade_build.json
+ create mode 100644 design/v11/sec_parade_full.png
+ create mode 100644 design/v11/sec_parade_upper.png
+ create mode 100644 design/v11/source/ROUNDTRIP.json
+ create mode 100644 design/v11/source/VERIFICATION.json
+ create mode 100644 design/v11/source/army_office/body.smd
+ create mode 100644 design/v11/source/army_office/export_report.json
+ create mode 100644 design/v11/source/army_office/idle.smd
+ create mode 100644 design/v11/source/army_office/materials/models/groennerland/v11/army_office/palette.png
+ create mode 100644 design/v11/source/army_office/materials/models/groennerland/v11/army_office/palette.vmt
+ create mode 100644 design/v11/source/army_office/materials/models/groennerland/v11/army_office/palette.vtf
+ create mode 100644 design/v11/source/army_office/materials/models/groennerland/v11/army_office/tex_00.png
+ create mode 100644 design/v11/source/army_office/materials/models/groennerland/v11/army_office/tex_00.vmt
+ create mode 100644 design/v11/source/army_office/materials/models/groennerland/v11/army_office/tex_00.vtf
+ create mode 100644 design/v11/source/army_office/materials/models/groennerland/v11/army_office/tex_01.png
+ create mode 100644 design/v11/source/army_office/materials/models/groennerland/v11/army_office/tex_01.vmt
+ create mode 100644 design/v11/source/army_office/materials/models/groennerland/v11/army_office/tex_01.vtf
+ create mode 100644 design/v11/source/army_office/materials/models/groennerland/v11/army_office/tex_02.png
+ create mode 100644 design/v11/source/army_office/materials/models/groennerland/v11/army_office/tex_02.vmt
+ create mode 100644 design/v11/source/army_office/materials/models/groennerland/v11/army_office/tex_02.vtf
+ create mode 100644 design/v11/source/army_office/materials/models/groennerland/v11/army_office/tex_03.png
+ create mode 100644 design/v11/source/army_office/materials/models/groennerland/v11/army_office/tex_03.vmt
+ create mode 100644 design/v11/source/army_office/materials/models/groennerland/v11/army_office/tex_03.vtf
+ create mode 100644 design/v11/source/army_office/materials/models/groennerland/v11/army_office/tex_04.png
+ create mode 100644 design/v11/source/army_office/materials/models/groennerland/v11/army_office/tex_04.vmt
+ create mode 100644 design/v11/source/army_office/materials/models/groennerland/v11/army_office/tex_04.vtf
+ create mode 100644 design/v11/source/army_office/rank_00.smd
+ create mode 100644 design/v11/source/army_office/rank_01.smd
+ create mode 100644 design/v11/source/army_office/rank_02.smd
+ create mode 100644 design/v11/source/army_office/rank_03.smd
+ create mode 100644 design/v11/source/army_office/rank_04.smd
+ create mode 100644 design/v11/source/army_office/rank_05.smd
+ create mode 100644 design/v11/source/army_office/rank_06.smd
+ create mode 100644 design/v11/source/army_office/rank_07.smd
+ create mode 100644 design/v11/source/army_office/rank_08.smd
+ create mode 100644 design/v11/source/army_office/rank_09.smd
+ create mode 100644 design/v11/source/army_office/rank_10.smd
+ create mode 100644 design/v11/source/army_office/rank_11.smd
+ create mode 100644 design/v11/source/army_office/rank_12.smd
+ create mode 100644 design/v11/source/army_office/rank_13.smd
+ create mode 100644 design/v11/source/army_office/rank_14.smd
+ create mode 100644 design/v11/source/army_office/rank_15.smd
+ create mode 100644 design/v11/source/army_office/rank_16.smd
+ create mode 100644 design/v11/source/army_office/smd_roundtrip.json
+ create mode 100644 design/v11/source/army_office/static_verification.json
+ create mode 100644 design/v11/source/army_office/uniform_diagnostic.qc
+ create mode 100644 design/v11/source/army_office/uniform_selector_ALTERNATIVE.qc
+ create mode 100644 design/v11/source/army_office/weight_normalization.json
+ create mode 100644 design/v11/source/army_parade/body.smd
+ create mode 100644 design/v11/source/army_parade/export_report.json
+ create mode 100644 design/v11/source/army_parade/idle.smd
+ create mode 100644 design/v11/source/army_parade/materials/models/groennerland/v11/army_parade/palette.png
+ create mode 100644 design/v11/source/army_parade/materials/models/groennerland/v11/army_parade/palette.vmt
+ create mode 100644 design/v11/source/army_parade/materials/models/groennerland/v11/army_parade/palette.vtf
+ create mode 100644 design/v11/source/army_parade/materials/models/groennerland/v11/army_parade/tex_00.png
+ create mode 100644 design/v11/source/army_parade/materials/models/groennerland/v11/army_parade/tex_00.vmt
+ create mode 100644 design/v11/source/army_parade/materials/models/groennerland/v11/army_parade/tex_00.vtf
+ create mode 100644 design/v11/source/army_parade/materials/models/groennerland/v11/army_parade/tex_01.png
+ create mode 100644 design/v11/source/army_parade/materials/models/groennerland/v11/army_parade/tex_01.vmt
+ create mode 100644 design/v11/source/army_parade/materials/models/groennerland/v11/army_parade/tex_01.vtf
+ create mode 100644 design/v11/source/army_parade/materials/models/groennerland/v11/army_parade/tex_02.png
+ create mode 100644 design/v11/source/army_parade/materials/models/groennerland/v11/army_parade/tex_02.vmt
+ create mode 100644 design/v11/source/army_parade/materials/models/groennerland/v11/army_parade/tex_02.vtf
+ create mode 100644 design/v11/source/army_parade/materials/models/groennerland/v11/army_parade/tex_03.png
+ create mode 100644 design/v11/source/army_parade/materials/models/groennerland/v11/army_parade/tex_03.vmt
+ create mode 100644 design/v11/source/army_parade/materials/models/groennerland/v11/army_parade/tex_03.vtf
+ create mode 100644 design/v11/source/army_parade/rank_00.smd
+ create mode 100644 design/v11/source/army_parade/rank_01.smd
+ create mode 100644 design/v11/source/army_parade/rank_02.smd
+ create mode 100644 design/v11/source/army_parade/rank_03.smd
+ create mode 100644 design/v11/source/army_parade/rank_04.smd
+ create mode 100644 design/v11/source/army_parade/rank_05.smd
+ create mode 100644 design/v11/source/army_parade/rank_06.smd
+ create mode 100644 design/v11/source/army_parade/rank_07.smd
+ create mode 100644 design/v11/source/army_parade/rank_08.smd
+ create mode 100644 design/v11/source/army_parade/rank_09.smd
+ create mode 100644 design/v11/source/army_parade/rank_10.smd
+ create mode 100644 design/v11/source/army_parade/rank_11.smd
+ create mode 100644 design/v11/source/army_parade/rank_12.smd
+ create mode 100644 design/v11/source/army_parade/rank_13.smd
+ create mode 100644 design/v11/source/army_parade/rank_14.smd
+ create mode 100644 design/v11/source/army_parade/rank_15.smd
+ create mode 100644 design/v11/source/army_parade/rank_16.smd
+ create mode 100644 design/v11/source/army_parade/smd_roundtrip.json
+ create mode 100644 design/v11/source/army_parade/static_verification.json
+ create mode 100644 design/v11/source/army_parade/uniform_diagnostic.qc
+ create mode 100644 design/v11/source/army_parade/uniform_selector_ALTERNATIVE.qc
+ create mode 100644 design/v11/source/army_parade/weight_normalization.json
+ create mode 100644 design/v11/source/compile_all.ps1
+ create mode 100644 design/v11/source/fg_office/body.smd
+ create mode 100644 design/v11/source/fg_office/export_report.json
+ create mode 100644 design/v11/source/fg_office/idle.smd
+ create mode 100644 design/v11/source/fg_office/materials/models/groennerland/v11/fg_office/palette.png
+ create mode 100644 design/v11/source/fg_office/materials/models/groennerland/v11/fg_office/palette.vmt
+ create mode 100644 design/v11/source/fg_office/materials/models/groennerland/v11/fg_office/palette.vtf
+ create mode 100644 design/v11/source/fg_office/materials/models/groennerland/v11/fg_office/tex_00.png
+ create mode 100644 design/v11/source/fg_office/materials/models/groennerland/v11/fg_office/tex_00.vmt
+ create mode 100644 design/v11/source/fg_office/materials/models/groennerland/v11/fg_office/tex_00.vtf
+ create mode 100644 design/v11/source/fg_office/materials/models/groennerland/v11/fg_office/tex_01.png
+ create mode 100644 design/v11/source/fg_office/materials/models/groennerland/v11/fg_office/tex_01.vmt
+ create mode 100644 design/v11/source/fg_office/materials/models/groennerland/v11/fg_office/tex_01.vtf
+ create mode 100644 design/v11/source/fg_office/materials/models/groennerland/v11/fg_office/tex_02.png
+ create mode 100644 design/v11/source/fg_office/materials/models/groennerland/v11/fg_office/tex_02.vmt
+ create mode 100644 design/v11/source/fg_office/materials/models/groennerland/v11/fg_office/tex_02.vtf
+ create mode 100644 design/v11/source/fg_office/materials/models/groennerland/v11/fg_office/tex_03.png
+ create mode 100644 design/v11/source/fg_office/materials/models/groennerland/v11/fg_office/tex_03.vmt
+ create mode 100644 design/v11/source/fg_office/materials/models/groennerland/v11/fg_office/tex_03.vtf
+ create mode 100644 design/v11/source/fg_office/materials/models/groennerland/v11/fg_office/tex_04.png
+ create mode 100644 design/v11/source/fg_office/materials/models/groennerland/v11/fg_office/tex_04.vmt
+ create mode 100644 design/v11/source/fg_office/materials/models/groennerland/v11/fg_office/tex_04.vtf
+ create mode 100644 design/v11/source/fg_office/materials/models/groennerland/v11/fg_office/tex_05.png
+ create mode 100644 design/v11/source/fg_office/materials/models/groennerland/v11/fg_office/tex_05.vmt
+ create mode 100644 design/v11/source/fg_office/materials/models/groennerland/v11/fg_office/tex_05.vtf
+ create mode 100644 design/v11/source/fg_office/rank_00.smd
+ create mode 100644 design/v11/source/fg_office/rank_01.smd
+ create mode 100644 design/v11/source/fg_office/rank_02.smd
+ create mode 100644 design/v11/source/fg_office/rank_03.smd
+ create mode 100644 design/v11/source/fg_office/rank_04.smd
+ create mode 100644 design/v11/source/fg_office/rank_05.smd
+ create mode 100644 design/v11/source/fg_office/rank_06.smd
+ create mode 100644 design/v11/source/fg_office/rank_07.smd
+ create mode 100644 design/v11/source/fg_office/rank_08.smd
+ create mode 100644 design/v11/source/fg_office/rank_09.smd
+ create mode 100644 design/v11/source/fg_office/rank_10.smd
+ create mode 100644 design/v11/source/fg_office/rank_11.smd
+ create mode 100644 design/v11/source/fg_office/rank_12.smd
+ create mode 100644 design/v11/source/fg_office/rank_13.smd
+ create mode 100644 design/v11/source/fg_office/rank_14.smd
+ create mode 100644 design/v11/source/fg_office/rank_15.smd
+ create mode 100644 design/v11/source/fg_office/rank_16.smd
+ create mode 100644 design/v11/source/fg_office/smd_roundtrip.json
+ create mode 100644 design/v11/source/fg_office/static_verification.json
+ create mode 100644 design/v11/source/fg_office/uniform_diagnostic.qc
+ create mode 100644 design/v11/source/fg_office/uniform_selector_ALTERNATIVE.qc
+ create mode 100644 design/v11/source/fg_office/weight_normalization.json
+ create mode 100644 design/v11/source/fg_parade/body.smd
+ create mode 100644 design/v11/source/fg_parade/export_report.json
+ create mode 100644 design/v11/source/fg_parade/idle.smd
+ create mode 100644 design/v11/source/fg_parade/materials/models/groennerland/v11/fg_parade/palette.png
+ create mode 100644 design/v11/source/fg_parade/materials/models/groennerland/v11/fg_parade/palette.vmt
+ create mode 100644 design/v11/source/fg_parade/materials/models/groennerland/v11/fg_parade/palette.vtf
+ create mode 100644 design/v11/source/fg_parade/materials/models/groennerland/v11/fg_parade/tex_00.png
+ create mode 100644 design/v11/source/fg_parade/materials/models/groennerland/v11/fg_parade/tex_00.vmt
+ create mode 100644 design/v11/source/fg_parade/materials/models/groennerland/v11/fg_parade/tex_00.vtf
+ create mode 100644 design/v11/source/fg_parade/materials/models/groennerland/v11/fg_parade/tex_01.png
+ create mode 100644 design/v11/source/fg_parade/materials/models/groennerland/v11/fg_parade/tex_01.vmt
+ create mode 100644 design/v11/source/fg_parade/materials/models/groennerland/v11/fg_parade/tex_01.vtf
+ create mode 100644 design/v11/source/fg_parade/materials/models/groennerland/v11/fg_parade/tex_02.png
+ create mode 100644 design/v11/source/fg_parade/materials/models/groennerland/v11/fg_parade/tex_02.vmt
+ create mode 100644 design/v11/source/fg_parade/materials/models/groennerland/v11/fg_parade/tex_02.vtf
+ create mode 100644 design/v11/source/fg_parade/materials/models/groennerland/v11/fg_parade/tex_03.png
+ create mode 100644 design/v11/source/fg_parade/materials/models/groennerland/v11/fg_parade/tex_03.vmt
+ create mode 100644 design/v11/source/fg_parade/materials/models/groennerland/v11/fg_parade/tex_03.vtf
+ create mode 100644 design/v11/source/fg_parade/materials/models/groennerland/v11/fg_parade/tex_04.png
+ create mode 100644 design/v11/source/fg_parade/materials/models/groennerland/v11/fg_parade/tex_04.vmt
+ create mode 100644 design/v11/source/fg_parade/materials/models/groennerland/v11/fg_parade/tex_04.vtf
+ create mode 100644 design/v11/source/fg_parade/rank_00.smd
+ create mode 100644 design/v11/source/fg_parade/rank_01.smd
+ create mode 100644 design/v11/source/fg_parade/rank_02.smd
+ create mode 100644 design/v11/source/fg_parade/rank_03.smd
+ create mode 100644 design/v11/source/fg_parade/rank_04.smd
+ create mode 100644 design/v11/source/fg_parade/rank_05.smd
+ create mode 100644 design/v11/source/fg_parade/rank_06.smd
+ create mode 100644 design/v11/source/fg_parade/rank_07.smd
+ create mode 100644 design/v11/source/fg_parade/rank_08.smd
+ create mode 100644 design/v11/source/fg_parade/rank_09.smd
+ create mode 100644 design/v11/source/fg_parade/rank_10.smd
+ create mode 100644 design/v11/source/fg_parade/rank_11.smd
+ create mode 100644 design/v11/source/fg_parade/rank_12.smd
+ create mode 100644 design/v11/source/fg_parade/rank_13.smd
+ create mode 100644 design/v11/source/fg_parade/rank_14.smd
+ create mode 100644 design/v11/source/fg_parade/rank_15.smd
+ create mode 100644 design/v11/source/fg_parade/rank_16.smd
+ create mode 100644 design/v11/source/fg_parade/smd_roundtrip.json
+ create mode 100644 design/v11/source/fg_parade/static_verification.json
+ create mode 100644 design/v11/source/fg_parade/uniform_diagnostic.qc
+ create mode 100644 design/v11/source/fg_parade/uniform_selector_ALTERNATIVE.qc
+ create mode 100644 design/v11/source/fg_parade/weight_normalization.json
+ create mode 100644 design/v11/source/orpo_office/body.smd
+ create mode 100644 design/v11/source/orpo_office/export_report.json
+ create mode 100644 design/v11/source/orpo_office/idle.smd
+ create mode 100644 design/v11/source/orpo_office/materials/models/groennerland/v11/orpo_office/palette.png
+ create mode 100644 design/v11/source/orpo_office/materials/models/groennerland/v11/orpo_office/palette.vmt
+ create mode 100644 design/v11/source/orpo_office/materials/models/groennerland/v11/orpo_office/palette.vtf
+ create mode 100644 design/v11/source/orpo_office/materials/models/groennerland/v11/orpo_office/tex_00.png
+ create mode 100644 design/v11/source/orpo_office/materials/models/groennerland/v11/orpo_office/tex_00.vmt
+ create mode 100644 design/v11/source/orpo_office/materials/models/groennerland/v11/orpo_office/tex_00.vtf
+ create mode 100644 design/v11/source/orpo_office/materials/models/groennerland/v11/orpo_office/tex_01.png
+ create mode 100644 design/v11/source/orpo_office/materials/models/groennerland/v11/orpo_office/tex_01.vmt
+ create mode 100644 design/v11/source/orpo_office/materials/models/groennerland/v11/orpo_office/tex_01.vtf
+ create mode 100644 design/v11/source/orpo_office/materials/models/groennerland/v11/orpo_office/tex_02.png
+ create mode 100644 design/v11/source/orpo_office/materials/models/groennerland/v11/orpo_office/tex_02.vmt
+ create mode 100644 design/v11/source/orpo_office/materials/models/groennerland/v11/orpo_office/tex_02.vtf
+ create mode 100644 design/v11/source/orpo_office/materials/models/groennerland/v11/orpo_office/tex_03.png
+ create mode 100644 design/v11/source/orpo_office/materials/models/groennerland/v11/orpo_office/tex_03.vmt
+ create mode 100644 design/v11/source/orpo_office/materials/models/groennerland/v11/orpo_office/tex_03.vtf
+ create mode 100644 design/v11/source/orpo_office/materials/models/groennerland/v11/orpo_office/tex_04.png
+ create mode 100644 design/v11/source/orpo_office/materials/models/groennerland/v11/orpo_office/tex_04.vmt
+ create mode 100644 design/v11/source/orpo_office/materials/models/groennerland/v11/orpo_office/tex_04.vtf
+ create mode 100644 design/v11/source/orpo_office/rank_00.smd
+ create mode 100644 design/v11/source/orpo_office/rank_01.smd
+ create mode 100644 design/v11/source/orpo_office/rank_02.smd
+ create mode 100644 design/v11/source/orpo_office/rank_03.smd
+ create mode 100644 design/v11/source/orpo_office/rank_04.smd
+ create mode 100644 design/v11/source/orpo_office/rank_05.smd
+ create mode 100644 design/v11/source/orpo_office/rank_06.smd
+ create mode 100644 design/v11/source/orpo_office/rank_07.smd
+ create mode 100644 design/v11/source/orpo_office/rank_08.smd
+ create mode 100644 design/v11/source/orpo_office/rank_09.smd
+ create mode 100644 design/v11/source/orpo_office/rank_10.smd
+ create mode 100644 design/v11/source/orpo_office/rank_11.smd
+ create mode 100644 design/v11/source/orpo_office/rank_12.smd
+ create mode 100644 design/v11/source/orpo_office/rank_13.smd
+ create mode 100644 design/v11/source/orpo_office/rank_14.smd
+ create mode 100644 design/v11/source/orpo_office/rank_15.smd
+ create mode 100644 design/v11/source/orpo_office/rank_16.smd
+ create mode 100644 design/v11/source/orpo_office/smd_roundtrip.json
+ create mode 100644 design/v11/source/orpo_office/static_verification.json
+ create mode 100644 design/v11/source/orpo_office/uniform_diagnostic.qc
+ create mode 100644 design/v11/source/orpo_office/uniform_selector_ALTERNATIVE.qc
+ create mode 100644 design/v11/source/orpo_office/weight_normalization.json
+ create mode 100644 design/v11/source/orpo_parade/body.smd
+ create mode 100644 design/v11/source/orpo_parade/export_report.json
+ create mode 100644 design/v11/source/orpo_parade/idle.smd
+ create mode 100644 design/v11/source/orpo_parade/materials/models/groennerland/v11/orpo_parade/palette.png
+ create mode 100644 design/v11/source/orpo_parade/materials/models/groennerland/v11/orpo_parade/palette.vmt
+ create mode 100644 design/v11/source/orpo_parade/materials/models/groennerland/v11/orpo_parade/palette.vtf
+ create mode 100644 design/v11/source/orpo_parade/materials/models/groennerland/v11/orpo_parade/tex_00.png
+ create mode 100644 design/v11/source/orpo_parade/materials/models/groennerland/v11/orpo_parade/tex_00.vmt
+ create mode 100644 design/v11/source/orpo_parade/materials/models/groennerland/v11/orpo_parade/tex_00.vtf
+ create mode 100644 design/v11/source/orpo_parade/materials/models/groennerland/v11/orpo_parade/tex_01.png
+ create mode 100644 design/v11/source/orpo_parade/materials/models/groennerland/v11/orpo_parade/tex_01.vmt
+ create mode 100644 design/v11/source/orpo_parade/materials/models/groennerland/v11/orpo_parade/tex_01.vtf
+ create mode 100644 design/v11/source/orpo_parade/materials/models/groennerland/v11/orpo_parade/tex_02.png
+ create mode 100644 design/v11/source/orpo_parade/materials/models/groennerland/v11/orpo_parade/tex_02.vmt
+ create mode 100644 design/v11/source/orpo_parade/materials/models/groennerland/v11/orpo_parade/tex_02.vtf
+ create mode 100644 design/v11/source/orpo_parade/materials/models/groennerland/v11/orpo_parade/tex_03.png
+ create mode 100644 design/v11/source/orpo_parade/materials/models/groennerland/v11/orpo_parade/tex_03.vmt
+ create mode 100644 design/v11/source/orpo_parade/materials/models/groennerland/v11/orpo_parade/tex_03.vtf
+ create mode 100644 design/v11/source/orpo_parade/rank_00.smd
+ create mode 100644 design/v11/source/orpo_parade/rank_01.smd
+ create mode 100644 design/v11/source/orpo_parade/rank_02.smd
+ create mode 100644 design/v11/source/orpo_parade/rank_03.smd
+ create mode 100644 design/v11/source/orpo_parade/rank_04.smd
+ create mode 100644 design/v11/source/orpo_parade/rank_05.smd
+ create mode 100644 design/v11/source/orpo_parade/rank_06.smd
+ create mode 100644 design/v11/source/orpo_parade/rank_07.smd
+ create mode 100644 design/v11/source/orpo_parade/rank_08.smd
+ create mode 100644 design/v11/source/orpo_parade/rank_09.smd
+ create mode 100644 design/v11/source/orpo_parade/rank_10.smd
+ create mode 100644 design/v11/source/orpo_parade/rank_11.smd
+ create mode 100644 design/v11/source/orpo_parade/rank_12.smd
+ create mode 100644 design/v11/source/orpo_parade/rank_13.smd
+ create mode 100644 design/v11/source/orpo_parade/rank_14.smd
+ create mode 100644 design/v11/source/orpo_parade/rank_15.smd
+ create mode 100644 design/v11/source/orpo_parade/rank_16.smd
+ create mode 100644 design/v11/source/orpo_parade/smd_roundtrip.json
+ create mode 100644 design/v11/source/orpo_parade/static_verification.json
+ create mode 100644 design/v11/source/orpo_parade/uniform_diagnostic.qc
+ create mode 100644 design/v11/source/orpo_parade/uniform_selector_ALTERNATIVE.qc
+ create mode 100644 design/v11/source/orpo_parade/weight_normalization.json
+ create mode 100644 design/v11/source/sec_office/body.smd
+ create mode 100644 design/v11/source/sec_office/export_report.json
+ create mode 100644 design/v11/source/sec_office/idle.smd
+ create mode 100644 design/v11/source/sec_office/materials/models/groennerland/v11/sec_office/palette.png
+ create mode 100644 design/v11/source/sec_office/materials/models/groennerland/v11/sec_office/palette.vmt
+ create mode 100644 design/v11/source/sec_office/materials/models/groennerland/v11/sec_office/palette.vtf
+ create mode 100644 design/v11/source/sec_office/materials/models/groennerland/v11/sec_office/tex_00.png
+ create mode 100644 design/v11/source/sec_office/materials/models/groennerland/v11/sec_office/tex_00.vmt
+ create mode 100644 design/v11/source/sec_office/materials/models/groennerland/v11/sec_office/tex_00.vtf
+ create mode 100644 design/v11/source/sec_office/materials/models/groennerland/v11/sec_office/tex_01.png
+ create mode 100644 design/v11/source/sec_office/materials/models/groennerland/v11/sec_office/tex_01.vmt
+ create mode 100644 design/v11/source/sec_office/materials/models/groennerland/v11/sec_office/tex_01.vtf
+ create mode 100644 design/v11/source/sec_office/materials/models/groennerland/v11/sec_office/tex_02.png
+ create mode 100644 design/v11/source/sec_office/materials/models/groennerland/v11/sec_office/tex_02.vmt
+ create mode 100644 design/v11/source/sec_office/materials/models/groennerland/v11/sec_office/tex_02.vtf
+ create mode 100644 design/v11/source/sec_office/materials/models/groennerland/v11/sec_office/tex_03.png
+ create mode 100644 design/v11/source/sec_office/materials/models/groennerland/v11/sec_office/tex_03.vmt
+ create mode 100644 design/v11/source/sec_office/materials/models/groennerland/v11/sec_office/tex_03.vtf
+ create mode 100644 design/v11/source/sec_office/materials/models/groennerland/v11/sec_office/tex_04.png
+ create mode 100644 design/v11/source/sec_office/materials/models/groennerland/v11/sec_office/tex_04.vmt
+ create mode 100644 design/v11/source/sec_office/materials/models/groennerland/v11/sec_office/tex_04.vtf
+ create mode 100644 design/v11/source/sec_office/rank_00.smd
+ create mode 100644 design/v11/source/sec_office/rank_01.smd
+ create mode 100644 design/v11/source/sec_office/rank_02.smd
+ create mode 100644 design/v11/source/sec_office/rank_03.smd
+ create mode 100644 design/v11/source/sec_office/rank_04.smd
+ create mode 100644 design/v11/source/sec_office/rank_05.smd
+ create mode 100644 design/v11/source/sec_office/rank_06.smd
+ create mode 100644 design/v11/source/sec_office/rank_07.smd
+ create mode 100644 design/v11/source/sec_office/rank_08.smd
+ create mode 100644 design/v11/source/sec_office/rank_09.smd
+ create mode 100644 design/v11/source/sec_office/rank_10.smd
+ create mode 100644 design/v11/source/sec_office/rank_11.smd
+ create mode 100644 design/v11/source/sec_office/rank_12.smd
+ create mode 100644 design/v11/source/sec_office/rank_13.smd
+ create mode 100644 design/v11/source/sec_office/rank_14.smd
+ create mode 100644 design/v11/source/sec_office/rank_15.smd
+ create mode 100644 design/v11/source/sec_office/rank_16.smd
+ create mode 100644 design/v11/source/sec_office/smd_roundtrip.json
+ create mode 100644 design/v11/source/sec_office/static_verification.json
+ create mode 100644 design/v11/source/sec_office/uniform_diagnostic.qc
+ create mode 100644 design/v11/source/sec_office/uniform_selector_ALTERNATIVE.qc
+ create mode 100644 design/v11/source/sec_office/weight_normalization.json
+ create mode 100644 design/v11/source/sec_parade/body.smd
+ create mode 100644 design/v11/source/sec_parade/export_report.json
+ create mode 100644 design/v11/source/sec_parade/idle.smd
+ create mode 100644 design/v11/source/sec_parade/materials/models/groennerland/v11/sec_parade/palette.png
+ create mode 100644 design/v11/source/sec_parade/materials/models/groennerland/v11/sec_parade/palette.vmt
+ create mode 100644 design/v11/source/sec_parade/materials/models/groennerland/v11/sec_parade/palette.vtf
+ create mode 100644 design/v11/source/sec_parade/materials/models/groennerland/v11/sec_parade/tex_00.png
+ create mode 100644 design/v11/source/sec_parade/materials/models/groennerland/v11/sec_parade/tex_00.vmt
+ create mode 100644 design/v11/source/sec_parade/materials/models/groennerland/v11/sec_parade/tex_00.vtf
+ create mode 100644 design/v11/source/sec_parade/materials/models/groennerland/v11/sec_parade/tex_01.png
+ create mode 100644 design/v11/source/sec_parade/materials/models/groennerland/v11/sec_parade/tex_01.vmt
+ create mode 100644 design/v11/source/sec_parade/materials/models/groennerland/v11/sec_parade/tex_01.vtf
+ create mode 100644 design/v11/source/sec_parade/materials/models/groennerland/v11/sec_parade/tex_02.png
+ create mode 100644 design/v11/source/sec_parade/materials/models/groennerland/v11/sec_parade/tex_02.vmt
+ create mode 100644 design/v11/source/sec_parade/materials/models/groennerland/v11/sec_parade/tex_02.vtf
+ create mode 100644 design/v11/source/sec_parade/materials/models/groennerland/v11/sec_parade/tex_03.png
+ create mode 100644 design/v11/source/sec_parade/materials/models/groennerland/v11/sec_parade/tex_03.vmt
+ create mode 100644 design/v11/source/sec_parade/materials/models/groennerland/v11/sec_parade/tex_03.vtf
+ create mode 100644 design/v11/source/sec_parade/rank_00.smd
+ create mode 100644 design/v11/source/sec_parade/rank_01.smd
+ create mode 100644 design/v11/source/sec_parade/rank_02.smd
+ create mode 100644 design/v11/source/sec_parade/rank_03.smd
+ create mode 100644 design/v11/source/sec_parade/rank_04.smd
+ create mode 100644 design/v11/source/sec_parade/rank_05.smd
+ create mode 100644 design/v11/source/sec_parade/rank_06.smd
+ create mode 100644 design/v11/source/sec_parade/rank_07.smd
+ create mode 100644 design/v11/source/sec_parade/rank_08.smd
+ create mode 100644 design/v11/source/sec_parade/rank_09.smd
+ create mode 100644 design/v11/source/sec_parade/rank_10.smd
+ create mode 100644 design/v11/source/sec_parade/rank_11.smd
+ create mode 100644 design/v11/source/sec_parade/rank_12.smd
+ create mode 100644 design/v11/source/sec_parade/rank_13.smd
+ create mode 100644 design/v11/source/sec_parade/rank_14.smd
+ create mode 100644 design/v11/source/sec_parade/rank_15.smd
+ create mode 100644 design/v11/source/sec_parade/rank_16.smd
+ create mode 100644 design/v11/source/sec_parade/smd_roundtrip.json
+ create mode 100644 design/v11/source/sec_parade/static_verification.json
+ create mode 100644 design/v11/source/sec_parade/uniform_diagnostic.qc
+ create mode 100644 design/v11/source/sec_parade/uniform_selector_ALTERNATIVE.qc
+ create mode 100644 design/v11/source/sec_parade/weight_normalization.json
+ create mode 100644 design/v11/source/switch_rank.lua
+ create mode 100644 design/v11/source_army_office.log
+ create mode 100644 design/v11/source_army_parade.log
+ create mode 100644 design/v11/source_fg_office.log
+ create mode 100644 design/v11/source_fg_parade.log
+ create mode 100644 design/v11/source_orpo_office.log
+ create mode 100644 design/v11/source_orpo_parade.log
+ create mode 100644 design/v11/source_probe.log
+ create mode 100644 design/v11/source_roundtrip.log
+ create mode 100644 design/v11/source_sec_office.log
+ create mode 100644 design/v11/source_sec_parade.log
+ create mode 100644 design/v11/static_eye_bake.log
+ create mode 100644 scripts/audit_masters_v11.py
+ create mode 100644 scripts/bake_static_eyes_v11.py
+ create mode 100644 scripts/build_departments_v11.py
+ create mode 100644 scripts/diagnose_neck_v11.py
+ create mode 100644 scripts/finalize_eye_uvs_v11.py
+ create mode 100644 scripts/inspect_uniform_v11.py
+ create mode 100644 scripts/normalize_export_weights_v11.py
+ create mode 100644 scripts/package_departments_v11.py
+ create mode 100644 scripts/prepare_source_v11.py
+ create mode 100644 scripts/roundtrip_source_v11.py
+ create mode 100644 scripts/run_source_v11.py
+ create mode 100644 scripts/sync_github_v11.py
+ create mode 100644 scripts/test_bst_v11.py
+ create mode 100644 scripts/validate_source_v11.py
+ create mode 100644 tools/Crowbar_0.74/Crowbar_2023-02-16_0.74.7z
+ create mode 100644 tools/Crowbar_0.74/app/Crowbar.exe
+V11_ASSET_COMMIT a931027f0050b6883b172ad51dc8111fd7d8399a
+Uploading LFS objects: 100% (62/62), 431 MB | 19 MB/s, done.
+To github.com:DrStrasse/GroennerlandBackUpRepo.git
+   c8da064..a931027  main -> main
+REMOTE_LFS_AVAILABLE 100/841
+REMOTE_LFS_AVAILABLE 200/841
+REMOTE_LFS_AVAILABLE 300/841
+REMOTE_LFS_AVAILABLE 400/841
+REMOTE_LFS_AVAILABLE 500/841
+REMOTE_LFS_AVAILABLE 600/841
+REMOTE_LFS_AVAILABLE 700/841
+REMOTE_LFS_AVAILABLE 800/841
+REMOTE_LFS_AVAILABLE 841/841
+Git LFS fsck OK
+MANIFEST_COMMITTED_HASHES_OK 3088 plain 2039 lfs_paths 1049
+[main c614958] Record verified V11 remote backup, full inventory and sync receipt
+ 5 files changed, 56 insertions(+), 18 deletions(-)
+ create mode 100644 backup/V11_SYNC_VERIFICATION.json
+To github.com:DrStrasse/GroennerlandBackUpRepo.git
+   a931027..c614958  main -> main
+MANIFEST_COMMITTED_HASHES_OK 3088 plain 2039 lfs_paths 1049
+V11_GITHUB_SYNC_VERIFIED c61495886ab29d696293994e57fee05d0ee0ee2a

@@ -7,3 +7,7 @@
 - Actual MDL test script: `/home/user/scripts/test_source_import.py`; log: `/home/user/tools/import_test.log`.
 - male_04.mdl import completed: 35 meshes, 1 armature, 25844 vertices; 53 material datablocks, 81 image datablocks including startup data. Some external textures absent (Engine/eye-cornea, models/body/mp_arm); detailblendmode 14 shader handler error in log. Full material/render parity NOT established.
 - No Crowbar decompilation or Source recompilation performed. No modified user models saved. Original extracted models remain in `/home/user/models_source/GroennerOfficersUndScientists`.
+
+
+## V12 recovery update
+Actual install archives are now preserved under `tools/packages/`; hashes in `toolchain/LOCK.json`. Start with `toolchain/NEXT_AGENT.md` and `toolchain/README.md`. Matching game studiomdl remains external; Crowbar is cached but GUI/rootless execution is not validated. See the latest canonical memory for limits, skeleton and release blockers.

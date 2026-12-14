@@ -1,13 +1,1698 @@
 {
   "date": "2026-12-14",
   "repository": "DrStrasse/GroennerlandBackUpRepo",
-  "file_count": 3088,
-  "bytes_total": 3429423112,
+  "file_count": 3546,
+  "bytes_total": 4450991056,
   "files": [
     {
       "path": "GROENNERLAND_MEMORY.md",
-      "bytes": 174339,
-      "sha256": "68aff15f23be28943aadbe5bf96a5c9b0e5ecc840f52b33d793f5e99f400dff3"
+      "bytes": 189444,
+      "sha256": "fcb369c6cd2e6f2d5e7146fc07ed604055cd07ae4f78e2af5b7fdf477dea8702"
+    },
+    {
+      "path": "toolchain/ARCHIVES.json",
+      "bytes": 1331,
+      "sha256": "f5904c967933b0ed7015a4a06ec519786c8dad61f2a7680f368bb5b3fe6c4f3e"
+    },
+    {
+      "path": "toolchain/BLENDER_SOURCE.json",
+      "bytes": 325,
+      "sha256": "640583d083bfe862e1f7fa03237662579fc7c60c99e0c7b798a732c38cd99a65"
+    },
+    {
+      "path": "toolchain/Dockerfile",
+      "bytes": 869,
+      "sha256": "d2e1356ee6a0bcc37da5805f7058390516764ca85349de4c9b2bc9e7a019a70c"
+    },
+    {
+      "path": "toolchain/LOCK.json",
+      "bytes": 21157,
+      "sha256": "b9df2dcf38dca218a0ed273c7c29f2d049f99f3444e817b599d337ff6b5ad613"
+    },
+    {
+      "path": "toolchain/NEXT_AGENT.md",
+      "bytes": 4414,
+      "sha256": "a2ac36fc5efb4ff4445a1117b78f67e3071429f9b7c858eb9d2ce5a748adcac5"
+    },
+    {
+      "path": "toolchain/README.md",
+      "bytes": 4583,
+      "sha256": "6131b6e9ed8af917cc21fc26c7f80e194dad09f3964299f119ed067b6d057b64"
+    },
+    {
+      "path": "toolchain/SOURCES.md",
+      "bytes": 3314,
+      "sha256": "ddfdf8abe6ae935b372ef1f7228db044b2e96977566ed5f1d83e13a4e36d5d6d"
+    },
+    {
+      "path": "toolchain/WINE_PACKAGES.json",
+      "bytes": 22020,
+      "sha256": "286412812a50ab19256ea291018e4f3776a16888e37c872f47967e04e16b3567"
+    },
+    {
+      "path": "toolchain/compiler_paths.example.json",
+      "bytes": 406,
+      "sha256": "c859f8fc0e54f774b8d4f5a4d1cb6290cceb3a2e5348d0881fa64aba2c3eeb5c"
+    },
+    {
+      "path": "toolchain/requirements.txt",
+      "bytes": 58,
+      "sha256": "21aa237ee660919a93cd782f8c866a28430d66770a1ad9858cce3be5f0cacfad"
+    },
+    {
+      "path": "toolchain/restore.py",
+      "bytes": 2096,
+      "sha256": "9edf2f1f518222a0a3683c57b49509bdfcd2f619f1de0e192e3663e5cac67293"
+    },
+    {
+      "path": "toolchain/wine_rootless_experimental.sh",
+      "bytes": 504,
+      "sha256": "d736e21655d498588977a03c627ede1343b121293b2701e48a766f38906c3ea5"
+    },
+    {
+      "path": "source/README.md",
+      "bytes": 317,
+      "sha256": "d1ca000542164f43e61a44381935a22eb4e2182ec8a47286f7d3099c10b01853"
+    },
+    {
+      "path": "source/policy.json",
+      "bytes": 2682,
+      "sha256": "085ada95e02b0bc4a64f9fb5679aef33b498857fd00c902006d2ea8848369058"
+    },
+    {
+      "path": "source/project.json",
+      "bytes": 2785,
+      "sha256": "82600ca22d6d60531a26f846307d515bc5f592808e156fd664a3483def9549f4"
+    },
+    {
+      "path": "source/materialsrc/humans/male_04/army/office/palette.png",
+      "bytes": 1323,
+      "sha256": "2309e7cd3769ffb11a98d7ca76826bcb14a33c5c664e4c0fcac9a34afc4cdead"
+    },
+    {
+      "path": "source/materialsrc/humans/male_04/army/office/tex_00.png",
+      "bytes": 697572,
+      "sha256": "b81c6bd37d2b6f25981c00047bc6c2946c9f631991d85cb97ce9fb7c7f575a66"
+    },
+    {
+      "path": "source/materialsrc/humans/male_04/army/office/tex_01.png",
+      "bytes": 746452,
+      "sha256": "e270334bffb3b35054279003a254757479f5bfebf3e78ebfe15751e914bba064"
+    },
+    {
+      "path": "source/materialsrc/humans/male_04/army/office/tex_02.png",
+      "bytes": 36794,
+      "sha256": "804db30947bea963a741c67cc1d9844f6d5a2e3e81210ecc2d64824e48ffc8c4"
+    },
+    {
+      "path": "source/materialsrc/humans/male_04/army/office/tex_03.png",
+      "bytes": 31288,
+      "sha256": "4d8719c1334e4da1fb7df29153c3a2c053f3fa2929da44986528e668becb316e"
+    },
+    {
+      "path": "source/materialsrc/humans/male_04/army/office/tex_04.png",
+      "bytes": 31940,
+      "sha256": "3c3c3e5c670b33fa040ba433d216137232abbe4effb0193d9d2c7f1b5db8a289"
+    },
+    {
+      "path": "source/materialsrc/humans/male_04/army/parade/palette.png",
+      "bytes": 1361,
+      "sha256": "78885cda6e6daa80688bf9c149b3be1ca404a28f460b5cd262e0160d2403f97d"
+    },
+    {
+      "path": "source/materialsrc/humans/male_04/army/parade/tex_00.png",
+      "bytes": 746452,
+      "sha256": "e270334bffb3b35054279003a254757479f5bfebf3e78ebfe15751e914bba064"
+    },
+    {
+      "path": "source/materialsrc/humans/male_04/army/parade/tex_01.png",
+      "bytes": 36794,
+      "sha256": "804db30947bea963a741c67cc1d9844f6d5a2e3e81210ecc2d64824e48ffc8c4"
+    },
+    {
+      "path": "source/materialsrc/humans/male_04/army/parade/tex_02.png",
+      "bytes": 31288,
+      "sha256": "4d8719c1334e4da1fb7df29153c3a2c053f3fa2929da44986528e668becb316e"
+    },
+    {
+      "path": "source/materialsrc/humans/male_04/army/parade/tex_03.png",
+      "bytes": 31940,
+      "sha256": "3c3c3e5c670b33fa040ba433d216137232abbe4effb0193d9d2c7f1b5db8a289"
+    },
+    {
+      "path": "source/materialsrc/humans/male_04/fg/office/palette.png",
+      "bytes": 1334,
+      "sha256": "1ebe189db6b6553dd62ca5fb0a3d791068e5c10f37838a0e02192a3b96959c37"
+    },
+    {
+      "path": "source/materialsrc/humans/male_04/fg/office/tex_00.png",
+      "bytes": 697572,
+      "sha256": "b81c6bd37d2b6f25981c00047bc6c2946c9f631991d85cb97ce9fb7c7f575a66"
+    },
+    {
+      "path": "source/materialsrc/humans/male_04/fg/office/tex_01.png",
+      "bytes": 746452,
+      "sha256": "e270334bffb3b35054279003a254757479f5bfebf3e78ebfe15751e914bba064"
+    },
+    {
+      "path": "source/materialsrc/humans/male_04/fg/office/tex_02.png",
+      "bytes": 36794,
+      "sha256": "804db30947bea963a741c67cc1d9844f6d5a2e3e81210ecc2d64824e48ffc8c4"
+    },
+    {
+      "path": "source/materialsrc/humans/male_04/fg/office/tex_03.png",
+      "bytes": 31288,
+      "sha256": "4d8719c1334e4da1fb7df29153c3a2c053f3fa2929da44986528e668becb316e"
+    },
+    {
+      "path": "source/materialsrc/humans/male_04/fg/office/tex_04.png",
+      "bytes": 31940,
+      "sha256": "3c3c3e5c670b33fa040ba433d216137232abbe4effb0193d9d2c7f1b5db8a289"
+    },
+    {
+      "path": "source/materialsrc/humans/male_04/fg/office/tex_05.png",
+      "bytes": 647062,
+      "sha256": "a3b777307c9ebaceaebc04d3e724e8ab4fecf0e80037bf1cc8f6980b35d1d28d"
+    },
+    {
+      "path": "source/materialsrc/humans/male_04/fg/parade/palette.png",
+      "bytes": 1362,
+      "sha256": "8bd818f769006b62631cfe43ce6c02971e911b8cce04a927be64799936f2df33"
+    },
+    {
+      "path": "source/materialsrc/humans/male_04/fg/parade/tex_00.png",
+      "bytes": 746452,
+      "sha256": "e270334bffb3b35054279003a254757479f5bfebf3e78ebfe15751e914bba064"
+    },
+    {
+      "path": "source/materialsrc/humans/male_04/fg/parade/tex_01.png",
+      "bytes": 36794,
+      "sha256": "804db30947bea963a741c67cc1d9844f6d5a2e3e81210ecc2d64824e48ffc8c4"
+    },
+    {
+      "path": "source/materialsrc/humans/male_04/fg/parade/tex_02.png",
+      "bytes": 31288,
+      "sha256": "4d8719c1334e4da1fb7df29153c3a2c053f3fa2929da44986528e668becb316e"
+    },
+    {
+      "path": "source/materialsrc/humans/male_04/fg/parade/tex_03.png",
+      "bytes": 31940,
+      "sha256": "3c3c3e5c670b33fa040ba433d216137232abbe4effb0193d9d2c7f1b5db8a289"
+    },
+    {
+      "path": "source/materialsrc/humans/male_04/fg/parade/tex_04.png",
+      "bytes": 647062,
+      "sha256": "a3b777307c9ebaceaebc04d3e724e8ab4fecf0e80037bf1cc8f6980b35d1d28d"
+    },
+    {
+      "path": "source/materialsrc/humans/male_04/orpo/office/palette.png",
+      "bytes": 1350,
+      "sha256": "d1755d99ede46c3cf90e0e185c1b1f8bd896677c55bc86ff4089fdb56f8437e7"
+    },
+    {
+      "path": "source/materialsrc/humans/male_04/orpo/office/tex_00.png",
+      "bytes": 697572,
+      "sha256": "b81c6bd37d2b6f25981c00047bc6c2946c9f631991d85cb97ce9fb7c7f575a66"
+    },
+    {
+      "path": "source/materialsrc/humans/male_04/orpo/office/tex_01.png",
+      "bytes": 746452,
+      "sha256": "e270334bffb3b35054279003a254757479f5bfebf3e78ebfe15751e914bba064"
+    },
+    {
+      "path": "source/materialsrc/humans/male_04/orpo/office/tex_02.png",
+      "bytes": 36794,
+      "sha256": "804db30947bea963a741c67cc1d9844f6d5a2e3e81210ecc2d64824e48ffc8c4"
+    },
+    {
+      "path": "source/materialsrc/humans/male_04/orpo/office/tex_03.png",
+      "bytes": 31288,
+      "sha256": "4d8719c1334e4da1fb7df29153c3a2c053f3fa2929da44986528e668becb316e"
+    },
+    {
+      "path": "source/materialsrc/humans/male_04/orpo/office/tex_04.png",
+      "bytes": 31940,
+      "sha256": "3c3c3e5c670b33fa040ba433d216137232abbe4effb0193d9d2c7f1b5db8a289"
+    },
+    {
+      "path": "source/materialsrc/humans/male_04/orpo/parade/palette.png",
+      "bytes": 1338,
+      "sha256": "08f1567db9accedd8d4232a5c965ab2beea66b3b5fc8e0cc5fcf32bd2ad81dee"
+    },
+    {
+      "path": "source/materialsrc/humans/male_04/orpo/parade/tex_00.png",
+      "bytes": 746452,
+      "sha256": "e270334bffb3b35054279003a254757479f5bfebf3e78ebfe15751e914bba064"
+    },
+    {
+      "path": "source/materialsrc/humans/male_04/orpo/parade/tex_01.png",
+      "bytes": 36794,
+      "sha256": "804db30947bea963a741c67cc1d9844f6d5a2e3e81210ecc2d64824e48ffc8c4"
+    },
+    {
+      "path": "source/materialsrc/humans/male_04/orpo/parade/tex_02.png",
+      "bytes": 31288,
+      "sha256": "4d8719c1334e4da1fb7df29153c3a2c053f3fa2929da44986528e668becb316e"
+    },
+    {
+      "path": "source/materialsrc/humans/male_04/orpo/parade/tex_03.png",
+      "bytes": 31940,
+      "sha256": "3c3c3e5c670b33fa040ba433d216137232abbe4effb0193d9d2c7f1b5db8a289"
+    },
+    {
+      "path": "source/materialsrc/humans/male_04/sec/office/palette.png",
+      "bytes": 1338,
+      "sha256": "449890f8f10d622fd63882224ab81e97658f974a39c0f8cc75eb617cf9a62c3c"
+    },
+    {
+      "path": "source/materialsrc/humans/male_04/sec/office/tex_00.png",
+      "bytes": 697572,
+      "sha256": "b81c6bd37d2b6f25981c00047bc6c2946c9f631991d85cb97ce9fb7c7f575a66"
+    },
+    {
+      "path": "source/materialsrc/humans/male_04/sec/office/tex_01.png",
+      "bytes": 746452,
+      "sha256": "e270334bffb3b35054279003a254757479f5bfebf3e78ebfe15751e914bba064"
+    },
+    {
+      "path": "source/materialsrc/humans/male_04/sec/office/tex_02.png",
+      "bytes": 36794,
+      "sha256": "804db30947bea963a741c67cc1d9844f6d5a2e3e81210ecc2d64824e48ffc8c4"
+    },
+    {
+      "path": "source/materialsrc/humans/male_04/sec/office/tex_03.png",
+      "bytes": 31288,
+      "sha256": "4d8719c1334e4da1fb7df29153c3a2c053f3fa2929da44986528e668becb316e"
+    },
+    {
+      "path": "source/materialsrc/humans/male_04/sec/office/tex_04.png",
+      "bytes": 31940,
+      "sha256": "3c3c3e5c670b33fa040ba433d216137232abbe4effb0193d9d2c7f1b5db8a289"
+    },
+    {
+      "path": "source/materialsrc/humans/male_04/sec/parade/palette.png",
+      "bytes": 1340,
+      "sha256": "589612178e49c469bc785a1f7a22d2e2ad489f9ecad1180ae242f146aeaf78d5"
+    },
+    {
+      "path": "source/materialsrc/humans/male_04/sec/parade/tex_00.png",
+      "bytes": 746452,
+      "sha256": "e270334bffb3b35054279003a254757479f5bfebf3e78ebfe15751e914bba064"
+    },
+    {
+      "path": "source/materialsrc/humans/male_04/sec/parade/tex_01.png",
+      "bytes": 36794,
+      "sha256": "804db30947bea963a741c67cc1d9844f6d5a2e3e81210ecc2d64824e48ffc8c4"
+    },
+    {
+      "path": "source/materialsrc/humans/male_04/sec/parade/tex_02.png",
+      "bytes": 31288,
+      "sha256": "4d8719c1334e4da1fb7df29153c3a2c053f3fa2929da44986528e668becb316e"
+    },
+    {
+      "path": "source/materialsrc/humans/male_04/sec/parade/tex_03.png",
+      "bytes": 31940,
+      "sha256": "3c3c3e5c670b33fa040ba433d216137232abbe4effb0193d9d2c7f1b5db8a289"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/army/office/status.json",
+      "bytes": 585,
+      "sha256": "7f09a411c0b8392e7a2671619e1113c9573c72f6721d95b0498a9160f8a5ec6b"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/army/office/uniform.qc",
+      "bytes": 1617,
+      "sha256": "7885f520763f90225a8a78d94a33b37905aa3c187d8c3d75de78aa20caf9fd95"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/army/office/anim/idle.smd",
+      "bytes": 5600,
+      "sha256": "fdca5e64493dde172bffd263badafe5592bb02c19b17039b807cb8153aa21c11"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/army/office/mesh/body.smd",
+      "bytes": 4578076,
+      "sha256": "5aaa7fff55f0f43ed592de0db3bab585cc786ff504de49876884b61bb474f062"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/army/office/mesh/rank_00.smd",
+      "bytes": 884958,
+      "sha256": "ebd7d0573bb640cc3329b2af7a35a28e27b0881ed0f49206ae8898c437575c21"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/army/office/mesh/rank_01.smd",
+      "bytes": 891882,
+      "sha256": "bc1706c9a637ad97f4949a08e48cb2859cc51de3d3c7ec97ef6b8c584a091847"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/army/office/mesh/rank_02.smd",
+      "bytes": 898806,
+      "sha256": "71204a07a34e022bd55e92ea806f9c2e84bc9b36caf68b0f21774b4f60dad45d"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/army/office/mesh/rank_03.smd",
+      "bytes": 905730,
+      "sha256": "ac0b028b2c9146b5bafc300a6e4524bca09d86dee5f8bb05fe55f0e1fda5b426"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/army/office/mesh/rank_04.smd",
+      "bytes": 934566,
+      "sha256": "0b4100a9188500bf8e61812380a17c3571818c0363f23ba8b189c1e220d9ef37"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/army/office/mesh/rank_05.smd",
+      "bytes": 977253,
+      "sha256": "08fb37f0c3af3b27ecb7f0ba1a96837d41a46e49ac4fb27fdfedc2ce96315684"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/army/office/mesh/rank_06.smd",
+      "bytes": 1019940,
+      "sha256": "f46a7f2a275649b9fcc209af6944ff87735805eb4be994c2358921a3afba7cea"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/army/office/mesh/rank_07.smd",
+      "bytes": 970339,
+      "sha256": "9f6f7169b3881960d22d0d175b7a667de19b23724ae5a6c552f6294487e309fe"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/army/office/mesh/rank_08.smd",
+      "bytes": 1013024,
+      "sha256": "d8b0a5eb95b2d5c25d6b49a75748e0c3f8696fb4ca84ba6953e3655452386797"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/army/office/mesh/rank_09.smd",
+      "bytes": 1390635,
+      "sha256": "fc57faf32086213be79e0594d3d1be841fe3571f8bc50899df581d775c3a8595"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/army/office/mesh/rank_10.smd",
+      "bytes": 1390595,
+      "sha256": "904c8ed758878adb50b857c8144e57d28db2c32ffe6ce36979e9ac555a1c13f7"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/army/office/mesh/rank_11.smd",
+      "bytes": 1390603,
+      "sha256": "1836f1508746a5385f9fffe10362fb58bd7b7cdd7c2ad44496e8da85139cab6f"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/army/office/mesh/rank_12.smd",
+      "bytes": 1390607,
+      "sha256": "f6af63ce8a622d19fae9a1a24655c9118067296245834e4e36934912257baf4c"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/army/office/mesh/rank_13.smd",
+      "bytes": 1390628,
+      "sha256": "c5eac05b58605bfbe01c643fccc3e082a4d4b778e7ae983a492ecf2ddd3ba808"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/army/office/mesh/rank_14.smd",
+      "bytes": 1390634,
+      "sha256": "ec84e6791d6d535e8a7631299bc7f079de0a324038076f3db573fb67ff15bd0e"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/army/office/mesh/rank_15.smd",
+      "bytes": 1390618,
+      "sha256": "90c7350b86e419b3d7c266a05fc23d7e0caa7b33d146c37a28eab9d780f1f1f1"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/army/office/mesh/rank_16.smd",
+      "bytes": 1390657,
+      "sha256": "727a0513c6457485b9a43d08bcf1ab2f4bd3530ef70c8454dcf188c9498c6acc"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/army/parade/status.json",
+      "bytes": 585,
+      "sha256": "f7aeaf380c1c9e4412f6de1dc18da62007894bbb5467b564e143d0ff003547c3"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/army/parade/uniform.qc",
+      "bytes": 1617,
+      "sha256": "4b69ebc5ce2f6ec62feae2b0adf599981ed88285777a14626a35ce77a54986e8"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/army/parade/anim/idle.smd",
+      "bytes": 5600,
+      "sha256": "fdca5e64493dde172bffd263badafe5592bb02c19b17039b807cb8153aa21c11"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/army/parade/mesh/body.smd",
+      "bytes": 6299875,
+      "sha256": "b93651e63a14bdc985901680a8ecf216596482fc68647f947997a0d11f7cb54e"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/army/parade/mesh/rank_00.smd",
+      "bytes": 884958,
+      "sha256": "038ad41878769af3c34f9835ba86699d075e38a282f7cc0367db3774a6419353"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/army/parade/mesh/rank_01.smd",
+      "bytes": 891882,
+      "sha256": "3e6a37bba90c6743f2db85d129a8019fd1dfe68d8933455576d87ea9807e7e26"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/army/parade/mesh/rank_02.smd",
+      "bytes": 898806,
+      "sha256": "9ae6ef3cbec6005990c5f383158d89c9ec36e846769503667f811dac47a20791"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/army/parade/mesh/rank_03.smd",
+      "bytes": 905730,
+      "sha256": "8d1881bd85803cb0cee7a757924bda43313a2dd54ba857b512b424dcedaab0bb"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/army/parade/mesh/rank_04.smd",
+      "bytes": 934566,
+      "sha256": "2ec776a6b05a26a40db6ce9e952cb1369643f1dacfdc94647769b425674b9adf"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/army/parade/mesh/rank_05.smd",
+      "bytes": 977253,
+      "sha256": "bed80f9bf193ea65fde747240e9df835f5a5100eeff97f2a60c0bbf2a055edcf"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/army/parade/mesh/rank_06.smd",
+      "bytes": 1019940,
+      "sha256": "81be6ea8a72354497f67497f19205cf2cc546caf14beff7c3dedcde35d0733ef"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/army/parade/mesh/rank_07.smd",
+      "bytes": 970339,
+      "sha256": "7d7cfcb9d16205a8b86214b1eb5124209f587338eddf44e0e008da34002b4ee6"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/army/parade/mesh/rank_08.smd",
+      "bytes": 1013024,
+      "sha256": "438bf15289ac12b55ec217ac82ced5eef3b68507fb27b67ca85a522812a3eb29"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/army/parade/mesh/rank_09.smd",
+      "bytes": 1390635,
+      "sha256": "4ecd9d299e3ba09d9b191768b6b4363b081216f9090d85d3dcf4f258cb7a2b79"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/army/parade/mesh/rank_10.smd",
+      "bytes": 1390595,
+      "sha256": "207c7b07053fcacf5ebd6373a8c74614b38ee2db9aaf3d524425309f6727adf8"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/army/parade/mesh/rank_11.smd",
+      "bytes": 1390603,
+      "sha256": "e1a4cccfc259e8eaf33a70379de5cd5e0062b1381e78694a46c999333a648cf4"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/army/parade/mesh/rank_12.smd",
+      "bytes": 1390607,
+      "sha256": "8b428a124ffdbbdea158718b5186ed9d5089742af89f8044d49620be9c9ac26f"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/army/parade/mesh/rank_13.smd",
+      "bytes": 1390628,
+      "sha256": "f9faf1809302f48c5fdbaba6821f31d93067301e88c755e294967416cc59f379"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/army/parade/mesh/rank_14.smd",
+      "bytes": 1390634,
+      "sha256": "f94cb851c8da62ccd1e31a3eb31cef8f95668b4ab5849f0578954bdf0fbb822b"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/army/parade/mesh/rank_15.smd",
+      "bytes": 1390618,
+      "sha256": "e8fb821506c30c5ce031c6550717e9542b11d0b75e99181aea5cfc4b0da5059a"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/army/parade/mesh/rank_16.smd",
+      "bytes": 1390657,
+      "sha256": "177294df9e9c3b04ae05326d23cdcdca901b789e982d5323cf1df8120937ba55"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/fg/office/status.json",
+      "bytes": 653,
+      "sha256": "d8fb21ec0eb2678814637f38f6caad73492e5123c731a2a5283eb5616de7ccb7"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/fg/office/uniform.qc",
+      "bytes": 1613,
+      "sha256": "66119ddb1a380179923d75b633e1624b33dd934e59100a9a590021ba8c01b4ac"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/fg/office/anim/idle.smd",
+      "bytes": 5600,
+      "sha256": "fdca5e64493dde172bffd263badafe5592bb02c19b17039b807cb8153aa21c11"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/fg/office/mesh/body.smd",
+      "bytes": 4946806,
+      "sha256": "ceedcb3921ac6af88e076075fa0cfdb784e5e9aadc1349669791467c9f606b4a"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/fg/office/mesh/rank_00.smd",
+      "bytes": 884958,
+      "sha256": "ebd7d0573bb640cc3329b2af7a35a28e27b0881ed0f49206ae8898c437575c21"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/fg/office/mesh/rank_01.smd",
+      "bytes": 891882,
+      "sha256": "bc1706c9a637ad97f4949a08e48cb2859cc51de3d3c7ec97ef6b8c584a091847"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/fg/office/mesh/rank_02.smd",
+      "bytes": 898806,
+      "sha256": "71204a07a34e022bd55e92ea806f9c2e84bc9b36caf68b0f21774b4f60dad45d"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/fg/office/mesh/rank_03.smd",
+      "bytes": 905730,
+      "sha256": "ac0b028b2c9146b5bafc300a6e4524bca09d86dee5f8bb05fe55f0e1fda5b426"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/fg/office/mesh/rank_04.smd",
+      "bytes": 934566,
+      "sha256": "0b4100a9188500bf8e61812380a17c3571818c0363f23ba8b189c1e220d9ef37"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/fg/office/mesh/rank_05.smd",
+      "bytes": 977253,
+      "sha256": "08fb37f0c3af3b27ecb7f0ba1a96837d41a46e49ac4fb27fdfedc2ce96315684"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/fg/office/mesh/rank_06.smd",
+      "bytes": 1019940,
+      "sha256": "f46a7f2a275649b9fcc209af6944ff87735805eb4be994c2358921a3afba7cea"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/fg/office/mesh/rank_07.smd",
+      "bytes": 970339,
+      "sha256": "9f6f7169b3881960d22d0d175b7a667de19b23724ae5a6c552f6294487e309fe"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/fg/office/mesh/rank_08.smd",
+      "bytes": 1013024,
+      "sha256": "d8b0a5eb95b2d5c25d6b49a75748e0c3f8696fb4ca84ba6953e3655452386797"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/fg/office/mesh/rank_09.smd",
+      "bytes": 1390635,
+      "sha256": "fc57faf32086213be79e0594d3d1be841fe3571f8bc50899df581d775c3a8595"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/fg/office/mesh/rank_10.smd",
+      "bytes": 1390595,
+      "sha256": "904c8ed758878adb50b857c8144e57d28db2c32ffe6ce36979e9ac555a1c13f7"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/fg/office/mesh/rank_11.smd",
+      "bytes": 1390603,
+      "sha256": "1836f1508746a5385f9fffe10362fb58bd7b7cdd7c2ad44496e8da85139cab6f"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/fg/office/mesh/rank_12.smd",
+      "bytes": 1390607,
+      "sha256": "f6af63ce8a622d19fae9a1a24655c9118067296245834e4e36934912257baf4c"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/fg/office/mesh/rank_13.smd",
+      "bytes": 1390628,
+      "sha256": "c5eac05b58605bfbe01c643fccc3e082a4d4b778e7ae983a492ecf2ddd3ba808"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/fg/office/mesh/rank_14.smd",
+      "bytes": 1390634,
+      "sha256": "ec84e6791d6d535e8a7631299bc7f079de0a324038076f3db573fb67ff15bd0e"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/fg/office/mesh/rank_15.smd",
+      "bytes": 1390618,
+      "sha256": "90c7350b86e419b3d7c266a05fc23d7e0caa7b33d146c37a28eab9d780f1f1f1"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/fg/office/mesh/rank_16.smd",
+      "bytes": 1390657,
+      "sha256": "727a0513c6457485b9a43d08bcf1ab2f4bd3530ef70c8454dcf188c9498c6acc"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/fg/parade/status.json",
+      "bytes": 653,
+      "sha256": "df93b244e7819c043635698fb614671f029fd42fa4277f51fe319b2a04e213ae"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/fg/parade/uniform.qc",
+      "bytes": 1613,
+      "sha256": "a840aef10a857978374d320eb3bc86ef2c53339714bfec5c9bbb72458e524907"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/fg/parade/anim/idle.smd",
+      "bytes": 5600,
+      "sha256": "fdca5e64493dde172bffd263badafe5592bb02c19b17039b807cb8153aa21c11"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/fg/parade/mesh/body.smd",
+      "bytes": 6668605,
+      "sha256": "75ac36db9b56a9175a2df86e7398413f8aadcff37e2ae48a68c64017fcbf0ca8"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/fg/parade/mesh/rank_00.smd",
+      "bytes": 884958,
+      "sha256": "038ad41878769af3c34f9835ba86699d075e38a282f7cc0367db3774a6419353"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/fg/parade/mesh/rank_01.smd",
+      "bytes": 891882,
+      "sha256": "3e6a37bba90c6743f2db85d129a8019fd1dfe68d8933455576d87ea9807e7e26"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/fg/parade/mesh/rank_02.smd",
+      "bytes": 898806,
+      "sha256": "9ae6ef3cbec6005990c5f383158d89c9ec36e846769503667f811dac47a20791"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/fg/parade/mesh/rank_03.smd",
+      "bytes": 905730,
+      "sha256": "8d1881bd85803cb0cee7a757924bda43313a2dd54ba857b512b424dcedaab0bb"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/fg/parade/mesh/rank_04.smd",
+      "bytes": 934566,
+      "sha256": "2ec776a6b05a26a40db6ce9e952cb1369643f1dacfdc94647769b425674b9adf"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/fg/parade/mesh/rank_05.smd",
+      "bytes": 977253,
+      "sha256": "bed80f9bf193ea65fde747240e9df835f5a5100eeff97f2a60c0bbf2a055edcf"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/fg/parade/mesh/rank_06.smd",
+      "bytes": 1019940,
+      "sha256": "81be6ea8a72354497f67497f19205cf2cc546caf14beff7c3dedcde35d0733ef"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/fg/parade/mesh/rank_07.smd",
+      "bytes": 970339,
+      "sha256": "7d7cfcb9d16205a8b86214b1eb5124209f587338eddf44e0e008da34002b4ee6"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/fg/parade/mesh/rank_08.smd",
+      "bytes": 1013024,
+      "sha256": "438bf15289ac12b55ec217ac82ced5eef3b68507fb27b67ca85a522812a3eb29"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/fg/parade/mesh/rank_09.smd",
+      "bytes": 1390635,
+      "sha256": "4ecd9d299e3ba09d9b191768b6b4363b081216f9090d85d3dcf4f258cb7a2b79"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/fg/parade/mesh/rank_10.smd",
+      "bytes": 1390595,
+      "sha256": "207c7b07053fcacf5ebd6373a8c74614b38ee2db9aaf3d524425309f6727adf8"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/fg/parade/mesh/rank_11.smd",
+      "bytes": 1390603,
+      "sha256": "e1a4cccfc259e8eaf33a70379de5cd5e0062b1381e78694a46c999333a648cf4"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/fg/parade/mesh/rank_12.smd",
+      "bytes": 1390607,
+      "sha256": "8b428a124ffdbbdea158718b5186ed9d5089742af89f8044d49620be9c9ac26f"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/fg/parade/mesh/rank_13.smd",
+      "bytes": 1390628,
+      "sha256": "f9faf1809302f48c5fdbaba6821f31d93067301e88c755e294967416cc59f379"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/fg/parade/mesh/rank_14.smd",
+      "bytes": 1390634,
+      "sha256": "f94cb851c8da62ccd1e31a3eb31cef8f95668b4ab5849f0578954bdf0fbb822b"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/fg/parade/mesh/rank_15.smd",
+      "bytes": 1390618,
+      "sha256": "e8fb821506c30c5ce031c6550717e9542b11d0b75e99181aea5cfc4b0da5059a"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/fg/parade/mesh/rank_16.smd",
+      "bytes": 1390657,
+      "sha256": "177294df9e9c3b04ae05326d23cdcdca901b789e982d5323cf1df8120937ba55"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/orpo/office/status.json",
+      "bytes": 585,
+      "sha256": "12c505c0acedda16acaf12aa0c34133529e850305078b585a6df65b5b53519c1"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/orpo/office/uniform.qc",
+      "bytes": 1617,
+      "sha256": "23faacf5a718b5990d6ab3d61cee6c015dd7f286f002c56bef7b6e6428b163bf"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/orpo/office/anim/idle.smd",
+      "bytes": 5600,
+      "sha256": "fdca5e64493dde172bffd263badafe5592bb02c19b17039b807cb8153aa21c11"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/orpo/office/mesh/body.smd",
+      "bytes": 4578076,
+      "sha256": "5aaa7fff55f0f43ed592de0db3bab585cc786ff504de49876884b61bb474f062"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/orpo/office/mesh/rank_00.smd",
+      "bytes": 884958,
+      "sha256": "ebd7d0573bb640cc3329b2af7a35a28e27b0881ed0f49206ae8898c437575c21"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/orpo/office/mesh/rank_01.smd",
+      "bytes": 891882,
+      "sha256": "bc1706c9a637ad97f4949a08e48cb2859cc51de3d3c7ec97ef6b8c584a091847"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/orpo/office/mesh/rank_02.smd",
+      "bytes": 898806,
+      "sha256": "71204a07a34e022bd55e92ea806f9c2e84bc9b36caf68b0f21774b4f60dad45d"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/orpo/office/mesh/rank_03.smd",
+      "bytes": 905730,
+      "sha256": "ac0b028b2c9146b5bafc300a6e4524bca09d86dee5f8bb05fe55f0e1fda5b426"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/orpo/office/mesh/rank_04.smd",
+      "bytes": 934566,
+      "sha256": "0b4100a9188500bf8e61812380a17c3571818c0363f23ba8b189c1e220d9ef37"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/orpo/office/mesh/rank_05.smd",
+      "bytes": 977253,
+      "sha256": "08fb37f0c3af3b27ecb7f0ba1a96837d41a46e49ac4fb27fdfedc2ce96315684"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/orpo/office/mesh/rank_06.smd",
+      "bytes": 1019940,
+      "sha256": "f46a7f2a275649b9fcc209af6944ff87735805eb4be994c2358921a3afba7cea"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/orpo/office/mesh/rank_07.smd",
+      "bytes": 970339,
+      "sha256": "9f6f7169b3881960d22d0d175b7a667de19b23724ae5a6c552f6294487e309fe"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/orpo/office/mesh/rank_08.smd",
+      "bytes": 1013024,
+      "sha256": "d8b0a5eb95b2d5c25d6b49a75748e0c3f8696fb4ca84ba6953e3655452386797"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/orpo/office/mesh/rank_09.smd",
+      "bytes": 1390635,
+      "sha256": "fc57faf32086213be79e0594d3d1be841fe3571f8bc50899df581d775c3a8595"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/orpo/office/mesh/rank_10.smd",
+      "bytes": 1390595,
+      "sha256": "904c8ed758878adb50b857c8144e57d28db2c32ffe6ce36979e9ac555a1c13f7"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/orpo/office/mesh/rank_11.smd",
+      "bytes": 1390603,
+      "sha256": "1836f1508746a5385f9fffe10362fb58bd7b7cdd7c2ad44496e8da85139cab6f"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/orpo/office/mesh/rank_12.smd",
+      "bytes": 1390607,
+      "sha256": "f6af63ce8a622d19fae9a1a24655c9118067296245834e4e36934912257baf4c"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/orpo/office/mesh/rank_13.smd",
+      "bytes": 1390628,
+      "sha256": "c5eac05b58605bfbe01c643fccc3e082a4d4b778e7ae983a492ecf2ddd3ba808"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/orpo/office/mesh/rank_14.smd",
+      "bytes": 1390634,
+      "sha256": "ec84e6791d6d535e8a7631299bc7f079de0a324038076f3db573fb67ff15bd0e"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/orpo/office/mesh/rank_15.smd",
+      "bytes": 1390618,
+      "sha256": "90c7350b86e419b3d7c266a05fc23d7e0caa7b33d146c37a28eab9d780f1f1f1"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/orpo/office/mesh/rank_16.smd",
+      "bytes": 1390657,
+      "sha256": "727a0513c6457485b9a43d08bcf1ab2f4bd3530ef70c8454dcf188c9498c6acc"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/orpo/parade/status.json",
+      "bytes": 585,
+      "sha256": "9702c103481691bb4db7efdd614f6fe0789dbf35f55dd2e950dfaebb73527ef4"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/orpo/parade/uniform.qc",
+      "bytes": 1617,
+      "sha256": "17ac006fb9a699e6d8272fc5df61cfe38a7537a9a31be638103e0b5c9f616f85"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/orpo/parade/anim/idle.smd",
+      "bytes": 5600,
+      "sha256": "fdca5e64493dde172bffd263badafe5592bb02c19b17039b807cb8153aa21c11"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/orpo/parade/mesh/body.smd",
+      "bytes": 6299875,
+      "sha256": "b93651e63a14bdc985901680a8ecf216596482fc68647f947997a0d11f7cb54e"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/orpo/parade/mesh/rank_00.smd",
+      "bytes": 884958,
+      "sha256": "038ad41878769af3c34f9835ba86699d075e38a282f7cc0367db3774a6419353"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/orpo/parade/mesh/rank_01.smd",
+      "bytes": 891882,
+      "sha256": "3e6a37bba90c6743f2db85d129a8019fd1dfe68d8933455576d87ea9807e7e26"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/orpo/parade/mesh/rank_02.smd",
+      "bytes": 898806,
+      "sha256": "9ae6ef3cbec6005990c5f383158d89c9ec36e846769503667f811dac47a20791"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/orpo/parade/mesh/rank_03.smd",
+      "bytes": 905730,
+      "sha256": "8d1881bd85803cb0cee7a757924bda43313a2dd54ba857b512b424dcedaab0bb"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/orpo/parade/mesh/rank_04.smd",
+      "bytes": 934566,
+      "sha256": "2ec776a6b05a26a40db6ce9e952cb1369643f1dacfdc94647769b425674b9adf"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/orpo/parade/mesh/rank_05.smd",
+      "bytes": 977253,
+      "sha256": "bed80f9bf193ea65fde747240e9df835f5a5100eeff97f2a60c0bbf2a055edcf"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/orpo/parade/mesh/rank_06.smd",
+      "bytes": 1019940,
+      "sha256": "81be6ea8a72354497f67497f19205cf2cc546caf14beff7c3dedcde35d0733ef"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/orpo/parade/mesh/rank_07.smd",
+      "bytes": 970339,
+      "sha256": "7d7cfcb9d16205a8b86214b1eb5124209f587338eddf44e0e008da34002b4ee6"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/orpo/parade/mesh/rank_08.smd",
+      "bytes": 1013024,
+      "sha256": "438bf15289ac12b55ec217ac82ced5eef3b68507fb27b67ca85a522812a3eb29"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/orpo/parade/mesh/rank_09.smd",
+      "bytes": 1390635,
+      "sha256": "4ecd9d299e3ba09d9b191768b6b4363b081216f9090d85d3dcf4f258cb7a2b79"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/orpo/parade/mesh/rank_10.smd",
+      "bytes": 1390595,
+      "sha256": "207c7b07053fcacf5ebd6373a8c74614b38ee2db9aaf3d524425309f6727adf8"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/orpo/parade/mesh/rank_11.smd",
+      "bytes": 1390603,
+      "sha256": "e1a4cccfc259e8eaf33a70379de5cd5e0062b1381e78694a46c999333a648cf4"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/orpo/parade/mesh/rank_12.smd",
+      "bytes": 1390607,
+      "sha256": "8b428a124ffdbbdea158718b5186ed9d5089742af89f8044d49620be9c9ac26f"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/orpo/parade/mesh/rank_13.smd",
+      "bytes": 1390628,
+      "sha256": "f9faf1809302f48c5fdbaba6821f31d93067301e88c755e294967416cc59f379"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/orpo/parade/mesh/rank_14.smd",
+      "bytes": 1390634,
+      "sha256": "f94cb851c8da62ccd1e31a3eb31cef8f95668b4ab5849f0578954bdf0fbb822b"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/orpo/parade/mesh/rank_15.smd",
+      "bytes": 1390618,
+      "sha256": "e8fb821506c30c5ce031c6550717e9542b11d0b75e99181aea5cfc4b0da5059a"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/orpo/parade/mesh/rank_16.smd",
+      "bytes": 1390657,
+      "sha256": "177294df9e9c3b04ae05326d23cdcdca901b789e982d5323cf1df8120937ba55"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/sec/office/status.json",
+      "bytes": 582,
+      "sha256": "33d8eeea8c2536d384013475d0349464f51db66879fe04540bda28e4c33d8d73"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/sec/office/uniform.qc",
+      "bytes": 1615,
+      "sha256": "713595e136c18e3e7e0f621c316f8338e5d99e258aa52a1fc595994bdad19195"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/sec/office/anim/idle.smd",
+      "bytes": 5600,
+      "sha256": "fdca5e64493dde172bffd263badafe5592bb02c19b17039b807cb8153aa21c11"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/sec/office/mesh/body.smd",
+      "bytes": 4578076,
+      "sha256": "5aaa7fff55f0f43ed592de0db3bab585cc786ff504de49876884b61bb474f062"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/sec/office/mesh/rank_00.smd",
+      "bytes": 884958,
+      "sha256": "ebd7d0573bb640cc3329b2af7a35a28e27b0881ed0f49206ae8898c437575c21"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/sec/office/mesh/rank_01.smd",
+      "bytes": 891882,
+      "sha256": "bc1706c9a637ad97f4949a08e48cb2859cc51de3d3c7ec97ef6b8c584a091847"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/sec/office/mesh/rank_02.smd",
+      "bytes": 898806,
+      "sha256": "71204a07a34e022bd55e92ea806f9c2e84bc9b36caf68b0f21774b4f60dad45d"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/sec/office/mesh/rank_03.smd",
+      "bytes": 905730,
+      "sha256": "ac0b028b2c9146b5bafc300a6e4524bca09d86dee5f8bb05fe55f0e1fda5b426"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/sec/office/mesh/rank_04.smd",
+      "bytes": 934566,
+      "sha256": "0b4100a9188500bf8e61812380a17c3571818c0363f23ba8b189c1e220d9ef37"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/sec/office/mesh/rank_05.smd",
+      "bytes": 977253,
+      "sha256": "08fb37f0c3af3b27ecb7f0ba1a96837d41a46e49ac4fb27fdfedc2ce96315684"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/sec/office/mesh/rank_06.smd",
+      "bytes": 1019940,
+      "sha256": "f46a7f2a275649b9fcc209af6944ff87735805eb4be994c2358921a3afba7cea"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/sec/office/mesh/rank_07.smd",
+      "bytes": 970339,
+      "sha256": "9f6f7169b3881960d22d0d175b7a667de19b23724ae5a6c552f6294487e309fe"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/sec/office/mesh/rank_08.smd",
+      "bytes": 1013024,
+      "sha256": "d8b0a5eb95b2d5c25d6b49a75748e0c3f8696fb4ca84ba6953e3655452386797"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/sec/office/mesh/rank_09.smd",
+      "bytes": 1390635,
+      "sha256": "fc57faf32086213be79e0594d3d1be841fe3571f8bc50899df581d775c3a8595"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/sec/office/mesh/rank_10.smd",
+      "bytes": 1390595,
+      "sha256": "904c8ed758878adb50b857c8144e57d28db2c32ffe6ce36979e9ac555a1c13f7"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/sec/office/mesh/rank_11.smd",
+      "bytes": 1390603,
+      "sha256": "1836f1508746a5385f9fffe10362fb58bd7b7cdd7c2ad44496e8da85139cab6f"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/sec/office/mesh/rank_12.smd",
+      "bytes": 1390607,
+      "sha256": "f6af63ce8a622d19fae9a1a24655c9118067296245834e4e36934912257baf4c"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/sec/office/mesh/rank_13.smd",
+      "bytes": 1390628,
+      "sha256": "c5eac05b58605bfbe01c643fccc3e082a4d4b778e7ae983a492ecf2ddd3ba808"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/sec/office/mesh/rank_14.smd",
+      "bytes": 1390634,
+      "sha256": "ec84e6791d6d535e8a7631299bc7f079de0a324038076f3db573fb67ff15bd0e"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/sec/office/mesh/rank_15.smd",
+      "bytes": 1390618,
+      "sha256": "90c7350b86e419b3d7c266a05fc23d7e0caa7b33d146c37a28eab9d780f1f1f1"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/sec/office/mesh/rank_16.smd",
+      "bytes": 1390657,
+      "sha256": "727a0513c6457485b9a43d08bcf1ab2f4bd3530ef70c8454dcf188c9498c6acc"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/sec/parade/status.json",
+      "bytes": 582,
+      "sha256": "6b38a8060cf7b00491698b5a0fd4b2a311957b81e305386b95fb303c4f33ff02"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/sec/parade/uniform.qc",
+      "bytes": 1615,
+      "sha256": "99b40a53589c8c7311807522cfb407410b7757876c48f67e2785e7822443af8a"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/sec/parade/anim/idle.smd",
+      "bytes": 5600,
+      "sha256": "fdca5e64493dde172bffd263badafe5592bb02c19b17039b807cb8153aa21c11"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/sec/parade/mesh/body.smd",
+      "bytes": 6299875,
+      "sha256": "b93651e63a14bdc985901680a8ecf216596482fc68647f947997a0d11f7cb54e"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/sec/parade/mesh/rank_00.smd",
+      "bytes": 884958,
+      "sha256": "038ad41878769af3c34f9835ba86699d075e38a282f7cc0367db3774a6419353"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/sec/parade/mesh/rank_01.smd",
+      "bytes": 891882,
+      "sha256": "3e6a37bba90c6743f2db85d129a8019fd1dfe68d8933455576d87ea9807e7e26"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/sec/parade/mesh/rank_02.smd",
+      "bytes": 898806,
+      "sha256": "9ae6ef3cbec6005990c5f383158d89c9ec36e846769503667f811dac47a20791"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/sec/parade/mesh/rank_03.smd",
+      "bytes": 905730,
+      "sha256": "8d1881bd85803cb0cee7a757924bda43313a2dd54ba857b512b424dcedaab0bb"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/sec/parade/mesh/rank_04.smd",
+      "bytes": 934566,
+      "sha256": "2ec776a6b05a26a40db6ce9e952cb1369643f1dacfdc94647769b425674b9adf"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/sec/parade/mesh/rank_05.smd",
+      "bytes": 977253,
+      "sha256": "bed80f9bf193ea65fde747240e9df835f5a5100eeff97f2a60c0bbf2a055edcf"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/sec/parade/mesh/rank_06.smd",
+      "bytes": 1019940,
+      "sha256": "81be6ea8a72354497f67497f19205cf2cc546caf14beff7c3dedcde35d0733ef"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/sec/parade/mesh/rank_07.smd",
+      "bytes": 970339,
+      "sha256": "7d7cfcb9d16205a8b86214b1eb5124209f587338eddf44e0e008da34002b4ee6"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/sec/parade/mesh/rank_08.smd",
+      "bytes": 1013024,
+      "sha256": "438bf15289ac12b55ec217ac82ced5eef3b68507fb27b67ca85a522812a3eb29"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/sec/parade/mesh/rank_09.smd",
+      "bytes": 1390635,
+      "sha256": "4ecd9d299e3ba09d9b191768b6b4363b081216f9090d85d3dcf4f258cb7a2b79"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/sec/parade/mesh/rank_10.smd",
+      "bytes": 1390595,
+      "sha256": "207c7b07053fcacf5ebd6373a8c74614b38ee2db9aaf3d524425309f6727adf8"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/sec/parade/mesh/rank_11.smd",
+      "bytes": 1390603,
+      "sha256": "e1a4cccfc259e8eaf33a70379de5cd5e0062b1381e78694a46c999333a648cf4"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/sec/parade/mesh/rank_12.smd",
+      "bytes": 1390607,
+      "sha256": "8b428a124ffdbbdea158718b5186ed9d5089742af89f8044d49620be9c9ac26f"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/sec/parade/mesh/rank_13.smd",
+      "bytes": 1390628,
+      "sha256": "f9faf1809302f48c5fdbaba6821f31d93067301e88c755e294967416cc59f379"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/sec/parade/mesh/rank_14.smd",
+      "bytes": 1390634,
+      "sha256": "f94cb851c8da62ccd1e31a3eb31cef8f95668b4ab5849f0578954bdf0fbb822b"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/sec/parade/mesh/rank_15.smd",
+      "bytes": 1390618,
+      "sha256": "e8fb821506c30c5ce031c6550717e9542b11d0b75e99181aea5cfc4b0da5059a"
+    },
+    {
+      "path": "source/modelsrc/humans/male_04/sec/parade/mesh/rank_16.smd",
+      "bytes": 1390657,
+      "sha256": "177294df9e9c3b04ae05326d23cdcdca901b789e982d5323cf1df8120937ba55"
+    },
+    {
+      "path": "release/README.md",
+      "bytes": 501,
+      "sha256": "2dfb9af26cc026d38789776b5a902a00cf1de4406da8d9304fc80d9e057f75d1"
+    },
+    {
+      "path": "release/candidate_addon/README.md",
+      "bytes": 300,
+      "sha256": "b00a074f83f9b6cbec2962a691b1f5f4770aadc1a5f2aed74e970ecfc33e09b6"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/army/office/palette.vmt",
+      "bytes": 133,
+      "sha256": "e2580c9136df1e1f3d88f000e7145402c8259dc0a17c5e9bc80de283b02b5ecb"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/army/office/palette.vtf",
+      "bytes": 262224,
+      "sha256": "17b574cf373b91e0153b1bd75fe13eeac1ebb8e0f6fc0b1254c002b61da8d336"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/army/office/tex_00.vmt",
+      "bytes": 132,
+      "sha256": "67f1d6175f4418c62bcfda3a9c81549eb46afaab624668dd3ce25c7b505a7656"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/army/office/tex_00.vtf",
+      "bytes": 4194384,
+      "sha256": "ae0ff33e4f022612ccb73df6e9452fae24f818879225341c6ada7fc6e189ed8d"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/army/office/tex_01.vmt",
+      "bytes": 132,
+      "sha256": "b1aaf33e0afc0ccf49c9de21ebb7719a927b36857a63f9a7874c6e36487f45a8"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/army/office/tex_01.vtf",
+      "bytes": 2097232,
+      "sha256": "e0fb1e94b228abde439d8f7966a68e6ed18a447e07c8f2cfdcb427418ba805a1"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/army/office/tex_02.vmt",
+      "bytes": 132,
+      "sha256": "62d0b21f0e5668bfb019369b574147aee4faf600b907899051677d0194f5efae"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/army/office/tex_02.vtf",
+      "bytes": 131152,
+      "sha256": "f394e19176250377e684baed399d6506a9fa8b9214952cdcee8c9c8bd8121b9d"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/army/office/tex_03.vmt",
+      "bytes": 132,
+      "sha256": "ab9533d9586fe489896048b8bcbc46faa27a4145cbe451fc95333f4cdd3c9ff8"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/army/office/tex_03.vtf",
+      "bytes": 262224,
+      "sha256": "c195949ae1a6dc496605628249537d924dd285d2b12801b6de67d1313d225244"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/army/office/tex_04.vmt",
+      "bytes": 132,
+      "sha256": "3b74013d9a4c20f1aa7bab19b032eb620875ccb95b8c759d5e36538bcb70456b"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/army/office/tex_04.vtf",
+      "bytes": 262224,
+      "sha256": "3c65e906e14c4dff0df87f890eac90a05aad8d357afb24d249b621b540b090d0"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/army/parade/palette.vmt",
+      "bytes": 133,
+      "sha256": "f1b385d0d0628ff008052f46634b7915cc97bca2e777094d783b9d56d0cc2353"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/army/parade/palette.vtf",
+      "bytes": 262224,
+      "sha256": "aba4fb4bb3b4de5b2f2c76c345a147063e398bb3604cd7617bd273642a756ab1"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/army/parade/tex_00.vmt",
+      "bytes": 132,
+      "sha256": "32d4650b74b596dec4c1d470f941a166da5d3440ba8ba6e51ec8725fd9bc8b56"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/army/parade/tex_00.vtf",
+      "bytes": 2097232,
+      "sha256": "e0fb1e94b228abde439d8f7966a68e6ed18a447e07c8f2cfdcb427418ba805a1"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/army/parade/tex_01.vmt",
+      "bytes": 132,
+      "sha256": "fb46449daaeb21407ee72cb863c73d91c35ac8ec8769932e1df248f7d5be8c25"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/army/parade/tex_01.vtf",
+      "bytes": 131152,
+      "sha256": "f394e19176250377e684baed399d6506a9fa8b9214952cdcee8c9c8bd8121b9d"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/army/parade/tex_02.vmt",
+      "bytes": 132,
+      "sha256": "1e03ba6ac8d70b31674286d91f05f198e2ed4eb4b8a6f6514c4251399015f119"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/army/parade/tex_02.vtf",
+      "bytes": 262224,
+      "sha256": "c195949ae1a6dc496605628249537d924dd285d2b12801b6de67d1313d225244"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/army/parade/tex_03.vmt",
+      "bytes": 132,
+      "sha256": "c2a82adaa695cb0a528695f209fe7c005b59b9d96ddf4606cc384f0e580d6aae"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/army/parade/tex_03.vtf",
+      "bytes": 262224,
+      "sha256": "3c65e906e14c4dff0df87f890eac90a05aad8d357afb24d249b621b540b090d0"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/fg/office/palette.vmt",
+      "bytes": 131,
+      "sha256": "4d1dfb41fc34e9c60f288eba082e5dfeab80a1b35660bc55201573527a8997bb"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/fg/office/palette.vtf",
+      "bytes": 262224,
+      "sha256": "bd64b9d3f21fe5b6766334f710c25fbaa437f906a0de44f4a99a293f240c30a0"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/fg/office/tex_00.vmt",
+      "bytes": 130,
+      "sha256": "5e3a6cf30f22a2e21b9d8eed0b452450f853af06166cc93242e209d027fc669d"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/fg/office/tex_00.vtf",
+      "bytes": 4194384,
+      "sha256": "ae0ff33e4f022612ccb73df6e9452fae24f818879225341c6ada7fc6e189ed8d"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/fg/office/tex_01.vmt",
+      "bytes": 130,
+      "sha256": "9ab8f947a4320ae8cf9b12a2d055aa8ec84c64bdb5090c22d926ccd96f0e87dd"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/fg/office/tex_01.vtf",
+      "bytes": 2097232,
+      "sha256": "e0fb1e94b228abde439d8f7966a68e6ed18a447e07c8f2cfdcb427418ba805a1"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/fg/office/tex_02.vmt",
+      "bytes": 130,
+      "sha256": "8b93f3677b1fe660dbcbf6e8332c3ca549e91421a92306aa87809581fa6f11c1"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/fg/office/tex_02.vtf",
+      "bytes": 131152,
+      "sha256": "f394e19176250377e684baed399d6506a9fa8b9214952cdcee8c9c8bd8121b9d"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/fg/office/tex_03.vmt",
+      "bytes": 130,
+      "sha256": "aaada907e1613c0ec1cef96b6ea25dbfab15a13d2ea8321721b24c57dbe7ad0a"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/fg/office/tex_03.vtf",
+      "bytes": 262224,
+      "sha256": "c195949ae1a6dc496605628249537d924dd285d2b12801b6de67d1313d225244"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/fg/office/tex_04.vmt",
+      "bytes": 130,
+      "sha256": "42cff4df055a1323c3348abccc618a046791cd460beb102075c637bd18af17c8"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/fg/office/tex_04.vtf",
+      "bytes": 262224,
+      "sha256": "3c65e906e14c4dff0df87f890eac90a05aad8d357afb24d249b621b540b090d0"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/fg/office/tex_05.vmt",
+      "bytes": 130,
+      "sha256": "b8c5cee8d40ce55e3c17228cf5b85d4067a32e4a15e9c2272ce41fbe7aeed86c"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/fg/office/tex_05.vtf",
+      "bytes": 4194384,
+      "sha256": "3953a5f22fe84b0d96aa188c77c649853b4644d0022326741de032f98a6253fd"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/fg/parade/palette.vmt",
+      "bytes": 131,
+      "sha256": "4b18a4e14c42408ab8d296be3222b06c0bb47ed7ca3908d25e5ff80b8c0beefe"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/fg/parade/palette.vtf",
+      "bytes": 262224,
+      "sha256": "8a78fa94f0c2b24b945bc17c6a5cc5de0089e3eb120618947009fef1ca076a21"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/fg/parade/tex_00.vmt",
+      "bytes": 130,
+      "sha256": "76dcc160d4b20a104bb3173b8e046dafa6e0311057e55dc100dff260a5fe3827"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/fg/parade/tex_00.vtf",
+      "bytes": 2097232,
+      "sha256": "e0fb1e94b228abde439d8f7966a68e6ed18a447e07c8f2cfdcb427418ba805a1"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/fg/parade/tex_01.vmt",
+      "bytes": 130,
+      "sha256": "4cc791058035d59a3a46b1f531c817bd51f0879998e864406ab5282454645ec4"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/fg/parade/tex_01.vtf",
+      "bytes": 131152,
+      "sha256": "f394e19176250377e684baed399d6506a9fa8b9214952cdcee8c9c8bd8121b9d"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/fg/parade/tex_02.vmt",
+      "bytes": 130,
+      "sha256": "d5d3150a7eb0d14930ac47eb1d790684fd270980a996e1b5b7b04d125509f78c"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/fg/parade/tex_02.vtf",
+      "bytes": 262224,
+      "sha256": "c195949ae1a6dc496605628249537d924dd285d2b12801b6de67d1313d225244"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/fg/parade/tex_03.vmt",
+      "bytes": 130,
+      "sha256": "c5abf7bef38c1f8f29605a7eb1a3935074e7ef8eea03230d81d9d06790a7666a"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/fg/parade/tex_03.vtf",
+      "bytes": 262224,
+      "sha256": "3c65e906e14c4dff0df87f890eac90a05aad8d357afb24d249b621b540b090d0"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/fg/parade/tex_04.vmt",
+      "bytes": 130,
+      "sha256": "b2686c897493e5ab7ddb762c9248065743221c50e214960f0c549501de77f2d5"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/fg/parade/tex_04.vtf",
+      "bytes": 4194384,
+      "sha256": "3953a5f22fe84b0d96aa188c77c649853b4644d0022326741de032f98a6253fd"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/orpo/office/palette.vmt",
+      "bytes": 133,
+      "sha256": "b22e9be741a4c6f542f95ae6bc940270e7185e83bcfbcf86a9b86346054ee3da"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/orpo/office/palette.vtf",
+      "bytes": 262224,
+      "sha256": "f154fe2d510552526f0771bc6988060d1466224bcd88ff1542a4e88d867bfc16"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/orpo/office/tex_00.vmt",
+      "bytes": 132,
+      "sha256": "9ae2cd1f9e660ac147c1ff0b62fa209d95c3366c687141a7c303750a52fafe58"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/orpo/office/tex_00.vtf",
+      "bytes": 4194384,
+      "sha256": "ae0ff33e4f022612ccb73df6e9452fae24f818879225341c6ada7fc6e189ed8d"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/orpo/office/tex_01.vmt",
+      "bytes": 132,
+      "sha256": "5eccc6a3d98098fed331cd0092e54dd39a24951246ffa38460a0bf466b50e400"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/orpo/office/tex_01.vtf",
+      "bytes": 2097232,
+      "sha256": "e0fb1e94b228abde439d8f7966a68e6ed18a447e07c8f2cfdcb427418ba805a1"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/orpo/office/tex_02.vmt",
+      "bytes": 132,
+      "sha256": "6da71d8ea07a473d42647e87e735b89d4aa2953fc483771af06110af50dac1c5"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/orpo/office/tex_02.vtf",
+      "bytes": 131152,
+      "sha256": "f394e19176250377e684baed399d6506a9fa8b9214952cdcee8c9c8bd8121b9d"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/orpo/office/tex_03.vmt",
+      "bytes": 132,
+      "sha256": "fa97b1bee9d1c080598375fa2fb91293017647a8eac551966fc32dbf2bc55ad5"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/orpo/office/tex_03.vtf",
+      "bytes": 262224,
+      "sha256": "c195949ae1a6dc496605628249537d924dd285d2b12801b6de67d1313d225244"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/orpo/office/tex_04.vmt",
+      "bytes": 132,
+      "sha256": "3d6281d6429be085ddb02d881c441c99577f994b9e447201217b945d842fa3e5"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/orpo/office/tex_04.vtf",
+      "bytes": 262224,
+      "sha256": "3c65e906e14c4dff0df87f890eac90a05aad8d357afb24d249b621b540b090d0"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/orpo/parade/palette.vmt",
+      "bytes": 133,
+      "sha256": "99a23c33216ec2b29487c5b1c42e233c48d901f83381d9566110e0c3cfcf0ee9"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/orpo/parade/palette.vtf",
+      "bytes": 262224,
+      "sha256": "abc94f93159defd9e666e1feb58b3ef9aab237328f6f5bda484d7e478c29e77c"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/orpo/parade/tex_00.vmt",
+      "bytes": 132,
+      "sha256": "106987bf7bd8630268a08adec0cc4a4bec98b6a8dd484266552da80f569e71eb"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/orpo/parade/tex_00.vtf",
+      "bytes": 2097232,
+      "sha256": "e0fb1e94b228abde439d8f7966a68e6ed18a447e07c8f2cfdcb427418ba805a1"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/orpo/parade/tex_01.vmt",
+      "bytes": 132,
+      "sha256": "21bccf1fe16a1f126bcbc02cf6d3dda1c95b72d397cb8cd21c571948b2afe026"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/orpo/parade/tex_01.vtf",
+      "bytes": 131152,
+      "sha256": "f394e19176250377e684baed399d6506a9fa8b9214952cdcee8c9c8bd8121b9d"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/orpo/parade/tex_02.vmt",
+      "bytes": 132,
+      "sha256": "3065e9af2d3fde9544faf6024bcc18b34eaeabf7b96f1a9382821b98df29587a"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/orpo/parade/tex_02.vtf",
+      "bytes": 262224,
+      "sha256": "c195949ae1a6dc496605628249537d924dd285d2b12801b6de67d1313d225244"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/orpo/parade/tex_03.vmt",
+      "bytes": 132,
+      "sha256": "297bc9bf770b3034e1b232cb72618099b155ae0beb41fb70d6745b1b5f6a12fd"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/orpo/parade/tex_03.vtf",
+      "bytes": 262224,
+      "sha256": "3c65e906e14c4dff0df87f890eac90a05aad8d357afb24d249b621b540b090d0"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/sec/office/palette.vmt",
+      "bytes": 132,
+      "sha256": "29b41fc38e92caeecbbf7f7b25bafccad4b2cc964585142b5d7ac047ecb9d3f7"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/sec/office/palette.vtf",
+      "bytes": 262224,
+      "sha256": "1014f2c7cfadbfb6b24ea7e271bfd8cbedc755c3e8ec373ae716e5a83adf8458"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/sec/office/tex_00.vmt",
+      "bytes": 131,
+      "sha256": "54b1559df5ab4f5d190f92d56f9e03ba09e8e0a8ca124a5596bcf1eff2e88406"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/sec/office/tex_00.vtf",
+      "bytes": 4194384,
+      "sha256": "ae0ff33e4f022612ccb73df6e9452fae24f818879225341c6ada7fc6e189ed8d"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/sec/office/tex_01.vmt",
+      "bytes": 131,
+      "sha256": "d758873430f2c801035c7f2c74f63453076a1053abe4e513f06af6944745bf2e"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/sec/office/tex_01.vtf",
+      "bytes": 2097232,
+      "sha256": "e0fb1e94b228abde439d8f7966a68e6ed18a447e07c8f2cfdcb427418ba805a1"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/sec/office/tex_02.vmt",
+      "bytes": 131,
+      "sha256": "7e4ad74bd7d6a0c25cd496964ee3a04c633b521cef2423b08a4c06a2d68f1fcb"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/sec/office/tex_02.vtf",
+      "bytes": 131152,
+      "sha256": "f394e19176250377e684baed399d6506a9fa8b9214952cdcee8c9c8bd8121b9d"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/sec/office/tex_03.vmt",
+      "bytes": 131,
+      "sha256": "cf7ca39e3ee679997aa7d438a658a2290bd12be3ffb320075389d1f02b6ba3e1"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/sec/office/tex_03.vtf",
+      "bytes": 262224,
+      "sha256": "c195949ae1a6dc496605628249537d924dd285d2b12801b6de67d1313d225244"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/sec/office/tex_04.vmt",
+      "bytes": 131,
+      "sha256": "0548dd8cbdcaed2759fcda96a4f4f8565e5fd4e30bc640ee85a0b6acbdb343ad"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/sec/office/tex_04.vtf",
+      "bytes": 262224,
+      "sha256": "3c65e906e14c4dff0df87f890eac90a05aad8d357afb24d249b621b540b090d0"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/sec/parade/palette.vmt",
+      "bytes": 132,
+      "sha256": "b2847bc6a2018b6a7df5554c7241c9c578b0a6a27996c6272a23b89b35d3e2c3"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/sec/parade/palette.vtf",
+      "bytes": 262224,
+      "sha256": "1ac62005d07d03ddcf8782fe798108df1025998287c307f723281fd3960d96aa"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/sec/parade/tex_00.vmt",
+      "bytes": 131,
+      "sha256": "874ada205ec36c7e279bff2cefdd2452c6c106fb5161e4468c0f4d4e392f595b"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/sec/parade/tex_00.vtf",
+      "bytes": 2097232,
+      "sha256": "e0fb1e94b228abde439d8f7966a68e6ed18a447e07c8f2cfdcb427418ba805a1"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/sec/parade/tex_01.vmt",
+      "bytes": 131,
+      "sha256": "1fd2c8c8c4d4a33becc51f4b4f95f992e37c9b8ecaeea648f6998c2d6415f099"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/sec/parade/tex_01.vtf",
+      "bytes": 131152,
+      "sha256": "f394e19176250377e684baed399d6506a9fa8b9214952cdcee8c9c8bd8121b9d"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/sec/parade/tex_02.vmt",
+      "bytes": 131,
+      "sha256": "11bd9071bb9d5c3e181c51d3dbfa6fde1ec5b20892fdeebb7220c583d79d83b1"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/sec/parade/tex_02.vtf",
+      "bytes": 262224,
+      "sha256": "c195949ae1a6dc496605628249537d924dd285d2b12801b6de67d1313d225244"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/sec/parade/tex_03.vmt",
+      "bytes": 131,
+      "sha256": "7fed0f53f2eb0a190fe7314f666e926a1963dbb46ca29f37759249e257982bd6"
+    },
+    {
+      "path": "release/candidate_addon/materials/models/groennerland/humans/male_04/sec/parade/tex_03.vtf",
+      "bytes": 262224,
+      "sha256": "3c65e906e14c4dff0df87f890eac90a05aad8d357afb24d249b621b540b090d0"
+    },
+    {
+      "path": "release/ready/README.md",
+      "bytes": 429,
+      "sha256": "8fa1126ad83e8eae4464e9c568df2131a93328b4bb85fe5e344f9346da78c3fb"
+    },
+    {
+      "path": "release/ready/index.json",
+      "bytes": 157,
+      "sha256": "164752ccb52ff1da04074db45e89c692fe72f8f6630a9ae9a910a077520eba97"
+    },
+    {
+      "path": "reports/HANDOFF_STATUS.json",
+      "bytes": 1036,
+      "sha256": "e34ee50a73f601c3403468f5167dd5e384d30e392e88384c20d707c3f6850d05"
+    },
+    {
+      "path": "reports/field_parts.json",
+      "bytes": 124044,
+      "sha256": "b40c23dfd51f3dab8806e64d1ee8caee8d4440bfa762615fb690e3ce3dc8f9e5"
+    },
+    {
+      "path": "reports/field_parts.log",
+      "bytes": 216,
+      "sha256": "d091fadcb03ce72960a3d82772b7d7a14c3304115a71ca1716da0caff3775ee2"
+    },
+    {
+      "path": "reports/male_sources.json",
+      "bytes": 85909,
+      "sha256": "548a3e10f563aedb46b0f18fd2b682ccac78a22ffe65ebaea71a8b6848bb3eb5"
+    },
+    {
+      "path": "reports/negative_binary_test.json",
+      "bytes": 608,
+      "sha256": "53ea328d4e1bd1cb2ada34fb32c281db1fca72795369da6098058be247fcab76"
+    },
+    {
+      "path": "reports/proot_apt.log",
+      "bytes": 658,
+      "sha256": "baa7307a8769594f226f06edb4765305a67691fa0749166168eb24e03f6bd0c3"
+    },
+    {
+      "path": "reports/python_wheels.log",
+      "bytes": 6790,
+      "sha256": "544980151160df901875941c05ad4ccd72547f8ce5d60193324c2ba37073ef13"
+    },
+    {
+      "path": "reports/recovery_smoke.log",
+      "bytes": 1582,
+      "sha256": "77f5b00b7e423313c7c26be048f1e3f12a17a903acecb761ac518097ffd5e127"
+    },
+    {
+      "path": "reports/source_project.json",
+      "bytes": 75300,
+      "sha256": "0c2c864d4154d9b03ba664b448867b2f522aeb32d5929b132dbd5509ca942c9d"
+    },
+    {
+      "path": "reports/tools_fetch.log",
+      "bytes": 370,
+      "sha256": "fe721cf0a56e18a4cc666567f218c488ed27f8fca40a30bbde37d5ec0557f8b4"
+    },
+    {
+      "path": "reports/wine_apt.log",
+      "bytes": 10457,
+      "sha256": "bed7c3fdef35f6fa1878da44264676432f56f900f79d4c671c993b0d8b20cd72"
+    },
+    {
+      "path": "reports/wine_mono_setup.log",
+      "bytes": 34,
+      "sha256": "33958e24d5bae5df1ec2c5d64891bafc4c4b95db92eab7e8324cabf36957bbf3"
     },
     {
       "path": "audit_output/Audit_preview.html",
@@ -11055,9 +12740,19 @@
       "sha256": "bb4a80fa5e1eb385430821c076f1a44c08a321caeea634cb6d468971aebbde6f"
     },
     {
+      "path": "scripts/audit_field_parts.py",
+      "bytes": 1899,
+      "sha256": "8b06ee89785c878eee710a042a366e13fb46aff0ad550f304cd1755d4c99d3a7"
+    },
+    {
       "path": "scripts/audit_forces.py",
       "bytes": 3766,
       "sha256": "0cb56d2506b1c9fd2287e88600183ea70f5c20e7c3762e637fada75cad375dd8"
+    },
+    {
+      "path": "scripts/audit_male_sources.py",
+      "bytes": 3645,
+      "sha256": "412b1d1a0e04dbe35212b79fa26211581dac940bffadd8be4ce0e095b5581570"
     },
     {
       "path": "scripts/audit_masters_v11.py",
@@ -11135,9 +12830,19 @@
       "sha256": "d3373fda0dc7d0c632cc4d63540c2044da2073414122b6e689858dc9a3a284f4"
     },
     {
+      "path": "scripts/check_compiled_set.py",
+      "bytes": 2351,
+      "sha256": "6e154029b5b7f1451badfcdaf1ad4ce162342e5fb8513845388f94ec6403ae52"
+    },
+    {
       "path": "scripts/check_service_v05.py",
       "bytes": 2128,
       "sha256": "d6b444125916cb685d2351e0ca8789d332316ab048abc848efba18f610564265"
+    },
+    {
+      "path": "scripts/check_source_project.py",
+      "bytes": 4751,
+      "sha256": "841676f21a01645d64915000eb875d3ee070aaf07ab1c854b252a66b8135fc2b"
     },
     {
       "path": "scripts/check_strain_v03.py",
@@ -11198,6 +12903,11 @@
       "path": "scripts/engineer_v03.py",
       "bytes": 24395,
       "sha256": "c82825d34eabe4cac6c7494817370064d22e11516ebd1ccfec02a26bed8b3215"
+    },
+    {
+      "path": "scripts/fetch_handoff_tools.py",
+      "bytes": 1736,
+      "sha256": "164a672c536dbc1c13c75f6d3a6da4123d27a2c62d26cd3c331c76096dd8422a"
     },
     {
       "path": "scripts/final_measurements_v04.py",
@@ -11348,6 +13058,11 @@
       "path": "scripts/inspect_v08.py",
       "bytes": 496,
       "sha256": "73d0ec3d13aaa28c483e18a54a2fcc6204d4fc271b5139bd148e18dd2546df15"
+    },
+    {
+      "path": "scripts/lock_handoff_tools.py",
+      "bytes": 1427,
+      "sha256": "f04f67ceb5c64ab47dd497cc66b6c6e303c681b3119748858d49b7af123af1af"
     },
     {
       "path": "scripts/make_viewer.py",
@@ -11615,6 +13330,11 @@
       "sha256": "a4d95efda357f3042913deaa1b43ea2257e79343952ef595b33ef49a27c2cf2b"
     },
     {
+      "path": "scripts/structure_source_project.py",
+      "bytes": 5226,
+      "sha256": "fc81e6982b8428e0c93359c322b1389262f53269880dfa8158458330e40d414f"
+    },
+    {
       "path": "scripts/sync_github_v08.py",
       "bytes": 12528,
       "sha256": "c6359e75abe9f8aff34446344346544f9fc6d7711d19ffd707eada97549176c4"
@@ -11633,6 +13353,11 @@
       "path": "scripts/sync_github_v11.py",
       "bytes": 13486,
       "sha256": "d28f3db788b85b0e1b690c7c6b1b5a7b3536b03006e40dd43e7939b92e1e16b3"
+    },
+    {
+      "path": "scripts/sync_github_v12.py",
+      "bytes": 14134,
+      "sha256": "9f5d2d7f8f0d49761f358ab66af85e84d4c32f72c7f7ac11a9251e62d054b47f"
     },
     {
       "path": "scripts/test_bst_v11.py",
@@ -11661,8 +13386,8 @@
     },
     {
       "path": "tools/SETUP_NOTES.md",
-      "bytes": 1398,
-      "sha256": "7d594964ffc0a2ce65a17eceec4b328081ee086087aaad7afa2ae48f6da0d7e7"
+      "bytes": 1767,
+      "sha256": "79143b788b634845290e03cc10afe0807f9c4e3597dbd2635dbde1f1b6480e37"
     },
     {
       "path": "tools/build_preview.log",
@@ -11993,6 +13718,11 @@
       "path": "tools/Crowbar_0.74/app/Crowbar.exe",
       "bytes": 4472832,
       "sha256": "b723a406a7f99a5565c10dd6e8c8de02e8988f6162e7fe44bd0e9ca9d58ebad9"
+    },
+    {
+      "path": "tools/Crowbar_0.74/licenses/LICENSE.txt",
+      "bytes": 794,
+      "sha256": "da95466b987842566d28806cdb78c60be2f86b3023f7f5b8ab71aaaf4cb5533e"
     },
     {
       "path": "tools/SourceIO/.gitignore",
@@ -15315,6 +17045,551 @@
       "sha256": "b78f2cb639a9b194ccb880a4211ca5a0e9428a4b0fec69e6ec3be25c1770d1b8"
     },
     {
+      "path": "tools/packages/addons/BlenderSourceTools.tar.gz",
+      "bytes": 1585417,
+      "sha256": "eb538babc4a170858b742d6aadf01cb8f27c7c8ff8cdd8c84af7c107ee41d89a"
+    },
+    {
+      "path": "tools/packages/addons/Crowbar_v0.74_source.tar.gz",
+      "bytes": 2243678,
+      "sha256": "4ff2ac6b49d71d23a553ca115b1ce3240d64b2fda393d7d97b323f0e9184b9e3"
+    },
+    {
+      "path": "tools/packages/addons/SourceIO.tar.gz",
+      "bytes": 20197720,
+      "sha256": "0158799fad6c0f24bfd54cd8bce0c24e237ed657bab479154d295d623d886ea7"
+    },
+    {
+      "path": "tools/packages/blender/blender-4.5.9-linux-x64.tar.xz",
+      "bytes": 377929956,
+      "sha256": "dcdc3eca6c9825bb35a8033b689c053f3cb5a9b0cd2a61b2eac2a49436b4ad3d"
+    },
+    {
+      "path": "tools/packages/blender/blender-4.5.9.sha256",
+      "bytes": 871,
+      "sha256": "fadc7ef868751ab836a3792f68f95eb954042626b206cca8d9b20723eb88756b"
+    },
+    {
+      "path": "tools/packages/blender/blender-4.5.9.tar.xz",
+      "bytes": 85102724,
+      "sha256": "b2cde47870236c8b44ee7ee476e141fde05f70dabc88d52f7c2fc251e44ce4f9"
+    },
+    {
+      "path": "tools/packages/git_lfs/git-lfs-linux-amd64-v3.8.1.tar.gz",
+      "bytes": 5917265,
+      "sha256": "e72cf723a4a660438862282e8aecf3885fc8123e88bfcad534cf6b941a354b75"
+    },
+    {
+      "path": "tools/packages/python/backports_zstd-1.9.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+      "bytes": 496553,
+      "sha256": "5a557737da63ece172a0d7265fda2818d2dfdb4f4764cf4ec996c6657f42da20"
+    },
+    {
+      "path": "tools/packages/python/brotli-1.2.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "bytes": 1420480,
+      "sha256": "264fd5b200f6f6170cb551a4b9fcaabf8aa846ddaefe72db4d5f49f9d3743df9"
+    },
+    {
+      "path": "tools/packages/python/certifi-2026.11.20-py3-none-any.whl",
+      "bytes": 127913,
+      "sha256": "7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f"
+    },
+    {
+      "path": "tools/packages/python/charset_normalizer-3.5.3-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
+      "bytes": 256179,
+      "sha256": "656b9744bac4493561d28b56d7d646afd7a8471254ef7004d849aa8368020037"
+    },
+    {
+      "path": "tools/packages/python/idna-3.22-py3-none-any.whl",
+      "bytes": 70668,
+      "sha256": "31a31af1332d71003834bba75d6ace36b5c68932a27e803d745d3fb0e78988e4"
+    },
+    {
+      "path": "tools/packages/python/inflate64-1.0.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+      "bytes": 100777,
+      "sha256": "f62a13d0327631778fa2a47c308ae2b07b2659b7bb8564783259ac65949f8c0c"
+    },
+    {
+      "path": "tools/packages/python/multivolumefile-0.2.3-py3-none-any.whl",
+      "bytes": 17037,
+      "sha256": "237f4353b60af1703087cf7725755a1f6fcaeeea48421e1896940cd1c920d678"
+    },
+    {
+      "path": "tools/packages/python/numpy-2.3.5-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "bytes": 16597430,
+      "sha256": "11e06aa0af8c0f05104d56450d6093ee639e15f24ecf62d417329d06e522e017"
+    },
+    {
+      "path": "tools/packages/python/pillow-13.0.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "bytes": 7142544,
+      "sha256": "5f56499c1a74d2b862beb0c33b8016f99d095858455df9d21583bbbc1c15b582"
+    },
+    {
+      "path": "tools/packages/python/psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl",
+      "bytes": 155560,
+      "sha256": "076a2d2f923fd4821644f5ba89f059523da90dc9014e85f8e45a5774ca5bc6f9"
+    },
+    {
+      "path": "tools/packages/python/py7zr-1.1.4-py3-none-any.whl",
+      "bytes": 75484,
+      "sha256": "f6f868a457a6bd485b78d26e619045718bcd0b7720a6bf97d5fe86a1523423e8"
+    },
+    {
+      "path": "tools/packages/python/pybcj-1.0.8-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+      "bytes": 52410,
+      "sha256": "e5e67ec32176985bbf941185319a3fe385527b6826d457a8ec67dd43b5f0b5fa"
+    },
+    {
+      "path": "tools/packages/python/pycryptodomex-3.24.2-cp37-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "bytes": 2280278,
+      "sha256": "e340408a601003f235b50117cd16f87b2a5b4760765aafe93340eeaadeb0414d"
+    },
+    {
+      "path": "tools/packages/python/pyppmd-1.3.3-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+      "bytes": 149773,
+      "sha256": "03b399cda832daa06bc81408fb502f55b18fdade5fd89eeca10f8961fd3ea2ee"
+    },
+    {
+      "path": "tools/packages/python/requests-2.33.0-py3-none-any.whl",
+      "bytes": 65017,
+      "sha256": "3324635456fa185245e24865e810cecec7b4caf933d7eb133dcde67d48cee69b"
+    },
+    {
+      "path": "tools/packages/python/texttable-1.7.5-py2.py3-none-any.whl",
+      "bytes": 11012,
+      "sha256": "be41be6aab6387a6478783b97dadb39a3200433f06147a98cfc63ecf409f5267"
+    },
+    {
+      "path": "tools/packages/python/urllib3-2.8.0-py3-none-any.whl",
+      "bytes": 135717,
+      "sha256": "0cf3cae568d36aa9576b28dfb35f11328f1cb974ca7647d9475ebb86c75ac6e3"
+    },
+    {
+      "path": "tools/packages/wine/iso-codes_4.18.0-1_all.deb",
+      "bytes": 3124584,
+      "sha256": "969582afb02fd3f0833a666b2112931a999c4f6b23e7fe514f8051dfd7672a45"
+    },
+    {
+      "path": "tools/packages/wine/libabsl20240722_20240722.0-4_amd64.deb",
+      "bytes": 491548,
+      "sha256": "78c6d7692890990a27cb1d5bbd95b7bfe47a4183ffafec5b30f689f9b58ec6f7"
+    },
+    {
+      "path": "tools/packages/wine/libaom3_3.12.1-1+deb13u1_amd64.deb",
+      "bytes": 1871712,
+      "sha256": "743eec7c94ae30295bc557ebac3dfae948e7390e89a2743c585d56297e9d312e"
+    },
+    {
+      "path": "tools/packages/wine/libasyncns0_0.8-6+b5_amd64.deb",
+      "bytes": 12028,
+      "sha256": "e7958777b0e3586349c57ac759a95b68f80d28e5bd1c4225705198b39b436115"
+    },
+    {
+      "path": "tools/packages/wine/libavcodec61_7%3a7.1.5-0+deb13u1_amd64.deb",
+      "bytes": 5821268,
+      "sha256": "6c07da16b276827973463bdd22607721df1c2877641c753d2418cf6bf49a0f2e"
+    },
+    {
+      "path": "tools/packages/wine/libavformat61_7%3a7.1.5-0+deb13u1_amd64.deb",
+      "bytes": 1203340,
+      "sha256": "4b580060cebbd33a25589ba71074e3106caf2826bcdb82cf8936b52960f34fb2"
+    },
+    {
+      "path": "tools/packages/wine/libavif16_1.2.1-1.2_amd64.deb",
+      "bytes": 133120,
+      "sha256": "ba6c334454d3562560ad583fbe2c998e203b0fc5a0e0e91112ddcd3cff4704bb"
+    },
+    {
+      "path": "tools/packages/wine/libavutil59_7%3a7.1.5-0+deb13u1_amd64.deb",
+      "bytes": 424956,
+      "sha256": "bb5fe4ea1eef338c8346bf67cc728dac20b94451ad31db391d03d1f2b3fa37c1"
+    },
+    {
+      "path": "tools/packages/wine/libbluray2_1%3a1.3.4-1+b2_amd64.deb",
+      "bytes": 138412,
+      "sha256": "82f9e58e8dfdfeb57b273111433c335500c26553eb82f2a025e94ed9fdae2c21"
+    },
+    {
+      "path": "tools/packages/wine/libcapi20-3t64_1%3a3.27-3.2+b1_amd64.deb",
+      "bytes": 28656,
+      "sha256": "efaeffb50075c62048050c1e9eb75dc400ec276dbc08bba00c78f6473a3f5aa9"
+    },
+    {
+      "path": "tools/packages/wine/libchromaprint1_1.5.1-7_amd64.deb",
+      "bytes": 42948,
+      "sha256": "ed8decea8352ae56e80862c4630c83f4f863d4eea653382ed8ae43ffacda60b5"
+    },
+    {
+      "path": "tools/packages/wine/libcjson1_1.7.18-3.1+deb13u1_amd64.deb",
+      "bytes": 29848,
+      "sha256": "e10b7fb966251f4f09690cb35f9e8fed6924194ec2d6973910d9e157cda82657"
+    },
+    {
+      "path": "tools/packages/wine/libcodec2-1.2_1.2.0-3_amd64.deb",
+      "bytes": 8170032,
+      "sha256": "d68a3b754be7aa2d724d01d2079c542fc7cfa53eaa4ac89fbc6e63d950c02bd6"
+    },
+    {
+      "path": "tools/packages/wine/libdvdnav4_6.1.1-3+b1_amd64.deb",
+      "bytes": 44532,
+      "sha256": "8368250b65cc26911fd37acdeeed58e9ce5bd390e941f687abecca9d5cd659f0"
+    },
+    {
+      "path": "tools/packages/wine/libdvdread8t64_6.1.3-2_amd64.deb",
+      "bytes": 86248,
+      "sha256": "f753a23580c00a2166211607a5511a9c25d75c9ebfc34598b6526637de150fec"
+    },
+    {
+      "path": "tools/packages/wine/libflac14_1.5.0+ds-2_amd64.deb",
+      "bytes": 209588,
+      "sha256": "658b9f77d35638caf75dfaea4f6d5cde196104d5662f0776e23d7cc450bd4cb5"
+    },
+    {
+      "path": "tools/packages/wine/libgav1-1_0.19.0-3+b1_amd64.deb",
+      "bytes": 352956,
+      "sha256": "94010041e59c7a8d2d3d1f5e62afd523f002b7b1caa3189419160b66d71c0195"
+    },
+    {
+      "path": "tools/packages/wine/libgd3_2.3.3-14~deb13u1_amd64.deb",
+      "bytes": 126372,
+      "sha256": "26814d821656ef587e841d186aa8be1e3794214acb7bdd0d938e2a6d172aa0a9"
+    },
+    {
+      "path": "tools/packages/wine/libgme0_0.6.3-7+b2_amd64.deb",
+      "bytes": 130908,
+      "sha256": "fbcef23f20099dd7b88a3d9edb79482359b2ab845632acb929313df7d2c5b6b7"
+    },
+    {
+      "path": "tools/packages/wine/libgphoto2-6t64_2.5.31-4_amd64.deb",
+      "bytes": 760028,
+      "sha256": "c8d4507550ac623502c214259728c5b9bb2372c6e5246f9c3d9487b1dced485f"
+    },
+    {
+      "path": "tools/packages/wine/libgphoto2-port12t64_2.5.31-4_amd64.deb",
+      "bytes": 136744,
+      "sha256": "b0b8a52fab642cad40df08b7fcf46cae6cbe53bf1c087a7e31bfef910f898240"
+    },
+    {
+      "path": "tools/packages/wine/libgsm1_1.0.22-1+b2_amd64.deb",
+      "bytes": 29304,
+      "sha256": "388909810b0133b0dd8ea84884cd34db7bcbbd0f2643a7a65296a34644704a5e"
+    },
+    {
+      "path": "tools/packages/wine/libgstreamer-plugins-base1.0-0_1.26.2-1+deb13u2_amd64.deb",
+      "bytes": 996672,
+      "sha256": "b476f0e622edf46394c8f7eb40032a5db30d60eccae3332d2cd8d03ac65b8a8a"
+    },
+    {
+      "path": "tools/packages/wine/libgstreamer1.0-0_1.26.2-2_amd64.deb",
+      "bytes": 1421116,
+      "sha256": "08b463307fbde5496a346b1bb300b465cd22bd326f6f4634f482bf441af28a9b"
+    },
+    {
+      "path": "tools/packages/wine/libimagequant0_2.18.0-1+b2_amd64.deb",
+      "bytes": 35184,
+      "sha256": "83a86fe813ca44d5c6ede86684d6ebe5c8f8b1b01d19743fa382315b38080b64"
+    },
+    {
+      "path": "tools/packages/wine/libmp3lame0_3.100-6+b3_amd64.deb",
+      "bytes": 362660,
+      "sha256": "3867319c9fbbc8cc25f2d1dc1d75d13548c84c37fa709c1ac9ca02ac051b63ab"
+    },
+    {
+      "path": "tools/packages/wine/libmpg123-0t64_1.32.10-1+deb13u1_amd64.deb",
+      "bytes": 149184,
+      "sha256": "31fa6ef638f1fdbe198faee0b6fe50d9dd468077f8247cc3dbf6b2250abb6101"
+    },
+    {
+      "path": "tools/packages/wine/libnorm1t64_1.5.9+dfsg-3.1+b2_amd64.deb",
+      "bytes": 221468,
+      "sha256": "cf48143ffa3886224cd0af63a8ecfac6f87177d80e7a053793c8621781b944ea"
+    },
+    {
+      "path": "tools/packages/wine/libnuma1_2.0.19-1_amd64.deb",
+      "bytes": 22212,
+      "sha256": "e578583f73f8208564e5035b18aa729c441fc7ecb389c666923552e123f4d655"
+    },
+    {
+      "path": "tools/packages/wine/libogg0_1.3.5-3+b2_amd64.deb",
+      "bytes": 23812,
+      "sha256": "911aec914f5bda0788164ff8068b682537378bf8d407b1d6c1b377522f96b83b"
+    },
+    {
+      "path": "tools/packages/wine/libopenmpt0t64_0.7.13-1+b1_amd64.deb",
+      "bytes": 855104,
+      "sha256": "37537d1b0dc3798d9157aa453427609a3e7f52c0c89b36563764c193194aaa6a"
+    },
+    {
+      "path": "tools/packages/wine/libopus0_1.5.2-2_amd64.deb",
+      "bytes": 2851932,
+      "sha256": "794056db33d71b2ac4bd8b5a4eb23b627bcb8a49d123c33b6e841a996253a067"
+    },
+    {
+      "path": "tools/packages/wine/liborc-0.4-0t64_1%3a0.4.41-1_amd64.deb",
+      "bytes": 189604,
+      "sha256": "5b9afe78be0dd71399c0d4d7e5f26beb6ddf207279997942d8280be1b20bd58c"
+    },
+    {
+      "path": "tools/packages/wine/libpcap0.8t64_1.10.5-2_amd64.deb",
+      "bytes": 168608,
+      "sha256": "6a756d536a5b0cd3ef92f19ff9f22ed80c66baadbc0fe55d599f4aa0c27d3f86"
+    },
+    {
+      "path": "tools/packages/wine/libpgm-5.3-0t64_5.3.128~dfsg-2.1+b1_amd64.deb",
+      "bytes": 161816,
+      "sha256": "865c47a7865da63e7d620f0999ab7d10cdae8b638b691061166975c654a0e5f9"
+    },
+    {
+      "path": "tools/packages/wine/libpulse0_17.0+dfsg1-2+b1_amd64.deb",
+      "bytes": 275632,
+      "sha256": "786aca79119cb249562708fd24dcdf817604cfe75bbfcb8cda3464042e17f40e"
+    },
+    {
+      "path": "tools/packages/wine/librabbitmq4_0.15.0-1+deb13u2_amd64.deb",
+      "bytes": 42508,
+      "sha256": "7b81f891935c05a01ddca461564906dbc3c48f02519b2c20b8ca7590f2868112"
+    },
+    {
+      "path": "tools/packages/wine/librav1e0.7_0.7.1-9+b2_amd64.deb",
+      "bytes": 946396,
+      "sha256": "d5b1373a8d6905ee4523faf1db7a626dc660e03836ec91b616e57ba386f47eb6"
+    },
+    {
+      "path": "tools/packages/wine/librist4_0.2.11+dfsg-1_amd64.deb",
+      "bytes": 72092,
+      "sha256": "a3f66bd87fdd95561ec41894a782ca9e2e9272ed72c925be8a44da95e41a03b2"
+    },
+    {
+      "path": "tools/packages/wine/libshine3_3.1.1-2+b2_amd64.deb",
+      "bytes": 23128,
+      "sha256": "8908eb0c70893d122ee9cbed7186736ad94b45716404ef9622845bdd7d17b29d"
+    },
+    {
+      "path": "tools/packages/wine/libsnappy1v5_1.2.2-1_amd64.deb",
+      "bytes": 29252,
+      "sha256": "53ec5f1050d64375a63cd1c30ee4a6d21ef0cfd485f9999aa0b70dd424ca3465"
+    },
+    {
+      "path": "tools/packages/wine/libsndfile1_1.2.2-2+deb13u1_amd64.deb",
+      "bytes": 199172,
+      "sha256": "d92263a045554e6f39c6b1c2ee4cca44a3248d9b9339301ff195969bf84b75eb"
+    },
+    {
+      "path": "tools/packages/wine/libsodium23_1.0.18-1+deb13u1_amd64.deb",
+      "bytes": 165028,
+      "sha256": "9ff9d97bb7ce3aee7f6e6ec3a785cdbe237454a7b9fd84728121bc4ef2bebebe"
+    },
+    {
+      "path": "tools/packages/wine/libsoxr0_0.1.3-4+b2_amd64.deb",
+      "bytes": 81008,
+      "sha256": "384caa47b6cfe780f30d33c5dfb1c18f6579aed9f3bdbf7f8cd0395ab2d537b7"
+    },
+    {
+      "path": "tools/packages/wine/libspeex1_1.2.1-3_amd64.deb",
+      "bytes": 56824,
+      "sha256": "26623d450c2a51f9f6801b19ee5be1303aee4087557d1389020a0df00afa6e77"
+    },
+    {
+      "path": "tools/packages/wine/libsrt1.5-gnutls_1.5.4-1+deb13u1_amd64.deb",
+      "bytes": 347996,
+      "sha256": "234ed0b5fcff17d2ecce4c625d897b78545f94f5096b1ec689e9a678f9067f1c"
+    },
+    {
+      "path": "tools/packages/wine/libssh-4_0.11.5-0+deb13u1_amd64.deb",
+      "bytes": 211924,
+      "sha256": "bc8cbc13617d1b21fa6f686f9f269a4f849f00624d5bb179785a058981701233"
+    },
+    {
+      "path": "tools/packages/wine/libsvtav1enc2_2.3.0+dfsg-1_amd64.deb",
+      "bytes": 2489492,
+      "sha256": "cdaf961c3cc4fe78a19ff18c17d83d813f78a378fdcc4c86ccbb9b54e84ae599"
+    },
+    {
+      "path": "tools/packages/wine/libswresample5_7%3a7.1.5-0+deb13u1_amd64.deb",
+      "bytes": 109260,
+      "sha256": "abe0f2f6a27db64a0d2d344e333880be997b2ec5431fc187a100078075680d94"
+    },
+    {
+      "path": "tools/packages/wine/libtalloc2_2%3a2.4.3+samba4.22.11+dfsg-0+deb13u1_amd64.deb",
+      "bytes": 63644,
+      "sha256": "b4cc8aa74c8b7c05a64efb6577acc955f522a8e39d8f37fe60b1b3fe6634ce96"
+    },
+    {
+      "path": "tools/packages/wine/libtheoradec1_1.2.0~alpha1+dfsg-6_amd64.deb",
+      "bytes": 58432,
+      "sha256": "31c566d16b0a30f2c100d685d09b831d10d756bd043107ec6594c082274c0c74"
+    },
+    {
+      "path": "tools/packages/wine/libtheoraenc1_1.2.0~alpha1+dfsg-6_amd64.deb",
+      "bytes": 108424,
+      "sha256": "ce795eba6cdb510a52cd158dee7930a23667ffb4bdf07fbc44d4590edbf6f503"
+    },
+    {
+      "path": "tools/packages/wine/libtwolame0_0.4.0-2+b2_amd64.deb",
+      "bytes": 51340,
+      "sha256": "f3e739c8dd8b7c77043406bb4a4eef16d192e2e0aa5f8d9f39e09ff087844e6d"
+    },
+    {
+      "path": "tools/packages/wine/libudfread0_1.1.2-1+b2_amd64.deb",
+      "bytes": 17712,
+      "sha256": "dbb34708521e4e895d1e061b765548ea408e670c8b2a17e84529166afa88e5f1"
+    },
+    {
+      "path": "tools/packages/wine/libusb-1.0-0_2%3a1.0.28-1_amd64.deb",
+      "bytes": 59552,
+      "sha256": "bb6467a002915c4ac464aa1b22204907951a30e43bcb86596ebd3539e84458e9"
+    },
+    {
+      "path": "tools/packages/wine/libva-drm2_2.22.0-3_amd64.deb",
+      "bytes": 18324,
+      "sha256": "5dce5007ddc0ce87a61db4d71476ce1a5a135737b5185ce2e8b7067342fcafc6"
+    },
+    {
+      "path": "tools/packages/wine/libva-x11-2_2.22.0-3_amd64.deb",
+      "bytes": 23136,
+      "sha256": "97baabc9ae8dfbe718ca80543dc7337d330dd17e2a59138bf42a66a35d59309b"
+    },
+    {
+      "path": "tools/packages/wine/libva2_2.22.0-3_amd64.deb",
+      "bytes": 79372,
+      "sha256": "b76bdd330de47a826698aaed10f53435b703e9a7d4415dd68269c97709f46a9b"
+    },
+    {
+      "path": "tools/packages/wine/libvdpau1_1.5-3+b1_amd64.deb",
+      "bytes": 27160,
+      "sha256": "7c872493296cc8ce829ab38a68b5e51c351466a5fd0daf485984c829282a94e3"
+    },
+    {
+      "path": "tools/packages/wine/libvorbis0a_1.3.7-3_amd64.deb",
+      "bytes": 89960,
+      "sha256": "0465f7f602f7b00965e58e7273b5876060ab7946f0452a9f95d979046932cc42"
+    },
+    {
+      "path": "tools/packages/wine/libvorbisenc2_1.3.7-3_amd64.deb",
+      "bytes": 75432,
+      "sha256": "5fbbf06a5b196235aa2753cd12bbe7f843328571d368f15b1c337578e29f73a2"
+    },
+    {
+      "path": "tools/packages/wine/libvorbisfile3_1.3.7-3_amd64.deb",
+      "bytes": 20856,
+      "sha256": "02822ab3da107b6f65bb3f7ac5bc8d68f51f998dd6886dd38f509f4d04d0ccd6"
+    },
+    {
+      "path": "tools/packages/wine/libvpl2_1%3a2.14.0-1+b1_amd64.deb",
+      "bytes": 129124,
+      "sha256": "cee5b3fdfb5c2a944f4366406bf245992c7aaa234cdfb41acffba8f2bfbed1b4"
+    },
+    {
+      "path": "tools/packages/wine/libvpx9_1.15.0-2.1+deb13u1_amd64.deb",
+      "bytes": 1114728,
+      "sha256": "5c2baac5c97a1fe01c4f0a2216743b901dc72437351e7451725a394c08037bcc"
+    },
+    {
+      "path": "tools/packages/wine/libwayland-egl1_1.23.1-3_amd64.deb",
+      "bytes": 5860,
+      "sha256": "7c5c3429028b39b9432792db08cb218c43891df439ebc648b83ebee676a80ec5"
+    },
+    {
+      "path": "tools/packages/wine/libwine_10.0~repack-6_amd64.deb",
+      "bytes": 111365028,
+      "sha256": "702c99d2fbaef2a4966667e0cdabd477ed1754c1b3b5d4476606eaf5fd6e1444"
+    },
+    {
+      "path": "tools/packages/wine/libx264-164_2%3a0.164.3108+git31e19f9-2+b1_amd64.deb",
+      "bytes": 558464,
+      "sha256": "325c90dc0888be316c8979b94aee546d223d4edf03b30927d1e9d431f67e33b2"
+    },
+    {
+      "path": "tools/packages/wine/libx265-215_4.1-2_amd64.deb",
+      "bytes": 1236592,
+      "sha256": "4bb075b465dbc136b0c5050b956432ea7e443a16d592aa89ef28bcaf4b0ad734"
+    },
+    {
+      "path": "tools/packages/wine/libxkbregistry0_1.7.0-2_amd64.deb",
+      "bytes": 15660,
+      "sha256": "e9b5a7051efa2b299348b4f6b1ebc1416f2523c4224af495d9cca4adbb22183a"
+    },
+    {
+      "path": "tools/packages/wine/libxvidcore4_2%3a1.3.7-1+b2_amd64.deb",
+      "bytes": 251532,
+      "sha256": "a3ea54e60cbc13dcd5f4a64c5635c52701274ae52baa9902d87ad742af4e4977"
+    },
+    {
+      "path": "tools/packages/wine/libyuv0_0.0.1904.20250204-1_amd64.deb",
+      "bytes": 173700,
+      "sha256": "1a6827fe94fa5572a032332df7313ed408e9c0ad78f3a1248391bddc6d920ef2"
+    },
+    {
+      "path": "tools/packages/wine/libz-mingw-w64_1.3.1+dfsg-2_all.deb",
+      "bytes": 158548,
+      "sha256": "c4e6d6bfabe8b6d12c797736a3d762d83513b49f488d1aaf61d4526387a2dd3e"
+    },
+    {
+      "path": "tools/packages/wine/libzmq5_4.3.5-1+b3_amd64.deb",
+      "bytes": 283476,
+      "sha256": "82348834b94ae5288dd1dde1c6a59488d30e3ee97fd4183c0b60ed79c3ab0b57"
+    },
+    {
+      "path": "tools/packages/wine/libzvbi-common_0.2.44-1_all.deb",
+      "bytes": 71436,
+      "sha256": "98ab88223df2380c79d048c6bd276449c64603eef4e43aa99d52406877ebee59"
+    },
+    {
+      "path": "tools/packages/wine/libzvbi0t64_0.2.44-1_amd64.deb",
+      "bytes": 278492,
+      "sha256": "ff9b1227f8812b4d51d24130bfeb436a3cc3159410d507cb370f6908e9059112"
+    },
+    {
+      "path": "tools/packages/wine/ocl-icd-libopencl1_2.3.3-1_amd64.deb",
+      "bytes": 42896,
+      "sha256": "99dfd409ae92505ee56742feea4e82a1e052818c5b0036ee618a371b5e28c9d1"
+    },
+    {
+      "path": "tools/packages/wine/proot_5.1.0-1.3+b1_amd64.deb",
+      "bytes": 75876,
+      "sha256": "7ca9260edf1ca6666f9b33e1da551638055934d673117acd135ff5367f420744"
+    },
+    {
+      "path": "tools/packages/wine/wine-mono-9.4.0-x86.msi",
+      "bytes": 84639232,
+      "sha256": "cf6173ae94b79e9de13d9a74cdb2560a886fc3d271f9489acb1cfdbd961cacb2"
+    },
+    {
+      "path": "tools/packages/wine/wine64_10.0~repack-6_amd64.deb",
+      "bytes": 272800,
+      "sha256": "4cdf8319d873c13210815c1aac18859a56ea21b0b2d35a3388dab881464ed488"
+    },
+    {
+      "path": "tools/packages/wine/metadata/deb.debian.org_debian_dists_trixie_InRelease",
+      "bytes": 140420,
+      "sha256": "bfacad4ca61899ce20d4a0d439f29339f66541561b67506364efb88e27dee870"
+    },
+    {
+      "path": "tools/packages/wine/metadata/debian.sources",
+      "bytes": 137,
+      "sha256": "cdcdd13b64c50564c899deda46938c338bd8599abf4c58f71620ebb31f91e237"
+    },
+    {
+      "path": "tools/refs/source_sdk_2013/LICENSE",
+      "bytes": 1882,
+      "sha256": "0b5e31e476514bed810d04e5a79d2e7f4e17e7e99f4f4f1a8fe7d7505c6da4af"
+    },
+    {
+      "path": "tools/refs/source_sdk_2013/ORIGIN.json",
+      "bytes": 247,
+      "sha256": "4db8e7633ccb3d0f8803fe9b93742a7a35ec2144fc76c185efca4bb92d63794f"
+    },
+    {
+      "path": "tools/refs/source_sdk_2013/README.md",
+      "bytes": 2387,
+      "sha256": "832d9216a336ace6733c575d3cb9fb886f750f41ba51afe36ba7617326846323"
+    },
+    {
+      "path": "tools/refs/source_sdk_2013/studio.h",
+      "bytes": 112656,
+      "sha256": "cf5ac8bb6bfe4c7dab15024e8424afaab02ff781965d48077c55341b3914fff2"
+    },
+    {
       "path": "uploads/Screenshot_20261214-175844.png",
       "bytes": 870492,
       "sha256": "9e067775310d6786a6ae7710aa38766746f39cfcfc8c526088452538ed3dd618"
@@ -15405,6 +17680,21 @@
       "sha256": "cb99cca6a193b0e2548b8c90acfdfb2a56bff2d005cc7ff57a398f1513aa0541"
     },
     {
+      "path": "backup/V11_SYNC_RUN.log",
+      "bytes": 34367,
+      "sha256": "ac84e116c21208fc1b52303fd7707de28e894b970f7be4208db7961f12872fd3"
+    },
+    {
+      "path": "backup/V11_SYNC_STATUS.json",
+      "bytes": 26909,
+      "sha256": "ddbfb665903feca00261cb523e3013bdb5c7b303234a3675ae4b7ceb0553ce50"
+    },
+    {
+      "path": "backup/V11_SYNC_VERIFICATION.json",
+      "bytes": 1440,
+      "sha256": "40464785af464fedd95757d37b3532163017ea1454b3a4d1a111df47561158ca"
+    },
+    {
       "path": "backup/github-backup-v08.pub",
       "bytes": 111,
       "sha256": "13e75a971cb41191944a309e0970158f1a2a672181fa16f431a82061b6d69777"
@@ -15445,7 +17735,7 @@
       "sha256": "393f4a7c9581e67f74e431494177d122579a0ac4db775fa2a94644378c4a3552"
     }
   ],
-  "previous_commit": "c8da064f4e8458a7ee3b0310cbe0ead7c0073d04",
+  "previous_commit": "c61495886ab29d696293994e57fee05d0ee0ee2a",
   "excluded": [
     "Credentials/private keys, caches/installed programs, nested Git metadata and symbolic links",
     "Generated manifests/this sync receipt and live status/log excluded from their own inventory; manifests and receipt committed separately"

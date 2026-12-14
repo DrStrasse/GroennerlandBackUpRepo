@@ -1,0 +1,128 @@
+Get:1 https://deb.debian.org/debian trixie InRelease [140 kB]
+Get:2 https://deb.debian.org/debian trixie/main amd64 Packages [9679 kB]
+rm: cannot remove '/var/cache/apt/archives/partial/*.deb': Permission denied
+Fetched 9820 kB in 6s (1536 kB/s)
+Reading package lists...
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following additional packages will be installed:
+  iso-codes libabsl20240722 libaom3 libasyncns0 libavcodec61 libavformat61
+  libavif16 libavutil59 libbluray2 libcapi20-3t64 libchromaprint1 libcjson1
+  libcodec2-1.2 libdvdnav4 libdvdread8t64 libflac14 libgav1-1 libgd3 libgme0
+  libgphoto2-6t64 libgphoto2-port12t64 libgsm1 libgstreamer-plugins-base1.0-0
+  libgstreamer1.0-0 libimagequant0 libmp3lame0 libmpg123-0t64 libnorm1t64
+  libnuma1 libogg0 libopenmpt0t64 libopus0 liborc-0.4-0t64 libpcap0.8t64
+  libpgm-5.3-0t64 libpulse0 librabbitmq4 librav1e0.7 librist4 libshine3
+  libsnappy1v5 libsndfile1 libsodium23 libsoxr0 libspeex1 libsrt1.5-gnutls
+  libssh-4 libsvtav1enc2 libswresample5 libtheoradec1 libtheoraenc1
+  libtwolame0 libudfread0 libusb-1.0-0 libva-drm2 libva-x11-2 libva2 libvdpau1
+  libvorbis0a libvorbisenc2 libvorbisfile3 libvpl2 libvpx9 libwayland-egl1
+  libwine libx264-164 libx265-215 libxkbregistry0 libxvidcore4 libyuv0
+  libz-mingw-w64 libzmq5 libzvbi-common libzvbi0t64 ocl-icd-libopencl1
+Suggested packages:
+  isoquery libcuda1 libnvcuvid1 libnvidia-encode1 libbluray-bdj libdvdcss2
+  libgd-tools gphoto2 libvisual-0.4-plugins gstreamer1.0-tools opus-tools
+  pulseaudio speex cups-bsd gstreamer1.0-libav gstreamer1.0-plugins-bad
+  gstreamer1.0-plugins-ugly ttf-mscorefonts-installer opencl-icd
+  wine64-preloader
+Recommended packages:
+  libaacs0 libgphoto2-l10n gstreamer1.0-plugins-base va-driver-all | va-driver
+  vdpau-driver-all | vdpau-driver libodbc2 libosmesa6 libsdl2-2.0-0
+  libv4l-0t64 libasound2-plugins fonts-wine gstreamer1.0-plugins-good wine
+  wine32
+The following NEW packages will be installed:
+  iso-codes libabsl20240722 libaom3 libasyncns0 libavcodec61 libavformat61
+  libavif16 libavutil59 libbluray2 libcapi20-3t64 libchromaprint1 libcjson1
+  libcodec2-1.2 libdvdnav4 libdvdread8t64 libflac14 libgav1-1 libgd3 libgme0
+  libgphoto2-6t64 libgphoto2-port12t64 libgsm1 libgstreamer-plugins-base1.0-0
+  libgstreamer1.0-0 libimagequant0 libmp3lame0 libmpg123-0t64 libnorm1t64
+  libnuma1 libogg0 libopenmpt0t64 libopus0 liborc-0.4-0t64 libpcap0.8t64
+  libpgm-5.3-0t64 libpulse0 librabbitmq4 librav1e0.7 librist4 libshine3
+  libsnappy1v5 libsndfile1 libsodium23 libsoxr0 libspeex1 libsrt1.5-gnutls
+  libssh-4 libsvtav1enc2 libswresample5 libtheoradec1 libtheoraenc1
+  libtwolame0 libudfread0 libusb-1.0-0 libva-drm2 libva-x11-2 libva2 libvdpau1
+  libvorbis0a libvorbisenc2 libvorbisfile3 libvpl2 libvpx9 libwayland-egl1
+  libwine libx264-164 libx265-215 libxkbregistry0 libxvidcore4 libyuv0
+  libz-mingw-w64 libzmq5 libzvbi-common libzvbi0t64 ocl-icd-libopencl1 wine64
+0 upgraded, 76 newly installed, 0 to remove and 0 not upgraded.
+Need to get 152 MB of archives.
+After this operation, 903 MB of additional disk space will be used.
+Get:1 https://deb.debian.org/debian trixie/main amd64 iso-codes all 4.18.0-1 [3125 kB]
+Get:2 https://deb.debian.org/debian trixie/main amd64 libabsl20240722 amd64 20240722.0-4 [492 kB]
+Get:3 https://deb.debian.org/debian trixie/main amd64 libaom3 amd64 3.12.1-1+deb13u1 [1872 kB]
+Get:4 https://deb.debian.org/debian trixie/main amd64 libasyncns0 amd64 0.8-6+b5 [12.0 kB]
+Get:5 https://deb.debian.org/debian trixie/main amd64 libva2 amd64 2.22.0-3 [79.4 kB]
+Get:6 https://deb.debian.org/debian trixie/main amd64 libva-drm2 amd64 2.22.0-3 [18.3 kB]
+Get:7 https://deb.debian.org/debian trixie/main amd64 libva-x11-2 amd64 2.22.0-3 [23.1 kB]
+Get:8 https://deb.debian.org/debian trixie/main amd64 libvdpau1 amd64 1.5-3+b1 [27.2 kB]
+Get:9 https://deb.debian.org/debian trixie/main amd64 libvpl2 amd64 1:2.14.0-1+b1 [129 kB]
+Get:10 https://deb.debian.org/debian trixie/main amd64 ocl-icd-libopencl1 amd64 2.3.3-1 [42.9 kB]
+Get:11 https://deb.debian.org/debian trixie/main amd64 libavutil59 amd64 7:7.1.5-0+deb13u1 [425 kB]
+Get:12 https://deb.debian.org/debian trixie/main amd64 libcodec2-1.2 amd64 1.2.0-3 [8170 kB]
+Get:13 https://deb.debian.org/debian trixie/main amd64 libgsm1 amd64 1.0.22-1+b2 [29.3 kB]
+Get:14 https://deb.debian.org/debian trixie/main amd64 libmp3lame0 amd64 3.100-6+b3 [363 kB]
+Get:15 https://deb.debian.org/debian trixie/main amd64 libopus0 amd64 1.5.2-2 [2852 kB]
+Get:16 https://deb.debian.org/debian trixie/main amd64 librav1e0.7 amd64 0.7.1-9+b2 [946 kB]
+Get:17 https://deb.debian.org/debian trixie/main amd64 libshine3 amd64 3.1.1-2+b2 [23.1 kB]
+Get:18 https://deb.debian.org/debian trixie/main amd64 libsnappy1v5 amd64 1.2.2-1 [29.3 kB]
+Get:19 https://deb.debian.org/debian trixie/main amd64 libspeex1 amd64 1.2.1-3 [56.8 kB]
+Get:20 https://deb.debian.org/debian trixie/main amd64 libsvtav1enc2 amd64 2.3.0+dfsg-1 [2489 kB]
+Get:21 https://deb.debian.org/debian trixie/main amd64 libsoxr0 amd64 0.1.3-4+b2 [81.0 kB]
+Get:22 https://deb.debian.org/debian trixie/main amd64 libswresample5 amd64 7:7.1.5-0+deb13u1 [109 kB]
+Get:23 https://deb.debian.org/debian trixie/main amd64 libtheoradec1 amd64 1.2.0~alpha1+dfsg-6 [58.4 kB]
+Get:24 https://deb.debian.org/debian trixie/main amd64 libogg0 amd64 1.3.5-3+b2 [23.8 kB]
+Get:25 https://deb.debian.org/debian trixie/main amd64 libtheoraenc1 amd64 1.2.0~alpha1+dfsg-6 [108 kB]
+Get:26 https://deb.debian.org/debian trixie/main amd64 libtwolame0 amd64 0.4.0-2+b2 [51.3 kB]
+Get:27 https://deb.debian.org/debian trixie/main amd64 libvorbis0a amd64 1.3.7-3 [90.0 kB]
+Get:28 https://deb.debian.org/debian trixie/main amd64 libvorbisenc2 amd64 1.3.7-3 [75.4 kB]
+Get:29 https://deb.debian.org/debian trixie/main amd64 libvpx9 amd64 1.15.0-2.1+deb13u1 [1115 kB]
+Get:30 https://deb.debian.org/debian trixie/main amd64 libx264-164 amd64 2:0.164.3108+git31e19f9-2+b1 [558 kB]
+Get:31 https://deb.debian.org/debian trixie/main amd64 libnuma1 amd64 2.0.19-1 [22.2 kB]
+Get:32 https://deb.debian.org/debian trixie/main amd64 libx265-215 amd64 4.1-2 [1237 kB]
+Get:33 https://deb.debian.org/debian trixie/main amd64 libxvidcore4 amd64 2:1.3.7-1+b2 [252 kB]
+Get:34 https://deb.debian.org/debian trixie/main amd64 libzvbi-common all 0.2.44-1 [71.4 kB]
+Get:35 https://deb.debian.org/debian trixie/main amd64 libzvbi0t64 amd64 0.2.44-1 [278 kB]
+Get:36 https://deb.debian.org/debian trixie/main amd64 libavcodec61 amd64 7:7.1.5-0+deb13u1 [5821 kB]
+Get:37 https://deb.debian.org/debian trixie/main amd64 libudfread0 amd64 1.1.2-1+b2 [17.7 kB]
+Get:38 https://deb.debian.org/debian trixie/main amd64 libbluray2 amd64 1:1.3.4-1+b2 [138 kB]
+Get:39 https://deb.debian.org/debian trixie/main amd64 libchromaprint1 amd64 1.5.1-7 [42.9 kB]
+Get:40 https://deb.debian.org/debian trixie/main amd64 libdvdread8t64 amd64 6.1.3-2 [86.2 kB]
+Get:41 https://deb.debian.org/debian trixie/main amd64 libdvdnav4 amd64 6.1.1-3+b1 [44.5 kB]
+Get:42 https://deb.debian.org/debian trixie/main amd64 libgme0 amd64 0.6.3-7+b2 [131 kB]
+Get:43 https://deb.debian.org/debian trixie/main amd64 libmpg123-0t64 amd64 1.32.10-1+deb13u1 [149 kB]
+Get:44 https://deb.debian.org/debian trixie/main amd64 libvorbisfile3 amd64 1.3.7-3 [20.9 kB]
+Get:45 https://deb.debian.org/debian trixie/main amd64 libopenmpt0t64 amd64 0.7.13-1+b1 [855 kB]
+Get:46 https://deb.debian.org/debian trixie/main amd64 librabbitmq4 amd64 0.15.0-1+deb13u2 [42.5 kB]
+Get:47 https://deb.debian.org/debian trixie/main amd64 libcjson1 amd64 1.7.18-3.1+deb13u1 [29.8 kB]
+Get:48 https://deb.debian.org/debian trixie/main amd64 librist4 amd64 0.2.11+dfsg-1 [72.1 kB]
+Get:49 https://deb.debian.org/debian trixie/main amd64 libsrt1.5-gnutls amd64 1.5.4-1+deb13u1 [348 kB]
+Get:50 https://deb.debian.org/debian trixie/main amd64 libssh-4 amd64 0.11.5-0+deb13u1 [212 kB]
+Get:51 https://deb.debian.org/debian trixie/main amd64 libnorm1t64 amd64 1.5.9+dfsg-3.1+b2 [221 kB]
+Get:52 https://deb.debian.org/debian trixie/main amd64 libpgm-5.3-0t64 amd64 5.3.128~dfsg-2.1+b1 [162 kB]
+Get:53 https://deb.debian.org/debian trixie/main amd64 libsodium23 amd64 1.0.18-1+deb13u1 [165 kB]
+Get:54 https://deb.debian.org/debian trixie/main amd64 libzmq5 amd64 4.3.5-1+b3 [283 kB]
+Get:55 https://deb.debian.org/debian trixie/main amd64 libavformat61 amd64 7:7.1.5-0+deb13u1 [1203 kB]
+Get:56 https://deb.debian.org/debian trixie/main amd64 libgav1-1 amd64 0.19.0-3+b1 [353 kB]
+Get:57 https://deb.debian.org/debian trixie/main amd64 libyuv0 amd64 0.0.1904.20250204-1 [174 kB]
+Get:58 https://deb.debian.org/debian trixie/main amd64 libavif16 amd64 1.2.1-1.2 [133 kB]
+Get:59 https://deb.debian.org/debian trixie/main amd64 libcapi20-3t64 amd64 1:3.27-3.2+b1 [28.7 kB]
+Get:60 https://deb.debian.org/debian trixie/main amd64 libflac14 amd64 1.5.0+ds-2 [210 kB]
+Get:61 https://deb.debian.org/debian trixie/main amd64 libimagequant0 amd64 2.18.0-1+b2 [35.2 kB]
+Get:62 https://deb.debian.org/debian trixie/main amd64 libgd3 amd64 2.3.3-14~deb13u1 [126 kB]
+Get:63 https://deb.debian.org/debian trixie/main amd64 libusb-1.0-0 amd64 2:1.0.28-1 [59.6 kB]
+Get:64 https://deb.debian.org/debian trixie/main amd64 libgphoto2-port12t64 amd64 2.5.31-4 [137 kB]
+Get:65 https://deb.debian.org/debian trixie/main amd64 libgphoto2-6t64 amd64 2.5.31-4 [760 kB]
+Get:66 https://deb.debian.org/debian trixie/main amd64 libgstreamer1.0-0 amd64 1.26.2-2 [1421 kB]
+Get:67 https://deb.debian.org/debian trixie/main amd64 liborc-0.4-0t64 amd64 1:0.4.41-1 [190 kB]
+Get:68 https://deb.debian.org/debian trixie/main amd64 libgstreamer-plugins-base1.0-0 amd64 1.26.2-1+deb13u2 [997 kB]
+Get:69 https://deb.debian.org/debian trixie/main amd64 libpcap0.8t64 amd64 1.10.5-2 [169 kB]
+Get:70 https://deb.debian.org/debian trixie/main amd64 libsndfile1 amd64 1.2.2-2+deb13u1 [199 kB]
+Get:71 https://deb.debian.org/debian trixie/main amd64 libpulse0 amd64 17.0+dfsg1-2+b1 [276 kB]
+Get:72 https://deb.debian.org/debian trixie/main amd64 libwayland-egl1 amd64 1.23.1-3 [5860 B]
+Get:73 https://deb.debian.org/debian trixie/main amd64 libxkbregistry0 amd64 1.7.0-2 [15.7 kB]
+Get:74 https://deb.debian.org/debian trixie/main amd64 libz-mingw-w64 all 1.3.1+dfsg-2 [159 kB]
+Get:75 https://deb.debian.org/debian trixie/main amd64 libwine amd64 10.0~repack-6 [111 MB]
+Get:76 https://deb.debian.org/debian trixie/main amd64 wine64 amd64 10.0~repack-6 [273 kB]
+Fetched 152 MB in 4s (36.2 MB/s)
+Download complete and in download only mode

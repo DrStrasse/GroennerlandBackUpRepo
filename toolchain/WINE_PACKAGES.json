@@ -1,0 +1,475 @@
+{
+  "origin": "Debian trixie amd64 main via signed apt metadata",
+  "packages": [
+    {
+      "file": "iso-codes_4.18.0-1_all.deb",
+      "bytes": 3124584,
+      "sha256": "969582afb02fd3f0833a666b2112931a999c4f6b23e7fe514f8051dfd7672a45",
+      "metadata": "Package: iso-codes\nVersion: 4.18.0-1\nArchitecture: all\n"
+    },
+    {
+      "file": "libabsl20240722_20240722.0-4_amd64.deb",
+      "bytes": 491548,
+      "sha256": "78c6d7692890990a27cb1d5bbd95b7bfe47a4183ffafec5b30f689f9b58ec6f7",
+      "metadata": "Package: libabsl20240722\nVersion: 20240722.0-4\nArchitecture: amd64\nSource: abseil\n"
+    },
+    {
+      "file": "libaom3_3.12.1-1+deb13u1_amd64.deb",
+      "bytes": 1871712,
+      "sha256": "743eec7c94ae30295bc557ebac3dfae948e7390e89a2743c585d56297e9d312e",
+      "metadata": "Package: libaom3\nVersion: 3.12.1-1+deb13u1\nArchitecture: amd64\nSource: aom\n"
+    },
+    {
+      "file": "libasyncns0_0.8-6+b5_amd64.deb",
+      "bytes": 12028,
+      "sha256": "e7958777b0e3586349c57ac759a95b68f80d28e5bd1c4225705198b39b436115",
+      "metadata": "Package: libasyncns0\nVersion: 0.8-6+b5\nArchitecture: amd64\nSource: libasyncns (0.8-6)\n"
+    },
+    {
+      "file": "libavcodec61_7%3a7.1.5-0+deb13u1_amd64.deb",
+      "bytes": 5821268,
+      "sha256": "6c07da16b276827973463bdd22607721df1c2877641c753d2418cf6bf49a0f2e",
+      "metadata": "Package: libavcodec61\nVersion: 7:7.1.5-0+deb13u1\nArchitecture: amd64\nSource: ffmpeg\n"
+    },
+    {
+      "file": "libavformat61_7%3a7.1.5-0+deb13u1_amd64.deb",
+      "bytes": 1203340,
+      "sha256": "4b580060cebbd33a25589ba71074e3106caf2826bcdb82cf8936b52960f34fb2",
+      "metadata": "Package: libavformat61\nVersion: 7:7.1.5-0+deb13u1\nArchitecture: amd64\nSource: ffmpeg\n"
+    },
+    {
+      "file": "libavif16_1.2.1-1.2_amd64.deb",
+      "bytes": 133120,
+      "sha256": "ba6c334454d3562560ad583fbe2c998e203b0fc5a0e0e91112ddcd3cff4704bb",
+      "metadata": "Package: libavif16\nVersion: 1.2.1-1.2\nArchitecture: amd64\nSource: libavif\n"
+    },
+    {
+      "file": "libavutil59_7%3a7.1.5-0+deb13u1_amd64.deb",
+      "bytes": 424956,
+      "sha256": "bb5fe4ea1eef338c8346bf67cc728dac20b94451ad31db391d03d1f2b3fa37c1",
+      "metadata": "Package: libavutil59\nVersion: 7:7.1.5-0+deb13u1\nArchitecture: amd64\nSource: ffmpeg\n"
+    },
+    {
+      "file": "libbluray2_1%3a1.3.4-1+b2_amd64.deb",
+      "bytes": 138412,
+      "sha256": "82f9e58e8dfdfeb57b273111433c335500c26553eb82f2a025e94ed9fdae2c21",
+      "metadata": "Package: libbluray2\nVersion: 1:1.3.4-1+b2\nArchitecture: amd64\nSource: libbluray (1:1.3.4-1)\n"
+    },
+    {
+      "file": "libcapi20-3t64_1%3a3.27-3.2+b1_amd64.deb",
+      "bytes": 28656,
+      "sha256": "efaeffb50075c62048050c1e9eb75dc400ec276dbc08bba00c78f6473a3f5aa9",
+      "metadata": "Package: libcapi20-3t64\nVersion: 1:3.27-3.2+b1\nArchitecture: amd64\nSource: libcapi20-3 (1:3.27-3.2)\n"
+    },
+    {
+      "file": "libchromaprint1_1.5.1-7_amd64.deb",
+      "bytes": 42948,
+      "sha256": "ed8decea8352ae56e80862c4630c83f4f863d4eea653382ed8ae43ffacda60b5",
+      "metadata": "Package: libchromaprint1\nVersion: 1.5.1-7\nArchitecture: amd64\nSource: chromaprint\n"
+    },
+    {
+      "file": "libcjson1_1.7.18-3.1+deb13u1_amd64.deb",
+      "bytes": 29848,
+      "sha256": "e10b7fb966251f4f09690cb35f9e8fed6924194ec2d6973910d9e157cda82657",
+      "metadata": "Package: libcjson1\nVersion: 1.7.18-3.1+deb13u1\nArchitecture: amd64\nSource: cjson\n"
+    },
+    {
+      "file": "libcodec2-1.2_1.2.0-3_amd64.deb",
+      "bytes": 8170032,
+      "sha256": "d68a3b754be7aa2d724d01d2079c542fc7cfa53eaa4ac89fbc6e63d950c02bd6",
+      "metadata": "Package: libcodec2-1.2\nVersion: 1.2.0-3\nArchitecture: amd64\nSource: codec2\n"
+    },
+    {
+      "file": "libdvdnav4_6.1.1-3+b1_amd64.deb",
+      "bytes": 44532,
+      "sha256": "8368250b65cc26911fd37acdeeed58e9ce5bd390e941f687abecca9d5cd659f0",
+      "metadata": "Package: libdvdnav4\nVersion: 6.1.1-3+b1\nArchitecture: amd64\nSource: libdvdnav (6.1.1-3)\n"
+    },
+    {
+      "file": "libdvdread8t64_6.1.3-2_amd64.deb",
+      "bytes": 86248,
+      "sha256": "f753a23580c00a2166211607a5511a9c25d75c9ebfc34598b6526637de150fec",
+      "metadata": "Package: libdvdread8t64\nVersion: 6.1.3-2\nArchitecture: amd64\nSource: libdvdread\n"
+    },
+    {
+      "file": "libflac14_1.5.0+ds-2_amd64.deb",
+      "bytes": 209588,
+      "sha256": "658b9f77d35638caf75dfaea4f6d5cde196104d5662f0776e23d7cc450bd4cb5",
+      "metadata": "Package: libflac14\nVersion: 1.5.0+ds-2\nArchitecture: amd64\nSource: flac\n"
+    },
+    {
+      "file": "libgav1-1_0.19.0-3+b1_amd64.deb",
+      "bytes": 352956,
+      "sha256": "94010041e59c7a8d2d3d1f5e62afd523f002b7b1caa3189419160b66d71c0195",
+      "metadata": "Package: libgav1-1\nVersion: 0.19.0-3+b1\nArchitecture: amd64\nSource: libgav1 (0.19.0-3)\n"
+    },
+    {
+      "file": "libgd3_2.3.3-14~deb13u1_amd64.deb",
+      "bytes": 126372,
+      "sha256": "26814d821656ef587e841d186aa8be1e3794214acb7bdd0d938e2a6d172aa0a9",
+      "metadata": "Package: libgd3\nVersion: 2.3.3-14~deb13u1\nArchitecture: amd64\nSource: libgd2\n"
+    },
+    {
+      "file": "libgme0_0.6.3-7+b2_amd64.deb",
+      "bytes": 130908,
+      "sha256": "fbcef23f20099dd7b88a3d9edb79482359b2ab845632acb929313df7d2c5b6b7",
+      "metadata": "Package: libgme0\nVersion: 0.6.3-7+b2\nArchitecture: amd64\nSource: game-music-emu (0.6.3-7)\n"
+    },
+    {
+      "file": "libgphoto2-6t64_2.5.31-4_amd64.deb",
+      "bytes": 760028,
+      "sha256": "c8d4507550ac623502c214259728c5b9bb2372c6e5246f9c3d9487b1dced485f",
+      "metadata": "Package: libgphoto2-6t64\nVersion: 2.5.31-4\nArchitecture: amd64\nSource: libgphoto2\n"
+    },
+    {
+      "file": "libgphoto2-port12t64_2.5.31-4_amd64.deb",
+      "bytes": 136744,
+      "sha256": "b0b8a52fab642cad40df08b7fcf46cae6cbe53bf1c087a7e31bfef910f898240",
+      "metadata": "Package: libgphoto2-port12t64\nVersion: 2.5.31-4\nArchitecture: amd64\nSource: libgphoto2\n"
+    },
+    {
+      "file": "libgsm1_1.0.22-1+b2_amd64.deb",
+      "bytes": 29304,
+      "sha256": "388909810b0133b0dd8ea84884cd34db7bcbbd0f2643a7a65296a34644704a5e",
+      "metadata": "Package: libgsm1\nVersion: 1.0.22-1+b2\nArchitecture: amd64\nSource: libgsm (1.0.22-1)\n"
+    },
+    {
+      "file": "libgstreamer-plugins-base1.0-0_1.26.2-1+deb13u2_amd64.deb",
+      "bytes": 996672,
+      "sha256": "b476f0e622edf46394c8f7eb40032a5db30d60eccae3332d2cd8d03ac65b8a8a",
+      "metadata": "Package: libgstreamer-plugins-base1.0-0\nVersion: 1.26.2-1+deb13u2\nArchitecture: amd64\nSource: gst-plugins-base1.0\n"
+    },
+    {
+      "file": "libgstreamer1.0-0_1.26.2-2_amd64.deb",
+      "bytes": 1421116,
+      "sha256": "08b463307fbde5496a346b1bb300b465cd22bd326f6f4634f482bf441af28a9b",
+      "metadata": "Package: libgstreamer1.0-0\nVersion: 1.26.2-2\nArchitecture: amd64\nSource: gstreamer1.0\n"
+    },
+    {
+      "file": "libimagequant0_2.18.0-1+b2_amd64.deb",
+      "bytes": 35184,
+      "sha256": "83a86fe813ca44d5c6ede86684d6ebe5c8f8b1b01d19743fa382315b38080b64",
+      "metadata": "Package: libimagequant0\nVersion: 2.18.0-1+b2\nArchitecture: amd64\nSource: libimagequant (2.18.0-1)\n"
+    },
+    {
+      "file": "libmp3lame0_3.100-6+b3_amd64.deb",
+      "bytes": 362660,
+      "sha256": "3867319c9fbbc8cc25f2d1dc1d75d13548c84c37fa709c1ac9ca02ac051b63ab",
+      "metadata": "Package: libmp3lame0\nVersion: 3.100-6+b3\nArchitecture: amd64\nSource: lame (3.100-6)\n"
+    },
+    {
+      "file": "libmpg123-0t64_1.32.10-1+deb13u1_amd64.deb",
+      "bytes": 149184,
+      "sha256": "31fa6ef638f1fdbe198faee0b6fe50d9dd468077f8247cc3dbf6b2250abb6101",
+      "metadata": "Package: libmpg123-0t64\nVersion: 1.32.10-1+deb13u1\nArchitecture: amd64\nSource: mpg123\n"
+    },
+    {
+      "file": "libnorm1t64_1.5.9+dfsg-3.1+b2_amd64.deb",
+      "bytes": 221468,
+      "sha256": "cf48143ffa3886224cd0af63a8ecfac6f87177d80e7a053793c8621781b944ea",
+      "metadata": "Package: libnorm1t64\nVersion: 1.5.9+dfsg-3.1+b2\nArchitecture: amd64\nSource: norm (1.5.9+dfsg-3.1)\n"
+    },
+    {
+      "file": "libnuma1_2.0.19-1_amd64.deb",
+      "bytes": 22212,
+      "sha256": "e578583f73f8208564e5035b18aa729c441fc7ecb389c666923552e123f4d655",
+      "metadata": "Package: libnuma1\nVersion: 2.0.19-1\nArchitecture: amd64\nSource: numactl\n"
+    },
+    {
+      "file": "libogg0_1.3.5-3+b2_amd64.deb",
+      "bytes": 23812,
+      "sha256": "911aec914f5bda0788164ff8068b682537378bf8d407b1d6c1b377522f96b83b",
+      "metadata": "Package: libogg0\nVersion: 1.3.5-3+b2\nArchitecture: amd64\nSource: libogg (1.3.5-3)\n"
+    },
+    {
+      "file": "libopenmpt0t64_0.7.13-1+b1_amd64.deb",
+      "bytes": 855104,
+      "sha256": "37537d1b0dc3798d9157aa453427609a3e7f52c0c89b36563764c193194aaa6a",
+      "metadata": "Package: libopenmpt0t64\nVersion: 0.7.13-1+b1\nArchitecture: amd64\nSource: libopenmpt (0.7.13-1)\n"
+    },
+    {
+      "file": "libopus0_1.5.2-2_amd64.deb",
+      "bytes": 2851932,
+      "sha256": "794056db33d71b2ac4bd8b5a4eb23b627bcb8a49d123c33b6e841a996253a067",
+      "metadata": "Package: libopus0\nVersion: 1.5.2-2\nArchitecture: amd64\nSource: opus\n"
+    },
+    {
+      "file": "liborc-0.4-0t64_1%3a0.4.41-1_amd64.deb",
+      "bytes": 189604,
+      "sha256": "5b9afe78be0dd71399c0d4d7e5f26beb6ddf207279997942d8280be1b20bd58c",
+      "metadata": "Package: liborc-0.4-0t64\nVersion: 1:0.4.41-1\nArchitecture: amd64\nSource: orc\n"
+    },
+    {
+      "file": "libpcap0.8t64_1.10.5-2_amd64.deb",
+      "bytes": 168608,
+      "sha256": "6a756d536a5b0cd3ef92f19ff9f22ed80c66baadbc0fe55d599f4aa0c27d3f86",
+      "metadata": "Package: libpcap0.8t64\nVersion: 1.10.5-2\nArchitecture: amd64\nSource: libpcap\n"
+    },
+    {
+      "file": "libpgm-5.3-0t64_5.3.128~dfsg-2.1+b1_amd64.deb",
+      "bytes": 161816,
+      "sha256": "865c47a7865da63e7d620f0999ab7d10cdae8b638b691061166975c654a0e5f9",
+      "metadata": "Package: libpgm-5.3-0t64\nVersion: 5.3.128~dfsg-2.1+b1\nArchitecture: amd64\nSource: libpgm (5.3.128~dfsg-2.1)\n"
+    },
+    {
+      "file": "libpulse0_17.0+dfsg1-2+b1_amd64.deb",
+      "bytes": 275632,
+      "sha256": "786aca79119cb249562708fd24dcdf817604cfe75bbfcb8cda3464042e17f40e",
+      "metadata": "Package: libpulse0\nVersion: 17.0+dfsg1-2+b1\nArchitecture: amd64\nSource: pulseaudio (17.0+dfsg1-2)\n"
+    },
+    {
+      "file": "librabbitmq4_0.15.0-1+deb13u2_amd64.deb",
+      "bytes": 42508,
+      "sha256": "7b81f891935c05a01ddca461564906dbc3c48f02519b2c20b8ca7590f2868112",
+      "metadata": "Package: librabbitmq4\nVersion: 0.15.0-1+deb13u2\nArchitecture: amd64\nSource: librabbitmq\n"
+    },
+    {
+      "file": "librav1e0.7_0.7.1-9+b2_amd64.deb",
+      "bytes": 946396,
+      "sha256": "d5b1373a8d6905ee4523faf1db7a626dc660e03836ec91b616e57ba386f47eb6",
+      "metadata": "Package: librav1e0.7\nVersion: 0.7.1-9+b2\nArchitecture: amd64\nSource: rust-rav1e (0.7.1-9)\n"
+    },
+    {
+      "file": "librist4_0.2.11+dfsg-1_amd64.deb",
+      "bytes": 72092,
+      "sha256": "a3f66bd87fdd95561ec41894a782ca9e2e9272ed72c925be8a44da95e41a03b2",
+      "metadata": "Package: librist4\nVersion: 0.2.11+dfsg-1\nArchitecture: amd64\nSource: librist\n"
+    },
+    {
+      "file": "libshine3_3.1.1-2+b2_amd64.deb",
+      "bytes": 23128,
+      "sha256": "8908eb0c70893d122ee9cbed7186736ad94b45716404ef9622845bdd7d17b29d",
+      "metadata": "Package: libshine3\nVersion: 3.1.1-2+b2\nArchitecture: amd64\nSource: shine (3.1.1-2)\n"
+    },
+    {
+      "file": "libsnappy1v5_1.2.2-1_amd64.deb",
+      "bytes": 29252,
+      "sha256": "53ec5f1050d64375a63cd1c30ee4a6d21ef0cfd485f9999aa0b70dd424ca3465",
+      "metadata": "Package: libsnappy1v5\nVersion: 1.2.2-1\nArchitecture: amd64\nSource: snappy\n"
+    },
+    {
+      "file": "libsndfile1_1.2.2-2+deb13u1_amd64.deb",
+      "bytes": 199172,
+      "sha256": "d92263a045554e6f39c6b1c2ee4cca44a3248d9b9339301ff195969bf84b75eb",
+      "metadata": "Package: libsndfile1\nVersion: 1.2.2-2+deb13u1\nArchitecture: amd64\nSource: libsndfile\n"
+    },
+    {
+      "file": "libsodium23_1.0.18-1+deb13u1_amd64.deb",
+      "bytes": 165028,
+      "sha256": "9ff9d97bb7ce3aee7f6e6ec3a785cdbe237454a7b9fd84728121bc4ef2bebebe",
+      "metadata": "Package: libsodium23\nVersion: 1.0.18-1+deb13u1\nArchitecture: amd64\nSource: libsodium\n"
+    },
+    {
+      "file": "libsoxr0_0.1.3-4+b2_amd64.deb",
+      "bytes": 81008,
+      "sha256": "384caa47b6cfe780f30d33c5dfb1c18f6579aed9f3bdbf7f8cd0395ab2d537b7",
+      "metadata": "Package: libsoxr0\nVersion: 0.1.3-4+b2\nArchitecture: amd64\nSource: libsoxr (0.1.3-4)\n"
+    },
+    {
+      "file": "libspeex1_1.2.1-3_amd64.deb",
+      "bytes": 56824,
+      "sha256": "26623d450c2a51f9f6801b19ee5be1303aee4087557d1389020a0df00afa6e77",
+      "metadata": "Package: libspeex1\nVersion: 1.2.1-3\nArchitecture: amd64\nSource: speex\n"
+    },
+    {
+      "file": "libsrt1.5-gnutls_1.5.4-1+deb13u1_amd64.deb",
+      "bytes": 347996,
+      "sha256": "234ed0b5fcff17d2ecce4c625d897b78545f94f5096b1ec689e9a678f9067f1c",
+      "metadata": "Package: libsrt1.5-gnutls\nVersion: 1.5.4-1+deb13u1\nArchitecture: amd64\nSource: srt\n"
+    },
+    {
+      "file": "libssh-4_0.11.5-0+deb13u1_amd64.deb",
+      "bytes": 211924,
+      "sha256": "bc8cbc13617d1b21fa6f686f9f269a4f849f00624d5bb179785a058981701233",
+      "metadata": "Package: libssh-4\nVersion: 0.11.5-0+deb13u1\nArchitecture: amd64\nSource: libssh\n"
+    },
+    {
+      "file": "libsvtav1enc2_2.3.0+dfsg-1_amd64.deb",
+      "bytes": 2489492,
+      "sha256": "cdaf961c3cc4fe78a19ff18c17d83d813f78a378fdcc4c86ccbb9b54e84ae599",
+      "metadata": "Package: libsvtav1enc2\nVersion: 2.3.0+dfsg-1\nArchitecture: amd64\nSource: svt-av1\n"
+    },
+    {
+      "file": "libswresample5_7%3a7.1.5-0+deb13u1_amd64.deb",
+      "bytes": 109260,
+      "sha256": "abe0f2f6a27db64a0d2d344e333880be997b2ec5431fc187a100078075680d94",
+      "metadata": "Package: libswresample5\nVersion: 7:7.1.5-0+deb13u1\nArchitecture: amd64\nSource: ffmpeg\n"
+    },
+    {
+      "file": "libtalloc2_2%3a2.4.3+samba4.22.11+dfsg-0+deb13u1_amd64.deb",
+      "bytes": 63644,
+      "sha256": "b4cc8aa74c8b7c05a64efb6577acc955f522a8e39d8f37fe60b1b3fe6634ce96",
+      "metadata": "Package: libtalloc2\nVersion: 2:2.4.3+samba4.22.11+dfsg-0+deb13u1\nArchitecture: amd64\nSource: samba (2:4.22.11+dfsg-0+deb13u1)\n"
+    },
+    {
+      "file": "libtheoradec1_1.2.0~alpha1+dfsg-6_amd64.deb",
+      "bytes": 58432,
+      "sha256": "31c566d16b0a30f2c100d685d09b831d10d756bd043107ec6594c082274c0c74",
+      "metadata": "Package: libtheoradec1\nVersion: 1.2.0~alpha1+dfsg-6\nArchitecture: amd64\nSource: libtheora\n"
+    },
+    {
+      "file": "libtheoraenc1_1.2.0~alpha1+dfsg-6_amd64.deb",
+      "bytes": 108424,
+      "sha256": "ce795eba6cdb510a52cd158dee7930a23667ffb4bdf07fbc44d4590edbf6f503",
+      "metadata": "Package: libtheoraenc1\nVersion: 1.2.0~alpha1+dfsg-6\nArchitecture: amd64\nSource: libtheora\n"
+    },
+    {
+      "file": "libtwolame0_0.4.0-2+b2_amd64.deb",
+      "bytes": 51340,
+      "sha256": "f3e739c8dd8b7c77043406bb4a4eef16d192e2e0aa5f8d9f39e09ff087844e6d",
+      "metadata": "Package: libtwolame0\nVersion: 0.4.0-2+b2\nArchitecture: amd64\nSource: twolame (0.4.0-2)\n"
+    },
+    {
+      "file": "libudfread0_1.1.2-1+b2_amd64.deb",
+      "bytes": 17712,
+      "sha256": "dbb34708521e4e895d1e061b765548ea408e670c8b2a17e84529166afa88e5f1",
+      "metadata": "Package: libudfread0\nVersion: 1.1.2-1+b2\nArchitecture: amd64\nSource: libudfread (1.1.2-1)\n"
+    },
+    {
+      "file": "libusb-1.0-0_2%3a1.0.28-1_amd64.deb",
+      "bytes": 59552,
+      "sha256": "bb6467a002915c4ac464aa1b22204907951a30e43bcb86596ebd3539e84458e9",
+      "metadata": "Package: libusb-1.0-0\nVersion: 2:1.0.28-1\nArchitecture: amd64\nSource: libusb-1.0\n"
+    },
+    {
+      "file": "libva-drm2_2.22.0-3_amd64.deb",
+      "bytes": 18324,
+      "sha256": "5dce5007ddc0ce87a61db4d71476ce1a5a135737b5185ce2e8b7067342fcafc6",
+      "metadata": "Package: libva-drm2\nVersion: 2.22.0-3\nArchitecture: amd64\nSource: libva\n"
+    },
+    {
+      "file": "libva-x11-2_2.22.0-3_amd64.deb",
+      "bytes": 23136,
+      "sha256": "97baabc9ae8dfbe718ca80543dc7337d330dd17e2a59138bf42a66a35d59309b",
+      "metadata": "Package: libva-x11-2\nVersion: 2.22.0-3\nArchitecture: amd64\nSource: libva\n"
+    },
+    {
+      "file": "libva2_2.22.0-3_amd64.deb",
+      "bytes": 79372,
+      "sha256": "b76bdd330de47a826698aaed10f53435b703e9a7d4415dd68269c97709f46a9b",
+      "metadata": "Package: libva2\nVersion: 2.22.0-3\nArchitecture: amd64\nSource: libva\n"
+    },
+    {
+      "file": "libvdpau1_1.5-3+b1_amd64.deb",
+      "bytes": 27160,
+      "sha256": "7c872493296cc8ce829ab38a68b5e51c351466a5fd0daf485984c829282a94e3",
+      "metadata": "Package: libvdpau1\nVersion: 1.5-3+b1\nArchitecture: amd64\nSource: libvdpau (1.5-3)\n"
+    },
+    {
+      "file": "libvorbis0a_1.3.7-3_amd64.deb",
+      "bytes": 89960,
+      "sha256": "0465f7f602f7b00965e58e7273b5876060ab7946f0452a9f95d979046932cc42",
+      "metadata": "Package: libvorbis0a\nVersion: 1.3.7-3\nArchitecture: amd64\nSource: libvorbis\n"
+    },
+    {
+      "file": "libvorbisenc2_1.3.7-3_amd64.deb",
+      "bytes": 75432,
+      "sha256": "5fbbf06a5b196235aa2753cd12bbe7f843328571d368f15b1c337578e29f73a2",
+      "metadata": "Package: libvorbisenc2\nVersion: 1.3.7-3\nArchitecture: amd64\nSource: libvorbis\n"
+    },
+    {
+      "file": "libvorbisfile3_1.3.7-3_amd64.deb",
+      "bytes": 20856,
+      "sha256": "02822ab3da107b6f65bb3f7ac5bc8d68f51f998dd6886dd38f509f4d04d0ccd6",
+      "metadata": "Package: libvorbisfile3\nVersion: 1.3.7-3\nArchitecture: amd64\nSource: libvorbis\n"
+    },
+    {
+      "file": "libvpl2_1%3a2.14.0-1+b1_amd64.deb",
+      "bytes": 129124,
+      "sha256": "cee5b3fdfb5c2a944f4366406bf245992c7aaa234cdfb41acffba8f2bfbed1b4",
+      "metadata": "Package: libvpl2\nVersion: 1:2.14.0-1+b1\nArchitecture: amd64\nSource: libvpl (1:2.14.0-1)\n"
+    },
+    {
+      "file": "libvpx9_1.15.0-2.1+deb13u1_amd64.deb",
+      "bytes": 1114728,
+      "sha256": "5c2baac5c97a1fe01c4f0a2216743b901dc72437351e7451725a394c08037bcc",
+      "metadata": "Package: libvpx9\nVersion: 1.15.0-2.1+deb13u1\nArchitecture: amd64\nSource: libvpx\n"
+    },
+    {
+      "file": "libwayland-egl1_1.23.1-3_amd64.deb",
+      "bytes": 5860,
+      "sha256": "7c5c3429028b39b9432792db08cb218c43891df439ebc648b83ebee676a80ec5",
+      "metadata": "Package: libwayland-egl1\nVersion: 1.23.1-3\nArchitecture: amd64\nSource: wayland\n"
+    },
+    {
+      "file": "libwine_10.0~repack-6_amd64.deb",
+      "bytes": 111365028,
+      "sha256": "702c99d2fbaef2a4966667e0cdabd477ed1754c1b3b5d4476606eaf5fd6e1444",
+      "metadata": "Package: libwine\nVersion: 10.0~repack-6\nArchitecture: amd64\nSource: wine\n"
+    },
+    {
+      "file": "libx264-164_2%3a0.164.3108+git31e19f9-2+b1_amd64.deb",
+      "bytes": 558464,
+      "sha256": "325c90dc0888be316c8979b94aee546d223d4edf03b30927d1e9d431f67e33b2",
+      "metadata": "Package: libx264-164\nVersion: 2:0.164.3108+git31e19f9-2+b1\nArchitecture: amd64\nSource: x264 (2:0.164.3108+git31e19f9-2)\n"
+    },
+    {
+      "file": "libx265-215_4.1-2_amd64.deb",
+      "bytes": 1236592,
+      "sha256": "4bb075b465dbc136b0c5050b956432ea7e443a16d592aa89ef28bcaf4b0ad734",
+      "metadata": "Package: libx265-215\nVersion: 4.1-2\nArchitecture: amd64\nSource: x265\n"
+    },
+    {
+      "file": "libxkbregistry0_1.7.0-2_amd64.deb",
+      "bytes": 15660,
+      "sha256": "e9b5a7051efa2b299348b4f6b1ebc1416f2523c4224af495d9cca4adbb22183a",
+      "metadata": "Package: libxkbregistry0\nVersion: 1.7.0-2\nArchitecture: amd64\nSource: libxkbcommon\n"
+    },
+    {
+      "file": "libxvidcore4_2%3a1.3.7-1+b2_amd64.deb",
+      "bytes": 251532,
+      "sha256": "a3ea54e60cbc13dcd5f4a64c5635c52701274ae52baa9902d87ad742af4e4977",
+      "metadata": "Package: libxvidcore4\nVersion: 2:1.3.7-1+b2\nArchitecture: amd64\nSource: xvidcore (2:1.3.7-1)\n"
+    },
+    {
+      "file": "libyuv0_0.0.1904.20250204-1_amd64.deb",
+      "bytes": 173700,
+      "sha256": "1a6827fe94fa5572a032332df7313ed408e9c0ad78f3a1248391bddc6d920ef2",
+      "metadata": "Package: libyuv0\nVersion: 0.0.1904.20250204-1\nArchitecture: amd64\nSource: libyuv\n"
+    },
+    {
+      "file": "libz-mingw-w64_1.3.1+dfsg-2_all.deb",
+      "bytes": 158548,
+      "sha256": "c4e6d6bfabe8b6d12c797736a3d762d83513b49f488d1aaf61d4526387a2dd3e",
+      "metadata": "Package: libz-mingw-w64\nVersion: 1.3.1+dfsg-2\nArchitecture: all\n"
+    },
+    {
+      "file": "libzmq5_4.3.5-1+b3_amd64.deb",
+      "bytes": 283476,
+      "sha256": "82348834b94ae5288dd1dde1c6a59488d30e3ee97fd4183c0b60ed79c3ab0b57",
+      "metadata": "Package: libzmq5\nVersion: 4.3.5-1+b3\nArchitecture: amd64\nSource: zeromq3 (4.3.5-1)\n"
+    },
+    {
+      "file": "libzvbi-common_0.2.44-1_all.deb",
+      "bytes": 71436,
+      "sha256": "98ab88223df2380c79d048c6bd276449c64603eef4e43aa99d52406877ebee59",
+      "metadata": "Package: libzvbi-common\nVersion: 0.2.44-1\nArchitecture: all\nSource: zvbi\n"
+    },
+    {
+      "file": "libzvbi0t64_0.2.44-1_amd64.deb",
+      "bytes": 278492,
+      "sha256": "ff9b1227f8812b4d51d24130bfeb436a3cc3159410d507cb370f6908e9059112",
+      "metadata": "Package: libzvbi0t64\nVersion: 0.2.44-1\nArchitecture: amd64\nSource: zvbi\n"
+    },
+    {
+      "file": "ocl-icd-libopencl1_2.3.3-1_amd64.deb",
+      "bytes": 42896,
+      "sha256": "99dfd409ae92505ee56742feea4e82a1e052818c5b0036ee618a371b5e28c9d1",
+      "metadata": "Package: ocl-icd-libopencl1\nVersion: 2.3.3-1\nArchitecture: amd64\nSource: ocl-icd\n"
+    },
+    {
+      "file": "proot_5.1.0-1.3+b1_amd64.deb",
+      "bytes": 75876,
+      "sha256": "7ca9260edf1ca6666f9b33e1da551638055934d673117acd135ff5367f420744",
+      "metadata": "Package: proot\nVersion: 5.1.0-1.3+b1\nArchitecture: amd64\nSource: proot (5.1.0-1.3)\n"
+    },
+    {
+      "file": "wine64_10.0~repack-6_amd64.deb",
+      "bytes": 272800,
+      "sha256": "4cdf8319d873c13210815c1aac18859a56ea21b0b2d35a3388dab881464ed488",
+      "metadata": "Package: wine64\nVersion: 10.0~repack-6\nArchitecture: amd64\nSource: wine\n"
+    }
+  ],
+  "not_full_os": true,
+  "wine32_i386_included": false
+}

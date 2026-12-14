@@ -1,0 +1,43 @@
+{
+  "target": "Source 1 / Garrys Mod; exact installed compiler build must be recorded",
+  "reference": "tools/refs/source_sdk_2013/studio.h at 80092f45d567dd680e798f1f9245e719f5fe2155",
+  "baseline_pc_sdk": {
+    "max_vertices_per_source_mesh_reference": 65536,
+    "max_triangles_per_source_mesh_reference": 65536,
+    "max_materials": 32,
+    "max_bones_including_engine_root": 128,
+    "max_weights_per_vertex": 3,
+    "max_flex_vertices_per_mesh_reference": 10000,
+    "note": "Reference SDK definitions are not proof of exact limits of another compiler or game branch. GMod has branch differences; use the conservative baseline until compiler/runtime checks pass."
+  },
+  "project_budgets_not_universal_engine_limits": {
+    "aggregate_split_vertices_all_bodygroups": 65536,
+    "aggregate_triangles_all_bodygroups_review_target": 65536,
+    "active_lod0_triangles_target": 30000,
+    "max_bodyparts_target": 32,
+    "max_bodygroup_combinations_conservative": 2147483647,
+    "material_target": 8,
+    "physics_hulls_target": 16,
+    "physics_triangles_target": 1000,
+    "note": "Aggregate triangle target is intentionally conservative and separate from per-source/per-draw definitions. Adding parts does not bypass model, draw, material or networking limits."
+  },
+  "bodygroups": {
+    "required_rank_groups": 17,
+    "rank_names": "epaulette_00 through epaulette_16",
+    "pair_policy": "Each group includes both shoulders; controller enables exactly one rank pair.",
+    "planned_parts_not_claimed_exported": ["vest", "armor_front", "armor_back", "elbow_l", "elbow_r", "knee_l", "knee_r", "helmet", "visor", "pouches"],
+    "collision_policy": "Bodygroups cannot replace the skeleton or collision model. Standalone bonemerge accessory MDLs require matching rest pose and explicit retained bones; no auto-retarget by name alone."
+  },
+  "release_requires": [
+    "Real studiomdl execution with recorded compiler version/hash, target game and complete log",
+    "Matching MDL/VVD/DX90.VTX companion checksums and model path",
+    "All VMT/VTF references resolve; editable source textures retained",
+    "Final UV/tangent/high-to-low bake, complete mips, correct normal convention and LOD review",
+    "Exactly one shoulder rank pair, all bodygroup states and combination budget tested",
+    "Correct rigid plates and soft straps weights; contact tested through joint motion",
+    "Every male identity and rest pose individually validated",
+    "Working VTA/flex/eyeballs/eyelids and animations, not a static reference pose",
+    "Verified simple convex ragdoll/physgun behavior when physics is required",
+    "Actual in-engine acceptance and author visual acceptance"
+  ]
+}

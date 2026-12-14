@@ -1,0 +1,15 @@
+{
+  "source_export": "design/v11/source/army_parade",
+  "identity": "male_04 only, officer rig",
+  "compiled": false,
+  "runtime_tested": false,
+  "release_ready": false,
+  "modelname": "groennerland/humans/male_04/army/parade.mdl",
+  "material_root": "models/groennerland/humans/male_04/army/parade",
+  "known_issues": [
+    "VTA/flex not integrated; 0 shape keys in V11 office/parade masters",
+    "Static baked eyes, no game tracking",
+    "Diagnostic braid reduction, not final normal bake/LOD",
+    "All-variant aggregate triangle budget requires review before adding armor"
+  ]
+}

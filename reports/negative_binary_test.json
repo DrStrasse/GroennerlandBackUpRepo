@@ -1,0 +1,17 @@
+{
+  "status": "BINARY_CHECK_FAILED",
+  "errors": [
+    "Missing companion: release/ready/not_built.mdl",
+    "Missing companion: release/ready/not_built.vvd",
+    "Missing companion: release/ready/not_built.dx90.vtx",
+    "Compiler log absent"
+  ],
+  "mdl_version": null,
+  "declared_modelname": null,
+  "files": [],
+  "compiler_log": "reports/no_compiler_log.txt",
+  "runtime_accepted": false,
+  "author_accepted": false,
+  "release_ready": false,
+  "limitations": "Log presence and binary consistency do not prove compiler provenance, material resolution, animation, flex, physics or in-engine behavior."
+}

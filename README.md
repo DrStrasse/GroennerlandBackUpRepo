@@ -1,5 +1,15 @@
-# Groennerland — full project backup through V11
+# Groennerland — V12 toolchain handoff
 
-Start with `GROENNERLAND_MEMORY.md`. Latest gallery: `design/v11/Preview.html`; eight departmental Blender masters and diagnostic Source exports: `design/v11/`. Previous versions remain preserved. Latest author corrections and acceptance limits are prominently recorded in the canonical Markdown. Upload is not author approval of V11 visual quality. Rank16 emblem is provisional, not an exact import of the missing user artwork.
+Start with [canonical project memory](GROENNERLAND_MEMORY.md) and [next agent checklist](toolchain/NEXT_AGENT.md).
 
-All source inventory hashes are in `BACKUP_MANIFEST.json`. Latest sync checks: `backup/V11_SYNC_VERIFICATION.json`. Large binary assets use Git LFS: clone with Git LFS installed and run `git lfs pull`. Installed programs, caches and credentials are excluded; tool sources and setup notes are retained. Source/GMod runtime acceptance is not claimed. Crowbar downloaded but not executed; no studiomdl compilation. Head has no shape keys: VTA integration is pending.
+- [Actual tool archives](tools/packages/) — Blender, source, addons, Git LFS, Wine/PRoot/Mono and Python wheels. Use Git LFS pull.
+- [Recovery and known limitations](toolchain/README.md)
+- [Structured QC/SMD inputs](source/modelsrc/) and [editable texture inputs](source/materialsrc/)
+- [Candidate VMT/VTF](release/candidate_addon/materials/) — real files, not a ready compiled addon
+- [Ready builds](release/ready/) — currently no verified newly compiled models; index is explicit
+- [Audits and checks](reports/)
+- [Current visual masters/gallery](design/v11/) — V12 is a handoff, not a new visual model iteration
+
+Crowbar is cached but is a frontend, not the matching game studiomdl. No matching game compiler was present, no new MDL was compiled. Rootless Wine GUI experiment failed; Dockerfile is an unbuilt recipe. VTA/eyes/animations/bake/LOD/physics and male identity/bind reviews remain required. Upload is not runtime or author acceptance.
+
+Backup inventory: BACKUP_MANIFEST.json; sync checks: backup/V12_SYNC_VERIFICATION.json. Never upload private keys, game credentials or user Wine prefixes. Original inputs and earlier versions are preserved.
