@@ -1,0 +1,471 @@
+{
+  "variant": "sec_office",
+  "purpose": "Compilation diagnostic candidate, NOT production LOD/bake/runtime acceptance",
+  "exporter": "Blender Source Tools",
+  "bones": 58,
+  "rank_reduction": [
+    {
+      "name": "V10_RANK_SEC_09_L",
+      "triangles_before": 58772,
+      "triangles_after": 2400
+    },
+    {
+      "name": "V10_RANK_SEC_09_R",
+      "triangles_before": 58772,
+      "triangles_after": 2400
+    },
+    {
+      "name": "V10_RANK_SEC_10_L",
+      "triangles_before": 58490,
+      "triangles_after": 2400
+    },
+    {
+      "name": "V10_RANK_SEC_10_R",
+      "triangles_before": 58490,
+      "triangles_after": 2400
+    },
+    {
+      "name": "V10_RANK_SEC_11_L",
+      "triangles_before": 58584,
+      "triangles_after": 2400
+    },
+    {
+      "name": "V10_RANK_SEC_11_R",
+      "triangles_before": 58584,
+      "triangles_after": 2400
+    },
+    {
+      "name": "V10_RANK_SEC_12_L",
+      "triangles_before": 58678,
+      "triangles_after": 2400
+    },
+    {
+      "name": "V10_RANK_SEC_12_R",
+      "triangles_before": 58678,
+      "triangles_after": 2400
+    },
+    {
+      "name": "V10_RANK_SEC_13_L",
+      "triangles_before": 56298,
+      "triangles_after": 2400
+    },
+    {
+      "name": "V10_RANK_SEC_13_R",
+      "triangles_before": 56298,
+      "triangles_after": 2400
+    },
+    {
+      "name": "V10_RANK_SEC_14_L",
+      "triangles_before": 56368,
+      "triangles_after": 2400
+    },
+    {
+      "name": "V10_RANK_SEC_14_R",
+      "triangles_before": 56368,
+      "triangles_after": 2400
+    },
+    {
+      "name": "V10_RANK_SEC_15_L",
+      "triangles_before": 56438,
+      "triangles_after": 2400
+    },
+    {
+      "name": "V10_RANK_SEC_15_R",
+      "triangles_before": 56438,
+      "triangles_after": 2400
+    },
+    {
+      "name": "V10_RANK_SEC_16_L",
+      "triangles_before": 57300,
+      "triangles_after": 2400
+    },
+    {
+      "name": "V10_RANK_SEC_16_R",
+      "triangles_before": 57300,
+      "triangles_after": 2400
+    },
+    {
+      "name": "V05_center_fly",
+      "triangles_before": 960,
+      "triangles_after": 384,
+      "kind": "export-only old curve/detail simplification"
+    },
+    {
+      "name": "V05_welt_lower",
+      "triangles_before": 288,
+      "triangles_after": 114,
+      "kind": "export-only old curve/detail simplification"
+    },
+    {
+      "name": "V05_welt_lower.001",
+      "triangles_before": 288,
+      "triangles_after": 114,
+      "kind": "export-only old curve/detail simplification"
+    },
+    {
+      "name": "V05_welt_lower.002",
+      "triangles_before": 288,
+      "triangles_after": 114,
+      "kind": "export-only old curve/detail simplification"
+    },
+    {
+      "name": "V05_welt_lower.003",
+      "triangles_before": 288,
+      "triangles_after": 114,
+      "kind": "export-only old curve/detail simplification"
+    },
+    {
+      "name": "V05_welt_pocket",
+      "triangles_before": 288,
+      "triangles_after": 114,
+      "kind": "export-only old curve/detail simplification"
+    },
+    {
+      "name": "V05_welt_pocket.001",
+      "triangles_before": 288,
+      "triangles_after": 114,
+      "kind": "export-only old curve/detail simplification"
+    },
+    {
+      "name": "V05_welt_pocket.002",
+      "triangles_before": 288,
+      "triangles_after": 114,
+      "kind": "export-only old curve/detail simplification"
+    },
+    {
+      "name": "V05_welt_pocket.003",
+      "triangles_before": 288,
+      "triangles_after": 114,
+      "kind": "export-only old curve/detail simplification"
+    },
+    {
+      "name": "V06_ribbon_carrier_LEFT",
+      "triangles_before": 680,
+      "triangles_after": 272,
+      "kind": "export-only old curve/detail simplification"
+    },
+    {
+      "name": "V06_ribbon_LEFT_r1_c1",
+      "triangles_before": 680,
+      "triangles_after": 272,
+      "kind": "export-only old curve/detail simplification"
+    },
+    {
+      "name": "V06_ribbon_LEFT_r1_c2",
+      "triangles_before": 680,
+      "triangles_after": 272,
+      "kind": "export-only old curve/detail simplification"
+    },
+    {
+      "name": "V06_ribbon_LEFT_r1_c3",
+      "triangles_before": 680,
+      "triangles_after": 272,
+      "kind": "export-only old curve/detail simplification"
+    }
+  ],
+  "blockers": [
+    "No studiomdl runtime in this sandbox: compilation not executed",
+    "Eyes baked static for diagnostic view, no engine eyeball tracking",
+    "Source flex/VTA wiring and production animation not included in this diagnostic QC",
+    "Rank braid diagnostic decimation, final high-to-low normal bake and LOD review pending",
+    "Simple ragdoll physics remains separate pending verified convex hulls",
+    "Palette shader approximates Blender materials, not render parity"
+  ],
+  "bodygroups": [
+    {
+      "name": "epaulette_00",
+      "file": "rank_00.smd",
+      "default_state": 0,
+      "enabled_on_default": true,
+      "pair": true
+    },
+    {
+      "name": "epaulette_01",
+      "file": "rank_01.smd",
+      "default_state": 0,
+      "enabled_on_default": false,
+      "pair": true
+    },
+    {
+      "name": "epaulette_02",
+      "file": "rank_02.smd",
+      "default_state": 0,
+      "enabled_on_default": false,
+      "pair": true
+    },
+    {
+      "name": "epaulette_03",
+      "file": "rank_03.smd",
+      "default_state": 0,
+      "enabled_on_default": false,
+      "pair": true
+    },
+    {
+      "name": "epaulette_04",
+      "file": "rank_04.smd",
+      "default_state": 0,
+      "enabled_on_default": false,
+      "pair": true
+    },
+    {
+      "name": "epaulette_05",
+      "file": "rank_05.smd",
+      "default_state": 0,
+      "enabled_on_default": false,
+      "pair": true
+    },
+    {
+      "name": "epaulette_06",
+      "file": "rank_06.smd",
+      "default_state": 0,
+      "enabled_on_default": false,
+      "pair": true
+    },
+    {
+      "name": "epaulette_07",
+      "file": "rank_07.smd",
+      "default_state": 0,
+      "enabled_on_default": false,
+      "pair": true
+    },
+    {
+      "name": "epaulette_08",
+      "file": "rank_08.smd",
+      "default_state": 0,
+      "enabled_on_default": false,
+      "pair": true
+    },
+    {
+      "name": "epaulette_09",
+      "file": "rank_09.smd",
+      "default_state": 0,
+      "enabled_on_default": false,
+      "pair": true
+    },
+    {
+      "name": "epaulette_10",
+      "file": "rank_10.smd",
+      "default_state": 0,
+      "enabled_on_default": false,
+      "pair": true
+    },
+    {
+      "name": "epaulette_11",
+      "file": "rank_11.smd",
+      "default_state": 0,
+      "enabled_on_default": false,
+      "pair": true
+    },
+    {
+      "name": "epaulette_12",
+      "file": "rank_12.smd",
+      "default_state": 0,
+      "enabled_on_default": false,
+      "pair": true
+    },
+    {
+      "name": "epaulette_13",
+      "file": "rank_13.smd",
+      "default_state": 0,
+      "enabled_on_default": false,
+      "pair": true
+    },
+    {
+      "name": "epaulette_14",
+      "file": "rank_14.smd",
+      "default_state": 0,
+      "enabled_on_default": false,
+      "pair": true
+    },
+    {
+      "name": "epaulette_15",
+      "file": "rank_15.smd",
+      "default_state": 0,
+      "enabled_on_default": false,
+      "pair": true
+    },
+    {
+      "name": "epaulette_16",
+      "file": "rank_16.smd",
+      "default_state": 0,
+      "enabled_on_default": false,
+      "pair": true
+    }
+  ],
+  "texture_map": {
+    "arms": {
+      "material": "tex_00",
+      "source_image": "arms",
+      "file": "tex_00.png"
+    },
+    "eric_facemap": {
+      "material": "tex_01",
+      "source_image": "eric_facemap",
+      "file": "tex_01.png"
+    },
+    "mouth": {
+      "material": "tex_02",
+      "source_image": "mouth",
+      "file": "tex_02.png"
+    },
+    "04_male_04_eyeball_l_blue_preview": {
+      "material": "tex_03",
+      "source_image": "eye_static_0",
+      "file": "tex_03.png"
+    },
+    "04_male_04_eyeball_r_blue_preview": {
+      "material": "tex_04",
+      "source_image": "eye_static_1",
+      "file": "tex_04.png"
+    }
+  },
+  "flat_colors": {
+    "V11_sec_office_cloth": [
+      0.008999999612569809,
+      0.014000000432133675,
+      0.01899999938905239
+    ],
+    "V05_black_leather": [
+      0.012000000104308128,
+      0.017000000923871994,
+      0.017000000923871994
+    ],
+    "V11_sec_office_collar": [
+      0.006000000052154064,
+      0.008999999612569809,
+      0.013000000268220901
+    ],
+    "V05_webbing": [
+      0.017999999225139618,
+      0.027000000700354576,
+      0.02500000037252903
+    ],
+    "V06_ribbon_carrier_charcoal": [
+      0.012000000104308128,
+      0.019999999552965164,
+      0.017000000923871994
+    ],
+    "V06_ribbon_slate_blue": [
+      0.05999999865889549,
+      0.12999999523162842,
+      0.1599999964237213
+    ],
+    "V06_ribbon_grey_silver": [
+      0.33000001311302185,
+      0.3799999952316284,
+      0.33000001311302185
+    ],
+    "V06_ribbon_ochre": [
+      0.23999999463558197,
+      0.17000000178813934,
+      0.07000000029802322
+    ],
+    "V06_ribbon_muted_red": [
+      0.1899999976158142,
+      0.03500000014901161,
+      0.03200000151991844
+    ],
+    "V06_ribbon_green": [
+      0.04500000178813934,
+      0.09000000357627869,
+      0.057999998331069946
+    ],
+    "V11_sec_office_cap_band": [
+      0.012000000104308128,
+      0.04500000178813934,
+      0.07999999821186066
+    ],
+    "V07_office_black_band": [
+      0.012000000104308128,
+      0.01899999938905239,
+      0.01600000075995922
+    ],
+    "V07_visor_black_leather": [
+      0.008999999612569809,
+      0.012000000104308128,
+      0.012000000104308128
+    ],
+    "V06_ribbon_slate_blue.001": [
+      0.05999999865889549,
+      0.12999999523162842,
+      0.1599999964237213
+    ],
+    "V06_satin_silver_hardware.001": [
+      0.3199999928474426,
+      0.3799999952316284,
+      0.36000001430511475
+    ],
+    "V08_SEC_FIELD": [
+      0.009999999776482582,
+      0.01600000075995922,
+      0.024000000208616257
+    ],
+    "V08_BLACK_FASTENER": [
+      0.012000000104308128,
+      0.017999999225139618,
+      0.01600000075995922
+    ],
+    "V08_SEC_STRIPE": [
+      0.014999999664723873,
+      0.04500000178813934,
+      0.18000000715255737
+    ],
+    "V08_SILVER": [
+      0.4300000071525574,
+      0.47999998927116394,
+      0.46000000834465027
+    ],
+    "V10_CLOTH_SEC": [
+      0.009999999776482582,
+      0.01600000075995922,
+      0.024000000208616257
+    ],
+    "V10_PIPE_SEC": [
+      0.014999999664723873,
+      0.04500000178813934,
+      0.18000000715255737
+    ],
+    "V09_BRAID_SILVER.001": [
+      0.4300000071525574,
+      0.47999998927116394,
+      0.46000000834465027
+    ],
+    "V10_SATIN_SILVER_DEVICE": [
+      0.44999998807907104,
+      0.49000000953674316,
+      0.47999998927116394
+    ],
+    "V09_BRAID_GOLD.001": [
+      0.47999998927116394,
+      0.2849999964237213,
+      0.052000001072883606
+    ],
+    "V10_SATIN_GOLD_DEVICE": [
+      0.550000011920929,
+      0.3400000035762787,
+      0.07500000298023224
+    ],
+    "V11_sec_office_department_piping": [
+      0.02500000037252903,
+      0.1599999964237213,
+      0.25999999046325684
+    ]
+  },
+  "source_materials": 6,
+  "master_blend_unchanged": true,
+  "export_input_mesh_vertices": 43148,
+  "eye_uv_correction": [
+    {
+      "material": "tex_03",
+      "triangle_corners": 21,
+      "uv_projection": "planar X/Z on original eye bounds; original Source eyes lacked usable iris UVs",
+      "bake_full_head_bounds_preserved": true
+    },
+    {
+      "material": "tex_04",
+      "triangle_corners": 21,
+      "uv_projection": "planar X/Z on original eye bounds; original Source eyes lacked usable iris UVs",
+      "bake_full_head_bounds_preserved": true
+    }
+  ]
+}

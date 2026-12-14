@@ -1,0 +1,336 @@
+{
+  "variant": "sec_parade",
+  "status": "STATIC_DEPENDENCIES_CHECKED_NOT_COMPILED",
+  "errors": [],
+  "source_material_count": 5,
+  "all_smd_skeletons_identical": true,
+  "requested_independent_rank_bodygroups": 17,
+  "aggregate_unique_positions": 45724,
+  "aggregate_split_vertices_upper_bound": 56630,
+  "textures": [
+    {
+      "file": "palette.vtf",
+      "width": 256,
+      "height": 256,
+      "sha256": "1ac62005d07d03ddcf8782fe798108df1025998287c307f723281fd3960d96aa"
+    },
+    {
+      "file": "tex_00.vtf",
+      "width": 1024,
+      "height": 512,
+      "sha256": "e0fb1e94b228abde439d8f7966a68e6ed18a447e07c8f2cfdcb427418ba805a1"
+    },
+    {
+      "file": "tex_01.vtf",
+      "width": 256,
+      "height": 128,
+      "sha256": "f394e19176250377e684baed399d6506a9fa8b9214952cdcee8c9c8bd8121b9d"
+    },
+    {
+      "file": "tex_02.vtf",
+      "width": 256,
+      "height": 256,
+      "sha256": "c195949ae1a6dc496605628249537d924dd285d2b12801b6de67d1313d225244"
+    },
+    {
+      "file": "tex_03.vtf",
+      "width": 256,
+      "height": 256,
+      "sha256": "3c65e906e14c4dff0df87f890eac90a05aad8d357afb24d249b621b540b090d0"
+    }
+  ],
+  "meshes": [
+    {
+      "file": "body.smd",
+      "bones": 58,
+      "triangles": 19778,
+      "materials": [
+        "palette",
+        "tex_00",
+        "tex_01",
+        "tex_02",
+        "tex_03"
+      ],
+      "bad_weights": 0,
+      "bad_bone_indices": 0,
+      "degenerate_triangles": 0,
+      "degenerate_uv_triangles": 0,
+      "nonfinite": 0,
+      "unique_positions": 10414,
+      "split_vertices_upper_bound": 17560
+    },
+    {
+      "file": "idle.smd",
+      "bones": 58,
+      "triangles": 0,
+      "materials": [],
+      "bad_weights": 0,
+      "bad_bone_indices": 0,
+      "degenerate_triangles": 0,
+      "degenerate_uv_triangles": 0,
+      "nonfinite": 0
+    },
+    {
+      "file": "rank_00.smd",
+      "bones": 58,
+      "triangles": 3048,
+      "materials": [
+        "palette"
+      ],
+      "bad_weights": 0,
+      "bad_bone_indices": 0,
+      "degenerate_triangles": 0,
+      "degenerate_uv_triangles": 0,
+      "nonfinite": 0,
+      "unique_positions": 1532,
+      "split_vertices_upper_bound": 1532
+    },
+    {
+      "file": "rank_01.smd",
+      "bones": 58,
+      "triangles": 3072,
+      "materials": [
+        "palette"
+      ],
+      "bad_weights": 0,
+      "bad_bone_indices": 0,
+      "degenerate_triangles": 0,
+      "degenerate_uv_triangles": 0,
+      "nonfinite": 0,
+      "unique_positions": 1548,
+      "split_vertices_upper_bound": 1548
+    },
+    {
+      "file": "rank_02.smd",
+      "bones": 58,
+      "triangles": 3096,
+      "materials": [
+        "palette"
+      ],
+      "bad_weights": 0,
+      "bad_bone_indices": 0,
+      "degenerate_triangles": 0,
+      "degenerate_uv_triangles": 0,
+      "nonfinite": 0,
+      "unique_positions": 1564,
+      "split_vertices_upper_bound": 1564
+    },
+    {
+      "file": "rank_03.smd",
+      "bones": 58,
+      "triangles": 3120,
+      "materials": [
+        "palette"
+      ],
+      "bad_weights": 0,
+      "bad_bone_indices": 0,
+      "degenerate_triangles": 0,
+      "degenerate_uv_triangles": 0,
+      "nonfinite": 0,
+      "unique_positions": 1580,
+      "split_vertices_upper_bound": 1580
+    },
+    {
+      "file": "rank_04.smd",
+      "bones": 58,
+      "triangles": 3220,
+      "materials": [
+        "palette"
+      ],
+      "bad_weights": 0,
+      "bad_bone_indices": 0,
+      "degenerate_triangles": 0,
+      "degenerate_uv_triangles": 0,
+      "nonfinite": 0,
+      "unique_positions": 1630,
+      "split_vertices_upper_bound": 1630
+    },
+    {
+      "file": "rank_05.smd",
+      "bones": 58,
+      "triangles": 3368,
+      "materials": [
+        "palette"
+      ],
+      "bad_weights": 0,
+      "bad_bone_indices": 0,
+      "degenerate_triangles": 0,
+      "degenerate_uv_triangles": 0,
+      "nonfinite": 0,
+      "unique_positions": 1712,
+      "split_vertices_upper_bound": 1712
+    },
+    {
+      "file": "rank_06.smd",
+      "bones": 58,
+      "triangles": 3516,
+      "materials": [
+        "palette"
+      ],
+      "bad_weights": 0,
+      "bad_bone_indices": 0,
+      "degenerate_triangles": 0,
+      "degenerate_uv_triangles": 0,
+      "nonfinite": 0,
+      "unique_positions": 1794,
+      "split_vertices_upper_bound": 1794
+    },
+    {
+      "file": "rank_07.smd",
+      "bones": 58,
+      "triangles": 3344,
+      "materials": [
+        "palette"
+      ],
+      "bad_weights": 0,
+      "bad_bone_indices": 0,
+      "degenerate_triangles": 0,
+      "degenerate_uv_triangles": 0,
+      "nonfinite": 0,
+      "unique_positions": 1696,
+      "split_vertices_upper_bound": 1696
+    },
+    {
+      "file": "rank_08.smd",
+      "bones": 58,
+      "triangles": 3492,
+      "materials": [
+        "palette"
+      ],
+      "bad_weights": 0,
+      "bad_bone_indices": 0,
+      "degenerate_triangles": 0,
+      "degenerate_uv_triangles": 0,
+      "nonfinite": 0,
+      "unique_positions": 1778,
+      "split_vertices_upper_bound": 1778
+    },
+    {
+      "file": "rank_09.smd",
+      "bones": 58,
+      "triangles": 4800,
+      "materials": [
+        "palette"
+      ],
+      "bad_weights": 0,
+      "bad_bone_indices": 0,
+      "degenerate_triangles": 0,
+      "degenerate_uv_triangles": 0,
+      "nonfinite": 0,
+      "unique_positions": 2580,
+      "split_vertices_upper_bound": 3101
+    },
+    {
+      "file": "rank_10.smd",
+      "bones": 58,
+      "triangles": 4800,
+      "materials": [
+        "palette"
+      ],
+      "bad_weights": 0,
+      "bad_bone_indices": 0,
+      "degenerate_triangles": 0,
+      "degenerate_uv_triangles": 0,
+      "nonfinite": 0,
+      "unique_positions": 2544,
+      "split_vertices_upper_bound": 2987
+    },
+    {
+      "file": "rank_11.smd",
+      "bones": 58,
+      "triangles": 4800,
+      "materials": [
+        "palette"
+      ],
+      "bad_weights": 0,
+      "bad_bone_indices": 0,
+      "degenerate_triangles": 0,
+      "degenerate_uv_triangles": 0,
+      "nonfinite": 0,
+      "unique_positions": 2556,
+      "split_vertices_upper_bound": 3034
+    },
+    {
+      "file": "rank_12.smd",
+      "bones": 58,
+      "triangles": 4800,
+      "materials": [
+        "palette"
+      ],
+      "bad_weights": 0,
+      "bad_bone_indices": 0,
+      "degenerate_triangles": 0,
+      "degenerate_uv_triangles": 0,
+      "nonfinite": 0,
+      "unique_positions": 2568,
+      "split_vertices_upper_bound": 3069
+    },
+    {
+      "file": "rank_13.smd",
+      "bones": 58,
+      "triangles": 4800,
+      "materials": [
+        "palette"
+      ],
+      "bad_weights": 0,
+      "bad_bone_indices": 0,
+      "degenerate_triangles": 0,
+      "degenerate_uv_triangles": 0,
+      "nonfinite": 0,
+      "unique_positions": 2540,
+      "split_vertices_upper_bound": 2859
+    },
+    {
+      "file": "rank_14.smd",
+      "bones": 58,
+      "triangles": 4800,
+      "materials": [
+        "palette"
+      ],
+      "bad_weights": 0,
+      "bad_bone_indices": 0,
+      "degenerate_triangles": 0,
+      "degenerate_uv_triangles": 0,
+      "nonfinite": 0,
+      "unique_positions": 2552,
+      "split_vertices_upper_bound": 2899
+    },
+    {
+      "file": "rank_15.smd",
+      "bones": 58,
+      "triangles": 4800,
+      "materials": [
+        "palette"
+      ],
+      "bad_weights": 0,
+      "bad_bone_indices": 0,
+      "degenerate_triangles": 0,
+      "degenerate_uv_triangles": 0,
+      "nonfinite": 0,
+      "unique_positions": 2564,
+      "split_vertices_upper_bound": 2934
+    },
+    {
+      "file": "rank_16.smd",
+      "bones": 58,
+      "triangles": 4800,
+      "materials": [
+        "palette"
+      ],
+      "bad_weights": 0,
+      "bad_bone_indices": 0,
+      "degenerate_triangles": 0,
+      "degenerate_uv_triangles": 0,
+      "nonfinite": 0,
+      "unique_positions": 2572,
+      "split_vertices_upper_bound": 3353
+    }
+  ],
+  "not_tested": [
+    "studiomdl compilation",
+    "Crowbar execution",
+    "Source engine material appearance",
+    "VTA/eyeball controls",
+    "animation/ragdoll runtime"
+  ]
+}
