@@ -1,0 +1,437 @@
+V07_CAP_INSPECT {
+  "04_cap_black_male04": {
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "mats": [
+      "V05_cap_cloth",
+      "V05_black_leather",
+      "V06_collar_and_cuffs_graphite_green"
+    ],
+    "components": [
+      {
+        "v": 68,
+        "ids": [
+          0,
+          401,
+          375,
+          39,
+          36
+        ],
+        "bounds": [
+          [
+            -3.1908,
+            3.0922
+          ],
+          [
+            -5.5413,
+            -0.7623
+          ],
+          [
+            69.3625,
+            70.9638
+          ]
+        ],
+        "matfaces": {
+          "1": 76,
+          "2": 56
+        }
+      },
+      {
+        "v": 449,
+        "ids": [
+          40,
+          275,
+          287,
+          263,
+          255
+        ],
+        "bounds": [
+          [
+            -4.4334,
+            4.3468
+          ],
+          [
+            -4.3418,
+            5.4437
+          ],
+          [
+            68.8936,
+            74.5584
+          ]
+        ],
+        "matfaces": {
+          "2": 384,
+          "0": 365,
+          "1": 30
+        }
+      }
+    ],
+    "groups": [
+      "ValveBiped.Bip01_Pelvis",
+      "ValveBiped.Bip01_Spine",
+      "ValveBiped.Bip01_Spine1",
+      "ValveBiped.Bip01_Spine2",
+      "ValveBiped.Bip01_Spine4",
+      "ValveBiped.Bip01_Neck1",
+      "ValveBiped.Bip01_Head1",
+      "ValveBiped.forward",
+      "ValveBiped.Bip01_R_Clavicle",
+      "ValveBiped.Bip01_R_UpperArm",
+      "ValveBiped.Bip01_R_Forearm",
+      "ValveBiped.Bip01_R_Hand",
+      "ValveBiped.Anim_Attachment_RH",
+      "ValveBiped.Bip01_R_Finger4",
+      "ValveBiped.Bip01_R_Finger41",
+      "ValveBiped.Bip01_R_Finger42",
+      "ValveBiped.Bip01_R_Finger3",
+      "ValveBiped.Bip01_R_Finger31",
+      "ValveBiped.Bip01_R_Finger32",
+      "ValveBiped.Bip01_R_Finger2",
+      "ValveBiped.Bip01_R_Finger21",
+      "ValveBiped.Bip01_R_Finger22",
+      "ValveBiped.Bip01_R_Finger1",
+      "ValveBiped.Bip01_R_Finger11",
+      "ValveBiped.Bip01_R_Finger12",
+      "ValveBiped.Bip01_R_Finger0",
+      "ValveBiped.Bip01_R_Finger01",
+      "ValveBiped.Bip01_R_Finger02",
+      "ValveBiped.Bip01_R_Wrist",
+      "ValveBiped.Bip01_L_Clavicle",
+      "ValveBiped.Bip01_L_UpperArm",
+      "ValveBiped.Bip01_L_Forearm",
+      "ValveBiped.Bip01_L_Hand",
+      "ValveBiped.Anim_Attachment_LH",
+      "ValveBiped.Bip01_L_Finger4",
+      "ValveBiped.Bip01_L_Finger41",
+      "ValveBiped.Bip01_L_Finger42",
+      "ValveBiped.Bip01_L_Finger3",
+      "ValveBiped.Bip01_L_Finger31",
+      "ValveBiped.Bip01_L_Finger32",
+      "ValveBiped.Bip01_L_Finger2",
+      "ValveBiped.Bip01_L_Finger21",
+      "ValveBiped.Bip01_L_Finger22",
+      "ValveBiped.Bip01_L_Finger1",
+      "ValveBiped.Bip01_L_Finger11",
+      "ValveBiped.Bip01_L_Finger12",
+      "ValveBiped.Bip01_L_Finger0",
+      "ValveBiped.Bip01_L_Finger01",
+      "ValveBiped.Bip01_L_Finger02",
+      "ValveBiped.Bip01_L_Wrist",
+      "ValveBiped.Bip01_R_Thigh",
+      "ValveBiped.Bip01_R_Calf",
+      "ValveBiped.Bip01_R_Foot",
+      "ValveBiped.Bip01_R_Toe0",
+      "ValveBiped.Bip01_L_Thigh",
+      "ValveBiped.Bip01_L_Calf",
+      "ValveBiped.Bip01_L_Foot",
+      "ValveBiped.Bip01_L_Toe0"
+    ]
+  },
+  "V05_cap_band_piping": {
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "mats": [
+      "V05_restrained_silver"
+    ],
+    "components": [
+      {
+        "v": 774,
+        "ids": [
+          0,
+          6,
+          7,
+          13,
+          14
+        ],
+        "bounds": [
+          [
+            -4.4731,
+            4.399
+          ],
+          [
+            -4.2701,
+            4.7836
+          ],
+          [
+            71.2697,
+            71.3303
+          ]
+        ],
+        "matfaces": {
+          "0": 768
+        }
+      }
+    ],
+    "groups": [
+      "ValveBiped.Bip01_Head1"
+    ]
+  },
+  "V05_parade_cap_strap": {
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "mats": [
+      "V05_restrained_silver"
+    ],
+    "components": [
+      {
+        "v": 294,
+        "ids": [
+          0,
+          6,
+          7,
+          13,
+          14
+        ],
+        "bounds": [
+          [
+            -3.0911,
+            3.0917
+          ],
+          [
+            -4.5375,
+            -1.3172
+          ],
+          [
+            70.7159,
+            71.0124
+          ]
+        ],
+        "matfaces": {
+          "0": 288
+        }
+      }
+    ],
+    "groups": [
+      "ValveBiped.Bip01_Head1"
+    ]
+  },
+  "V06_cap_device_enamel": {
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "mats": [
+      "V06_ribbon_slate_blue"
+    ],
+    "components": [
+      {
+        "v": 342,
+        "ids": [
+          0,
+          171,
+          190,
+          191,
+          210
+        ],
+        "bounds": [
+          [
+            -0.3041,
+            0.3041
+          ],
+          [
+            -4.0567,
+            -3.8415
+          ],
+          [
+            71.9459,
+            72.5541
+          ]
+        ],
+        "matfaces": {
+          "0": 340
+        }
+      }
+    ],
+    "groups": [
+      "ValveBiped.Bip01_Head1"
+    ]
+  },
+  "V06_cap_device_rim": {
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "mats": [
+      "V06_satin_silver_hardware"
+    ],
+    "components": [
+      {
+        "v": 342,
+        "ids": [
+          0,
+          171,
+          190,
+          191,
+          210
+        ],
+        "bounds": [
+          [
+            -0.4667,
+            0.4667
+          ],
+          [
+            -4.091,
+            -3.7903
+          ],
+          [
+            71.7833,
+            72.7167
+          ]
+        ],
+        "matfaces": {
+          "0": 340
+        }
+      }
+    ],
+    "groups": [
+      "ValveBiped.Bip01_Head1"
+    ]
+  }
+}
+BAND_RAY 71.05 0 (0.0, -4.17, 71.05) (0.0, -4.275, 71.05)
+BAND_RAY 71.05 30 (2.138, -3.102, 71.05) (2.191, -3.194, 71.05)
+BAND_RAY 71.05 60 (2.949, -1.103, 71.05) (3.01, -1.138, 71.05)
+BAND_RAY 71.05 90 (3.208, 0.6, 71.05) (4.272, 0.6, 71.05)
+BAND_RAY 71.05 120 (2.739, 2.182, 71.05) (3.485, 2.612, 71.05)
+BAND_RAY 71.05 180 (0.0, 3.26, 71.05) (0.0, 4.986, 71.05)
+BAND_RAY 71.15 0 (0.0, -4.137, 71.15) (0.0, -4.241, 71.15)
+BAND_RAY 71.15 30 (2.123, -3.077, 71.15) (2.175, -3.167, 71.15)
+BAND_RAY 71.15 60 (2.935, -1.094, 71.15) (2.992, -1.127, 71.15)
+BAND_RAY 71.15 90 (3.201, 0.6, 71.15) (4.296, 0.6, 71.15)
+BAND_RAY 71.15 120 (2.598, 2.1, 71.15) (3.373, 2.547, 71.15)
+BAND_RAY 71.15 180 (0.0, 3.091, 71.15) (0.0, 4.845, 71.15)
+BAND_RAY 71.3 0 (0.0, -4.088, 71.3) (0.0, -4.19, 71.3)
+BAND_RAY 71.3 30 (2.101, -3.04, 71.3) (2.151, -3.126, 71.3)
+BAND_RAY 71.3 60 (2.913, -1.082, 71.3) (2.965, -1.112, 71.3)
+BAND_RAY 71.3 90 (2.988, 0.6, 71.3) (4.267, 0.6, 71.3)
+BAND_RAY 71.3 120 (2.385, 1.977, 71.3) (3.205, 2.451, 71.3)
+BAND_RAY 71.3 180 (0.0, 2.839, 71.3) (0.0, 4.632, 71.3)
+BAND_MULTI 0 [4.7274, 4.8309]
+BAND_MULTI 30 [4.2374, 4.3403]
+BAND_MULTI 60 [3.3837, 3.4486]
+BAND_MULTI 75 [3.2389, 3.2764, 3.4411, 4.2405]
+BAND_MULTI 90 [3.1983, 4.2903]
+BAND_MULTI 105 [3.0753, 4.0167]
+BAND_MULTI 120 [2.9506, 3.856]
+BAND_MULTI 150 [2.7092, 3.929]
+BAND_MULTI 180 [2.4409, 4.2024]
+Blender 4.5.9 LTS (hash 8bf95cbd38d1 built 2026-04-21 01:31:15)
+Read blend: "/home/user/design/v06/human_parade.blend"
+
+Blender quit

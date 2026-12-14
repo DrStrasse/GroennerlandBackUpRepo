@@ -1,0 +1,380 @@
+V05_QA {"file": "human_parade.blend", "bone_count": 58, "v06_rest_and_hierarchy_unchanged": true, "new_meshes": 40, "meshes": 44, "triangles": 35262, "unweighted_vertices": 0, "bad_weight_sums": 0, "max_weights": 3, "new_zero_area_triangles": 0, "source_zero_area_triangles": 0, "noUV_meshes": [], "warnings": ["No Source compilation or GMod runtime check.", "No final atlas/bake or Source flex export.", "Pose intersection and garment/skin tracking not accepted yet.", "Ribbon layout/colors are unassigned samples, not canonical awards or ranks."]}
+V05_POSE_CHECK {"scope": "Synthetic small pose edge-length checks of new parts only; not Source animations, not collision/contact acceptance.", "poses": {"head_turn_35": {"max_edge_ratio": 1.0469, "flags": []}, "torso_15": {"max_edge_ratio": 1.2551, "flags": []}, "arms_local_25": {"max_edge_ratio": 1, "flags": []}}}
+Blender 4.5.9 LTS (hash 8bf95cbd38d1 built 2026-04-21 01:31:15)
+Read blend: "/home/user/design/v07/human_parade.blend"
+Fra:0 Mem:24.53M (Peak 24.53M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | 04_male_04
+Fra:0 Mem:25.56M (Peak 25.56M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V07_CAP_STRAP_STUD_1
+Fra:0 Mem:26.57M (Peak 26.57M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V07_CAP_STRAP_STUD_-1
+Fra:0 Mem:26.59M (Peak 26.59M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V07_CAP_FLAT_FRONT_STRAP
+Fra:0 Mem:26.69M (Peak 26.69M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V07_CAP_DEVICE_ENAMEL
+Fra:0 Mem:26.74M (Peak 26.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V07_CAP_DEVICE_RIM
+Fra:0 Mem:26.82M (Peak 26.82M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V07_CAP_CROWN_AND_BAND
+Fra:0 Mem:27.13M (Peak 27.13M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V07_CAP_VISOR_BLACK
+Fra:0 Mem:27.19M (Peak 27.19M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_belt_keeper.001
+Fra:0 Mem:27.21M (Peak 27.21M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_belt_keeper
+Fra:0 Mem:27.23M (Peak 27.23M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_buckle_neutral_device
+Fra:0 Mem:27.23M (Peak 27.23M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_buckle_recess
+Fra:0 Mem:27.24M (Peak 27.24M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_buckle_satin_frame
+Fra:0 Mem:27.26M (Peak 27.26M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_belt_edge_stitch.001
+Fra:0 Mem:27.43M (Peak 27.43M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_belt_edge_stitch
+Fra:0 Mem:27.60M (Peak 27.60M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_parade_belt_WIDE
+Fra:0 Mem:28.03M (Peak 28.03M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_shoulder_fastener_1
+Fra:0 Mem:28.04M (Peak 28.04M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_shoulder_edge_1
+Fra:0 Mem:28.11M (Peak 28.11M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_shoulder_board_1
+Fra:0 Mem:28.21M (Peak 28.21M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_shoulder_fastener_-1
+Fra:0 Mem:28.09M (Peak 28.21M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_shoulder_edge_-1
+Fra:0 Mem:27.98M (Peak 28.21M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | 04_pants_slacks
+Fra:0 Mem:28.00M (Peak 28.21M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_shoulder_board_-1
+Fra:0 Mem:28.16M (Peak 28.21M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_ribbon_LEFT_r2_c3
+Fra:0 Mem:28.28M (Peak 28.28M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_ribbon_LEFT_r2_c2
+Fra:0 Mem:28.33M (Peak 28.33M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_ribbon_LEFT_r2_c1
+Fra:0 Mem:28.42M (Peak 28.42M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_ribbon_LEFT_r1_c3
+Fra:0 Mem:28.47M (Peak 28.47M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_ribbon_LEFT_r1_c2
+Fra:0 Mem:28.52M (Peak 28.52M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_ribbon_LEFT_r1_c1
+Fra:0 Mem:28.58M (Peak 28.58M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_ribbon_carrier_LEFT
+Fra:0 Mem:28.62M (Peak 28.62M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V05_collar_edge.001
+Fra:0 Mem:28.64M (Peak 28.64M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V05_collar_edge
+Fra:0 Mem:28.66M (Peak 28.66M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V05_welt_lower.003
+Fra:0 Mem:28.74M (Peak 28.74M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V05_welt_pocket.003
+Fra:0 Mem:28.59M (Peak 28.74M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | 04_hands_glove
+Fra:0 Mem:28.60M (Peak 28.74M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V05_welt_lower.002
+Fra:0 Mem:28.81M (Peak 28.81M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V05_welt_pocket.002
+Fra:0 Mem:28.83M (Peak 28.83M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V05_welt_lower.001
+Fra:0 Mem:28.85M (Peak 28.85M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V05_welt_pocket.001
+Fra:0 Mem:28.88M (Peak 28.88M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V05_welt_lower
+Fra:0 Mem:28.90M (Peak 28.90M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V05_welt_pocket
+Fra:0 Mem:29.05M (Peak 29.05M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V05_parade_fly_edge
+Fra:0 Mem:29.05M (Peak 29.05M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | 04_tunic
+Fra:0 Mem:29.11M (Peak 29.11M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V05_center_fly
+Fra:0 Mem:29.23M (Peak 29.23M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | Studio floor
+Fra:0 Mem:29.23M (Peak 29.23M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | Rim softbox
+Fra:0 Mem:29.28M (Peak 29.28M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | Fill softbox
+Fra:0 Mem:29.28M (Peak 29.28M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | Key softbox
+Fra:0 Mem:29.37M (Peak 29.37M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Initializing
+Fra:0 Mem:27.54M (Peak 29.37M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Updating Images | Loading eric_facemap
+Fra:0 Mem:29.68M (Peak 29.68M) | Time:00:00.03 | Mem:0.12M, Peak:0.12M | male_04, ViewLayer | Updating Images | Loading eric_facemap_n_normal
+Fra:0 Mem:27.94M (Peak 33.69M) | Time:00:00.05 | Mem:4.12M, Peak:4.12M | male_04, ViewLayer | Waiting for render to start
+Fra:0 Mem:27.94M (Peak 33.69M) | Time:00:00.05 | Mem:4.12M, Peak:4.12M | male_04, ViewLayer | Updating Scene
+Fra:0 Mem:27.94M (Peak 33.69M) | Time:00:00.05 | Mem:4.12M, Peak:4.12M | male_04, ViewLayer | Updating Shaders
+Fra:0 Mem:27.94M (Peak 33.69M) | Time:00:00.05 | Mem:4.12M, Peak:4.12M | male_04, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:0 Mem:28.05M (Peak 33.69M) | Time:00:00.05 | Mem:4.15M, Peak:4.15M | male_04, ViewLayer | Updating Procedurals
+Fra:0 Mem:28.05M (Peak 33.69M) | Time:00:00.05 | Mem:4.15M, Peak:4.15M | male_04, ViewLayer | Updating Background
+Fra:0 Mem:28.05M (Peak 33.69M) | Time:00:00.05 | Mem:4.15M, Peak:4.15M | male_04, ViewLayer | Updating Camera
+Fra:0 Mem:28.05M (Peak 33.69M) | Time:00:00.05 | Mem:4.15M, Peak:4.15M | male_04, ViewLayer | Updating Meshes Flags
+Fra:0 Mem:28.05M (Peak 33.69M) | Time:00:00.05 | Mem:4.15M, Peak:4.15M | male_04, ViewLayer | Updating Objects
+Fra:0 Mem:28.05M (Peak 33.69M) | Time:00:00.05 | Mem:4.15M, Peak:4.15M | male_04, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:0 Mem:28.06M (Peak 33.69M) | Time:00:00.05 | Mem:4.16M, Peak:4.16M | male_04, ViewLayer | Updating Particle Systems
+Fra:0 Mem:28.06M (Peak 33.69M) | Time:00:00.05 | Mem:4.16M, Peak:4.16M | male_04, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:0 Mem:28.06M (Peak 33.69M) | Time:00:00.05 | Mem:4.16M, Peak:4.16M | male_04, ViewLayer | Updating Meshes
+Fra:0 Mem:28.18M (Peak 33.69M) | Time:00:00.05 | Mem:4.16M, Peak:4.16M | male_04, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:0 Mem:28.18M (Peak 33.69M) | Time:00:00.05 | Mem:4.16M, Peak:4.16M | male_04, ViewLayer | Updating Mesh | Computing attributes
+Fra:0 Mem:28.55M (Peak 33.69M) | Time:00:00.05 | Mem:4.17M, Peak:4.17M | male_04, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:0 Mem:28.54M (Peak 33.69M) | Time:00:00.06 | Mem:4.52M, Peak:4.52M | male_04, ViewLayer | Updating Scene BVH | Building
+Fra:0 Mem:28.54M (Peak 33.69M) | Time:00:00.06 | Mem:4.52M, Peak:4.52M | male_04, ViewLayer | Updating Scene BVH | Building BVH
+Fra:0 Mem:28.54M (Peak 33.69M) | Time:00:00.06 | Mem:5.60M, Peak:5.60M | male_04, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:0 Mem:28.54M (Peak 33.69M) | Time:00:00.06 | Mem:6.77M, Peak:7.85M | male_04, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:0 Mem:28.54M (Peak 33.69M) | Time:00:00.06 | Mem:6.77M, Peak:7.85M | male_04, ViewLayer | Updating Mesh | Computing normals
+Fra:0 Mem:29.50M (Peak 33.69M) | Time:00:00.07 | Mem:6.77M, Peak:7.85M | male_04, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:0 Mem:29.50M (Peak 33.69M) | Time:00:00.07 | Mem:7.73M, Peak:7.85M | male_04, ViewLayer | Updating Objects Flags
+Fra:0 Mem:29.50M (Peak 33.69M) | Time:00:00.07 | Mem:7.73M, Peak:7.85M | male_04, ViewLayer | Updating Primitive Offsets
+Fra:0 Mem:29.50M (Peak 33.69M) | Time:00:00.07 | Mem:7.73M, Peak:7.85M | male_04, ViewLayer | Updating Images
+Fra:0 Mem:29.50M (Peak 33.69M) | Time:00:00.07 | Mem:7.73M, Peak:7.85M | male_04, ViewLayer | Updating Camera Volume
+Fra:0 Mem:29.50M (Peak 33.69M) | Time:00:00.07 | Mem:7.73M, Peak:7.85M | male_04, ViewLayer | Updating Lookup Tables
+Fra:0 Mem:29.50M (Peak 33.69M) | Time:00:00.07 | Mem:7.81M, Peak:7.85M | male_04, ViewLayer | Updating Lights
+Fra:0 Mem:29.50M (Peak 33.69M) | Time:00:00.07 | Mem:7.81M, Peak:7.85M | male_04, ViewLayer | Updating Lights | Computing tree
+Fra:0 Mem:29.50M (Peak 33.69M) | Time:00:00.07 | Mem:7.81M, Peak:7.85M | male_04, ViewLayer | Updating Integrator
+Fra:0 Mem:29.50M (Peak 33.69M) | Time:00:00.07 | Mem:7.81M, Peak:7.85M | male_04, ViewLayer | Updating Film
+Fra:0 Mem:29.50M (Peak 33.69M) | Time:00:00.07 | Mem:7.73M, Peak:7.85M | male_04, ViewLayer | Updating Lookup Tables
+Fra:0 Mem:29.50M (Peak 33.69M) | Time:00:00.07 | Mem:7.82M, Peak:7.85M | male_04, ViewLayer | Updating Baking
+Fra:0 Mem:29.50M (Peak 33.69M) | Time:00:00.07 | Mem:7.82M, Peak:7.85M | male_04, ViewLayer | Updating Device | Writing constant memory
+Fra:0 Mem:29.51M (Peak 33.69M) | Time:00:00.07 | Mem:7.82M, Peak:7.85M | male_04, ViewLayer | Sample 0/24
+Fra:0 Mem:61.63M (Peak 61.63M) | Time:00:00.98 | Remaining:00:20.99 | Mem:39.93M, Peak:39.93M | male_04, ViewLayer | Sample 1/24
+Fra:0 Mem:75.90M (Peak 104.43M) | Time:00:21.34 | Mem:39.93M, Peak:39.93M | male_04, ViewLayer | Sample 24/24
+Fra:0 Mem:75.90M (Peak 104.43M) | Time:00:21.35 | Mem:39.93M, Peak:39.93M | male_04, ViewLayer | Finished
+Saved: '/home/user/design/v07/human_parade_cap_front.png'
+Time: 00:21.56 (Saving: 00:00.21)
+
+V07_RENDER human_parade front
+Fra:0 Mem:27.11M (Peak 27.11M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | 04_male_04
+Fra:0 Mem:27.26M (Peak 27.26M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V07_CAP_STRAP_STUD_1
+Fra:0 Mem:27.30M (Peak 27.30M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V07_CAP_STRAP_STUD_-1
+Fra:0 Mem:27.33M (Peak 27.33M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V07_CAP_FLAT_FRONT_STRAP
+Fra:0 Mem:27.41M (Peak 27.41M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V07_CAP_DEVICE_ENAMEL
+Fra:0 Mem:27.47M (Peak 27.47M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V07_CAP_DEVICE_RIM
+Fra:0 Mem:27.56M (Peak 27.56M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V07_CAP_CROWN_AND_BAND
+Fra:0 Mem:27.63M (Peak 27.63M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V07_CAP_VISOR_BLACK
+Fra:0 Mem:27.65M (Peak 27.65M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_belt_keeper.001
+Fra:0 Mem:27.67M (Peak 27.67M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_belt_keeper
+Fra:0 Mem:27.68M (Peak 27.68M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_buckle_neutral_device
+Fra:0 Mem:27.75M (Peak 27.75M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_buckle_recess
+Fra:0 Mem:27.75M (Peak 27.75M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_buckle_satin_frame
+Fra:0 Mem:27.76M (Peak 27.76M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_belt_edge_stitch.001
+Fra:0 Mem:27.88M (Peak 27.88M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_belt_edge_stitch
+Fra:0 Mem:27.84M (Peak 27.88M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | 04_pants_slacks
+Fra:0 Mem:27.85M (Peak 27.88M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_parade_belt_WIDE
+Fra:0 Mem:28.30M (Peak 28.30M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_shoulder_fastener_1
+Fra:0 Mem:28.31M (Peak 28.31M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_shoulder_edge_1
+Fra:0 Mem:28.35M (Peak 28.35M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_shoulder_board_1
+Fra:0 Mem:28.30M (Peak 28.35M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_shoulder_fastener_-1
+Fra:0 Mem:28.29M (Peak 28.35M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | 04_hands_glove
+Fra:0 Mem:28.30M (Peak 28.35M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_shoulder_edge_-1
+Fra:0 Mem:28.48M (Peak 28.48M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_shoulder_board_-1
+Fra:0 Mem:28.56M (Peak 28.56M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_ribbon_LEFT_r2_c3
+Fra:0 Mem:28.60M (Peak 28.60M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_ribbon_LEFT_r2_c2
+Fra:0 Mem:28.65M (Peak 28.65M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_ribbon_LEFT_r2_c1
+Fra:0 Mem:28.81M (Peak 28.81M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_ribbon_LEFT_r1_c3
+Fra:0 Mem:28.79M (Peak 28.81M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | 04_tunic
+Fra:0 Mem:28.90M (Peak 28.90M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_ribbon_LEFT_r1_c2
+Fra:0 Mem:29.09M (Peak 29.09M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_ribbon_LEFT_r1_c1
+Fra:0 Mem:29.19M (Peak 29.19M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_ribbon_carrier_LEFT
+Fra:0 Mem:29.28M (Peak 29.28M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V05_collar_edge.001
+Fra:0 Mem:29.29M (Peak 29.29M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V05_collar_edge
+Fra:0 Mem:29.31M (Peak 29.31M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V05_welt_lower.003
+Fra:0 Mem:29.33M (Peak 29.33M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V05_welt_pocket.003
+Fra:0 Mem:29.35M (Peak 29.35M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V05_welt_lower.002
+Fra:0 Mem:29.37M (Peak 29.37M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V05_welt_pocket.002
+Fra:0 Mem:29.38M (Peak 29.38M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V05_welt_lower.001
+Fra:0 Mem:29.41M (Peak 29.41M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V05_welt_pocket.001
+Fra:0 Mem:29.42M (Peak 29.42M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V05_welt_lower
+Fra:0 Mem:29.44M (Peak 29.44M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V05_welt_pocket
+Fra:0 Mem:29.46M (Peak 29.46M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V05_parade_fly_edge
+Fra:0 Mem:29.52M (Peak 29.52M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V05_center_fly
+Fra:0 Mem:29.58M (Peak 29.58M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | Studio floor
+Fra:0 Mem:29.58M (Peak 29.58M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | Rim softbox
+Fra:0 Mem:29.58M (Peak 29.58M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | Fill softbox
+Fra:0 Mem:29.58M (Peak 29.58M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | Key softbox
+Fra:0 Mem:29.37M (Peak 29.58M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Initializing
+Fra:0 Mem:27.54M (Peak 29.58M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Updating Images | Loading mouth
+Fra:0 Mem:27.68M (Peak 29.58M) | Time:00:00.02 | Mem:0.12M, Peak:0.12M | male_04, ViewLayer | Updating Images | Loading eric_facemap
+Fra:0 Mem:27.68M (Peak 29.58M) | Time:00:00.02 | Mem:0.12M, Peak:0.12M | male_04, ViewLayer | Updating Images | Loading eric_facemap_n_normal
+Fra:0 Mem:27.94M (Peak 33.69M) | Time:00:00.04 | Mem:4.12M, Peak:4.12M | male_04, ViewLayer | Waiting for render to start
+Fra:0 Mem:27.94M (Peak 33.69M) | Time:00:00.04 | Mem:4.12M, Peak:4.12M | male_04, ViewLayer | Updating Scene
+Fra:0 Mem:27.94M (Peak 33.69M) | Time:00:00.04 | Mem:4.12M, Peak:4.12M | male_04, ViewLayer | Updating Shaders
+Fra:0 Mem:27.94M (Peak 33.69M) | Time:00:00.04 | Mem:4.12M, Peak:4.12M | male_04, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:0 Mem:28.05M (Peak 33.69M) | Time:00:00.04 | Mem:4.15M, Peak:4.15M | male_04, ViewLayer | Updating Procedurals
+Fra:0 Mem:28.05M (Peak 33.69M) | Time:00:00.04 | Mem:4.15M, Peak:4.15M | male_04, ViewLayer | Updating Background
+Fra:0 Mem:28.05M (Peak 33.69M) | Time:00:00.04 | Mem:4.15M, Peak:4.15M | male_04, ViewLayer | Updating Camera
+Fra:0 Mem:28.05M (Peak 33.69M) | Time:00:00.04 | Mem:4.15M, Peak:4.15M | male_04, ViewLayer | Updating Meshes Flags
+Fra:0 Mem:28.05M (Peak 33.69M) | Time:00:00.04 | Mem:4.15M, Peak:4.15M | male_04, ViewLayer | Updating Objects
+Fra:0 Mem:28.05M (Peak 33.69M) | Time:00:00.04 | Mem:4.15M, Peak:4.15M | male_04, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:0 Mem:28.06M (Peak 33.69M) | Time:00:00.04 | Mem:4.16M, Peak:4.16M | male_04, ViewLayer | Updating Particle Systems
+Fra:0 Mem:28.06M (Peak 33.69M) | Time:00:00.04 | Mem:4.16M, Peak:4.16M | male_04, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:0 Mem:28.06M (Peak 33.69M) | Time:00:00.04 | Mem:4.16M, Peak:4.16M | male_04, ViewLayer | Updating Meshes
+Fra:0 Mem:28.18M (Peak 33.69M) | Time:00:00.04 | Mem:4.16M, Peak:4.16M | male_04, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:0 Mem:28.18M (Peak 33.69M) | Time:00:00.04 | Mem:4.16M, Peak:4.16M | male_04, ViewLayer | Updating Mesh | Computing attributes
+Fra:0 Mem:28.55M (Peak 33.69M) | Time:00:00.04 | Mem:4.17M, Peak:4.17M | male_04, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:0 Mem:28.54M (Peak 33.69M) | Time:00:00.04 | Mem:4.52M, Peak:4.52M | male_04, ViewLayer | Updating Scene BVH | Building
+Fra:0 Mem:28.54M (Peak 33.69M) | Time:00:00.04 | Mem:4.52M, Peak:4.52M | male_04, ViewLayer | Updating Scene BVH | Building BVH
+Fra:0 Mem:28.54M (Peak 33.69M) | Time:00:00.04 | Mem:5.60M, Peak:5.60M | male_04, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:0 Mem:28.54M (Peak 33.69M) | Time:00:00.06 | Mem:6.77M, Peak:7.85M | male_04, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:0 Mem:28.54M (Peak 33.69M) | Time:00:00.06 | Mem:6.77M, Peak:7.85M | male_04, ViewLayer | Updating Mesh | Computing normals
+Fra:0 Mem:29.50M (Peak 33.69M) | Time:00:00.06 | Mem:6.77M, Peak:7.85M | male_04, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:0 Mem:29.50M (Peak 33.69M) | Time:00:00.06 | Mem:7.73M, Peak:7.85M | male_04, ViewLayer | Updating Objects Flags
+Fra:0 Mem:29.50M (Peak 33.69M) | Time:00:00.06 | Mem:7.73M, Peak:7.85M | male_04, ViewLayer | Updating Primitive Offsets
+Fra:0 Mem:29.50M (Peak 33.69M) | Time:00:00.06 | Mem:7.73M, Peak:7.85M | male_04, ViewLayer | Updating Images
+Fra:0 Mem:29.50M (Peak 33.69M) | Time:00:00.06 | Mem:7.73M, Peak:7.85M | male_04, ViewLayer | Updating Camera Volume
+Fra:0 Mem:29.50M (Peak 33.69M) | Time:00:00.06 | Mem:7.73M, Peak:7.85M | male_04, ViewLayer | Updating Lookup Tables
+Fra:0 Mem:29.50M (Peak 33.69M) | Time:00:00.06 | Mem:7.81M, Peak:7.85M | male_04, ViewLayer | Updating Lights
+Fra:0 Mem:29.50M (Peak 33.69M) | Time:00:00.06 | Mem:7.81M, Peak:7.85M | male_04, ViewLayer | Updating Lights | Computing tree
+Fra:0 Mem:29.50M (Peak 33.69M) | Time:00:00.06 | Mem:7.81M, Peak:7.85M | male_04, ViewLayer | Updating Integrator
+Fra:0 Mem:29.50M (Peak 33.69M) | Time:00:00.06 | Mem:7.81M, Peak:7.85M | male_04, ViewLayer | Updating Film
+Fra:0 Mem:29.50M (Peak 33.69M) | Time:00:00.06 | Mem:7.73M, Peak:7.85M | male_04, ViewLayer | Updating Lookup Tables
+Fra:0 Mem:29.50M (Peak 33.69M) | Time:00:00.06 | Mem:7.82M, Peak:7.85M | male_04, ViewLayer | Updating Baking
+Fra:0 Mem:29.50M (Peak 33.69M) | Time:00:00.06 | Mem:7.82M, Peak:7.85M | male_04, ViewLayer | Updating Device | Writing constant memory
+Fra:0 Mem:29.51M (Peak 33.69M) | Time:00:00.06 | Mem:7.82M, Peak:7.85M | male_04, ViewLayer | Sample 0/24
+Fra:0 Mem:61.63M (Peak 61.63M) | Time:00:00.88 | Remaining:00:18.84 | Mem:39.93M, Peak:39.93M | male_04, ViewLayer | Sample 1/24
+Fra:0 Mem:75.90M (Peak 104.43M) | Time:00:20.48 | Mem:39.93M, Peak:39.93M | male_04, ViewLayer | Sample 24/24
+Fra:0 Mem:75.90M (Peak 104.43M) | Time:00:20.48 | Mem:39.93M, Peak:39.93M | male_04, ViewLayer | Finished
+Saved: '/home/user/design/v07/human_parade_cap_quarter.png'
+Time: 00:20.63 (Saving: 00:00.14)
+
+V07_RENDER human_parade quarter
+Fra:0 Mem:27.11M (Peak 27.11M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | 04_male_04
+Fra:0 Mem:27.36M (Peak 27.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V07_CAP_STRAP_STUD_1
+Fra:0 Mem:27.37M (Peak 27.37M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V07_CAP_STRAP_STUD_-1
+Fra:0 Mem:27.39M (Peak 27.39M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V07_CAP_FLAT_FRONT_STRAP
+Fra:0 Mem:27.53M (Peak 27.53M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V07_CAP_DEVICE_ENAMEL
+Fra:0 Mem:27.57M (Peak 27.57M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V07_CAP_DEVICE_RIM
+Fra:0 Mem:27.61M (Peak 27.61M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V07_CAP_CROWN_AND_BAND
+Fra:0 Mem:27.83M (Peak 27.83M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V07_CAP_VISOR_BLACK
+Fra:0 Mem:27.55M (Peak 27.83M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | 04_pants_slacks
+Fra:0 Mem:27.55M (Peak 27.83M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_belt_keeper.001
+Fra:0 Mem:27.64M (Peak 27.83M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_belt_keeper
+Fra:0 Mem:27.72M (Peak 27.83M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_buckle_neutral_device
+Fra:0 Mem:27.73M (Peak 27.83M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_buckle_recess
+Fra:0 Mem:27.77M (Peak 27.83M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_buckle_satin_frame
+Fra:0 Mem:27.78M (Peak 27.83M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_belt_edge_stitch.001
+Fra:0 Mem:27.90M (Peak 27.90M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_belt_edge_stitch
+Fra:0 Mem:28.02M (Peak 28.02M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_parade_belt_WIDE
+Fra:0 Mem:28.14M (Peak 28.14M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | 04_hands_glove
+Fra:0 Mem:28.34M (Peak 28.34M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_shoulder_fastener_1
+Fra:0 Mem:28.35M (Peak 28.35M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_shoulder_edge_1
+Fra:0 Mem:28.39M (Peak 28.39M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_shoulder_board_1
+Fra:0 Mem:28.54M (Peak 28.54M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_shoulder_fastener_-1
+Fra:0 Mem:28.56M (Peak 28.56M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_shoulder_edge_-1
+Fra:0 Mem:28.56M (Peak 28.56M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | 04_tunic
+Fra:0 Mem:28.68M (Peak 28.68M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_shoulder_board_-1
+Fra:0 Mem:28.88M (Peak 28.88M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_ribbon_LEFT_r2_c3
+Fra:0 Mem:28.95M (Peak 28.95M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_ribbon_LEFT_r2_c2
+Fra:0 Mem:29.07M (Peak 29.07M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_ribbon_LEFT_r2_c1
+Fra:0 Mem:29.12M (Peak 29.12M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_ribbon_LEFT_r1_c3
+Fra:0 Mem:29.16M (Peak 29.16M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_ribbon_LEFT_r1_c2
+Fra:0 Mem:29.20M (Peak 29.20M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_ribbon_LEFT_r1_c1
+Fra:0 Mem:29.24M (Peak 29.24M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_ribbon_carrier_LEFT
+Fra:0 Mem:29.29M (Peak 29.29M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V05_collar_edge.001
+Fra:0 Mem:29.20M (Peak 29.29M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V05_collar_edge
+Fra:0 Mem:29.38M (Peak 29.38M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V05_welt_lower.003
+Fra:0 Mem:29.39M (Peak 29.39M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V05_welt_pocket.003
+Fra:0 Mem:29.41M (Peak 29.41M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V05_welt_lower.002
+Fra:0 Mem:29.43M (Peak 29.43M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V05_welt_pocket.002
+Fra:0 Mem:29.45M (Peak 29.45M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V05_welt_lower.001
+Fra:0 Mem:29.47M (Peak 29.47M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V05_welt_pocket.001
+Fra:0 Mem:29.48M (Peak 29.48M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V05_welt_lower
+Fra:0 Mem:29.50M (Peak 29.50M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V05_welt_pocket
+Fra:0 Mem:29.64M (Peak 29.64M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V05_parade_fly_edge
+Fra:0 Mem:29.30M (Peak 29.64M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | Key softbox
+Fra:0 Mem:29.30M (Peak 29.64M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | Fill softbox
+Fra:0 Mem:29.31M (Peak 29.64M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | Rim softbox
+Fra:0 Mem:29.31M (Peak 29.64M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | Studio floor
+Fra:0 Mem:29.31M (Peak 29.64M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V05_center_fly
+Fra:0 Mem:29.37M (Peak 29.64M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Initializing
+Fra:0 Mem:27.54M (Peak 29.64M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Updating Images | Loading eric_facemap
+Fra:0 Mem:27.54M (Peak 29.64M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Updating Images | Loading mouth
+Fra:0 Mem:29.68M (Peak 29.68M) | Time:00:00.01 | Mem:0.12M, Peak:0.12M | male_04, ViewLayer | Updating Images | Loading eric_facemap_n_normal
+Fra:0 Mem:27.94M (Peak 35.70M) | Time:00:00.03 | Mem:4.12M, Peak:4.12M | male_04, ViewLayer | Waiting for render to start
+Fra:0 Mem:27.94M (Peak 35.70M) | Time:00:00.03 | Mem:4.12M, Peak:4.12M | male_04, ViewLayer | Updating Scene
+Fra:0 Mem:27.94M (Peak 35.70M) | Time:00:00.03 | Mem:4.12M, Peak:4.12M | male_04, ViewLayer | Updating Shaders
+Fra:0 Mem:27.94M (Peak 35.70M) | Time:00:00.03 | Mem:4.12M, Peak:4.12M | male_04, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:0 Mem:28.05M (Peak 35.70M) | Time:00:00.03 | Mem:4.15M, Peak:4.15M | male_04, ViewLayer | Updating Procedurals
+Fra:0 Mem:28.05M (Peak 35.70M) | Time:00:00.03 | Mem:4.15M, Peak:4.15M | male_04, ViewLayer | Updating Background
+Fra:0 Mem:28.05M (Peak 35.70M) | Time:00:00.03 | Mem:4.15M, Peak:4.15M | male_04, ViewLayer | Updating Camera
+Fra:0 Mem:28.05M (Peak 35.70M) | Time:00:00.03 | Mem:4.15M, Peak:4.15M | male_04, ViewLayer | Updating Meshes Flags
+Fra:0 Mem:28.05M (Peak 35.70M) | Time:00:00.03 | Mem:4.15M, Peak:4.15M | male_04, ViewLayer | Updating Objects
+Fra:0 Mem:28.05M (Peak 35.70M) | Time:00:00.03 | Mem:4.15M, Peak:4.15M | male_04, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:0 Mem:28.06M (Peak 35.70M) | Time:00:00.03 | Mem:4.16M, Peak:4.16M | male_04, ViewLayer | Updating Particle Systems
+Fra:0 Mem:28.06M (Peak 35.70M) | Time:00:00.03 | Mem:4.16M, Peak:4.16M | male_04, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:0 Mem:28.06M (Peak 35.70M) | Time:00:00.03 | Mem:4.16M, Peak:4.16M | male_04, ViewLayer | Updating Meshes
+Fra:0 Mem:28.18M (Peak 35.70M) | Time:00:00.03 | Mem:4.16M, Peak:4.16M | male_04, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:0 Mem:28.18M (Peak 35.70M) | Time:00:00.03 | Mem:4.16M, Peak:4.16M | male_04, ViewLayer | Updating Mesh | Computing attributes
+Fra:0 Mem:28.55M (Peak 35.70M) | Time:00:00.03 | Mem:4.17M, Peak:4.17M | male_04, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:0 Mem:28.54M (Peak 35.70M) | Time:00:00.03 | Mem:4.52M, Peak:4.52M | male_04, ViewLayer | Updating Scene BVH | Building
+Fra:0 Mem:28.54M (Peak 35.70M) | Time:00:00.03 | Mem:4.52M, Peak:4.52M | male_04, ViewLayer | Updating Scene BVH | Building BVH
+Fra:0 Mem:28.54M (Peak 35.70M) | Time:00:00.03 | Mem:5.60M, Peak:5.60M | male_04, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:0 Mem:28.54M (Peak 35.70M) | Time:00:00.04 | Mem:6.77M, Peak:7.85M | male_04, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:0 Mem:28.54M (Peak 35.70M) | Time:00:00.04 | Mem:6.77M, Peak:7.85M | male_04, ViewLayer | Updating Mesh | Computing normals
+Fra:0 Mem:29.50M (Peak 35.70M) | Time:00:00.04 | Mem:6.77M, Peak:7.85M | male_04, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:0 Mem:29.50M (Peak 35.70M) | Time:00:00.04 | Mem:7.73M, Peak:7.85M | male_04, ViewLayer | Updating Objects Flags
+Fra:0 Mem:29.50M (Peak 35.70M) | Time:00:00.04 | Mem:7.73M, Peak:7.85M | male_04, ViewLayer | Updating Primitive Offsets
+Fra:0 Mem:29.50M (Peak 35.70M) | Time:00:00.04 | Mem:7.73M, Peak:7.85M | male_04, ViewLayer | Updating Images
+Fra:0 Mem:29.50M (Peak 35.70M) | Time:00:00.04 | Mem:7.73M, Peak:7.85M | male_04, ViewLayer | Updating Camera Volume
+Fra:0 Mem:29.50M (Peak 35.70M) | Time:00:00.04 | Mem:7.73M, Peak:7.85M | male_04, ViewLayer | Updating Lookup Tables
+Fra:0 Mem:29.50M (Peak 35.70M) | Time:00:00.04 | Mem:7.81M, Peak:7.85M | male_04, ViewLayer | Updating Lights
+Fra:0 Mem:29.50M (Peak 35.70M) | Time:00:00.04 | Mem:7.81M, Peak:7.85M | male_04, ViewLayer | Updating Lights | Computing tree
+Fra:0 Mem:29.50M (Peak 35.70M) | Time:00:00.04 | Mem:7.81M, Peak:7.85M | male_04, ViewLayer | Updating Integrator
+Fra:0 Mem:29.50M (Peak 35.70M) | Time:00:00.04 | Mem:7.81M, Peak:7.85M | male_04, ViewLayer | Updating Film
+Fra:0 Mem:29.50M (Peak 35.70M) | Time:00:00.04 | Mem:7.73M, Peak:7.85M | male_04, ViewLayer | Updating Lookup Tables
+Fra:0 Mem:29.50M (Peak 35.70M) | Time:00:00.04 | Mem:7.82M, Peak:7.85M | male_04, ViewLayer | Updating Baking
+Fra:0 Mem:29.50M (Peak 35.70M) | Time:00:00.04 | Mem:7.82M, Peak:7.85M | male_04, ViewLayer | Updating Device | Writing constant memory
+Fra:0 Mem:29.51M (Peak 35.70M) | Time:00:00.04 | Mem:7.82M, Peak:7.85M | male_04, ViewLayer | Sample 0/24
+Fra:0 Mem:61.63M (Peak 61.63M) | Time:00:00.90 | Remaining:00:19.80 | Mem:39.93M, Peak:39.93M | male_04, ViewLayer | Sample 1/24
+Fra:0 Mem:75.90M (Peak 104.43M) | Time:00:20.52 | Mem:39.93M, Peak:39.93M | male_04, ViewLayer | Sample 24/24
+Fra:0 Mem:75.90M (Peak 104.43M) | Time:00:20.52 | Mem:39.93M, Peak:39.93M | male_04, ViewLayer | Finished
+Saved: '/home/user/design/v07/human_parade_cap_side.png'
+Time: 00:20.65 (Saving: 00:00.12)
+
+V07_RENDER human_parade side
+Fra:0 Mem:27.11M (Peak 27.11M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | 04_male_04
+Fra:0 Mem:27.23M (Peak 27.23M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V07_CAP_STRAP_STUD_1
+Fra:0 Mem:27.32M (Peak 27.32M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V07_CAP_STRAP_STUD_-1
+Fra:0 Mem:27.33M (Peak 27.33M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V07_CAP_FLAT_FRONT_STRAP
+Fra:0 Mem:27.47M (Peak 27.47M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V07_CAP_DEVICE_ENAMEL
+Fra:0 Mem:27.51M (Peak 27.51M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V07_CAP_DEVICE_RIM
+Fra:0 Mem:27.58M (Peak 27.58M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V07_CAP_CROWN_AND_BAND
+Fra:0 Mem:27.69M (Peak 27.69M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V07_CAP_VISOR_BLACK
+Fra:0 Mem:27.84M (Peak 27.84M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_belt_keeper.001
+Fra:0 Mem:27.57M (Peak 27.84M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_belt_keeper
+Fra:0 Mem:27.57M (Peak 27.84M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | 04_pants_slacks
+Fra:0 Mem:27.59M (Peak 27.84M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_buckle_neutral_device
+Fra:0 Mem:27.66M (Peak 27.84M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_buckle_recess
+Fra:0 Mem:27.73M (Peak 27.84M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_buckle_satin_frame
+Fra:0 Mem:27.74M (Peak 27.84M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_belt_edge_stitch.001
+Fra:0 Mem:27.90M (Peak 27.90M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_belt_edge_stitch
+Fra:0 Mem:28.02M (Peak 28.02M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_parade_belt_WIDE
+Fra:0 Mem:28.05M (Peak 28.05M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | 04_hands_glove
+Fra:0 Mem:28.34M (Peak 28.34M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_shoulder_fastener_1
+Fra:0 Mem:28.35M (Peak 28.35M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_shoulder_edge_1
+Fra:0 Mem:28.49M (Peak 28.49M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | 04_tunic
+Fra:0 Mem:28.50M (Peak 28.50M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_shoulder_board_1
+Fra:0 Mem:28.62M (Peak 28.62M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_shoulder_fastener_-1
+Fra:0 Mem:28.63M (Peak 28.63M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_shoulder_edge_-1
+Fra:0 Mem:28.72M (Peak 28.72M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_shoulder_board_-1
+Fra:0 Mem:28.90M (Peak 28.90M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_ribbon_LEFT_r2_c3
+Fra:0 Mem:29.03M (Peak 29.03M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_ribbon_LEFT_r2_c2
+Fra:0 Mem:29.07M (Peak 29.07M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_ribbon_LEFT_r2_c1
+Fra:0 Mem:29.12M (Peak 29.12M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_ribbon_LEFT_r1_c3
+Fra:0 Mem:29.16M (Peak 29.16M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_ribbon_LEFT_r1_c2
+Fra:0 Mem:29.20M (Peak 29.20M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_ribbon_LEFT_r1_c1
+Fra:0 Mem:29.11M (Peak 29.20M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V06_ribbon_carrier_LEFT
+Fra:0 Mem:29.35M (Peak 29.35M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V05_collar_edge.001
+Fra:0 Mem:29.36M (Peak 29.36M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V05_collar_edge
+Fra:0 Mem:29.38M (Peak 29.38M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V05_welt_lower.003
+Fra:0 Mem:29.39M (Peak 29.39M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V05_welt_pocket.003
+Fra:0 Mem:29.41M (Peak 29.41M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V05_welt_lower.002
+Fra:0 Mem:29.43M (Peak 29.43M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V05_welt_pocket.002
+Fra:0 Mem:29.57M (Peak 29.57M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V05_welt_lower.001
+Fra:0 Mem:29.20M (Peak 29.57M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V05_welt_pocket.001
+Fra:0 Mem:29.21M (Peak 29.57M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V05_welt_lower
+Fra:0 Mem:29.23M (Peak 29.57M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | Fill softbox
+Fra:0 Mem:29.23M (Peak 29.57M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | Rim softbox
+Fra:0 Mem:29.25M (Peak 29.57M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | Studio floor
+Fra:0 Mem:29.25M (Peak 29.57M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V05_parade_fly_edge
+Fra:0 Mem:29.25M (Peak 29.57M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | V05_center_fly
+Fra:0 Mem:29.37M (Peak 29.57M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Initializing
+Fra:0 Mem:27.54M (Peak 29.57M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Updating Images | Loading eric_facemap
+Fra:0 Mem:27.54M (Peak 29.57M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Updating Images | Loading mouth
+Fra:0 Mem:29.68M (Peak 29.68M) | Time:00:00.01 | Mem:0.12M, Peak:0.12M | male_04, ViewLayer | Updating Images | Loading eric_facemap_n_normal
+Fra:0 Mem:27.94M (Peak 35.70M) | Time:00:00.03 | Mem:4.12M, Peak:4.12M | male_04, ViewLayer | Waiting for render to start
+Fra:0 Mem:27.94M (Peak 35.70M) | Time:00:00.03 | Mem:4.12M, Peak:4.12M | male_04, ViewLayer | Updating Scene
+Fra:0 Mem:27.94M (Peak 35.70M) | Time:00:00.03 | Mem:4.12M, Peak:4.12M | male_04, ViewLayer | Updating Shaders
+Fra:0 Mem:27.94M (Peak 35.70M) | Time:00:00.03 | Mem:4.12M, Peak:4.12M | male_04, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:0 Mem:28.05M (Peak 35.70M) | Time:00:00.03 | Mem:4.15M, Peak:4.15M | male_04, ViewLayer | Updating Procedurals
+Fra:0 Mem:28.05M (Peak 35.70M) | Time:00:00.03 | Mem:4.15M, Peak:4.15M | male_04, ViewLayer | Updating Background
+Fra:0 Mem:28.05M (Peak 35.70M) | Time:00:00.03 | Mem:4.15M, Peak:4.15M | male_04, ViewLayer | Updating Camera
+Fra:0 Mem:28.05M (Peak 35.70M) | Time:00:00.03 | Mem:4.15M, Peak:4.15M | male_04, ViewLayer | Updating Meshes Flags
+Fra:0 Mem:28.05M (Peak 35.70M) | Time:00:00.03 | Mem:4.15M, Peak:4.15M | male_04, ViewLayer | Updating Objects
+Fra:0 Mem:28.05M (Peak 35.70M) | Time:00:00.03 | Mem:4.15M, Peak:4.15M | male_04, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:0 Mem:28.06M (Peak 35.70M) | Time:00:00.03 | Mem:4.16M, Peak:4.16M | male_04, ViewLayer | Updating Particle Systems
+Fra:0 Mem:28.06M (Peak 35.70M) | Time:00:00.03 | Mem:4.16M, Peak:4.16M | male_04, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:0 Mem:28.06M (Peak 35.70M) | Time:00:00.03 | Mem:4.16M, Peak:4.16M | male_04, ViewLayer | Updating Meshes
+Fra:0 Mem:28.18M (Peak 35.70M) | Time:00:00.03 | Mem:4.16M, Peak:4.16M | male_04, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:0 Mem:28.18M (Peak 35.70M) | Time:00:00.03 | Mem:4.16M, Peak:4.16M | male_04, ViewLayer | Updating Mesh | Computing attributes
+Fra:0 Mem:28.55M (Peak 35.70M) | Time:00:00.03 | Mem:4.17M, Peak:4.17M | male_04, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:0 Mem:28.54M (Peak 35.70M) | Time:00:00.03 | Mem:4.52M, Peak:4.52M | male_04, ViewLayer | Updating Scene BVH | Building
+Fra:0 Mem:28.54M (Peak 35.70M) | Time:00:00.03 | Mem:4.52M, Peak:4.52M | male_04, ViewLayer | Updating Scene BVH | Building BVH
+Fra:0 Mem:28.54M (Peak 35.70M) | Time:00:00.03 | Mem:5.60M, Peak:5.60M | male_04, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:0 Mem:28.54M (Peak 35.70M) | Time:00:00.04 | Mem:6.77M, Peak:7.85M | male_04, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:0 Mem:28.54M (Peak 35.70M) | Time:00:00.04 | Mem:6.77M, Peak:7.85M | male_04, ViewLayer | Updating Mesh | Computing normals
+Fra:0 Mem:29.50M (Peak 35.70M) | Time:00:00.04 | Mem:6.77M, Peak:7.85M | male_04, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:0 Mem:29.50M (Peak 35.70M) | Time:00:00.04 | Mem:7.73M, Peak:7.85M | male_04, ViewLayer | Updating Objects Flags
+Fra:0 Mem:29.50M (Peak 35.70M) | Time:00:00.04 | Mem:7.73M, Peak:7.85M | male_04, ViewLayer | Updating Primitive Offsets
+Fra:0 Mem:29.50M (Peak 35.70M) | Time:00:00.04 | Mem:7.73M, Peak:7.85M | male_04, ViewLayer | Updating Images
+Fra:0 Mem:29.50M (Peak 35.70M) | Time:00:00.04 | Mem:7.73M, Peak:7.85M | male_04, ViewLayer | Updating Camera Volume
+Fra:0 Mem:29.50M (Peak 35.70M) | Time:00:00.04 | Mem:7.73M, Peak:7.85M | male_04, ViewLayer | Updating Lookup Tables
+Fra:0 Mem:29.50M (Peak 35.70M) | Time:00:00.04 | Mem:7.81M, Peak:7.85M | male_04, ViewLayer | Updating Lights
+Fra:0 Mem:29.50M (Peak 35.70M) | Time:00:00.04 | Mem:7.81M, Peak:7.85M | male_04, ViewLayer | Updating Lights | Computing tree
+Fra:0 Mem:29.50M (Peak 35.70M) | Time:00:00.04 | Mem:7.81M, Peak:7.85M | male_04, ViewLayer | Updating Integrator
+Fra:0 Mem:29.50M (Peak 35.70M) | Time:00:00.04 | Mem:7.81M, Peak:7.85M | male_04, ViewLayer | Updating Film
+Fra:0 Mem:29.50M (Peak 35.70M) | Time:00:00.04 | Mem:7.73M, Peak:7.85M | male_04, ViewLayer | Updating Lookup Tables
+Fra:0 Mem:29.50M (Peak 35.70M) | Time:00:00.04 | Mem:7.82M, Peak:7.85M | male_04, ViewLayer | Updating Baking
+Fra:0 Mem:29.50M (Peak 35.70M) | Time:00:00.04 | Mem:7.82M, Peak:7.85M | male_04, ViewLayer | Updating Device | Writing constant memory
+Fra:0 Mem:29.51M (Peak 35.70M) | Time:00:00.04 | Mem:7.82M, Peak:7.85M | male_04, ViewLayer | Sample 0/24
+Fra:0 Mem:61.63M (Peak 61.63M) | Time:00:01.30 | Remaining:00:29.00 | Mem:39.93M, Peak:39.93M | male_04, ViewLayer | Sample 1/24
+Fra:0 Mem:75.90M (Peak 104.43M) | Time:00:27.87 | Mem:39.93M, Peak:39.93M | male_04, ViewLayer | Sample 24/24
+Fra:0 Mem:75.90M (Peak 104.43M) | Time:00:27.87 | Mem:39.93M, Peak:39.93M | male_04, ViewLayer | Finished
+Saved: '/home/user/design/v07/human_parade_cap_visor.png'
+Time: 00:28.03 (Saving: 00:00.15)
+
+V07_RENDER human_parade visor
+V07_CAP_RENDERS_READY human_parade
+
+Blender quit
