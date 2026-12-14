@@ -1,0 +1,500 @@
+[DEBUG]--[LOGGING:__init__]: Using BPY logger
+[INFO]--[Source2 Entities:__init__]: Loading keys
+[INFO]--[Source2 Entities:__init__]: Found precomputed keys
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source1ShaderBase material handler for eyes shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source1ShaderBase material handler for heroes_armor shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source1ShaderBase material handler for cable shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source1ShaderBase material handler for decalmodulate shader
+[DEBUG]--[MaterialLoader:_collect_handlers]: Skipping DetailSupportMixin: no SHADER name declared
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source1ShaderBase material handler for eyerefract shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source1ShaderBase material handler for infected shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source1ShaderBase material handler for sky shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source1ShaderBase material handler for lightmappedgeneric shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source1ShaderBase material handler for refract shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source1ShaderBase material handler for splinerope shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source1ShaderBase material handler for modulate shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source1ShaderBase material handler for heroes_faceskin shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source1ShaderBase material handler for lightmapped_4wayblend shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source1ShaderBase material handler for teeth shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source1ShaderBase material handler for heroes_hair shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source1ShaderBase material handler for pbr shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source1ShaderBase material handler for heroes_pbs shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source1ShaderBase material handler for unlitgeneric shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source1ShaderBase material handler for bms_lightmapped_4wayblend shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source1ShaderBase material handler for sdk_unlitgeneric shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source1ShaderBase material handler for unlittwotexture shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source1ShaderBase material handler for vertexlitgeneric shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source1ShaderBase material handler for sdk_infected shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source1ShaderBase material handler for sdk_vertexlitgeneric shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source1ShaderBase material handler for water shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source1ShaderBase material handler for worldvertextransition shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source1ShaderBase material handler for lightmappedreflective shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source1ShaderBase material handler for sdk_lightmappedgeneric shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered GoldSrcShaderBase material handler for goldsrc_shader shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for vr_simple.vfx shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for blend.vfx shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for vr_complex.vfx shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for DUMMY shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for hero.vfx shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for vr_glass.vfx shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for csgo_complex.vfx shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for csgo_lightmappedgeneric.vfx shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for csgo_static_overlay.vfx shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for csgo_foliage.vfx shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for csgo_environment_blend.vfx shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for sky.vfx shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for complex.vfx shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for environment_layer.vfx shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for csgo_environment.vfx shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for csgo_effects.vfx shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for csgo_vertexlitgeneric.vfx shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for pbr.vfx shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for citadel_overlay.vfx shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for environment_blend.vfx shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for static_overlay.vfx shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for vr_bloody_simple.vfx shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for vr_standard.vfx shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for vr_simple_2way_blend.vfx shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for steampal_2way_blend_mask.vfx shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for vr_skin.vfx shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for vr_eyeball.vfx shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for csgo_glass.vfx shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for eyeball.vfx shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for generic.vfx shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for csgo_black_unlit.vfx shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for simple.vfx shader
+SOURCEIO_REGISTERED
+[INFO]--[MDL loader:import_model]: Trying to load model: /home/user/models_source/GroennerOfficersUndScientists/models/groennerofficersundscientists/male_04.mdl
+[INFO]--[MDL loader:import_model]: Detected magic: b'IDST', version:48
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/citizens/eric_facemap.vmt file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")! (cached provider)
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/citizens/eric_facemap.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "eric_facemap" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'models/lt_c/sci_fi/humans/citizens/eric_facemap' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/citizens/eric_facemap_n.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "eric_facemap_n" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'models/lt_c/sci_fi/humans/citizens/eric_facemap_n' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/shared/mouth.vmt file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")! (cached provider)
+[DEBUG]--[ContentManager:find_file]: Requesting materials/Models/LT_C/sci_fi/humans/Shared/mouth.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "mouth" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'Models/LT_C/sci_fi/humans/Shared/mouth' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/shared/eyeball_l_blue.vmt file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")! (cached provider)
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/shared/eye-iris-blue.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "eye-iris-blue" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'models/lt_c/sci_fi/humans/shared/eye-iris-blue' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/shared/eyeball_l_ambient.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "eyeball_l_ambient" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'models/lt_c/sci_fi/humans/shared/eyeball_l_ambient' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/Engine/eye-cornea.vtf file
+[DEBUG]--[ContentManager:find_file]: Not found: materials/Engine/eye-cornea.vtf
+[DEBUG]--[ContentManager:find_file]: Requesting materials/Engine/eye-cornea.tth file
+[DEBUG]--[ContentManager:find_file]: Not found: materials/Engine/eye-cornea.tth
+[DEBUG]--[ContentManager:find_file]: Requesting materials/Engine/eye-cornea.ttz file
+[DEBUG]--[ContentManager:find_file]: Not found: materials/Engine/eye-cornea.ttz
+[DEBUG]--[ContentManager:find_file]: Requesting materials/Engine/eye-cornea.vtf file
+[DEBUG]--[ContentManager:find_file]: Not found: materials/Engine/eye-cornea.vtf
+[DEBUG]--[ContentManager:find_file]: Requesting materials/Engine/eye-cornea.tth file
+[DEBUG]--[ContentManager:find_file]: Not found: materials/Engine/eye-cornea.tth
+[DEBUG]--[ContentManager:find_file]: Requesting materials/Engine/eye-cornea.ttz file
+[DEBUG]--[ContentManager:find_file]: Not found: materials/Engine/eye-cornea.ttz
+[DEBUG]--[ContentManager:find_file]: Requesting materials/Engine/eye-cornea.vtf file
+[DEBUG]--[ContentManager:find_file]: Not found: materials/Engine/eye-cornea.vtf
+[DEBUG]--[ContentManager:find_file]: Requesting materials/Engine/eye-cornea.tth file
+[DEBUG]--[ContentManager:find_file]: Not found: materials/Engine/eye-cornea.tth
+[DEBUG]--[ContentManager:find_file]: Requesting materials/Engine/eye-cornea.ttz file
+[DEBUG]--[ContentManager:find_file]: Not found: materials/Engine/eye-cornea.ttz
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/shared/eyeball_r_blue.vmt file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")! (cached provider)
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/shared/eyeball_r_ambient.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "eyeball_r_ambient" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'models/lt_c/sci_fi/humans/shared/eyeball_r_ambient' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/Engine/eye-cornea.vtf file
+[DEBUG]--[ContentManager:find_file]: Not found: materials/Engine/eye-cornea.vtf
+[DEBUG]--[ContentManager:find_file]: Requesting materials/Engine/eye-cornea.tth file
+[DEBUG]--[ContentManager:find_file]: Not found: materials/Engine/eye-cornea.tth
+[DEBUG]--[ContentManager:find_file]: Requesting materials/Engine/eye-cornea.ttz file
+[DEBUG]--[ContentManager:find_file]: Not found: materials/Engine/eye-cornea.ttz
+[DEBUG]--[ContentManager:find_file]: Requesting materials/Engine/eye-cornea.vtf file
+[DEBUG]--[ContentManager:find_file]: Not found: materials/Engine/eye-cornea.vtf
+[DEBUG]--[ContentManager:find_file]: Requesting materials/Engine/eye-cornea.tth file
+[DEBUG]--[ContentManager:find_file]: Not found: materials/Engine/eye-cornea.tth
+[DEBUG]--[ContentManager:find_file]: Requesting materials/Engine/eye-cornea.ttz file
+[DEBUG]--[ContentManager:find_file]: Not found: materials/Engine/eye-cornea.ttz
+[DEBUG]--[ContentManager:find_file]: Requesting materials/Engine/eye-cornea.vtf file
+[DEBUG]--[ContentManager:find_file]: Not found: materials/Engine/eye-cornea.vtf
+[DEBUG]--[ContentManager:find_file]: Requesting materials/Engine/eye-cornea.tth file
+[DEBUG]--[ContentManager:find_file]: Not found: materials/Engine/eye-cornea.tth
+[DEBUG]--[ContentManager:find_file]: Requesting materials/Engine/eye-cornea.ttz file
+[DEBUG]--[ContentManager:find_file]: Not found: materials/Engine/eye-cornea.ttz
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/shared/beret.vmt file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")! (cached provider)
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/shared/beret.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "beret" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'models/lt_c/sci_fi/humans/shared/beret' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/shared/beret_n.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "beret_n" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'models/lt_c/sci_fi/humans/shared/beret_n' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/cap_gestapo/cap_gestapo_rgb.vmt file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")! (cached provider)
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/cap_gestapo/cap_gestapo_rgb.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "cap_gestapo_rgb" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'models/cap_gestapo/cap_gestapo_rgb' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/cap_gestapo/cap_gestapo_n.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "cap_gestapo_n" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'models/cap_gestapo/cap_gestapo_n' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/cap_gestapo/cap_gestapo_e.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "cap_gestapo_e" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'models/cap_gestapo/cap_gestapo_e' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/cap_gestapo/cap_black.vmt file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")! (cached provider)
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/cap_gestapo/cap_black.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "cap_black" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'models/cap_gestapo/cap_black' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/cap_gestapo/cap_white.vmt file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")! (cached provider)
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/cap_gestapo/cap_white.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "cap_white" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'models/cap_gestapo/cap_white' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/male/male_suit.vmt file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")! (cached provider)
+[DEBUG]--[ContentManager:find_file]: Requesting materials/Models/LT_C/sci_fi/humans/male/male_suit.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "male_suit" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'Models/LT_C/sci_fi/humans/male/male_suit' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/Models/LT_C/sci_fi/humans/male/suit_sheet_nml.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "suit_sheet_nml" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'Models/LT_C/sci_fi/humans/male/suit_sheet_nml' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/male/footwear.vmt file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")! (cached provider)
+[DEBUG]--[ContentManager:find_file]: Requesting materials/Models/LT_C/sci_fi/humans/male/footwear.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "footwear" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'Models/LT_C/sci_fi/humans/male/footwear' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/Models/LT_C/sci_fi/humans/male/footwear_n.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "footwear_n" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'Models/LT_C/sci_fi/humans/male/footwear_n' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/male/male_suit_4.vmt file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")! (cached provider)
+[DEBUG]--[ContentManager:find_file]: Requesting materials/Models/LT_C/sci_fi/humans/male/male_suit_4.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "male_suit_4" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'Models/LT_C/sci_fi/humans/male/male_suit_4' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/male/legs_trek.vmt file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")! (cached provider)
+[DEBUG]--[ContentManager:find_file]: Requesting materials/Models/LT_C/sci_fi/humans/male/legs_trek.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "legs_trek" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'Models/LT_C/sci_fi/humans/male/legs_trek' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/Models/LT_C/sci_fi/humans/male/legs_trek_n.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "legs_trek_n" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'Models/LT_C/sci_fi/humans/male/legs_trek_n' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/shared/epaulette.vmt file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")! (cached provider)
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/shared/epaulette.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "epaulette" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'models/lt_c/sci_fi/humans/shared/epaulette' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/shared/epaulette_n.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "epaulette_n" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'models/lt_c/sci_fi/humans/shared/epaulette_n' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/shared/epaulette_1.vmt file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")! (cached provider)
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/shared/epaulette_1.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "epaulette_1" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'models/lt_c/sci_fi/humans/shared/epaulette_1' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/shared/epaulette_2.vmt file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")! (cached provider)
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/shared/epaulette_2.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "epaulette_2" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'models/lt_c/sci_fi/humans/shared/epaulette_2' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/shared/epaulette_3.vmt file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")! (cached provider)
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/shared/epaulette_3.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "epaulette_3" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'models/lt_c/sci_fi/humans/shared/epaulette_3' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/shared/epaulette_4.vmt file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")! (cached provider)
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/shared/epaulette_4.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "epaulette_4" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'models/lt_c/sci_fi/humans/shared/epaulette_4' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/shared/epaulette_5.vmt file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")! (cached provider)
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/shared/epaulette_5.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "epaulette_5" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'models/lt_c/sci_fi/humans/shared/epaulette_5' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/shared/epaulette_6.vmt file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")! (cached provider)
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/shared/epaulette_6.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "epaulette_6" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'models/lt_c/sci_fi/humans/shared/epaulette_6' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/shared/epaulette_7.vmt file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")! (cached provider)
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/shared/epaulette_7.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "epaulette_7" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'models/lt_c/sci_fi/humans/shared/epaulette_7' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/shared/epaulette_8.vmt file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")! (cached provider)
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/shared/epaulette_8.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "epaulette_8" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'models/lt_c/sci_fi/humans/shared/epaulette_8' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/shared/epaulette_9.vmt file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")! (cached provider)
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/shared/epaulette_9.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "epaulette_9" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'models/lt_c/sci_fi/humans/shared/epaulette_9' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/shared/epaulette_10.vmt file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")! (cached provider)
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/shared/epaulette_10.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "epaulette_10" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'models/lt_c/sci_fi/humans/shared/epaulette_10' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/shared/epaulette_11.vmt file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")! (cached provider)
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/shared/epaulette_11.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "epaulette_11" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'models/lt_c/sci_fi/humans/shared/epaulette_11' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/shared/epaulette_12.vmt file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")! (cached provider)
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/shared/epaulette_12.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "epaulette_12" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'models/lt_c/sci_fi/humans/shared/epaulette_12' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/shared/epaulette_13.vmt file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")! (cached provider)
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/shared/epaulette_13.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "epaulette_13" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'models/lt_c/sci_fi/humans/shared/epaulette_13' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/shared/epaulette_14.vmt file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")! (cached provider)
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/shared/epaulette_14.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "epaulette_14" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'models/lt_c/sci_fi/humans/shared/epaulette_14' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/shared/headset.vmt file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")! (cached provider)
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/shared/headset.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "headset" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'models/lt_c/sci_fi/humans/shared/headset' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/shared/headset_illum.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "headset_illum" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'models/lt_c/sci_fi/humans/shared/headset_illum' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/shared/headset_n.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "headset_n" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'models/lt_c/sci_fi/humans/shared/headset_n' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/male/arms.vmt file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")! (cached provider)
+[DEBUG]--[ContentManager:find_file]: Requesting materials/Models/LT_C/sci_fi/humans/male/arms.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "arms" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'Models/LT_C/sci_fi/humans/male/arms' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/Models/LT_C/sci_fi/humans/male/arms_n.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "arms_n" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'Models/LT_C/sci_fi/humans/male/arms_n' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/male/arms_glove.vmt file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")! (cached provider)
+[DEBUG]--[ContentManager:find_file]: Requesting materials/Models/LT_C/sci_fi/humans/male/arms_glove.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "arms_glove" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'Models/LT_C/sci_fi/humans/male/arms_glove' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/Models/LT_C/sci_fi/humans/male/arms_glove_n.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "arms_glove_n" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'Models/LT_C/sci_fi/humans/male/arms_glove_n' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/male/male_tunic.vmt file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")! (cached provider)
+[DEBUG]--[ContentManager:find_file]: Requesting materials/Models/LT_C/sci_fi/humans/male/male_tunic.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "male_tunic" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'Models/LT_C/sci_fi/humans/male/male_tunic' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/Models/LT_C/sci_fi/humans/male/male_tunic_n.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "male_tunic_n" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'Models/LT_C/sci_fi/humans/male/male_tunic_n' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/male/male_tunic_4.vmt file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")! (cached provider)
+[DEBUG]--[ContentManager:find_file]: Requesting materials/Models/LT_C/sci_fi/humans/male/male_tunic_4.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "male_tunic_4" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'Models/LT_C/sci_fi/humans/male/male_tunic_4' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/shared/nsdap_armband_reich.vmt file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")! (cached provider)
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/shared/nsdap_armband_reich.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "nsdap_armband_reich" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'models/lt_c/sci_fi/humans/shared/nsdap_armband_reich' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/shared/mp_arm.vmt file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")! (cached provider)
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/body/mp_arm.vtf file
+[DEBUG]--[ContentManager:find_file]: Not found: materials/models/body/mp_arm.vtf
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/body/mp_arm.tth file
+[DEBUG]--[ContentManager:find_file]: Not found: materials/models/body/mp_arm.tth
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/body/mp_arm.ttz file
+[DEBUG]--[ContentManager:find_file]: Not found: materials/models/body/mp_arm.ttz
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/body/mp_arm.vtf file
+[DEBUG]--[ContentManager:find_file]: Not found: materials/models/body/mp_arm.vtf
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/body/mp_arm.tth file
+[DEBUG]--[ContentManager:find_file]: Not found: materials/models/body/mp_arm.tth
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/body/mp_arm.ttz file
+[DEBUG]--[ContentManager:find_file]: Not found: materials/models/body/mp_arm.ttz
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/police_detekt/Chest_BM.vmt file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")! (cached provider)
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/police_detekt/Chest_Black.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "Chest_Black" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'models/police_detekt/Chest_Black' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/police_detekt/BH_cloth_05_DM.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "BH_cloth_05_DM" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'models/police_detekt/BH_cloth_05_DM' texture to memory
+[ERROR]--[MaterialLoader:_collect_handlers]: Failed to load detail: unknown $detailblendmode 14
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/police_detekt/Chest_NM.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "Chest_NM" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'models/police_detekt/Chest_NM' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/police_detekt/albedo_tintdefine.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "albedo_tintdefine" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'models/police_detekt/albedo_tintdefine' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/police_detekt/recrue.vmt file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")! (cached provider)
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/police_detekt/recrue.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "recrue" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'models/police_detekt/recrue' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/shared/gear.vmt file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")! (cached provider)
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/shared/gear.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "gear" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'models/lt_c/sci_fi/humans/shared/gear' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/shared/gear_bump.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "gear_bump" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'models/lt_c/sci_fi/humans/shared/gear_bump' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/shared/vichy.vmt file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")! (cached provider)
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/shared/vichy.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "vichy" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'models/lt_c/sci_fi/humans/shared/vichy' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/shared/ger_rad_offgear_nml.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "ger_rad_offgear_nml" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'models/lt_c/sci_fi/humans/shared/ger_rad_offgear_nml' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/shared/headset_hologram.vmt file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")! (cached provider)
+[DEBUG]--[ContentManager:find_file]: Requesting materials/Models/LT_C/sci_fi/humans/shared/headset_hologram.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "headset_hologram" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'Models/LT_C/sci_fi/humans/shared/headset_hologram' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/Models/LT_C/sci_fi/humans/shared/scanlines.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "scanlines" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'Models/LT_C/sci_fi/humans/shared/scanlines' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/cap_gestapo/cap_grey.vmt file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")! (cached provider)
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/cap_gestapo/cap_grey.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "cap_grey" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'models/cap_gestapo/cap_grey' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/male/male_suit_2.vmt file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")! (cached provider)
+[DEBUG]--[ContentManager:find_file]: Requesting materials/Models/LT_C/sci_fi/humans/male/male_suit_2.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "male_suit_2" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'Models/LT_C/sci_fi/humans/male/male_suit_2' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/male/legs_trek_2.vmt file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")! (cached provider)
+[DEBUG]--[ContentManager:find_file]: Requesting materials/Models/LT_C/sci_fi/humans/male/legs_trek_2.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "legs_trek_2" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'Models/LT_C/sci_fi/humans/male/legs_trek_2' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/shared/headset_hologram_blr.vmt file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")! (cached provider)
+[DEBUG]--[ContentManager:find_file]: Requesting materials/Models/LT_C/sci_fi/humans/shared/headset_hologram_blr.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "headset_hologram_blr" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'Models/LT_C/sci_fi/humans/shared/headset_hologram_blr' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/male/male_tunic_2.vmt file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")! (cached provider)
+[DEBUG]--[ContentManager:find_file]: Requesting materials/Models/LT_C/sci_fi/humans/male/male_tunic_2.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "male_tunic_2" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'Models/LT_C/sci_fi/humans/male/male_tunic_2' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/shared/beret_3.vmt file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")! (cached provider)
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/shared/beret_3.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "beret_3" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'models/lt_c/sci_fi/humans/shared/beret_3' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/male/male_suit_3.vmt file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")! (cached provider)
+[DEBUG]--[ContentManager:find_file]: Requesting materials/Models/LT_C/sci_fi/humans/male/male_suit_3.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "male_suit_3" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'Models/LT_C/sci_fi/humans/male/male_suit_3' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/male/legs_trek_3.vmt file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")! (cached provider)
+[DEBUG]--[ContentManager:find_file]: Requesting materials/Models/LT_C/sci_fi/humans/male/legs_trek_3.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "legs_trek_3" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'Models/LT_C/sci_fi/humans/male/legs_trek_3' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/Models/LT_C/sci_fi/humans/male/legs_trek_3_n.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "legs_trek_3_n" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'Models/LT_C/sci_fi/humans/male/legs_trek_3_n' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/male/arms_glove_white.vmt file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")! (cached provider)
+[DEBUG]--[ContentManager:find_file]: Requesting materials/Models/LT_C/sci_fi/humans/male/arms_glove_white.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "arms_glove_white" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'Models/LT_C/sci_fi/humans/male/arms_glove_white' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/models/lt_c/sci_fi/humans/male/male_tunic_3.vmt file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")! (cached provider)
+[DEBUG]--[ContentManager:find_file]: Requesting materials/Models/LT_C/sci_fi/humans/male/male_tunic_3.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "male_tunic_3" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'Models/LT_C/sci_fi/humans/male/male_tunic_3' texture to memory
+[DEBUG]--[ContentManager:find_file]: Requesting materials/Models/LT_C/sci_fi/humans/male/male_tunic_3_n.vtf file
+[DEBUG]--[ContentManager:find_file]: Found in LooseFilesContentProvider("/home/user/models_source/GroennerOfficersUndScientists")!
+[INFO]--[Source1::VTF:import_texture]: Loading "male_tunic_3_n" texture
+[INFO]--[TextureUtils:create_and_cache_texture]: Save 'Models/LT_C/sci_fi/humans/male/male_tunic_3_n' texture to memory
+IMPORT_RESULT {'FINISHED'}
+MODEL_STATS {"objects": 44, "meshes": 35, "armatures": 1, "materials": 53, "images": 81, "vertices": 25844}
+Blender 4.5.9 LTS (hash 8bf95cbd38d1 built 2026-04-21 01:31:15)
+
+Blender quit

@@ -1,0 +1,6216 @@
+{
+  "units": "source model units, not millimetres",
+  "caveat": "Distance to a nominated support is a screening measurement, not a complete support/penetration test. Thick mounted hardware can have distant front vertices.",
+  "pairs": [
+    {
+      "object": "V02_pouch_backing_-1",
+      "support": "V02_front_textile_envelope",
+      "min_surface_distance": 0.858467698097229,
+      "median_surface_distance": 1.7369134426116943,
+      "p90_surface_distance": 2.00528883934021,
+      "bbox_min": [
+        -5.399999618530273,
+        -6.75,
+        45.55000305175781
+      ],
+      "bbox_max": [
+        -2.799999952316284,
+        -6.449999809265137,
+        49.25
+      ]
+    },
+    {
+      "object": "V02_utility_pouch_-1",
+      "support": "V02_pouch_backing_-1",
+      "min_surface_distance": 0.02625751495361328,
+      "median_surface_distance": 1.2199997901916504,
+      "p90_surface_distance": 1.4625930786132812,
+      "bbox_min": [
+        -5.274999618530273,
+        -8.25,
+        45.80000305175781
+      ],
+      "bbox_max": [
+        -2.924999952316284,
+        -6.649999618530273,
+        49.0
+      ]
+    },
+    {
+      "object": "V02_pouch_flap_-1",
+      "support": "V02_utility_pouch_-1",
+      "min_surface_distance": 0.05132879316806793,
+      "median_surface_distance": 0.18330423533916473,
+      "p90_surface_distance": 0.2314605414867401,
+      "bbox_min": [
+        -5.289999961853027,
+        -8.430000305175781,
+        47.61000061035156
+      ],
+      "bbox_max": [
+        -2.9099998474121094,
+        -8.229999542236328,
+        48.88999938964844
+      ]
+    },
+    {
+      "object": "V02_side_adjuster_-1_cross",
+      "support": "V02_side_cummerbund_-1",
+      "min_surface_distance": 0.2511194944381714,
+      "median_surface_distance": 0.3253404498100281,
+      "p90_surface_distance": 0.3726917505264282,
+      "bbox_min": [
+        -7.325000286102295,
+        -2.6500000953674316,
+        49.269996643066406
+      ],
+      "bbox_max": [
+        -6.474999904632568,
+        -2.3499999046325684,
+        49.43000030517578
+      ]
+    },
+    {
+      "object": "V02_side_adjuster_-1_cross.001",
+      "support": "V02_side_cummerbund_-1",
+      "min_surface_distance": 1.0872795581817627,
+      "median_surface_distance": 1.1996201276779175,
+      "p90_surface_distance": 1.2514547109603882,
+      "bbox_min": [
+        -7.325000286102295,
+        -2.6500000953674316,
+        50.869998931884766
+      ],
+      "bbox_max": [
+        -6.474999904632568,
+        -2.3499999046325684,
+        51.03000259399414
+      ]
+    },
+    {
+      "object": "V02_side_adjuster_-1_left",
+      "support": "V02_side_cummerbund_-1",
+      "min_surface_distance": 0.2703217566013336,
+      "median_surface_distance": 1.1270461082458496,
+      "p90_surface_distance": 1.1971838474273682,
+      "bbox_min": [
+        -7.404999732971191,
+        -2.6500000953674316,
+        49.35000228881836
+      ],
+      "bbox_max": [
+        -7.244999885559082,
+        -2.3499999046325684,
+        50.95000076293945
+      ]
+    },
+    {
+      "object": "V02_side_adjuster_-1_pin",
+      "support": "V02_side_cummerbund_-1",
+      "min_surface_distance": 0.0016606731805950403,
+      "median_surface_distance": 0.8950004577636719,
+      "p90_surface_distance": 0.9209938049316406,
+      "bbox_min": [
+        -6.960000038146973,
+        -2.68999981880188,
+        49.55000305175781
+      ],
+      "bbox_max": [
+        -6.840000152587891,
+        -2.4700000286102295,
+        50.75
+      ]
+    },
+    {
+      "object": "V02_side_adjuster_-1_right",
+      "support": "V02_side_cummerbund_-1",
+      "min_surface_distance": 0.22652141749858856,
+      "median_surface_distance": 1.1160731315612793,
+      "p90_surface_distance": 1.1813730001449585,
+      "bbox_min": [
+        -6.554999828338623,
+        -2.6500000953674316,
+        49.35000228881836
+      ],
+      "bbox_max": [
+        -6.394999980926514,
+        -2.3499999046325684,
+        50.95000076293945
+      ]
+    },
+    {
+      "object": "V02_knee_R_adjuster_cross",
+      "support": "V02_knee_R_elastic_band",
+      "min_surface_distance": 0.027849329635500908,
+      "median_surface_distance": 0.4987948536872864,
+      "p90_surface_distance": 0.6207444071769714,
+      "bbox_min": [
+        -7.675000190734863,
+        -1.7999999523162842,
+        19.494998931884766
+      ],
+      "bbox_max": [
+        -6.824999809265137,
+        -1.5,
+        19.654998779296875
+      ]
+    },
+    {
+      "object": "V02_knee_R_adjuster_cross.001",
+      "support": "V02_knee_R_elastic_band",
+      "min_surface_distance": 0.1609237939119339,
+      "median_surface_distance": 0.3735634982585907,
+      "p90_surface_distance": 0.49675440788269043,
+      "bbox_min": [
+        -7.675000190734863,
+        -1.7999999523162842,
+        20.344999313354492
+      ],
+      "bbox_max": [
+        -6.824999809265137,
+        -1.5,
+        20.5049991607666
+      ]
+    },
+    {
+      "object": "V02_knee_R_adjuster_cross.002",
+      "support": "V02_knee_R_elastic_band.001",
+      "min_surface_distance": 0.0019965984392911196,
+      "median_surface_distance": 0.31575658917427063,
+      "p90_surface_distance": 0.510616660118103,
+      "bbox_min": [
+        -7.675000190734863,
+        -1.7999999523162842,
+        16.895000457763672
+      ],
+      "bbox_max": [
+        -6.824999809265137,
+        -1.5,
+        17.05500030517578
+      ]
+    },
+    {
+      "object": "V02_knee_R_adjuster_cross.003",
+      "support": "V02_knee_R_elastic_band.001",
+      "min_surface_distance": 0.04125884175300598,
+      "median_surface_distance": 0.32456985116004944,
+      "p90_surface_distance": 0.5051876902580261,
+      "bbox_min": [
+        -7.675000190734863,
+        -1.7999999523162842,
+        17.7450008392334
+      ],
+      "bbox_max": [
+        -6.824999809265137,
+        -1.5,
+        17.905000686645508
+      ]
+    },
+    {
+      "object": "V02_knee_R_adjuster_left",
+      "support": "V02_knee_R_elastic_band",
+      "min_surface_distance": 0.3475390672683716,
+      "median_surface_distance": 0.5381659269332886,
+      "p90_surface_distance": 0.6707767844200134,
+      "bbox_min": [
+        -7.755000114440918,
+        -1.7999999523162842,
+        19.575000762939453
+      ],
+      "bbox_max": [
+        -7.595000267028809,
+        -1.5,
+        20.424999237060547
+      ]
+    },
+    {
+      "object": "V02_knee_R_adjuster_left.001",
+      "support": "V02_knee_R_elastic_band.001",
+      "min_surface_distance": 0.2974965572357178,
+      "median_surface_distance": 0.44505175948143005,
+      "p90_surface_distance": 0.5593653917312622,
+      "bbox_min": [
+        -7.755000114440918,
+        -1.7999999523162842,
+        16.975000381469727
+      ],
+      "bbox_max": [
+        -7.595000267028809,
+        -1.5,
+        17.82499885559082
+      ]
+    },
+    {
+      "object": "V02_knee_R_adjuster_pin",
+      "support": "V02_knee_R_elastic_band",
+      "min_surface_distance": 0.008709386922419071,
+      "median_surface_distance": 0.14511170983314514,
+      "p90_surface_distance": 0.2620987594127655,
+      "bbox_min": [
+        -7.309999942779541,
+        -1.840000033378601,
+        19.681249618530273
+      ],
+      "bbox_max": [
+        -7.190000057220459,
+        -1.6200000047683716,
+        20.318750381469727
+      ]
+    },
+    {
+      "object": "V02_knee_R_adjuster_pin.001",
+      "support": "V02_knee_R_elastic_band.001",
+      "min_surface_distance": 0.10209114104509354,
+      "median_surface_distance": 0.24565094709396362,
+      "p90_surface_distance": 0.3424220681190491,
+      "bbox_min": [
+        -7.309999942779541,
+        -1.840000033378601,
+        17.081249237060547
+      ],
+      "bbox_max": [
+        -7.190000057220459,
+        -1.6200000047683716,
+        17.71875
+      ]
+    },
+    {
+      "object": "V02_knee_R_adjuster_right",
+      "support": "V02_knee_R_elastic_band",
+      "min_surface_distance": 0.006353321485221386,
+      "median_surface_distance": 0.19327783584594727,
+      "p90_surface_distance": 0.33236315846443176,
+      "bbox_min": [
+        -6.904999732971191,
+        -1.7999999523162842,
+        19.575000762939453
+      ],
+      "bbox_max": [
+        -6.744999885559082,
+        -1.5,
+        20.424999237060547
+      ]
+    },
+    {
+      "object": "V02_knee_R_adjuster_right.001",
+      "support": "V02_knee_R_elastic_band.001",
+      "min_surface_distance": 0.0032633335795253515,
+      "median_surface_distance": 0.08551047742366791,
+      "p90_surface_distance": 0.13577306270599365,
+      "bbox_min": [
+        -6.904999732971191,
+        -1.7999999523162842,
+        16.975000381469727
+      ],
+      "bbox_max": [
+        -6.744999885559082,
+        -1.5,
+        17.82499885559082
+      ]
+    },
+    {
+      "object": "V02_knee_R_part_mark",
+      "support": "V02_knee_R_anatomical_cup",
+      "min_surface_distance": 5.914510984439403e-05,
+      "median_surface_distance": 0.038368210196495056,
+      "p90_surface_distance": 0.0685981884598732,
+      "bbox_min": [
+        -5.079750061035156,
+        -4.721999645233154,
+        19.497570037841797
+      ],
+      "bbox_max": [
+        -4.5343499183654785,
+        -4.7179999351501465,
+        19.686569213867188
+      ]
+    },
+    {
+      "object": "V02_pouch_backing_1",
+      "support": "V02_front_textile_envelope",
+      "min_surface_distance": 0.858467698097229,
+      "median_surface_distance": 1.736912488937378,
+      "p90_surface_distance": 2.00528883934021,
+      "bbox_min": [
+        2.799999952316284,
+        -6.75,
+        45.55000305175781
+      ],
+      "bbox_max": [
+        5.399999618530273,
+        -6.449999809265137,
+        49.25
+      ]
+    },
+    {
+      "object": "V02_utility_pouch_1",
+      "support": "V02_pouch_backing_1",
+      "min_surface_distance": 0.02625751495361328,
+      "median_surface_distance": 1.2199997901916504,
+      "p90_surface_distance": 1.4625930786132812,
+      "bbox_min": [
+        2.924999952316284,
+        -8.25,
+        45.80000305175781
+      ],
+      "bbox_max": [
+        5.274999618530273,
+        -6.649999618530273,
+        49.0
+      ]
+    },
+    {
+      "object": "V02_pouch_flap_1",
+      "support": "V02_utility_pouch_1",
+      "min_surface_distance": 0.05132896080613136,
+      "median_surface_distance": 0.18330439925193787,
+      "p90_surface_distance": 0.2314605414867401,
+      "bbox_min": [
+        2.9099998474121094,
+        -8.430000305175781,
+        47.61000061035156
+      ],
+      "bbox_max": [
+        5.289999961853027,
+        -8.229999542236328,
+        48.88999938964844
+      ]
+    },
+    {
+      "object": "V02_side_adjuster_1_cross",
+      "support": "V02_side_cummerbund_1",
+      "min_surface_distance": 0.15681809186935425,
+      "median_surface_distance": 0.39694544672966003,
+      "p90_surface_distance": 0.47463592886924744,
+      "bbox_min": [
+        6.474999904632568,
+        -2.6500000953674316,
+        49.269996643066406
+      ],
+      "bbox_max": [
+        7.325000286102295,
+        -2.3499999046325684,
+        49.43000030517578
+      ]
+    },
+    {
+      "object": "V02_side_adjuster_1_cross.001",
+      "support": "V02_side_cummerbund_1",
+      "min_surface_distance": 1.0637105703353882,
+      "median_surface_distance": 1.1890740394592285,
+      "p90_surface_distance": 1.280038833618164,
+      "bbox_min": [
+        6.474999904632568,
+        -2.6500000953674316,
+        50.869998931884766
+      ],
+      "bbox_max": [
+        7.325000286102295,
+        -2.3499999046325684,
+        51.03000259399414
+      ]
+    },
+    {
+      "object": "V02_side_adjuster_1_left",
+      "support": "V02_side_cummerbund_1",
+      "min_surface_distance": 0.37226593494415283,
+      "median_surface_distance": 1.1572932004928589,
+      "p90_surface_distance": 1.2366983890533447,
+      "bbox_min": [
+        6.394999980926514,
+        -2.6500000953674316,
+        49.35000228881836
+      ],
+      "bbox_max": [
+        6.554999828338623,
+        -2.3499999046325684,
+        50.95000076293945
+      ]
+    },
+    {
+      "object": "V02_side_adjuster_1_pin",
+      "support": "V02_side_cummerbund_1",
+      "min_surface_distance": 0.0016606731805950403,
+      "median_surface_distance": 0.8950004577636719,
+      "p90_surface_distance": 0.9228786826133728,
+      "bbox_min": [
+        6.840000152587891,
+        -2.68999981880188,
+        49.55000305175781
+      ],
+      "bbox_max": [
+        6.960000038146973,
+        -2.4700000286102295,
+        50.75
+      ]
+    },
+    {
+      "object": "V02_side_adjuster_1_right",
+      "support": "V02_side_cummerbund_1",
+      "min_surface_distance": 0.12423467636108398,
+      "median_surface_distance": 1.0966206789016724,
+      "p90_surface_distance": 1.1527079343795776,
+      "bbox_min": [
+        7.244999885559082,
+        -2.6500000953674316,
+        49.35000228881836
+      ],
+      "bbox_max": [
+        7.404999732971191,
+        -2.3499999046325684,
+        50.95000076293945
+      ]
+    },
+    {
+      "object": "V02_knee_L_adjuster_cross",
+      "support": "V02_knee_L_elastic_band",
+      "min_surface_distance": 0.2993625998497009,
+      "median_surface_distance": 1.043489933013916,
+      "p90_surface_distance": 1.1646372079849243,
+      "bbox_min": [
+        6.824999809265137,
+        -1.7999999523162842,
+        19.494998931884766
+      ],
+      "bbox_max": [
+        7.675000190734863,
+        -1.5,
+        19.654998779296875
+      ]
+    },
+    {
+      "object": "V02_knee_L_adjuster_cross.001",
+      "support": "V02_knee_L_elastic_band",
+      "min_surface_distance": 0.1947212964296341,
+      "median_surface_distance": 0.946501612663269,
+      "p90_surface_distance": 1.064327359199524,
+      "bbox_min": [
+        6.824999809265137,
+        -1.7999999523162842,
+        20.344999313354492
+      ],
+      "bbox_max": [
+        7.675000190734863,
+        -1.5,
+        20.5049991607666
+      ]
+    },
+    {
+      "object": "V02_knee_L_adjuster_cross.002",
+      "support": "V02_knee_L_elastic_band.001",
+      "min_surface_distance": 0.18117046356201172,
+      "median_surface_distance": 0.735986590385437,
+      "p90_surface_distance": 0.9283995628356934,
+      "bbox_min": [
+        6.824999809265137,
+        -1.7999999523162842,
+        16.895000457763672
+      ],
+      "bbox_max": [
+        7.675000190734863,
+        -1.5,
+        17.05500030517578
+      ]
+    },
+    {
+      "object": "V02_knee_L_adjuster_cross.003",
+      "support": "V02_knee_L_elastic_band.001",
+      "min_surface_distance": 0.09281238913536072,
+      "median_surface_distance": 0.7917271256446838,
+      "p90_surface_distance": 0.9377321600914001,
+      "bbox_min": [
+        6.824999809265137,
+        -1.7999999523162842,
+        17.7450008392334
+      ],
+      "bbox_max": [
+        7.675000190734863,
+        -1.5,
+        17.905000686645508
+      ]
+    },
+    {
+      "object": "V02_knee_L_adjuster_left",
+      "support": "V02_knee_L_elastic_band",
+      "min_surface_distance": 0.12022463977336884,
+      "median_surface_distance": 0.29722505807876587,
+      "p90_surface_distance": 0.42221692204475403,
+      "bbox_min": [
+        6.744999885559082,
+        -1.7999999523162842,
+        19.575000762939453
+      ],
+      "bbox_max": [
+        6.904999732971191,
+        -1.5,
+        20.424999237060547
+      ]
+    },
+    {
+      "object": "V02_knee_L_adjuster_left.001",
+      "support": "V02_knee_L_elastic_band.001",
+      "min_surface_distance": 0.050120759755373,
+      "median_surface_distance": 0.246810644865036,
+      "p90_surface_distance": 0.4236299693584442,
+      "bbox_min": [
+        6.744999885559082,
+        -1.7999999523162842,
+        16.975000381469727
+      ],
+      "bbox_max": [
+        6.904999732971191,
+        -1.5,
+        17.82499885559082
+      ]
+    },
+    {
+      "object": "V02_knee_L_adjuster_pin",
+      "support": "V02_knee_L_elastic_band",
+      "min_surface_distance": 0.5746022462844849,
+      "median_surface_distance": 0.710888147354126,
+      "p90_surface_distance": 0.807949423789978,
+      "bbox_min": [
+        7.190000057220459,
+        -1.840000033378601,
+        19.681249618530273
+      ],
+      "bbox_max": [
+        7.309999942779541,
+        -1.6200000047683716,
+        20.318750381469727
+      ]
+    },
+    {
+      "object": "V02_knee_L_adjuster_pin.001",
+      "support": "V02_knee_L_elastic_band.001",
+      "min_surface_distance": 0.4484733045101166,
+      "median_surface_distance": 0.5670289397239685,
+      "p90_surface_distance": 0.6949775815010071,
+      "bbox_min": [
+        7.190000057220459,
+        -1.840000033378601,
+        17.081249237060547
+      ],
+      "bbox_max": [
+        7.309999942779541,
+        -1.6200000047683716,
+        17.71875
+      ]
+    },
+    {
+      "object": "V02_knee_L_adjuster_right",
+      "support": "V02_knee_L_elastic_band",
+      "min_surface_distance": 0.920259416103363,
+      "median_surface_distance": 1.091102123260498,
+      "p90_surface_distance": 1.2161054611206055,
+      "bbox_min": [
+        7.595000267028809,
+        -1.7999999523162842,
+        19.575000762939453
+      ],
+      "bbox_max": [
+        7.755000114440918,
+        -1.5,
+        20.424999237060547
+      ]
+    },
+    {
+      "object": "V02_knee_L_adjuster_right.001",
+      "support": "V02_knee_L_elastic_band.001",
+      "min_surface_distance": 0.7168041467666626,
+      "median_surface_distance": 0.8868067860603333,
+      "p90_surface_distance": 0.9930337071418762,
+      "bbox_min": [
+        7.595000267028809,
+        -1.7999999523162842,
+        16.975000381469727
+      ],
+      "bbox_max": [
+        7.755000114440918,
+        -1.5,
+        17.82499885559082
+      ]
+    },
+    {
+      "object": "V02_knee_L_part_mark",
+      "support": "V02_knee_L_anatomical_cup",
+      "min_surface_distance": 5.914510984439403e-05,
+      "median_surface_distance": 0.038367513567209244,
+      "p90_surface_distance": 0.06859773397445679,
+      "bbox_min": [
+        3.8202500343322754,
+        -4.721999645233154,
+        19.497570037841797
+      ],
+      "bbox_max": [
+        4.365650177001953,
+        -4.7179999351501465,
+        19.686569213867188
+      ]
+    },
+    {
+      "object": "V02_unit_mark",
+      "support": "V02_id_patch",
+      "min_surface_distance": 0.018000125885009766,
+      "median_surface_distance": 0.021999835968017578,
+      "p90_surface_distance": 0.021999835968017578,
+      "bbox_min": [
+        0.13311000168323517,
+        -6.911999702453613,
+        57.44613265991211
+      ],
+      "bbox_max": [
+        1.5529701709747314,
+        -6.9079999923706055,
+        57.74713134765625
+      ]
+    },
+    {
+      "object": "V02_id_patch",
+      "support": "V02_front_multicurve_insert",
+      "min_surface_distance": 0.14960190653800964,
+      "median_surface_distance": 0.5798454284667969,
+      "p90_surface_distance": 0.7655124664306641,
+      "bbox_min": [
+        -0.20000004768371582,
+        -6.889999866485596,
+        57.17499923706055
+      ],
+      "bbox_max": [
+        3.5,
+        -6.730000019073486,
+        58.22500228881836
+      ]
+    },
+    {
+      "object": "V02_terminal_label",
+      "support": "V02_terminal_case",
+      "min_surface_distance": 0.09850914776325226,
+      "median_surface_distance": 0.11581278592348099,
+      "p90_surface_distance": 0.14827358722686768,
+      "bbox_min": [
+        -2.9851999282836914,
+        -7.701999664306641,
+        57.0
+      ],
+      "bbox_max": [
+        -2.5348000526428223,
+        -7.697999954223633,
+        57.13639831542969
+      ]
+    },
+    {
+      "object": "V02_terminal_mount",
+      "support": "V02_front_multicurve_insert",
+      "min_surface_distance": 0.054852962493896484,
+      "median_surface_distance": 0.40602031350135803,
+      "p90_surface_distance": 0.7574103474617004,
+      "bbox_min": [
+        -3.75,
+        -6.965000152587891,
+        53.95000076293945
+      ],
+      "bbox_max": [
+        -1.25,
+        -6.614999771118164,
+        57.45000076293945
+      ]
+    },
+    {
+      "object": "V03_helmet_sensor_rail",
+      "support": "army_male_04_stahlhelm_04_male",
+      "min_surface_distance": 0.0032215057872235775,
+      "median_surface_distance": 0.3150591254234314,
+      "p90_surface_distance": 0.521196722984314,
+      "bbox_min": [
+        -3.846254825592041,
+        -2.875,
+        68.96000671386719
+      ],
+      "bbox_max": [
+        -3.6162548065185547,
+        -0.5250000953674316,
+        69.63999938964844
+      ]
+    },
+    {
+      "object": "army_male_04_officer_holster",
+      "support": "army_male_04_officer_belt",
+      "min_surface_distance": 0.0023097123485058546,
+      "median_surface_distance": 1.6818090677261353,
+      "p90_surface_distance": 2.433922290802002,
+      "bbox_min": [
+        -9.72573184967041,
+        -3.0627810955047607,
+        34.941829681396484
+      ],
+      "bbox_max": [
+        -6.067389965057373,
+        4.077175140380859,
+        44.668540954589844
+      ]
+    }
+  ],
+  "inventory": [
+    {
+      "object": "army_male_04_hands_glove",
+      "vertices": 1362,
+      "bbox_min": [
+        -26.118318557739258,
+        -1.0783460140228271,
+        33.94647216796875
+      ],
+      "bbox_max": [
+        26.021209716796875,
+        4.316977024078369,
+        42.8104133605957
+      ],
+      "policy": "source"
+    },
+    {
+      "object": "army_male_04_male_04_reference",
+      "vertices": 1104,
+      "bbox_min": [
+        -3.6275999546051025,
+        -5.680199146270752,
+        60.13099670410156
+      ],
+      "bbox_max": [
+        3.6275999546051025,
+        3.6921019554138184,
+        72.42240142822266
+      ],
+      "policy": "source"
+    },
+    {
+      "object": "army_male_04_officer_belt",
+      "vertices": 160,
+      "bbox_min": [
+        -7.540390968322754,
+        -6.498124122619629,
+        40.055335998535156
+      ],
+      "bbox_max": [
+        7.457241058349609,
+        7.375493049621582,
+        43.4725456237793
+      ],
+      "policy": "source"
+    },
+    {
+      "object": "army_male_04_officer_holster",
+      "vertices": 814,
+      "bbox_min": [
+        -9.72573184967041,
+        -3.0627810955047607,
+        34.941829681396484
+      ],
+      "bbox_max": [
+        -6.067389965057373,
+        4.077175140380859,
+        44.668540954589844
+      ],
+      "policy": "source"
+    },
+    {
+      "object": "army_male_04_stahlhelm_04_male",
+      "vertices": 357,
+      "bbox_min": [
+        -4.725502967834473,
+        -6.330475807189941,
+        66.40030670166016
+      ],
+      "bbox_max": [
+        4.6294050216674805,
+        4.965068817138672,
+        72.84431457519531
+      ],
+      "policy": "helmet shell rigid Head1"
+    },
+    {
+      "object": "army_male_04_wehrmachtbody",
+      "vertices": 863,
+      "bbox_min": [
+        -24.523773193359375,
+        -7.331607818603516,
+        -0.3237740099430084
+      ],
+      "bbox_max": [
+        24.287700653076172,
+        7.540195941925049,
+        63.59745407104492
+      ],
+      "policy": "source"
+    },
+    {
+      "object": "V02_carrier_stitch",
+      "vertices": 16,
+      "bbox_min": [
+        -4.308148384094238,
+        -5.470561981201172,
+        60.55550003051758
+      ],
+      "bbox_max": [
+        -4.162766456604004,
+        -5.410935878753662,
+        60.58949661254883
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.001",
+      "vertices": 16,
+      "bbox_min": [
+        -3.976755380630493,
+        -5.529555320739746,
+        60.55550003051758
+      ],
+      "bbox_max": [
+        -3.8318512439727783,
+        -5.471892833709717,
+        60.58949661254883
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.002",
+      "vertices": 16,
+      "bbox_min": [
+        -3.6453614234924316,
+        -5.583665370941162,
+        60.55550003051758
+      ],
+      "bbox_max": [
+        -3.5009374618530273,
+        -5.527972221374512,
+        60.58949661254883
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.003",
+      "vertices": 16,
+      "bbox_min": [
+        -3.313965082168579,
+        -5.63289213180542,
+        60.55550003051758
+      ],
+      "bbox_max": [
+        -3.1700265407562256,
+        -5.5791754722595215,
+        60.58949661254883
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.004",
+      "vertices": 16,
+      "bbox_min": [
+        -2.9825685024261475,
+        -5.677236080169678,
+        60.55550003051758
+      ],
+      "bbox_max": [
+        -2.839115858078003,
+        -5.62550163269043,
+        60.589500427246094
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.005",
+      "vertices": 16,
+      "bbox_min": [
+        -2.6511693000793457,
+        -5.716696262359619,
+        60.55550003051758
+      ],
+      "bbox_max": [
+        -2.508207321166992,
+        -5.666951656341553,
+        60.58949661254883
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.006",
+      "vertices": 16,
+      "bbox_min": [
+        -2.3197693824768066,
+        -5.751272678375244,
+        60.55550003051758
+      ],
+      "bbox_max": [
+        -2.1772994995117188,
+        -5.703525066375732,
+        60.58949661254883
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.007",
+      "vertices": 16,
+      "bbox_min": [
+        -1.9883679151535034,
+        -5.780966281890869,
+        60.55550003051758
+      ],
+      "bbox_max": [
+        -1.8463927507400513,
+        -5.735221862792969,
+        60.589500427246094
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.008",
+      "vertices": 16,
+      "bbox_min": [
+        -1.6569660902023315,
+        -5.8057756423950195,
+        60.55550003051758
+      ],
+      "bbox_max": [
+        -1.5154874324798584,
+        -5.76204252243042,
+        60.58949661254883
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.009",
+      "vertices": 16,
+      "bbox_min": [
+        -1.3255630731582642,
+        -5.825701713562012,
+        60.55550003051758
+      ],
+      "bbox_max": [
+        -1.184583067893982,
+        -5.783986568450928,
+        60.589500427246094
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.010",
+      "vertices": 16,
+      "bbox_min": [
+        -0.9941596388816833,
+        -5.8407440185546875,
+        60.55550003051758
+      ],
+      "bbox_max": [
+        -0.8536784648895264,
+        -5.80105447769165,
+        60.589500427246094
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.011",
+      "vertices": 16,
+      "bbox_min": [
+        -0.6627559065818787,
+        -5.850903034210205,
+        60.55550003051758
+      ],
+      "bbox_max": [
+        -0.5227745771408081,
+        -5.813246250152588,
+        60.58949661254883
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.012",
+      "vertices": 16,
+      "bbox_min": [
+        -0.33135199546813965,
+        -5.856177806854248,
+        60.55550003051758
+      ],
+      "bbox_max": [
+        -0.19187135994434357,
+        -5.820561408996582,
+        60.58949661254883
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.013",
+      "vertices": 16,
+      "bbox_min": [
+        -5.2629970014095306e-05,
+        -5.85699987411499,
+        60.55550003051758
+      ],
+      "bbox_max": [
+        0.13913753628730774,
+        -5.822569847106934,
+        60.58949661254883
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.014",
+      "vertices": 16,
+      "bbox_min": [
+        0.3308510482311249,
+        -5.854557514190674,
+        60.55550003051758
+      ],
+      "bbox_max": [
+        0.47054150700569153,
+        -5.818082809448242,
+        60.58949661254883
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.015",
+      "vertices": 16,
+      "bbox_min": [
+        0.6617542505264282,
+        -5.847231388092041,
+        60.55550003051758
+      ],
+      "bbox_max": [
+        0.8019459247589111,
+        -5.808719158172607,
+        60.58949661254883
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.016",
+      "vertices": 16,
+      "bbox_min": [
+        0.9926585555076599,
+        -5.835021018981934,
+        60.55550003051758
+      ],
+      "bbox_max": [
+        1.1333491802215576,
+        -5.794479846954346,
+        60.58949661254883
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.017",
+      "vertices": 16,
+      "bbox_min": [
+        1.323562502861023,
+        -5.817927360534668,
+        60.55550003051758
+      ],
+      "bbox_max": [
+        1.4647525548934937,
+        -5.775363922119141,
+        60.58949661254883
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.018",
+      "vertices": 16,
+      "bbox_min": [
+        1.6544677019119263,
+        -5.795950412750244,
+        60.55550003051758
+      ],
+      "bbox_max": [
+        1.7961549758911133,
+        -5.75137186050415,
+        60.58949661254883
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.019",
+      "vertices": 16,
+      "bbox_min": [
+        1.9853734970092773,
+        -5.769089698791504,
+        60.55550003051758
+      ],
+      "bbox_max": [
+        2.1275570392608643,
+        -5.722503185272217,
+        60.589500427246094
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.020",
+      "vertices": 16,
+      "bbox_min": [
+        2.3162808418273926,
+        -5.737345218658447,
+        60.55550003051758
+      ],
+      "bbox_max": [
+        2.4589574337005615,
+        -5.688758373260498,
+        60.58949661254883
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.021",
+      "vertices": 16,
+      "bbox_min": [
+        2.647188663482666,
+        -5.700717449188232,
+        60.55550003051758
+      ],
+      "bbox_max": [
+        2.7903573513031006,
+        -5.650136947631836,
+        60.58949661254883
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.022",
+      "vertices": 16,
+      "bbox_min": [
+        2.9780983924865723,
+        -5.659206390380859,
+        60.55550003051758
+      ],
+      "bbox_max": [
+        3.1217548847198486,
+        -5.606638431549072,
+        60.589500427246094
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.023",
+      "vertices": 16,
+      "bbox_min": [
+        3.3090083599090576,
+        -5.612812042236328,
+        60.55550003051758
+      ],
+      "bbox_max": [
+        3.4531521797180176,
+        -5.558263778686523,
+        60.58949661254883
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.024",
+      "vertices": 16,
+      "bbox_min": [
+        3.639921188354492,
+        -5.5615339279174805,
+        60.55550003051758
+      ],
+      "bbox_max": [
+        3.7845470905303955,
+        -5.505012512207031,
+        60.58949661254883
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.025",
+      "vertices": 16,
+      "bbox_min": [
+        3.970834970474243,
+        -5.505373001098633,
+        60.55550003051758
+      ],
+      "bbox_max": [
+        4.115940570831299,
+        -5.446885108947754,
+        60.58949661254883
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.026",
+      "vertices": 16,
+      "bbox_min": [
+        4.291736602783203,
+        -5.444332122802734,
+        60.44738006591797
+      ],
+      "bbox_max": [
+        4.40436315536499,
+        -5.39429235458374,
+        60.58281707763672
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.027",
+      "vertices": 16,
+      "bbox_min": [
+        4.496767520904541,
+        -5.404096603393555,
+        60.174034118652344
+      ],
+      "bbox_max": [
+        4.609332084655762,
+        -5.353328227996826,
+        60.30949783325195
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.028",
+      "vertices": 16,
+      "bbox_min": [
+        4.70180082321167,
+        -5.361988544464111,
+        59.900691986083984
+      ],
+      "bbox_max": [
+        4.814298629760742,
+        -5.310495853424072,
+        60.03617477416992
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.029",
+      "vertices": 16,
+      "bbox_min": [
+        4.906835079193115,
+        -5.318009853363037,
+        59.627342224121094
+      ],
+      "bbox_max": [
+        5.0192646980285645,
+        -5.265794277191162,
+        59.762855529785156
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.030",
+      "vertices": 16,
+      "bbox_min": [
+        5.111870288848877,
+        -5.272160053253174,
+        59.35399627685547
+      ],
+      "bbox_max": [
+        5.22422981262207,
+        -5.219223499298096,
+        59.48953628540039
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.031",
+      "vertices": 16,
+      "bbox_min": [
+        5.316906452178955,
+        -5.224438667297363,
+        59.08065414428711
+      ],
+      "bbox_max": [
+        5.429193019866943,
+        -5.170783996582031,
+        59.21621322631836
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.032",
+      "vertices": 16,
+      "bbox_min": [
+        5.521944046020508,
+        -5.174846172332764,
+        58.80730438232422
+      ],
+      "bbox_max": [
+        5.634154796600342,
+        -5.1204752922058105,
+        58.942893981933594
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.033",
+      "vertices": 16,
+      "bbox_min": [
+        5.726983547210693,
+        -5.123382568359375,
+        58.53395462036133
+      ],
+      "bbox_max": [
+        5.83911657333374,
+        -5.068297863006592,
+        58.66957473754883
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.034",
+      "vertices": 16,
+      "bbox_min": [
+        5.932023525238037,
+        -5.070047855377197,
+        58.26061248779297
+      ],
+      "bbox_max": [
+        6.044076919555664,
+        -5.014250755310059,
+        58.39625549316406
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.035",
+      "vertices": 16,
+      "bbox_min": [
+        6.132999420166016,
+        -5.015452861785889,
+        57.97085189819336
+      ],
+      "bbox_max": [
+        6.166999816894531,
+        -4.981452465057373,
+        58.11249923706055
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.036",
+      "vertices": 16,
+      "bbox_min": [
+        6.132999420166016,
+        -5.015452861785889,
+        57.63359451293945
+      ],
+      "bbox_max": [
+        6.166999816894531,
+        -4.981452465057373,
+        57.77524185180664
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.037",
+      "vertices": 16,
+      "bbox_min": [
+        6.132999420166016,
+        -5.015452861785889,
+        57.29633712768555
+      ],
+      "bbox_max": [
+        6.166999816894531,
+        -4.981452465057373,
+        57.437984466552734
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.038",
+      "vertices": 16,
+      "bbox_min": [
+        6.132999420166016,
+        -5.015452861785889,
+        56.959075927734375
+      ],
+      "bbox_max": [
+        6.166999816894531,
+        -4.981452465057373,
+        57.10072708129883
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.039",
+      "vertices": 16,
+      "bbox_min": [
+        6.132999420166016,
+        -5.015452861785889,
+        56.62181854248047
+      ],
+      "bbox_max": [
+        6.166999816894531,
+        -4.981452465057373,
+        56.763465881347656
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.040",
+      "vertices": 16,
+      "bbox_min": [
+        6.132999420166016,
+        -5.015452861785889,
+        56.28456115722656
+      ],
+      "bbox_max": [
+        6.166999816894531,
+        -4.981452465057373,
+        56.42620849609375
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.041",
+      "vertices": 16,
+      "bbox_min": [
+        6.132999420166016,
+        -5.015452861785889,
+        55.947303771972656
+      ],
+      "bbox_max": [
+        6.166999816894531,
+        -4.981452465057373,
+        56.088951110839844
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.042",
+      "vertices": 16,
+      "bbox_min": [
+        6.132999420166016,
+        -5.015452861785889,
+        55.61004638671875
+      ],
+      "bbox_max": [
+        6.166999816894531,
+        -4.981452465057373,
+        55.75169372558594
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.043",
+      "vertices": 16,
+      "bbox_min": [
+        6.132999420166016,
+        -5.015452861785889,
+        55.272789001464844
+      ],
+      "bbox_max": [
+        6.166999816894531,
+        -4.981452465057373,
+        55.41443634033203
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.044",
+      "vertices": 16,
+      "bbox_min": [
+        6.132999420166016,
+        -5.015452861785889,
+        54.93552780151367
+      ],
+      "bbox_max": [
+        6.166999816894531,
+        -4.981452465057373,
+        55.077178955078125
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.045",
+      "vertices": 16,
+      "bbox_min": [
+        6.132999420166016,
+        -5.015452861785889,
+        54.598270416259766
+      ],
+      "bbox_max": [
+        6.166999816894531,
+        -4.981452465057373,
+        54.73991775512695
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.046",
+      "vertices": 16,
+      "bbox_min": [
+        6.132999420166016,
+        -5.015452861785889,
+        54.26101303100586
+      ],
+      "bbox_max": [
+        6.166999816894531,
+        -4.981452465057373,
+        54.40266036987305
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.047",
+      "vertices": 16,
+      "bbox_min": [
+        6.132999420166016,
+        -5.015452861785889,
+        53.92375564575195
+      ],
+      "bbox_max": [
+        6.166999816894531,
+        -4.981452465057373,
+        54.06540298461914
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.048",
+      "vertices": 16,
+      "bbox_min": [
+        6.132999420166016,
+        -5.015452861785889,
+        53.58649826049805
+      ],
+      "bbox_max": [
+        6.166999816894531,
+        -4.981452465057373,
+        53.728145599365234
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.049",
+      "vertices": 16,
+      "bbox_min": [
+        6.132999420166016,
+        -5.015452861785889,
+        53.249237060546875
+      ],
+      "bbox_max": [
+        6.166999816894531,
+        -4.981452465057373,
+        53.39088821411133
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.050",
+      "vertices": 16,
+      "bbox_min": [
+        6.132999420166016,
+        -5.015452861785889,
+        52.91197967529297
+      ],
+      "bbox_max": [
+        6.166999816894531,
+        -4.981452465057373,
+        53.05363082885742
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.051",
+      "vertices": 16,
+      "bbox_min": [
+        6.132999420166016,
+        -5.015452861785889,
+        52.57472229003906
+      ],
+      "bbox_max": [
+        6.166999816894531,
+        -4.981452465057373,
+        52.71636962890625
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.052",
+      "vertices": 16,
+      "bbox_min": [
+        6.132999420166016,
+        -5.015452861785889,
+        52.237464904785156
+      ],
+      "bbox_max": [
+        6.166999816894531,
+        -4.981452465057373,
+        52.379112243652344
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.053",
+      "vertices": 16,
+      "bbox_min": [
+        6.132999420166016,
+        -5.015452861785889,
+        51.90020751953125
+      ],
+      "bbox_max": [
+        6.166999816894531,
+        -4.981452465057373,
+        52.04185485839844
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.054",
+      "vertices": 16,
+      "bbox_min": [
+        6.132999420166016,
+        -5.015452861785889,
+        51.562950134277344
+      ],
+      "bbox_max": [
+        6.166999816894531,
+        -4.981452465057373,
+        51.70459747314453
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.055",
+      "vertices": 16,
+      "bbox_min": [
+        6.132999420166016,
+        -5.015452861785889,
+        51.22568893432617
+      ],
+      "bbox_max": [
+        6.166999816894531,
+        -4.981452465057373,
+        51.367340087890625
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.056",
+      "vertices": 16,
+      "bbox_min": [
+        6.132999420166016,
+        -5.015452861785889,
+        50.888431549072266
+      ],
+      "bbox_max": [
+        6.166999816894531,
+        -4.981452465057373,
+        51.03007888793945
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.057",
+      "vertices": 16,
+      "bbox_min": [
+        6.132999420166016,
+        -5.015452861785889,
+        50.55117416381836
+      ],
+      "bbox_max": [
+        6.166999816894531,
+        -4.981452465057373,
+        50.69282150268555
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.058",
+      "vertices": 16,
+      "bbox_min": [
+        6.132999420166016,
+        -5.015452861785889,
+        50.21391677856445
+      ],
+      "bbox_max": [
+        6.166999816894531,
+        -4.981452465057373,
+        50.35556411743164
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.059",
+      "vertices": 16,
+      "bbox_min": [
+        6.132999420166016,
+        -5.015452861785889,
+        49.87665939331055
+      ],
+      "bbox_max": [
+        6.166999816894531,
+        -4.981452465057373,
+        50.018306732177734
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.060",
+      "vertices": 16,
+      "bbox_min": [
+        6.132999420166016,
+        -5.015452861785889,
+        49.53940200805664
+      ],
+      "bbox_max": [
+        6.166999816894531,
+        -4.981452465057373,
+        49.68104934692383
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.061",
+      "vertices": 16,
+      "bbox_min": [
+        6.132999420166016,
+        -5.015452861785889,
+        49.20214080810547
+      ],
+      "bbox_max": [
+        6.166999816894531,
+        -4.981452465057373,
+        49.34379196166992
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.062",
+      "vertices": 16,
+      "bbox_min": [
+        6.132999420166016,
+        -5.015452861785889,
+        48.86488342285156
+      ],
+      "bbox_max": [
+        6.166999816894531,
+        -4.981452465057373,
+        49.00653076171875
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.063",
+      "vertices": 16,
+      "bbox_min": [
+        6.132999420166016,
+        -5.015452861785889,
+        48.527626037597656
+      ],
+      "bbox_max": [
+        6.166999816894531,
+        -4.981452465057373,
+        48.669273376464844
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.064",
+      "vertices": 16,
+      "bbox_min": [
+        6.132999420166016,
+        -5.015452861785889,
+        48.19036865234375
+      ],
+      "bbox_max": [
+        6.166999816894531,
+        -4.981452465057373,
+        48.33201599121094
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.065",
+      "vertices": 16,
+      "bbox_min": [
+        6.132999420166016,
+        -5.015452861785889,
+        47.853111267089844
+      ],
+      "bbox_max": [
+        6.166999816894531,
+        -4.981452465057373,
+        47.99475860595703
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.066",
+      "vertices": 16,
+      "bbox_min": [
+        6.034823894500732,
+        -5.042897701263428,
+        47.53382110595703
+      ],
+      "bbox_max": [
+        6.161856174468994,
+        -4.982046127319336,
+        47.66925048828125
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.067",
+      "vertices": 16,
+      "bbox_min": [
+        5.788775444030762,
+        -5.107789039611816,
+        47.267333984375
+      ],
+      "bbox_max": [
+        5.915904521942139,
+        -5.047978401184082,
+        47.402732849121094
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.068",
+      "vertices": 16,
+      "bbox_min": [
+        5.542729377746582,
+        -5.169985294342041,
+        47.000850677490234
+      ],
+      "bbox_max": [
+        5.669950485229492,
+        -5.111220359802246,
+        47.1362190246582
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.069",
+      "vertices": 16,
+      "bbox_min": [
+        5.296685218811035,
+        -5.229487419128418,
+        46.73436737060547
+      ],
+      "bbox_max": [
+        5.423994541168213,
+        -5.171769618988037,
+        46.86970520019531
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.070",
+      "vertices": 16,
+      "bbox_min": [
+        5.050642490386963,
+        -5.286294937133789,
+        46.46788024902344
+      ],
+      "bbox_max": [
+        5.178037643432617,
+        -5.229628086090088,
+        46.603187561035156
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.071",
+      "vertices": 16,
+      "bbox_min": [
+        4.778652667999268,
+        -5.347765922546387,
+        46.30800247192383
+      ],
+      "bbox_max": [
+        4.923587322235107,
+        -5.284792423248291,
+        46.34199905395508
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.072",
+      "vertices": 16,
+      "bbox_min": [
+        4.45088529586792,
+        -5.41522216796875,
+        46.30800247192383
+      ],
+      "bbox_max": [
+        4.595354080200195,
+        -5.354162216186523,
+        46.34199905395508
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.073",
+      "vertices": 16,
+      "bbox_min": [
+        4.123120307922363,
+        -5.4778876304626465,
+        46.30800247192383
+      ],
+      "bbox_max": [
+        4.267119884490967,
+        -5.418747425079346,
+        46.34199905395508
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.074",
+      "vertices": 16,
+      "bbox_min": [
+        3.795356512069702,
+        -5.535762786865234,
+        46.30800247192383
+      ],
+      "bbox_max": [
+        3.9388833045959473,
+        -5.478548526763916,
+        46.34199905395508
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.075",
+      "vertices": 16,
+      "bbox_min": [
+        3.467595338821411,
+        -5.5888471603393555,
+        46.30800247192383
+      ],
+      "bbox_max": [
+        3.610645055770874,
+        -5.533565044403076,
+        46.34199905395508
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.076",
+      "vertices": 16,
+      "bbox_min": [
+        3.1398351192474365,
+        -5.63714075088501,
+        46.30800247192383
+      ],
+      "bbox_max": [
+        3.2824044227600098,
+        -5.583797454833984,
+        46.34199905395508
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.077",
+      "vertices": 16,
+      "bbox_min": [
+        2.8120768070220947,
+        -5.680643558502197,
+        46.30800247192383
+      ],
+      "bbox_max": [
+        2.9541635513305664,
+        -5.629245758056641,
+        46.34199905395508
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.078",
+      "vertices": 16,
+      "bbox_min": [
+        2.4843194484710693,
+        -5.719355583190918,
+        46.30800247192383
+      ],
+      "bbox_max": [
+        2.625920295715332,
+        -5.669909954071045,
+        46.34199905395508
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.079",
+      "vertices": 16,
+      "bbox_min": [
+        2.1565632820129395,
+        -5.75327730178833,
+        46.30800247192383
+      ],
+      "bbox_max": [
+        2.2976768016815186,
+        -5.705789566040039,
+        46.34199905395508
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.080",
+      "vertices": 16,
+      "bbox_min": [
+        1.8288084268569946,
+        -5.782407283782959,
+        46.30800247192383
+      ],
+      "bbox_max": [
+        1.9694316387176514,
+        -5.736886024475098,
+        46.34199905395508
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.081",
+      "vertices": 16,
+      "bbox_min": [
+        1.5010546445846558,
+        -5.806746959686279,
+        46.30800247192383
+      ],
+      "bbox_max": [
+        1.6411854028701782,
+        -5.763197898864746,
+        46.34199905395508
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.082",
+      "vertices": 16,
+      "bbox_min": [
+        1.173300862312317,
+        -5.826294898986816,
+        46.30800247192383
+      ],
+      "bbox_max": [
+        1.3129390478134155,
+        -5.784726142883301,
+        46.34199905395508
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.083",
+      "vertices": 16,
+      "bbox_min": [
+        0.8455479145050049,
+        -5.841052055358887,
+        46.30800247192383
+      ],
+      "bbox_max": [
+        0.984691858291626,
+        -5.8014702796936035,
+        46.34199905395508
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.084",
+      "vertices": 16,
+      "bbox_min": [
+        0.517795979976654,
+        -5.85101842880249,
+        46.30800247192383
+      ],
+      "bbox_max": [
+        0.6564438343048096,
+        -5.813431262969971,
+        46.34199905395508
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.085",
+      "vertices": 16,
+      "bbox_min": [
+        0.19004428386688232,
+        -5.856193542480469,
+        46.30800247192383
+      ],
+      "bbox_max": [
+        0.3281956613063812,
+        -5.820607662200928,
+        46.34199905395508
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.086",
+      "vertices": 16,
+      "bbox_min": [
+        -0.13781201839447021,
+        -5.85699987411499,
+        46.30800247192383
+      ],
+      "bbox_max": [
+        5.213450640439987e-05,
+        -5.822577953338623,
+        46.34199905395508
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.087",
+      "vertices": 16,
+      "bbox_min": [
+        -0.4660602807998657,
+        -5.8546037673950195,
+        46.30800247192383
+      ],
+      "bbox_max": [
+        -0.3276999294757843,
+        -5.818175792694092,
+        46.34199905395508
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.088",
+      "vertices": 16,
+      "bbox_min": [
+        -0.7943078279495239,
+        -5.847416400909424,
+        46.30800247192383
+      ],
+      "bbox_max": [
+        -0.6554517149925232,
+        -5.808990001678467,
+        46.34199905395508
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.089",
+      "vertices": 16,
+      "bbox_min": [
+        -1.1225558519363403,
+        -5.835437774658203,
+        46.30800247192383
+      ],
+      "bbox_max": [
+        -0.9832045435905457,
+        -5.79502010345459,
+        46.34199905395508
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.090",
+      "vertices": 16,
+      "bbox_min": [
+        -1.4508026838302612,
+        -5.818667888641357,
+        46.30800247192383
+      ],
+      "bbox_max": [
+        -1.3109573125839233,
+        -5.776267051696777,
+        46.34199905395508
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.091",
+      "vertices": 16,
+      "bbox_min": [
+        -1.779049277305603,
+        -5.797107696533203,
+        46.30800247192383
+      ],
+      "bbox_max": [
+        -1.6387112140655518,
+        -5.752729415893555,
+        46.34199905395508
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.092",
+      "vertices": 16,
+      "bbox_min": [
+        -2.1072945594787598,
+        -5.770756244659424,
+        46.30800247192383
+      ],
+      "bbox_max": [
+        -1.9664654731750488,
+        -5.724408149719238,
+        46.34199905395508
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.093",
+      "vertices": 16,
+      "bbox_min": [
+        -2.4355392456054688,
+        -5.7396135330200195,
+        46.30800247192383
+      ],
+      "bbox_max": [
+        -2.2942211627960205,
+        -5.69130277633667,
+        46.34199905395508
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.094",
+      "vertices": 16,
+      "bbox_min": [
+        -2.763782501220703,
+        -5.703680038452148,
+        46.30800247192383
+      ],
+      "bbox_max": [
+        -2.6219770908355713,
+        -5.653413772583008,
+        46.34199905395508
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.095",
+      "vertices": 16,
+      "bbox_min": [
+        -3.092024803161621,
+        -5.662956237792969,
+        46.30800247192383
+      ],
+      "bbox_max": [
+        -2.949735164642334,
+        -5.6107401847839355,
+        46.34199905395508
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.096",
+      "vertices": 16,
+      "bbox_min": [
+        -3.4202659130096436,
+        -5.617440700531006,
+        46.30800247192383
+      ],
+      "bbox_max": [
+        -3.277493953704834,
+        -5.563282489776611,
+        46.34199905395508
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.097",
+      "vertices": 16,
+      "bbox_min": [
+        -3.748505115509033,
+        -5.567135334014893,
+        46.30800247192383
+      ],
+      "bbox_max": [
+        -3.605255126953125,
+        -5.511040687561035,
+        46.34199905395508
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.098",
+      "vertices": 16,
+      "bbox_min": [
+        -4.076742172241211,
+        -5.512038707733154,
+        46.30800247192383
+      ],
+      "bbox_max": [
+        -3.9330174922943115,
+        -5.454014778137207,
+        46.34199905395508
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.099",
+      "vertices": 16,
+      "bbox_min": [
+        -4.4049787521362305,
+        -5.452151298522949,
+        46.30800247192383
+      ],
+      "bbox_max": [
+        -4.260781288146973,
+        -5.392204284667969,
+        46.34199905395508
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.100",
+      "vertices": 16,
+      "bbox_min": [
+        -4.733211994171143,
+        -5.387474060058594,
+        46.30800247192383
+      ],
+      "bbox_max": [
+        -4.588547229766846,
+        -5.3256096839904785,
+        46.34199905395508
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.101",
+      "vertices": 16,
+      "bbox_min": [
+        -5.035381317138672,
+        -5.3180084228515625,
+        46.31332015991211
+      ],
+      "bbox_max": [
+        -4.907938480377197,
+        -5.261952877044678,
+        46.448612213134766
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.102",
+      "vertices": 16,
+      "bbox_min": [
+        -5.2813401222229,
+        -5.262763977050781,
+        46.57980728149414
+      ],
+      "bbox_max": [
+        -5.153980255126953,
+        -5.205655097961426,
+        46.71512222290039
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.103",
+      "vertices": 16,
+      "bbox_min": [
+        -5.527296543121338,
+        -5.204824447631836,
+        46.84629440307617
+      ],
+      "bbox_max": [
+        -5.400023460388184,
+        -5.146666526794434,
+        46.98163604736328
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.104",
+      "vertices": 16,
+      "bbox_min": [
+        -5.773251056671143,
+        -5.144191265106201,
+        47.11277770996094
+      ],
+      "bbox_max": [
+        -5.646069049835205,
+        -5.084986209869385,
+        47.24815368652344
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.105",
+      "vertices": 16,
+      "bbox_min": [
+        -6.0192036628723145,
+        -5.080862522125244,
+        47.37925720214844
+      ],
+      "bbox_max": [
+        -5.892116069793701,
+        -5.020615100860596,
+        47.514671325683594
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.106",
+      "vertices": 16,
+      "bbox_min": [
+        -6.166999816894531,
+        -5.015452861785889,
+        47.657501220703125
+      ],
+      "bbox_max": [
+        -6.132999420166016,
+        -4.981452465057373,
+        47.79914855957031
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.107",
+      "vertices": 16,
+      "bbox_min": [
+        -6.166999816894531,
+        -5.015452861785889,
+        47.99475860595703
+      ],
+      "bbox_max": [
+        -6.132999420166016,
+        -4.981452465057373,
+        48.13640594482422
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.108",
+      "vertices": 16,
+      "bbox_min": [
+        -6.166999816894531,
+        -5.015452861785889,
+        48.33201599121094
+      ],
+      "bbox_max": [
+        -6.132999420166016,
+        -4.981452465057373,
+        48.473663330078125
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.109",
+      "vertices": 16,
+      "bbox_min": [
+        -6.166999816894531,
+        -5.015452861785889,
+        48.669273376464844
+      ],
+      "bbox_max": [
+        -6.132999420166016,
+        -4.981452465057373,
+        48.8109245300293
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.110",
+      "vertices": 16,
+      "bbox_min": [
+        -6.166999816894531,
+        -5.015452861785889,
+        49.00653076171875
+      ],
+      "bbox_max": [
+        -6.132999420166016,
+        -4.981452465057373,
+        49.1481819152832
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.111",
+      "vertices": 16,
+      "bbox_min": [
+        -6.166999816894531,
+        -5.015452861785889,
+        49.343788146972656
+      ],
+      "bbox_max": [
+        -6.132999420166016,
+        -4.981452465057373,
+        49.48543930053711
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.112",
+      "vertices": 16,
+      "bbox_min": [
+        -6.166999816894531,
+        -5.015452861785889,
+        49.68104934692383
+      ],
+      "bbox_max": [
+        -6.132999420166016,
+        -4.981452465057373,
+        49.822696685791016
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.113",
+      "vertices": 16,
+      "bbox_min": [
+        -6.166999816894531,
+        -5.015452861785889,
+        50.018306732177734
+      ],
+      "bbox_max": [
+        -6.132999420166016,
+        -4.981452465057373,
+        50.15995407104492
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.114",
+      "vertices": 16,
+      "bbox_min": [
+        -6.166999816894531,
+        -5.015452861785889,
+        50.35556411743164
+      ],
+      "bbox_max": [
+        -6.132999420166016,
+        -4.981452465057373,
+        50.49721145629883
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.115",
+      "vertices": 16,
+      "bbox_min": [
+        -6.166999816894531,
+        -5.015452861785889,
+        50.69282150268555
+      ],
+      "bbox_max": [
+        -6.132999420166016,
+        -4.981452465057373,
+        50.83447265625
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.116",
+      "vertices": 16,
+      "bbox_min": [
+        -6.166999816894531,
+        -5.015452861785889,
+        51.03007888793945
+      ],
+      "bbox_max": [
+        -6.132999420166016,
+        -4.981452465057373,
+        51.171730041503906
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.117",
+      "vertices": 16,
+      "bbox_min": [
+        -6.166999816894531,
+        -5.015452861785889,
+        51.367340087890625
+      ],
+      "bbox_max": [
+        -6.132999420166016,
+        -4.981452465057373,
+        51.50898742675781
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.118",
+      "vertices": 16,
+      "bbox_min": [
+        -6.166999816894531,
+        -5.015452861785889,
+        51.70459747314453
+      ],
+      "bbox_max": [
+        -6.132999420166016,
+        -4.981452465057373,
+        51.84624481201172
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.119",
+      "vertices": 16,
+      "bbox_min": [
+        -6.166999816894531,
+        -5.015452861785889,
+        52.04185485839844
+      ],
+      "bbox_max": [
+        -6.132999420166016,
+        -4.981452465057373,
+        52.183502197265625
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.120",
+      "vertices": 16,
+      "bbox_min": [
+        -6.166999816894531,
+        -5.015452861785889,
+        52.379112243652344
+      ],
+      "bbox_max": [
+        -6.132999420166016,
+        -4.981452465057373,
+        52.5207633972168
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.121",
+      "vertices": 16,
+      "bbox_min": [
+        -6.166999816894531,
+        -5.015452861785889,
+        52.71636962890625
+      ],
+      "bbox_max": [
+        -6.132999420166016,
+        -4.981452465057373,
+        52.8580207824707
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.122",
+      "vertices": 16,
+      "bbox_min": [
+        -6.166999816894531,
+        -5.015452861785889,
+        53.05363082885742
+      ],
+      "bbox_max": [
+        -6.132999420166016,
+        -4.981452465057373,
+        53.19527816772461
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.123",
+      "vertices": 16,
+      "bbox_min": [
+        -6.166999816894531,
+        -5.015452861785889,
+        53.39088821411133
+      ],
+      "bbox_max": [
+        -6.132999420166016,
+        -4.981452465057373,
+        53.532535552978516
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.124",
+      "vertices": 16,
+      "bbox_min": [
+        -6.166999816894531,
+        -5.015452861785889,
+        53.728145599365234
+      ],
+      "bbox_max": [
+        -6.132999420166016,
+        -4.981452465057373,
+        53.86979293823242
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.125",
+      "vertices": 16,
+      "bbox_min": [
+        -6.166999816894531,
+        -5.015452861785889,
+        54.06540298461914
+      ],
+      "bbox_max": [
+        -6.132999420166016,
+        -4.981452465057373,
+        54.20705032348633
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.126",
+      "vertices": 16,
+      "bbox_min": [
+        -6.166999816894531,
+        -5.015452861785889,
+        54.40266036987305
+      ],
+      "bbox_max": [
+        -6.132999420166016,
+        -4.981452465057373,
+        54.5443115234375
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.127",
+      "vertices": 16,
+      "bbox_min": [
+        -6.166999816894531,
+        -5.015452861785889,
+        54.73991775512695
+      ],
+      "bbox_max": [
+        -6.132999420166016,
+        -4.981452465057373,
+        54.881568908691406
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.128",
+      "vertices": 16,
+      "bbox_min": [
+        -6.166999816894531,
+        -5.015452861785889,
+        55.077178955078125
+      ],
+      "bbox_max": [
+        -6.132999420166016,
+        -4.981452465057373,
+        55.21882629394531
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.129",
+      "vertices": 16,
+      "bbox_min": [
+        -6.166999816894531,
+        -5.015452861785889,
+        55.41443634033203
+      ],
+      "bbox_max": [
+        -6.132999420166016,
+        -4.981452465057373,
+        55.55608367919922
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.130",
+      "vertices": 16,
+      "bbox_min": [
+        -6.166999816894531,
+        -5.015452861785889,
+        55.75169372558594
+      ],
+      "bbox_max": [
+        -6.132999420166016,
+        -4.981452465057373,
+        55.893341064453125
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.131",
+      "vertices": 16,
+      "bbox_min": [
+        -6.166999816894531,
+        -5.015452861785889,
+        56.088951110839844
+      ],
+      "bbox_max": [
+        -6.132999420166016,
+        -4.981452465057373,
+        56.23059844970703
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.132",
+      "vertices": 16,
+      "bbox_min": [
+        -6.166999816894531,
+        -5.015452861785889,
+        56.42620849609375
+      ],
+      "bbox_max": [
+        -6.132999420166016,
+        -4.981452465057373,
+        56.5678596496582
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.133",
+      "vertices": 16,
+      "bbox_min": [
+        -6.166999816894531,
+        -5.015452861785889,
+        56.763465881347656
+      ],
+      "bbox_max": [
+        -6.132999420166016,
+        -4.981452465057373,
+        56.90511703491211
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.134",
+      "vertices": 16,
+      "bbox_min": [
+        -6.166999816894531,
+        -5.015452861785889,
+        57.10072708129883
+      ],
+      "bbox_max": [
+        -6.132999420166016,
+        -4.981452465057373,
+        57.242374420166016
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.135",
+      "vertices": 16,
+      "bbox_min": [
+        -6.166999816894531,
+        -5.015452861785889,
+        57.437984466552734
+      ],
+      "bbox_max": [
+        -6.132999420166016,
+        -4.981452465057373,
+        57.57963180541992
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.136",
+      "vertices": 16,
+      "bbox_min": [
+        -6.166999816894531,
+        -5.015452861785889,
+        57.77524185180664
+      ],
+      "bbox_max": [
+        -6.132999420166016,
+        -4.981452465057373,
+        57.91688919067383
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.137",
+      "vertices": 16,
+      "bbox_min": [
+        -6.162952423095703,
+        -5.0382561683654785,
+        58.10206604003906
+      ],
+      "bbox_max": [
+        -6.0509467124938965,
+        -4.9820475578308105,
+        58.23773193359375
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.138",
+      "vertices": 16,
+      "bbox_min": [
+        -5.957993507385254,
+        -5.092676162719727,
+        58.37541580200195
+      ],
+      "bbox_max": [
+        -5.845906734466553,
+        -5.0371785163879395,
+        58.511051177978516
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.139",
+      "vertices": 16,
+      "bbox_min": [
+        -5.753033638000488,
+        -5.1452250480651855,
+        58.64876174926758
+      ],
+      "bbox_max": [
+        -5.640866279602051,
+        -5.090440273284912,
+        58.78437042236328
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.140",
+      "vertices": 16,
+      "bbox_min": [
+        -5.548070907592773,
+        -5.1959028244018555,
+        58.92211151123047
+      ],
+      "bbox_max": [
+        -5.43582820892334,
+        -5.1418328285217285,
+        59.05768585205078
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.141",
+      "vertices": 16,
+      "bbox_min": [
+        -5.343108177185059,
+        -5.244709491729736,
+        59.195457458496094
+      ],
+      "bbox_max": [
+        -5.230790615081787,
+        -5.191356658935547,
+        59.33100891113281
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.142",
+      "vertices": 16,
+      "bbox_min": [
+        -5.138144493103027,
+        -5.29164457321167,
+        59.46880340576172
+      ],
+      "bbox_max": [
+        -5.025755405426025,
+        -5.239011287689209,
+        59.604331970214844
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.143",
+      "vertices": 16,
+      "bbox_min": [
+        -4.933178901672363,
+        -5.336709022521973,
+        59.742149353027344
+      ],
+      "bbox_max": [
+        -4.820720672607422,
+        -5.284796237945557,
+        59.877647399902344
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.144",
+      "vertices": 16,
+      "bbox_min": [
+        -4.728212356567383,
+        -5.37990140914917,
+        60.01549530029297
+      ],
+      "bbox_max": [
+        -4.615686893463135,
+        -5.328713417053223,
+        60.150970458984375
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_carrier_stitch.145",
+      "vertices": 16,
+      "bbox_min": [
+        -4.523244380950928,
+        -5.421223163604736,
+        60.288841247558594
+      ],
+      "bbox_max": [
+        -4.410654544830322,
+        -5.370761394500732,
+        60.424293518066406
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_front_bound_edge",
+      "vertices": 226,
+      "bbox_min": [
+        -6.0053019523620605,
+        -6.3249993324279785,
+        46.49909973144531
+      ],
+      "bbox_max": [
+        6.0053019523620605,
+        -4.716376781463623,
+        60.40089416503906
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_front_multicurve_insert",
+      "vertices": 226,
+      "bbox_min": [
+        -5.194664001464844,
+        -7.019998073577881,
+        48.47004699707031
+      ],
+      "bbox_max": [
+        5.194664001464844,
+        -5.127499580383301,
+        59.728599548339844
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_front_textile_envelope",
+      "vertices": 226,
+      "bbox_min": [
+        -6.39624547958374,
+        -6.024998188018799,
+        46.05789566040039
+      ],
+      "bbox_max": [
+        6.39624547958374,
+        -4.2504777908325195,
+        60.83503723144531
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_id_patch",
+      "vertices": 96,
+      "bbox_min": [
+        -0.20000004768371582,
+        -6.889999866485596,
+        57.17499923706055
+      ],
+      "bbox_max": [
+        3.5,
+        -6.730000019073486,
+        58.22500228881836
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_knee_L_adjuster_cross",
+      "vertices": 96,
+      "bbox_min": [
+        6.824999809265137,
+        -1.7999999523162842,
+        19.494998931884766
+      ],
+      "bbox_max": [
+        7.675000190734863,
+        -1.5,
+        19.654998779296875
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_knee_L_adjuster_cross.001",
+      "vertices": 96,
+      "bbox_min": [
+        6.824999809265137,
+        -1.7999999523162842,
+        20.344999313354492
+      ],
+      "bbox_max": [
+        7.675000190734863,
+        -1.5,
+        20.5049991607666
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_knee_L_adjuster_cross.002",
+      "vertices": 96,
+      "bbox_min": [
+        6.824999809265137,
+        -1.7999999523162842,
+        16.895000457763672
+      ],
+      "bbox_max": [
+        7.675000190734863,
+        -1.5,
+        17.05500030517578
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_knee_L_adjuster_cross.003",
+      "vertices": 96,
+      "bbox_min": [
+        6.824999809265137,
+        -1.7999999523162842,
+        17.7450008392334
+      ],
+      "bbox_max": [
+        7.675000190734863,
+        -1.5,
+        17.905000686645508
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_knee_L_adjuster_left",
+      "vertices": 96,
+      "bbox_min": [
+        6.744999885559082,
+        -1.7999999523162842,
+        19.575000762939453
+      ],
+      "bbox_max": [
+        6.904999732971191,
+        -1.5,
+        20.424999237060547
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_knee_L_adjuster_left.001",
+      "vertices": 96,
+      "bbox_min": [
+        6.744999885559082,
+        -1.7999999523162842,
+        16.975000381469727
+      ],
+      "bbox_max": [
+        6.904999732971191,
+        -1.5,
+        17.82499885559082
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_knee_L_adjuster_pin",
+      "vertices": 96,
+      "bbox_min": [
+        7.190000057220459,
+        -1.840000033378601,
+        19.681249618530273
+      ],
+      "bbox_max": [
+        7.309999942779541,
+        -1.6200000047683716,
+        20.318750381469727
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_knee_L_adjuster_pin.001",
+      "vertices": 96,
+      "bbox_min": [
+        7.190000057220459,
+        -1.840000033378601,
+        17.081249237060547
+      ],
+      "bbox_max": [
+        7.309999942779541,
+        -1.6200000047683716,
+        17.71875
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_knee_L_adjuster_right",
+      "vertices": 96,
+      "bbox_min": [
+        7.595000267028809,
+        -1.7999999523162842,
+        19.575000762939453
+      ],
+      "bbox_max": [
+        7.755000114440918,
+        -1.5,
+        20.424999237060547
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_knee_L_adjuster_right.001",
+      "vertices": 96,
+      "bbox_min": [
+        7.595000267028809,
+        -1.7999999523162842,
+        16.975000381469727
+      ],
+      "bbox_max": [
+        7.755000114440918,
+        -1.5,
+        17.82499885559082
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_knee_L_anatomical_cup",
+      "vertices": 262,
+      "bbox_min": [
+        2.19315242767334,
+        -4.774999618530273,
+        16.91803550720215
+      ],
+      "bbox_max": [
+        6.706847667694092,
+        -3.2825493812561035,
+        22.880537033081055
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_knee_L_anchor_lug",
+      "vertices": 96,
+      "bbox_min": [
+        2.490000009536743,
+        -3.740000009536743,
+        17.670000076293945
+      ],
+      "bbox_max": [
+        2.9700000286102295,
+        -3.319999933242798,
+        18.530000686645508
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_knee_L_anchor_lug.001",
+      "vertices": 96,
+      "bbox_min": [
+        5.930000305175781,
+        -3.740000009536743,
+        17.670000076293945
+      ],
+      "bbox_max": [
+        6.409999847412109,
+        -3.319999933242798,
+        18.530000686645508
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_knee_L_anchor_lug.002",
+      "vertices": 96,
+      "bbox_min": [
+        2.490000009536743,
+        -3.740000009536743,
+        21.170000076293945
+      ],
+      "bbox_max": [
+        2.9700000286102295,
+        -3.319999933242798,
+        22.030000686645508
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_knee_L_anchor_lug.003",
+      "vertices": 96,
+      "bbox_min": [
+        5.930000305175781,
+        -3.740000009536743,
+        21.170000076293945
+      ],
+      "bbox_max": [
+        6.409999847412109,
+        -3.319999933242798,
+        22.030000686645508
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_knee_L_anchor_pin",
+      "vertices": 96,
+      "bbox_min": [
+        2.6449999809265137,
+        -3.8499999046325684,
+        17.979999542236328
+      ],
+      "bbox_max": [
+        2.815000057220459,
+        -3.7100000381469727,
+        18.220001220703125
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_knee_L_anchor_pin.001",
+      "vertices": 96,
+      "bbox_min": [
+        6.085000038146973,
+        -3.8499999046325684,
+        17.979999542236328
+      ],
+      "bbox_max": [
+        6.255000114440918,
+        -3.7100000381469727,
+        18.220001220703125
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_knee_L_anchor_pin.002",
+      "vertices": 96,
+      "bbox_min": [
+        2.6449999809265137,
+        -3.8499999046325684,
+        21.479999542236328
+      ],
+      "bbox_max": [
+        2.815000057220459,
+        -3.7100000381469727,
+        21.720001220703125
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_knee_L_anchor_pin.003",
+      "vertices": 96,
+      "bbox_min": [
+        6.085000038146973,
+        -3.8499999046325684,
+        21.479999542236328
+      ],
+      "bbox_max": [
+        6.255000114440918,
+        -3.7100000381469727,
+        21.720001220703125
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_knee_L_band_stitch",
+      "vertices": 232,
+      "bbox_min": [
+        1.0981749296188354,
+        -3.0314221382141113,
+        19.7450008392334
+      ],
+      "bbox_max": [
+        7.371424198150635,
+        1.05508553981781,
+        19.774999618530273
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_knee_L_band_stitch.001",
+      "vertices": 232,
+      "bbox_min": [
+        0.9405839443206787,
+        -3.3464250564575195,
+        20.225000381469727
+      ],
+      "bbox_max": [
+        7.408514022827148,
+        1.0550923347473145,
+        20.2549991607666
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_knee_L_band_stitch.002",
+      "vertices": 232,
+      "bbox_min": [
+        1.6859776973724365,
+        -2.192473888397217,
+        17.145000457763672
+      ],
+      "bbox_max": [
+        7.914328575134277,
+        1.0556010007858276,
+        17.174999237060547
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_knee_L_band_stitch.003",
+      "vertices": 232,
+      "bbox_min": [
+        1.6522234678268433,
+        -2.2730460166931152,
+        17.625001907348633
+      ],
+      "bbox_max": [
+        7.859364986419678,
+        1.0555130243301392,
+        17.655000686645508
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_knee_L_edge_gasket",
+      "vertices": 218,
+      "bbox_min": [
+        2.1107711791992188,
+        -4.449999809265137,
+        16.828256607055664
+      ],
+      "bbox_max": [
+        6.789228439331055,
+        -3.087636947631836,
+        22.974964141845703
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_knee_L_elastic_band",
+      "vertices": 1168,
+      "bbox_min": [
+        0.9533276557922363,
+        -3.3791518211364746,
+        19.560819625854492
+      ],
+      "bbox_max": [
+        7.415638446807861,
+        5.767534255981445,
+        20.42056655883789
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_knee_L_elastic_band.001",
+      "vertices": 1200,
+      "bbox_min": [
+        1.4868943691253662,
+        -2.292478322982788,
+        16.984661102294922
+      ],
+      "bbox_max": [
+        7.935758113861084,
+        6.06345272064209,
+        17.8084716796875
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_knee_L_moulded_rib",
+      "vertices": 40,
+      "bbox_min": [
+        3.325000047683716,
+        -4.707437992095947,
+        18.538623809814453
+      ],
+      "bbox_max": [
+        3.4750001430511475,
+        -4.42861270904541,
+        21.161378860473633
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_knee_L_moulded_rib.001",
+      "vertices": 40,
+      "bbox_min": [
+        5.425000190734863,
+        -4.707437992095947,
+        18.538623809814453
+      ],
+      "bbox_max": [
+        5.574999809265137,
+        -4.42861270904541,
+        21.161378860473633
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_knee_L_part_mark",
+      "vertices": 800,
+      "bbox_min": [
+        3.8202500343322754,
+        -4.721999645233154,
+        19.497570037841797
+      ],
+      "bbox_max": [
+        4.365650177001953,
+        -4.7179999351501465,
+        19.686569213867188
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_knee_L_soft_backing",
+      "vertices": 250,
+      "bbox_min": [
+        1.8848888874053955,
+        -3.7599992752075195,
+        16.63445472717285
+      ],
+      "bbox_max": [
+        7.015111923217773,
+        -2.6683809757232666,
+        23.17592430114746
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_knee_L_strap_tail",
+      "vertices": 96,
+      "bbox_min": [
+        6.900000095367432,
+        -1.5099999904632568,
+        18.549999237060547
+      ],
+      "bbox_max": [
+        7.599999904632568,
+        -1.3499999046325684,
+        19.849998474121094
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_knee_L_strap_tail.001",
+      "vertices": 96,
+      "bbox_min": [
+        6.900000095367432,
+        -1.5099999904632568,
+        15.950000762939453
+      ],
+      "bbox_max": [
+        7.599999904632568,
+        -1.3499999046325684,
+        17.25
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_knee_R_adjuster_cross",
+      "vertices": 96,
+      "bbox_min": [
+        -7.675000190734863,
+        -1.7999999523162842,
+        19.494998931884766
+      ],
+      "bbox_max": [
+        -6.824999809265137,
+        -1.5,
+        19.654998779296875
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_knee_R_adjuster_cross.001",
+      "vertices": 96,
+      "bbox_min": [
+        -7.675000190734863,
+        -1.7999999523162842,
+        20.344999313354492
+      ],
+      "bbox_max": [
+        -6.824999809265137,
+        -1.5,
+        20.5049991607666
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_knee_R_adjuster_cross.002",
+      "vertices": 96,
+      "bbox_min": [
+        -7.675000190734863,
+        -1.7999999523162842,
+        16.895000457763672
+      ],
+      "bbox_max": [
+        -6.824999809265137,
+        -1.5,
+        17.05500030517578
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_knee_R_adjuster_cross.003",
+      "vertices": 96,
+      "bbox_min": [
+        -7.675000190734863,
+        -1.7999999523162842,
+        17.7450008392334
+      ],
+      "bbox_max": [
+        -6.824999809265137,
+        -1.5,
+        17.905000686645508
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_knee_R_adjuster_left",
+      "vertices": 96,
+      "bbox_min": [
+        -7.755000114440918,
+        -1.7999999523162842,
+        19.575000762939453
+      ],
+      "bbox_max": [
+        -7.595000267028809,
+        -1.5,
+        20.424999237060547
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_knee_R_adjuster_left.001",
+      "vertices": 96,
+      "bbox_min": [
+        -7.755000114440918,
+        -1.7999999523162842,
+        16.975000381469727
+      ],
+      "bbox_max": [
+        -7.595000267028809,
+        -1.5,
+        17.82499885559082
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_knee_R_adjuster_pin",
+      "vertices": 96,
+      "bbox_min": [
+        -7.309999942779541,
+        -1.840000033378601,
+        19.681249618530273
+      ],
+      "bbox_max": [
+        -7.190000057220459,
+        -1.6200000047683716,
+        20.318750381469727
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_knee_R_adjuster_pin.001",
+      "vertices": 96,
+      "bbox_min": [
+        -7.309999942779541,
+        -1.840000033378601,
+        17.081249237060547
+      ],
+      "bbox_max": [
+        -7.190000057220459,
+        -1.6200000047683716,
+        17.71875
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_knee_R_adjuster_right",
+      "vertices": 96,
+      "bbox_min": [
+        -6.904999732971191,
+        -1.7999999523162842,
+        19.575000762939453
+      ],
+      "bbox_max": [
+        -6.744999885559082,
+        -1.5,
+        20.424999237060547
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_knee_R_adjuster_right.001",
+      "vertices": 96,
+      "bbox_min": [
+        -6.904999732971191,
+        -1.7999999523162842,
+        16.975000381469727
+      ],
+      "bbox_max": [
+        -6.744999885559082,
+        -1.5,
+        17.82499885559082
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_knee_R_anatomical_cup",
+      "vertices": 262,
+      "bbox_min": [
+        -6.706847667694092,
+        -4.774999618530273,
+        16.918033599853516
+      ],
+      "bbox_max": [
+        -2.19315242767334,
+        -3.2825493812561035,
+        22.880537033081055
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_knee_R_anchor_lug",
+      "vertices": 96,
+      "bbox_min": [
+        -6.409999847412109,
+        -3.740000009536743,
+        17.670000076293945
+      ],
+      "bbox_max": [
+        -5.930000305175781,
+        -3.319999933242798,
+        18.530000686645508
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_knee_R_anchor_lug.001",
+      "vertices": 96,
+      "bbox_min": [
+        -2.9700000286102295,
+        -3.740000009536743,
+        17.670000076293945
+      ],
+      "bbox_max": [
+        -2.490000009536743,
+        -3.319999933242798,
+        18.530000686645508
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_knee_R_anchor_lug.002",
+      "vertices": 96,
+      "bbox_min": [
+        -6.409999847412109,
+        -3.740000009536743,
+        21.170000076293945
+      ],
+      "bbox_max": [
+        -5.930000305175781,
+        -3.319999933242798,
+        22.030000686645508
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_knee_R_anchor_lug.003",
+      "vertices": 96,
+      "bbox_min": [
+        -2.9700000286102295,
+        -3.740000009536743,
+        21.170000076293945
+      ],
+      "bbox_max": [
+        -2.490000009536743,
+        -3.319999933242798,
+        22.030000686645508
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_knee_R_anchor_pin",
+      "vertices": 96,
+      "bbox_min": [
+        -6.255000114440918,
+        -3.8499999046325684,
+        17.979999542236328
+      ],
+      "bbox_max": [
+        -6.085000038146973,
+        -3.7100000381469727,
+        18.220001220703125
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_knee_R_anchor_pin.001",
+      "vertices": 96,
+      "bbox_min": [
+        -2.815000057220459,
+        -3.8499999046325684,
+        17.979999542236328
+      ],
+      "bbox_max": [
+        -2.6449999809265137,
+        -3.7100000381469727,
+        18.220001220703125
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_knee_R_anchor_pin.002",
+      "vertices": 96,
+      "bbox_min": [
+        -6.255000114440918,
+        -3.8499999046325684,
+        21.479999542236328
+      ],
+      "bbox_max": [
+        -6.085000038146973,
+        -3.7100000381469727,
+        21.720001220703125
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_knee_R_anchor_pin.003",
+      "vertices": 96,
+      "bbox_min": [
+        -2.815000057220459,
+        -3.8499999046325684,
+        21.479999542236328
+      ],
+      "bbox_max": [
+        -2.6449999809265137,
+        -3.7100000381469727,
+        21.720001220703125
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_knee_R_band_stitch",
+      "vertices": 232,
+      "bbox_min": [
+        -7.95540714263916,
+        -3.0327773094177246,
+        19.7450008392334
+      ],
+      "bbox_max": [
+        -1.9472205638885498,
+        1.0545743703842163,
+        19.774999618530273
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_knee_R_band_stitch.001",
+      "vertices": 232,
+      "bbox_min": [
+        -8.027931213378906,
+        -3.3311240673065186,
+        20.225000381469727
+      ],
+      "bbox_max": [
+        -1.7603561878204346,
+        1.054105520248413,
+        20.2549991607666
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_knee_R_band_stitch.002",
+      "vertices": 232,
+      "bbox_min": [
+        -8.35825252532959,
+        -2.2186532020568848,
+        17.145000457763672
+      ],
+      "bbox_max": [
+        -2.0461935997009277,
+        1.0554641485214233,
+        17.174999237060547
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_knee_R_band_stitch.003",
+      "vertices": 232,
+      "bbox_min": [
+        -8.333945274353027,
+        -2.2759323120117188,
+        17.625001907348633
+      ],
+      "bbox_max": [
+        -2.037196636199951,
+        1.0553730726242065,
+        17.655000686645508
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_knee_R_edge_gasket",
+      "vertices": 218,
+      "bbox_min": [
+        -6.789228439331055,
+        -4.449999809265137,
+        16.828256607055664
+      ],
+      "bbox_max": [
+        -2.1107711791992188,
+        -3.087636947631836,
+        22.974964141845703
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_knee_R_elastic_band",
+      "vertices": 1184,
+      "bbox_min": [
+        -8.048003196716309,
+        -3.3949437141418457,
+        19.570241928100586
+      ],
+      "bbox_max": [
+        -1.7292089462280273,
+        5.67655086517334,
+        20.415939331054688
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_knee_R_elastic_band.001",
+      "vertices": 1232,
+      "bbox_min": [
+        -8.397648811340332,
+        -2.3049395084381104,
+        16.991933822631836
+      ],
+      "bbox_max": [
+        -1.9000804424285889,
+        6.016176700592041,
+        17.809131622314453
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_knee_R_moulded_rib",
+      "vertices": 40,
+      "bbox_min": [
+        -5.574999809265137,
+        -4.707437992095947,
+        18.538623809814453
+      ],
+      "bbox_max": [
+        -5.425000190734863,
+        -4.42861270904541,
+        21.161378860473633
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_knee_R_moulded_rib.001",
+      "vertices": 40,
+      "bbox_min": [
+        -3.4750001430511475,
+        -4.707437992095947,
+        18.538623809814453
+      ],
+      "bbox_max": [
+        -3.325000047683716,
+        -4.42861270904541,
+        21.161378860473633
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_knee_R_part_mark",
+      "vertices": 800,
+      "bbox_min": [
+        -5.079750061035156,
+        -4.721999645233154,
+        19.497570037841797
+      ],
+      "bbox_max": [
+        -4.5343499183654785,
+        -4.7179999351501465,
+        19.686569213867188
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_knee_R_soft_backing",
+      "vertices": 250,
+      "bbox_min": [
+        -7.015111923217773,
+        -3.7599992752075195,
+        16.63445472717285
+      ],
+      "bbox_max": [
+        -1.8848888874053955,
+        -2.6683809757232666,
+        23.17592430114746
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_knee_R_strap_tail",
+      "vertices": 96,
+      "bbox_min": [
+        -7.599999904632568,
+        -1.5099999904632568,
+        18.549999237060547
+      ],
+      "bbox_max": [
+        -6.900000095367432,
+        -1.3499999046325684,
+        19.849998474121094
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_knee_R_strap_tail.001",
+      "vertices": 96,
+      "bbox_min": [
+        -7.599999904632568,
+        -1.5099999904632568,
+        15.950000762939453
+      ],
+      "bbox_max": [
+        -6.900000095367432,
+        -1.3499999046325684,
+        17.25
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V02_lower_retention_tab_-1",
+      "vertices": 112,
+      "bbox_min": [
+        -5.633601188659668,
+        -6.334455490112305,
+        49.016273498535156
+      ],
+      "bbox_max": [
+        -3.668229579925537,
+        -5.25263786315918,
+        50.05278778076172
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_lower_retention_tab_1",
+      "vertices": 112,
+      "bbox_min": [
+        3.668229579925537,
+        -6.334455490112305,
+        49.016273498535156
+      ],
+      "bbox_max": [
+        5.633601188659668,
+        -5.2526373863220215,
+        50.052791595458984
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_modular_web_loop",
+      "vertices": 192,
+      "bbox_min": [
+        -5.196873188018799,
+        -6.503633975982666,
+        49.09000015258789
+      ],
+      "bbox_max": [
+        -3.6031267642974854,
+        -6.197079658508301,
+        49.5099983215332
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_modular_web_loop.001",
+      "vertices": 192,
+      "bbox_min": [
+        -3.436873197555542,
+        -6.801479816436768,
+        49.09000015258789
+      ],
+      "bbox_max": [
+        -1.843126654624939,
+        -6.494925498962402,
+        49.5099983215332
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_modular_web_loop.002",
+      "vertices": 192,
+      "bbox_min": [
+        -1.6768733263015747,
+        -6.950403213500977,
+        49.09000015258789
+      ],
+      "bbox_max": [
+        -0.08312671631574631,
+        -6.643848896026611,
+        49.5099983215332
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_modular_web_loop.003",
+      "vertices": 192,
+      "bbox_min": [
+        0.08312671631574631,
+        -6.950403213500977,
+        49.09000015258789
+      ],
+      "bbox_max": [
+        1.6768733263015747,
+        -6.643848896026611,
+        49.5099983215332
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_modular_web_loop.004",
+      "vertices": 192,
+      "bbox_min": [
+        1.843126654624939,
+        -6.801479816436768,
+        49.09000015258789
+      ],
+      "bbox_max": [
+        3.436873197555542,
+        -6.494925498962402,
+        49.5099983215332
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_modular_web_loop.005",
+      "vertices": 192,
+      "bbox_min": [
+        3.6031267642974854,
+        -6.503633975982666,
+        49.09000015258789
+      ],
+      "bbox_max": [
+        5.196873188018799,
+        -6.197079658508301,
+        49.5099983215332
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_modular_web_loop.006",
+      "vertices": 192,
+      "bbox_min": [
+        -5.196873188018799,
+        -6.503633975982666,
+        50.19000244140625
+      ],
+      "bbox_max": [
+        -3.6031267642974854,
+        -6.197079658508301,
+        50.61000061035156
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_modular_web_loop.007",
+      "vertices": 192,
+      "bbox_min": [
+        -3.436873197555542,
+        -6.801479816436768,
+        50.19000244140625
+      ],
+      "bbox_max": [
+        -1.843126654624939,
+        -6.494925498962402,
+        50.61000061035156
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_modular_web_loop.008",
+      "vertices": 192,
+      "bbox_min": [
+        -1.6768733263015747,
+        -6.950403213500977,
+        50.19000244140625
+      ],
+      "bbox_max": [
+        -0.08312671631574631,
+        -6.643848896026611,
+        50.61000061035156
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_modular_web_loop.009",
+      "vertices": 192,
+      "bbox_min": [
+        0.08312671631574631,
+        -6.950403213500977,
+        50.19000244140625
+      ],
+      "bbox_max": [
+        1.6768733263015747,
+        -6.643848896026611,
+        50.61000061035156
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_modular_web_loop.010",
+      "vertices": 192,
+      "bbox_min": [
+        1.843126654624939,
+        -6.801479816436768,
+        50.19000244140625
+      ],
+      "bbox_max": [
+        3.436873197555542,
+        -6.494925498962402,
+        50.61000061035156
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_modular_web_loop.011",
+      "vertices": 192,
+      "bbox_min": [
+        3.6031267642974854,
+        -6.503633975982666,
+        50.19000244140625
+      ],
+      "bbox_max": [
+        5.196873188018799,
+        -6.197079658508301,
+        50.61000061035156
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_modular_web_loop.012",
+      "vertices": 192,
+      "bbox_min": [
+        -5.196873188018799,
+        -6.503633975982666,
+        51.290000915527344
+      ],
+      "bbox_max": [
+        -3.6031267642974854,
+        -6.197079658508301,
+        51.709999084472656
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_modular_web_loop.013",
+      "vertices": 192,
+      "bbox_min": [
+        -3.436873197555542,
+        -6.801479816436768,
+        51.290000915527344
+      ],
+      "bbox_max": [
+        -1.843126654624939,
+        -6.494925498962402,
+        51.709999084472656
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_modular_web_loop.014",
+      "vertices": 192,
+      "bbox_min": [
+        -1.6768733263015747,
+        -6.950403213500977,
+        51.290000915527344
+      ],
+      "bbox_max": [
+        -0.08312671631574631,
+        -6.643848896026611,
+        51.709999084472656
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_modular_web_loop.015",
+      "vertices": 192,
+      "bbox_min": [
+        0.08312671631574631,
+        -6.950403213500977,
+        51.290000915527344
+      ],
+      "bbox_max": [
+        1.6768733263015747,
+        -6.643848896026611,
+        51.709999084472656
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_modular_web_loop.016",
+      "vertices": 192,
+      "bbox_min": [
+        1.843126654624939,
+        -6.801479816436768,
+        51.290000915527344
+      ],
+      "bbox_max": [
+        3.436873197555542,
+        -6.494925498962402,
+        51.709999084472656
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_modular_web_loop.017",
+      "vertices": 192,
+      "bbox_min": [
+        3.6031267642974854,
+        -6.503633975982666,
+        51.290000915527344
+      ],
+      "bbox_max": [
+        5.196873188018799,
+        -6.197079658508301,
+        51.709999084472656
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_pouch_backing_-1",
+      "vertices": 96,
+      "bbox_min": [
+        -5.399999618530273,
+        -6.75,
+        45.55000305175781
+      ],
+      "bbox_max": [
+        -2.799999952316284,
+        -6.449999809265137,
+        49.25
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_pouch_backing_1",
+      "vertices": 96,
+      "bbox_min": [
+        2.799999952316284,
+        -6.75,
+        45.55000305175781
+      ],
+      "bbox_max": [
+        5.399999618530273,
+        -6.449999809265137,
+        49.25
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_pouch_clasp_-1_cross",
+      "vertices": 96,
+      "bbox_min": [
+        -4.400000095367432,
+        -8.769999504089355,
+        46.834999084472656
+      ],
+      "bbox_max": [
+        -3.799999952316284,
+        -8.470000267028809,
+        46.99500274658203
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_pouch_clasp_-1_cross.001",
+      "vertices": 96,
+      "bbox_min": [
+        -4.400000095367432,
+        -8.769999504089355,
+        47.404998779296875
+      ],
+      "bbox_max": [
+        -3.799999952316284,
+        -8.470000267028809,
+        47.56500244140625
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_pouch_clasp_-1_left",
+      "vertices": 96,
+      "bbox_min": [
+        -4.480000019073486,
+        -8.769999504089355,
+        46.915000915527344
+      ],
+      "bbox_max": [
+        -4.320000171661377,
+        -8.470000267028809,
+        47.48500061035156
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_pouch_clasp_-1_pin",
+      "vertices": 96,
+      "bbox_min": [
+        -4.159999847412109,
+        -8.809999465942383,
+        46.98625183105469
+      ],
+      "bbox_max": [
+        -4.039999961853027,
+        -8.59000015258789,
+        47.41374969482422
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_pouch_clasp_-1_right",
+      "vertices": 96,
+      "bbox_min": [
+        -3.879999876022339,
+        -8.769999504089355,
+        46.915000915527344
+      ],
+      "bbox_max": [
+        -3.7200000286102295,
+        -8.470000267028809,
+        47.48500061035156
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_pouch_clasp_1_cross",
+      "vertices": 96,
+      "bbox_min": [
+        3.799999952316284,
+        -8.769999504089355,
+        46.834999084472656
+      ],
+      "bbox_max": [
+        4.400000095367432,
+        -8.470000267028809,
+        46.99500274658203
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_pouch_clasp_1_cross.001",
+      "vertices": 96,
+      "bbox_min": [
+        3.799999952316284,
+        -8.769999504089355,
+        47.404998779296875
+      ],
+      "bbox_max": [
+        4.400000095367432,
+        -8.470000267028809,
+        47.56500244140625
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_pouch_clasp_1_left",
+      "vertices": 96,
+      "bbox_min": [
+        3.7200000286102295,
+        -8.769999504089355,
+        46.915000915527344
+      ],
+      "bbox_max": [
+        3.879999876022339,
+        -8.470000267028809,
+        47.48500061035156
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_pouch_clasp_1_pin",
+      "vertices": 96,
+      "bbox_min": [
+        4.039999961853027,
+        -8.809999465942383,
+        46.98625183105469
+      ],
+      "bbox_max": [
+        4.159999847412109,
+        -8.59000015258789,
+        47.41374969482422
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_pouch_clasp_1_right",
+      "vertices": 96,
+      "bbox_min": [
+        4.320000171661377,
+        -8.769999504089355,
+        46.915000915527344
+      ],
+      "bbox_max": [
+        4.480000019073486,
+        -8.470000267028809,
+        47.48500061035156
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_pouch_closure_-1",
+      "vertices": 96,
+      "bbox_min": [
+        -4.315000057220459,
+        -8.619154930114746,
+        47.000823974609375
+      ],
+      "bbox_max": [
+        -3.884999990463257,
+        -8.500823020935059,
+        48.70105743408203
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_pouch_closure_1",
+      "vertices": 96,
+      "bbox_min": [
+        3.884999990463257,
+        -8.619154930114746,
+        47.000823974609375
+      ],
+      "bbox_max": [
+        4.315000057220459,
+        -8.500823020935059,
+        48.70105743408203
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_pouch_flap_-1",
+      "vertices": 96,
+      "bbox_min": [
+        -5.289999961853027,
+        -8.430000305175781,
+        47.61000061035156
+      ],
+      "bbox_max": [
+        -2.9099998474121094,
+        -8.229999542236328,
+        48.88999938964844
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_pouch_flap_1",
+      "vertices": 96,
+      "bbox_min": [
+        2.9099998474121094,
+        -8.430000305175781,
+        47.61000061035156
+      ],
+      "bbox_max": [
+        5.289999961853027,
+        -8.229999542236328,
+        48.88999938964844
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_pouch_seam",
+      "vertices": 16,
+      "bbox_min": [
+        -5.078000068664551,
+        -8.347999572753906,
+        46.20000076293945
+      ],
+      "bbox_max": [
+        -5.041999816894531,
+        -8.312000274658203,
+        47.70000076293945
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_pouch_seam.001",
+      "vertices": 16,
+      "bbox_min": [
+        -3.1579999923706055,
+        -8.347999572753906,
+        46.20000076293945
+      ],
+      "bbox_max": [
+        -3.122000217437744,
+        -8.312000274658203,
+        47.70000076293945
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_pouch_seam.002",
+      "vertices": 16,
+      "bbox_min": [
+        3.122000217437744,
+        -8.347999572753906,
+        46.20000076293945
+      ],
+      "bbox_max": [
+        3.1579999923706055,
+        -8.312000274658203,
+        47.70000076293945
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_pouch_seam.003",
+      "vertices": 16,
+      "bbox_min": [
+        5.041999816894531,
+        -8.347999572753906,
+        46.20000076293945
+      ],
+      "bbox_max": [
+        5.078000068664551,
+        -8.312000274658203,
+        47.70000076293945
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_quick_release_body_-1",
+      "vertices": 96,
+      "bbox_min": [
+        -5.325000286102295,
+        -5.800000190734863,
+        58.20000076293945
+      ],
+      "bbox_max": [
+        -4.275000095367432,
+        -5.300000190734863,
+        59.20000076293945
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_quick_release_body_1",
+      "vertices": 96,
+      "bbox_min": [
+        4.275000095367432,
+        -5.800000190734863,
+        58.20000076293945
+      ],
+      "bbox_max": [
+        5.325000286102295,
+        -5.300000190734863,
+        59.20000076293945
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_rear_plate_bag",
+      "vertices": 226,
+      "bbox_min": [
+        -5.557742595672607,
+        5.859621524810791,
+        47.17499542236328
+      ],
+      "bbox_max": [
+        5.557742595672607,
+        7.224998950958252,
+        59.73366165161133
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_rear_retrieval_handle",
+      "vertices": 224,
+      "bbox_min": [
+        -2.5658843517303467,
+        6.824705600738525,
+        59.50706100463867
+      ],
+      "bbox_max": [
+        2.5250000953674316,
+        7.981166362762451,
+        61.19232940673828
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_release_pull_-1",
+      "vertices": 24,
+      "bbox_min": [
+        -4.9842424392700195,
+        -6.094644546508789,
+        57.41268539428711
+      ],
+      "bbox_max": [
+        -4.365074634552002,
+        -5.753800868988037,
+        58.42494201660156
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_release_pull_1",
+      "vertices": 24,
+      "bbox_min": [
+        4.365074634552002,
+        -6.094644546508789,
+        57.41268539428711
+      ],
+      "bbox_max": [
+        4.9842424392700195,
+        -5.753800868988037,
+        58.42494201660156
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_side_adjuster_-1_cross",
+      "vertices": 96,
+      "bbox_min": [
+        -7.325000286102295,
+        -2.6500000953674316,
+        49.269996643066406
+      ],
+      "bbox_max": [
+        -6.474999904632568,
+        -2.3499999046325684,
+        49.43000030517578
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_side_adjuster_-1_cross.001",
+      "vertices": 96,
+      "bbox_min": [
+        -7.325000286102295,
+        -2.6500000953674316,
+        50.869998931884766
+      ],
+      "bbox_max": [
+        -6.474999904632568,
+        -2.3499999046325684,
+        51.03000259399414
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_side_adjuster_-1_left",
+      "vertices": 96,
+      "bbox_min": [
+        -7.404999732971191,
+        -2.6500000953674316,
+        49.35000228881836
+      ],
+      "bbox_max": [
+        -7.244999885559082,
+        -2.3499999046325684,
+        50.95000076293945
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_side_adjuster_-1_pin",
+      "vertices": 96,
+      "bbox_min": [
+        -6.960000038146973,
+        -2.68999981880188,
+        49.55000305175781
+      ],
+      "bbox_max": [
+        -6.840000152587891,
+        -2.4700000286102295,
+        50.75
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_side_adjuster_-1_right",
+      "vertices": 96,
+      "bbox_min": [
+        -6.554999828338623,
+        -2.6500000953674316,
+        49.35000228881836
+      ],
+      "bbox_max": [
+        -6.394999980926514,
+        -2.3499999046325684,
+        50.95000076293945
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_side_adjuster_1_cross",
+      "vertices": 96,
+      "bbox_min": [
+        6.474999904632568,
+        -2.6500000953674316,
+        49.269996643066406
+      ],
+      "bbox_max": [
+        7.325000286102295,
+        -2.3499999046325684,
+        49.43000030517578
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_side_adjuster_1_cross.001",
+      "vertices": 96,
+      "bbox_min": [
+        6.474999904632568,
+        -2.6500000953674316,
+        50.869998931884766
+      ],
+      "bbox_max": [
+        7.325000286102295,
+        -2.3499999046325684,
+        51.03000259399414
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_side_adjuster_1_left",
+      "vertices": 96,
+      "bbox_min": [
+        6.394999980926514,
+        -2.6500000953674316,
+        49.35000228881836
+      ],
+      "bbox_max": [
+        6.554999828338623,
+        -2.3499999046325684,
+        50.95000076293945
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_side_adjuster_1_pin",
+      "vertices": 96,
+      "bbox_min": [
+        6.840000152587891,
+        -2.68999981880188,
+        49.55000305175781
+      ],
+      "bbox_max": [
+        6.960000038146973,
+        -2.4700000286102295,
+        50.75
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_side_adjuster_1_right",
+      "vertices": 96,
+      "bbox_min": [
+        7.244999885559082,
+        -2.6500000953674316,
+        49.35000228881836
+      ],
+      "bbox_max": [
+        7.404999732971191,
+        -2.3499999046325684,
+        50.95000076293945
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_side_cummerbund_-1",
+      "vertices": 144,
+      "bbox_min": [
+        -7.400000095367432,
+        -4.4856414794921875,
+        48.57500076293945
+      ],
+      "bbox_max": [
+        -5.37906551361084,
+        6.387783527374268,
+        49.82500076293945
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_side_cummerbund_-1.001",
+      "vertices": 144,
+      "bbox_min": [
+        -7.400000095367432,
+        -4.4856414794921875,
+        50.375
+      ],
+      "bbox_max": [
+        -5.37906551361084,
+        6.387783527374268,
+        51.625
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_side_cummerbund_1",
+      "vertices": 144,
+      "bbox_min": [
+        5.512217044830322,
+        -4.57675313949585,
+        48.57500076293945
+      ],
+      "bbox_max": [
+        7.549980163574219,
+        6.45682954788208,
+        49.82500076293945
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_side_cummerbund_1.001",
+      "vertices": 144,
+      "bbox_min": [
+        5.512217044830322,
+        -4.57675313949585,
+        50.375
+      ],
+      "bbox_max": [
+        7.549980163574219,
+        6.45682954788208,
+        51.625
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_terminal_bumper",
+      "vertices": 96,
+      "bbox_min": [
+        -3.549999952316284,
+        -7.454999923706055,
+        54.17499923706055
+      ],
+      "bbox_max": [
+        -1.4500000476837158,
+        -6.805000305175781,
+        57.22500228881836
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_terminal_case",
+      "vertices": 96,
+      "bbox_min": [
+        -3.3499999046325684,
+        -7.599999904632568,
+        54.599998474121094
+      ],
+      "bbox_max": [
+        -1.649999976158142,
+        -7.37999963760376,
+        57.099998474121094
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_terminal_display",
+      "vertices": 96,
+      "bbox_min": [
+        -3.1600000858306885,
+        -7.65500020980835,
+        55.40999984741211
+      ],
+      "bbox_max": [
+        -1.8399999141693115,
+        -7.605000019073486,
+        56.90999984741211
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_terminal_key",
+      "vertices": 96,
+      "bbox_min": [
+        -3.0299999713897705,
+        -7.695000171661377,
+        54.9900016784668
+      ],
+      "bbox_max": [
+        -2.81000018119812,
+        -7.605000019073486,
+        55.189998626708984
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_terminal_key.001",
+      "vertices": 96,
+      "bbox_min": [
+        -2.609999895095825,
+        -7.695000171661377,
+        54.9900016784668
+      ],
+      "bbox_max": [
+        -2.390000104904175,
+        -7.605000019073486,
+        55.189998626708984
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_terminal_key.002",
+      "vertices": 96,
+      "bbox_min": [
+        -2.18999981880188,
+        -7.695000171661377,
+        54.9900016784668
+      ],
+      "bbox_max": [
+        -1.96999990940094,
+        -7.605000019073486,
+        55.189998626708984
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_terminal_label",
+      "vertices": 124,
+      "bbox_min": [
+        -2.9851999282836914,
+        -7.701999664306641,
+        57.0
+      ],
+      "bbox_max": [
+        -2.5348000526428223,
+        -7.697999954223633,
+        57.13639831542969
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_terminal_mount",
+      "vertices": 96,
+      "bbox_min": [
+        -3.75,
+        -6.965000152587891,
+        53.95000076293945
+      ],
+      "bbox_max": [
+        -1.25,
+        -6.614999771118164,
+        57.45000076293945
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_unit_mark",
+      "vertices": 880,
+      "bbox_min": [
+        0.13311000168323517,
+        -6.911999702453613,
+        57.44613265991211
+      ],
+      "bbox_max": [
+        1.5529701709747314,
+        -6.9079999923706055,
+        57.74713134765625
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_upper_retention_tab_-1",
+      "vertices": 144,
+      "bbox_min": [
+        -5.063485622406006,
+        -6.5678815841674805,
+        58.11259841918945
+      ],
+      "bbox_max": [
+        -3.436584234237671,
+        -5.262854099273682,
+        59.26679229736328
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_upper_retention_tab_1",
+      "vertices": 144,
+      "bbox_min": [
+        3.436476230621338,
+        -6.5682501792907715,
+        58.11260223388672
+      ],
+      "bbox_max": [
+        5.063554286956787,
+        -5.2628936767578125,
+        59.267120361328125
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_utility_pouch_-1",
+      "vertices": 96,
+      "bbox_min": [
+        -5.274999618530273,
+        -8.25,
+        45.80000305175781
+      ],
+      "bbox_max": [
+        -2.924999952316284,
+        -6.649999618530273,
+        49.0
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_utility_pouch_1",
+      "vertices": 96,
+      "bbox_min": [
+        2.924999952316284,
+        -8.25,
+        45.80000305175781
+      ],
+      "bbox_max": [
+        5.274999618530273,
+        -6.649999618530273,
+        49.0
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_web_bartack",
+      "vertices": 16,
+      "bbox_min": [
+        -5.0929999351501465,
+        -6.48761510848999,
+        49.150001525878906
+      ],
+      "bbox_max": [
+        -5.047000408172607,
+        -6.441615581512451,
+        49.45000076293945
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_web_bartack.001",
+      "vertices": 16,
+      "bbox_min": [
+        -3.753000020980835,
+        -6.48761510848999,
+        49.150001525878906
+      ],
+      "bbox_max": [
+        -3.7070000171661377,
+        -6.441615581512451,
+        49.45000076293945
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_web_bartack.002",
+      "vertices": 16,
+      "bbox_min": [
+        -3.3329999446868896,
+        -6.78546142578125,
+        49.150001525878906
+      ],
+      "bbox_max": [
+        -3.2869999408721924,
+        -6.739461898803711,
+        49.45000076293945
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_web_bartack.003",
+      "vertices": 16,
+      "bbox_min": [
+        -1.9930000305175781,
+        -6.78546142578125,
+        49.150001525878906
+      ],
+      "bbox_max": [
+        -1.9470000267028809,
+        -6.739461898803711,
+        49.45000076293945
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_web_bartack.004",
+      "vertices": 16,
+      "bbox_min": [
+        -1.5729999542236328,
+        -6.934384346008301,
+        49.150001525878906
+      ],
+      "bbox_max": [
+        -1.5269999504089355,
+        -6.888384819030762,
+        49.45000076293945
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_web_bartack.005",
+      "vertices": 16,
+      "bbox_min": [
+        -0.2329999953508377,
+        -6.934384346008301,
+        49.150001525878906
+      ],
+      "bbox_max": [
+        -0.18699999153614044,
+        -6.888384819030762,
+        49.45000076293945
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_web_bartack.006",
+      "vertices": 16,
+      "bbox_min": [
+        0.18699999153614044,
+        -6.934384346008301,
+        49.150001525878906
+      ],
+      "bbox_max": [
+        0.2329999953508377,
+        -6.888384819030762,
+        49.45000076293945
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_web_bartack.007",
+      "vertices": 16,
+      "bbox_min": [
+        1.5269999504089355,
+        -6.934384346008301,
+        49.150001525878906
+      ],
+      "bbox_max": [
+        1.5729999542236328,
+        -6.888384819030762,
+        49.45000076293945
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_web_bartack.008",
+      "vertices": 16,
+      "bbox_min": [
+        1.9470000267028809,
+        -6.78546142578125,
+        49.150001525878906
+      ],
+      "bbox_max": [
+        1.9930000305175781,
+        -6.739461898803711,
+        49.45000076293945
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_web_bartack.009",
+      "vertices": 16,
+      "bbox_min": [
+        3.2869999408721924,
+        -6.78546142578125,
+        49.150001525878906
+      ],
+      "bbox_max": [
+        3.3329999446868896,
+        -6.739461898803711,
+        49.45000076293945
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_web_bartack.010",
+      "vertices": 16,
+      "bbox_min": [
+        3.7070000171661377,
+        -6.48761510848999,
+        49.150001525878906
+      ],
+      "bbox_max": [
+        3.753000020980835,
+        -6.441615581512451,
+        49.45000076293945
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_web_bartack.011",
+      "vertices": 16,
+      "bbox_min": [
+        5.047000408172607,
+        -6.48761510848999,
+        49.150001525878906
+      ],
+      "bbox_max": [
+        5.0929999351501465,
+        -6.441615581512451,
+        49.45000076293945
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_web_bartack.012",
+      "vertices": 16,
+      "bbox_min": [
+        -5.0929999351501465,
+        -6.48761510848999,
+        50.25
+      ],
+      "bbox_max": [
+        -5.047000408172607,
+        -6.441615581512451,
+        50.54999923706055
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_web_bartack.013",
+      "vertices": 16,
+      "bbox_min": [
+        -3.753000020980835,
+        -6.48761510848999,
+        50.25
+      ],
+      "bbox_max": [
+        -3.7070000171661377,
+        -6.441615581512451,
+        50.54999923706055
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_web_bartack.014",
+      "vertices": 16,
+      "bbox_min": [
+        -3.3329999446868896,
+        -6.78546142578125,
+        50.25
+      ],
+      "bbox_max": [
+        -3.2869999408721924,
+        -6.739461898803711,
+        50.54999923706055
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_web_bartack.015",
+      "vertices": 16,
+      "bbox_min": [
+        -1.9930000305175781,
+        -6.78546142578125,
+        50.25
+      ],
+      "bbox_max": [
+        -1.9470000267028809,
+        -6.739461898803711,
+        50.54999923706055
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_web_bartack.016",
+      "vertices": 16,
+      "bbox_min": [
+        -1.5729999542236328,
+        -6.934384346008301,
+        50.25
+      ],
+      "bbox_max": [
+        -1.5269999504089355,
+        -6.888384819030762,
+        50.54999923706055
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_web_bartack.017",
+      "vertices": 16,
+      "bbox_min": [
+        -0.2329999953508377,
+        -6.934384346008301,
+        50.25
+      ],
+      "bbox_max": [
+        -0.18699999153614044,
+        -6.888384819030762,
+        50.54999923706055
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_web_bartack.018",
+      "vertices": 16,
+      "bbox_min": [
+        0.18699999153614044,
+        -6.934384346008301,
+        50.25
+      ],
+      "bbox_max": [
+        0.2329999953508377,
+        -6.888384819030762,
+        50.54999923706055
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_web_bartack.019",
+      "vertices": 16,
+      "bbox_min": [
+        1.5269999504089355,
+        -6.934384346008301,
+        50.25
+      ],
+      "bbox_max": [
+        1.5729999542236328,
+        -6.888384819030762,
+        50.54999923706055
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_web_bartack.020",
+      "vertices": 16,
+      "bbox_min": [
+        1.9470000267028809,
+        -6.78546142578125,
+        50.25
+      ],
+      "bbox_max": [
+        1.9930000305175781,
+        -6.739461898803711,
+        50.54999923706055
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_web_bartack.021",
+      "vertices": 16,
+      "bbox_min": [
+        3.2869999408721924,
+        -6.78546142578125,
+        50.25
+      ],
+      "bbox_max": [
+        3.3329999446868896,
+        -6.739461898803711,
+        50.54999923706055
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_web_bartack.022",
+      "vertices": 16,
+      "bbox_min": [
+        3.7070000171661377,
+        -6.48761510848999,
+        50.25
+      ],
+      "bbox_max": [
+        3.753000020980835,
+        -6.441615581512451,
+        50.54999923706055
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_web_bartack.023",
+      "vertices": 16,
+      "bbox_min": [
+        5.047000408172607,
+        -6.48761510848999,
+        50.25
+      ],
+      "bbox_max": [
+        5.0929999351501465,
+        -6.441615581512451,
+        50.54999923706055
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_web_bartack.024",
+      "vertices": 16,
+      "bbox_min": [
+        -5.0929999351501465,
+        -6.48761510848999,
+        51.349998474121094
+      ],
+      "bbox_max": [
+        -5.047000408172607,
+        -6.441615581512451,
+        51.650001525878906
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_web_bartack.025",
+      "vertices": 16,
+      "bbox_min": [
+        -3.753000020980835,
+        -6.48761510848999,
+        51.349998474121094
+      ],
+      "bbox_max": [
+        -3.7070000171661377,
+        -6.441615581512451,
+        51.650001525878906
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_web_bartack.026",
+      "vertices": 16,
+      "bbox_min": [
+        -3.3329999446868896,
+        -6.78546142578125,
+        51.349998474121094
+      ],
+      "bbox_max": [
+        -3.2869999408721924,
+        -6.739461898803711,
+        51.650001525878906
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_web_bartack.027",
+      "vertices": 16,
+      "bbox_min": [
+        -1.9930000305175781,
+        -6.78546142578125,
+        51.349998474121094
+      ],
+      "bbox_max": [
+        -1.9470000267028809,
+        -6.739461898803711,
+        51.650001525878906
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_web_bartack.028",
+      "vertices": 16,
+      "bbox_min": [
+        -1.5729999542236328,
+        -6.934384346008301,
+        51.349998474121094
+      ],
+      "bbox_max": [
+        -1.5269999504089355,
+        -6.888384819030762,
+        51.650001525878906
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_web_bartack.029",
+      "vertices": 16,
+      "bbox_min": [
+        -0.2329999953508377,
+        -6.934384346008301,
+        51.349998474121094
+      ],
+      "bbox_max": [
+        -0.18699999153614044,
+        -6.888384819030762,
+        51.650001525878906
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_web_bartack.030",
+      "vertices": 16,
+      "bbox_min": [
+        0.18699999153614044,
+        -6.934384346008301,
+        51.349998474121094
+      ],
+      "bbox_max": [
+        0.2329999953508377,
+        -6.888384819030762,
+        51.650001525878906
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_web_bartack.031",
+      "vertices": 16,
+      "bbox_min": [
+        1.5269999504089355,
+        -6.934384346008301,
+        51.349998474121094
+      ],
+      "bbox_max": [
+        1.5729999542236328,
+        -6.888384819030762,
+        51.650001525878906
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_web_bartack.032",
+      "vertices": 16,
+      "bbox_min": [
+        1.9470000267028809,
+        -6.78546142578125,
+        51.349998474121094
+      ],
+      "bbox_max": [
+        1.9930000305175781,
+        -6.739461898803711,
+        51.650001525878906
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_web_bartack.033",
+      "vertices": 16,
+      "bbox_min": [
+        3.2869999408721924,
+        -6.78546142578125,
+        51.349998474121094
+      ],
+      "bbox_max": [
+        3.3329999446868896,
+        -6.739461898803711,
+        51.650001525878906
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_web_bartack.034",
+      "vertices": 16,
+      "bbox_min": [
+        3.7070000171661377,
+        -6.48761510848999,
+        51.349998474121094
+      ],
+      "bbox_max": [
+        3.753000020980835,
+        -6.441615581512451,
+        51.650001525878906
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V02_web_bartack.035",
+      "vertices": 16,
+      "bbox_min": [
+        5.047000408172607,
+        -6.48761510848999,
+        51.349998474121094
+      ],
+      "bbox_max": [
+        5.0929999351501465,
+        -6.441615581512451,
+        51.650001525878906
+      ],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal"
+    },
+    {
+      "object": "V03_helmet_buckle_latch_-1",
+      "vertices": 56,
+      "bbox_min": [
+        -2.677155017852783,
+        -1.8299999237060547,
+        63.6400032043457
+      ],
+      "bbox_max": [
+        -2.557155132293701,
+        -1.5299999713897705,
+        64.02000427246094
+      ],
+      "policy": "rigid ValveBiped.Bip01_Head1"
+    },
+    {
+      "object": "V03_helmet_buckle_latch_1",
+      "vertices": 56,
+      "bbox_min": [
+        2.5442185401916504,
+        -1.8299999237060547,
+        63.6400032043457
+      ],
+      "bbox_max": [
+        2.6642184257507324,
+        -1.5299999713897705,
+        64.02000427246094
+      ],
+      "policy": "rigid ValveBiped.Bip01_Head1"
+    },
+    {
+      "object": "V03_helmet_chin_saddle",
+      "vertices": 332,
+      "bbox_min": [
+        -1.490739107131958,
+        -4.070011138916016,
+        62.60419464111328
+      ],
+      "bbox_max": [
+        1.4921156167984009,
+        -2.844334840774536,
+        63.04663848876953
+      ],
+      "policy": "rigid ValveBiped.Bip01_Head1"
+    },
+    {
+      "object": "V03_helmet_front_anchor_rivet_-1",
+      "vertices": 56,
+      "bbox_min": [
+        -4.586753845214844,
+        -1.149999976158142,
+        67.1500015258789
+      ],
+      "bbox_max": [
+        -4.466753959655762,
+        -0.9499999284744263,
+        67.3499984741211
+      ],
+      "policy": "rigid ValveBiped.Bip01_Head1"
+    },
+    {
+      "object": "V03_helmet_front_anchor_rivet_1",
+      "vertices": 56,
+      "bbox_min": [
+        4.4397358894348145,
+        -1.149999976158142,
+        67.1500015258789
+      ],
+      "bbox_max": [
+        4.5597357749938965,
+        -0.9499999284744263,
+        67.3499984741211
+      ],
+      "policy": "rigid ValveBiped.Bip01_Head1"
+    },
+    {
+      "object": "V03_helmet_front_suspension_-1",
+      "vertices": 188,
+      "bbox_min": [
+        -4.362349033355713,
+        -1.8558464050292969,
+        63.70685958862305
+      ],
+      "bbox_max": [
+        -2.256434440612793,
+        -0.8256766200065613,
+        67.2962875366211
+      ],
+      "policy": "rigid ValveBiped.Bip01_Head1"
+    },
+    {
+      "object": "V03_helmet_front_suspension_1",
+      "vertices": 188,
+      "bbox_min": [
+        2.2434372901916504,
+        -1.8558549880981445,
+        63.70682144165039
+      ],
+      "bbox_max": [
+        4.3353376388549805,
+        -0.8256885409355164,
+        67.29609680175781
+      ],
+      "policy": "rigid ValveBiped.Bip01_Head1"
+    },
+    {
+      "object": "V03_helmet_front_web_anchor_-1",
+      "vertices": 56,
+      "bbox_min": [
+        -4.486753940582275,
+        -1.3899999856948853,
+        66.9000015258789
+      ],
+      "bbox_max": [
+        -4.266753673553467,
+        -0.7099999189376831,
+        67.5999984741211
+      ],
+      "policy": "rigid ValveBiped.Bip01_Head1"
+    },
+    {
+      "object": "V03_helmet_front_web_anchor_1",
+      "vertices": 56,
+      "bbox_min": [
+        4.2397356033325195,
+        -1.3899999856948853,
+        66.9000015258789
+      ],
+      "bbox_max": [
+        4.459735870361328,
+        -0.7099999189376831,
+        67.5999984741211
+      ],
+      "policy": "rigid ValveBiped.Bip01_Head1"
+    },
+    {
+      "object": "V03_helmet_jaw_branch_-1",
+      "vertices": 188,
+      "bbox_min": [
+        -2.3455233573913574,
+        -3.2349612712860107,
+        62.746299743652344
+      ],
+      "bbox_max": [
+        -1.2003761529922485,
+        -1.4865684509277344,
+        63.92691421508789
+      ],
+      "policy": "rigid ValveBiped.Bip01_Head1"
+    },
+    {
+      "object": "V03_helmet_jaw_branch_1",
+      "vertices": 188,
+      "bbox_min": [
+        1.2031981945037842,
+        -3.24503493309021,
+        62.71738052368164
+      ],
+      "bbox_max": [
+        2.333400011062622,
+        -1.4906718730926514,
+        63.927574157714844
+      ],
+      "policy": "rigid ValveBiped.Bip01_Head1"
+    },
+    {
+      "object": "V03_helmet_liner_pad_-1",
+      "vertices": 56,
+      "bbox_min": [
+        -3.321014642715454,
+        -1.25,
+        67.75
+      ],
+      "bbox_max": [
+        -3.001014471054077,
+        0.04999995231628418,
+        69.05000305175781
+      ],
+      "policy": "rigid ValveBiped.Bip01_Head1"
+    },
+    {
+      "object": "V03_helmet_liner_pad_-1.001",
+      "vertices": 56,
+      "bbox_min": [
+        -3.095221757888794,
+        1.0500000715255737,
+        67.75
+      ],
+      "bbox_max": [
+        -2.775221586227417,
+        2.3499999046325684,
+        69.05000305175781
+      ],
+      "policy": "rigid ValveBiped.Bip01_Head1"
+    },
+    {
+      "object": "V03_helmet_liner_pad_1",
+      "vertices": 56,
+      "bbox_min": [
+        3.0004074573516846,
+        -1.25,
+        67.75
+      ],
+      "bbox_max": [
+        3.3204076290130615,
+        0.04999995231628418,
+        69.05000305175781
+      ],
+      "policy": "rigid ValveBiped.Bip01_Head1"
+    },
+    {
+      "object": "V03_helmet_liner_pad_1.001",
+      "vertices": 56,
+      "bbox_min": [
+        2.7753307819366455,
+        1.0500000715255737,
+        67.75
+      ],
+      "bbox_max": [
+        3.0953309535980225,
+        2.3499999046325684,
+        69.05000305175781
+      ],
+      "policy": "rigid ValveBiped.Bip01_Head1"
+    },
+    {
+      "object": "V03_helmet_rear_anchor_rivet_-1",
+      "vertices": 56,
+      "bbox_min": [
+        -3.8389739990234375,
+        1.9999998807907104,
+        67.5
+      ],
+      "bbox_max": [
+        -3.7189741134643555,
+        2.1999998092651367,
+        67.69999694824219
+      ],
+      "policy": "rigid ValveBiped.Bip01_Head1"
+    },
+    {
+      "object": "V03_helmet_rear_anchor_rivet_1",
+      "vertices": 56,
+      "bbox_min": [
+        3.610518455505371,
+        1.9999998807907104,
+        67.5
+      ],
+      "bbox_max": [
+        3.730518341064453,
+        2.1999998092651367,
+        67.69999694824219
+      ],
+      "policy": "rigid ValveBiped.Bip01_Head1"
+    },
+    {
+      "object": "V03_helmet_rear_suspension_-1",
+      "vertices": 188,
+      "bbox_min": [
+        -3.617253065109253,
+        -1.7445286512374878,
+        63.56889724731445
+      ],
+      "bbox_max": [
+        -2.2494120597839355,
+        2.2811927795410156,
+        67.71893310546875
+      ],
+      "policy": "rigid ValveBiped.Bip01_Head1"
+    },
+    {
+      "object": "V03_helmet_rear_suspension_1",
+      "vertices": 188,
+      "bbox_min": [
+        2.236859083175659,
+        -1.7442278861999512,
+        63.569061279296875
+      ],
+      "bbox_max": [
+        3.5098557472229004,
+        2.280548572540283,
+        67.71792602539062
+      ],
+      "policy": "rigid ValveBiped.Bip01_Head1"
+    },
+    {
+      "object": "V03_helmet_rear_web_anchor_-1",
+      "vertices": 56,
+      "bbox_min": [
+        -3.73897385597229,
+        1.7599998712539673,
+        67.25
+      ],
+      "bbox_max": [
+        -3.5189740657806396,
+        2.43999981880188,
+        67.94999694824219
+      ],
+      "policy": "rigid ValveBiped.Bip01_Head1"
+    },
+    {
+      "object": "V03_helmet_rear_web_anchor_1",
+      "vertices": 56,
+      "bbox_min": [
+        3.4105184078216553,
+        1.7599998712539673,
+        67.25
+      ],
+      "bbox_max": [
+        3.6305181980133057,
+        2.43999981880188,
+        67.94999694824219
+      ],
+      "policy": "rigid ValveBiped.Bip01_Head1"
+    },
+    {
+      "object": "V03_helmet_sensor_housing",
+      "vertices": 56,
+      "bbox_min": [
+        -4.616255283355713,
+        -2.5999999046325684,
+        68.82500457763672
+      ],
+      "bbox_max": [
+        -3.7662551403045654,
+        -0.8000000715255737,
+        69.7750015258789
+      ],
+      "policy": "rigid ValveBiped.Bip01_Head1"
+    },
+    {
+      "object": "V03_helmet_sensor_optic",
+      "vertices": 56,
+      "bbox_min": [
+        -4.431254863739014,
+        -2.6750001907348633,
+        69.07500457763672
+      ],
+      "bbox_max": [
+        -3.9512550830841064,
+        -2.5850000381469727,
+        69.5250015258789
+      ],
+      "policy": "rigid ValveBiped.Bip01_Head1"
+    },
+    {
+      "object": "V03_helmet_sensor_rail",
+      "vertices": 56,
+      "bbox_min": [
+        -3.846254825592041,
+        -2.875,
+        68.96000671386719
+      ],
+      "bbox_max": [
+        -3.6162548065185547,
+        -0.5250000953674316,
+        69.63999938964844
+      ],
+      "policy": "rigid ValveBiped.Bip01_Head1"
+    },
+    {
+      "object": "V03_helmet_side_buckle_-1",
+      "vertices": 56,
+      "bbox_min": [
+        -2.5871551036834717,
+        -1.994999885559082,
+        63.43000030517578
+      ],
+      "bbox_max": [
+        -2.2871549129486084,
+        -1.3450000286102295,
+        64.2300033569336
+      ],
+      "policy": "rigid ValveBiped.Bip01_Head1"
+    },
+    {
+      "object": "V03_helmet_side_buckle_1",
+      "vertices": 56,
+      "bbox_min": [
+        2.2742183208465576,
+        -1.994999885559082,
+        63.43000030517578
+      ],
+      "bbox_max": [
+        2.574218511581421,
+        -1.3450000286102295,
+        64.2300033569336
+      ],
+      "policy": "rigid ValveBiped.Bip01_Head1"
+    },
+    {
+      "object": "V03_knee_L_shin_mount_link",
+      "vertices": 188,
+      "bbox_min": [
+        2.430000066757202,
+        -3.5737037658691406,
+        20.014123916625977
+      ],
+      "bbox_max": [
+        2.8700003623962402,
+        -3.1055734157562256,
+        21.59756088256836
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V03_knee_L_shin_mount_link.001",
+      "vertices": 188,
+      "bbox_min": [
+        6.03000020980835,
+        -3.5737037658691406,
+        20.014123916625977
+      ],
+      "bbox_max": [
+        6.46999979019165,
+        -3.1055734157562256,
+        21.59756088256836
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V03_knee_R_shin_mount_link",
+      "vertices": 188,
+      "bbox_min": [
+        -6.46999979019165,
+        -3.5737037658691406,
+        20.014123916625977
+      ],
+      "bbox_max": [
+        -6.03000020980835,
+        -3.1055734157562256,
+        21.59756088256836
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V03_knee_R_shin_mount_link.001",
+      "vertices": 188,
+      "bbox_min": [
+        -2.8700003623962402,
+        -3.5737037658691406,
+        20.014123916625977
+      ],
+      "bbox_max": [
+        -2.430000066757202,
+        -3.1055734157562256,
+        21.59756088256836
+      ],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch"
+    },
+    {
+      "object": "V03_load_strap_-1",
+      "vertices": 620,
+      "bbox_min": [
+        -5.967499732971191,
+        -5.176939487457275,
+        57.52412033081055
+      ],
+      "bbox_max": [
+        -4.296985149383545,
+        6.857418060302734,
+        61.50074005126953
+      ],
+      "policy": "graded textile: chest -> spine4/clavicle; max 3 influences"
+    },
+    {
+      "object": "V03_load_strap_1",
+      "vertices": 620,
+      "bbox_min": [
+        4.296985149383545,
+        -5.176939964294434,
+        57.52411651611328
+      ],
+      "bbox_max": [
+        5.967499732971191,
+        6.85737943649292,
+        61.50074005126953
+      ],
+      "policy": "graded textile: chest -> spine4/clavicle; max 3 influences"
+    },
+    {
+      "object": "V03_padded_shoulder_-1",
+      "vertices": 620,
+      "bbox_min": [
+        -6.332684516906738,
+        -5.245644569396973,
+        57.30292892456055
+      ],
+      "bbox_max": [
+        -3.961880683898926,
+        7.001899242401123,
+        61.34074401855469
+      ],
+      "policy": "graded textile: chest -> spine4/clavicle; max 3 influences"
+    },
+    {
+      "object": "V03_padded_shoulder_1",
+      "vertices": 620,
+      "bbox_min": [
+        3.961880683898926,
+        -5.2456440925598145,
+        57.30292892456055
+      ],
+      "bbox_max": [
+        6.332684516906738,
+        7.001834869384766,
+        61.34074401855469
+      ],
+      "policy": "graded textile: chest -> spine4/clavicle; max 3 influences"
+    },
+    {
+      "object": "V03_routed_terminal_cable",
+      "vertices": 32,
+      "bbox_min": [
+        -4.8181867599487305,
+        -6.567399978637695,
+        57.05714797973633
+      ],
+      "bbox_max": [
+        -3.3863940238952637,
+        -5.4772539138793945,
+        58.774986267089844
+      ],
+      "policy": "rigid chest-mounted data cable with both endpoints on carrier"
+    }
+  ]
+}

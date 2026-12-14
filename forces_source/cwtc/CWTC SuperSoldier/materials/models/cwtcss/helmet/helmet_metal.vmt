@@ -1,0 +1,22 @@
+"VertexlitGeneric"
+{
+	$basetexture "models\cwtcss\helmet/T_Imperial_Deathtrooper_01_Helmet_C"
+	"$bumpmap" "models\cwtcss\helmetT_Imperial_Deathtrooper_01_Helmet_N"
+
+	$phongexponenttexture "models\cwtcss\helmet/T_Imperial_Deathtrooper_01_Helmet_Exponent"
+
+	$phong 1
+	"$phongfresnelranges"	"[0.87 0.9 1]"
+	$phongboost    "19.9934895"
+
+    	$rimlight 1
+   	 $rimlightexponent       2
+    	$rimlightboost          .2
+    	$rimmask 0
+
+    	$envmap "env_cubemap"
+    	$envmaptint "[.5 .5 .5]"
+    	$envmapfresnel 1
+    	$blendTintByBaseAlpha 1
+    	$normalmapalphaenvmapmask 1
+}

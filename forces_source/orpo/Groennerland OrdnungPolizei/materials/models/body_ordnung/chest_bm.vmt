@@ -1,0 +1,27 @@
+"VertexLitGeneric"
+{
+	"$basetexture" 	"models\body_ordnung\Chest_Black"
+
+	"$bumpmap" 		"models\body_ordnung\Chest_NM"
+	
+	$halflambert 1
+	$nocull 1
+	
+	$detail		"models\body_ordnung\BH_cloth_05_DM"
+	$detailscale 12
+	$detailblendfactor 1.0
+	$detailblendmode 14
+	
+	$lightwarptexture	"models\body_ordnung\lightwarp_soft_white"
+
+	$phong 1
+	$phongexponenttexture	"models\body_ordnung\albedo_tintdefine"
+	$phongalbedotint 1
+	$phongexponent 3
+	$phongboost 5
+	$phongfresnelranges "[0.5 1.5 8.0]"
+	
+	// $rimlight 1
+	$rimlighexponent 25
+	$rimlightboost 0.01
+}

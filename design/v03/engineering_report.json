@@ -1,0 +1,4032 @@
+{
+  "scope": "Human army male04 only. Blender engineering prototype, not GMod runtime validation.",
+  "corrections": [
+    {
+      "helmet_removed_component_vertices": 159,
+      "shell_vertices_retained": 357
+    },
+    "Replaced old helmet strap with four shell anchors, two Y-side suspensions, underside chin saddle and side buckles, fitted by ray intersections with source skin.",
+    "90-degree knee stress exposed 7.78x strain in an earlier cross-joint bridge. Rejected that design. Shifted cups -1.30 units, moved both support bands below pivot to Z20.0/17.4, refitted bands to trouser surface; whole protector mounts rigidly to calf, not across two bones.",
+    "Removed floating V01 collar clasp. Rebuilt both shoulder straps at measured shoulder surface height instead of V02 hovering arches.",
+    {
+      "source_object": "army_male_04_male_04_reference",
+      "weight_vertices_normalised_or_pruned": 0
+    },
+    {
+      "source_object": "army_male_04_officer_holster",
+      "weight_vertices_normalised_or_pruned": 0
+    },
+    {
+      "source_object": "army_male_04_hands_glove",
+      "weight_vertices_normalised_or_pruned": 0
+    },
+    {
+      "source_object": "army_male_04_officer_belt",
+      "weight_vertices_normalised_or_pruned": 0
+    },
+    {
+      "source_object": "army_male_04_wehrmachtbody",
+      "weight_vertices_normalised_or_pruned": 0
+    },
+    "Added jaw-flex corrective shape keys to chin webbing, driven by matching head AU26/AU27 keys inside Blender. These drivers are NOT a Source export mechanism.",
+    "Final visual contact pass: removed redundant detached shoulder adjustment frames and old cable keepers after lowering straps; cable re-routed to chest dock, no free shoulder endpoint."
+  ],
+  "weights": [
+    {
+      "object": "army_male_04_male_04_reference",
+      "vertices": 1104,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 3,
+      "invalid_bone_groups": [],
+      "policy": "original source weights retained",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "army_male_04_stahlhelm_04_male",
+      "vertices": 357,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "helmet shell rigid Head1",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "army_male_04_officer_holster",
+      "vertices": 814,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "original source weights retained",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "army_male_04_hands_glove",
+      "vertices": 1362,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 3,
+      "invalid_bone_groups": [],
+      "policy": "original source weights retained",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "army_male_04_officer_belt",
+      "vertices": 160,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "original source weights retained",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "army_male_04_wehrmachtbody",
+      "vertices": 863,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 3,
+      "invalid_bone_groups": [],
+      "policy": "original source weights retained",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.001",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.002",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.003",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.004",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.005",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.006",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.007",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.008",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.009",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.010",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.011",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.012",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.013",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.014",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.015",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.016",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.017",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.018",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.019",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.020",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.021",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.022",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.023",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.024",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.025",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.026",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.027",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.028",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.029",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.030",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.031",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.032",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.033",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.034",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.035",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.036",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.037",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.038",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.039",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.040",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.041",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.042",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.043",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.044",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.045",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.046",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.047",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.048",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.049",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.050",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.051",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.052",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.053",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.054",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.055",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.056",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.057",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.058",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.059",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.060",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.061",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.062",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.063",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.064",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.065",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.066",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.067",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.068",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.069",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.070",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.071",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.072",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.073",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.074",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.075",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.076",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.077",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.078",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.079",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.080",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.081",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.082",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.083",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.084",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.085",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.086",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.087",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.088",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.089",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.090",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.091",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.092",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.093",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.094",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.095",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.096",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.097",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.098",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.099",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.100",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.101",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.102",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.103",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.104",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.105",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.106",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.107",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.108",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.109",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.110",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.111",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.112",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.113",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.114",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.115",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.116",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.117",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.118",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.119",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.120",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.121",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.122",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.123",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.124",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.125",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.126",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.127",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.128",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.129",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.130",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.131",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.132",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.133",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.134",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.135",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.136",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.137",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.138",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.139",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.140",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.141",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.142",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.143",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.144",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.145",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_front_bound_edge",
+      "vertices": 226,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_front_multicurve_insert",
+      "vertices": 226,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_front_textile_envelope",
+      "vertices": 226,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_id_patch",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_adjuster_cross",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_adjuster_cross.001",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_adjuster_cross.002",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_adjuster_cross.003",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_adjuster_left",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_adjuster_left.001",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_adjuster_pin",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_adjuster_pin.001",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_adjuster_right",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_adjuster_right.001",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_anatomical_cup",
+      "vertices": 262,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_anchor_lug",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_anchor_lug.001",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_anchor_lug.002",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_anchor_lug.003",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_anchor_pin",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_anchor_pin.001",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_anchor_pin.002",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_anchor_pin.003",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_band_stitch",
+      "vertices": 232,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_band_stitch.001",
+      "vertices": 232,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_band_stitch.002",
+      "vertices": 232,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_band_stitch.003",
+      "vertices": 232,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_edge_gasket",
+      "vertices": 218,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_elastic_band",
+      "vertices": 1168,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_elastic_band.001",
+      "vertices": 1200,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_moulded_rib",
+      "vertices": 40,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_moulded_rib.001",
+      "vertices": 40,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_part_mark",
+      "vertices": 800,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_soft_backing",
+      "vertices": 250,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_strap_tail",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_strap_tail.001",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_adjuster_cross",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_adjuster_cross.001",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_adjuster_cross.002",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_adjuster_cross.003",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_adjuster_left",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_adjuster_left.001",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_adjuster_pin",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_adjuster_pin.001",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_adjuster_right",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_adjuster_right.001",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_anatomical_cup",
+      "vertices": 262,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_anchor_lug",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_anchor_lug.001",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_anchor_lug.002",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_anchor_lug.003",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_anchor_pin",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_anchor_pin.001",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_anchor_pin.002",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_anchor_pin.003",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_band_stitch",
+      "vertices": 232,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_band_stitch.001",
+      "vertices": 232,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_band_stitch.002",
+      "vertices": 232,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_band_stitch.003",
+      "vertices": 232,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_edge_gasket",
+      "vertices": 218,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_elastic_band",
+      "vertices": 1184,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_elastic_band.001",
+      "vertices": 1232,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_moulded_rib",
+      "vertices": 40,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_moulded_rib.001",
+      "vertices": 40,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_part_mark",
+      "vertices": 800,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_soft_backing",
+      "vertices": 250,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_strap_tail",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_strap_tail.001",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_lower_retention_tab_-1",
+      "vertices": 112,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_lower_retention_tab_1",
+      "vertices": 112,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_modular_web_loop",
+      "vertices": 192,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_modular_web_loop.001",
+      "vertices": 192,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_modular_web_loop.002",
+      "vertices": 192,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_modular_web_loop.003",
+      "vertices": 192,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_modular_web_loop.004",
+      "vertices": 192,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_modular_web_loop.005",
+      "vertices": 192,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_modular_web_loop.006",
+      "vertices": 192,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_modular_web_loop.007",
+      "vertices": 192,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_modular_web_loop.008",
+      "vertices": 192,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_modular_web_loop.009",
+      "vertices": 192,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_modular_web_loop.010",
+      "vertices": 192,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_modular_web_loop.011",
+      "vertices": 192,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_modular_web_loop.012",
+      "vertices": 192,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_modular_web_loop.013",
+      "vertices": 192,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_modular_web_loop.014",
+      "vertices": 192,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_modular_web_loop.015",
+      "vertices": 192,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_modular_web_loop.016",
+      "vertices": 192,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_modular_web_loop.017",
+      "vertices": 192,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_pouch_backing_-1",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_pouch_backing_1",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_pouch_clasp_-1_cross",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_pouch_clasp_-1_cross.001",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_pouch_clasp_-1_left",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_pouch_clasp_-1_pin",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_pouch_clasp_-1_right",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_pouch_clasp_1_cross",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_pouch_clasp_1_cross.001",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_pouch_clasp_1_left",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_pouch_clasp_1_pin",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_pouch_clasp_1_right",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_pouch_closure_-1",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_pouch_closure_1",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_pouch_flap_-1",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_pouch_flap_1",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_pouch_seam",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_pouch_seam.001",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_pouch_seam.002",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_pouch_seam.003",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_quick_release_body_-1",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_quick_release_body_1",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_rear_plate_bag",
+      "vertices": 226,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_rear_retrieval_handle",
+      "vertices": 224,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_release_pull_-1",
+      "vertices": 24,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_release_pull_1",
+      "vertices": 24,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_side_adjuster_-1_cross",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_side_adjuster_-1_cross.001",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_side_adjuster_-1_left",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_side_adjuster_-1_pin",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_side_adjuster_-1_right",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_side_adjuster_1_cross",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_side_adjuster_1_cross.001",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_side_adjuster_1_left",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_side_adjuster_1_pin",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_side_adjuster_1_right",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_side_cummerbund_-1",
+      "vertices": 144,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_side_cummerbund_-1.001",
+      "vertices": 144,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_side_cummerbund_1",
+      "vertices": 144,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_side_cummerbund_1.001",
+      "vertices": 144,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_terminal_bumper",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_terminal_case",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_terminal_display",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_terminal_key",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_terminal_key.001",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_terminal_key.002",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_terminal_label",
+      "vertices": 124,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_terminal_mount",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_unit_mark",
+      "vertices": 880,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_upper_retention_tab_-1",
+      "vertices": 144,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_upper_retention_tab_1",
+      "vertices": 144,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_utility_pouch_-1",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_utility_pouch_1",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.001",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.002",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.003",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.004",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.005",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.006",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.007",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.008",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.009",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.010",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.011",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.012",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.013",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.014",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.015",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.016",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.017",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.018",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.019",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.020",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.021",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.022",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.023",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.024",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.025",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.026",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.027",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.028",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.029",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.030",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.031",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.032",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.033",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.034",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.035",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid carrier system; shared chest transform for plate, hardware, pouches and terminal",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_helmet_buckle_latch_-1",
+      "vertices": 56,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid ValveBiped.Bip01_Head1",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_helmet_buckle_latch_1",
+      "vertices": 56,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid ValveBiped.Bip01_Head1",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_helmet_chin_saddle",
+      "vertices": 332,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid ValveBiped.Bip01_Head1",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_helmet_front_anchor_rivet_-1",
+      "vertices": 56,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid ValveBiped.Bip01_Head1",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_helmet_front_anchor_rivet_1",
+      "vertices": 56,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid ValveBiped.Bip01_Head1",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_helmet_front_suspension_-1",
+      "vertices": 188,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid ValveBiped.Bip01_Head1",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_helmet_front_suspension_1",
+      "vertices": 188,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid ValveBiped.Bip01_Head1",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_helmet_front_web_anchor_-1",
+      "vertices": 56,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid ValveBiped.Bip01_Head1",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_helmet_front_web_anchor_1",
+      "vertices": 56,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid ValveBiped.Bip01_Head1",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_helmet_jaw_branch_-1",
+      "vertices": 188,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid ValveBiped.Bip01_Head1",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_helmet_jaw_branch_1",
+      "vertices": 188,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid ValveBiped.Bip01_Head1",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_helmet_liner_pad_-1",
+      "vertices": 56,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid ValveBiped.Bip01_Head1",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_helmet_liner_pad_-1.001",
+      "vertices": 56,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid ValveBiped.Bip01_Head1",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_helmet_liner_pad_1",
+      "vertices": 56,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid ValveBiped.Bip01_Head1",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_helmet_liner_pad_1.001",
+      "vertices": 56,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid ValveBiped.Bip01_Head1",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_helmet_rear_anchor_rivet_-1",
+      "vertices": 56,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid ValveBiped.Bip01_Head1",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_helmet_rear_anchor_rivet_1",
+      "vertices": 56,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid ValveBiped.Bip01_Head1",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_helmet_rear_suspension_-1",
+      "vertices": 188,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid ValveBiped.Bip01_Head1",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_helmet_rear_suspension_1",
+      "vertices": 188,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid ValveBiped.Bip01_Head1",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_helmet_rear_web_anchor_-1",
+      "vertices": 56,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid ValveBiped.Bip01_Head1",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_helmet_rear_web_anchor_1",
+      "vertices": 56,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid ValveBiped.Bip01_Head1",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_helmet_sensor_housing",
+      "vertices": 56,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid ValveBiped.Bip01_Head1",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_helmet_sensor_optic",
+      "vertices": 56,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid ValveBiped.Bip01_Head1",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_helmet_sensor_rail",
+      "vertices": 56,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid ValveBiped.Bip01_Head1",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_helmet_side_buckle_-1",
+      "vertices": 56,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid ValveBiped.Bip01_Head1",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_helmet_side_buckle_1",
+      "vertices": 56,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid ValveBiped.Bip01_Head1",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_knee_L_shin_mount_link",
+      "vertices": 188,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_knee_L_shin_mount_link.001",
+      "vertices": 188,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_knee_R_shin_mount_link",
+      "vertices": 188,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_knee_R_shin_mount_link.001",
+      "vertices": 188,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid upper-shin mounted protector: cup, both below-joint bands and all hardware share calf transform; no cross-joint stretch",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_load_strap_-1",
+      "vertices": 620,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 3,
+      "invalid_bone_groups": [],
+      "policy": "graded textile: chest -> spine4/clavicle; max 3 influences",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_load_strap_1",
+      "vertices": 620,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 3,
+      "invalid_bone_groups": [],
+      "policy": "graded textile: chest -> spine4/clavicle; max 3 influences",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_padded_shoulder_-1",
+      "vertices": 620,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 3,
+      "invalid_bone_groups": [],
+      "policy": "graded textile: chest -> spine4/clavicle; max 3 influences",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_padded_shoulder_1",
+      "vertices": 620,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 3,
+      "invalid_bone_groups": [],
+      "policy": "graded textile: chest -> spine4/clavicle; max 3 influences",
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_routed_terminal_cable",
+      "vertices": 32,
+      "unweighted": 0,
+      "bad_sum_1e-5": 0,
+      "max_influences": 1,
+      "invalid_bone_groups": [],
+      "policy": "rigid chest-mounted data cable with both endpoints on carrier",
+      "rig": "army_male_04_rig"
+    }
+  ],
+  "vta": {
+    "source_frame0_entries": 54372,
+    "moving_entries_unique": 664,
+    "mapped_unique": 664,
+    "unmapped_unique": 0,
+    "max_mapping_distance_accepted": 0.0,
+    "frames": [
+      {
+        "frame": 1,
+        "shape": "AU12",
+        "mapped_vta_entries": 254,
+        "unmatched_entries": 0
+      },
+      {
+        "frame": 2,
+        "shape": "AU12AU25",
+        "mapped_vta_entries": 255,
+        "unmatched_entries": 0
+      },
+      {
+        "frame": 3,
+        "shape": "AU15",
+        "mapped_vta_entries": 175,
+        "unmatched_entries": 0
+      },
+      {
+        "frame": 4,
+        "shape": "AU17",
+        "mapped_vta_entries": 221,
+        "unmatched_entries": 0
+      },
+      {
+        "frame": 5,
+        "shape": "AU10",
+        "mapped_vta_entries": 188,
+        "unmatched_entries": 0
+      },
+      {
+        "frame": 6,
+        "shape": "AU16",
+        "mapped_vta_entries": 74,
+        "unmatched_entries": 0
+      },
+      {
+        "frame": 7,
+        "shape": "AU25",
+        "mapped_vta_entries": 127,
+        "unmatched_entries": 0
+      },
+      {
+        "frame": 8,
+        "shape": "AU18",
+        "mapped_vta_entries": 214,
+        "unmatched_entries": 0
+      },
+      {
+        "frame": 9,
+        "shape": "AU22",
+        "mapped_vta_entries": 190,
+        "unmatched_entries": 0
+      },
+      {
+        "frame": 10,
+        "shape": "AU20",
+        "mapped_vta_entries": 190,
+        "unmatched_entries": 0
+      },
+      {
+        "frame": 11,
+        "shape": "AU32",
+        "mapped_vta_entries": 167,
+        "unmatched_entries": 0
+      },
+      {
+        "frame": 12,
+        "shape": "AU24",
+        "mapped_vta_entries": 207,
+        "unmatched_entries": 0
+      },
+      {
+        "frame": 13,
+        "shape": "AU31",
+        "mapped_vta_entries": 372,
+        "unmatched_entries": 0
+      },
+      {
+        "frame": 14,
+        "shape": "AU26",
+        "mapped_vta_entries": 433,
+        "unmatched_entries": 0
+      },
+      {
+        "frame": 15,
+        "shape": "AU27",
+        "mapped_vta_entries": 435,
+        "unmatched_entries": 0
+      },
+      {
+        "frame": 16,
+        "shape": "AU26Z",
+        "mapped_vta_entries": 456,
+        "unmatched_entries": 0
+      },
+      {
+        "frame": 17,
+        "shape": "AU27Z",
+        "mapped_vta_entries": 456,
+        "unmatched_entries": 0
+      },
+      {
+        "frame": 18,
+        "shape": "AU42",
+        "mapped_vta_entries": 74,
+        "unmatched_entries": 0
+      },
+      {
+        "frame": 19,
+        "shape": "AU1",
+        "mapped_vta_entries": 98,
+        "unmatched_entries": 0
+      },
+      {
+        "frame": 20,
+        "shape": "AU2",
+        "mapped_vta_entries": 85,
+        "unmatched_entries": 0
+      },
+      {
+        "frame": 21,
+        "shape": "AU4",
+        "mapped_vta_entries": 141,
+        "unmatched_entries": 0
+      },
+      {
+        "frame": 22,
+        "shape": "AU1AU2",
+        "mapped_vta_entries": 136,
+        "unmatched_entries": 0
+      },
+      {
+        "frame": 23,
+        "shape": "AU6",
+        "mapped_vta_entries": 168,
+        "unmatched_entries": 0
+      },
+      {
+        "frame": 24,
+        "shape": "AU9",
+        "mapped_vta_entries": 174,
+        "unmatched_entries": 0
+      },
+      {
+        "frame": 25,
+        "shape": "AU38",
+        "mapped_vta_entries": 47,
+        "unmatched_entries": 0
+      }
+    ],
+    "note": "Coordinate match to existing head. No claim of full QC flex-controller behavior in Blender; original VTA is preserved separately.",
+    "source_duplicate_index_frames": {
+      "1": {
+        "duplicate_records": 233,
+        "conflicting_positions": 219
+      },
+      "8": {
+        "duplicate_records": 191,
+        "conflicting_positions": 157
+      }
+    },
+    "provisional_shapes": [
+      "AU12",
+      "AU18"
+    ],
+    "duplicate_policy": "Last record used provisionally for Blender display. Conflicting source frames 1 and 8 must be resolved before final VTA export; not certified as recovered."
+  },
+  "poses": {
+    "neutral": {
+      "synthetic": true,
+      "finite_vertices": true,
+      "max_displacement": 7.878642865113404e-06,
+      "rigid_knee_edge_relative_error": 2.389398612967497e-06
+    },
+    "head_turn": {
+      "synthetic": true,
+      "finite_vertices": true,
+      "max_displacement": 5.0691693138409555,
+      "rigid_knee_edge_relative_error": 2.389398612967497e-06
+    },
+    "knee_flex": {
+      "synthetic": true,
+      "finite_vertices": true,
+      "max_displacement": 30.797403657150916,
+      "rigid_knee_edge_relative_error": 8.083630983557466e-05
+    },
+    "arms_up": {
+      "synthetic": true,
+      "finite_vertices": true,
+      "max_displacement": 30.256910307199107,
+      "rigid_knee_edge_relative_error": 2.389398612967497e-06
+    },
+    "torso_twist": {
+      "synthetic": true,
+      "finite_vertices": true,
+      "max_displacement": 17.351239383030034,
+      "rigid_knee_edge_relative_error": 2.389398612967497e-06
+    },
+    "jaw_open": {
+      "synthetic": true,
+      "finite_vertices": true,
+      "max_displacement": 0.35389362590581397,
+      "rigid_knee_edge_relative_error": 2.389398612967497e-06
+    }
+  },
+  "physics": {
+    "source_triangles": 762,
+    "bone_groups": [
+      {
+        "bone": "ValveBiped.Bip01_Pelvis",
+        "triangles": 56,
+        "vertices": 30,
+        "nonmanifold_edges": 0
+      },
+      {
+        "bone": "ValveBiped.Bip01_L_Thigh",
+        "triangles": 48,
+        "vertices": 26,
+        "nonmanifold_edges": 0
+      },
+      {
+        "bone": "ValveBiped.Bip01_L_Calf",
+        "triangles": 48,
+        "vertices": 26,
+        "nonmanifold_edges": 0
+      },
+      {
+        "bone": "ValveBiped.Bip01_R_Thigh",
+        "triangles": 48,
+        "vertices": 26,
+        "nonmanifold_edges": 0
+      },
+      {
+        "bone": "ValveBiped.Bip01_R_Calf",
+        "triangles": 48,
+        "vertices": 26,
+        "nonmanifold_edges": 0
+      },
+      {
+        "bone": "ValveBiped.Bip01_R_Foot",
+        "triangles": 20,
+        "vertices": 12,
+        "nonmanifold_edges": 0
+      },
+      {
+        "bone": "ValveBiped.Bip01_Spine2",
+        "triangles": 76,
+        "vertices": 40,
+        "nonmanifold_edges": 0
+      },
+      {
+        "bone": "ValveBiped.Bip01_L_UpperArm",
+        "triangles": 38,
+        "vertices": 21,
+        "nonmanifold_edges": 0
+      },
+      {
+        "bone": "ValveBiped.Bip01_L_Forearm",
+        "triangles": 46,
+        "vertices": 25,
+        "nonmanifold_edges": 0
+      },
+      {
+        "bone": "ValveBiped.Bip01_R_UpperArm",
+        "triangles": 38,
+        "vertices": 21,
+        "nonmanifold_edges": 0
+      },
+      {
+        "bone": "ValveBiped.Bip01_R_Forearm",
+        "triangles": 46,
+        "vertices": 25,
+        "nonmanifold_edges": 0
+      },
+      {
+        "bone": "ValveBiped.Bip01_R_Hand",
+        "triangles": 26,
+        "vertices": 15,
+        "nonmanifold_edges": 0
+      },
+      {
+        "bone": "ValveBiped.Bip01_Head1",
+        "triangles": 178,
+        "vertices": 91,
+        "nonmanifold_edges": 0
+      },
+      {
+        "bone": "ValveBiped.Bip01_L_Hand",
+        "triangles": 26,
+        "vertices": 15,
+        "nonmanifold_edges": 0
+      },
+      {
+        "bone": "ValveBiped.Bip01_L_Foot",
+        "triangles": 20,
+        "vertices": 12,
+        "nonmanifold_edges": 0
+      }
+    ],
+    "changed": false,
+    "qc_mass_directive": 0,
+    "qc_collisiontext_totalmass": 90,
+    "note": "Source hulls preserved. QC mass 0 versus collisiontext 90 recorded, not auto-changed without compiler/runtime validation. Collision joints/gravity/physgun not tested in game."
+  },
+  "eyes": {
+    "fix": "Original iris texture retained, explicit Eye_Stable_UV replaces model-space shader projection. Saturation reduced only in Blender shader.",
+    "eye_bones_added": false,
+    "source_eyeball_QC_unchanged": true,
+    "gaze_and_eyelid_runtime": "not tested in Source"
+  },
+  "baking": {
+    "status": "pending"
+  },
+  "weight_summary": {
+    "objects": 364,
+    "unweighted_vertices": 0,
+    "bad_sums": 0,
+    "max_influences": 3
+  },
+  "strain_checks": {
+    "poses": {
+      "head_turn": [],
+      "knee_flex": [
+        {
+          "object": "army_male_04_wehrmachtbody",
+          "min_edge_ratio": 0.2540638112905229,
+          "max_edge_ratio": 1.9045434684860527,
+          "policy": "source"
+        }
+      ],
+      "arms_up": [
+        {
+          "object": "army_male_04_wehrmachtbody",
+          "min_edge_ratio": 0.7282613206556026,
+          "max_edge_ratio": 2.9290285666259295,
+          "policy": "source"
+        }
+      ],
+      "torso_twist": []
+    },
+    "threshold": "Flag edge length >1.6x or <0.55x rest for edges >=0.03 units; flags require inspection, not automatic geometric failures.",
+    "note": "Normalised weights and finite vertices do not prove good strap/contact deformation."
+  },
+  "open_visual_issues": [
+    "At 90-degree knee flex, protector-to-garment contact and patellar tracking are not accepted as final. Rigid calf mounting preserves shape but does not establish anatomically correct tracking at all angles.",
+    "Source garment joint regions retain flagged edge strain and need local deformation/topology review.",
+    "Full clearance/collision testing and actual GMod runtime remain outstanding."
+  ]
+}

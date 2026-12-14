@@ -1,0 +1,754 @@
+[
+  {
+    "object": "V02_pouch_backing_-1",
+    "support": "V02_front_textile_envelope",
+    "min_surface_distance": 0.858467698097229,
+    "median_surface_distance": 1.7369134426116943,
+    "p90_surface_distance": 2.00528883934021,
+    "bbox_min": [
+      -5.399999618530273,
+      -6.75,
+      45.55000305175781
+    ],
+    "bbox_max": [
+      -2.799999952316284,
+      -6.449999809265137,
+      49.25
+    ]
+  },
+  {
+    "object": "V02_utility_pouch_-1",
+    "support": "V02_pouch_backing_-1",
+    "min_surface_distance": 0.02625751495361328,
+    "median_surface_distance": 1.2199997901916504,
+    "p90_surface_distance": 1.4625930786132812,
+    "bbox_min": [
+      -5.274999618530273,
+      -8.25,
+      45.80000305175781
+    ],
+    "bbox_max": [
+      -2.924999952316284,
+      -6.649999618530273,
+      49.0
+    ]
+  },
+  {
+    "object": "V02_pouch_flap_-1",
+    "support": "V02_utility_pouch_-1",
+    "min_surface_distance": 0.05132879316806793,
+    "median_surface_distance": 0.18330423533916473,
+    "p90_surface_distance": 0.2314605414867401,
+    "bbox_min": [
+      -5.289999961853027,
+      -8.430000305175781,
+      47.61000061035156
+    ],
+    "bbox_max": [
+      -2.9099998474121094,
+      -8.229999542236328,
+      48.88999938964844
+    ]
+  },
+  {
+    "object": "V02_side_adjuster_-1_cross",
+    "support": "V02_side_cummerbund_-1",
+    "min_surface_distance": 0.2511194944381714,
+    "median_surface_distance": 0.3253404498100281,
+    "p90_surface_distance": 0.3726917505264282,
+    "bbox_min": [
+      -7.325000286102295,
+      -2.6500000953674316,
+      49.269996643066406
+    ],
+    "bbox_max": [
+      -6.474999904632568,
+      -2.3499999046325684,
+      49.43000030517578
+    ]
+  },
+  {
+    "object": "V02_side_adjuster_-1_cross.001",
+    "support": "V02_side_cummerbund_-1",
+    "min_surface_distance": 1.0872795581817627,
+    "median_surface_distance": 1.1996201276779175,
+    "p90_surface_distance": 1.2514547109603882,
+    "bbox_min": [
+      -7.325000286102295,
+      -2.6500000953674316,
+      50.869998931884766
+    ],
+    "bbox_max": [
+      -6.474999904632568,
+      -2.3499999046325684,
+      51.03000259399414
+    ]
+  },
+  {
+    "object": "V02_side_adjuster_-1_left",
+    "support": "V02_side_cummerbund_-1",
+    "min_surface_distance": 0.2703217566013336,
+    "median_surface_distance": 1.1270461082458496,
+    "p90_surface_distance": 1.1971838474273682,
+    "bbox_min": [
+      -7.404999732971191,
+      -2.6500000953674316,
+      49.35000228881836
+    ],
+    "bbox_max": [
+      -7.244999885559082,
+      -2.3499999046325684,
+      50.95000076293945
+    ]
+  },
+  {
+    "object": "V02_side_adjuster_-1_pin",
+    "support": "V02_side_cummerbund_-1",
+    "min_surface_distance": 0.0016606731805950403,
+    "median_surface_distance": 0.8950004577636719,
+    "p90_surface_distance": 0.9209938049316406,
+    "bbox_min": [
+      -6.960000038146973,
+      -2.68999981880188,
+      49.55000305175781
+    ],
+    "bbox_max": [
+      -6.840000152587891,
+      -2.4700000286102295,
+      50.75
+    ]
+  },
+  {
+    "object": "V02_side_adjuster_-1_right",
+    "support": "V02_side_cummerbund_-1",
+    "min_surface_distance": 0.22652141749858856,
+    "median_surface_distance": 1.1160731315612793,
+    "p90_surface_distance": 1.1813730001449585,
+    "bbox_min": [
+      -6.554999828338623,
+      -2.6500000953674316,
+      49.35000228881836
+    ],
+    "bbox_max": [
+      -6.394999980926514,
+      -2.3499999046325684,
+      50.95000076293945
+    ]
+  },
+  {
+    "object": "V02_knee_R_adjuster_cross",
+    "support": "V02_knee_R_elastic_band",
+    "min_surface_distance": 0.027849329635500908,
+    "median_surface_distance": 0.4987948536872864,
+    "p90_surface_distance": 0.6207444071769714,
+    "bbox_min": [
+      -7.675000190734863,
+      -1.7999999523162842,
+      19.494998931884766
+    ],
+    "bbox_max": [
+      -6.824999809265137,
+      -1.5,
+      19.654998779296875
+    ]
+  },
+  {
+    "object": "V02_knee_R_adjuster_cross.001",
+    "support": "V02_knee_R_elastic_band",
+    "min_surface_distance": 0.1609237939119339,
+    "median_surface_distance": 0.3735634982585907,
+    "p90_surface_distance": 0.49675440788269043,
+    "bbox_min": [
+      -7.675000190734863,
+      -1.7999999523162842,
+      20.344999313354492
+    ],
+    "bbox_max": [
+      -6.824999809265137,
+      -1.5,
+      20.5049991607666
+    ]
+  },
+  {
+    "object": "V02_knee_R_adjuster_cross.002",
+    "support": "V02_knee_R_elastic_band.001",
+    "min_surface_distance": 0.0019965984392911196,
+    "median_surface_distance": 0.31575658917427063,
+    "p90_surface_distance": 0.510616660118103,
+    "bbox_min": [
+      -7.675000190734863,
+      -1.7999999523162842,
+      16.895000457763672
+    ],
+    "bbox_max": [
+      -6.824999809265137,
+      -1.5,
+      17.05500030517578
+    ]
+  },
+  {
+    "object": "V02_knee_R_adjuster_cross.003",
+    "support": "V02_knee_R_elastic_band.001",
+    "min_surface_distance": 0.04125884175300598,
+    "median_surface_distance": 0.32456985116004944,
+    "p90_surface_distance": 0.5051876902580261,
+    "bbox_min": [
+      -7.675000190734863,
+      -1.7999999523162842,
+      17.7450008392334
+    ],
+    "bbox_max": [
+      -6.824999809265137,
+      -1.5,
+      17.905000686645508
+    ]
+  },
+  {
+    "object": "V02_knee_R_adjuster_left",
+    "support": "V02_knee_R_elastic_band",
+    "min_surface_distance": 0.3475390672683716,
+    "median_surface_distance": 0.5381659269332886,
+    "p90_surface_distance": 0.6707767844200134,
+    "bbox_min": [
+      -7.755000114440918,
+      -1.7999999523162842,
+      19.575000762939453
+    ],
+    "bbox_max": [
+      -7.595000267028809,
+      -1.5,
+      20.424999237060547
+    ]
+  },
+  {
+    "object": "V02_knee_R_adjuster_left.001",
+    "support": "V02_knee_R_elastic_band.001",
+    "min_surface_distance": 0.2974965572357178,
+    "median_surface_distance": 0.44505175948143005,
+    "p90_surface_distance": 0.5593653917312622,
+    "bbox_min": [
+      -7.755000114440918,
+      -1.7999999523162842,
+      16.975000381469727
+    ],
+    "bbox_max": [
+      -7.595000267028809,
+      -1.5,
+      17.82499885559082
+    ]
+  },
+  {
+    "object": "V02_knee_R_adjuster_pin",
+    "support": "V02_knee_R_elastic_band",
+    "min_surface_distance": 0.008709386922419071,
+    "median_surface_distance": 0.14511170983314514,
+    "p90_surface_distance": 0.2620987594127655,
+    "bbox_min": [
+      -7.309999942779541,
+      -1.840000033378601,
+      19.681249618530273
+    ],
+    "bbox_max": [
+      -7.190000057220459,
+      -1.6200000047683716,
+      20.318750381469727
+    ]
+  },
+  {
+    "object": "V02_knee_R_adjuster_pin.001",
+    "support": "V02_knee_R_elastic_band.001",
+    "min_surface_distance": 0.10209114104509354,
+    "median_surface_distance": 0.24565094709396362,
+    "p90_surface_distance": 0.3424220681190491,
+    "bbox_min": [
+      -7.309999942779541,
+      -1.840000033378601,
+      17.081249237060547
+    ],
+    "bbox_max": [
+      -7.190000057220459,
+      -1.6200000047683716,
+      17.71875
+    ]
+  },
+  {
+    "object": "V02_knee_R_adjuster_right",
+    "support": "V02_knee_R_elastic_band",
+    "min_surface_distance": 0.006353321485221386,
+    "median_surface_distance": 0.19327783584594727,
+    "p90_surface_distance": 0.33236315846443176,
+    "bbox_min": [
+      -6.904999732971191,
+      -1.7999999523162842,
+      19.575000762939453
+    ],
+    "bbox_max": [
+      -6.744999885559082,
+      -1.5,
+      20.424999237060547
+    ]
+  },
+  {
+    "object": "V02_knee_R_adjuster_right.001",
+    "support": "V02_knee_R_elastic_band.001",
+    "min_surface_distance": 0.0032633335795253515,
+    "median_surface_distance": 0.08551047742366791,
+    "p90_surface_distance": 0.13577306270599365,
+    "bbox_min": [
+      -6.904999732971191,
+      -1.7999999523162842,
+      16.975000381469727
+    ],
+    "bbox_max": [
+      -6.744999885559082,
+      -1.5,
+      17.82499885559082
+    ]
+  },
+  {
+    "object": "V02_knee_R_part_mark",
+    "support": "V02_knee_R_anatomical_cup",
+    "min_surface_distance": 5.914510984439403e-05,
+    "median_surface_distance": 0.038368210196495056,
+    "p90_surface_distance": 0.0685981884598732,
+    "bbox_min": [
+      -5.079750061035156,
+      -4.721999645233154,
+      19.497570037841797
+    ],
+    "bbox_max": [
+      -4.5343499183654785,
+      -4.7179999351501465,
+      19.686569213867188
+    ]
+  },
+  {
+    "object": "V02_pouch_backing_1",
+    "support": "V02_front_textile_envelope",
+    "min_surface_distance": 0.858467698097229,
+    "median_surface_distance": 1.736912488937378,
+    "p90_surface_distance": 2.00528883934021,
+    "bbox_min": [
+      2.799999952316284,
+      -6.75,
+      45.55000305175781
+    ],
+    "bbox_max": [
+      5.399999618530273,
+      -6.449999809265137,
+      49.25
+    ]
+  },
+  {
+    "object": "V02_utility_pouch_1",
+    "support": "V02_pouch_backing_1",
+    "min_surface_distance": 0.02625751495361328,
+    "median_surface_distance": 1.2199997901916504,
+    "p90_surface_distance": 1.4625930786132812,
+    "bbox_min": [
+      2.924999952316284,
+      -8.25,
+      45.80000305175781
+    ],
+    "bbox_max": [
+      5.274999618530273,
+      -6.649999618530273,
+      49.0
+    ]
+  },
+  {
+    "object": "V02_pouch_flap_1",
+    "support": "V02_utility_pouch_1",
+    "min_surface_distance": 0.05132896080613136,
+    "median_surface_distance": 0.18330439925193787,
+    "p90_surface_distance": 0.2314605414867401,
+    "bbox_min": [
+      2.9099998474121094,
+      -8.430000305175781,
+      47.61000061035156
+    ],
+    "bbox_max": [
+      5.289999961853027,
+      -8.229999542236328,
+      48.88999938964844
+    ]
+  },
+  {
+    "object": "V02_side_adjuster_1_cross",
+    "support": "V02_side_cummerbund_1",
+    "min_surface_distance": 0.15681809186935425,
+    "median_surface_distance": 0.39694544672966003,
+    "p90_surface_distance": 0.47463592886924744,
+    "bbox_min": [
+      6.474999904632568,
+      -2.6500000953674316,
+      49.269996643066406
+    ],
+    "bbox_max": [
+      7.325000286102295,
+      -2.3499999046325684,
+      49.43000030517578
+    ]
+  },
+  {
+    "object": "V02_side_adjuster_1_cross.001",
+    "support": "V02_side_cummerbund_1",
+    "min_surface_distance": 1.0637105703353882,
+    "median_surface_distance": 1.1890740394592285,
+    "p90_surface_distance": 1.280038833618164,
+    "bbox_min": [
+      6.474999904632568,
+      -2.6500000953674316,
+      50.869998931884766
+    ],
+    "bbox_max": [
+      7.325000286102295,
+      -2.3499999046325684,
+      51.03000259399414
+    ]
+  },
+  {
+    "object": "V02_side_adjuster_1_left",
+    "support": "V02_side_cummerbund_1",
+    "min_surface_distance": 0.37226593494415283,
+    "median_surface_distance": 1.1572932004928589,
+    "p90_surface_distance": 1.2366983890533447,
+    "bbox_min": [
+      6.394999980926514,
+      -2.6500000953674316,
+      49.35000228881836
+    ],
+    "bbox_max": [
+      6.554999828338623,
+      -2.3499999046325684,
+      50.95000076293945
+    ]
+  },
+  {
+    "object": "V02_side_adjuster_1_pin",
+    "support": "V02_side_cummerbund_1",
+    "min_surface_distance": 0.0016606731805950403,
+    "median_surface_distance": 0.8950004577636719,
+    "p90_surface_distance": 0.9228786826133728,
+    "bbox_min": [
+      6.840000152587891,
+      -2.68999981880188,
+      49.55000305175781
+    ],
+    "bbox_max": [
+      6.960000038146973,
+      -2.4700000286102295,
+      50.75
+    ]
+  },
+  {
+    "object": "V02_side_adjuster_1_right",
+    "support": "V02_side_cummerbund_1",
+    "min_surface_distance": 0.12423467636108398,
+    "median_surface_distance": 1.0966206789016724,
+    "p90_surface_distance": 1.1527079343795776,
+    "bbox_min": [
+      7.244999885559082,
+      -2.6500000953674316,
+      49.35000228881836
+    ],
+    "bbox_max": [
+      7.404999732971191,
+      -2.3499999046325684,
+      50.95000076293945
+    ]
+  },
+  {
+    "object": "V02_knee_L_adjuster_cross",
+    "support": "V02_knee_L_elastic_band",
+    "min_surface_distance": 0.2993625998497009,
+    "median_surface_distance": 1.043489933013916,
+    "p90_surface_distance": 1.1646372079849243,
+    "bbox_min": [
+      6.824999809265137,
+      -1.7999999523162842,
+      19.494998931884766
+    ],
+    "bbox_max": [
+      7.675000190734863,
+      -1.5,
+      19.654998779296875
+    ]
+  },
+  {
+    "object": "V02_knee_L_adjuster_cross.001",
+    "support": "V02_knee_L_elastic_band",
+    "min_surface_distance": 0.1947212964296341,
+    "median_surface_distance": 0.946501612663269,
+    "p90_surface_distance": 1.064327359199524,
+    "bbox_min": [
+      6.824999809265137,
+      -1.7999999523162842,
+      20.344999313354492
+    ],
+    "bbox_max": [
+      7.675000190734863,
+      -1.5,
+      20.5049991607666
+    ]
+  },
+  {
+    "object": "V02_knee_L_adjuster_cross.002",
+    "support": "V02_knee_L_elastic_band.001",
+    "min_surface_distance": 0.18117046356201172,
+    "median_surface_distance": 0.735986590385437,
+    "p90_surface_distance": 0.9283995628356934,
+    "bbox_min": [
+      6.824999809265137,
+      -1.7999999523162842,
+      16.895000457763672
+    ],
+    "bbox_max": [
+      7.675000190734863,
+      -1.5,
+      17.05500030517578
+    ]
+  },
+  {
+    "object": "V02_knee_L_adjuster_cross.003",
+    "support": "V02_knee_L_elastic_band.001",
+    "min_surface_distance": 0.09281238913536072,
+    "median_surface_distance": 0.7917271256446838,
+    "p90_surface_distance": 0.9377321600914001,
+    "bbox_min": [
+      6.824999809265137,
+      -1.7999999523162842,
+      17.7450008392334
+    ],
+    "bbox_max": [
+      7.675000190734863,
+      -1.5,
+      17.905000686645508
+    ]
+  },
+  {
+    "object": "V02_knee_L_adjuster_left",
+    "support": "V02_knee_L_elastic_band",
+    "min_surface_distance": 0.12022463977336884,
+    "median_surface_distance": 0.29722505807876587,
+    "p90_surface_distance": 0.42221692204475403,
+    "bbox_min": [
+      6.744999885559082,
+      -1.7999999523162842,
+      19.575000762939453
+    ],
+    "bbox_max": [
+      6.904999732971191,
+      -1.5,
+      20.424999237060547
+    ]
+  },
+  {
+    "object": "V02_knee_L_adjuster_left.001",
+    "support": "V02_knee_L_elastic_band.001",
+    "min_surface_distance": 0.050120759755373,
+    "median_surface_distance": 0.246810644865036,
+    "p90_surface_distance": 0.4236299693584442,
+    "bbox_min": [
+      6.744999885559082,
+      -1.7999999523162842,
+      16.975000381469727
+    ],
+    "bbox_max": [
+      6.904999732971191,
+      -1.5,
+      17.82499885559082
+    ]
+  },
+  {
+    "object": "V02_knee_L_adjuster_pin",
+    "support": "V02_knee_L_elastic_band",
+    "min_surface_distance": 0.5746022462844849,
+    "median_surface_distance": 0.710888147354126,
+    "p90_surface_distance": 0.807949423789978,
+    "bbox_min": [
+      7.190000057220459,
+      -1.840000033378601,
+      19.681249618530273
+    ],
+    "bbox_max": [
+      7.309999942779541,
+      -1.6200000047683716,
+      20.318750381469727
+    ]
+  },
+  {
+    "object": "V02_knee_L_adjuster_pin.001",
+    "support": "V02_knee_L_elastic_band.001",
+    "min_surface_distance": 0.4484733045101166,
+    "median_surface_distance": 0.5670289397239685,
+    "p90_surface_distance": 0.6949775815010071,
+    "bbox_min": [
+      7.190000057220459,
+      -1.840000033378601,
+      17.081249237060547
+    ],
+    "bbox_max": [
+      7.309999942779541,
+      -1.6200000047683716,
+      17.71875
+    ]
+  },
+  {
+    "object": "V02_knee_L_adjuster_right",
+    "support": "V02_knee_L_elastic_band",
+    "min_surface_distance": 0.920259416103363,
+    "median_surface_distance": 1.091102123260498,
+    "p90_surface_distance": 1.2161054611206055,
+    "bbox_min": [
+      7.595000267028809,
+      -1.7999999523162842,
+      19.575000762939453
+    ],
+    "bbox_max": [
+      7.755000114440918,
+      -1.5,
+      20.424999237060547
+    ]
+  },
+  {
+    "object": "V02_knee_L_adjuster_right.001",
+    "support": "V02_knee_L_elastic_band.001",
+    "min_surface_distance": 0.7168041467666626,
+    "median_surface_distance": 0.8868067860603333,
+    "p90_surface_distance": 0.9930337071418762,
+    "bbox_min": [
+      7.595000267028809,
+      -1.7999999523162842,
+      16.975000381469727
+    ],
+    "bbox_max": [
+      7.755000114440918,
+      -1.5,
+      17.82499885559082
+    ]
+  },
+  {
+    "object": "V02_knee_L_part_mark",
+    "support": "V02_knee_L_anatomical_cup",
+    "min_surface_distance": 5.914510984439403e-05,
+    "median_surface_distance": 0.038367513567209244,
+    "p90_surface_distance": 0.06859773397445679,
+    "bbox_min": [
+      3.8202500343322754,
+      -4.721999645233154,
+      19.497570037841797
+    ],
+    "bbox_max": [
+      4.365650177001953,
+      -4.7179999351501465,
+      19.686569213867188
+    ]
+  },
+  {
+    "object": "V02_unit_mark",
+    "support": "V02_id_patch",
+    "min_surface_distance": 0.018000125885009766,
+    "median_surface_distance": 0.021999835968017578,
+    "p90_surface_distance": 0.021999835968017578,
+    "bbox_min": [
+      0.13311000168323517,
+      -6.911999702453613,
+      57.44613265991211
+    ],
+    "bbox_max": [
+      1.5529701709747314,
+      -6.9079999923706055,
+      57.74713134765625
+    ]
+  },
+  {
+    "object": "V02_id_patch",
+    "support": "V02_front_multicurve_insert",
+    "min_surface_distance": 0.14960190653800964,
+    "median_surface_distance": 0.5798454284667969,
+    "p90_surface_distance": 0.7655124664306641,
+    "bbox_min": [
+      -0.20000004768371582,
+      -6.889999866485596,
+      57.17499923706055
+    ],
+    "bbox_max": [
+      3.5,
+      -6.730000019073486,
+      58.22500228881836
+    ]
+  },
+  {
+    "object": "V02_terminal_label",
+    "support": "V02_terminal_case",
+    "min_surface_distance": 0.09850914776325226,
+    "median_surface_distance": 0.11581278592348099,
+    "p90_surface_distance": 0.14827358722686768,
+    "bbox_min": [
+      -2.9851999282836914,
+      -7.701999664306641,
+      57.0
+    ],
+    "bbox_max": [
+      -2.5348000526428223,
+      -7.697999954223633,
+      57.13639831542969
+    ]
+  },
+  {
+    "object": "V02_terminal_mount",
+    "support": "V02_front_multicurve_insert",
+    "min_surface_distance": 0.054852962493896484,
+    "median_surface_distance": 0.40602031350135803,
+    "p90_surface_distance": 0.7574103474617004,
+    "bbox_min": [
+      -3.75,
+      -6.965000152587891,
+      53.95000076293945
+    ],
+    "bbox_max": [
+      -1.25,
+      -6.614999771118164,
+      57.45000076293945
+    ]
+  },
+  {
+    "object": "V03_helmet_sensor_rail",
+    "support": "army_male_04_stahlhelm_04_male",
+    "min_surface_distance": 0.0032215057872235775,
+    "median_surface_distance": 0.3150591254234314,
+    "p90_surface_distance": 0.521196722984314,
+    "bbox_min": [
+      -3.846254825592041,
+      -2.875,
+      68.96000671386719
+    ],
+    "bbox_max": [
+      -3.6162548065185547,
+      -0.5250000953674316,
+      69.63999938964844
+    ]
+  },
+  {
+    "object": "army_male_04_officer_holster",
+    "support": "army_male_04_officer_belt",
+    "min_surface_distance": 0.0023097123485058546,
+    "median_surface_distance": 1.6818090677261353,
+    "p90_surface_distance": 2.433922290802002,
+    "bbox_min": [
+      -9.72573184967041,
+      -3.0627810955047607,
+      34.941829681396484
+    ],
+    "bbox_max": [
+      -6.067389965057373,
+      4.077175140380859,
+      44.668540954589844
+    ]
+  }
+]
+Blender 4.5.9 LTS (hash 8bf95cbd38d1 built 2026-04-21 01:31:15)
+Read blend: "/home/user/design/v03/human_engineering_v03.blend"
+
+Blender quit

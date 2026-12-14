@@ -1,0 +1,14 @@
+"EyeRefract"
+{
+	"$Iris" "models/IFFY/Outlast/Swat/eyeball_2"
+            "$AmbientOcclTexture" "engine/eye-extra"
+            "$Envmap" "engine/eye-reflection-cubemap-"
+            "$CorneaTexture" "models/IFFY/Outlast/Swat/eye-cornea"
+	"$halflambert" "1"
+
+	"$AmbientOcclColor" "[0.33, 0.33, 0.33]"// Default 0.33, 0.33, 0.33
+	"$CorneaBumpStrength" "1"// Default 1.0
+	// These effects are only available in ps.2.0b and later
+	"$RaytraceSphere" "1"				// Default 1 - Enables raytracing in the pixel shader to make the eyeball look round
+	"$SphereTexkillCombo" "1"			// Default 1 - Enables killing pixels that don't ray-intersect the sphere
+}

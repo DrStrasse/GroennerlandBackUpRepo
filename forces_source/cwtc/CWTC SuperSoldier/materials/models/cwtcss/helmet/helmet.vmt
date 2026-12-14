@@ -1,0 +1,33 @@
+"VertexlitGeneric"
+{
+	$basetexture "models/cwtcss/helmet/T_Imperial_Deathtrooper_01_Helmet_C"
+	"$bumpmap" "models/cwtcss/helmet/T_Imperial_Deathtrooper_01_Helmet_N"
+
+	$phongexponenttexture "models/cwtcss/helmet/T_Imperial_Deathtrooper_01_Helmet_Exponent"
+
+	"$blendTintByBaseAlpha"	"1"
+
+	"$phong" "1"
+	"$phongboost"	"19.9934895"
+
+	"$phongfresnelranges"	"[0.05 0.115 0.945]"
+
+	"$phongdisablehalflambert"	"1"
+
+    	$rimlight 1
+   	 $rimlightexponent       2
+    	$rimlightboost          .2
+    	$rimmask 0
+
+	"$envmap" "env_cubemap"
+	"$normalmapalphaenvmapmask"		"1"
+	"$envmapfresnel"	"1"
+
+	"$envmaptint"		"[.5 .5 .5]"
+
+	$detail "models/cwtcss/helmet/T_Imperial_Deathtrooper_01_Helmet_E"
+    	$detailblendmode 5
+    	$detailblendfactor 3
+   	$detailscale 1
+
+}

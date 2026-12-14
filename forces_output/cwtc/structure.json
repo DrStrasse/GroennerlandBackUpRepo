@@ -1,0 +1,435 @@
+{
+  "package": "cwtc",
+  "models": [
+    {
+      "id": "cwtc_cwtc_supersoldierv2",
+      "qc": "CWTC SuperSoldier/models/cwtcssv2/CWTC_SupSol_dec/CWTC_SuperSoldierv2.qc",
+      "bodygroups": {
+        "Body": [
+          "CWTC_SS_Body.smd",
+          "CWTC_SS_Body2.smd",
+          "CWTC_SS_Body3.smd"
+        ],
+        "Head": [
+          "CWTC_SS_Head.smd"
+        ],
+        "helmet": [
+          null,
+          "CWTC_SS_Shtalhelm.smd",
+          "Helmet_Gasmask.smd",
+          "Helmet.smd"
+        ],
+        "MP Armband": [
+          null,
+          "MP_Armband.smd"
+        ],
+        "Back Power": [
+          null,
+          "Back_SS_Power.smd"
+        ],
+        "Radio": [
+          null,
+          "Radio.smd"
+        ],
+        "Badges": [
+          null,
+          "MP_Badge.smd",
+          "Gestapo_Badge.smd",
+          "Army_Badge.smd"
+        ]
+      },
+      "reference": {
+        "Body": "CWTC_SS_Body.smd",
+        "Head": "CWTC_SS_Head.smd",
+        "helmet": "Helmet_Gasmask.smd",
+        "MP Armband": null,
+        "Back Power": "Back_SS_Power.smd",
+        "Radio": "Radio.smd",
+        "Badges": "Army_Badge.smd"
+      },
+      "skinfamilies": [
+        [
+          "id_2_d_clean_grey",
+          "id_3_d_clean_grey",
+          "Helmet"
+        ],
+        [
+          "id_2_d_clean",
+          "id_3_d_clean",
+          "helmet_3"
+        ]
+      ],
+      "meshes": [
+        {
+          "smd": "eyeball.smd",
+          "group": "Base",
+          "vertices": 210,
+          "triangles": 398,
+          "materials": [
+            "eyeball_r",
+            "eyeball_l"
+          ]
+        },
+        {
+          "smd": "CWTC_SS_Body.smd",
+          "group": "Body",
+          "vertices": 7349,
+          "triangles": 14422,
+          "materials": [
+            "id_2_d_clean",
+            "id_3_d_clean"
+          ]
+        },
+        {
+          "smd": "CWTC_SS_Body2.smd",
+          "group": "Body",
+          "vertices": 7349,
+          "triangles": 14422,
+          "materials": [
+            "id_2_d_clean_grey",
+            "id_3_d_clean_grey"
+          ]
+        },
+        {
+          "smd": "CWTC_SS_Body3.smd",
+          "group": "Body",
+          "vertices": 7349,
+          "triangles": 14422,
+          "materials": [
+            "id_2_d_clean_black",
+            "id_3_d_clean_black"
+          ]
+        },
+        {
+          "smd": "CWTC_SS_Head.smd",
+          "group": "Head",
+          "vertices": 8129,
+          "triangles": 15281,
+          "materials": [
+            "helmet_d_clean",
+            "skull",
+            "swat_head_d"
+          ]
+        },
+        {
+          "smd": "CWTC_SS_Shtalhelm.smd",
+          "group": "helmet",
+          "vertices": 516,
+          "triangles": 1020,
+          "materials": [
+            "waffen_gear"
+          ]
+        },
+        {
+          "smd": "Helmet_Gasmask.smd",
+          "group": "helmet",
+          "vertices": 1532,
+          "triangles": 2964,
+          "materials": [
+            "Gear_Elite"
+          ]
+        },
+        {
+          "smd": "Helmet.smd",
+          "group": "helmet",
+          "vertices": 2439,
+          "triangles": 4408,
+          "materials": [
+            "Helmet",
+            "Helmet_Metal"
+          ]
+        },
+        {
+          "smd": "MP_Armband.smd",
+          "group": "MP Armband",
+          "vertices": 504,
+          "triangles": 1008,
+          "materials": [
+            "MP_Armband"
+          ],
+          "weight_totals": {
+            "NPCMedium-R-UpperArm": 504.0
+          },
+          "bounds_min": [
+            -18.14239501953125,
+            -3.809915065765381,
+            52.32887268066406
+          ],
+          "bounds_max": [
+            -10.346454620361328,
+            5.185263156890869,
+            62.88663864135742
+          ]
+        },
+        {
+          "smd": "Back_SS_Power.smd",
+          "group": "Back Power",
+          "vertices": 2543,
+          "triangles": 4954,
+          "materials": [
+            "Gear_Elite",
+            "Glow_Elite"
+          ]
+        },
+        {
+          "smd": "Radio.smd",
+          "group": "Radio",
+          "vertices": 6327,
+          "triangles": 12031,
+          "materials": [
+            "buttons00",
+            "radio_plastic",
+            "plastic_shiny",
+            "glass",
+            "buttons1",
+            "buttons4",
+            "buttons2",
+            "holes",
+            "illum_screen",
+            "plastic_2"
+          ]
+        },
+        {
+          "smd": "MP_Badge.smd",
+          "group": "Badges",
+          "vertices": 95,
+          "triangles": 161,
+          "materials": [
+            "MP_Badge"
+          ]
+        },
+        {
+          "smd": "Gestapo_Badge.smd",
+          "group": "Badges",
+          "vertices": 95,
+          "triangles": 161,
+          "materials": [
+            "Gestapo_Badge"
+          ]
+        },
+        {
+          "smd": "Army_Badge.smd",
+          "group": "Badges",
+          "vertices": 95,
+          "triangles": 161,
+          "materials": [
+            "Army_Badge"
+          ]
+        }
+      ],
+      "bones": 75,
+      "base_smds": [
+        "eyeball.smd"
+      ]
+    }
+  ],
+  "materials": {
+    "Army_Badge": {
+      "vmt": "models/cwtcss/Army_Badge.vmt",
+      "diffuse": "models\\cwtcss/Army_Badge",
+      "diffuse_found": true,
+      "normal": "models\\cwtcss\\bage_n",
+      "normal_found": true
+    },
+    "buttons00": {
+      "vmt": "models/cwtcss/radio/buttons00.vmt",
+      "diffuse": "models/cwtcss/Radio/button",
+      "diffuse_found": true
+    },
+    "buttons1": {
+      "vmt": "models/cwtcss/radio/buttons1.vmt",
+      "diffuse": "models/cwtcss/Radio/button",
+      "diffuse_found": true,
+      "emission_preview": true
+    },
+    "buttons2": {
+      "vmt": "models/cwtcss/radio/buttons2.vmt",
+      "diffuse": "models/cwtcss/Radio/buttons2",
+      "diffuse_found": true
+    },
+    "buttons4": {
+      "vmt": "models/cwtcss/radio/buttons4.vmt",
+      "diffuse": "models\\cwtcss/Radio/buttons4",
+      "diffuse_found": true
+    },
+    "eyeball_l": {
+      "vmt": "models/cwtcss/eyeball_l.vmt",
+      "iris": "models/CWTCSS/eyeball",
+      "iris_found": true,
+      "eye_preview": "Original iris texture; approximate model-space projection, not full EyeRefract."
+    },
+    "eyeball_r": {
+      "vmt": "models/cwtcss/eyeball_r.vmt",
+      "iris": "models/CWTCSS/eyeball",
+      "iris_found": true,
+      "eye_preview": "Original iris texture; approximate model-space projection, not full EyeRefract."
+    },
+    "Gear_Elite": {
+      "vmt": "models/cwtcss/shtalhelm/gear_elite.vmt",
+      "diffuse": "models\\cwtcss\\shtalhelm/Gear_Elite",
+      "diffuse_found": true,
+      "normal": "models\\cwtcss\\shtalhelm/Gear_Elite_Normal",
+      "normal_found": true
+    },
+    "Gestapo_Badge": {
+      "vmt": "models/cwtcss/Gestapo_Badge.vmt",
+      "diffuse": "models\\cwtcss/Gestapo_Badge",
+      "diffuse_found": true,
+      "normal": "models\\cwtcss\\bage_n",
+      "normal_found": true
+    },
+    "glass": {
+      "vmt": "models/cwtcss/radio/glass.vmt",
+      "diffuse": "models/cwtcss/radio/trans",
+      "diffuse_found": true
+    },
+    "Glow_Elite": {
+      "vmt": "models/cwtcss/glow_elite.vmt",
+      "diffuse": "models/cwtcss/Glow_Elite",
+      "diffuse_found": true,
+      "emission_preview": true,
+      "additive_preview": true
+    },
+    "Helmet": {
+      "vmt": "models/cwtcss/helmet/helmet.vmt",
+      "diffuse": "models/cwtcss/helmet/T_Imperial_Deathtrooper_01_Helmet_C",
+      "diffuse_found": true,
+      "normal": "models/cwtcss/helmet/T_Imperial_Deathtrooper_01_Helmet_N",
+      "normal_found": true
+    },
+    "helmet_3": {
+      "vmt": "models/cwtcss/helmet/helmet_3.vmt",
+      "diffuse": "models\\cwtcss\\helmet/T_Imperial_Deathtrooper_03_Helmet_C",
+      "diffuse_found": true,
+      "normal": "models\\cwtcss\\helmet/T_Imperial_Deathtrooper_01_Helmet_N",
+      "normal_found": true
+    },
+    "helmet_d_clean": {
+      "vmt": "models/cwtcss/helmet_d_clean.vmt",
+      "diffuse": "models/CWTCSS/helmet_D_clean",
+      "diffuse_found": true,
+      "normal": "models/CWTCSS/helmet_N_2",
+      "normal_found": true
+    },
+    "Helmet_Metal": {
+      "vmt": "models/cwtcss/helmet/helmet_metal.vmt",
+      "diffuse": "models\\cwtcss\\helmet/T_Imperial_Deathtrooper_01_Helmet_C",
+      "diffuse_found": true,
+      "normal": "models\\cwtcss\\helmetT_Imperial_Deathtrooper_01_Helmet_N",
+      "normal_found": true,
+      "normal_resolution_note": "Original VMT missing slash after helmet. In Blender linked original helmet/t_imperial_deathtrooper_01_helmet_n.vtf. Source VMT unchanged."
+    },
+    "holes": {
+      "vmt": "models/cwtcss/radio/holes.vmt",
+      "diffuse": "models/cwtcss/Radio/plastic_Base_Color",
+      "diffuse_found": true,
+      "normal": "models/cwtcss/Radio/qwe",
+      "normal_found": true
+    },
+    "id_2_d_clean": {
+      "vmt": "models/cwtcss/id_2_d_clean.vmt",
+      "diffuse": "models/CWTCSS/ID_2_D_clean",
+      "diffuse_found": true,
+      "normal": "models/CWTCSS/ID_2_N_2",
+      "normal_found": true
+    },
+    "id_2_d_clean_black": {
+      "vmt": "models/cwtcss/id_2_d_clean_black.vmt",
+      "diffuse": "models/CWTCSS/ID_2_D_clean_black",
+      "diffuse_found": true,
+      "normal": "models/CWTCSS/ID_2_N_2",
+      "normal_found": true
+    },
+    "id_2_d_clean_grey": {
+      "vmt": "models/cwtcss/id_2_d_clean_grey.vmt",
+      "diffuse": "models/CWTCSS/ID_2_D_clean_grey",
+      "diffuse_found": true,
+      "normal": "models/CWTCSS/ID_2_N_2",
+      "normal_found": true
+    },
+    "id_3_d_clean": {
+      "vmt": "models/cwtcss/id_3_d_clean.vmt",
+      "diffuse": "models/CWTCSS/ID_3_D_clean",
+      "diffuse_found": true,
+      "normal": "models/CWTCSS/id_3_N_2",
+      "normal_found": true
+    },
+    "id_3_d_clean_black": {
+      "vmt": "models/cwtcss/id_3_d_clean_black.vmt",
+      "diffuse": "models/CWTCSS/ID_3_D_clean_black",
+      "diffuse_found": true,
+      "normal": "models/CWTCSS/ID_3_N_2",
+      "normal_found": true
+    },
+    "id_3_d_clean_grey": {
+      "vmt": "models/cwtcss/id_3_d_clean_grey.vmt",
+      "diffuse": "models/CWTCSS/ID_3_D_clean_grey",
+      "diffuse_found": true,
+      "normal": "models/CWTCSS/ID_3_N_2",
+      "normal_found": true
+    },
+    "illum_screen": {
+      "vmt": "models/cwtcss/radio/illum_screen.vmt",
+      "diffuse": "models/cwtcss/Radio/digital",
+      "diffuse_found": true,
+      "emission_preview": true
+    },
+    "MP_Armband": {
+      "vmt": "models/cwtcss/MP_Armband.vmt",
+      "diffuse": "models/cwtcss\\MP_Armband",
+      "diffuse_found": true
+    },
+    "MP_Badge": {
+      "vmt": "models/cwtcss/MP_Badge.vmt",
+      "diffuse": "models\\cwtcss/MP_Badge",
+      "diffuse_found": true,
+      "normal": "models\\cwtcss\\bage_n",
+      "normal_found": true
+    },
+    "plastic_2": {
+      "vmt": "models/cwtcss/radio/plastic_2.vmt",
+      "diffuse": "models/cwtcss/Radio/plastic_Base_Color",
+      "diffuse_found": true,
+      "normal": "models/cwtcss/Radio/rip",
+      "normal_found": true
+    },
+    "plastic_shiny": {
+      "vmt": "models/cwtcss/radio/plastic_shiny.vmt",
+      "diffuse": "models/cwtcss/Radio/plastic2_Base_Color",
+      "diffuse_found": true
+    },
+    "radio_plastic": {
+      "vmt": "models/cwtcss/radio/radio_plastic.vmt",
+      "diffuse": "models/cwtcss/Radio/plastic_Base_Color",
+      "diffuse_found": true,
+      "normal": "models/cwtcss/Radio/plastic_Normal",
+      "normal_found": true
+    },
+    "skull": {
+      "vmt": "models/cwtcss/skull.vmt",
+      "diffuse": "models\\CWTCSS\\Skull",
+      "diffuse_found": true,
+      "normal": "models\\CWTCSS\\Skull_N",
+      "normal_found": true
+    },
+    "swat_head_d": {
+      "vmt": "models/cwtcss/swat_head_d.vmt",
+      "diffuse": "models/CWTCSS/Swat_head_D",
+      "diffuse_found": true,
+      "normal": "models/CWTCSS/Swat_head_N",
+      "normal_found": true
+    },
+    "waffen_gear": {
+      "vmt": "models/cwtcss/shtalhelm/waffen_gear.vmt",
+      "diffuse": "models\\CWTCSS\\Shtalhelm\\waffen_gear",
+      "diffuse_found": true,
+      "normal": "models\\CWTCSS\\Shtalhelm\\CWTC_waffengear",
+      "normal_found": true
+    }
+  },
+  "notes": [
+    "Reference renders are selected existing bodygroups, not QC defaults.",
+    "Blender Principled adaptation, not full Source shader parity.",
+    "VTA/physics/animation not imported; original files retained."
+  ]
+}

@@ -1,0 +1,14 @@
+VertexLitGeneric
+{
+	$basetexture "models/head/m38formal_waffenss_s1_col"
+	$bumpmap "models/head/m38formal_waffenss_s1_nml"
+
+	$envmap "env_cubemap"
+	$normalmapalphaenvmapmask 1
+	$envmaptint "[0.05 0.05 0.05]"
+
+	$phong 1
+	$phongfresnelranges "[0.5 0.75 1]"
+	$phongexponent 7
+	$phongboost 1.86
+}

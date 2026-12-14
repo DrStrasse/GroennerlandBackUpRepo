@@ -1,0 +1,30 @@
+MESH cwtc_cwtc_supersoldierv2_Army_Badge Army_Badge.smd ['Army_Badge'] False
+MESH cwtc_cwtc_supersoldierv2_Back_SS_Power Back_SS_Power.smd ['Gear_Elite', 'Glow_Elite'] False
+MESH cwtc_cwtc_supersoldierv2_CWTC_SS_Body CWTC_SS_Body.smd ['id_2_d_clean', 'id_3_d_clean'] False
+MESH cwtc_cwtc_supersoldierv2_CWTC_SS_Body2 CWTC_SS_Body2.smd ['id_2_d_clean_grey', 'id_3_d_clean_grey'] True
+MESH cwtc_cwtc_supersoldierv2_CWTC_SS_Body3 CWTC_SS_Body3.smd ['id_2_d_clean_black', 'id_3_d_clean_black'] True
+MESH cwtc_cwtc_supersoldierv2_CWTC_SS_Head CWTC_SS_Head.smd ['helmet_d_clean', 'skull', 'swat_head_d'] False
+MESH cwtc_cwtc_supersoldierv2_CWTC_SS_Shtalhelm CWTC_SS_Shtalhelm.smd ['waffen_gear'] True
+MESH cwtc_cwtc_supersoldierv2_eyeball eyeball.smd ['cwtc_cwtc_supersoldierv2_eyeball_r_preview', 'cwtc_cwtc_supersoldierv2_eyeball_l_preview'] False
+MESH cwtc_cwtc_supersoldierv2_Gestapo_Badge Gestapo_Badge.smd ['Gestapo_Badge'] True
+MESH cwtc_cwtc_supersoldierv2_Helmet Helmet.smd ['Helmet', 'Helmet_Metal'] True
+MESH cwtc_cwtc_supersoldierv2_Helmet_Gasmask Helmet_Gasmask.smd ['Gear_Elite'] False
+MESH cwtc_cwtc_supersoldierv2_MP_Armband MP_Armband.smd ['MP_Armband'] True
+MESH cwtc_cwtc_supersoldierv2_MP_Badge MP_Badge.smd ['MP_Badge'] True
+MESH cwtc_cwtc_supersoldierv2_Radio Radio.smd ['buttons00', 'radio_plastic', 'plastic_shiny', 'glass', 'buttons1', 'buttons4', 'buttons2', 'holes', 'illum_screen', 'plastic_2'] False
+BONES cwtc_cwtc_supersoldierv2_rig ['SMDImport', 'NPCMedium-Pelvis', 'NPCMedium-Spine', 'NPCMedium-Spine1', 'NPCMedium-Spine2', 'NPCMedium-Spine3', 'NPCMedium-Neck', 'NPCMedium-Head', 'LeftBrow_Out', 'Left_Nostral', 'Jaw_End', 'RightCheek', 'Jaw', 'NPCMedium-R-Clavicle', 'NPCMedium-R-UpperArm', 'NPCMedium-R-Forearm', 'ValveBiped.Bip01_R_Hand', 'ValveBiped.Bip01_R_Finger0', 'ValveBiped.Bip01_R_Finger01', 'ValveBiped.Bip01_R_Finger02', 'ValveBiped.Bip01_R_Finger1', 'ValveBiped.Bip01_R_Finger11', 'ValveBiped.Bip01_R_Finger12', 'ValveBiped.Bip01_R_Finger2', 'ValveBiped.Bip01_R_Finger21', 'ValveBiped.Bip01_R_Finger22', 'ValveBiped.Bip01_R_Finger3', 'ValveBiped.Bip01_R_Finger31', 'ValveBiped.Bip01_R_Finger32', 'ValveBiped.Bip01_R_Finger4', 'ValveBiped.Bip01_R_Finger41', 'ValveBiped.Bip01_R_Finger42', 'NPCMedium-R-ForeTwist1', 'NPCMedium-R-ForeTwist', 'NPCMedium-RUpArmTwist', 'NPCMedium-RUpArmTwist1', 'NPCMedium-L-Clavicle', 'NPCMedium-L-UpperArm', 'NPCMedium-L-Forearm', 'ValveBiped.Bip01_L_Hand', 'ValveBiped.Bip01_L_Finger0', 'ValveBiped.Bip01_L_Finger01', 'ValveBiped.Bip01_L_Finger02', 'ValveBiped.Bip01_L_Finger1', 'ValveBiped.Bip01_L_Finger11', 'ValveBiped.Bip01_L_Finger12', 'ValveBiped.Bip01_L_Finger2', 'ValveBiped.Bip01_L_Finger21', 'ValveBiped.Bip01_L_Finger22', 'ValveBiped.Bip01_L_Finger3', 'ValveBiped.Bip01_L_Finger31', 'ValveBiped.Bip01_L_Finger32', 'ValveBiped.Bip01_L_Finger4', 'ValveBiped.Bip01_L_Finger41', 'ValveBiped.Bip01_L_Finger42', 'NPCMedium-L-ForeTwist1', 'NPCMedium-L-ForeTwist', 'NPCMedium-LUpArmTwist', 'NPCMedium-LUpArmTwist1', 'NPCMedium-L-Thigh', 'NPCMedium-L-Calf', 'NPCMedium-L-Foot', 'NPCMedium-L-Toe0', 'NPCMedium-LCalfTwist1', 'NPCMedium-LCalfTwist', 'NPCMedium-LThighTwist', 'NPCMedium-LThighTwist1', 'NPCMedium-R-Thigh', 'NPCMedium-R-Calf', 'NPCMedium-R-Foot', 'NPCMedium-R-Toe0', 'NPCMedium-RCalfTwist1', 'NPCMedium-RCalfTwist', 'NPCMedium-RThighTwist1', 'NPCMedium-RThighTwist']
+MESH Studio floor None ['Studio floor'] False
+BODY 12 [(-7.92, 7.92), (-2.83, 5.2), (11.41, 12.58)]
+BODY 20 [(-7.68, 7.68), (-4.18, 4.12), (19.45, 20.38)]
+BODY 30 [(-7.66, 7.66), (-7.52, 3.51), (29.41, 30.59)]
+BODY 40 [(-7.57, 7.57), (-7.23, 7.86), (39.54, 40.6)]
+BODY 45 [(-7.35, 7.35), (-7.36, 6.1), (44.42, 45.58)]
+BODY 50 [(-7.6, 7.6), (-9.02, 4.81), (49.45, 50.59)]
+BODY 55 [(-7.94, 7.94), (-7.97, 4.11), (54.43, 55.6)]
+BODY 60 [(-7.88, 7.88), (-6.99, 7.21), (59.48, 60.55)]
+BODY 63 [(-7.98, 7.98), (-5.06, 5.91), (62.4, 63.6)]
+BODY 65 [(-7.55, 7.5), (-2.01, 4.36), (64.41, 65.57)]
+Blender 4.5.9 LTS (hash 8bf95cbd38d1 built 2026-04-21 01:31:15)
+Read blend: "/home/user/forces_output/cwtc/cwtc_workbench.blend"
+
+Blender quit

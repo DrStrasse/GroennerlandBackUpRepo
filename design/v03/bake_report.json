@@ -1,0 +1,23 @@
+{
+  "status": "done",
+  "resolution": [
+    2048,
+    2048
+  ],
+  "maps": [
+    "basecolor",
+    "normal_OpenGL",
+    "roughness",
+    "metallic"
+  ],
+  "vertices": 32836,
+  "triangles": 59196,
+  "uv": "EquipmentAtlasUV",
+  "scope": "new equipment only; current detailed mesh, not final lowpoly",
+  "normal_convention": "OpenGL tangent; Source conversion and VTF/VMT still needed",
+  "limits": [
+    "Not high-poly to low-poly selected-to-active baking.",
+    "No Source compilation or GMod validation.",
+    "Atlas proof branch omits chin-strap facial corrective shape keys; engineering scene preserves them."
+  ]
+}

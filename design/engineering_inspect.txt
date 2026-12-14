@@ -1,0 +1,309 @@
+RIG army_male_04_rig loc (0.0, 0.0, 0.0) scale (1.0, 1.0, 1.0)
+BONE ValveBiped.Bip01_Pelvis H (0.0, -0.534, 38.567) T (0.0, -0.534, 38.775) P 
+BONE ValveBiped.Bip01_Spine H (0.0, 2.448, 41.912) T (-0.0, 2.241, 41.929) P ValveBiped.Bip01_Pelvis
+BONE ValveBiped.Bip01_Spine1 H (0.0, 2.78, 45.894) T (0.0, 2.573, 45.917) P ValveBiped.Bip01_Spine
+BONE ValveBiped.Bip01_Spine2 H (0.0, 3.174, 49.392) T (0.0, 2.966, 49.395) P ValveBiped.Bip01_Spine1
+BONE ValveBiped.Bip01_Spine4 H (0.0, 3.305, 58.313) T (0.0, 3.1, 58.277) P ValveBiped.Bip01_Spine2
+BONE ValveBiped.Bip01_Neck1 H (0.0, 2.74, 61.571) T (0.0, 2.914, 61.684) P ValveBiped.Bip01_Spine4
+BONE ValveBiped.Bip01_Head1 H (0.0, 0.773, 64.588) T (0.0, 0.978, 64.624) P ValveBiped.Bip01_Neck1
+BONE ValveBiped.forward H (-0.0, -2.527, 66.042) T (0.208, -2.527, 66.042) P ValveBiped.Bip01_Head1
+BONE ValveBiped.Bip01_R_Clavicle H (-1.938, 1.99, 60.175) T (-1.996, 1.975, 60.374) P ValveBiped.Bip01_Spine4
+BONE ValveBiped.Bip01_R_UpperArm H (-7.724, 1.956, 58.485) T (-7.718, 2.164, 58.492) P ValveBiped.Bip01_R_Clavicle
+BONE ValveBiped.Bip01_R_Forearm H (-15.264, 2.505, 49.565) T (-15.266, 2.714, 49.563) P ValveBiped.Bip01_R_UpperArm
+BONE ValveBiped.Bip01_R_Hand H (-22.677, 2.352, 40.798) T (-22.83, 2.354, 40.938) P ValveBiped.Bip01_R_Forearm
+BONE ValveBiped.Anim_Attachment_RH H (-23.218, 2.395, 37.668) T (-23.223, 2.187, 37.666) P ValveBiped.Bip01_R_Hand
+BONE ValveBiped.Bip01_R_Finger4 H (-25.155, 3.631, 37.872) T (-25.338, 3.73, 37.863) P ValveBiped.Bip01_R_Hand
+BONE ValveBiped.Bip01_R_Finger41 H (-24.972, 3.847, 36.591) T (-25.125, 3.951, 36.496) P ValveBiped.Bip01_R_Finger4
+BONE ValveBiped.Bip01_R_Finger42 H (-24.603, 3.815, 35.962) T (-24.726, 3.914, 35.827) P ValveBiped.Bip01_R_Finger41
+BONE ValveBiped.Bip01_R_Finger3 H (-25.363, 2.872, 37.927) T (-25.568, 2.909, 37.916) P ValveBiped.Bip01_R_Hand
+BONE ValveBiped.Bip01_R_Finger31 H (-25.254, 3.007, 36.398) T (-25.448, 3.047, 36.336) P ValveBiped.Bip01_R_Finger3
+BONE ValveBiped.Bip01_R_Finger32 H (-24.882, 3.064, 35.262) T (-25.031, 3.104, 35.124) P ValveBiped.Bip01_R_Finger31
+BONE ValveBiped.Bip01_R_Finger2 H (-25.269, 2.008, 37.894) T (-25.474, 1.995, 37.925) P ValveBiped.Bip01_R_Hand
+BONE ValveBiped.Bip01_R_Finger21 H (-25.529, 2.077, 36.196) T (-25.733, 2.067, 36.151) P ValveBiped.Bip01_R_Finger2
+BONE ValveBiped.Bip01_R_Finger22 H (-25.274, 2.159, 35.017) T (-25.462, 2.153, 34.929) P ValveBiped.Bip01_R_Finger21
+BONE ValveBiped.Bip01_R_Finger1 H (-25.2, 1.107, 37.836) T (-25.392, 1.039, 37.878) P ValveBiped.Bip01_R_Hand
+BONE ValveBiped.Bip01_R_Finger11 H (-25.557, 1.065, 36.155) T (-25.752, 1.0, 36.122) P ValveBiped.Bip01_R_Finger1
+BONE ValveBiped.Bip01_R_Finger12 H (-25.413, 1.176, 35.07) T (-25.596, 1.117, 34.989) P ValveBiped.Bip01_R_Finger11
+BONE ValveBiped.Bip01_R_Finger0 H (-22.984, 1.049, 39.947) T (-23.049, 1.203, 39.824) P ValveBiped.Bip01_R_Hand
+BONE ValveBiped.Bip01_R_Finger01 H (-22.935, -0.055, 38.539) T (-22.999, 0.124, 38.456) P ValveBiped.Bip01_R_Finger0
+BONE ValveBiped.Bip01_R_Finger02 H (-22.98, -0.575, 37.451) T (-23.037, -0.375, 37.44) P ValveBiped.Bip01_R_Finger01
+BONE ValveBiped.Bip01_R_Wrist H (-22.677, 2.352, 40.798) T (-22.678, 2.56, 40.796) P ValveBiped.Bip01_R_Forearm
+BONE ValveBiped.Bip01_L_Clavicle H (1.938, 1.99, 60.175) T (1.996, 1.99, 60.375) P ValveBiped.Bip01_Spine4
+BONE ValveBiped.Bip01_L_UpperArm H (7.724, 1.956, 58.485) T (7.718, 2.164, 58.492) P ValveBiped.Bip01_L_Clavicle
+BONE ValveBiped.Bip01_L_Forearm H (15.264, 2.505, 49.565) T (15.266, 2.714, 49.563) P ValveBiped.Bip01_L_UpperArm
+BONE ValveBiped.Bip01_L_Hand H (22.676, 2.352, 40.798) T (22.83, 2.352, 40.938) P ValveBiped.Bip01_L_Forearm
+BONE ValveBiped.Anim_Attachment_LH H (23.218, 2.41, 37.668) T (23.221, 2.202, 37.665) P ValveBiped.Bip01_L_Hand
+BONE ValveBiped.Bip01_L_Finger4 H (25.155, 3.631, 37.872) T (25.339, 3.729, 37.863) P ValveBiped.Bip01_L_Hand
+BONE ValveBiped.Bip01_L_Finger41 H (24.972, 3.847, 36.591) T (25.125, 3.95, 36.495) P ValveBiped.Bip01_L_Finger4
+BONE ValveBiped.Bip01_L_Finger42 H (24.603, 3.815, 35.962) T (24.726, 3.913, 35.826) P ValveBiped.Bip01_L_Finger41
+BONE ValveBiped.Bip01_L_Finger3 H (25.363, 2.873, 37.927) T (25.568, 2.908, 37.916) P ValveBiped.Bip01_L_Hand
+BONE ValveBiped.Bip01_L_Finger31 H (25.254, 3.007, 36.398) T (25.448, 3.046, 36.336) P ValveBiped.Bip01_L_Finger3
+BONE ValveBiped.Bip01_L_Finger32 H (24.882, 3.064, 35.262) T (25.032, 3.104, 35.123) P ValveBiped.Bip01_L_Finger31
+BONE ValveBiped.Bip01_L_Finger2 H (25.269, 2.008, 37.894) T (25.474, 1.993, 37.925) P ValveBiped.Bip01_L_Hand
+BONE ValveBiped.Bip01_L_Finger21 H (25.529, 2.077, 36.195) T (25.732, 2.066, 36.151) P ValveBiped.Bip01_L_Finger2
+BONE ValveBiped.Bip01_L_Finger22 H (25.273, 2.159, 35.017) T (25.462, 2.152, 34.929) P ValveBiped.Bip01_L_Finger21
+BONE ValveBiped.Bip01_L_Finger1 H (25.2, 1.107, 37.836) T (25.392, 1.037, 37.878) P ValveBiped.Bip01_L_Hand
+BONE ValveBiped.Bip01_L_Finger11 H (25.557, 1.066, 36.154) T (25.752, 0.999, 36.122) P ValveBiped.Bip01_L_Finger1
+BONE ValveBiped.Bip01_L_Finger12 H (25.413, 1.176, 35.07) T (25.595, 1.116, 34.988) P ValveBiped.Bip01_L_Finger11
+BONE ValveBiped.Bip01_L_Finger0 H (22.984, 1.049, 39.947) T (23.05, 1.203, 39.824) P ValveBiped.Bip01_L_Hand
+BONE ValveBiped.Bip01_L_Finger01 H (22.935, -0.055, 38.539) T (23.0, 0.124, 38.456) P ValveBiped.Bip01_L_Finger0
+BONE ValveBiped.Bip01_L_Finger02 H (22.98, -0.575, 37.451) T (23.038, -0.375, 37.44) P ValveBiped.Bip01_L_Finger01
+BONE ValveBiped.Bip01_L_Wrist H (22.677, 2.352, 40.798) T (22.679, 2.56, 40.796) P ValveBiped.Bip01_L_Forearm
+BONE ValveBiped.Bip01_R_Thigh H (-3.89, -0.534, 38.567) T (-3.89, -0.326, 38.578) P ValveBiped.Bip01_Pelvis
+BONE ValveBiped.Bip01_R_Calf H (-3.984, 0.391, 20.743) T (-3.983, 0.599, 20.761) P ValveBiped.Bip01_R_Thigh
+BONE ValveBiped.Bip01_R_Foot H (-4.069, 1.811, 4.279) T (-4.062, 1.926, 4.105) P ValveBiped.Bip01_R_Calf
+BONE ValveBiped.Bip01_R_Toe0 H (-4.37, -3.919, 0.484) T (-4.386, -3.918, 0.276) P ValveBiped.Bip01_R_Foot
+BONE ValveBiped.Bip01_L_Thigh H (3.89, -0.534, 38.567) T (3.89, -0.326, 38.578) P ValveBiped.Bip01_Pelvis
+BONE ValveBiped.Bip01_L_Calf H (3.984, 0.391, 20.743) T (3.983, 0.599, 20.761) P ValveBiped.Bip01_L_Thigh
+BONE ValveBiped.Bip01_L_Foot H (4.07, 1.811, 4.279) T (4.065, 1.926, 4.105) P ValveBiped.Bip01_L_Calf
+BONE ValveBiped.Bip01_L_Toe0 H (4.37, -3.919, 0.484) T (4.369, -3.919, 0.276) P ValveBiped.Bip01_L_Foot
+RIG army_male_07_rig loc (0.0, 0.0, 0.0) scale (1.0, 1.0, 1.0)
+BONE ValveBiped.Bip01_Pelvis H (0.0, -0.534, 38.567) T (0.0, -0.534, 38.775) P 
+BONE ValveBiped.Bip01_Spine H (0.0, 2.448, 41.912) T (-0.0, 2.241, 41.929) P ValveBiped.Bip01_Pelvis
+BONE ValveBiped.Bip01_Spine1 H (0.0, 2.78, 45.894) T (0.0, 2.573, 45.917) P ValveBiped.Bip01_Spine
+BONE ValveBiped.Bip01_Spine2 H (0.0, 3.174, 49.392) T (0.0, 2.966, 49.395) P ValveBiped.Bip01_Spine1
+BONE ValveBiped.Bip01_Spine4 H (0.0, 3.305, 58.313) T (0.0, 3.1, 58.277) P ValveBiped.Bip01_Spine2
+BONE ValveBiped.Bip01_Neck1 H (0.0, 2.74, 61.571) T (0.0, 2.914, 61.684) P ValveBiped.Bip01_Spine4
+BONE ValveBiped.Bip01_Head1 H (0.0, 0.773, 64.588) T (0.0, 0.978, 64.624) P ValveBiped.Bip01_Neck1
+BONE ValveBiped.forward H (-0.0, -2.527, 66.042) T (0.208, -2.527, 66.042) P ValveBiped.Bip01_Head1
+BONE ValveBiped.Bip01_R_Clavicle H (-1.938, 1.99, 60.175) T (-1.996, 1.975, 60.374) P ValveBiped.Bip01_Spine4
+BONE ValveBiped.Bip01_R_UpperArm H (-7.724, 1.956, 58.485) T (-7.718, 2.164, 58.492) P ValveBiped.Bip01_R_Clavicle
+BONE ValveBiped.Bip01_R_Forearm H (-15.264, 2.505, 49.565) T (-15.266, 2.714, 49.563) P ValveBiped.Bip01_R_UpperArm
+BONE ValveBiped.Bip01_R_Hand H (-22.677, 2.352, 40.798) T (-22.83, 2.354, 40.938) P ValveBiped.Bip01_R_Forearm
+BONE ValveBiped.Anim_Attachment_RH H (-23.218, 2.395, 37.668) T (-23.223, 2.187, 37.666) P ValveBiped.Bip01_R_Hand
+BONE ValveBiped.Bip01_R_Finger4 H (-25.155, 3.631, 37.872) T (-25.338, 3.73, 37.863) P ValveBiped.Bip01_R_Hand
+BONE ValveBiped.Bip01_R_Finger41 H (-24.972, 3.847, 36.591) T (-25.125, 3.951, 36.496) P ValveBiped.Bip01_R_Finger4
+BONE ValveBiped.Bip01_R_Finger42 H (-24.603, 3.815, 35.962) T (-24.726, 3.914, 35.827) P ValveBiped.Bip01_R_Finger41
+BONE ValveBiped.Bip01_R_Finger3 H (-25.363, 2.872, 37.927) T (-25.568, 2.909, 37.916) P ValveBiped.Bip01_R_Hand
+BONE ValveBiped.Bip01_R_Finger31 H (-25.254, 3.007, 36.398) T (-25.448, 3.047, 36.336) P ValveBiped.Bip01_R_Finger3
+BONE ValveBiped.Bip01_R_Finger32 H (-24.882, 3.064, 35.262) T (-25.031, 3.104, 35.124) P ValveBiped.Bip01_R_Finger31
+BONE ValveBiped.Bip01_R_Finger2 H (-25.269, 2.008, 37.894) T (-25.474, 1.995, 37.925) P ValveBiped.Bip01_R_Hand
+BONE ValveBiped.Bip01_R_Finger21 H (-25.529, 2.077, 36.196) T (-25.732, 2.067, 36.151) P ValveBiped.Bip01_R_Finger2
+BONE ValveBiped.Bip01_R_Finger22 H (-25.274, 2.159, 35.017) T (-25.462, 2.153, 34.929) P ValveBiped.Bip01_R_Finger21
+BONE ValveBiped.Bip01_R_Finger1 H (-25.2, 1.107, 37.836) T (-25.392, 1.039, 37.878) P ValveBiped.Bip01_R_Hand
+BONE ValveBiped.Bip01_R_Finger11 H (-25.557, 1.065, 36.155) T (-25.752, 1.0, 36.122) P ValveBiped.Bip01_R_Finger1
+BONE ValveBiped.Bip01_R_Finger12 H (-25.413, 1.176, 35.07) T (-25.596, 1.117, 34.989) P ValveBiped.Bip01_R_Finger11
+BONE ValveBiped.Bip01_R_Finger0 H (-22.984, 1.049, 39.947) T (-23.049, 1.203, 39.824) P ValveBiped.Bip01_R_Hand
+BONE ValveBiped.Bip01_R_Finger01 H (-22.935, -0.055, 38.539) T (-22.999, 0.124, 38.456) P ValveBiped.Bip01_R_Finger0
+BONE ValveBiped.Bip01_R_Finger02 H (-22.98, -0.575, 37.451) T (-23.037, -0.375, 37.44) P ValveBiped.Bip01_R_Finger01
+BONE ValveBiped.Bip01_R_Wrist H (-22.677, 2.352, 40.798) T (-22.678, 2.56, 40.796) P ValveBiped.Bip01_R_Forearm
+BONE ValveBiped.Bip01_L_Clavicle H (1.938, 1.99, 60.175) T (1.996, 1.99, 60.375) P ValveBiped.Bip01_Spine4
+BONE ValveBiped.Bip01_L_UpperArm H (7.724, 1.956, 58.485) T (7.718, 2.164, 58.492) P ValveBiped.Bip01_L_Clavicle
+BONE ValveBiped.Bip01_L_Forearm H (15.264, 2.505, 49.565) T (15.266, 2.714, 49.563) P ValveBiped.Bip01_L_UpperArm
+BONE ValveBiped.Bip01_L_Hand H (22.676, 2.352, 40.798) T (22.83, 2.352, 40.938) P ValveBiped.Bip01_L_Forearm
+BONE ValveBiped.Anim_Attachment_LH H (23.218, 2.41, 37.668) T (23.221, 2.202, 37.665) P ValveBiped.Bip01_L_Hand
+BONE ValveBiped.Bip01_L_Finger4 H (25.155, 3.631, 37.872) T (25.339, 3.729, 37.863) P ValveBiped.Bip01_L_Hand
+BONE ValveBiped.Bip01_L_Finger41 H (24.972, 3.847, 36.591) T (25.125, 3.95, 36.495) P ValveBiped.Bip01_L_Finger4
+BONE ValveBiped.Bip01_L_Finger42 H (24.603, 3.815, 35.962) T (24.726, 3.913, 35.826) P ValveBiped.Bip01_L_Finger41
+BONE ValveBiped.Bip01_L_Finger3 H (25.363, 2.873, 37.927) T (25.568, 2.908, 37.916) P ValveBiped.Bip01_L_Hand
+BONE ValveBiped.Bip01_L_Finger31 H (25.254, 3.007, 36.398) T (25.448, 3.046, 36.336) P ValveBiped.Bip01_L_Finger3
+BONE ValveBiped.Bip01_L_Finger32 H (24.882, 3.064, 35.262) T (25.032, 3.104, 35.123) P ValveBiped.Bip01_L_Finger31
+BONE ValveBiped.Bip01_L_Finger2 H (25.269, 2.008, 37.894) T (25.474, 1.993, 37.925) P ValveBiped.Bip01_L_Hand
+BONE ValveBiped.Bip01_L_Finger21 H (25.529, 2.077, 36.195) T (25.732, 2.066, 36.151) P ValveBiped.Bip01_L_Finger2
+BONE ValveBiped.Bip01_L_Finger22 H (25.274, 2.159, 35.017) T (25.462, 2.152, 34.929) P ValveBiped.Bip01_L_Finger21
+BONE ValveBiped.Bip01_L_Finger1 H (25.2, 1.107, 37.836) T (25.392, 1.037, 37.878) P ValveBiped.Bip01_L_Hand
+BONE ValveBiped.Bip01_L_Finger11 H (25.557, 1.066, 36.154) T (25.752, 0.999, 36.122) P ValveBiped.Bip01_L_Finger1
+BONE ValveBiped.Bip01_L_Finger12 H (25.413, 1.176, 35.07) T (25.595, 1.116, 34.988) P ValveBiped.Bip01_L_Finger11
+BONE ValveBiped.Bip01_L_Finger0 H (22.984, 1.049, 39.947) T (23.05, 1.203, 39.824) P ValveBiped.Bip01_L_Hand
+BONE ValveBiped.Bip01_L_Finger01 H (22.935, -0.055, 38.539) T (23.0, 0.124, 38.456) P ValveBiped.Bip01_L_Finger0
+BONE ValveBiped.Bip01_L_Finger02 H (22.98, -0.575, 37.451) T (23.038, -0.375, 37.44) P ValveBiped.Bip01_L_Finger01
+BONE ValveBiped.Bip01_L_Wrist H (22.677, 2.352, 40.798) T (22.679, 2.56, 40.796) P ValveBiped.Bip01_L_Forearm
+BONE ValveBiped.Bip01_R_Thigh H (-3.89, -0.534, 38.567) T (-3.89, -0.326, 38.578) P ValveBiped.Bip01_Pelvis
+BONE ValveBiped.Bip01_R_Calf H (-3.984, 0.391, 20.743) T (-3.983, 0.599, 20.761) P ValveBiped.Bip01_R_Thigh
+BONE ValveBiped.Bip01_R_Foot H (-4.069, 1.811, 4.279) T (-4.062, 1.926, 4.105) P ValveBiped.Bip01_R_Calf
+BONE ValveBiped.Bip01_R_Toe0 H (-4.37, -3.919, 0.484) T (-4.386, -3.918, 0.276) P ValveBiped.Bip01_R_Foot
+BONE ValveBiped.Bip01_L_Thigh H (3.89, -0.534, 38.567) T (3.89, -0.326, 38.578) P ValveBiped.Bip01_Pelvis
+BONE ValveBiped.Bip01_L_Calf H (3.984, 0.391, 20.743) T (3.983, 0.599, 20.761) P ValveBiped.Bip01_L_Thigh
+BONE ValveBiped.Bip01_L_Foot H (4.07, 1.811, 4.279) T (4.065, 1.926, 4.105) P ValveBiped.Bip01_L_Calf
+BONE ValveBiped.Bip01_L_Toe0 H (4.37, -3.919, 0.484) T (4.369, -3.919, 0.276) P ValveBiped.Bip01_L_Foot
+RIG army_male_08_rig loc (0.0, 0.0, 0.0) scale (1.0, 1.0, 1.0)
+BONE ValveBiped.Bip01_Pelvis H (0.0, -0.534, 38.567) T (0.0, -0.534, 38.775) P 
+BONE ValveBiped.Bip01_Spine H (0.0, 2.448, 41.912) T (-0.0, 2.241, 41.929) P ValveBiped.Bip01_Pelvis
+BONE ValveBiped.Bip01_Spine1 H (0.0, 2.78, 45.894) T (0.0, 2.573, 45.917) P ValveBiped.Bip01_Spine
+BONE ValveBiped.Bip01_Spine2 H (0.0, 3.174, 49.392) T (0.0, 2.966, 49.395) P ValveBiped.Bip01_Spine1
+BONE ValveBiped.Bip01_Spine4 H (0.0, 3.305, 58.313) T (0.0, 3.1, 58.277) P ValveBiped.Bip01_Spine2
+BONE ValveBiped.Bip01_Neck1 H (0.0, 2.74, 61.571) T (0.0, 2.914, 61.684) P ValveBiped.Bip01_Spine4
+BONE ValveBiped.Bip01_Head1 H (0.0, 0.773, 64.588) T (0.0, 0.978, 64.624) P ValveBiped.Bip01_Neck1
+BONE ValveBiped.forward H (-0.0, -2.527, 66.042) T (0.208, -2.527, 66.042) P ValveBiped.Bip01_Head1
+BONE ValveBiped.Bip01_R_Clavicle H (-1.938, 1.99, 60.175) T (-1.996, 1.975, 60.374) P ValveBiped.Bip01_Spine4
+BONE ValveBiped.Bip01_R_UpperArm H (-7.724, 1.956, 58.485) T (-7.718, 2.164, 58.492) P ValveBiped.Bip01_R_Clavicle
+BONE ValveBiped.Bip01_R_Forearm H (-15.264, 2.505, 49.565) T (-15.266, 2.714, 49.563) P ValveBiped.Bip01_R_UpperArm
+BONE ValveBiped.Bip01_R_Hand H (-22.677, 2.352, 40.798) T (-22.83, 2.354, 40.938) P ValveBiped.Bip01_R_Forearm
+BONE ValveBiped.Anim_Attachment_RH H (-23.218, 2.395, 37.668) T (-23.223, 2.187, 37.666) P ValveBiped.Bip01_R_Hand
+BONE ValveBiped.Bip01_R_Finger4 H (-25.155, 3.631, 37.872) T (-25.338, 3.73, 37.863) P ValveBiped.Bip01_R_Hand
+BONE ValveBiped.Bip01_R_Finger41 H (-24.972, 3.847, 36.591) T (-25.125, 3.951, 36.496) P ValveBiped.Bip01_R_Finger4
+BONE ValveBiped.Bip01_R_Finger42 H (-24.603, 3.815, 35.962) T (-24.726, 3.914, 35.827) P ValveBiped.Bip01_R_Finger41
+BONE ValveBiped.Bip01_R_Finger3 H (-25.363, 2.872, 37.927) T (-25.568, 2.909, 37.916) P ValveBiped.Bip01_R_Hand
+BONE ValveBiped.Bip01_R_Finger31 H (-25.254, 3.007, 36.398) T (-25.448, 3.047, 36.336) P ValveBiped.Bip01_R_Finger3
+BONE ValveBiped.Bip01_R_Finger32 H (-24.882, 3.064, 35.262) T (-25.031, 3.104, 35.124) P ValveBiped.Bip01_R_Finger31
+BONE ValveBiped.Bip01_R_Finger2 H (-25.269, 2.008, 37.894) T (-25.474, 1.995, 37.925) P ValveBiped.Bip01_R_Hand
+BONE ValveBiped.Bip01_R_Finger21 H (-25.529, 2.077, 36.196) T (-25.732, 2.067, 36.151) P ValveBiped.Bip01_R_Finger2
+BONE ValveBiped.Bip01_R_Finger22 H (-25.274, 2.159, 35.017) T (-25.462, 2.153, 34.929) P ValveBiped.Bip01_R_Finger21
+BONE ValveBiped.Bip01_R_Finger1 H (-25.2, 1.107, 37.836) T (-25.392, 1.039, 37.878) P ValveBiped.Bip01_R_Hand
+BONE ValveBiped.Bip01_R_Finger11 H (-25.557, 1.065, 36.155) T (-25.752, 1.0, 36.122) P ValveBiped.Bip01_R_Finger1
+BONE ValveBiped.Bip01_R_Finger12 H (-25.413, 1.176, 35.07) T (-25.596, 1.117, 34.989) P ValveBiped.Bip01_R_Finger11
+BONE ValveBiped.Bip01_R_Finger0 H (-22.984, 1.049, 39.947) T (-23.049, 1.203, 39.824) P ValveBiped.Bip01_R_Hand
+BONE ValveBiped.Bip01_R_Finger01 H (-22.935, -0.055, 38.539) T (-22.999, 0.124, 38.456) P ValveBiped.Bip01_R_Finger0
+BONE ValveBiped.Bip01_R_Finger02 H (-22.98, -0.575, 37.451) T (-23.037, -0.375, 37.44) P ValveBiped.Bip01_R_Finger01
+BONE ValveBiped.Bip01_R_Wrist H (-22.677, 2.352, 40.798) T (-22.678, 2.56, 40.796) P ValveBiped.Bip01_R_Forearm
+BONE ValveBiped.Bip01_L_Clavicle H (1.938, 1.99, 60.175) T (1.996, 1.99, 60.375) P ValveBiped.Bip01_Spine4
+BONE ValveBiped.Bip01_L_UpperArm H (7.724, 1.956, 58.485) T (7.718, 2.164, 58.492) P ValveBiped.Bip01_L_Clavicle
+BONE ValveBiped.Bip01_L_Forearm H (15.264, 2.505, 49.565) T (15.266, 2.714, 49.563) P ValveBiped.Bip01_L_UpperArm
+BONE ValveBiped.Bip01_L_Hand H (22.676, 2.352, 40.798) T (22.83, 2.352, 40.938) P ValveBiped.Bip01_L_Forearm
+BONE ValveBiped.Anim_Attachment_LH H (23.218, 2.41, 37.668) T (23.221, 2.202, 37.665) P ValveBiped.Bip01_L_Hand
+BONE ValveBiped.Bip01_L_Finger4 H (25.155, 3.631, 37.872) T (25.339, 3.729, 37.863) P ValveBiped.Bip01_L_Hand
+BONE ValveBiped.Bip01_L_Finger41 H (24.972, 3.847, 36.591) T (25.125, 3.95, 36.495) P ValveBiped.Bip01_L_Finger4
+BONE ValveBiped.Bip01_L_Finger42 H (24.603, 3.815, 35.962) T (24.726, 3.913, 35.826) P ValveBiped.Bip01_L_Finger41
+BONE ValveBiped.Bip01_L_Finger3 H (25.363, 2.873, 37.927) T (25.568, 2.908, 37.916) P ValveBiped.Bip01_L_Hand
+BONE ValveBiped.Bip01_L_Finger31 H (25.254, 3.007, 36.398) T (25.448, 3.046, 36.336) P ValveBiped.Bip01_L_Finger3
+BONE ValveBiped.Bip01_L_Finger32 H (24.882, 3.064, 35.262) T (25.032, 3.104, 35.123) P ValveBiped.Bip01_L_Finger31
+BONE ValveBiped.Bip01_L_Finger2 H (25.269, 2.008, 37.894) T (25.474, 1.993, 37.925) P ValveBiped.Bip01_L_Hand
+BONE ValveBiped.Bip01_L_Finger21 H (25.529, 2.077, 36.195) T (25.732, 2.066, 36.151) P ValveBiped.Bip01_L_Finger2
+BONE ValveBiped.Bip01_L_Finger22 H (25.274, 2.159, 35.017) T (25.462, 2.152, 34.929) P ValveBiped.Bip01_L_Finger21
+BONE ValveBiped.Bip01_L_Finger1 H (25.2, 1.107, 37.836) T (25.392, 1.037, 37.878) P ValveBiped.Bip01_L_Hand
+BONE ValveBiped.Bip01_L_Finger11 H (25.557, 1.066, 36.154) T (25.752, 0.999, 36.122) P ValveBiped.Bip01_L_Finger1
+BONE ValveBiped.Bip01_L_Finger12 H (25.413, 1.176, 35.07) T (25.595, 1.116, 34.988) P ValveBiped.Bip01_L_Finger11
+BONE ValveBiped.Bip01_L_Finger0 H (22.984, 1.049, 39.947) T (23.05, 1.203, 39.824) P ValveBiped.Bip01_L_Hand
+BONE ValveBiped.Bip01_L_Finger01 H (22.935, -0.055, 38.539) T (23.0, 0.124, 38.456) P ValveBiped.Bip01_L_Finger0
+BONE ValveBiped.Bip01_L_Finger02 H (22.98, -0.575, 37.451) T (23.038, -0.375, 37.44) P ValveBiped.Bip01_L_Finger01
+BONE ValveBiped.Bip01_L_Wrist H (22.677, 2.352, 40.798) T (22.679, 2.56, 40.796) P ValveBiped.Bip01_L_Forearm
+BONE ValveBiped.Bip01_R_Thigh H (-3.89, -0.534, 38.567) T (-3.89, -0.326, 38.578) P ValveBiped.Bip01_Pelvis
+BONE ValveBiped.Bip01_R_Calf H (-3.984, 0.391, 20.743) T (-3.983, 0.599, 20.761) P ValveBiped.Bip01_R_Thigh
+BONE ValveBiped.Bip01_R_Foot H (-4.069, 1.811, 4.279) T (-4.062, 1.926, 4.105) P ValveBiped.Bip01_R_Calf
+BONE ValveBiped.Bip01_R_Toe0 H (-4.37, -3.919, 0.484) T (-4.386, -3.918, 0.276) P ValveBiped.Bip01_R_Foot
+BONE ValveBiped.Bip01_L_Thigh H (3.89, -0.534, 38.567) T (3.89, -0.326, 38.578) P ValveBiped.Bip01_Pelvis
+BONE ValveBiped.Bip01_L_Calf H (3.984, 0.391, 20.743) T (3.983, 0.599, 20.761) P ValveBiped.Bip01_L_Thigh
+BONE ValveBiped.Bip01_L_Foot H (4.07, 1.811, 4.279) T (4.065, 1.926, 4.105) P ValveBiped.Bip01_L_Calf
+BONE ValveBiped.Bip01_L_Toe0 H (4.37, -3.919, 0.484) T (4.369, -3.919, 0.276) P ValveBiped.Bip01_L_Foot
+RIG army_male_09_rig loc (0.0, 0.0, 0.0) scale (1.0, 1.0, 1.0)
+BONE ValveBiped.Bip01_Pelvis H (0.0, -0.534, 38.567) T (0.0, -0.534, 38.775) P 
+BONE ValveBiped.Bip01_Spine H (0.0, 2.448, 41.912) T (-0.0, 2.241, 41.929) P ValveBiped.Bip01_Pelvis
+BONE ValveBiped.Bip01_Spine1 H (0.0, 2.78, 45.894) T (0.0, 2.573, 45.917) P ValveBiped.Bip01_Spine
+BONE ValveBiped.Bip01_Spine2 H (0.0, 3.174, 49.392) T (0.0, 2.966, 49.395) P ValveBiped.Bip01_Spine1
+BONE ValveBiped.Bip01_Spine4 H (0.0, 3.305, 58.313) T (0.0, 3.1, 58.277) P ValveBiped.Bip01_Spine2
+BONE ValveBiped.Bip01_Neck1 H (0.0, 2.74, 61.571) T (0.0, 2.914, 61.684) P ValveBiped.Bip01_Spine4
+BONE ValveBiped.Bip01_Head1 H (0.0, 0.773, 64.588) T (0.0, 0.978, 64.624) P ValveBiped.Bip01_Neck1
+BONE ValveBiped.forward H (-0.0, -2.527, 66.042) T (0.208, -2.527, 66.042) P ValveBiped.Bip01_Head1
+BONE ValveBiped.Bip01_R_Clavicle H (-1.938, 1.99, 60.175) T (-1.996, 1.975, 60.374) P ValveBiped.Bip01_Spine4
+BONE ValveBiped.Bip01_R_UpperArm H (-7.724, 1.956, 58.485) T (-7.718, 2.164, 58.492) P ValveBiped.Bip01_R_Clavicle
+BONE ValveBiped.Bip01_R_Forearm H (-15.264, 2.505, 49.565) T (-15.266, 2.714, 49.563) P ValveBiped.Bip01_R_UpperArm
+BONE ValveBiped.Bip01_R_Hand H (-22.677, 2.352, 40.798) T (-22.83, 2.354, 40.938) P ValveBiped.Bip01_R_Forearm
+BONE ValveBiped.Anim_Attachment_RH H (-23.218, 2.395, 37.668) T (-23.223, 2.187, 37.666) P ValveBiped.Bip01_R_Hand
+BONE ValveBiped.Bip01_R_Finger4 H (-25.155, 3.631, 37.872) T (-25.338, 3.73, 37.863) P ValveBiped.Bip01_R_Hand
+BONE ValveBiped.Bip01_R_Finger41 H (-24.972, 3.847, 36.591) T (-25.125, 3.951, 36.496) P ValveBiped.Bip01_R_Finger4
+BONE ValveBiped.Bip01_R_Finger42 H (-24.603, 3.815, 35.962) T (-24.726, 3.914, 35.827) P ValveBiped.Bip01_R_Finger41
+BONE ValveBiped.Bip01_R_Finger3 H (-25.363, 2.872, 37.927) T (-25.568, 2.909, 37.916) P ValveBiped.Bip01_R_Hand
+BONE ValveBiped.Bip01_R_Finger31 H (-25.254, 3.007, 36.398) T (-25.448, 3.047, 36.336) P ValveBiped.Bip01_R_Finger3
+BONE ValveBiped.Bip01_R_Finger32 H (-24.882, 3.064, 35.262) T (-25.031, 3.104, 35.124) P ValveBiped.Bip01_R_Finger31
+BONE ValveBiped.Bip01_R_Finger2 H (-25.269, 2.008, 37.894) T (-25.474, 1.995, 37.925) P ValveBiped.Bip01_R_Hand
+BONE ValveBiped.Bip01_R_Finger21 H (-25.529, 2.077, 36.196) T (-25.733, 2.067, 36.151) P ValveBiped.Bip01_R_Finger2
+BONE ValveBiped.Bip01_R_Finger22 H (-25.274, 2.159, 35.017) T (-25.462, 2.153, 34.929) P ValveBiped.Bip01_R_Finger21
+BONE ValveBiped.Bip01_R_Finger1 H (-25.2, 1.107, 37.836) T (-25.392, 1.039, 37.878) P ValveBiped.Bip01_R_Hand
+BONE ValveBiped.Bip01_R_Finger11 H (-25.557, 1.065, 36.155) T (-25.752, 1.0, 36.122) P ValveBiped.Bip01_R_Finger1
+BONE ValveBiped.Bip01_R_Finger12 H (-25.413, 1.176, 35.07) T (-25.596, 1.117, 34.989) P ValveBiped.Bip01_R_Finger11
+BONE ValveBiped.Bip01_R_Finger0 H (-22.984, 1.049, 39.947) T (-23.049, 1.203, 39.824) P ValveBiped.Bip01_R_Hand
+BONE ValveBiped.Bip01_R_Finger01 H (-22.935, -0.055, 38.539) T (-22.999, 0.124, 38.456) P ValveBiped.Bip01_R_Finger0
+BONE ValveBiped.Bip01_R_Finger02 H (-22.98, -0.575, 37.451) T (-23.037, -0.375, 37.44) P ValveBiped.Bip01_R_Finger01
+BONE ValveBiped.Bip01_R_Wrist H (-22.677, 2.352, 40.798) T (-22.678, 2.56, 40.796) P ValveBiped.Bip01_R_Forearm
+BONE ValveBiped.Bip01_L_Clavicle H (1.938, 1.99, 60.175) T (1.996, 1.99, 60.375) P ValveBiped.Bip01_Spine4
+BONE ValveBiped.Bip01_L_UpperArm H (7.724, 1.956, 58.485) T (7.718, 2.164, 58.492) P ValveBiped.Bip01_L_Clavicle
+BONE ValveBiped.Bip01_L_Forearm H (15.264, 2.505, 49.565) T (15.266, 2.714, 49.563) P ValveBiped.Bip01_L_UpperArm
+BONE ValveBiped.Bip01_L_Hand H (22.676, 2.352, 40.798) T (22.83, 2.352, 40.938) P ValveBiped.Bip01_L_Forearm
+BONE ValveBiped.Anim_Attachment_LH H (23.218, 2.41, 37.668) T (23.221, 2.202, 37.665) P ValveBiped.Bip01_L_Hand
+BONE ValveBiped.Bip01_L_Finger4 H (25.155, 3.631, 37.872) T (25.339, 3.729, 37.863) P ValveBiped.Bip01_L_Hand
+BONE ValveBiped.Bip01_L_Finger41 H (24.972, 3.847, 36.591) T (25.125, 3.95, 36.495) P ValveBiped.Bip01_L_Finger4
+BONE ValveBiped.Bip01_L_Finger42 H (24.603, 3.815, 35.962) T (24.726, 3.913, 35.826) P ValveBiped.Bip01_L_Finger41
+BONE ValveBiped.Bip01_L_Finger3 H (25.363, 2.873, 37.927) T (25.568, 2.908, 37.916) P ValveBiped.Bip01_L_Hand
+BONE ValveBiped.Bip01_L_Finger31 H (25.254, 3.007, 36.398) T (25.448, 3.046, 36.336) P ValveBiped.Bip01_L_Finger3
+BONE ValveBiped.Bip01_L_Finger32 H (24.882, 3.064, 35.262) T (25.032, 3.104, 35.123) P ValveBiped.Bip01_L_Finger31
+BONE ValveBiped.Bip01_L_Finger2 H (25.269, 2.008, 37.894) T (25.474, 1.993, 37.925) P ValveBiped.Bip01_L_Hand
+BONE ValveBiped.Bip01_L_Finger21 H (25.529, 2.077, 36.195) T (25.732, 2.066, 36.151) P ValveBiped.Bip01_L_Finger2
+BONE ValveBiped.Bip01_L_Finger22 H (25.273, 2.159, 35.017) T (25.462, 2.152, 34.929) P ValveBiped.Bip01_L_Finger21
+BONE ValveBiped.Bip01_L_Finger1 H (25.2, 1.107, 37.836) T (25.392, 1.037, 37.878) P ValveBiped.Bip01_L_Hand
+BONE ValveBiped.Bip01_L_Finger11 H (25.557, 1.066, 36.154) T (25.752, 0.999, 36.122) P ValveBiped.Bip01_L_Finger1
+BONE ValveBiped.Bip01_L_Finger12 H (25.413, 1.176, 35.07) T (25.595, 1.116, 34.988) P ValveBiped.Bip01_L_Finger11
+BONE ValveBiped.Bip01_L_Finger0 H (22.984, 1.049, 39.947) T (23.05, 1.203, 39.824) P ValveBiped.Bip01_L_Hand
+BONE ValveBiped.Bip01_L_Finger01 H (22.935, -0.055, 38.539) T (23.0, 0.124, 38.456) P ValveBiped.Bip01_L_Finger0
+BONE ValveBiped.Bip01_L_Finger02 H (22.98, -0.575, 37.451) T (23.038, -0.375, 37.44) P ValveBiped.Bip01_L_Finger01
+BONE ValveBiped.Bip01_L_Wrist H (22.677, 2.352, 40.798) T (22.679, 2.56, 40.796) P ValveBiped.Bip01_L_Forearm
+BONE ValveBiped.Bip01_R_Thigh H (-3.89, -0.534, 38.567) T (-3.89, -0.326, 38.578) P ValveBiped.Bip01_Pelvis
+BONE ValveBiped.Bip01_R_Calf H (-3.984, 0.391, 20.743) T (-3.983, 0.599, 20.761) P ValveBiped.Bip01_R_Thigh
+BONE ValveBiped.Bip01_R_Foot H (-4.069, 1.811, 4.279) T (-4.062, 1.926, 4.105) P ValveBiped.Bip01_R_Calf
+BONE ValveBiped.Bip01_R_Toe0 H (-4.37, -3.919, 0.484) T (-4.386, -3.918, 0.276) P ValveBiped.Bip01_R_Foot
+BONE ValveBiped.Bip01_L_Thigh H (3.89, -0.534, 38.567) T (3.89, -0.326, 38.578) P ValveBiped.Bip01_Pelvis
+BONE ValveBiped.Bip01_L_Calf H (3.984, 0.391, 20.743) T (3.983, 0.599, 20.761) P ValveBiped.Bip01_L_Thigh
+BONE ValveBiped.Bip01_L_Foot H (4.07, 1.811, 4.279) T (4.065, 1.926, 4.105) P ValveBiped.Bip01_L_Calf
+BONE ValveBiped.Bip01_L_Toe0 H (4.37, -3.919, 0.484) T (4.369, -3.919, 0.276) P ValveBiped.Bip01_L_Foot
+MESH army_male_04_hands_glove groups 58 mods [('ARMATURE', 'army_male_04_rig')] materials ['V01_graphite_elastomer'] min (-26.12, -1.08, 33.95) max (26.02, 4.32, 42.81)
+MESH army_male_04_male_04_reference groups 58 mods [('ARMATURE', 'army_male_04_rig')] materials ['mouth', 'army_male_04_eyeball_l_preview', 'eric_facemap', 'army_male_04_eyeball_r_preview'] min (-3.63, -5.68, 60.13) max (3.63, 3.69, 72.42)
+MESH army_male_04_officer_belt groups 58 mods [('ARMATURE', 'army_male_04_rig')] materials ['V01_graphite_elastomer'] min (-7.54, -6.5, 40.06) max (7.46, 7.38, 43.47)
+MESH army_male_04_officer_holster groups 58 mods [('ARMATURE', 'army_male_04_rig')] materials ['V01_graphite_elastomer'] min (-9.73, -3.06, 34.94) max (-6.07, 4.08, 44.67)
+MESH army_male_04_stahlhelm_04_male groups 58 mods [('ARMATURE', 'army_male_04_rig')] materials ['V01_ceramic_grey_green'] min (-4.73, -6.33, 62.46) max (4.63, 4.97, 72.84)
+MESH army_male_04_wehrmachtbody groups 58 mods [('ARMATURE', 'army_male_04_rig')] materials ['V01_Army_field_grey_green', 'V01_Army_field_grey_green', 'V02_edge_elastomer'] min (-24.52, -7.33, -0.32) max (24.29, 7.54, 63.6)
+MESH V02_knee_L_adjuster_cross groups 0 mods [('BEVEL', ''), ('WEIGHTED_NORMAL', '')] materials ['V02_buckle_metal'] min (6.82, -1.8, 22.84) max (7.68, -1.5, 23.0)
+MESH V02_knee_L_adjuster_cross.001 groups 0 mods [('BEVEL', ''), ('WEIGHTED_NORMAL', '')] materials ['V02_buckle_metal'] min (6.82, -1.8, 23.69) max (7.68, -1.5, 23.85)
+MESH V02_knee_L_adjuster_cross.002 groups 0 mods [('BEVEL', ''), ('WEIGHTED_NORMAL', '')] materials ['V02_buckle_metal'] min (6.82, -1.8, 18.3) max (7.68, -1.5, 18.45)
+MESH V02_knee_L_adjuster_cross.003 groups 0 mods [('BEVEL', ''), ('WEIGHTED_NORMAL', '')] materials ['V02_buckle_metal'] min (6.82, -1.8, 19.15) max (7.68, -1.5, 19.31)
+MESH V02_knee_L_adjuster_left groups 0 mods [('BEVEL', ''), ('WEIGHTED_NORMAL', '')] materials ['V02_buckle_metal'] min (6.74, -1.8, 22.93) max (6.9, -1.5, 23.77)
+MESH V02_knee_L_adjuster_left.001 groups 0 mods [('BEVEL', ''), ('WEIGHTED_NORMAL', '')] materials ['V02_buckle_metal'] min (6.74, -1.8, 18.38) max (6.9, -1.5, 19.22)
+MESH V02_knee_L_adjuster_pin groups 0 mods [('BEVEL', ''), ('WEIGHTED_NORMAL', '')] materials ['V02_edge_elastomer'] min (7.19, -1.84, 23.03) max (7.31, -1.62, 23.67)
+MESH V02_knee_L_adjuster_pin.001 groups 0 mods [('BEVEL', ''), ('WEIGHTED_NORMAL', '')] materials ['V02_edge_elastomer'] min (7.19, -1.84, 18.48) max (7.31, -1.62, 19.12)
+MESH V02_knee_L_adjuster_right groups 0 mods [('BEVEL', ''), ('WEIGHTED_NORMAL', '')] materials ['V02_buckle_metal'] min (7.6, -1.8, 22.93) max (7.76, -1.5, 23.77)
+MESH V02_knee_L_adjuster_right.001 groups 0 mods [('BEVEL', ''), ('WEIGHTED_NORMAL', '')] materials ['V02_buckle_metal'] min (7.6, -1.8, 18.38) max (7.76, -1.5, 19.22)
+MESH V02_knee_L_anatomical_cup groups 0 mods [('SOLIDIFY', ''), ('BEVEL', ''), ('WEIGHTED_NORMAL', '')] materials ['V02_moulded_composite'] min (2.19, -4.77, 18.22) max (6.71, -3.28, 24.18)
+MESH V02_knee_L_anchor_lug groups 0 mods [('BEVEL', ''), ('WEIGHTED_NORMAL', '')] materials ['V02_edge_elastomer'] min (2.49, -3.74, 18.97) max (2.97, -3.32, 19.83)
+MESH V02_knee_L_anchor_lug.001 groups 0 mods [('BEVEL', ''), ('WEIGHTED_NORMAL', '')] materials ['V02_edge_elastomer'] min (5.93, -3.74, 18.97) max (6.41, -3.32, 19.83)
+MESH V02_knee_L_anchor_lug.002 groups 0 mods [('BEVEL', ''), ('WEIGHTED_NORMAL', '')] materials ['V02_edge_elastomer'] min (2.49, -3.74, 22.47) max (2.97, -3.32, 23.33)
+MESH V02_knee_L_anchor_lug.003 groups 0 mods [('BEVEL', ''), ('WEIGHTED_NORMAL', '')] materials ['V02_edge_elastomer'] min (5.93, -3.74, 22.47) max (6.41, -3.32, 23.33)
+MESH V02_knee_L_anchor_pin groups 0 mods [('BEVEL', ''), ('WEIGHTED_NORMAL', '')] materials ['V02_buckle_metal'] min (2.64, -3.85, 19.28) max (2.82, -3.71, 19.52)
+MESH V02_knee_L_anchor_pin.001 groups 0 mods [('BEVEL', ''), ('WEIGHTED_NORMAL', '')] materials ['V02_buckle_metal'] min (6.09, -3.85, 19.28) max (6.26, -3.71, 19.52)
+MESH V02_knee_L_anchor_pin.002 groups 0 mods [('BEVEL', ''), ('WEIGHTED_NORMAL', '')] materials ['V02_buckle_metal'] min (2.64, -3.85, 22.78) max (2.82, -3.71, 23.02)
+MESH V02_knee_L_anchor_pin.003 groups 0 mods [('BEVEL', ''), ('WEIGHTED_NORMAL', '')] materials ['V02_buckle_metal'] min (6.09, -3.85, 22.78) max (6.26, -3.71, 23.02)
+MESH V02_knee_L_edge_gasket groups 0 mods [('SOLIDIFY', ''), ('BEVEL', ''), ('WEIGHTED_NORMAL', '')] materials ['V02_edge_elastomer'] min (2.11, -4.45, 18.13) max (6.79, -3.09, 24.27)
+MESH V02_knee_L_elastic_band groups 0 mods [('SOLIDIFY', ''), ('BEVEL', ''), ('WEIGHTED_NORMAL', '')] materials ['V02_webbing'] min (0.68, -4.07, 22.95) max (7.24, 5.94, 23.77)
+MESH V02_knee_L_elastic_band.001 groups 0 mods [('SOLIDIFY', ''), ('BEVEL', ''), ('WEIGHTED_NORMAL', '')] materials ['V02_webbing'] min (1.26, -2.63, 18.39) max (7.68, 6.1, 19.21)
+MESH V02_knee_L_soft_backing groups 0 mods [('SOLIDIFY', ''), ('BEVEL', ''), ('WEIGHTED_NORMAL', '')] materials ['V02_foam_backing'] min (1.88, -3.76, 17.93) max (7.02, -2.67, 24.48)
+MESH V02_knee_L_strap_tail groups 0 mods [('BEVEL', ''), ('WEIGHTED_NORMAL', '')] materials ['V02_webbing'] min (6.9, -1.51, 21.9) max (7.6, -1.35, 23.2)
+MESH V02_knee_L_strap_tail.001 groups 0 mods [('BEVEL', ''), ('WEIGHTED_NORMAL', '')] materials ['V02_webbing'] min (6.9, -1.51, 17.35) max (7.6, -1.35, 18.65)
+MESH V02_knee_R_adjuster_cross groups 0 mods [('BEVEL', ''), ('WEIGHTED_NORMAL', '')] materials ['V02_buckle_metal'] min (-7.68, -1.8, 22.84) max (-6.82, -1.5, 23.0)
+MESH V02_knee_R_adjuster_cross.001 groups 0 mods [('BEVEL', ''), ('WEIGHTED_NORMAL', '')] materials ['V02_buckle_metal'] min (-7.68, -1.8, 23.69) max (-6.82, -1.5, 23.85)
+MESH V02_knee_R_adjuster_cross.002 groups 0 mods [('BEVEL', ''), ('WEIGHTED_NORMAL', '')] materials ['V02_buckle_metal'] min (-7.68, -1.8, 18.3) max (-6.82, -1.5, 18.45)
+MESH V02_knee_R_adjuster_cross.003 groups 0 mods [('BEVEL', ''), ('WEIGHTED_NORMAL', '')] materials ['V02_buckle_metal'] min (-7.68, -1.8, 19.15) max (-6.82, -1.5, 19.31)
+MESH V02_knee_R_adjuster_left groups 0 mods [('BEVEL', ''), ('WEIGHTED_NORMAL', '')] materials ['V02_buckle_metal'] min (-7.76, -1.8, 22.93) max (-7.6, -1.5, 23.77)
+MESH V02_knee_R_adjuster_left.001 groups 0 mods [('BEVEL', ''), ('WEIGHTED_NORMAL', '')] materials ['V02_buckle_metal'] min (-7.76, -1.8, 18.38) max (-7.6, -1.5, 19.22)
+MESH V02_knee_R_adjuster_pin groups 0 mods [('BEVEL', ''), ('WEIGHTED_NORMAL', '')] materials ['V02_edge_elastomer'] min (-7.31, -1.84, 23.03) max (-7.19, -1.62, 23.67)
+MESH V02_knee_R_adjuster_pin.001 groups 0 mods [('BEVEL', ''), ('WEIGHTED_NORMAL', '')] materials ['V02_edge_elastomer'] min (-7.31, -1.84, 18.48) max (-7.19, -1.62, 19.12)
+MESH V02_knee_R_adjuster_right groups 0 mods [('BEVEL', ''), ('WEIGHTED_NORMAL', '')] materials ['V02_buckle_metal'] min (-6.9, -1.8, 22.93) max (-6.74, -1.5, 23.77)
+MESH V02_knee_R_adjuster_right.001 groups 0 mods [('BEVEL', ''), ('WEIGHTED_NORMAL', '')] materials ['V02_buckle_metal'] min (-6.9, -1.8, 18.38) max (-6.74, -1.5, 19.22)
+MESH V02_knee_R_anatomical_cup groups 0 mods [('SOLIDIFY', ''), ('BEVEL', ''), ('WEIGHTED_NORMAL', '')] materials ['V02_moulded_composite'] min (-6.71, -4.77, 18.22) max (-2.19, -3.28, 24.18)
+MESH V02_knee_R_anchor_lug groups 0 mods [('BEVEL', ''), ('WEIGHTED_NORMAL', '')] materials ['V02_edge_elastomer'] min (-6.41, -3.74, 18.97) max (-5.93, -3.32, 19.83)
+MESH V02_knee_R_anchor_lug.001 groups 0 mods [('BEVEL', ''), ('WEIGHTED_NORMAL', '')] materials ['V02_edge_elastomer'] min (-2.97, -3.74, 18.97) max (-2.49, -3.32, 19.83)
+MESH V02_knee_R_anchor_lug.002 groups 0 mods [('BEVEL', ''), ('WEIGHTED_NORMAL', '')] materials ['V02_edge_elastomer'] min (-6.41, -3.74, 22.47) max (-5.93, -3.32, 23.33)
+MESH V02_knee_R_anchor_lug.003 groups 0 mods [('BEVEL', ''), ('WEIGHTED_NORMAL', '')] materials ['V02_edge_elastomer'] min (-2.97, -3.74, 22.47) max (-2.49, -3.32, 23.33)
+MESH V02_knee_R_anchor_pin groups 0 mods [('BEVEL', ''), ('WEIGHTED_NORMAL', '')] materials ['V02_buckle_metal'] min (-6.26, -3.85, 19.28) max (-6.09, -3.71, 19.52)
+MESH V02_knee_R_anchor_pin.001 groups 0 mods [('BEVEL', ''), ('WEIGHTED_NORMAL', '')] materials ['V02_buckle_metal'] min (-2.82, -3.85, 19.28) max (-2.64, -3.71, 19.52)
+MESH V02_knee_R_anchor_pin.002 groups 0 mods [('BEVEL', ''), ('WEIGHTED_NORMAL', '')] materials ['V02_buckle_metal'] min (-6.26, -3.85, 22.78) max (-6.09, -3.71, 23.02)
+MESH V02_knee_R_anchor_pin.003 groups 0 mods [('BEVEL', ''), ('WEIGHTED_NORMAL', '')] materials ['V02_buckle_metal'] min (-2.82, -3.85, 22.78) max (-2.64, -3.71, 23.02)
+MESH V02_knee_R_edge_gasket groups 0 mods [('SOLIDIFY', ''), ('BEVEL', ''), ('WEIGHTED_NORMAL', '')] materials ['V02_edge_elastomer'] min (-6.79, -4.45, 18.13) max (-2.11, -3.09, 24.27)
+MESH V02_knee_R_elastic_band groups 0 mods [('SOLIDIFY', ''), ('BEVEL', ''), ('WEIGHTED_NORMAL', '')] materials ['V02_webbing'] min (-8.54, -4.06, 22.94) max (-1.09, 5.97, 23.77)
+MESH V02_knee_R_elastic_band.001 groups 0 mods [('SOLIDIFY', ''), ('BEVEL', ''), ('WEIGHTED_NORMAL', '')] materials ['V02_webbing'] min (-8.16, -2.65, 18.38) max (-1.96, 5.96, 19.21)
+MESH V02_knee_R_soft_backing groups 0 mods [('SOLIDIFY', ''), ('BEVEL', ''), ('WEIGHTED_NORMAL', '')] materials ['V02_foam_backing'] min (-7.02, -3.76, 17.93) max (-1.88, -2.67, 24.48)
+MESH V02_knee_R_strap_tail groups 0 mods [('BEVEL', ''), ('WEIGHTED_NORMAL', '')] materials ['V02_webbing'] min (-7.6, -1.51, 21.9) max (-6.9, -1.35, 23.2)
+MESH V02_knee_R_strap_tail.001 groups 0 mods [('BEVEL', ''), ('WEIGHTED_NORMAL', '')] materials ['V02_webbing'] min (-7.6, -1.51, 17.35) max (-6.9, -1.35, 18.65)
+MESH V02_padded_shoulder_-1 groups 0 mods [('SOLIDIFY', ''), ('BEVEL', ''), ('WEIGHTED_NORMAL', '')] materials ['V02_foam_backing'] min (-6.37, -5.15, 57.35) max (-3.85, 6.69, 62.6)
+MESH V02_padded_shoulder_1 groups 0 mods [('SOLIDIFY', ''), ('BEVEL', ''), ('WEIGHTED_NORMAL', '')] materials ['V02_foam_backing'] min (3.85, -5.15, 57.35) max (6.37, 6.69, 62.6)
+MESH V02_shoulder_adjuster_-1_cross groups 0 mods [('BEVEL', ''), ('WEIGHTED_NORMAL', '')] materials ['V02_buckle_metal'] min (-5.72, -5.42, 59.69) max (-4.58, -5.12, 59.86)
+MESH V02_shoulder_adjuster_-1_cross.001 groups 0 mods [('BEVEL', ''), ('WEIGHTED_NORMAL', '')] materials ['V02_buckle_metal'] min (-5.72, -5.42, 60.74) max (-4.58, -5.12, 60.91)
+MESH V02_shoulder_adjuster_-1_left groups 0 mods [('BEVEL', ''), ('WEIGHTED_NORMAL', '')] materials ['V02_buckle_metal'] min (-5.8, -5.42, 59.77) max (-5.64, -5.12, 60.83)
+MESH V02_shoulder_adjuster_-1_pin groups 0 mods [('BEVEL', ''), ('WEIGHTED_NORMAL', '')] materials ['V02_edge_elastomer'] min (-5.21, -5.46, 59.91) max (-5.09, -5.24, 60.69)
+MESH V02_shoulder_adjuster_-1_right groups 0 mods [('BEVEL', ''), ('WEIGHTED_NORMAL', '')] materials ['V02_buckle_metal'] min (-4.65, -5.42, 59.77) max (-4.49, -5.12, 60.83)
+MESH V02_shoulder_adjuster_1_cross groups 0 mods [('BEVEL', ''), ('WEIGHTED_NORMAL', '')] materials ['V02_buckle_metal'] min (4.58, -5.42, 59.69) max (5.72, -5.12, 59.86)
+MESH V02_shoulder_adjuster_1_cross.001 groups 0 mods [('BEVEL', ''), ('WEIGHTED_NORMAL', '')] materials ['V02_buckle_metal'] min (4.58, -5.42, 60.74) max (5.72, -5.12, 60.91)
+MESH V02_shoulder_adjuster_1_left groups 0 mods [('BEVEL', ''), ('WEIGHTED_NORMAL', '')] materials ['V02_buckle_metal'] min (4.49, -5.42, 59.77) max (4.65, -5.12, 60.83)
+MESH V02_shoulder_adjuster_1_pin groups 0 mods [('BEVEL', ''), ('WEIGHTED_NORMAL', '')] materials ['V02_edge_elastomer'] min (5.09, -5.46, 59.91) max (5.21, -5.24, 60.69)
+MESH V02_shoulder_adjuster_1_right groups 0 mods [('BEVEL', ''), ('WEIGHTED_NORMAL', '')] materials ['V02_buckle_metal'] min (5.64, -5.42, 59.77) max (5.8, -5.12, 60.83)
+TEXTS []
+Blender 4.5.9 LTS (hash 8bf95cbd38d1 built 2026-04-21 01:31:15)
+Read blend: "/home/user/design/v02/human_field_v02.blend"
+
+Blender quit

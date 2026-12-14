@@ -1,0 +1,1827 @@
+{
+  "package": "army",
+  "models": [
+    {
+      "id": "army_male_04",
+      "qc": "Groennerland Wehrmacht/models/groennerlandinfantry/malewehrmacht_dec/m04_weh/Male_04.qc",
+      "bodygroups": {
+        "Body": [
+          "wehrmachtbody.smd",
+          "wehrmachtbody_lbv.smd"
+        ],
+        "Hands": [
+          "hand_white.smd",
+          "hands_glove.smd"
+        ],
+        "hats": [
+          null,
+          "male_04_hat_eric.smd",
+          "male_04_beret.smd",
+          "male_04_beretMP.smd",
+          "male_04_beretLuftwaffe.smd",
+          "stahlhelm_04_male.smd",
+          "male_04_stahlhelm_feuerwehr.smd",
+          "worker_hat.smd",
+          "cap_MP_MAI_male04.smd"
+        ],
+        "Armor and etc": [
+          null,
+          "armor.smd",
+          "wvest.smd"
+        ],
+        "Armbands": [
+          null,
+          "MP_Armband.smd",
+          "Medic_Armband.smd"
+        ],
+        "Badges": [
+          null,
+          "Army_Badge.smd",
+          "MP_Badge.smd",
+          "Gestapo_Badge.smd"
+        ],
+        "Radio": [
+          null,
+          "radio_onvest.smd",
+          "radio_onuniform_1.smd",
+          "radio_onuniform_2_razgruz.smd"
+        ],
+        "Belt": [
+          null,
+          "officer_belt.smd"
+        ],
+        "Pistol Holster": [
+          null,
+          "officer_holster.smd"
+        ]
+      },
+      "reference": {
+        "Body": "wehrmachtbody.smd",
+        "Hands": "hands_glove.smd",
+        "hats": "stahlhelm_04_male.smd",
+        "Armor and etc": "armor.smd",
+        "Armbands": null,
+        "Badges": "Army_Badge.smd",
+        "Radio": "radio_onvest.smd",
+        "Belt": "officer_belt.smd",
+        "Pistol Holster": "officer_holster.smd"
+      },
+      "skinfamilies": [
+        [
+          "wehrmachttop",
+          "wehrmachtlower",
+          "patrolcap1"
+        ],
+        [
+          "wehrmachttop_bdu",
+          "wehrmachtlower_bdu",
+          "patrolcap1_bdu"
+        ],
+        [
+          "wehrmachttop_dcu",
+          "wehrmachtlower_dcu",
+          "patrolcap1_dcu"
+        ],
+        [
+          "wehrmachttop_od",
+          "wehrmachtlower_od",
+          "patrolcap1_od"
+        ]
+      ],
+      "meshes": [
+        {
+          "smd": "male_04_reference.smd",
+          "group": "Base",
+          "vertices": 1104,
+          "triangles": 2111,
+          "materials": [
+            "mouth",
+            "eyeball_l",
+            "eric_facemap",
+            "eyeball_r"
+          ]
+        },
+        {
+          "smd": "wehrmachtbody.smd",
+          "group": "Body",
+          "vertices": 863,
+          "triangles": 1709,
+          "materials": [
+            "wehrmachttop",
+            "wehrmachtlower"
+          ]
+        },
+        {
+          "smd": "wehrmachtbody_lbv.smd",
+          "group": "Body",
+          "vertices": 1862,
+          "triangles": 2971,
+          "materials": [
+            "wehrmachttop",
+            "wehrmachtlower",
+            "patrolcap1",
+            "UBCS_W_Kit"
+          ]
+        },
+        {
+          "smd": "hand_white.smd",
+          "group": "Hands",
+          "vertices": 662,
+          "triangles": 1298,
+          "materials": [
+            "HAND_white"
+          ]
+        },
+        {
+          "smd": "hands_glove.smd",
+          "group": "Hands",
+          "vertices": 1362,
+          "triangles": 2696,
+          "materials": [
+            "arms_glove"
+          ]
+        },
+        {
+          "smd": "male_04_hat_eric.smd",
+          "group": "hats",
+          "vertices": 94,
+          "triangles": 184,
+          "materials": [
+            "patrolcap1"
+          ]
+        },
+        {
+          "smd": "male_04_beret.smd",
+          "group": "hats",
+          "vertices": 294,
+          "triangles": 552,
+          "materials": [
+            "beret"
+          ]
+        },
+        {
+          "smd": "male_04_beretMP.smd",
+          "group": "hats",
+          "vertices": 294,
+          "triangles": 552,
+          "materials": [
+            "beretMP"
+          ]
+        },
+        {
+          "smd": "male_04_beretLuftwaffe.smd",
+          "group": "hats",
+          "vertices": 294,
+          "triangles": 552,
+          "materials": [
+            "beretLuftwaffe"
+          ]
+        },
+        {
+          "smd": "stahlhelm_04_male.smd",
+          "group": "hats",
+          "vertices": 516,
+          "triangles": 1020,
+          "materials": [
+            "waffen_gear"
+          ]
+        },
+        {
+          "smd": "male_04_stahlhelm_feuerwehr.smd",
+          "group": "hats",
+          "vertices": 516,
+          "triangles": 1020,
+          "materials": [
+            "waffen_gear_feuerwehr"
+          ]
+        },
+        {
+          "smd": "worker_hat.smd",
+          "group": "hats",
+          "vertices": 298,
+          "triangles": 562,
+          "materials": [
+            "hardhat"
+          ]
+        },
+        {
+          "smd": "cap_MP_MAI_male04.smd",
+          "group": "hats",
+          "vertices": 1209,
+          "triangles": 2369,
+          "materials": [
+            "cap_MP_MAI",
+            "cap_MAI_Badge"
+          ]
+        },
+        {
+          "smd": "armor.smd",
+          "group": "Armor and etc",
+          "vertices": 395,
+          "triangles": 624,
+          "materials": [
+            "Chest_BM"
+          ]
+        },
+        {
+          "smd": "wvest.smd",
+          "group": "Armor and etc",
+          "vertices": 770,
+          "triangles": 1442,
+          "materials": [
+            "hworkervest"
+          ]
+        },
+        {
+          "smd": "MP_Armband.smd",
+          "group": "Armbands",
+          "vertices": 576,
+          "triangles": 1152,
+          "materials": [
+            "mp_arm"
+          ],
+          "weight_totals": {
+            "ValveBiped.Bip01_R_UpperArm": 576.0
+          },
+          "bounds_min": [
+            -14.558540344238281,
+            -1.088881015777588,
+            49.3119010925293
+          ],
+          "bounds_max": [
+            -7.458446979522705,
+            5.7879958152771,
+            59.92258834838867
+          ]
+        },
+        {
+          "smd": "Medic_Armband.smd",
+          "group": "Armbands",
+          "vertices": 576,
+          "triangles": 1152,
+          "materials": [
+            "medic_arm"
+          ],
+          "weight_totals": {
+            "ValveBiped.Bip01_R_UpperArm": 576.0
+          },
+          "bounds_min": [
+            -14.5585355758667,
+            -1.0888739824295044,
+            49.311893463134766
+          ],
+          "bounds_max": [
+            -7.458436965942383,
+            5.788013935089111,
+            59.92258071899414
+          ]
+        },
+        {
+          "smd": "Army_Badge.smd",
+          "group": "Badges",
+          "vertices": 95,
+          "triangles": 161,
+          "materials": [
+            "Army_Badge"
+          ]
+        },
+        {
+          "smd": "MP_Badge.smd",
+          "group": "Badges",
+          "vertices": 95,
+          "triangles": 161,
+          "materials": [
+            "MP_Badge"
+          ]
+        },
+        {
+          "smd": "Gestapo_Badge.smd",
+          "group": "Badges",
+          "vertices": 95,
+          "triangles": 161,
+          "materials": [
+            "Gestapo_Badge"
+          ]
+        },
+        {
+          "smd": "radio_onvest.smd",
+          "group": "Radio",
+          "vertices": 6327,
+          "triangles": 12031,
+          "materials": [
+            "buttons00",
+            "radio_plastic",
+            "plastic_shiny",
+            "glass",
+            "buttons1",
+            "buttons4",
+            "buttons2",
+            "holes",
+            "illum_screen",
+            "plastic_2"
+          ]
+        },
+        {
+          "smd": "radio_onuniform_1.smd",
+          "group": "Radio",
+          "vertices": 6327,
+          "triangles": 12031,
+          "materials": [
+            "buttons00",
+            "radio_plastic",
+            "plastic_shiny",
+            "glass",
+            "buttons1",
+            "buttons4",
+            "buttons2",
+            "holes",
+            "illum_screen",
+            "plastic_2"
+          ]
+        },
+        {
+          "smd": "radio_onuniform_2_razgruz.smd",
+          "group": "Radio",
+          "vertices": 6337,
+          "triangles": 12031,
+          "materials": [
+            "buttons00",
+            "radio_plastic",
+            "plastic_shiny",
+            "glass",
+            "buttons1",
+            "buttons4",
+            "buttons2",
+            "holes",
+            "illum_screen",
+            "plastic_2"
+          ]
+        },
+        {
+          "smd": "officer_belt.smd",
+          "group": "Belt",
+          "vertices": 160,
+          "triangles": 234,
+          "materials": [
+            "gear"
+          ]
+        },
+        {
+          "smd": "officer_holster.smd",
+          "group": "Pistol Holster",
+          "vertices": 814,
+          "triangles": 1532,
+          "materials": [
+            "vichy"
+          ]
+        }
+      ],
+      "bones": 58,
+      "base_smds": [
+        "male_04_reference.smd"
+      ]
+    },
+    {
+      "id": "army_male_07",
+      "qc": "Groennerland Wehrmacht/models/groennerlandinfantry/malewehrmacht_dec/m07_weh/Male_07.qc",
+      "bodygroups": {
+        "Body": [
+          "wehrmachtbody.smd",
+          "wehrmachtbody_lbv.smd"
+        ],
+        "Hands": [
+          "hand_white.smd",
+          "hands_glove.smd"
+        ],
+        "hats": [
+          null,
+          "male_07_hat_mike.smd",
+          "male_07_beret.smd",
+          "male_07_beretMP.smd",
+          "male_07_beretLuftwaffe.smd",
+          "male_07_stahlhelm.smd",
+          "male_07_stahlhelm_feuerwehr.smd",
+          "worker_hat.smd",
+          "cap_MP_MAI_male07.smd"
+        ],
+        "Armor and etc": [
+          null,
+          "armor.smd",
+          "wvest.smd"
+        ],
+        "Armbands": [
+          null,
+          "MP_Armband.smd",
+          "Medic_Armband.smd"
+        ],
+        "Badges": [
+          null,
+          "Army_Badge.smd",
+          "MP_Badge.smd",
+          "Gestapo_Badge.smd"
+        ],
+        "Radio": [
+          null,
+          "radio_onvest.smd",
+          "radio_onuniform_1.smd",
+          "radio_onuniform_2_razgruz.smd"
+        ],
+        "Belt": [
+          null,
+          "officer_belt.smd"
+        ],
+        "Pistol Holster": [
+          null,
+          "officer_holster.smd"
+        ]
+      },
+      "reference": {
+        "Body": "wehrmachtbody.smd",
+        "Hands": "hands_glove.smd",
+        "hats": "male_07_stahlhelm_feuerwehr.smd",
+        "Armor and etc": "armor.smd",
+        "Armbands": null,
+        "Badges": "Army_Badge.smd",
+        "Radio": "radio_onvest.smd",
+        "Belt": "officer_belt.smd",
+        "Pistol Holster": "officer_holster.smd"
+      },
+      "skinfamilies": [
+        [
+          "wehrmachttop",
+          "wehrmachtlower",
+          "patrolcap1"
+        ],
+        [
+          "wehrmachttop_bdu",
+          "wehrmachtlower_bdu",
+          "patrolcap1_bdu"
+        ],
+        [
+          "wehrmachttop_dcu",
+          "wehrmachtlower_dcu",
+          "patrolcap1_dcu"
+        ],
+        [
+          "wehrmachttop_od",
+          "wehrmachtlower_od",
+          "patrolcap1_od"
+        ]
+      ],
+      "meshes": [
+        {
+          "smd": "male_07_reference.smd",
+          "group": "Base",
+          "vertices": 1086,
+          "triangles": 2066,
+          "materials": [
+            "eyeball_r",
+            "mike_facemap",
+            "eyeball_l",
+            "mouth"
+          ]
+        },
+        {
+          "smd": "wehrmachtbody.smd",
+          "group": "Body",
+          "vertices": 863,
+          "triangles": 1709,
+          "materials": [
+            "wehrmachttop",
+            "wehrmachtlower"
+          ]
+        },
+        {
+          "smd": "wehrmachtbody_lbv.smd",
+          "group": "Body",
+          "vertices": 1862,
+          "triangles": 2971,
+          "materials": [
+            "wehrmachttop",
+            "wehrmachtlower",
+            "patrolcap1",
+            "UBCS_W_Kit"
+          ]
+        },
+        {
+          "smd": "hand_white.smd",
+          "group": "Hands",
+          "vertices": 662,
+          "triangles": 1298,
+          "materials": [
+            "HAND_white"
+          ]
+        },
+        {
+          "smd": "hands_glove.smd",
+          "group": "Hands",
+          "vertices": 1362,
+          "triangles": 2696,
+          "materials": [
+            "arms_glove"
+          ]
+        },
+        {
+          "smd": "male_07_hat_mike.smd",
+          "group": "hats",
+          "vertices": 94,
+          "triangles": 184,
+          "materials": [
+            "patrolcap1"
+          ]
+        },
+        {
+          "smd": "male_07_beret.smd",
+          "group": "hats",
+          "vertices": 294,
+          "triangles": 552,
+          "materials": [
+            "beret"
+          ]
+        },
+        {
+          "smd": "male_07_beretMP.smd",
+          "group": "hats",
+          "vertices": 294,
+          "triangles": 552,
+          "materials": [
+            "beretMP"
+          ]
+        },
+        {
+          "smd": "male_07_beretLuftwaffe.smd",
+          "group": "hats",
+          "vertices": 294,
+          "triangles": 552,
+          "materials": [
+            "beretLuftwaffe"
+          ]
+        },
+        {
+          "smd": "male_07_stahlhelm.smd",
+          "group": "hats",
+          "vertices": 516,
+          "triangles": 1020,
+          "materials": [
+            "waffen_gear"
+          ]
+        },
+        {
+          "smd": "male_07_stahlhelm_feuerwehr.smd",
+          "group": "hats",
+          "vertices": 516,
+          "triangles": 1020,
+          "materials": [
+            "waffen_gear_fuerwehr"
+          ]
+        },
+        {
+          "smd": "worker_hat.smd",
+          "group": "hats",
+          "vertices": 298,
+          "triangles": 562,
+          "materials": [
+            "hardhat"
+          ]
+        },
+        {
+          "smd": "cap_MP_MAI_male07.smd",
+          "group": "hats",
+          "vertices": 1209,
+          "triangles": 2369,
+          "materials": [
+            "cap_MP_MAI",
+            "cap_MAI_Badge"
+          ]
+        },
+        {
+          "smd": "armor.smd",
+          "group": "Armor and etc",
+          "vertices": 395,
+          "triangles": 624,
+          "materials": [
+            "Chest_BM"
+          ]
+        },
+        {
+          "smd": "wvest.smd",
+          "group": "Armor and etc",
+          "vertices": 770,
+          "triangles": 1442,
+          "materials": [
+            "hworkervest"
+          ]
+        },
+        {
+          "smd": "MP_Armband.smd",
+          "group": "Armbands",
+          "vertices": 576,
+          "triangles": 1152,
+          "materials": [
+            "mp_arm"
+          ],
+          "weight_totals": {
+            "ValveBiped.Bip01_R_UpperArm": 576.0
+          },
+          "bounds_min": [
+            -14.558542251586914,
+            -1.088881015777588,
+            49.31190490722656
+          ],
+          "bounds_max": [
+            -7.4584479331970215,
+            5.7879958152771,
+            59.92259216308594
+          ]
+        },
+        {
+          "smd": "Medic_Armband.smd",
+          "group": "Armbands",
+          "vertices": 576,
+          "triangles": 1152,
+          "materials": [
+            "medic_arm"
+          ],
+          "weight_totals": {
+            "ValveBiped.Bip01_R_UpperArm": 576.0
+          },
+          "bounds_min": [
+            -14.558536529541016,
+            -1.0888739824295044,
+            49.31189727783203
+          ],
+          "bounds_max": [
+            -7.458438873291016,
+            5.788013935089111,
+            59.922584533691406
+          ]
+        },
+        {
+          "smd": "Army_Badge.smd",
+          "group": "Badges",
+          "vertices": 95,
+          "triangles": 161,
+          "materials": [
+            "Army_Badge"
+          ]
+        },
+        {
+          "smd": "MP_Badge.smd",
+          "group": "Badges",
+          "vertices": 95,
+          "triangles": 161,
+          "materials": [
+            "MP_Badge"
+          ]
+        },
+        {
+          "smd": "Gestapo_Badge.smd",
+          "group": "Badges",
+          "vertices": 95,
+          "triangles": 161,
+          "materials": [
+            "Gestapo_Badge"
+          ]
+        },
+        {
+          "smd": "radio_onvest.smd",
+          "group": "Radio",
+          "vertices": 6327,
+          "triangles": 12031,
+          "materials": [
+            "buttons00",
+            "radio_plastic",
+            "plastic_shiny",
+            "glass",
+            "buttons1",
+            "buttons4",
+            "buttons2",
+            "holes",
+            "illum_screen",
+            "plastic_2"
+          ]
+        },
+        {
+          "smd": "radio_onuniform_1.smd",
+          "group": "Radio",
+          "vertices": 6327,
+          "triangles": 12031,
+          "materials": [
+            "buttons00",
+            "radio_plastic",
+            "plastic_shiny",
+            "glass",
+            "buttons1",
+            "buttons4",
+            "buttons2",
+            "holes",
+            "illum_screen",
+            "plastic_2"
+          ]
+        },
+        {
+          "smd": "radio_onuniform_2_razgruz.smd",
+          "group": "Radio",
+          "vertices": 6337,
+          "triangles": 12031,
+          "materials": [
+            "buttons00",
+            "radio_plastic",
+            "plastic_shiny",
+            "glass",
+            "buttons1",
+            "buttons4",
+            "buttons2",
+            "holes",
+            "illum_screen",
+            "plastic_2"
+          ]
+        },
+        {
+          "smd": "officer_belt.smd",
+          "group": "Belt",
+          "vertices": 160,
+          "triangles": 234,
+          "materials": [
+            "gear"
+          ]
+        },
+        {
+          "smd": "officer_holster.smd",
+          "group": "Pistol Holster",
+          "vertices": 814,
+          "triangles": 1532,
+          "materials": [
+            "vichy"
+          ]
+        }
+      ],
+      "bones": 58,
+      "base_smds": [
+        "male_07_reference.smd"
+      ]
+    },
+    {
+      "id": "army_male_08",
+      "qc": "Groennerland Wehrmacht/models/groennerlandinfantry/malewehrmacht_dec/m08_weh/Male_08.qc",
+      "bodygroups": {
+        "Body": [
+          "wehrmachtbody.smd",
+          "wehrmachtbody_lbv.smd"
+        ],
+        "Hands": [
+          "hand_white.smd",
+          "hands_glove.smd"
+        ],
+        "hats": [
+          null,
+          "male_09_hat_erdim.smd",
+          "male_09_beret.smd",
+          "male_09_beretMP.smd",
+          "male_09_beretLuftwaffe.smd",
+          "male_09_stahlhelm.smd",
+          "male_09_stahlhelm_feuerwehr.smd",
+          "worker_hat.smd"
+        ],
+        "Armor and etc": [
+          null,
+          "armor.smd",
+          "wvest.smd"
+        ],
+        "Armbands": [
+          null,
+          "MP_Armband.smd",
+          "Medic_Armband.smd"
+        ],
+        "Badges": [
+          null,
+          "Army_Badge.smd",
+          "MP_Badge.smd",
+          "Gestapo_Badge.smd"
+        ],
+        "Radio": [
+          null,
+          "radio_onvest.smd",
+          "radio_onuniform_1.smd",
+          "radio_onuniform_2_razgruz.smd"
+        ],
+        "Belt": [
+          null,
+          "officer_belt.smd"
+        ],
+        "Pistol Holster": [
+          null,
+          "officer_holster.smd"
+        ]
+      },
+      "reference": {
+        "Body": "wehrmachtbody.smd",
+        "Hands": "hands_glove.smd",
+        "hats": "male_09_stahlhelm_feuerwehr.smd",
+        "Armor and etc": "armor.smd",
+        "Armbands": null,
+        "Badges": "Army_Badge.smd",
+        "Radio": "radio_onvest.smd",
+        "Belt": "officer_belt.smd",
+        "Pistol Holster": "officer_holster.smd"
+      },
+      "skinfamilies": [
+        [
+          "wehrmachttop",
+          "wehrmachtlower",
+          "patrolcap1"
+        ],
+        [
+          "wehrmachttop_bdu",
+          "wehrmachtlower_bdu",
+          "patrolcap1_bdu"
+        ],
+        [
+          "wehrmachttop_dcu",
+          "wehrmachtlower_dcu",
+          "patrolcap1_dcu"
+        ],
+        [
+          "wehrmachttop_od",
+          "wehrmachtlower_od",
+          "patrolcap1_od"
+        ]
+      ],
+      "meshes": [
+        {
+          "smd": "male_08_reference.smd",
+          "group": "Base",
+          "vertices": 1265,
+          "triangles": 2422,
+          "materials": [
+            "vance_facemap",
+            "eyeball_r",
+            "eyeball_l",
+            "mouth",
+            "citizen_sheet"
+          ]
+        },
+        {
+          "smd": "wehrmachtbody.smd",
+          "group": "Body",
+          "vertices": 863,
+          "triangles": 1709,
+          "materials": [
+            "wehrmachttop",
+            "wehrmachtlower"
+          ]
+        },
+        {
+          "smd": "wehrmachtbody_lbv.smd",
+          "group": "Body",
+          "vertices": 1862,
+          "triangles": 2971,
+          "materials": [
+            "wehrmachttop",
+            "wehrmachtlower",
+            "patrolcap1",
+            "UBCS_W_Kit"
+          ]
+        },
+        {
+          "smd": "hand_white.smd",
+          "group": "Hands",
+          "vertices": 662,
+          "triangles": 1298,
+          "materials": [
+            "HAND_white"
+          ]
+        },
+        {
+          "smd": "hands_glove.smd",
+          "group": "Hands",
+          "vertices": 1362,
+          "triangles": 2696,
+          "materials": [
+            "arms_glove"
+          ]
+        },
+        {
+          "smd": "male_09_hat_erdim.smd",
+          "group": "hats",
+          "vertices": 94,
+          "triangles": 184,
+          "materials": [
+            "patrolcap1"
+          ]
+        },
+        {
+          "smd": "male_09_beret.smd",
+          "group": "hats",
+          "vertices": 294,
+          "triangles": 552,
+          "materials": [
+            "beret"
+          ]
+        },
+        {
+          "smd": "male_09_beretMP.smd",
+          "group": "hats",
+          "vertices": 294,
+          "triangles": 552,
+          "materials": [
+            "beretMP"
+          ]
+        },
+        {
+          "smd": "male_09_beretLuftwaffe.smd",
+          "group": "hats",
+          "vertices": 294,
+          "triangles": 552,
+          "materials": [
+            "beretLuftwaffe"
+          ]
+        },
+        {
+          "smd": "male_09_stahlhelm.smd",
+          "group": "hats",
+          "vertices": 516,
+          "triangles": 1020,
+          "materials": [
+            "waffen_gear"
+          ]
+        },
+        {
+          "smd": "male_09_stahlhelm_feuerwehr.smd",
+          "group": "hats",
+          "vertices": 516,
+          "triangles": 1020,
+          "materials": [
+            "waffen_gear_feuerwehr"
+          ]
+        },
+        {
+          "smd": "worker_hat.smd",
+          "group": "hats",
+          "vertices": 298,
+          "triangles": 562,
+          "materials": [
+            "hardhat"
+          ]
+        },
+        {
+          "smd": "armor.smd",
+          "group": "Armor and etc",
+          "vertices": 395,
+          "triangles": 624,
+          "materials": [
+            "Chest_BM"
+          ]
+        },
+        {
+          "smd": "wvest.smd",
+          "group": "Armor and etc",
+          "vertices": 770,
+          "triangles": 1442,
+          "materials": [
+            "hworkervest"
+          ]
+        },
+        {
+          "smd": "MP_Armband.smd",
+          "group": "Armbands",
+          "vertices": 576,
+          "triangles": 1152,
+          "materials": [
+            "mp_arm"
+          ],
+          "weight_totals": {
+            "ValveBiped.Bip01_R_UpperArm": 576.0
+          },
+          "bounds_min": [
+            -14.558542251586914,
+            -1.088881015777588,
+            49.31190490722656
+          ],
+          "bounds_max": [
+            -7.4584479331970215,
+            5.7879958152771,
+            59.92259216308594
+          ]
+        },
+        {
+          "smd": "Medic_Armband.smd",
+          "group": "Armbands",
+          "vertices": 576,
+          "triangles": 1152,
+          "materials": [
+            "medic_arm"
+          ],
+          "weight_totals": {
+            "ValveBiped.Bip01_R_UpperArm": 576.0
+          },
+          "bounds_min": [
+            -14.558536529541016,
+            -1.0888739824295044,
+            49.31189727783203
+          ],
+          "bounds_max": [
+            -7.458438873291016,
+            5.788013935089111,
+            59.922584533691406
+          ]
+        },
+        {
+          "smd": "Army_Badge.smd",
+          "group": "Badges",
+          "vertices": 95,
+          "triangles": 161,
+          "materials": [
+            "Army_Badge"
+          ]
+        },
+        {
+          "smd": "MP_Badge.smd",
+          "group": "Badges",
+          "vertices": 95,
+          "triangles": 161,
+          "materials": [
+            "MP_Badge"
+          ]
+        },
+        {
+          "smd": "Gestapo_Badge.smd",
+          "group": "Badges",
+          "vertices": 95,
+          "triangles": 161,
+          "materials": [
+            "Gestapo_Badge"
+          ]
+        },
+        {
+          "smd": "radio_onvest.smd",
+          "group": "Radio",
+          "vertices": 6327,
+          "triangles": 12031,
+          "materials": [
+            "buttons00",
+            "radio_plastic",
+            "plastic_shiny",
+            "glass",
+            "buttons1",
+            "buttons4",
+            "buttons2",
+            "holes",
+            "illum_screen",
+            "plastic_2"
+          ]
+        },
+        {
+          "smd": "radio_onuniform_1.smd",
+          "group": "Radio",
+          "vertices": 6327,
+          "triangles": 12031,
+          "materials": [
+            "buttons00",
+            "radio_plastic",
+            "plastic_shiny",
+            "glass",
+            "buttons1",
+            "buttons4",
+            "buttons2",
+            "holes",
+            "illum_screen",
+            "plastic_2"
+          ]
+        },
+        {
+          "smd": "radio_onuniform_2_razgruz.smd",
+          "group": "Radio",
+          "vertices": 6337,
+          "triangles": 12031,
+          "materials": [
+            "buttons00",
+            "radio_plastic",
+            "plastic_shiny",
+            "glass",
+            "buttons1",
+            "buttons4",
+            "buttons2",
+            "holes",
+            "illum_screen",
+            "plastic_2"
+          ]
+        },
+        {
+          "smd": "officer_belt.smd",
+          "group": "Belt",
+          "vertices": 160,
+          "triangles": 234,
+          "materials": [
+            "gear"
+          ]
+        },
+        {
+          "smd": "officer_holster.smd",
+          "group": "Pistol Holster",
+          "vertices": 814,
+          "triangles": 1532,
+          "materials": [
+            "vichy"
+          ]
+        }
+      ],
+      "bones": 58,
+      "base_smds": [
+        "male_08_reference.smd"
+      ]
+    },
+    {
+      "id": "army_male_09",
+      "qc": "Groennerland Wehrmacht/models/groennerlandinfantry/malewehrmacht_dec/m09_weh/Male_09.qc",
+      "bodygroups": {
+        "Body": [
+          "wehrmachtbody.smd",
+          "wehrmachtbody_lbv.smd"
+        ],
+        "Hands": [
+          "hand_white.smd",
+          "hands_glove.smd"
+        ],
+        "hats": [
+          null,
+          "male_09_hat_erdim.smd",
+          "male_09_beret.smd",
+          "male_09_beretMP.smd",
+          "male_09_beretLuftwaffe.smd",
+          "male_09_stahlhelm.smd",
+          "male_09_stahlhelm_feuerwehr.smd",
+          "worker_hat.smd",
+          "cap_MP_MAI_male09.smd"
+        ],
+        "Armor and etc": [
+          null,
+          "armor.smd",
+          "wvest.smd"
+        ],
+        "Armbands": [
+          null,
+          "MP_Armband.smd",
+          "Medic_Armband.smd"
+        ],
+        "Badges": [
+          null,
+          "Army_Badge.smd",
+          "MP_Badge.smd",
+          "Gestapo_Badge.smd"
+        ],
+        "Radio": [
+          null,
+          "radio_onvest.smd",
+          "radio_onuniform_1.smd",
+          "radio_onuniform_2_razgruz.smd"
+        ],
+        "Belt": [
+          null,
+          "officer_belt.smd"
+        ],
+        "Pistol Holster": [
+          null,
+          "officer_holster.smd"
+        ]
+      },
+      "reference": {
+        "Body": "wehrmachtbody.smd",
+        "Hands": "hands_glove.smd",
+        "hats": "male_09_stahlhelm_feuerwehr.smd",
+        "Armor and etc": "armor.smd",
+        "Armbands": null,
+        "Badges": "Army_Badge.smd",
+        "Radio": "radio_onvest.smd",
+        "Belt": "officer_belt.smd",
+        "Pistol Holster": "officer_holster.smd"
+      },
+      "skinfamilies": [
+        [
+          "wehrmachttop",
+          "wehrmachtlower",
+          "patrolcap1"
+        ],
+        [
+          "wehrmachttop_bdu",
+          "wehrmachtlower_bdu",
+          "patrolcap1_bdu"
+        ],
+        [
+          "wehrmachttop_dcu",
+          "wehrmachtlower_dcu",
+          "patrolcap1_dcu"
+        ],
+        [
+          "wehrmachttop_od",
+          "wehrmachtlower_od",
+          "patrolcap1_od"
+        ]
+      ],
+      "meshes": [
+        {
+          "smd": "male_09_reference.smd",
+          "group": "Base",
+          "vertices": 1159,
+          "triangles": 2217,
+          "materials": [
+            "mouth",
+            "eyeball_r",
+            "eyeball_l",
+            "erdim_cylmap"
+          ]
+        },
+        {
+          "smd": "wehrmachtbody.smd",
+          "group": "Body",
+          "vertices": 863,
+          "triangles": 1709,
+          "materials": [
+            "wehrmachttop",
+            "wehrmachtlower"
+          ]
+        },
+        {
+          "smd": "wehrmachtbody_lbv.smd",
+          "group": "Body",
+          "vertices": 1862,
+          "triangles": 2971,
+          "materials": [
+            "wehrmachttop",
+            "wehrmachtlower",
+            "patrolcap1",
+            "UBCS_W_Kit"
+          ]
+        },
+        {
+          "smd": "hand_white.smd",
+          "group": "Hands",
+          "vertices": 662,
+          "triangles": 1298,
+          "materials": [
+            "HAND_white"
+          ]
+        },
+        {
+          "smd": "hands_glove.smd",
+          "group": "Hands",
+          "vertices": 1362,
+          "triangles": 2696,
+          "materials": [
+            "arms_glove"
+          ]
+        },
+        {
+          "smd": "male_09_hat_erdim.smd",
+          "group": "hats",
+          "vertices": 94,
+          "triangles": 184,
+          "materials": [
+            "patrolcap1"
+          ]
+        },
+        {
+          "smd": "male_09_beret.smd",
+          "group": "hats",
+          "vertices": 294,
+          "triangles": 552,
+          "materials": [
+            "beret"
+          ]
+        },
+        {
+          "smd": "male_09_beretMP.smd",
+          "group": "hats",
+          "vertices": 294,
+          "triangles": 552,
+          "materials": [
+            "beretMP"
+          ]
+        },
+        {
+          "smd": "male_09_beretLuftwaffe.smd",
+          "group": "hats",
+          "vertices": 294,
+          "triangles": 552,
+          "materials": [
+            "beretLuftwaffe"
+          ]
+        },
+        {
+          "smd": "male_09_stahlhelm.smd",
+          "group": "hats",
+          "vertices": 516,
+          "triangles": 1020,
+          "materials": [
+            "waffen_gear"
+          ]
+        },
+        {
+          "smd": "male_09_stahlhelm_feuerwehr.smd",
+          "group": "hats",
+          "vertices": 516,
+          "triangles": 1020,
+          "materials": [
+            "waffen_gear_feuerwehr"
+          ]
+        },
+        {
+          "smd": "worker_hat.smd",
+          "group": "hats",
+          "vertices": 298,
+          "triangles": 562,
+          "materials": [
+            "hardhat"
+          ]
+        },
+        {
+          "smd": "cap_MP_MAI_male09.smd",
+          "group": "hats",
+          "vertices": 1209,
+          "triangles": 2369,
+          "materials": [
+            "cap_MP_MAI",
+            "cap_MAI_Badge"
+          ]
+        },
+        {
+          "smd": "armor.smd",
+          "group": "Armor and etc",
+          "vertices": 395,
+          "triangles": 624,
+          "materials": [
+            "Chest_BM"
+          ]
+        },
+        {
+          "smd": "wvest.smd",
+          "group": "Armor and etc",
+          "vertices": 770,
+          "triangles": 1442,
+          "materials": [
+            "hworkervest"
+          ]
+        },
+        {
+          "smd": "MP_Armband.smd",
+          "group": "Armbands",
+          "vertices": 576,
+          "triangles": 1152,
+          "materials": [
+            "mp_arm"
+          ],
+          "weight_totals": {
+            "ValveBiped.Bip01_R_UpperArm": 576.0
+          },
+          "bounds_min": [
+            -14.558540344238281,
+            -1.088881015777588,
+            49.3119010925293
+          ],
+          "bounds_max": [
+            -7.458446979522705,
+            5.7879958152771,
+            59.92258834838867
+          ]
+        },
+        {
+          "smd": "Medic_Armband.smd",
+          "group": "Armbands",
+          "vertices": 576,
+          "triangles": 1152,
+          "materials": [
+            "medic_arm"
+          ],
+          "weight_totals": {
+            "ValveBiped.Bip01_R_UpperArm": 576.0
+          },
+          "bounds_min": [
+            -14.5585355758667,
+            -1.0888739824295044,
+            49.311893463134766
+          ],
+          "bounds_max": [
+            -7.458436965942383,
+            5.788013935089111,
+            59.92258071899414
+          ]
+        },
+        {
+          "smd": "Army_Badge.smd",
+          "group": "Badges",
+          "vertices": 95,
+          "triangles": 161,
+          "materials": [
+            "Army_Badge"
+          ]
+        },
+        {
+          "smd": "MP_Badge.smd",
+          "group": "Badges",
+          "vertices": 95,
+          "triangles": 161,
+          "materials": [
+            "MP_Badge"
+          ]
+        },
+        {
+          "smd": "Gestapo_Badge.smd",
+          "group": "Badges",
+          "vertices": 95,
+          "triangles": 161,
+          "materials": [
+            "Gestapo_Badge"
+          ]
+        },
+        {
+          "smd": "radio_onvest.smd",
+          "group": "Radio",
+          "vertices": 6327,
+          "triangles": 12031,
+          "materials": [
+            "buttons00",
+            "radio_plastic",
+            "plastic_shiny",
+            "glass",
+            "buttons1",
+            "buttons4",
+            "buttons2",
+            "holes",
+            "illum_screen",
+            "plastic_2"
+          ]
+        },
+        {
+          "smd": "radio_onuniform_1.smd",
+          "group": "Radio",
+          "vertices": 6327,
+          "triangles": 12031,
+          "materials": [
+            "buttons00",
+            "radio_plastic",
+            "plastic_shiny",
+            "glass",
+            "buttons1",
+            "buttons4",
+            "buttons2",
+            "holes",
+            "illum_screen",
+            "plastic_2"
+          ]
+        },
+        {
+          "smd": "radio_onuniform_2_razgruz.smd",
+          "group": "Radio",
+          "vertices": 6337,
+          "triangles": 12031,
+          "materials": [
+            "buttons00",
+            "radio_plastic",
+            "plastic_shiny",
+            "glass",
+            "buttons1",
+            "buttons4",
+            "buttons2",
+            "holes",
+            "illum_screen",
+            "plastic_2"
+          ]
+        },
+        {
+          "smd": "officer_belt.smd",
+          "group": "Belt",
+          "vertices": 160,
+          "triangles": 234,
+          "materials": [
+            "gear"
+          ]
+        },
+        {
+          "smd": "officer_holster.smd",
+          "group": "Pistol Holster",
+          "vertices": 814,
+          "triangles": 1532,
+          "materials": [
+            "vichy"
+          ]
+        }
+      ],
+      "bones": 58,
+      "base_smds": [
+        "male_09_reference.smd"
+      ]
+    }
+  ],
+  "materials": {
+    "arms_glove": {
+      "vmt": "models/body/arms_glove.vmt",
+      "diffuse": "Models\\body/arms_glove",
+      "diffuse_found": true,
+      "normal": "Models\\body/arms_glove_n",
+      "normal_found": true
+    },
+    "Army_Badge": {
+      "vmt": "models/body/Army_Badge.vmt",
+      "diffuse": "models\\body/Army_Badge",
+      "diffuse_found": true,
+      "normal": "models\\body\\bage_n",
+      "normal_found": true
+    },
+    "beret": {
+      "vmt": "models/hat/beret/beret.vmt",
+      "diffuse": "models/hat/beret/beret",
+      "diffuse_found": true,
+      "normal": "models/hat/beret/beret_n",
+      "normal_found": true
+    },
+    "beretLuftwaffe": {
+      "vmt": "models/hat/beret/beretLuftwaffe.vmt",
+      "diffuse": "models/hat/beret/beretLuftwaffe",
+      "diffuse_found": true,
+      "normal": "models/hat/beret/beret_n",
+      "normal_found": true
+    },
+    "beretMP": {
+      "vmt": "models/hat/beret/beretMP.vmt",
+      "diffuse": "models/hat/beret/beretMP",
+      "diffuse_found": true,
+      "normal": "models/hat/beret/beret_n",
+      "normal_found": true
+    },
+    "buttons00": {
+      "vmt": "models/radio/buttons00.vmt",
+      "diffuse": "models/Radio/button",
+      "diffuse_found": true
+    },
+    "buttons1": {
+      "vmt": "models/radio/buttons1.vmt",
+      "diffuse": "models/Radio/button",
+      "diffuse_found": true,
+      "emission_preview": true
+    },
+    "buttons2": {
+      "vmt": "models/radio/buttons2.vmt",
+      "diffuse": "models/Radio/buttons2",
+      "diffuse_found": true
+    },
+    "buttons4": {
+      "vmt": "models/radio/buttons4.vmt",
+      "diffuse": "models\\Radio/buttons4",
+      "diffuse_found": true
+    },
+    "cap_MAI_Badge": {
+      "vmt": "models/hat/cap/cap_MAI_Badge.vmt",
+      "diffuse": "models\\hat\\cap\\cap_MAI_Badge",
+      "diffuse_found": true,
+      "normal": "models\\body\\bage_n",
+      "normal_found": true
+    },
+    "cap_MP_MAI": {
+      "vmt": "models/hat/cap/cap_MP_MAI.vmt",
+      "diffuse": "models\\hat\\cap\\cap_MP_MAI",
+      "diffuse_found": true
+    },
+    "Chest_BM": {
+      "vmt": "models/body/chest_bm.vmt",
+      "diffuse": "models\\body\\Chest_Black",
+      "diffuse_found": true,
+      "normal": "models\\body\\Chest_NM",
+      "normal_found": true
+    },
+    "citizen_sheet": {
+      "vmt": null
+    },
+    "erdim_cylmap": {
+      "vmt": "models/faces/erdim_cylmap.vmt",
+      "diffuse": "models/faces/erdim_cylmap",
+      "diffuse_found": true
+    },
+    "eric_facemap": {
+      "vmt": "models/faces/eric_facemap.vmt",
+      "diffuse": "models/faces/eric_facemap",
+      "diffuse_found": true
+    },
+    "eyeball_l": {
+      "vmt": "models/eyes/eyeball_l.vmt",
+      "iris": "models/eyes\\eye-iris-blue",
+      "iris_found": true,
+      "eye_preview": "Original iris texture; approximate model-space projection, not full EyeRefract."
+    },
+    "eyeball_r": {
+      "vmt": "models/eyes/eyeball_r.vmt",
+      "iris": "models/eyes\\eye-iris-blue",
+      "iris_found": true,
+      "eye_preview": "Original iris texture; approximate model-space projection, not full EyeRefract."
+    },
+    "gear": {
+      "vmt": "models/body/gear.vmt",
+      "diffuse": "models/body/gear",
+      "diffuse_found": true,
+      "normal": "models/body/gear_bump",
+      "normal_found": true
+    },
+    "Gestapo_Badge": {
+      "vmt": "models/body/Gestapo_Badge.vmt",
+      "diffuse": "models\\body/Gestapo_Badge",
+      "diffuse_found": true,
+      "normal": "models\\body\\bage_n",
+      "normal_found": true
+    },
+    "glass": {
+      "vmt": "models/radio/glass.vmt",
+      "diffuse": "models/radio/trans",
+      "diffuse_found": true
+    },
+    "HAND_white": {
+      "vmt": "models/body/hand_white.vmt",
+      "diffuse": "Models/body/HAND_white",
+      "diffuse_found": true
+    },
+    "hardhat": {
+      "vmt": "models/hat/cap/hardhat.vmt",
+      "diffuse": "models\\hat\\cap\\hard_hat_lambert1_BaseColor",
+      "diffuse_found": true,
+      "normal": "models\\hat\\cap\\hard_hat_lambert1_Normal",
+      "normal_found": true
+    },
+    "holes": {
+      "vmt": "models/radio/holes.vmt",
+      "diffuse": "models/Radio/plastic_Base_Color",
+      "diffuse_found": true,
+      "normal": "models/Radio/qwe",
+      "normal_found": true
+    },
+    "hworkervest": {
+      "vmt": "models/body/hworkervest.vmt",
+      "diffuse": "models/body/hworkervest",
+      "diffuse_found": true,
+      "normal": "models/body/nhworkervest",
+      "normal_found": true
+    },
+    "illum_screen": {
+      "vmt": "models/radio/illum_screen.vmt",
+      "diffuse": "models/Radio/digital",
+      "diffuse_found": true,
+      "emission_preview": true
+    },
+    "medic_arm": {
+      "vmt": "models/body/medic_arm.vmt",
+      "diffuse": "models/body/medic_arm",
+      "diffuse_found": true
+    },
+    "mike_facemap": {
+      "vmt": "models/faces/mike_facemap.vmt",
+      "diffuse": "models/faces/mike_facemap",
+      "diffuse_found": true
+    },
+    "mouth": {
+      "vmt": "models/faces/mouth.vmt",
+      "diffuse": "Models\\faces\\mouth",
+      "diffuse_found": true
+    },
+    "mp_arm": {
+      "vmt": "models/body/mp_arm.vmt",
+      "diffuse": "models/body/mp_arm",
+      "diffuse_found": true
+    },
+    "MP_Badge": {
+      "vmt": "models/body/MP_Badge.vmt",
+      "diffuse": "models\\body/MP_Badge",
+      "diffuse_found": true,
+      "normal": "models\\body\\bage_n",
+      "normal_found": true
+    },
+    "patrolcap1": {
+      "vmt": "models/hat/cap/patrolcap1.vmt",
+      "diffuse": "models/hat/cap/patrolcap1",
+      "diffuse_found": true
+    },
+    "patrolcap1_bdu": {
+      "vmt": "models/hat/cap/patrolcap1_bdu.vmt",
+      "diffuse": "Models/hat/cap/patrolcap1_bdu",
+      "diffuse_found": true
+    },
+    "patrolcap1_dcu": {
+      "vmt": "models/hat/cap/patrolcap1_dcu.vmt",
+      "diffuse": "models/hat/cap/patrolcap1_dcu",
+      "diffuse_found": true
+    },
+    "patrolcap1_od": {
+      "vmt": "models/hat/cap/patrolcap1_od.vmt",
+      "diffuse": "models/hat/cap/patrolcap1_OD",
+      "diffuse_found": true
+    },
+    "plastic_2": {
+      "vmt": "models/radio/plastic_2.vmt",
+      "diffuse": "models/Radio/plastic_Base_Color",
+      "diffuse_found": true,
+      "normal": "models/Radio/rip",
+      "normal_found": true
+    },
+    "plastic_shiny": {
+      "vmt": "models/radio/plastic_shiny.vmt",
+      "diffuse": "models/Radio/plastic2_Base_Color",
+      "diffuse_found": true
+    },
+    "radio_plastic": {
+      "vmt": "models/radio/radio_plastic.vmt",
+      "diffuse": "models/Radio/plastic_Base_Color",
+      "diffuse_found": true,
+      "normal": "models/Radio/plastic_Normal",
+      "normal_found": true
+    },
+    "UBCS_W_Kit": {
+      "vmt": "models/body/ubcs_w_kit.vmt",
+      "diffuse": "Models/body/UBCS_W_Kit",
+      "diffuse_found": true
+    },
+    "vance_facemap": {
+      "vmt": "models/faces/vance_facemap.vmt",
+      "diffuse": "models/faces/vance_facemap",
+      "diffuse_found": true
+    },
+    "vichy": {
+      "vmt": "models/body/vichy.vmt",
+      "diffuse": "models\\body/vichy",
+      "diffuse_found": true,
+      "normal": "models\\body/ger_rad_offgear_nml",
+      "normal_found": true
+    },
+    "waffen_gear": {
+      "vmt": "models/hat/stahlhelm/waffen_gear.vmt",
+      "diffuse": "models\\hat\\stahlhelm\\waffen_gear",
+      "diffuse_found": true,
+      "normal": "models\\hat\\stahlhelm\\CWTC_waffengear",
+      "normal_found": true
+    },
+    "waffen_gear_feuerwehr": {
+      "vmt": "models/hat/stahlhelm/waffen_gear_feuerwehr.vmt",
+      "diffuse": "models\\hat\\stahlhelm\\waffen_gear_feuerwehr",
+      "diffuse_found": true,
+      "normal": "models\\hat\\stahlhelm\\CWTC_waffengear",
+      "normal_found": true
+    },
+    "waffen_gear_fuerwehr": {
+      "vmt": null
+    },
+    "wehrmachtlower": {
+      "vmt": "models/body/wehrmachtlower.vmt",
+      "diffuse": "models/body/wehrmachtLower",
+      "diffuse_found": true
+    },
+    "wehrmachtlower_bdu": {
+      "vmt": "models/body/wehrmachtlower_bdu.vmt",
+      "diffuse": "models/body/wehrmachtLower_bdu",
+      "diffuse_found": true,
+      "normal": "models/body/wehrmachtLower_n",
+      "normal_found": true
+    },
+    "wehrmachtlower_dcu": {
+      "vmt": "models/body/wehrmachtlower_dcu.vmt",
+      "diffuse": "models/body/wehrmachtlower_dcu",
+      "diffuse_found": true,
+      "normal": "models/body/wehrmachtLower_n",
+      "normal_found": true
+    },
+    "wehrmachtlower_od": {
+      "vmt": "models/body/wehrmachtlower_od.vmt",
+      "diffuse": "models/body/wehrmachtLower_OD",
+      "diffuse_found": true,
+      "normal": "models/body/wehrmachtLower_n",
+      "normal_found": true
+    },
+    "wehrmachttop": {
+      "vmt": "models/body/wehrmachttop.vmt",
+      "diffuse": "models/body/wehrmachttop",
+      "diffuse_found": true,
+      "normal": "models/body/wehrmachttop_n",
+      "normal_found": true
+    },
+    "wehrmachttop_bdu": {
+      "vmt": "models/body/wehrmachttop_bdu.vmt",
+      "diffuse": "models/body/wehrmachttop_bdu",
+      "diffuse_found": true,
+      "normal": "models/body/wehrmachttop_n",
+      "normal_found": true
+    },
+    "wehrmachttop_dcu": {
+      "vmt": "models/body/wehrmachttop_dcu.vmt",
+      "diffuse": "models/body/wehrmachttop_dcu",
+      "diffuse_found": true,
+      "normal": "models/body/wehrmachttop_n",
+      "normal_found": true
+    },
+    "wehrmachttop_od": {
+      "vmt": "models/body/wehrmachttop_od.vmt",
+      "diffuse": "models/body/wehrmachttop_od",
+      "diffuse_found": true,
+      "normal": "models/body/wehrmachttop_n",
+      "normal_found": true
+    }
+  },
+  "notes": [
+    "Reference renders are selected existing bodygroups, not QC defaults.",
+    "Blender Principled adaptation, not full Source shader parity.",
+    "VTA/physics/animation not imported; original files retained."
+  ]
+}

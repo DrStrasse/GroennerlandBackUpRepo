@@ -1,0 +1,550 @@
+{
+  "source_archive": "Groenner.zip",
+  "modelname": "models/groenner/AGroenner.mdl",
+  "bones": 81,
+  "base_smd": "03_agroenners_head.smd",
+  "bodygroups": {
+    "Headwear": [
+      null,
+      "03_AGroennerS_cap.smd",
+      "Groenner_beret.smd"
+    ],
+    "Headset": [
+      null,
+      "groenner_headset.smd"
+    ],
+    "Collar Piping": [
+      null,
+      "collar_double_breasted_piping.smd"
+    ],
+    "Shirt": [
+      "shirt_db_white.smd"
+    ],
+    "Tunic": [
+      "tunic_db_blue_i.smd"
+    ],
+    "Trousers": [
+      "trousers_db_blue_i_ceremonial.smd"
+    ],
+    "Gloves": [
+      "hands_white_nogloves.smd",
+      "hands_ger_gloves_white.smd",
+      "hands_ger_gloves_grey.smd"
+    ],
+    "Ranks": [
+      null,
+      "Rank_SS.smd"
+    ],
+    "MP_Badge": [
+      null,
+      "MP_Badge.smd"
+    ],
+    "MP_Armband": [
+      null,
+      "MP_Armband.smd"
+    ]
+  },
+  "preview_selection": {
+    "Headwear": "03_AGroennerS_cap.smd",
+    "Headset": "groenner_headset.smd",
+    "Collar Piping": "collar_double_breasted_piping.smd",
+    "Shirt": "shirt_db_white.smd",
+    "Tunic": "tunic_db_blue_i.smd",
+    "Trousers": "trousers_db_blue_i_ceremonial.smd",
+    "Gloves": "hands_ger_gloves_white.smd",
+    "Ranks": "Rank_SS.smd",
+    "MP_Badge": "MP_Badge.smd",
+    "MP_Armband": "MP_Armband.smd"
+  },
+  "meshes": [
+    {
+      "smd": "03_agroenners_head.smd",
+      "group": "Head",
+      "vertices": 1104,
+      "triangles": 2111,
+      "materials": [
+        "mouth",
+        "eyeball_l",
+        "AGroenFace",
+        "eyeball_r"
+      ],
+      "bounds_min": [
+        -3.6275999546051025,
+        -5.680196762084961,
+        60.13099670410156
+      ],
+      "bounds_max": [
+        3.6275999546051025,
+        3.6921050548553467,
+        72.42240142822266
+      ]
+    },
+    {
+      "smd": "03_AGroennerS_cap.smd",
+      "group": "Headwear",
+      "vertices": 1114,
+      "triangles": 2208,
+      "materials": [
+        "m38formal_waffenss_s1_col",
+        "waffenfarbe_pipping"
+      ],
+      "bounds_min": [
+        -4.604691028594971,
+        -5.51176118850708,
+        68.72732543945312
+      ],
+      "bounds_max": [
+        4.88088321685791,
+        5.568749904632568,
+        75.27458190917969
+      ]
+    },
+    {
+      "smd": "Groenner_beret.smd",
+      "group": "Headwear",
+      "vertices": 294,
+      "triangles": 552,
+      "materials": [
+        "beret"
+      ],
+      "bounds_min": [
+        -4.0102009773254395,
+        -4.647369861602783,
+        68.55245971679688
+      ],
+      "bounds_max": [
+        3.2941060066223145,
+        3.9160399436950684,
+        73.246337890625
+      ]
+    },
+    {
+      "smd": "groenner_headset.smd",
+      "group": "Headset",
+      "vertices": 223,
+      "triangles": 384,
+      "materials": [
+        "headset"
+      ],
+      "bounds_min": [
+        -3.768455982208252,
+        -5.4374542236328125,
+        66.06941223144531
+      ],
+      "bounds_max": [
+        -1.6467629671096802,
+        0.5204319953918457,
+        67.12010192871094
+      ]
+    },
+    {
+      "smd": "collar_double_breasted_piping.smd",
+      "group": "Collar Piping",
+      "vertices": 360,
+      "triangles": 696,
+      "materials": [
+        "waffenfarbe_piping_collar_col"
+      ],
+      "bounds_min": [
+        -5.123538970947266,
+        -2.8418490886688232,
+        58.89502716064453
+      ],
+      "bounds_max": [
+        5.287045001983643,
+        4.353058815002441,
+        62.34004592895508
+      ]
+    },
+    {
+      "smd": "shirt_db_white.smd",
+      "group": "Shirt",
+      "vertices": 377,
+      "triangles": 712,
+      "materials": [
+        "shirt_white_col"
+      ],
+      "bounds_min": [
+        -4.615968227386475,
+        -4.756577014923096,
+        52.81800842285156
+      ],
+      "bounds_max": [
+        4.291563034057617,
+        3.212346076965332,
+        63.85930252075195
+      ]
+    },
+    {
+      "smd": "tunic_db_blue_i.smd",
+      "group": "Tunic",
+      "vertices": 2015,
+      "triangles": 3941,
+      "materials": [
+        "insignia_db_metal_01_col",
+        "tunic_db_blue_double_breasted_col"
+      ],
+      "bounds_min": [
+        -23.81192398071289,
+        -5.895606994628906,
+        32.12327575683594
+      ],
+      "bounds_max": [
+        23.957386016845703,
+        7.048586845397949,
+        63.58891296386719
+      ]
+    },
+    {
+      "smd": "trousers_db_blue_i_ceremonial.smd",
+      "group": "Trousers",
+      "vertices": 2777,
+      "triangles": 5176,
+      "materials": [
+        "waffenfarbe_piping_grey_col",
+        "trousers_db_blue_formal_col",
+        "trousers_streifenhose_wide_col"
+      ],
+      "bounds_min": [
+        -7.885097980499268,
+        -7.669127941131592,
+        -0.054965000599622726
+      ],
+      "bounds_max": [
+        7.675000190734863,
+        5.9720458984375,
+        37.15258026123047
+      ]
+    },
+    {
+      "smd": "hands_white_nogloves.smd",
+      "group": "Gloves",
+      "vertices": 7906,
+      "triangles": 15728,
+      "materials": [
+        "skin_arms_white_01_col"
+      ],
+      "bounds_min": [
+        -26.306137084960938,
+        0.2179259955883026,
+        35.02248764038086
+      ],
+      "bounds_max": [
+        26.28837776184082,
+        4.441005229949951,
+        42.27156448364258
+      ]
+    },
+    {
+      "smd": "hands_ger_gloves_white.smd",
+      "group": "Gloves",
+      "vertices": 1048,
+      "triangles": 2072,
+      "materials": [
+        "gear_gloves_01_col"
+      ],
+      "bounds_min": [
+        -26.490142822265625,
+        0.16362999379634857,
+        34.99506378173828
+      ],
+      "bounds_max": [
+        26.435169219970703,
+        4.595016956329346,
+        43.27218246459961
+      ]
+    },
+    {
+      "smd": "hands_ger_gloves_grey.smd",
+      "group": "Gloves",
+      "vertices": 1048,
+      "triangles": 2072,
+      "materials": [
+        "gear_gloves_01_col"
+      ],
+      "bounds_min": [
+        -26.49016761779785,
+        0.16363300383090973,
+        34.99507141113281
+      ],
+      "bounds_max": [
+        26.435171127319336,
+        4.59503698348999,
+        43.27220153808594
+      ]
+    },
+    {
+      "smd": "Rank_SS.smd",
+      "group": "Ranks",
+      "vertices": 48,
+      "triangles": 88,
+      "materials": [
+        "SSRank_Reichfuhrer"
+      ],
+      "bounds_min": [
+        -8.148200988769531,
+        0.9147689938545227,
+        60.3631477355957
+      ],
+      "bounds_max": [
+        8.291116714477539,
+        2.510478973388672,
+        61.96529006958008
+      ]
+    },
+    {
+      "smd": "MP_Badge.smd",
+      "group": "MP_Badge",
+      "vertices": 95,
+      "triangles": 161,
+      "materials": [
+        "MP_Badge"
+      ],
+      "bounds_min": [
+        -4.780054092407227,
+        -5.145620822906494,
+        54.17475509643555
+      ],
+      "bounds_max": [
+        -1.7847399711608887,
+        -3.4571309089660645,
+        57.795223236083984
+      ]
+    },
+    {
+      "smd": "MP_Armband.smd",
+      "group": "MP_Armband",
+      "vertices": 576,
+      "triangles": 1152,
+      "materials": [
+        "mp_arm"
+      ],
+      "bounds_min": [
+        -14.900884628295898,
+        -1.0453039407730103,
+        49.87250518798828
+      ],
+      "bounds_max": [
+        -7.787378787994385,
+        5.103555202484131,
+        60.55002975463867
+      ],
+      "weight_totals": {
+        "ValveBiped.Bip01_R_UpperArm": 576.0
+      },
+      "top_attachment_weights": {
+        "ValveBiped.Bip01_R_UpperArm": 52.0
+      }
+    }
+  ],
+  "materials": {
+    "AGroenFace": {
+      "vmt": "agroenface.vmt",
+      "diffuse_requested": "models/head/AGroenFace",
+      "diffuse_found": true,
+      "normal_requested": "models/head/AGroenFace_n",
+      "normal_found": true
+    },
+    "beret": {
+      "vmt": "beret.vmt",
+      "diffuse_requested": "models/beret/beret",
+      "diffuse_found": true,
+      "normal_requested": "models/beret/beret_n",
+      "normal_found": true
+    },
+    "eyeball_l": {
+      "vmt": "eyeball_l.vmt",
+      "eye_shader": "Original iris map, approximate planar projection; not full Source EyeRefract.",
+      "iris": "models/eyes\\eye-iris-blue",
+      "iris_found": true
+    },
+    "eyeball_r": {
+      "vmt": "eyeball_r.vmt",
+      "eye_shader": "Original iris map, approximate planar projection; not full Source EyeRefract.",
+      "iris": "models/eyes\\eye-iris-blue",
+      "iris_found": true
+    },
+    "gear_gloves_01_col": {
+      "vmt": "gear_gloves_01_col.vmt",
+      "diffuse_requested": "models/suit/gear_gloves_01_col",
+      "diffuse_found": true,
+      "normal_requested": "models/suit/gear_gloves_01_nml",
+      "normal_found": true
+    },
+    "headset": {
+      "vmt": "headset.vmt",
+      "diffuse_requested": "models/headset/headset",
+      "diffuse_found": true,
+      "normal_requested": "models/headset/headset_n",
+      "normal_found": true
+    },
+    "insignia_db_metal_01_col": {
+      "vmt": "insignia_db_metal_01_col.vmt",
+      "diffuse_requested": "models/suit/insignia_db_metal_01_col",
+      "diffuse_found": true,
+      "normal_requested": "models/suit/insignia_db_metal_01_nml",
+      "normal_found": true
+    },
+    "m38formal_waffenss_s1_col": {
+      "vmt": "m38formal_waffenss_s1_col.vmt",
+      "diffuse_requested": "models/head/m38formal_waffenss_s1_col",
+      "diffuse_found": true,
+      "normal_requested": "models/head/m38formal_waffenss_s1_nml",
+      "normal_found": true
+    },
+    "mouth": {
+      "vmt": "mouth.vmt",
+      "diffuse_requested": "Models\\head\\mouth",
+      "diffuse_found": true
+    },
+    "mp_arm": {
+      "vmt": "mp_arm.vmt",
+      "diffuse_requested": "models/suit/mp_arm",
+      "diffuse_found": true
+    },
+    "MP_Badge": {
+      "vmt": "MP_Badge.vmt",
+      "diffuse_requested": "models\\suit/MP_Badge",
+      "diffuse_found": true,
+      "normal_requested": "models\\suit\\bage_n",
+      "normal_found": true
+    },
+    "shirt_white_col": {
+      "vmt": "shirt_white_col.vmt",
+      "diffuse_requested": "models/suit/shirt_white_col",
+      "diffuse_found": true,
+      "normal_requested": "models/suit/shirt_nml",
+      "normal_found": true
+    },
+    "skin_arms_white_01_col": {
+      "vmt": "skin_arms_white_01_col.vmt",
+      "diffuse_requested": "models/matti/pm0_v3/db_aa_heads/hands/skin_arms_white_01_col",
+      "diffuse_found": true,
+      "normal_requested": "models/matti/pm0_v3/db_aa_heads/hands/skin_arms_white_nml",
+      "normal_found": true
+    },
+    "SSRank_Reichfuhrer": {
+      "vmt": "ssrank_reichfuhrer.vmt",
+      "diffuse_requested": "Models\\suit/SSRank_Reichfuhrer",
+      "diffuse_found": true
+    },
+    "trousers_db_blue_formal_col": {
+      "vmt": "trousers_db_blue_formal_col.vmt",
+      "diffuse_requested": "models/suit/trousers_db_blue_formal_col",
+      "diffuse_found": true,
+      "normal_requested": "models/suit/trousers_db_formal_pants_nml",
+      "normal_found": true
+    },
+    "trousers_streifenhose_wide_col": {
+      "vmt": "trousers_streifenhose_wide_col.vmt",
+      "diffuse_requested": "models/suit/trousers_streifenhose_wide_col",
+      "diffuse_found": true,
+      "normal_requested": "models/suit/trousers_streifenhose_wide_nml",
+      "normal_found": true
+    },
+    "tunic_db_blue_double_breasted_col": {
+      "vmt": "tunic_db_blue_double_breasted_col.vmt",
+      "diffuse_requested": "models/suit/tunic_db_blue_double_breasted_col",
+      "diffuse_found": true,
+      "normal_requested": "models/suit/tunic_db_double_breasted_nml",
+      "normal_found": true
+    },
+    "waffenfarbe_piping_collar_col": {
+      "vmt": "waffenfarbe_piping_collar_col.vmt",
+      "diffuse_requested": "models/suit/waffenfarbe_piping_collar_col",
+      "diffuse_found": true,
+      "normal_requested": "models/suit/waffenfarbe_piping_collar_nml",
+      "normal_found": true
+    },
+    "waffenfarbe_piping_grey_col": {
+      "vmt": "waffenfarbe_piping_grey_col.vmt",
+      "diffuse_requested": "models/suit/waffenfarbe_piping_grey_col",
+      "diffuse_found": true,
+      "normal_requested": "models/suit/waffenfarbe_piping_nml",
+      "normal_found": true
+    },
+    "waffenfarbe_pipping": {
+      "vmt": "waffenfarbe_pipping.vmt",
+      "diffuse_requested": "models\\head\\waffenfarbe_pipping",
+      "diffuse_found": true,
+      "color2_preview": [
+        0.4392156862745098,
+        1.0,
+        0.7843137254901961
+      ]
+    }
+  },
+  "all_vmt_files": [
+    "Commander_Cap.vmt",
+    "Commander_Cap_Badge.vmt",
+    "Commander_Cap_Black.vmt",
+    "Commander_Cap_White.vmt",
+    "MP_Badge.vmt",
+    "agroenface.vmt",
+    "armbandjiza_diff.vmt",
+    "arms_glove.vmt",
+    "beret.vmt",
+    "collor_tex.vmt",
+    "eyeball_l.vmt",
+    "eyeball_l_blue.vmt",
+    "eyeball_r.vmt",
+    "eyeball_r_blue.vmt",
+    "gear_claw_belt_col.vmt",
+    "gear_db_brocade_belt_01_col.vmt",
+    "gear_gloves_01_col.vmt",
+    "gear_gloves_02_col.vmt",
+    "gear_strap_01_col.vmt",
+    "headset.vmt",
+    "insignia_db_metal_01_col.vmt",
+    "m38formal_waffenss_s1_col.vmt",
+    "mouth.vmt",
+    "mp_arm.vmt",
+    "shared_misc_stuff_col.vmt",
+    "shirt_white_col.vmt",
+    "skin_arms_white_01_col.vmt",
+    "ssrank_reichfuhrer.vmt",
+    "suit_sheet.vmt",
+    "suit_sheet2.vmt",
+    "suit_sheet3.vmt",
+    "suit_sheet4.vmt",
+    "trousers_db_blue_breeches_col.vmt",
+    "trousers_db_blue_formal_col.vmt",
+    "trousers_streifenhose_thin_col.vmt",
+    "trousers_streifenhose_wide_col.vmt",
+    "tunic_db_blue_double_breasted_col.vmt",
+    "waffen_hats.vmt",
+    "waffenfarbe_piping_collar_col.vmt",
+    "waffenfarbe_piping_grey_col.vmt",
+    "waffenfarbe_pipping.vmt"
+  ],
+  "unused_vmt_files": [
+    "Commander_Cap.vmt",
+    "Commander_Cap_Badge.vmt",
+    "Commander_Cap_Black.vmt",
+    "Commander_Cap_White.vmt",
+    "armbandjiza_diff.vmt",
+    "arms_glove.vmt",
+    "collor_tex.vmt",
+    "eyeball_l_blue.vmt",
+    "eyeball_r_blue.vmt",
+    "gear_claw_belt_col.vmt",
+    "gear_db_brocade_belt_01_col.vmt",
+    "gear_gloves_02_col.vmt",
+    "gear_strap_01_col.vmt",
+    "shared_misc_stuff_col.vmt",
+    "suit_sheet.vmt",
+    "suit_sheet2.vmt",
+    "suit_sheet3.vmt",
+    "suit_sheet4.vmt",
+    "trousers_db_blue_breeches_col.vmt",
+    "trousers_streifenhose_thin_col.vmt",
+    "waffen_hats.vmt"
+  ],
+  "qc_skinfamilies_present": false,
+  "notes": [
+    "Input archive has flattened materials; texture paths were resolved by exact basename ignoring case. No Drive source files changed.",
+    "Eye rendering uses supplied original iris with approximate model-space projection, not native EyeRefract.",
+    "VTA, animation sequences and physics are not imported in the preview.",
+    "Ranks/Rank_SS.smd preserved with original name and enabled as existing optional geometry in reference preview."
+  ]
+}

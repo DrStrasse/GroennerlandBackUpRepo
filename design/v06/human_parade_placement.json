@@ -1,0 +1,86 @@
+{
+  "units": "Source model units, NOT millimeters",
+  "measurements": {
+    "V06_cap_device_enamel": {
+      "min_distance": 0.049269,
+      "median_distance": 0.064335,
+      "max_distance": 0.081408,
+      "signed_negative_vertices": 0
+    },
+    "V06_cap_device_rim": {
+      "min_distance": 0.021425,
+      "median_distance": 0.037746,
+      "max_distance": 0.062989,
+      "signed_negative_vertices": 0
+    },
+    "V06_parade_belt_WIDE": {
+      "min_distance": 0.061665,
+      "median_distance": 0.134781,
+      "max_distance": 0.249908,
+      "signed_negative_vertices": 0
+    },
+    "V06_ribbon_carrier_LEFT": {
+      "min_distance": 0.026391,
+      "median_distance": 0.042998,
+      "max_distance": 0.062424,
+      "signed_negative_vertices": 0
+    },
+    "V06_ribbon_LEFT_r1_c1": {
+      "min_distance": 0.079155,
+      "median_distance": 0.096124,
+      "max_distance": 0.113324,
+      "signed_negative_vertices": 0
+    },
+    "V06_ribbon_LEFT_r1_c2": {
+      "min_distance": 0.073244,
+      "median_distance": 0.091922,
+      "max_distance": 0.113324,
+      "signed_negative_vertices": 0
+    },
+    "V06_ribbon_LEFT_r1_c3": {
+      "min_distance": 0.073248,
+      "median_distance": 0.089817,
+      "max_distance": 0.107335,
+      "signed_negative_vertices": 0
+    },
+    "V06_ribbon_LEFT_r2_c1": {
+      "min_distance": 0.079154,
+      "median_distance": 0.095849,
+      "max_distance": 0.112544,
+      "signed_negative_vertices": 0
+    },
+    "V06_ribbon_LEFT_r2_c2": {
+      "min_distance": 0.073028,
+      "median_distance": 0.091767,
+      "max_distance": 0.113324,
+      "signed_negative_vertices": 0
+    },
+    "V06_ribbon_LEFT_r2_c3": {
+      "min_distance": 0.07302,
+      "median_distance": 0.089657,
+      "max_distance": 0.107334,
+      "signed_negative_vertices": 0
+    },
+    "V06_shoulder_board_-1": {
+      "min_distance": 0.048876,
+      "median_distance": 0.093081,
+      "max_distance": 0.144142,
+      "signed_negative_vertices": 0
+    },
+    "V06_shoulder_board_1": {
+      "min_distance": 0.048663,
+      "median_distance": 0.092927,
+      "max_distance": 0.144909,
+      "signed_negative_vertices": 0
+    }
+  },
+  "layout": {
+    "wearer_left": "+X",
+    "ribbon_carrier_center_x": 3.7,
+    "left_pocket_center_x": 3.7,
+    "ribbon_bottom_z": 55.0,
+    "pocket_top_max_z_approx": 54.095,
+    "vertical_clearance_units_approx": 0.845,
+    "award_semantics": "Unassigned sample only"
+  }
+}

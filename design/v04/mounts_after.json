@@ -1,0 +1,5935 @@
+{
+  "scope": "Rest-pose mount and shape corrections on human army male04. Not a full collision/animation certification.",
+  "changes": [
+    {
+      "assembly": "pouch -1",
+      "reason": "backing stood away from carrier and box body had no visible load path",
+      "tangent_rotation_deg": 0.0,
+      "pivot_move_units": [
+        0.0,
+        1.2815041542053223,
+        -0.008533477783203125
+      ],
+      "parts_moved": 11,
+      "new_geometry": "profiled textile body, folded flap, two carrier-anchored straps"
+    },
+    {
+      "assembly": "pouch 1",
+      "reason": "backing stood away from carrier and box body had no visible load path",
+      "tangent_rotation_deg": 0.0,
+      "pivot_move_units": [
+        0.0,
+        1.2815041542053223,
+        -0.008533477783203125
+      ],
+      "parts_moved": 11,
+      "new_geometry": "profiled textile body, folded flap, two carrier-anchored straps"
+    },
+    {
+      "assembly": "chest ID patch",
+      "reason": "flat patch stood away from multicurve insert",
+      "conformed_vertices": 96
+    },
+    {
+      "assembly": "side carrier buckle -1",
+      "rotation_deg": -79.0,
+      "parts": 5
+    },
+    {
+      "assembly": "side carrier buckle 1",
+      "rotation_deg": 79.0,
+      "parts": 5
+    },
+    {
+      "assembly": "knee R buckle 20.0",
+      "rotation_deg": -55.10187612471642,
+      "parts": 6
+    },
+    {
+      "assembly": "knee R buckle 17.4",
+      "rotation_deg": -55.10187612471642,
+      "parts": 6
+    },
+    {
+      "assembly": "knee L buckle 20.0",
+      "rotation_deg": 55.10187612471642,
+      "parts": 6
+    },
+    {
+      "assembly": "knee L buckle 17.4",
+      "rotation_deg": 55.10187612471642,
+      "parts": 6
+    },
+    {
+      "assembly": "helmet module",
+      "geometry": "curved shell saddle, two mount bridges, tapered section housing, circular bezel and recessed lens",
+      "reason": "flat rail bridged curved helmet and rectangular sensor lacked fitted base"
+    },
+    {
+      "assembly": "pouch clasp/closure -1",
+      "refinement": "closure follows folded fabric surface, frame back brought to pouch wall",
+      "clasp_translation": [
+        0.0,
+        0.1304020881652832,
+        0.0
+      ]
+    },
+    {
+      "assembly": "pouch clasp/closure 1",
+      "refinement": "closure follows folded fabric surface, frame back brought to pouch wall",
+      "clasp_translation": [
+        0.0,
+        0.1304020881652832,
+        0.0
+      ]
+    },
+    {
+      "assembly": "optic front",
+      "refinement": "open annular bezel instead of a solid cylinder; lens recessed behind lip, not hovering in front"
+    },
+    {
+      "assembly": "ID patch, stitches and modular loops",
+      "reason": "render review exposed plate cutting through an insufficiently subdivided patch and stitches remaining on the former construction plane",
+      "fix": "dense curved patch grid; re-projected lettering and all perimeter stitches; modular loops rebuilt with supported ends",
+      "projection_misses": {
+        "unit_mark": 0,
+        "carrier_stitch_vertices": 0,
+        "bartack_vertices": 0
+      }
+    },
+    {
+      "assembly": "local topology cleanup",
+      "items": [
+        "unit_mark: single-surface painted glyph replaces collapsed extrusion",
+        "eight bartacks: capped thread geometry replaces degenerate bevel strips",
+        "terminal display: clean rounded-rectangle solid",
+        "retrieval handle: removed 2 zero-area triangles"
+      ],
+      "source_head_topology_untouched": true
+    }
+  ],
+  "mounts": [
+    {
+      "object": "V02_id_patch",
+      "support": "V02_front_multicurve_insert",
+      "min": 0.023536207154393196,
+      "median": 0.10359799861907959,
+      "p90": 0.10399455577135086
+    },
+    {
+      "object": "V02_unit_mark",
+      "support": "V02_id_patch",
+      "min": 0.013192841783165932,
+      "median": 0.013204002752900124,
+      "p90": 0.013211567886173725
+    },
+    {
+      "object": "V02_terminal_label",
+      "support": "V02_terminal_case",
+      "min": 0.012987865135073662,
+      "median": 0.015615325421094894,
+      "p90": 0.015718460083007812
+    },
+    {
+      "object": "V02_knee_L_part_mark",
+      "support": "V02_knee_L_anatomical_cup",
+      "min": 0.01398437935858965,
+      "median": 0.017783790826797485,
+      "p90": 0.01786816492676735
+    },
+    {
+      "object": "V02_knee_R_part_mark",
+      "support": "V02_knee_R_anatomical_cup",
+      "min": 0.013988171704113483,
+      "median": 0.01778433844447136,
+      "p90": 0.017866937443614006
+    },
+    {
+      "object": "V02_pouch_backing_-1",
+      "support": "V02_front_textile_envelope",
+      "min": 0.0020414539612829685,
+      "median": 0.5893446803092957,
+      "p90": 0.8361144661903381
+    },
+    {
+      "object": "V02_pouch_backing_1",
+      "support": "V02_front_textile_envelope",
+      "min": 0.002042383886873722,
+      "median": 0.589344322681427,
+      "p90": 0.8361165523529053
+    },
+    {
+      "object": "V04_helmet_conformal_saddle",
+      "support": "army_male_04_stahlhelm_04_male",
+      "min": 0.000408477004384622,
+      "median": 0.08865252137184143,
+      "p90": 0.1307855099439621
+    }
+  ],
+  "label_projection": [
+    {
+      "object": "V02_unit_mark",
+      "support": "V02_id_patch",
+      "projected_vertices": 880,
+      "missed_vertices": 0,
+      "gap_units": 0.014,
+      "max_shift": 0.4200305484130955
+    },
+    {
+      "object": "V02_terminal_label",
+      "support": "V02_terminal_case",
+      "projected_vertices": 124,
+      "missed_vertices": 0,
+      "gap_units": 0.013,
+      "max_shift": 0.08712576957573485
+    },
+    {
+      "object": "V02_knee_L_part_mark",
+      "support": "V02_knee_L_anatomical_cup",
+      "projected_vertices": 800,
+      "missed_vertices": 0,
+      "gap_units": 0.014,
+      "max_shift": 0.1547752654645221
+    },
+    {
+      "object": "V02_knee_R_part_mark",
+      "support": "V02_knee_R_anatomical_cup",
+      "projected_vertices": 800,
+      "missed_vertices": 0,
+      "gap_units": 0.014,
+      "max_shift": 0.1547752654645221
+    }
+  ],
+  "open_issues": [
+    "Knee tracking/contact at deep flex remains NOT approved; static mount correction does not fix patellar tracking.",
+    "Extreme-pose deformation of original clothing remains flagged.",
+    "Source VTA conflicts AU12/AU18 remain unresolved.",
+    "V03 texture atlas is out of date for changed V04 geometry; rebake required after final topology.",
+    "No GMod compilation/physics/gaze validation; no new headphones or glasses added to this human loadout."
+  ],
+  "weights": [
+    {
+      "object": "army_male_04_hands_glove",
+      "vertices": 1362,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 3,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "army_male_04_male_04_reference",
+      "vertices": 1104,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 3,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "army_male_04_officer_belt",
+      "vertices": 160,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "army_male_04_officer_holster",
+      "vertices": 814,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "army_male_04_stahlhelm_04_male",
+      "vertices": 357,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "army_male_04_wehrmachtbody",
+      "vertices": 863,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 3,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.001",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.002",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.003",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.004",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.005",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.006",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.007",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.008",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.009",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.010",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.011",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.012",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.013",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.014",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.015",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.016",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.017",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.018",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.019",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.020",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.021",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.022",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.023",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.024",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.025",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.026",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.027",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.028",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.029",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.030",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.031",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.032",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.033",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.034",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.035",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.036",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.037",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.038",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.039",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.040",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.041",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.042",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.043",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.044",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.045",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.046",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.047",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.048",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.049",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.050",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.051",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.052",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.053",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.054",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.055",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.056",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.057",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.058",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.059",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.060",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.061",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.062",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.063",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.064",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.065",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.066",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.067",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.068",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.069",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.070",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.071",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.072",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.073",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.074",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.075",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.076",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.077",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.078",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.079",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.080",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.081",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.082",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.083",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.084",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.085",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.086",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.087",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.088",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.089",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.090",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.091",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.092",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.093",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.094",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.095",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.096",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.097",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.098",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.099",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.100",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.101",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.102",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.103",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.104",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.105",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.106",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.107",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.108",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.109",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.110",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.111",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.112",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.113",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.114",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.115",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.116",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.117",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.118",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.119",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.120",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.121",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.122",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.123",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.124",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.125",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.126",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.127",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.128",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.129",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.130",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.131",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.132",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.133",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.134",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.135",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.136",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.137",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.138",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.139",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.140",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.141",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.142",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.143",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.144",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_carrier_stitch.145",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_front_bound_edge",
+      "vertices": 226,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_front_multicurve_insert",
+      "vertices": 226,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_front_textile_envelope",
+      "vertices": 226,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_id_patch",
+      "vertices": 378,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_adjuster_cross",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_adjuster_cross.001",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_adjuster_cross.002",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_adjuster_cross.003",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_adjuster_left",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_adjuster_left.001",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_adjuster_pin",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_adjuster_pin.001",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_adjuster_right",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_adjuster_right.001",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_anatomical_cup",
+      "vertices": 262,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_anchor_lug",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_anchor_lug.001",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_anchor_lug.002",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_anchor_lug.003",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_anchor_pin",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_anchor_pin.001",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_anchor_pin.002",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_anchor_pin.003",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_band_stitch",
+      "vertices": 232,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_band_stitch.001",
+      "vertices": 232,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_band_stitch.002",
+      "vertices": 232,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_band_stitch.003",
+      "vertices": 232,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_edge_gasket",
+      "vertices": 218,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_elastic_band",
+      "vertices": 1168,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_elastic_band.001",
+      "vertices": 1200,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_moulded_rib",
+      "vertices": 40,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_moulded_rib.001",
+      "vertices": 40,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_part_mark",
+      "vertices": 800,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_soft_backing",
+      "vertices": 250,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_strap_tail",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_L_strap_tail.001",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_adjuster_cross",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_adjuster_cross.001",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_adjuster_cross.002",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_adjuster_cross.003",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_adjuster_left",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_adjuster_left.001",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_adjuster_pin",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_adjuster_pin.001",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_adjuster_right",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_adjuster_right.001",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_anatomical_cup",
+      "vertices": 262,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_anchor_lug",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_anchor_lug.001",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_anchor_lug.002",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_anchor_lug.003",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_anchor_pin",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_anchor_pin.001",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_anchor_pin.002",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_anchor_pin.003",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_band_stitch",
+      "vertices": 232,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_band_stitch.001",
+      "vertices": 232,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_band_stitch.002",
+      "vertices": 232,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_band_stitch.003",
+      "vertices": 232,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_edge_gasket",
+      "vertices": 218,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_elastic_band",
+      "vertices": 1184,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_elastic_band.001",
+      "vertices": 1232,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_moulded_rib",
+      "vertices": 40,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_moulded_rib.001",
+      "vertices": 40,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_part_mark",
+      "vertices": 800,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_soft_backing",
+      "vertices": 250,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_strap_tail",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_knee_R_strap_tail.001",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_lower_retention_tab_-1",
+      "vertices": 112,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_lower_retention_tab_1",
+      "vertices": 112,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_modular_web_loop",
+      "vertices": 36,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_modular_web_loop.001",
+      "vertices": 36,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_modular_web_loop.002",
+      "vertices": 36,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_modular_web_loop.003",
+      "vertices": 36,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_modular_web_loop.004",
+      "vertices": 36,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_modular_web_loop.005",
+      "vertices": 36,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_modular_web_loop.006",
+      "vertices": 36,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_modular_web_loop.007",
+      "vertices": 36,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_modular_web_loop.008",
+      "vertices": 36,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_modular_web_loop.009",
+      "vertices": 36,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_modular_web_loop.010",
+      "vertices": 36,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_modular_web_loop.011",
+      "vertices": 36,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_modular_web_loop.012",
+      "vertices": 36,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_modular_web_loop.013",
+      "vertices": 36,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_modular_web_loop.014",
+      "vertices": 36,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_modular_web_loop.015",
+      "vertices": 36,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_modular_web_loop.016",
+      "vertices": 36,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_modular_web_loop.017",
+      "vertices": 36,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_pouch_backing_-1",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_pouch_backing_1",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_pouch_clasp_-1_cross",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_pouch_clasp_-1_cross.001",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_pouch_clasp_-1_left",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_pouch_clasp_-1_pin",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_pouch_clasp_-1_right",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_pouch_clasp_1_cross",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_pouch_clasp_1_cross.001",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_pouch_clasp_1_left",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_pouch_clasp_1_pin",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_pouch_clasp_1_right",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_pouch_closure_-1",
+      "vertices": 28,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_pouch_closure_1",
+      "vertices": 28,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_pouch_flap_-1",
+      "vertices": 84,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_pouch_flap_1",
+      "vertices": 84,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_pouch_seam",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_pouch_seam.001",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_pouch_seam.002",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_pouch_seam.003",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_quick_release_body_-1",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_quick_release_body_1",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_rear_plate_bag",
+      "vertices": 226,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_rear_retrieval_handle",
+      "vertices": 224,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_release_pull_-1",
+      "vertices": 24,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_release_pull_1",
+      "vertices": 24,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_side_adjuster_-1_cross",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_side_adjuster_-1_cross.001",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_side_adjuster_-1_left",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_side_adjuster_-1_pin",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_side_adjuster_-1_right",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_side_adjuster_1_cross",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_side_adjuster_1_cross.001",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_side_adjuster_1_left",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_side_adjuster_1_pin",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_side_adjuster_1_right",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_side_cummerbund_-1",
+      "vertices": 144,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_side_cummerbund_-1.001",
+      "vertices": 144,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_side_cummerbund_1",
+      "vertices": 144,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_side_cummerbund_1.001",
+      "vertices": 144,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_terminal_bumper",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_terminal_case",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_terminal_display",
+      "vertices": 40,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_terminal_key",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_terminal_key.001",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_terminal_key.002",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_terminal_label",
+      "vertices": 124,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_terminal_mount",
+      "vertices": 96,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_unit_mark",
+      "vertices": 220,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_upper_retention_tab_-1",
+      "vertices": 144,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_upper_retention_tab_1",
+      "vertices": 144,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_utility_pouch_-1",
+      "vertices": 120,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_utility_pouch_1",
+      "vertices": 120,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.001",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.002",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.003",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.004",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.005",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.006",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.007",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.008",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.009",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.010",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.011",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.012",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.013",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.014",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.015",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.016",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.017",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.018",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.019",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.020",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.021",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.022",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.023",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.024",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.025",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.026",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.027",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.028",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.029",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.030",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.031",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.032",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.033",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.034",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V02_web_bartack.035",
+      "vertices": 16,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_helmet_buckle_latch_-1",
+      "vertices": 56,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_helmet_buckle_latch_1",
+      "vertices": 56,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_helmet_chin_saddle",
+      "vertices": 332,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_helmet_front_anchor_rivet_-1",
+      "vertices": 56,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_helmet_front_anchor_rivet_1",
+      "vertices": 56,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_helmet_front_suspension_-1",
+      "vertices": 188,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_helmet_front_suspension_1",
+      "vertices": 188,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_helmet_front_web_anchor_-1",
+      "vertices": 56,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_helmet_front_web_anchor_1",
+      "vertices": 56,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_helmet_jaw_branch_-1",
+      "vertices": 188,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_helmet_jaw_branch_1",
+      "vertices": 188,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_helmet_liner_pad_-1",
+      "vertices": 56,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_helmet_liner_pad_-1.001",
+      "vertices": 56,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_helmet_liner_pad_1",
+      "vertices": 56,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_helmet_liner_pad_1.001",
+      "vertices": 56,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_helmet_rear_anchor_rivet_-1",
+      "vertices": 56,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_helmet_rear_anchor_rivet_1",
+      "vertices": 56,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_helmet_rear_suspension_-1",
+      "vertices": 188,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_helmet_rear_suspension_1",
+      "vertices": 188,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_helmet_rear_web_anchor_-1",
+      "vertices": 56,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_helmet_rear_web_anchor_1",
+      "vertices": 56,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_helmet_side_buckle_-1",
+      "vertices": 56,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_helmet_side_buckle_1",
+      "vertices": 56,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_knee_L_shin_mount_link",
+      "vertices": 188,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_knee_L_shin_mount_link.001",
+      "vertices": 188,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_knee_R_shin_mount_link",
+      "vertices": 188,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_knee_R_shin_mount_link.001",
+      "vertices": 188,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_load_strap_-1",
+      "vertices": 620,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 3,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_load_strap_1",
+      "vertices": 620,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 3,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_padded_shoulder_-1",
+      "vertices": 620,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 3,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_padded_shoulder_1",
+      "vertices": 620,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 3,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V03_routed_terminal_cable",
+      "vertices": 32,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V04_attachment_bartack",
+      "vertices": 32,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V04_attachment_bartack.001",
+      "vertices": 32,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V04_attachment_bartack.002",
+      "vertices": 32,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V04_attachment_bartack.003",
+      "vertices": 32,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V04_attachment_bartack.004",
+      "vertices": 32,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V04_attachment_bartack.005",
+      "vertices": 32,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V04_attachment_bartack.006",
+      "vertices": 32,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V04_attachment_bartack.007",
+      "vertices": 32,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V04_helmet_conformal_saddle",
+      "vertices": 110,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V04_helmet_optic_housing",
+      "vertices": 160,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V04_optic_bezel",
+      "vertices": 128,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V04_optic_lens",
+      "vertices": 48,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V04_optic_mount_bridge",
+      "vertices": 56,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V04_optic_mount_bridge.001",
+      "vertices": 56,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V04_pouch_attachment_-1",
+      "vertices": 80,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V04_pouch_attachment_-1.001",
+      "vertices": 80,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V04_pouch_attachment_1",
+      "vertices": 80,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    },
+    {
+      "object": "V04_pouch_attachment_1.001",
+      "vertices": 80,
+      "unweighted": 0,
+      "bad_weight_sums": 0,
+      "max_influences": 1,
+      "finite": true,
+      "rig": "army_male_04_rig"
+    }
+  ],
+  "weight_summary": {
+    "objects": 379,
+    "unweighted": 0,
+    "bad_sums": 0,
+    "max_influences": 3
+  },
+  "strain_checks": {
+    "poses": {
+      "head_turn": [],
+      "knee_flex": [
+        {
+          "object": "army_male_04_wehrmachtbody",
+          "min_edge_ratio": 0.2540638112905229,
+          "max_edge_ratio": 1.9045434684860527,
+          "policy": "source"
+        }
+      ],
+      "arms_up": [
+        {
+          "object": "army_male_04_wehrmachtbody",
+          "min_edge_ratio": 0.7282613206556026,
+          "max_edge_ratio": 2.9290285666259295,
+          "policy": "source"
+        }
+      ],
+      "torso_twist": []
+    },
+    "threshold": "Flag edge length >1.6x or <0.55x rest for edges >=0.03 units; flags require inspection, not automatic geometric failures.",
+    "note": "Normalised weights and finite vertices do not prove good strap/contact deformation."
+  },
+  "topology_screen": [
+    {
+      "object": "army_male_04_hands_glove",
+      "triangles": 2696,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "army_male_04_male_04_reference",
+      "triangles": 2111,
+      "uv_layers": 2,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "army_male_04_officer_belt",
+      "triangles": 234,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "army_male_04_officer_holster",
+      "triangles": 1532,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "army_male_04_stahlhelm_04_male",
+      "triangles": 710,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "army_male_04_wehrmachtbody",
+      "triangles": 1709,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.001",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.002",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.003",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.004",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.005",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.006",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.007",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.008",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.009",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.010",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.011",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.012",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.013",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.014",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.015",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.016",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.017",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.018",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.019",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.020",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.021",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.022",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.023",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.024",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.025",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.026",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.027",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.028",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.029",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.030",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.031",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.032",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.033",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.034",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.035",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.036",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.037",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.038",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.039",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.040",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.041",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.042",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.043",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.044",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.045",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.046",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.047",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.048",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.049",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.050",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.051",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.052",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.053",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.054",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.055",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.056",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.057",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.058",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.059",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.060",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.061",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.062",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.063",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.064",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.065",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.066",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.067",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.068",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.069",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.070",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.071",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.072",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.073",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.074",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.075",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.076",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.077",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.078",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.079",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.080",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.081",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.082",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.083",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.084",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.085",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.086",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.087",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.088",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.089",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.090",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.091",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.092",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.093",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.094",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.095",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.096",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.097",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.098",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.099",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.100",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.101",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.102",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.103",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.104",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.105",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.106",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.107",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.108",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.109",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.110",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.111",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.112",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.113",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.114",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.115",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.116",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.117",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.118",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.119",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.120",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.121",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.122",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.123",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.124",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.125",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.126",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.127",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.128",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.129",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.130",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.131",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.132",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.133",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.134",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.135",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.136",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.137",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.138",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.139",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.140",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.141",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.142",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.143",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.144",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_carrier_stitch.145",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_front_bound_edge",
+      "triangles": 448,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_front_multicurve_insert",
+      "triangles": 448,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_front_textile_envelope",
+      "triangles": 448,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_id_patch",
+      "triangles": 752,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_L_adjuster_cross",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_L_adjuster_cross.001",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_L_adjuster_cross.002",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_L_adjuster_cross.003",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_L_adjuster_left",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_L_adjuster_left.001",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_L_adjuster_pin",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_L_adjuster_pin.001",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_L_adjuster_right",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_L_adjuster_right.001",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_L_anatomical_cup",
+      "triangles": 520,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_L_anchor_lug",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_L_anchor_lug.001",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_L_anchor_lug.002",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_L_anchor_lug.003",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_L_anchor_pin",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_L_anchor_pin.001",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_L_anchor_pin.002",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_L_anchor_pin.003",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_L_band_stitch",
+      "triangles": 448,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_L_band_stitch.001",
+      "triangles": 448,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_L_band_stitch.002",
+      "triangles": 448,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_L_band_stitch.003",
+      "triangles": 448,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_L_edge_gasket",
+      "triangles": 432,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_L_elastic_band",
+      "triangles": 2332,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_L_elastic_band.001",
+      "triangles": 2396,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_L_moulded_rib",
+      "triangles": 64,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_L_moulded_rib.001",
+      "triangles": 64,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_L_part_mark",
+      "triangles": 788,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_L_soft_backing",
+      "triangles": 496,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_L_strap_tail",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_L_strap_tail.001",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_R_adjuster_cross",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_R_adjuster_cross.001",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_R_adjuster_cross.002",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_R_adjuster_cross.003",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_R_adjuster_left",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_R_adjuster_left.001",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_R_adjuster_pin",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_R_adjuster_pin.001",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_R_adjuster_right",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_R_adjuster_right.001",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_R_anatomical_cup",
+      "triangles": 520,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_R_anchor_lug",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_R_anchor_lug.001",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_R_anchor_lug.002",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_R_anchor_lug.003",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_R_anchor_pin",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_R_anchor_pin.001",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_R_anchor_pin.002",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_R_anchor_pin.003",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_R_band_stitch",
+      "triangles": 448,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_R_band_stitch.001",
+      "triangles": 448,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_R_band_stitch.002",
+      "triangles": 448,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_R_band_stitch.003",
+      "triangles": 448,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_R_edge_gasket",
+      "triangles": 432,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_R_elastic_band",
+      "triangles": 2364,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_R_elastic_band.001",
+      "triangles": 2460,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_R_moulded_rib",
+      "triangles": 64,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_R_moulded_rib.001",
+      "triangles": 64,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_R_part_mark",
+      "triangles": 788,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_R_soft_backing",
+      "triangles": 496,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_R_strap_tail",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_knee_R_strap_tail.001",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_lower_retention_tab_-1",
+      "triangles": 220,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_lower_retention_tab_1",
+      "triangles": 220,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_modular_web_loop",
+      "triangles": 68,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_modular_web_loop.001",
+      "triangles": 68,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_modular_web_loop.002",
+      "triangles": 68,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_modular_web_loop.003",
+      "triangles": 68,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_modular_web_loop.004",
+      "triangles": 68,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_modular_web_loop.005",
+      "triangles": 68,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_modular_web_loop.006",
+      "triangles": 68,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_modular_web_loop.007",
+      "triangles": 68,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_modular_web_loop.008",
+      "triangles": 68,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_modular_web_loop.009",
+      "triangles": 68,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_modular_web_loop.010",
+      "triangles": 68,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_modular_web_loop.011",
+      "triangles": 68,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_modular_web_loop.012",
+      "triangles": 68,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_modular_web_loop.013",
+      "triangles": 68,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_modular_web_loop.014",
+      "triangles": 68,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_modular_web_loop.015",
+      "triangles": 68,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_modular_web_loop.016",
+      "triangles": 68,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_modular_web_loop.017",
+      "triangles": 68,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_pouch_backing_-1",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_pouch_backing_1",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_pouch_clasp_-1_cross",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_pouch_clasp_-1_cross.001",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_pouch_clasp_-1_left",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_pouch_clasp_-1_pin",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_pouch_clasp_-1_right",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_pouch_clasp_1_cross",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_pouch_clasp_1_cross.001",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_pouch_clasp_1_left",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_pouch_clasp_1_pin",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_pouch_clasp_1_right",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_pouch_closure_-1",
+      "triangles": 52,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_pouch_closure_1",
+      "triangles": 52,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_pouch_flap_-1",
+      "triangles": 164,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_pouch_flap_1",
+      "triangles": 164,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_pouch_seam",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_pouch_seam.001",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_pouch_seam.002",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_pouch_seam.003",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_quick_release_body_-1",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_quick_release_body_1",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_rear_plate_bag",
+      "triangles": 448,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_rear_retrieval_handle",
+      "triangles": 442,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_release_pull_-1",
+      "triangles": 32,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_release_pull_1",
+      "triangles": 32,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_side_adjuster_-1_cross",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_side_adjuster_-1_cross.001",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_side_adjuster_-1_left",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_side_adjuster_-1_pin",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_side_adjuster_-1_right",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_side_adjuster_1_cross",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_side_adjuster_1_cross.001",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_side_adjuster_1_left",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_side_adjuster_1_pin",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_side_adjuster_1_right",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_side_cummerbund_-1",
+      "triangles": 284,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_side_cummerbund_-1.001",
+      "triangles": 284,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_side_cummerbund_1",
+      "triangles": 284,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_side_cummerbund_1.001",
+      "triangles": 284,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_terminal_bumper",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_terminal_case",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_terminal_display",
+      "triangles": 76,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_terminal_key",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_terminal_key.001",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_terminal_key.002",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_terminal_label",
+      "triangles": 108,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_terminal_mount",
+      "triangles": 188,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_unit_mark",
+      "triangles": 218,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_upper_retention_tab_-1",
+      "triangles": 284,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_upper_retention_tab_1",
+      "triangles": 284,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_utility_pouch_-1",
+      "triangles": 236,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_utility_pouch_1",
+      "triangles": 236,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_web_bartack",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_web_bartack.001",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_web_bartack.002",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_web_bartack.003",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_web_bartack.004",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_web_bartack.005",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_web_bartack.006",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_web_bartack.007",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_web_bartack.008",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_web_bartack.009",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_web_bartack.010",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_web_bartack.011",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_web_bartack.012",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_web_bartack.013",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_web_bartack.014",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_web_bartack.015",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_web_bartack.016",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_web_bartack.017",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_web_bartack.018",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_web_bartack.019",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_web_bartack.020",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_web_bartack.021",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_web_bartack.022",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_web_bartack.023",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_web_bartack.024",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_web_bartack.025",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_web_bartack.026",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_web_bartack.027",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_web_bartack.028",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_web_bartack.029",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_web_bartack.030",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_web_bartack.031",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_web_bartack.032",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_web_bartack.033",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_web_bartack.034",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V02_web_bartack.035",
+      "triangles": 16,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V03_helmet_buckle_latch_-1",
+      "triangles": 108,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V03_helmet_buckle_latch_1",
+      "triangles": 108,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V03_helmet_chin_saddle",
+      "triangles": 660,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V03_helmet_front_anchor_rivet_-1",
+      "triangles": 108,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V03_helmet_front_anchor_rivet_1",
+      "triangles": 108,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V03_helmet_front_suspension_-1",
+      "triangles": 372,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V03_helmet_front_suspension_1",
+      "triangles": 372,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V03_helmet_front_web_anchor_-1",
+      "triangles": 108,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V03_helmet_front_web_anchor_1",
+      "triangles": 108,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V03_helmet_jaw_branch_-1",
+      "triangles": 372,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V03_helmet_jaw_branch_1",
+      "triangles": 372,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V03_helmet_liner_pad_-1",
+      "triangles": 108,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V03_helmet_liner_pad_-1.001",
+      "triangles": 108,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V03_helmet_liner_pad_1",
+      "triangles": 108,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V03_helmet_liner_pad_1.001",
+      "triangles": 108,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V03_helmet_rear_anchor_rivet_-1",
+      "triangles": 108,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V03_helmet_rear_anchor_rivet_1",
+      "triangles": 108,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V03_helmet_rear_suspension_-1",
+      "triangles": 372,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V03_helmet_rear_suspension_1",
+      "triangles": 372,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V03_helmet_rear_web_anchor_-1",
+      "triangles": 108,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V03_helmet_rear_web_anchor_1",
+      "triangles": 108,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V03_helmet_side_buckle_-1",
+      "triangles": 108,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V03_helmet_side_buckle_1",
+      "triangles": 108,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V03_knee_L_shin_mount_link",
+      "triangles": 372,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V03_knee_L_shin_mount_link.001",
+      "triangles": 372,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V03_knee_R_shin_mount_link",
+      "triangles": 372,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V03_knee_R_shin_mount_link.001",
+      "triangles": 372,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V03_load_strap_-1",
+      "triangles": 1236,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V03_load_strap_1",
+      "triangles": 1236,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V03_padded_shoulder_-1",
+      "triangles": 1236,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V03_padded_shoulder_1",
+      "triangles": 1236,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V03_routed_terminal_cable",
+      "triangles": 48,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V04_attachment_bartack",
+      "triangles": 28,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V04_attachment_bartack.001",
+      "triangles": 28,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V04_attachment_bartack.002",
+      "triangles": 28,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V04_attachment_bartack.003",
+      "triangles": 28,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V04_attachment_bartack.004",
+      "triangles": 28,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V04_attachment_bartack.005",
+      "triangles": 28,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V04_attachment_bartack.006",
+      "triangles": 28,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V04_attachment_bartack.007",
+      "triangles": 28,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V04_helmet_conformal_saddle",
+      "triangles": 216,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V04_helmet_optic_housing",
+      "triangles": 316,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V04_optic_bezel",
+      "triangles": 256,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V04_optic_lens",
+      "triangles": 92,
+      "uv_layers": 1,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V04_optic_mount_bridge",
+      "triangles": 108,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V04_optic_mount_bridge.001",
+      "triangles": 108,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V04_pouch_attachment_-1",
+      "triangles": 156,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V04_pouch_attachment_-1.001",
+      "triangles": 156,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V04_pouch_attachment_1",
+      "triangles": 156,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    },
+    {
+      "object": "V04_pouch_attachment_1.001",
+      "triangles": 156,
+      "uv_layers": 0,
+      "zero_area_triangles_below_1e-10": 0
+    }
+  ],
+  "geometry_totals": {
+    "triangles": 63760,
+    "zero_area_triangles_below_1e-10": 0,
+    "objects_without_uv": 73
+  },
+  "measurement_method": "BVH built from evaluated vertices transformed to world coordinates. Distances are surface screening values in model units; median on a thick body is NOT a support clearance."
+}

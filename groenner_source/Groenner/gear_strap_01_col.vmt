@@ -1,0 +1,14 @@
+VertexLitGeneric
+{
+	$basetexture "models/matti/pm0_v3/db_aa_stuff/gear/gear_strap_01_col"
+	$bumpmap "models/matti/pm0_v3/db_aa_stuff/gear/gear_strap_nml"
+
+	$envmap "env_cubemap"
+	$normalmapalphaenvmapmask 1
+	$envmaptint "[0.46 0.46 0.46]"
+
+	$phong 1
+	$phongfresnelranges "[0.5 0.75 1]"
+	$phongexponent 15
+	$phongboost 0.1
+}

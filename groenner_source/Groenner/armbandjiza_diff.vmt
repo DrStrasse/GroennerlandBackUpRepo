@@ -1,0 +1,26 @@
+"VertexlitGeneric"
+{
+//Base
+	"$basetexture" 					"models\suit\ArmBandJiza_Diff"
+	"$bumpmap" 						"models\suit\ArmBandJiza_Norm"
+
+//Other	
+	"$color2"						"[0 0 0]"
+	"$blendTintByBaseAlpha"			"1"
+                 "$translucent" 0
+
+//Phong	
+	"$phong" "1"
+	"$phongexponent" "1"
+	"$phongboost"	"1"
+	"$phongfresnelranges"	"[0.42 0.42 0.42]"
+	"$phongwarptexture"		"models\suit\RazorHecuSpecmap"
+	
+//Envmap	
+	"$envmap"                                             "models\suit\Nonedefaultcubemap"
+                "$selfillum_envmapmask_alpha"            "1"
+	"$envmapfresnel"				"1"
+	"$metalnessblendtofull"			"1"
+	"$envmapintensity"				"1"	// [can be change up to 1]
+
+}

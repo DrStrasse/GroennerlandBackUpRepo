@@ -1,0 +1,12 @@
+"VertexLitGeneric"
+{
+	// Original shader: VertexLitTexture
+	"$basetexture" "models/head/AGroenFace"
+	"$bumpmap" "models/head/AGroenFace_n"
+	"$surfaceprop" "flesh"
+		"$phong" "0.05"
+	"$phongboost" "0.05"	
+	"$phongfresnelranges"	"[3 5 8]"
+	"$phongalbedotint" "0.5"
+
+}

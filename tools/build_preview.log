@@ -1,0 +1,1889 @@
+[DEBUG]--[LOGGING:__init__]: Using BPY logger
+[INFO]--[Source2 Entities:__init__]: Loading keys
+[INFO]--[Source2 Entities:__init__]: Found precomputed keys
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source1ShaderBase material handler for eyerefract shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source1ShaderBase material handler for cable shader
+[DEBUG]--[MaterialLoader:_collect_handlers]: Skipping DetailSupportMixin: no SHADER name declared
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source1ShaderBase material handler for heroes_armor shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source1ShaderBase material handler for decalmodulate shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source1ShaderBase material handler for infected shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source1ShaderBase material handler for sky shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source1ShaderBase material handler for lightmappedgeneric shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source1ShaderBase material handler for refract shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source1ShaderBase material handler for unlitgeneric shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source1ShaderBase material handler for modulate shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source1ShaderBase material handler for eyes shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source1ShaderBase material handler for teeth shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source1ShaderBase material handler for unlittwotexture shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source1ShaderBase material handler for pbr shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source1ShaderBase material handler for splinerope shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source1ShaderBase material handler for worldvertextransition shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source1ShaderBase material handler for vertexlitgeneric shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source1ShaderBase material handler for sdk_vertexlitgeneric shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source1ShaderBase material handler for heroes_faceskin shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source1ShaderBase material handler for heroes_hair shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source1ShaderBase material handler for heroes_pbs shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source1ShaderBase material handler for lightmappedreflective shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source1ShaderBase material handler for sdk_lightmappedgeneric shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source1ShaderBase material handler for sdk_infected shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source1ShaderBase material handler for lightmapped_4wayblend shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source1ShaderBase material handler for bms_lightmapped_4wayblend shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source1ShaderBase material handler for sdk_unlitgeneric shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source1ShaderBase material handler for water shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered GoldSrcShaderBase material handler for goldsrc_shader shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for environment_blend.vfx shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for blend.vfx shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for DUMMY shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for vr_complex.vfx shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for hero.vfx shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for vr_glass.vfx shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for csgo_complex.vfx shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for csgo_static_overlay.vfx shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for csgo_foliage.vfx shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for csgo_lightmappedgeneric.vfx shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for csgo_environment_blend.vfx shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for environment_layer.vfx shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for vr_skin.vfx shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for csgo_glass.vfx shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for steampal_2way_blend_mask.vfx shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for complex.vfx shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for vr_bloody_simple.vfx shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for csgo_black_unlit.vfx shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for vr_standard.vfx shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for csgo_effects.vfx shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for vr_eyeball.vfx shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for vr_simple_2way_blend.vfx shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for eyeball.vfx shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for generic.vfx shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for sky.vfx shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for csgo_environment.vfx shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for simple.vfx shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for vr_simple.vfx shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for static_overlay.vfx shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for csgo_vertexlitgeneric.vfx shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for pbr.vfx shader
+[INFO]--[MaterialLoader:_collect_handlers]: Registered Source2ShaderBase material handler for citadel_overlay.vfx shader
+
+SMD IMPORTER: now working on male_04
+- This is a mesh
+- Imported 58 new bones
+- Imported 1 frames of animation
+- New material: eric_facemap
+- New material: mouth
+- New material: eyeball_l_blue
+- New material: eyeball_r_blue
+- Imported 2133 polys
+SMD male_04 imported in under 1 second 
+
+Imported 1 files in 0.2 seconds
+Info: Imported 1 files in 0.2 seconds
+
+SMD IMPORTER: now working on 04_beret
+- This is a mesh
+- Validated 58 bones against armature "male_04_rig"
+- Imported 1 frames of animation
+- New material: beret
+- Imported 552 polys
+SMD 04_beret imported in under 1 second 
+
+Imported 1 files in 0.0 seconds
+Info: Imported 1 files in 0.0 seconds
+
+SMD IMPORTER: now working on cap_gestapo_male_04
+- This is a mesh
+- Validated 58 bones against armature "male_04_rig"
+- Imported 1 frames of animation
+- New material: cap_gestapo_rgb
+- Imported 2208 polys
+SMD cap_gestapo_male_04 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on cap_black_male04
+- This is a mesh
+- Validated 58 bones against armature "male_04_rig"
+- Imported 1 frames of animation
+- New material: cap_black
+- Imported 2208 polys
+SMD cap_black_male04 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on cap_white_male04
+- This is a mesh
+- Validated 58 bones against armature "male_04_rig"
+- Imported 1 frames of animation
+- New material: cap_white
+- Imported 2208 polys
+SMD cap_white_male04 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on pants_slacks
+- This is a mesh
+- Validated 58 bones against armature "male_04_rig"
+- Imported 1 frames of animation
+- New material: male_suit
+- New material: footwear
+- Imported 1195 polys
+SMD pants_slacks imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on pants_slacks_black
+- This is a mesh
+- Validated 58 bones against armature "male_04_rig"
+- Imported 1 frames of animation
+- New material: male_suit_4
+- Imported 1195 polys
+SMD pants_slacks_black imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on pants_trek
+- This is a mesh
+- Validated 58 bones against armature "male_04_rig"
+- Imported 1 frames of animation
+- New material: legs_trek
+- Imported 2339 polys
+SMD pants_trek imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on epaulette_0
+- This is a mesh
+- Validated 58 bones against armature "male_04_rig"
+- Imported 1 frames of animation
+- New material: epaulette
+- Imported 600 polys
+SMD epaulette_0 imported in under 1 second 
+
+Imported 1 files in 0.0 seconds
+Info: Imported 1 files in 0.0 seconds
+
+SMD IMPORTER: now working on epaulette_1
+- This is a mesh
+- Validated 58 bones against armature "male_04_rig"
+- Imported 1 frames of animation
+- New material: epaulette_1
+- Imported 600 polys
+SMD epaulette_1 imported in under 1 second 
+
+Imported 1 files in 0.0 seconds
+Info: Imported 1 files in 0.0 seconds
+
+SMD IMPORTER: now working on epaulette_2
+- This is a mesh
+- Validated 58 bones against armature "male_04_rig"
+- Imported 1 frames of animation
+- New material: epaulette_2
+- Imported 600 polys
+SMD epaulette_2 imported in under 1 second 
+
+Imported 1 files in 0.0 seconds
+Info: Imported 1 files in 0.0 seconds
+
+SMD IMPORTER: now working on epaulette_3
+- This is a mesh
+- Validated 58 bones against armature "male_04_rig"
+- Imported 1 frames of animation
+- New material: epaulette_3
+- Imported 600 polys
+SMD epaulette_3 imported in under 1 second 
+
+Imported 1 files in 0.0 seconds
+Info: Imported 1 files in 0.0 seconds
+
+SMD IMPORTER: now working on epaulette_4
+- This is a mesh
+- Validated 58 bones against armature "male_04_rig"
+- Imported 1 frames of animation
+- New material: epaulette_4
+- Imported 600 polys
+SMD epaulette_4 imported in under 1 second 
+
+Imported 1 files in 0.0 seconds
+Info: Imported 1 files in 0.0 seconds
+
+SMD IMPORTER: now working on epaulette_5
+- This is a mesh
+- Validated 58 bones against armature "male_04_rig"
+- Imported 1 frames of animation
+- New material: epaulette_5
+- Imported 600 polys
+SMD epaulette_5 imported in under 1 second 
+
+Imported 1 files in 0.0 seconds
+Info: Imported 1 files in 0.0 seconds
+
+SMD IMPORTER: now working on epaulette_6
+- This is a mesh
+- Validated 58 bones against armature "male_04_rig"
+- Imported 1 frames of animation
+- New material: epaulette_6
+- Imported 600 polys
+SMD epaulette_6 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on epaulette_7
+- This is a mesh
+- Validated 58 bones against armature "male_04_rig"
+- Imported 1 frames of animation
+- New material: epaulette_7
+- Imported 600 polys
+SMD epaulette_7 imported in under 1 second 
+
+Imported 1 files in 0.0 seconds
+Info: Imported 1 files in 0.0 seconds
+
+SMD IMPORTER: now working on epaulette_8
+- This is a mesh
+- Validated 58 bones against armature "male_04_rig"
+- Imported 1 frames of animation
+- New material: epaulette_8
+- Imported 600 polys
+SMD epaulette_8 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on epaulette_9
+- This is a mesh
+- Validated 58 bones against armature "male_04_rig"
+- Imported 1 frames of animation
+- New material: epaulette_9
+- Imported 600 polys
+SMD epaulette_9 imported in under 1 second 
+
+Imported 1 files in 0.0 seconds
+Info: Imported 1 files in 0.0 seconds
+
+SMD IMPORTER: now working on epaulette_10
+- This is a mesh
+- Validated 58 bones against armature "male_04_rig"
+- Imported 1 frames of animation
+- New material: epaulette_10
+- Imported 600 polys
+SMD epaulette_10 imported in under 1 second 
+
+Imported 1 files in 0.0 seconds
+Info: Imported 1 files in 0.0 seconds
+
+SMD IMPORTER: now working on epaulette_11
+- This is a mesh
+- Validated 58 bones against armature "male_04_rig"
+- Imported 1 frames of animation
+- New material: epaulette_11
+- Imported 600 polys
+SMD epaulette_11 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on epaulette_12
+- This is a mesh
+- Validated 58 bones against armature "male_04_rig"
+- Imported 1 frames of animation
+- New material: epaulette_12
+- Imported 600 polys
+SMD epaulette_12 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on epaulette_13
+- This is a mesh
+- Validated 58 bones against armature "male_04_rig"
+- Imported 1 frames of animation
+- New material: epaulette_13
+- Imported 600 polys
+SMD epaulette_13 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on epaulette_14
+- This is a mesh
+- Validated 58 bones against armature "male_04_rig"
+- Imported 1 frames of animation
+- New material: epaulette_14
+- Imported 600 polys
+SMD epaulette_14 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on 01_headset_in
+- This is a mesh
+- Validated 58 bones against armature "male_04_rig"
+- Imported 1 frames of animation
+- New material: headset
+- Imported 304 polys
+SMD 01_headset_in imported in under 1 second 
+
+Imported 1 files in 0.0 seconds
+Info: Imported 1 files in 0.0 seconds
+
+SMD IMPORTER: now working on 01_headset_out
+- This is a mesh
+- Validated 58 bones against armature "male_04_rig"
+- Imported 1 frames of animation
+- Imported 384 polys
+SMD 01_headset_out imported in under 1 second 
+
+Imported 1 files in 0.0 seconds
+Info: Imported 1 files in 0.0 seconds
+
+SMD IMPORTER: now working on hands
+- This is a mesh
+- Validated 58 bones against armature "male_04_rig"
+- Imported 1 frames of animation
+- New material: arms
+- Imported 2696 polys
+SMD hands imported in under 1 second 
+
+Imported 1 files in 0.2 seconds
+Info: Imported 1 files in 0.2 seconds
+
+SMD IMPORTER: now working on hands_glove
+- This is a mesh
+- Validated 58 bones against armature "male_04_rig"
+- Imported 1 frames of animation
+- New material: arms_glove
+- Imported 2696 polys
+SMD hands_glove imported in under 1 second 
+
+Imported 1 files in 0.2 seconds
+Info: Imported 1 files in 0.2 seconds
+
+SMD IMPORTER: now working on tunic
+- This is a mesh
+- Validated 58 bones against armature "male_04_rig"
+- Imported 1 frames of animation
+- New material: male_tunic
+- Imported 2282 polys
+SMD tunic imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on tunic_black
+- This is a mesh
+- Validated 58 bones against armature "male_04_rig"
+- Imported 1 frames of animation
+- New material: male_tunic_4
+- Imported 2282 polys
+SMD tunic_black imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on party_armband
+- This is a mesh
+- Validated 58 bones against armature "male_04_rig"
+- Imported 1 frames of animation
+- New material: nsdap_armband_reich
+- Imported 36 polys
+SMD party_armband imported in under 1 second 
+
+Imported 1 files in 0.0 seconds
+Info: Imported 1 files in 0.0 seconds
+
+SMD IMPORTER: now working on MP_Armband
+- This is a mesh
+- Validated 58 bones against armature "male_04_rig"
+- Imported 1 frames of animation
+- New material: mp_arm
+- Imported 1152 polys
+SMD MP_Armband imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on gestapo_armor
+- This is a mesh
+- Validated 58 bones against armature "male_04_rig"
+- Imported 1 frames of animation
+- New material: Chest_BM
+- New material: recrue
+- Imported 632 polys
+SMD gestapo_armor imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on officer_gear
+- This is a mesh
+- Validated 58 bones against armature "male_04_rig"
+- Imported 1 frames of animation
+- New material: gear
+- Imported 234 polys
+SMD officer_gear imported in under 1 second 
+
+Imported 1 files in 0.0 seconds
+Info: Imported 1 files in 0.0 seconds
+
+SMD IMPORTER: now working on officer_pistol
+- This is a mesh
+- Validated 58 bones against armature "male_04_rig"
+- Imported 1 frames of animation
+- New material: vichy
+- Imported 1532 polys
+SMD officer_pistol imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+IMPORTED_MODEL 4
+
+SMD IMPORTER: now working on male_05
+- This is a mesh
+- Imported 58 new bones
+- Imported 1 frames of animation
+- New material: eyeball_l_black
+- New material: eyeball_r_black
+- New material: art_facemap
+- Imported 2183 polys
+SMD male_05 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on 05_beret
+- This is a mesh
+- Validated 58 bones against armature "male_05_rig"
+- Imported 1 frames of animation
+- Imported 552 polys
+SMD 05_beret imported in under 1 second 
+
+Imported 1 files in 0.0 seconds
+Info: Imported 1 files in 0.0 seconds
+
+SMD IMPORTER: now working on cap_gestapo_male_05
+- This is a mesh
+- Validated 58 bones against armature "male_05_rig"
+- Imported 1 frames of animation
+- Imported 2208 polys
+SMD cap_gestapo_male_05 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on pants_slacks
+- This is a mesh
+- Validated 58 bones against armature "male_05_rig"
+- Imported 1 frames of animation
+- Imported 1195 polys
+SMD pants_slacks imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on pants_slacks_black
+- This is a mesh
+- Validated 58 bones against armature "male_05_rig"
+- Imported 1 frames of animation
+- Imported 1195 polys
+SMD pants_slacks_black imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on pants_trek
+- This is a mesh
+- Validated 58 bones against armature "male_05_rig"
+- Imported 1 frames of animation
+- Imported 2339 polys
+SMD pants_trek imported in under 1 second 
+
+Imported 1 files in 0.2 seconds
+Info: Imported 1 files in 0.2 seconds
+
+SMD IMPORTER: now working on epaulette_0
+- This is a mesh
+- Validated 58 bones against armature "male_05_rig"
+- Imported 1 frames of animation
+- Imported 600 polys
+SMD epaulette_0 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on epaulette_1
+- This is a mesh
+- Validated 58 bones against armature "male_05_rig"
+- Imported 1 frames of animation
+- Imported 600 polys
+SMD epaulette_1 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on epaulette_2
+- This is a mesh
+- Validated 58 bones against armature "male_05_rig"
+- Imported 1 frames of animation
+- Imported 600 polys
+SMD epaulette_2 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on epaulette_3
+- This is a mesh
+- Validated 58 bones against armature "male_05_rig"
+- Imported 1 frames of animation
+- Imported 600 polys
+SMD epaulette_3 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on epaulette_4
+- This is a mesh
+- Validated 58 bones against armature "male_05_rig"
+- Imported 1 frames of animation
+- Imported 600 polys
+SMD epaulette_4 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on epaulette_5
+- This is a mesh
+- Validated 58 bones against armature "male_05_rig"
+- Imported 1 frames of animation
+- Imported 600 polys
+SMD epaulette_5 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on epaulette_6
+- This is a mesh
+- Validated 58 bones against armature "male_05_rig"
+- Imported 1 frames of animation
+- Imported 600 polys
+SMD epaulette_6 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on epaulette_7
+- This is a mesh
+- Validated 58 bones against armature "male_05_rig"
+- Imported 1 frames of animation
+- Imported 600 polys
+SMD epaulette_7 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on epaulette_8
+- This is a mesh
+- Validated 58 bones against armature "male_05_rig"
+- Imported 1 frames of animation
+- Imported 600 polys
+SMD epaulette_8 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on epaulette_9
+- This is a mesh
+- Validated 58 bones against armature "male_05_rig"
+- Imported 1 frames of animation
+- Imported 600 polys
+SMD epaulette_9 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on epaulette_10
+- This is a mesh
+- Validated 58 bones against armature "male_05_rig"
+- Imported 1 frames of animation
+- Imported 600 polys
+SMD epaulette_10 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on epaulette_11
+- This is a mesh
+- Validated 58 bones against armature "male_05_rig"
+- Imported 1 frames of animation
+- Imported 600 polys
+SMD epaulette_11 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on epaulette_12
+- This is a mesh
+- Validated 58 bones against armature "male_05_rig"
+- Imported 1 frames of animation
+- Imported 600 polys
+SMD epaulette_12 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on epaulette_13
+- This is a mesh
+- Validated 58 bones against armature "male_05_rig"
+- Imported 1 frames of animation
+- Imported 600 polys
+SMD epaulette_13 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on epaulette_14
+- This is a mesh
+- Validated 58 bones against armature "male_05_rig"
+- Imported 1 frames of animation
+- Imported 600 polys
+SMD epaulette_14 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on 02_headset_in
+- This is a mesh
+- Validated 58 bones against armature "male_05_rig"
+- Imported 1 frames of animation
+- Imported 304 polys
+SMD 02_headset_in imported in under 1 second 
+
+Imported 1 files in 0.0 seconds
+Info: Imported 1 files in 0.0 seconds
+
+SMD IMPORTER: now working on 02_headset_out
+- This is a mesh
+- Validated 58 bones against armature "male_05_rig"
+- Imported 1 frames of animation
+- Imported 384 polys
+SMD 02_headset_out imported in under 1 second 
+
+Imported 1 files in 0.0 seconds
+Info: Imported 1 files in 0.0 seconds
+
+SMD IMPORTER: now working on 02_headset_holo
+- This is a mesh
+- Validated 58 bones against armature "male_05_rig"
+- Imported 1 frames of animation
+- New material: headset_hologram
+- Imported 396 polys
+SMD 02_headset_holo imported in under 1 second 
+
+Imported 1 files in 0.0 seconds
+Info: Imported 1 files in 0.0 seconds
+
+SMD IMPORTER: now working on hands
+- This is a mesh
+- Validated 58 bones against armature "male_05_rig"
+- Imported 1 frames of animation
+- Imported 2696 polys
+SMD hands imported in under 1 second 
+
+Imported 1 files in 0.2 seconds
+Info: Imported 1 files in 0.2 seconds
+
+SMD IMPORTER: now working on hands_glove
+- This is a mesh
+- Validated 58 bones against armature "male_05_rig"
+- Imported 1 frames of animation
+- Imported 2696 polys
+SMD hands_glove imported in under 1 second 
+
+Imported 1 files in 0.2 seconds
+Info: Imported 1 files in 0.2 seconds
+
+SMD IMPORTER: now working on tunic
+- This is a mesh
+- Validated 58 bones against armature "male_05_rig"
+- Imported 1 frames of animation
+- Imported 2282 polys
+SMD tunic imported in under 1 second 
+
+Imported 1 files in 0.2 seconds
+Info: Imported 1 files in 0.2 seconds
+
+SMD IMPORTER: now working on tunic_black
+- This is a mesh
+- Validated 58 bones against armature "male_05_rig"
+- Imported 1 frames of animation
+- Imported 2282 polys
+SMD tunic_black imported in under 1 second 
+
+Imported 1 files in 0.2 seconds
+Info: Imported 1 files in 0.2 seconds
+
+SMD IMPORTER: now working on party_armband
+- This is a mesh
+- Validated 58 bones against armature "male_05_rig"
+- Imported 1 frames of animation
+- Imported 36 polys
+SMD party_armband imported in under 1 second 
+
+Imported 1 files in 0.0 seconds
+Info: Imported 1 files in 0.0 seconds
+
+SMD IMPORTER: now working on MP_Armband
+- This is a mesh
+- Validated 58 bones against armature "male_05_rig"
+- Imported 1 frames of animation
+- Imported 1152 polys
+SMD MP_Armband imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on gestapo_armor
+- This is a mesh
+- Validated 58 bones against armature "male_05_rig"
+- Imported 1 frames of animation
+- Imported 632 polys
+SMD gestapo_armor imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on officer_gear
+- This is a mesh
+- Validated 58 bones against armature "male_05_rig"
+- Imported 1 frames of animation
+- Imported 234 polys
+SMD officer_gear imported in under 1 second 
+
+Imported 1 files in 0.0 seconds
+Info: Imported 1 files in 0.0 seconds
+
+SMD IMPORTER: now working on officer_pistol
+- This is a mesh
+- Validated 58 bones against armature "male_05_rig"
+- Imported 1 frames of animation
+- Imported 1532 polys
+SMD officer_pistol imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+IMPORTED_MODEL 5
+
+SMD IMPORTER: now working on male_07
+- This is a mesh
+- Imported 58 new bones
+- Imported 1 frames of animation
+- New material: mike_facemap
+- New material: eyeball_l
+- New material: eyeball_r
+- Imported 2061 polys
+SMD male_07 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on 07_beret
+- This is a mesh
+- Validated 58 bones against armature "male_07_rig"
+- Imported 1 frames of animation
+- Imported 552 polys
+SMD 07_beret imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on cap_gestapo_male_07
+- This is a mesh
+- Validated 58 bones against armature "male_07_rig"
+- Imported 1 frames of animation
+- Imported 2208 polys
+SMD cap_gestapo_male_07 imported in under 1 second 
+
+Imported 1 files in 0.2 seconds
+Info: Imported 1 files in 0.2 seconds
+
+SMD IMPORTER: now working on cap_black_male07
+- This is a mesh
+- Validated 58 bones against armature "male_07_rig"
+- Imported 1 frames of animation
+- Imported 2208 polys
+SMD cap_black_male07 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on cap_white_male07
+- This is a mesh
+- Validated 58 bones against armature "male_07_rig"
+- Imported 1 frames of animation
+- Imported 2208 polys
+SMD cap_white_male07 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on pants_slacks
+- This is a mesh
+- Validated 58 bones against armature "male_07_rig"
+- Imported 1 frames of animation
+- Imported 1195 polys
+SMD pants_slacks imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on pants_slacks_black
+- This is a mesh
+- Validated 58 bones against armature "male_07_rig"
+- Imported 1 frames of animation
+- Imported 1195 polys
+SMD pants_slacks_black imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on pants_trek
+- This is a mesh
+- Validated 58 bones against armature "male_07_rig"
+- Imported 1 frames of animation
+- Imported 2339 polys
+SMD pants_trek imported in under 1 second 
+
+Imported 1 files in 0.2 seconds
+Info: Imported 1 files in 0.2 seconds
+
+SMD IMPORTER: now working on epaulette_0
+- This is a mesh
+- Validated 58 bones against armature "male_07_rig"
+- Imported 1 frames of animation
+- Imported 600 polys
+SMD epaulette_0 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on epaulette_1
+- This is a mesh
+- Validated 58 bones against armature "male_07_rig"
+- Imported 1 frames of animation
+- Imported 600 polys
+SMD epaulette_1 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on epaulette_2
+- This is a mesh
+- Validated 58 bones against armature "male_07_rig"
+- Imported 1 frames of animation
+- Imported 600 polys
+SMD epaulette_2 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on epaulette_3
+- This is a mesh
+- Validated 58 bones against armature "male_07_rig"
+- Imported 1 frames of animation
+- Imported 600 polys
+SMD epaulette_3 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on epaulette_4
+- This is a mesh
+- Validated 58 bones against armature "male_07_rig"
+- Imported 1 frames of animation
+- Imported 600 polys
+SMD epaulette_4 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on epaulette_5
+- This is a mesh
+- Validated 58 bones against armature "male_07_rig"
+- Imported 1 frames of animation
+- Imported 600 polys
+SMD epaulette_5 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on epaulette_6
+- This is a mesh
+- Validated 58 bones against armature "male_07_rig"
+- Imported 1 frames of animation
+- Imported 600 polys
+SMD epaulette_6 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on epaulette_7
+- This is a mesh
+- Validated 58 bones against armature "male_07_rig"
+- Imported 1 frames of animation
+- Imported 600 polys
+SMD epaulette_7 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on epaulette_8
+- This is a mesh
+- Validated 58 bones against armature "male_07_rig"
+- Imported 1 frames of animation
+- Imported 600 polys
+SMD epaulette_8 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on epaulette_9
+- This is a mesh
+- Validated 58 bones against armature "male_07_rig"
+- Imported 1 frames of animation
+- Imported 600 polys
+SMD epaulette_9 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on epaulette_10
+- This is a mesh
+- Validated 58 bones against armature "male_07_rig"
+- Imported 1 frames of animation
+- Imported 600 polys
+SMD epaulette_10 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on epaulette_11
+- This is a mesh
+- Validated 58 bones against armature "male_07_rig"
+- Imported 1 frames of animation
+- Imported 600 polys
+SMD epaulette_11 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on epaulette_12
+- This is a mesh
+- Validated 58 bones against armature "male_07_rig"
+- Imported 1 frames of animation
+- Imported 600 polys
+SMD epaulette_12 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on epaulette_13
+- This is a mesh
+- Validated 58 bones against armature "male_07_rig"
+- Imported 1 frames of animation
+- Imported 600 polys
+SMD epaulette_13 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on epaulette_14
+- This is a mesh
+- Validated 58 bones against armature "male_07_rig"
+- Imported 1 frames of animation
+- Imported 600 polys
+SMD epaulette_14 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on 07_headset_in
+- This is a mesh
+- Validated 58 bones against armature "male_07_rig"
+- Imported 1 frames of animation
+- Imported 304 polys
+SMD 07_headset_in imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on 07_headset_out
+- This is a mesh
+- Validated 58 bones against armature "male_07_rig"
+- Imported 1 frames of animation
+- Imported 384 polys
+SMD 07_headset_out imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on hands
+- This is a mesh
+- Validated 58 bones against armature "male_07_rig"
+- Imported 1 frames of animation
+- Imported 2696 polys
+SMD hands imported in under 1 second 
+
+Imported 1 files in 0.2 seconds
+Info: Imported 1 files in 0.2 seconds
+
+SMD IMPORTER: now working on hands_glove
+- This is a mesh
+- Validated 58 bones against armature "male_07_rig"
+- Imported 1 frames of animation
+- Imported 2696 polys
+SMD hands_glove imported in under 1 second 
+
+Imported 1 files in 0.2 seconds
+Info: Imported 1 files in 0.2 seconds
+
+SMD IMPORTER: now working on tunic
+- This is a mesh
+- Validated 58 bones against armature "male_07_rig"
+- Imported 1 frames of animation
+- Imported 2282 polys
+SMD tunic imported in under 1 second 
+
+Imported 1 files in 0.2 seconds
+Info: Imported 1 files in 0.2 seconds
+
+SMD IMPORTER: now working on tunic_black
+- This is a mesh
+- Validated 58 bones against armature "male_07_rig"
+- Imported 1 frames of animation
+- Imported 2282 polys
+SMD tunic_black imported in under 1 second 
+
+Imported 1 files in 0.2 seconds
+Info: Imported 1 files in 0.2 seconds
+
+SMD IMPORTER: now working on party_armband
+- This is a mesh
+- Validated 58 bones against armature "male_07_rig"
+- Imported 1 frames of animation
+- Imported 36 polys
+SMD party_armband imported in under 1 second 
+
+Imported 1 files in 0.0 seconds
+Info: Imported 1 files in 0.0 seconds
+
+SMD IMPORTER: now working on MP_Armband
+- This is a mesh
+- Validated 58 bones against armature "male_07_rig"
+- Imported 1 frames of animation
+- Imported 1152 polys
+SMD MP_Armband imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on gestapo_armor
+- This is a mesh
+- Validated 58 bones against armature "male_07_rig"
+- Imported 1 frames of animation
+- Imported 632 polys
+SMD gestapo_armor imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on officer_gear
+- This is a mesh
+- Validated 58 bones against armature "male_07_rig"
+- Imported 1 frames of animation
+- Imported 234 polys
+SMD officer_gear imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on officer_pistol
+- This is a mesh
+- Validated 58 bones against armature "male_07_rig"
+- Imported 1 frames of animation
+- Imported 1532 polys
+SMD officer_pistol imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+IMPORTED_MODEL 7
+
+SMD IMPORTER: now working on male_08
+- This is a mesh
+- Imported 58 new bones
+- Imported 1 frames of animation
+- New material: vance_facemap
+- New material: eyeball_r_green
+- New material: eyeball_l_green
+- Imported 2421 polys
+SMD male_08 imported in under 1 second 
+
+Imported 1 files in 0.2 seconds
+Info: Imported 1 files in 0.2 seconds
+
+SMD IMPORTER: now working on 08_beret
+- This is a mesh
+- Validated 58 bones against armature "male_08_rig"
+- Imported 1 frames of animation
+- Imported 552 polys
+SMD 08_beret imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on cap_gestapo_male_08
+- This is a mesh
+- Validated 58 bones against armature "male_08_rig"
+- Imported 1 frames of animation
+- Imported 2208 polys
+SMD cap_gestapo_male_08 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on cap_black_male08
+- This is a mesh
+- Validated 58 bones against armature "male_08_rig"
+- Imported 1 frames of animation
+- Imported 2208 polys
+SMD cap_black_male08 imported in under 1 second 
+
+Imported 1 files in 0.2 seconds
+Info: Imported 1 files in 0.2 seconds
+
+SMD IMPORTER: now working on cap_white_male08
+- This is a mesh
+- Validated 58 bones against armature "male_08_rig"
+- Imported 1 frames of animation
+- Imported 2208 polys
+SMD cap_white_male08 imported in under 1 second 
+
+Imported 1 files in 0.2 seconds
+Info: Imported 1 files in 0.2 seconds
+
+SMD IMPORTER: now working on pants_slacks
+- This is a mesh
+- Validated 58 bones against armature "male_08_rig"
+- Imported 1 frames of animation
+- Imported 1195 polys
+SMD pants_slacks imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on pants_slacks_black
+- This is a mesh
+- Validated 58 bones against armature "male_08_rig"
+- Imported 1 frames of animation
+- Imported 1195 polys
+SMD pants_slacks_black imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on pants_trek
+- This is a mesh
+- Validated 58 bones against armature "male_08_rig"
+- Imported 1 frames of animation
+- Imported 2339 polys
+SMD pants_trek imported in under 1 second 
+
+Imported 1 files in 0.2 seconds
+Info: Imported 1 files in 0.2 seconds
+
+SMD IMPORTER: now working on epaulette_0
+- This is a mesh
+- Validated 58 bones against armature "male_08_rig"
+- Imported 1 frames of animation
+- Imported 600 polys
+SMD epaulette_0 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on epaulette_1
+- This is a mesh
+- Validated 58 bones against armature "male_08_rig"
+- Imported 1 frames of animation
+- Imported 600 polys
+SMD epaulette_1 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on epaulette_2
+- This is a mesh
+- Validated 58 bones against armature "male_08_rig"
+- Imported 1 frames of animation
+- Imported 600 polys
+SMD epaulette_2 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on epaulette_3
+- This is a mesh
+- Validated 58 bones against armature "male_08_rig"
+- Imported 1 frames of animation
+- Imported 600 polys
+SMD epaulette_3 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on epaulette_4
+- This is a mesh
+- Validated 58 bones against armature "male_08_rig"
+- Imported 1 frames of animation
+- Imported 600 polys
+SMD epaulette_4 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on epaulette_5
+- This is a mesh
+- Validated 58 bones against armature "male_08_rig"
+- Imported 1 frames of animation
+- Imported 600 polys
+SMD epaulette_5 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on epaulette_6
+- This is a mesh
+- Validated 58 bones against armature "male_08_rig"
+- Imported 1 frames of animation
+- Imported 600 polys
+SMD epaulette_6 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on epaulette_7
+- This is a mesh
+- Validated 58 bones against armature "male_08_rig"
+- Imported 1 frames of animation
+- Imported 600 polys
+SMD epaulette_7 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on epaulette_8
+- This is a mesh
+- Validated 58 bones against armature "male_08_rig"
+- Imported 1 frames of animation
+- Imported 600 polys
+SMD epaulette_8 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on epaulette_9
+- This is a mesh
+- Validated 58 bones against armature "male_08_rig"
+- Imported 1 frames of animation
+- Imported 600 polys
+SMD epaulette_9 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on epaulette_10
+- This is a mesh
+- Validated 58 bones against armature "male_08_rig"
+- Imported 1 frames of animation
+- Imported 600 polys
+SMD epaulette_10 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on epaulette_11
+- This is a mesh
+- Validated 58 bones against armature "male_08_rig"
+- Imported 1 frames of animation
+- Imported 600 polys
+SMD epaulette_11 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on epaulette_12
+- This is a mesh
+- Validated 58 bones against armature "male_08_rig"
+- Imported 1 frames of animation
+- Imported 600 polys
+SMD epaulette_12 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on epaulette_13
+- This is a mesh
+- Validated 58 bones against armature "male_08_rig"
+- Imported 1 frames of animation
+- Imported 600 polys
+SMD epaulette_13 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on epaulette_14
+- This is a mesh
+- Validated 58 bones against armature "male_08_rig"
+- Imported 1 frames of animation
+- Imported 600 polys
+SMD epaulette_14 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on 01_headset_in
+- This is a mesh
+- Validated 58 bones against armature "male_08_rig"
+- Imported 1 frames of animation
+- Imported 304 polys
+SMD 01_headset_in imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on 01_headset_out
+- This is a mesh
+- Validated 58 bones against armature "male_08_rig"
+- Imported 1 frames of animation
+- Imported 384 polys
+SMD 01_headset_out imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on hands
+- This is a mesh
+- Validated 58 bones against armature "male_08_rig"
+- Imported 1 frames of animation
+- Imported 2696 polys
+SMD hands imported in under 1 second 
+
+Imported 1 files in 0.2 seconds
+Info: Imported 1 files in 0.2 seconds
+
+SMD IMPORTER: now working on hands_glove
+- This is a mesh
+- Validated 58 bones against armature "male_08_rig"
+- Imported 1 frames of animation
+- Imported 2696 polys
+SMD hands_glove imported in under 1 second 
+
+Imported 1 files in 0.2 seconds
+Info: Imported 1 files in 0.2 seconds
+
+SMD IMPORTER: now working on tunic
+- This is a mesh
+- Validated 58 bones against armature "male_08_rig"
+- Imported 1 frames of animation
+- Imported 2282 polys
+SMD tunic imported in under 1 second 
+
+Imported 1 files in 0.2 seconds
+Info: Imported 1 files in 0.2 seconds
+
+SMD IMPORTER: now working on tunic_black
+- This is a mesh
+- Validated 58 bones against armature "male_08_rig"
+- Imported 1 frames of animation
+- Imported 2282 polys
+SMD tunic_black imported in under 1 second 
+
+Imported 1 files in 0.2 seconds
+Info: Imported 1 files in 0.2 seconds
+
+SMD IMPORTER: now working on party_armband
+- This is a mesh
+- Validated 58 bones against armature "male_08_rig"
+- Imported 1 frames of animation
+- Imported 36 polys
+SMD party_armband imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on MP_Armband
+- This is a mesh
+- Validated 58 bones against armature "male_08_rig"
+- Imported 1 frames of animation
+- Imported 1152 polys
+SMD MP_Armband imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on gestapo_armor
+- This is a mesh
+- Validated 58 bones against armature "male_08_rig"
+- Imported 1 frames of animation
+- Imported 632 polys
+SMD gestapo_armor imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on officer_gear
+- This is a mesh
+- Validated 58 bones against armature "male_08_rig"
+- Imported 1 frames of animation
+- Imported 234 polys
+SMD officer_gear imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on officer_pistol
+- This is a mesh
+- Validated 58 bones against armature "male_08_rig"
+- Imported 1 frames of animation
+- Imported 1532 polys
+SMD officer_pistol imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+IMPORTED_MODEL 8
+
+SMD IMPORTER: now working on male_09
+- This is a mesh
+- Imported 58 new bones
+- Imported 1 frames of animation
+- New material: erdim_facemap
+- New material: eyeball_r_blue-yellow
+- New material: eyeball_l_blue-yellow
+- Imported 2225 polys
+SMD male_09 imported in under 1 second 
+
+Imported 1 files in 0.2 seconds
+Info: Imported 1 files in 0.2 seconds
+
+SMD IMPORTER: now working on blank
+- This is a mesh
+- Validated 58 bones against armature "male_09_rig"
+- Imported 1 frames of animation
+SMD blank imported in under 1 second 
+
+Imported 1 files in 0.0 seconds
+Info: Imported 1 files in 0.0 seconds
+
+SMD IMPORTER: now working on cap_black_male09
+- This is a mesh
+- Validated 58 bones against armature "male_09_rig"
+- Imported 1 frames of animation
+- New material: Gestapo_Badge
+- Imported 2369 polys
+SMD cap_black_male09 imported in under 1 second 
+
+Imported 1 files in 0.2 seconds
+Info: Imported 1 files in 0.2 seconds
+
+SMD IMPORTER: now working on pants_slacks_black
+- This is a mesh
+- Validated 58 bones against armature "male_09_rig"
+- Imported 1 frames of animation
+- Imported 1195 polys
+SMD pants_slacks_black imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on pants_trek
+- This is a mesh
+- Validated 58 bones against armature "male_09_rig"
+- Imported 1 frames of animation
+- Imported 2339 polys
+SMD pants_trek imported in under 1 second 
+
+Imported 1 files in 0.2 seconds
+Info: Imported 1 files in 0.2 seconds
+
+SMD IMPORTER: now working on epaulette_0
+- This is a mesh
+- Validated 58 bones against armature "male_09_rig"
+- Imported 1 frames of animation
+- Imported 600 polys
+SMD epaulette_0 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on epaulette_1
+- This is a mesh
+- Validated 58 bones against armature "male_09_rig"
+- Imported 1 frames of animation
+- Imported 600 polys
+SMD epaulette_1 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on epaulette_2
+- This is a mesh
+- Validated 58 bones against armature "male_09_rig"
+- Imported 1 frames of animation
+- Imported 600 polys
+SMD epaulette_2 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on epaulette_3
+- This is a mesh
+- Validated 58 bones against armature "male_09_rig"
+- Imported 1 frames of animation
+- Imported 600 polys
+SMD epaulette_3 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on epaulette_4
+- This is a mesh
+- Validated 58 bones against armature "male_09_rig"
+- Imported 1 frames of animation
+- Imported 600 polys
+SMD epaulette_4 imported in under 1 second 
+
+Imported 1 files in 0.2 seconds
+Info: Imported 1 files in 0.2 seconds
+
+SMD IMPORTER: now working on epaulette_5
+- This is a mesh
+- Validated 58 bones against armature "male_09_rig"
+- Imported 1 frames of animation
+- Imported 600 polys
+SMD epaulette_5 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on epaulette_6
+- This is a mesh
+- Validated 58 bones against armature "male_09_rig"
+- Imported 1 frames of animation
+- Imported 600 polys
+SMD epaulette_6 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on epaulette_7
+- This is a mesh
+- Validated 58 bones against armature "male_09_rig"
+- Imported 1 frames of animation
+- Imported 600 polys
+SMD epaulette_7 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on epaulette_8
+- This is a mesh
+- Validated 58 bones against armature "male_09_rig"
+- Imported 1 frames of animation
+- Imported 600 polys
+SMD epaulette_8 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on epaulette_9
+- This is a mesh
+- Validated 58 bones against armature "male_09_rig"
+- Imported 1 frames of animation
+- Imported 600 polys
+SMD epaulette_9 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on epaulette_10
+- This is a mesh
+- Validated 58 bones against armature "male_09_rig"
+- Imported 1 frames of animation
+- Imported 600 polys
+SMD epaulette_10 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on epaulette_11
+- This is a mesh
+- Validated 58 bones against armature "male_09_rig"
+- Imported 1 frames of animation
+- Imported 600 polys
+SMD epaulette_11 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on epaulette_12
+- This is a mesh
+- Validated 58 bones against armature "male_09_rig"
+- Imported 1 frames of animation
+- Imported 600 polys
+SMD epaulette_12 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on epaulette_13
+- This is a mesh
+- Validated 58 bones against armature "male_09_rig"
+- Imported 1 frames of animation
+- Imported 600 polys
+SMD epaulette_13 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on epaulette_14
+- This is a mesh
+- Validated 58 bones against armature "male_09_rig"
+- Imported 1 frames of animation
+- Imported 600 polys
+SMD epaulette_14 imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on 02_headset_in
+- This is a mesh
+- Validated 58 bones against armature "male_09_rig"
+- Imported 1 frames of animation
+- Imported 304 polys
+SMD 02_headset_in imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on 02_headset_out
+- This is a mesh
+- Validated 58 bones against armature "male_09_rig"
+- Imported 1 frames of animation
+- Imported 384 polys
+SMD 02_headset_out imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on hands
+- This is a mesh
+- Validated 58 bones against armature "male_09_rig"
+- Imported 1 frames of animation
+- Imported 2696 polys
+SMD hands imported in under 1 second 
+
+Imported 1 files in 0.2 seconds
+Info: Imported 1 files in 0.2 seconds
+
+SMD IMPORTER: now working on hands_glove
+- This is a mesh
+- Validated 58 bones against armature "male_09_rig"
+- Imported 1 frames of animation
+- Imported 2696 polys
+SMD hands_glove imported in under 1 second 
+
+Imported 1 files in 0.2 seconds
+Info: Imported 1 files in 0.2 seconds
+
+SMD IMPORTER: now working on tunic_black
+- This is a mesh
+- Validated 58 bones against armature "male_09_rig"
+- Imported 1 frames of animation
+- Imported 2282 polys
+SMD tunic_black imported in under 1 second 
+
+Imported 1 files in 0.2 seconds
+Info: Imported 1 files in 0.2 seconds
+
+SMD IMPORTER: now working on coat_black
+- This is a mesh
+- Validated 58 bones against armature "male_09_rig"
+- Imported 1 frames of animation
+- New material: nkvd_coat_button_col
+- New material: nkvd_coat_black_col
+- Imported 8376 polys
+SMD coat_black imported in under 1 second 
+
+Imported 1 files in 0.6 seconds
+Info: Imported 1 files in 0.6 seconds
+
+SMD IMPORTER: now working on officer_gear
+- This is a mesh
+- Validated 58 bones against armature "male_09_rig"
+- Imported 1 frames of animation
+- Imported 234 polys
+SMD officer_gear imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on officer_gear_coat
+- This is a mesh
+- Validated 58 bones against armature "male_09_rig"
+- Imported 1 frames of animation
+- Imported 234 polys
+SMD officer_gear_coat imported in under 1 second 
+
+Imported 1 files in 0.1 seconds
+Info: Imported 1 files in 0.1 seconds
+
+SMD IMPORTER: now working on officer_pistol
+- This is a mesh
+- Validated 58 bones against armature "male_09_rig"
+- Imported 1 frames of animation
+- Imported 1532 polys
+SMD officer_pistol imported in under 1 second 
+
+Imported 1 files in 0.2 seconds
+Info: Imported 1 files in 0.2 seconds
+
+SMD IMPORTER: now working on officer_pistol_coat
+- This is a mesh
+- Validated 58 bones against armature "male_09_rig"
+- Imported 1 frames of animation
+- Imported 1532 polys
+SMD officer_pistol_coat imported in under 1 second 
+
+Imported 1 files in 0.2 seconds
+Info: Imported 1 files in 0.2 seconds
+IMPORTED_MODEL 9
+TEXTURES_READY 64
+Info: Saved as "Groenner_SMD_workbench.blend"
+BLEND_SAVED
+Blender 4.5.9 LTS (hash 8bf95cbd38d1 built 2026-04-21 01:31:15)
+Fra:0 Mem:390.04M (Peak 390.04M) | Time:00:00.13 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | 04_male_04
+Fra:0 Mem:390.04M (Peak 390.04M) | Time:00:00.13 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | Studio floor
+Fra:0 Mem:392.05M (Peak 392.05M) | Time:00:00.13 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | Rim softbox
+Fra:0 Mem:392.05M (Peak 392.05M) | Time:00:00.13 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | Fill softbox
+Fra:0 Mem:392.05M (Peak 392.05M) | Time:00:00.13 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | Key softbox
+Fra:0 Mem:392.05M (Peak 392.05M) | Time:00:00.13 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | 04_tunic
+Fra:0 Mem:392.50M (Peak 392.50M) | Time:00:00.14 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | 04_pants_slacks
+Fra:0 Mem:392.48M (Peak 392.50M) | Time:00:00.14 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | 04_hands
+Fra:0 Mem:392.84M (Peak 392.84M) | Time:00:00.15 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Synchronizing object | 04_epaulette_0
+Fra:0 Mem:392.96M (Peak 392.96M) | Time:00:00.15 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Initializing
+Fra:0 Mem:392.55M (Peak 392.96M) | Time:00:00.15 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Updating Images | Loading eric_facemap
+Fra:0 Mem:392.55M (Peak 392.96M) | Time:00:00.15 | Mem:0.00M, Peak:0.00M | male_04, ViewLayer | Updating Images | Loading nkvd_coat_black_nml_normal
+Fra:0 Mem:410.56M (Peak 410.56M) | Time:00:00.15 | Mem:2.00M, Peak:2.00M | male_04, ViewLayer | Updating Images | Loading eric_facemap_n_normal
+Fra:0 Mem:412.56M (Peak 412.56M) | Time:00:00.15 | Mem:4.00M, Peak:4.00M | male_04, ViewLayer | Updating Images | Loading mouth
+Fra:0 Mem:412.68M (Peak 412.68M) | Time:00:00.15 | Mem:4.12M, Peak:4.12M | male_04, ViewLayer | Updating Images | Loading male_suit
+Fra:0 Mem:428.68M (Peak 428.68M) | Time:00:00.16 | Mem:20.12M, Peak:20.12M | male_04, ViewLayer | Updating Images | Loading nkvd_coat_black_col
+Fra:0 Mem:444.68M (Peak 444.68M) | Time:00:00.18 | Mem:36.12M, Peak:36.12M | male_04, ViewLayer | Updating Images | Loading suit_sheet_nml_normal
+Fra:0 Mem:448.68M (Peak 448.68M) | Time:00:00.19 | Mem:40.12M, Peak:40.12M | male_04, ViewLayer | Updating Images | Loading footwear
+Fra:0 Mem:448.68M (Peak 448.68M) | Time:00:00.19 | Mem:56.12M, Peak:56.12M | male_04, ViewLayer | Updating Images | Loading nkvd_coat_button_nml_normal
+Fra:0 Mem:453.68M (Peak 453.68M) | Time:00:00.19 | Mem:57.12M, Peak:57.12M | male_04, ViewLayer | Updating Images | Loading footwear_n_normal
+Fra:0 Mem:454.68M (Peak 454.68M) | Time:00:00.20 | Mem:61.12M, Peak:61.12M | male_04, ViewLayer | Updating Images | Loading nkvd_coat_button_col
+Fra:0 Mem:458.68M (Peak 458.68M) | Time:00:00.21 | Mem:62.12M, Peak:62.12M | male_04, ViewLayer | Updating Images | Loading epaulette
+Fra:0 Mem:459.68M (Peak 459.68M) | Time:00:00.21 | Mem:63.12M, Peak:63.12M | male_04, ViewLayer | Updating Images | Loading epaulette_n_normal
+Fra:0 Mem:460.68M (Peak 460.68M) | Time:00:00.21 | Mem:67.12M, Peak:67.12M | male_04, ViewLayer | Updating Images | Loading bage_n_normal
+Fra:0 Mem:461.68M (Peak 461.68M) | Time:00:00.21 | Mem:68.12M, Peak:68.12M | male_04, ViewLayer | Updating Images | Loading arms
+Fra:0 Mem:465.68M (Peak 465.68M) | Time:00:00.21 | Mem:69.12M, Peak:69.12M | male_04, ViewLayer | Updating Images | Loading Gestapo_Badge
+Fra:0 Mem:466.68M (Peak 466.68M) | Time:00:00.21 | Mem:70.12M, Peak:70.12M | male_04, ViewLayer | Updating Images | Loading erdim_facemap_n_normal
+Fra:0 Mem:468.68M (Peak 468.68M) | Time:00:00.23 | Mem:72.12M, Peak:72.12M | male_04, ViewLayer | Updating Images | Loading erdim_facemap
+Fra:0 Mem:469.18M (Peak 469.18M) | Time:00:00.23 | Mem:72.62M, Peak:72.62M | male_04, ViewLayer | Updating Images | Loading vance_facemap_n_normal
+Fra:0 Mem:471.18M (Peak 471.18M) | Time:00:00.23 | Mem:76.62M, Peak:76.62M | male_04, ViewLayer | Updating Images | Loading arms_n_normal
+Fra:0 Mem:475.18M (Peak 475.18M) | Time:00:00.23 | Mem:78.62M, Peak:78.62M | male_04, ViewLayer | Updating Images | Loading vance_facemap
+Fra:0 Mem:477.18M (Peak 477.18M) | Time:00:00.24 | Mem:82.62M, Peak:82.62M | male_04, ViewLayer | Updating Images | Loading male_tunic
+Fra:0 Mem:493.18M (Peak 493.18M) | Time:00:00.24 | Mem:84.62M, Peak:84.62M | male_04, ViewLayer | Updating Images | Loading mike_facemap_n_normal
+Fra:0 Mem:495.18M (Peak 495.18M) | Time:00:00.24 | Mem:86.62M, Peak:86.62M | male_04, ViewLayer | Updating Images | Loading mike_facemap
+Fra:0 Mem:497.18M (Peak 497.18M) | Time:00:00.24 | Mem:88.62M, Peak:88.62M | male_04, ViewLayer | Updating Images | Loading headset_hologram
+Fra:0 Mem:498.18M (Peak 498.18M) | Time:00:00.24 | Mem:89.62M, Peak:89.62M | male_04, ViewLayer | Updating Images | Loading art_facemap_n_normal
+Fra:0 Mem:500.18M (Peak 500.18M) | Time:00:00.25 | Mem:91.62M, Peak:91.62M | male_04, ViewLayer | Updating Images | Loading art_facemap
+Fra:0 Mem:502.18M (Peak 502.18M) | Time:00:00.25 | Mem:93.62M, Peak:93.62M | male_04, ViewLayer | Updating Images | Loading male_tunic_4
+Fra:0 Mem:518.18M (Peak 518.18M) | Time:00:00.25 | Mem:109.62M, Peak:109.62M | male_04, ViewLayer | Updating Images | Loading male_tunic_n_normal
+Fra:0 Mem:534.18M (Peak 534.18M) | Time:00:00.27 | Mem:125.62M, Peak:125.62M | male_04, ViewLayer | Updating Images | Loading gear
+Fra:0 Mem:534.68M (Peak 534.68M) | Time:00:00.27 | Mem:126.12M, Peak:126.12M | male_04, ViewLayer | Updating Images | Loading gear_bump_normal
+Fra:0 Mem:535.18M (Peak 535.18M) | Time:00:00.27 | Mem:126.62M, Peak:126.62M | male_04, ViewLayer | Updating Images | Loading epaulette_1
+Fra:0 Mem:536.18M (Peak 536.18M) | Time:00:00.27 | Mem:127.62M, Peak:127.62M | male_04, ViewLayer | Updating Images | Loading epaulette_10
+Fra:0 Mem:537.18M (Peak 537.18M) | Time:00:00.27 | Mem:128.62M, Peak:128.62M | male_04, ViewLayer | Updating Images | Loading epaulette_11
+Fra:0 Mem:538.18M (Peak 538.18M) | Time:00:00.27 | Mem:129.62M, Peak:129.62M | male_04, ViewLayer | Updating Images | Loading epaulette_12
+Fra:0 Mem:539.18M (Peak 539.18M) | Time:00:00.27 | Mem:130.62M, Peak:130.62M | male_04, ViewLayer | Updating Images | Loading epaulette_13
+Fra:0 Mem:540.18M (Peak 540.18M) | Time:00:00.27 | Mem:131.62M, Peak:131.62M | male_04, ViewLayer | Updating Images | Loading epaulette_14
+Fra:0 Mem:541.18M (Peak 541.18M) | Time:00:00.27 | Mem:132.62M, Peak:132.62M | male_04, ViewLayer | Updating Images | Loading epaulette_2
+Fra:0 Mem:542.18M (Peak 542.18M) | Time:00:00.28 | Mem:133.62M, Peak:133.62M | male_04, ViewLayer | Updating Images | Loading epaulette_3
+Fra:0 Mem:543.18M (Peak 543.18M) | Time:00:00.29 | Mem:149.62M, Peak:149.62M | male_04, ViewLayer | Updating Images | Loading ger_rad_offgear_nml_normal
+Fra:0 Mem:559.18M (Peak 559.18M) | Time:00:00.31 | Mem:150.62M, Peak:150.62M | male_04, ViewLayer | Updating Images | Loading epaulette_4
+Fra:0 Mem:560.18M (Peak 560.18M) | Time:00:00.32 | Mem:151.62M, Peak:151.62M | male_04, ViewLayer | Updating Images | Loading epaulette_5
+Fra:0 Mem:560.18M (Peak 560.18M) | Time:00:00.32 | Mem:167.62M, Peak:167.62M | male_04, ViewLayer | Updating Images | Loading vichy
+Fra:0 Mem:577.18M (Peak 577.18M) | Time:00:00.32 | Mem:168.62M, Peak:168.62M | male_04, ViewLayer | Updating Images | Loading epaulette_6
+Fra:0 Mem:578.18M (Peak 578.18M) | Time:00:00.33 | Mem:169.62M, Peak:169.62M | male_04, ViewLayer | Updating Images | Loading epaulette_7
+Fra:0 Mem:579.18M (Peak 579.18M) | Time:00:00.33 | Mem:170.62M, Peak:170.62M | male_04, ViewLayer | Updating Images | Loading epaulette_8
+Fra:0 Mem:580.18M (Peak 580.18M) | Time:00:00.33 | Mem:171.62M, Peak:171.62M | male_04, ViewLayer | Updating Images | Loading epaulette_9
+Fra:0 Mem:581.18M (Peak 581.18M) | Time:00:00.35 | Mem:187.62M, Peak:187.62M | male_04, ViewLayer | Updating Images | Loading nsdap_armband_reich
+Fra:0 Mem:582.18M (Peak 582.18M) | Time:00:00.35 | Mem:188.62M, Peak:188.62M | male_04, ViewLayer | Updating Images | Loading chest_black
+Fra:0 Mem:584.18M (Peak 584.18M) | Time:00:00.36 | Mem:189.62M, Peak:189.62M | male_04, ViewLayer | Updating Images | Loading legs_trek_n_normal
+Fra:0 Mem:588.18M (Peak 588.18M) | Time:00:00.37 | Mem:191.62M, Peak:191.62M | male_04, ViewLayer | Updating Images | Loading chest_nm_normal
+Fra:0 Mem:588.68M (Peak 588.68M) | Time:00:00.37 | Mem:192.12M, Peak:192.12M | male_04, ViewLayer | Updating Images | Loading recrue
+Fra:0 Mem:590.68M (Peak 590.68M) | Time:00:00.38 | Mem:194.12M, Peak:194.12M | male_04, ViewLayer | Updating Images | Loading arms_glove
+Fra:0 Mem:594.68M (Peak 594.68M) | Time:00:00.39 | Mem:198.12M, Peak:198.12M | male_04, ViewLayer | Updating Images | Loading legs_trek
+Fra:0 Mem:598.68M (Peak 598.68M) | Time:00:00.40 | Mem:202.12M, Peak:202.12M | male_04, ViewLayer | Updating Images | Loading arms_glove_n_normal
+Fra:0 Mem:602.68M (Peak 602.68M) | Time:00:00.41 | Mem:206.12M, Peak:206.12M | male_04, ViewLayer | Updating Images | Loading male_suit_4
+Fra:0 Mem:618.68M (Peak 618.68M) | Time:00:00.41 | Mem:210.12M, Peak:210.12M | male_04, ViewLayer | Updating Images | Loading beret
+Fra:0 Mem:634.68M (Peak 634.68M) | Time:00:00.48 | Mem:226.12M, Peak:226.12M | male_04, ViewLayer | Updating Images | Loading beret_n_normal
+Fra:0 Mem:635.68M (Peak 635.68M) | Time:00:00.49 | Mem:227.12M, Peak:227.12M | male_04, ViewLayer | Updating Images | Loading cap_black
+Fra:0 Mem:639.68M (Peak 639.68M) | Time:00:00.51 | Mem:231.12M, Peak:231.12M | male_04, ViewLayer | Updating Images | Loading cap_gestapo_n_normal
+Fra:0 Mem:643.68M (Peak 643.68M) | Time:00:00.52 | Mem:235.12M, Peak:235.12M | male_04, ViewLayer | Updating Images | Loading cap_gestapo_rgb
+Fra:0 Mem:647.68M (Peak 647.68M) | Time:00:00.53 | Mem:251.12M, Peak:251.12M | male_04, ViewLayer | Updating Images | Loading headset_n_normal
+Fra:0 Mem:651.68M (Peak 651.68M) | Time:00:00.56 | Mem:255.12M, Peak:255.12M | male_04, ViewLayer | Updating Images | Loading headset
+Fra:0 Mem:655.68M (Peak 655.68M) | Time:00:00.58 | Mem:259.12M, Peak:259.12M | male_04, ViewLayer | Updating Images | Loading cap_white
+Fra:0 Mem:642.70M (Peak 659.68M) | Time:00:00.62 | Mem:267.12M, Peak:267.12M | male_04, ViewLayer | Waiting for render to start
+Fra:0 Mem:642.70M (Peak 659.68M) | Time:00:00.62 | Mem:267.12M, Peak:267.12M | male_04, ViewLayer | Updating Scene
+Fra:0 Mem:642.70M (Peak 659.68M) | Time:00:00.62 | Mem:267.12M, Peak:267.12M | male_04, ViewLayer | Updating Shaders
+Fra:0 Mem:642.70M (Peak 659.68M) | Time:00:00.63 | Mem:267.12M, Peak:267.12M | male_04, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:0 Mem:642.80M (Peak 659.68M) | Time:00:00.64 | Mem:267.14M, Peak:267.14M | male_04, ViewLayer | Updating Procedurals
+Fra:0 Mem:642.80M (Peak 659.68M) | Time:00:00.64 | Mem:267.14M, Peak:267.14M | male_04, ViewLayer | Updating Background
+Fra:0 Mem:642.80M (Peak 659.68M) | Time:00:00.64 | Mem:267.14M, Peak:267.14M | male_04, ViewLayer | Updating Camera
+Fra:0 Mem:642.80M (Peak 659.68M) | Time:00:00.64 | Mem:267.14M, Peak:267.14M | male_04, ViewLayer | Updating Meshes Flags
+Fra:0 Mem:642.80M (Peak 659.68M) | Time:00:00.64 | Mem:267.14M, Peak:267.14M | male_04, ViewLayer | Updating Objects
+Fra:0 Mem:642.80M (Peak 659.68M) | Time:00:00.64 | Mem:267.14M, Peak:267.14M | male_04, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:0 Mem:642.80M (Peak 659.68M) | Time:00:00.64 | Mem:267.14M, Peak:267.14M | male_04, ViewLayer | Updating Particle Systems
+Fra:0 Mem:642.80M (Peak 659.68M) | Time:00:00.64 | Mem:267.14M, Peak:267.14M | male_04, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:0 Mem:642.80M (Peak 659.68M) | Time:00:00.64 | Mem:267.14M, Peak:267.14M | male_04, ViewLayer | Updating Meshes
+Fra:0 Mem:643.31M (Peak 659.68M) | Time:00:00.65 | Mem:267.14M, Peak:267.14M | male_04, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:0 Mem:643.31M (Peak 659.68M) | Time:00:00.65 | Mem:267.14M, Peak:267.14M | male_04, ViewLayer | Updating Mesh | Computing attributes
+Fra:0 Mem:643.98M (Peak 659.68M) | Time:00:00.65 | Mem:267.14M, Peak:267.14M | male_04, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:0 Mem:643.98M (Peak 659.68M) | Time:00:00.65 | Mem:267.81M, Peak:267.81M | male_04, ViewLayer | Updating Scene BVH | Building
+Fra:0 Mem:643.98M (Peak 659.68M) | Time:00:00.65 | Mem:267.81M, Peak:267.81M | male_04, ViewLayer | Updating Scene BVH | Building BVH
+Fra:0 Mem:643.98M (Peak 659.68M) | Time:00:00.69 | Mem:268.08M, Peak:268.08M | male_04, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:0 Mem:643.98M (Peak 659.68M) | Time:00:00.71 | Mem:268.41M, Peak:268.68M | male_04, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:0 Mem:643.98M (Peak 659.68M) | Time:00:00.71 | Mem:268.41M, Peak:268.68M | male_04, ViewLayer | Updating Mesh | Computing normals
+Fra:0 Mem:644.23M (Peak 659.68M) | Time:00:00.71 | Mem:268.41M, Peak:268.68M | male_04, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:0 Mem:644.23M (Peak 659.68M) | Time:00:00.71 | Mem:268.66M, Peak:268.68M | male_04, ViewLayer | Updating Objects Flags
+Fra:0 Mem:644.23M (Peak 659.68M) | Time:00:00.71 | Mem:268.66M, Peak:268.68M | male_04, ViewLayer | Updating Primitive Offsets
+Fra:0 Mem:644.23M (Peak 659.68M) | Time:00:00.71 | Mem:268.66M, Peak:268.68M | male_04, ViewLayer | Updating Images
+Fra:0 Mem:644.23M (Peak 659.68M) | Time:00:00.71 | Mem:268.66M, Peak:268.68M | male_04, ViewLayer | Updating Camera Volume
+Fra:0 Mem:644.23M (Peak 659.68M) | Time:00:00.71 | Mem:268.66M, Peak:268.68M | male_04, ViewLayer | Updating Lookup Tables
+Fra:0 Mem:644.23M (Peak 659.68M) | Time:00:00.71 | Mem:268.75M, Peak:268.75M | male_04, ViewLayer | Updating Lights
+Fra:0 Mem:644.23M (Peak 659.68M) | Time:00:00.71 | Mem:268.75M, Peak:268.75M | male_04, ViewLayer | Updating Lights | Computing tree
+Fra:0 Mem:644.23M (Peak 659.68M) | Time:00:00.72 | Mem:268.75M, Peak:268.75M | male_04, ViewLayer | Updating Integrator
+Fra:0 Mem:644.23M (Peak 659.68M) | Time:00:00.72 | Mem:268.75M, Peak:268.75M | male_04, ViewLayer | Updating Film
+Fra:0 Mem:644.24M (Peak 659.68M) | Time:00:00.72 | Mem:268.67M, Peak:268.75M | male_04, ViewLayer | Updating Lookup Tables
+Fra:0 Mem:644.24M (Peak 659.68M) | Time:00:00.72 | Mem:268.75M, Peak:268.75M | male_04, ViewLayer | Updating Baking
+Fra:0 Mem:644.24M (Peak 659.68M) | Time:00:00.72 | Mem:268.75M, Peak:268.75M | male_04, ViewLayer | Updating Device | Writing constant memory
+Fra:0 Mem:644.24M (Peak 659.68M) | Time:00:00.72 | Mem:268.75M, Peak:268.75M | male_04, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:0 Mem:644.24M (Peak 659.68M) | Time:00:00.72 | Mem:268.75M, Peak:268.75M | male_04, ViewLayer | Sample 0/24
+Fra:0 Mem:716.02M (Peak 716.02M) | Time:00:02.33 | Remaining:00:37.19 | Mem:340.52M, Peak:340.52M | male_04, ViewLayer | Sample 1/24
+Fra:0 Mem:716.02M (Peak 716.02M) | Time:00:23.31 | Remaining:00:09.30 | Mem:340.52M, Peak:340.52M | male_04, ViewLayer | Sample 17/24

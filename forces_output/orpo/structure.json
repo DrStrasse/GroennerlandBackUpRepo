@@ -1,0 +1,1035 @@
+{
+  "package": "orpo",
+  "models": [
+    {
+      "id": "orpo_male_04",
+      "qc": "Groennerland OrdnungPolizei/models/groennerlandordnungpolizei/m04_orpodec/Male_04.qc",
+      "bodygroups": {
+        "Body": [
+          "ordnungpolizeibody.smd"
+        ],
+        "Badge": [
+          null,
+          "ordnungpolizei_badge.smd"
+        ],
+        "Hats": [
+          null,
+          "male_04_ordpol_helmet.smd",
+          "male_04_hat_eric.smd",
+          "male_04_beret.smd"
+        ],
+        "Visor": [
+          null,
+          "visorup.smd",
+          "visordown.smd"
+        ],
+        "Bodycam": [
+          null,
+          "bodycam.smd"
+        ],
+        "Armband": [
+          null,
+          "mp_armband.smd"
+        ],
+        "ArmorUndVest": [
+          null,
+          "armor.smd"
+        ],
+        "Hands": [
+          "hand_white.smd",
+          "hand_glove.smd"
+        ],
+        "Belt": [
+          null,
+          "officer_belt.smd"
+        ],
+        "Pistol Holster": [
+          null,
+          "officer_holster.smd"
+        ]
+      },
+      "reference": {
+        "Body": "ordnungpolizeibody.smd",
+        "Badge": "ordnungpolizei_badge.smd",
+        "Hats": "male_04_ordpol_helmet.smd",
+        "Visor": null,
+        "Bodycam": "bodycam.smd",
+        "Armband": "mp_armband.smd",
+        "ArmorUndVest": "armor.smd",
+        "Hands": "hand_glove.smd",
+        "Belt": "officer_belt.smd",
+        "Pistol Holster": "officer_holster.smd"
+      },
+      "skinfamilies": [],
+      "meshes": [
+        {
+          "smd": "male_04_reference.smd",
+          "group": "Base",
+          "vertices": 1104,
+          "triangles": 2111,
+          "materials": [
+            "mouth",
+            "eyeball_l",
+            "eric_facemap",
+            "eyeball_r"
+          ]
+        },
+        {
+          "smd": "ordnungpolizeibody.smd",
+          "group": "Body",
+          "vertices": 863,
+          "triangles": 1709,
+          "materials": [
+            "ordnungpolizeitop_od",
+            "ordnungpolizeilower_od"
+          ]
+        },
+        {
+          "smd": "ordnungpolizei_badge.smd",
+          "group": "Badge",
+          "vertices": 95,
+          "triangles": 161,
+          "materials": [
+            "OrdnungPolizei_Badge"
+          ]
+        },
+        {
+          "smd": "male_04_ordpol_helmet.smd",
+          "group": "Hats",
+          "vertices": 5413,
+          "triangles": 10592,
+          "materials": [
+            "helmet"
+          ]
+        },
+        {
+          "smd": "male_04_hat_eric.smd",
+          "group": "Hats",
+          "vertices": 94,
+          "triangles": 184,
+          "materials": [
+            "patrolcap1_od"
+          ]
+        },
+        {
+          "smd": "male_04_beret.smd",
+          "group": "Hats",
+          "vertices": 294,
+          "triangles": 552,
+          "materials": [
+            "beret"
+          ]
+        },
+        {
+          "smd": "visorup.smd",
+          "group": "Visor",
+          "vertices": 300,
+          "triangles": 512,
+          "materials": [
+            "visor_glass_col",
+            "visor_col"
+          ]
+        },
+        {
+          "smd": "visordown.smd",
+          "group": "Visor",
+          "vertices": 300,
+          "triangles": 512,
+          "materials": [
+            "visor_glass_col",
+            "visor_col"
+          ]
+        },
+        {
+          "smd": "bodycam.smd",
+          "group": "Bodycam",
+          "vertices": 614,
+          "triangles": 1178,
+          "materials": [
+            "bodycam"
+          ]
+        },
+        {
+          "smd": "mp_armband.smd",
+          "group": "Armband",
+          "vertices": 576,
+          "triangles": 1152,
+          "materials": [
+            "mp_arm"
+          ],
+          "weight_totals": {
+            "ValveBiped.Bip01_L_UpperArm": 576.0
+          },
+          "bounds_min": [
+            7.163418769836426,
+            -1.1860929727554321,
+            49.37255859375
+          ],
+          "bounds_max": [
+            14.124073028564453,
+            5.5967302322387695,
+            59.93390655517578
+          ]
+        },
+        {
+          "smd": "armor.smd",
+          "group": "ArmorUndVest",
+          "vertices": 395,
+          "triangles": 624,
+          "materials": [
+            "Chest_BM"
+          ]
+        },
+        {
+          "smd": "hand_white.smd",
+          "group": "Hands",
+          "vertices": 662,
+          "triangles": 1298,
+          "materials": [
+            "HAND_white"
+          ]
+        },
+        {
+          "smd": "hand_glove.smd",
+          "group": "Hands",
+          "vertices": 1362,
+          "triangles": 2696,
+          "materials": [
+            "arms_glove"
+          ]
+        },
+        {
+          "smd": "officer_belt.smd",
+          "group": "Belt",
+          "vertices": 160,
+          "triangles": 234,
+          "materials": [
+            "gear"
+          ]
+        },
+        {
+          "smd": "officer_holster.smd",
+          "group": "Pistol Holster",
+          "vertices": 814,
+          "triangles": 1532,
+          "materials": [
+            "vichy"
+          ]
+        }
+      ],
+      "bones": 58,
+      "base_smds": [
+        "male_04_reference.smd"
+      ]
+    },
+    {
+      "id": "orpo_male_07",
+      "qc": "Groennerland OrdnungPolizei/models/groennerlandordnungpolizei/m07_orpodec/Male_07.qc",
+      "bodygroups": {
+        "Body": [
+          "ordnungpolizeibody.smd"
+        ],
+        "Badge": [
+          null,
+          "ordnungpolizei_badge.smd"
+        ],
+        "Hats": [
+          null,
+          "male_07_ordpol_helmet.smd",
+          "male_07_hat_mike.smd",
+          "male_07_beret.smd"
+        ],
+        "Visor": [
+          null,
+          "visorup.smd",
+          "visordown.smd"
+        ],
+        "Bodycam": [
+          null,
+          "bodycam.smd"
+        ],
+        "Armband": [
+          null,
+          "mp_armband.smd"
+        ],
+        "ArmorUndVest": [
+          null,
+          "armor.smd"
+        ],
+        "Hands": [
+          "hand_white.smd",
+          "hand_glove.smd"
+        ],
+        "Belt": [
+          null,
+          "officer_belt.smd"
+        ],
+        "Pistol Holster": [
+          null,
+          "officer_holster.smd"
+        ]
+      },
+      "reference": {
+        "Body": "ordnungpolizeibody.smd",
+        "Badge": "ordnungpolizei_badge.smd",
+        "Hats": "male_07_ordpol_helmet.smd",
+        "Visor": null,
+        "Bodycam": "bodycam.smd",
+        "Armband": "mp_armband.smd",
+        "ArmorUndVest": "armor.smd",
+        "Hands": "hand_glove.smd",
+        "Belt": "officer_belt.smd",
+        "Pistol Holster": "officer_holster.smd"
+      },
+      "skinfamilies": [],
+      "meshes": [
+        {
+          "smd": "male_07_reference.smd",
+          "group": "Base",
+          "vertices": 1092,
+          "triangles": 2068,
+          "materials": [
+            "citizen_sheet",
+            "eyeball_r",
+            "mike_facemap",
+            "eyeball_l",
+            "mouth"
+          ]
+        },
+        {
+          "smd": "ordnungpolizeibody.smd",
+          "group": "Body",
+          "vertices": 863,
+          "triangles": 1709,
+          "materials": [
+            "ordnungpolizeitop_od",
+            "ordnungpolizeilower_od"
+          ]
+        },
+        {
+          "smd": "ordnungpolizei_badge.smd",
+          "group": "Badge",
+          "vertices": 95,
+          "triangles": 161,
+          "materials": [
+            "OrdnungPolizei_Badge"
+          ]
+        },
+        {
+          "smd": "male_07_ordpol_helmet.smd",
+          "group": "Hats",
+          "vertices": 5413,
+          "triangles": 10592,
+          "materials": [
+            "helmet"
+          ]
+        },
+        {
+          "smd": "male_07_hat_mike.smd",
+          "group": "Hats",
+          "vertices": 94,
+          "triangles": 184,
+          "materials": [
+            "patrolcap1_od"
+          ]
+        },
+        {
+          "smd": "male_07_beret.smd",
+          "group": "Hats",
+          "vertices": 294,
+          "triangles": 552,
+          "materials": [
+            "beret"
+          ]
+        },
+        {
+          "smd": "visorup.smd",
+          "group": "Visor",
+          "vertices": 300,
+          "triangles": 512,
+          "materials": [
+            "visor_glass_col",
+            "visor_col"
+          ]
+        },
+        {
+          "smd": "visordown.smd",
+          "group": "Visor",
+          "vertices": 300,
+          "triangles": 512,
+          "materials": [
+            "visor_glass_col",
+            "visor_col"
+          ]
+        },
+        {
+          "smd": "bodycam.smd",
+          "group": "Bodycam",
+          "vertices": 614,
+          "triangles": 1178,
+          "materials": [
+            "bodycam"
+          ]
+        },
+        {
+          "smd": "mp_armband.smd",
+          "group": "Armband",
+          "vertices": 576,
+          "triangles": 1152,
+          "materials": [
+            "mp_arm"
+          ],
+          "weight_totals": {
+            "ValveBiped.Bip01_L_UpperArm": 576.0
+          },
+          "bounds_min": [
+            7.163424968719482,
+            -1.1860920190811157,
+            49.3725700378418
+          ],
+          "bounds_max": [
+            14.124078750610352,
+            5.5967302322387695,
+            59.93391418457031
+          ]
+        },
+        {
+          "smd": "armor.smd",
+          "group": "ArmorUndVest",
+          "vertices": 395,
+          "triangles": 624,
+          "materials": [
+            "Chest_BM"
+          ]
+        },
+        {
+          "smd": "hand_white.smd",
+          "group": "Hands",
+          "vertices": 662,
+          "triangles": 1298,
+          "materials": [
+            "HAND_white"
+          ]
+        },
+        {
+          "smd": "hand_glove.smd",
+          "group": "Hands",
+          "vertices": 1362,
+          "triangles": 2696,
+          "materials": [
+            "arms_glove"
+          ]
+        },
+        {
+          "smd": "officer_belt.smd",
+          "group": "Belt",
+          "vertices": 160,
+          "triangles": 234,
+          "materials": [
+            "gear"
+          ]
+        },
+        {
+          "smd": "officer_holster.smd",
+          "group": "Pistol Holster",
+          "vertices": 814,
+          "triangles": 1532,
+          "materials": [
+            "vichy"
+          ]
+        }
+      ],
+      "bones": 58,
+      "base_smds": [
+        "male_07_reference.smd"
+      ]
+    },
+    {
+      "id": "orpo_male_08",
+      "qc": "Groennerland OrdnungPolizei/models/groennerlandordnungpolizei/m08_orpodec/Male_08.qc",
+      "bodygroups": {
+        "Body": [
+          "ordnungpolizeibody.smd"
+        ],
+        "Badge": [
+          null,
+          "ordnungpolizei_badge.smd"
+        ],
+        "Hats": [
+          null,
+          "male_08_ordpol_helmet.smd",
+          "male_08_hat_vance.smd",
+          "male_08_beret.smd"
+        ],
+        "Visor": [
+          null,
+          "visorup.smd",
+          "visordown.smd"
+        ],
+        "Bodycam": [
+          null,
+          "bodycam.smd"
+        ],
+        "Armband": [
+          null,
+          "mp_armband.smd"
+        ],
+        "ArmorUndVest": [
+          null,
+          "armor.smd"
+        ],
+        "Hands": [
+          "hand_white.smd",
+          "hand_glove.smd"
+        ],
+        "Belt": [
+          null,
+          "officer_belt.smd"
+        ],
+        "Pistol Holster": [
+          null,
+          "officer_holster.smd"
+        ]
+      },
+      "reference": {
+        "Body": "ordnungpolizeibody.smd",
+        "Badge": "ordnungpolizei_badge.smd",
+        "Hats": "male_08_ordpol_helmet.smd",
+        "Visor": null,
+        "Bodycam": "bodycam.smd",
+        "Armband": "mp_armband.smd",
+        "ArmorUndVest": "armor.smd",
+        "Hands": "hand_glove.smd",
+        "Belt": "officer_belt.smd",
+        "Pistol Holster": "officer_holster.smd"
+      },
+      "skinfamilies": [],
+      "meshes": [
+        {
+          "smd": "male_08_reference.smd",
+          "group": "Base",
+          "vertices": 1265,
+          "triangles": 2422,
+          "materials": [
+            "vance_facemap",
+            "eyeball_r",
+            "eyeball_l",
+            "mouth",
+            "citizen_sheet"
+          ]
+        },
+        {
+          "smd": "ordnungpolizeibody.smd",
+          "group": "Body",
+          "vertices": 863,
+          "triangles": 1709,
+          "materials": [
+            "ordnungpolizeitop_od",
+            "ordnungpolizeilower_od"
+          ]
+        },
+        {
+          "smd": "ordnungpolizei_badge.smd",
+          "group": "Badge",
+          "vertices": 95,
+          "triangles": 161,
+          "materials": [
+            "OrdnungPolizei_Badge"
+          ]
+        },
+        {
+          "smd": "male_08_ordpol_helmet.smd",
+          "group": "Hats",
+          "vertices": 5413,
+          "triangles": 10592,
+          "materials": [
+            "helmet"
+          ]
+        },
+        {
+          "smd": "male_08_hat_vance.smd",
+          "group": "Hats",
+          "vertices": 94,
+          "triangles": 184,
+          "materials": [
+            "patrolcap1_od"
+          ]
+        },
+        {
+          "smd": "male_08_beret.smd",
+          "group": "Hats",
+          "vertices": 294,
+          "triangles": 552,
+          "materials": [
+            "beret"
+          ]
+        },
+        {
+          "smd": "visorup.smd",
+          "group": "Visor",
+          "vertices": 300,
+          "triangles": 512,
+          "materials": [
+            "visor_glass_col",
+            "visor_col"
+          ]
+        },
+        {
+          "smd": "visordown.smd",
+          "group": "Visor",
+          "vertices": 300,
+          "triangles": 512,
+          "materials": [
+            "visor_glass_col",
+            "visor_col"
+          ]
+        },
+        {
+          "smd": "bodycam.smd",
+          "group": "Bodycam",
+          "vertices": 614,
+          "triangles": 1178,
+          "materials": [
+            "bodycam"
+          ]
+        },
+        {
+          "smd": "mp_armband.smd",
+          "group": "Armband",
+          "vertices": 576,
+          "triangles": 1152,
+          "materials": [
+            "mp_arm"
+          ],
+          "weight_totals": {
+            "ValveBiped.Bip01_L_UpperArm": 576.0
+          },
+          "bounds_min": [
+            7.163424968719482,
+            -1.1860920190811157,
+            49.3725700378418
+          ],
+          "bounds_max": [
+            14.124078750610352,
+            5.5967302322387695,
+            59.93391418457031
+          ]
+        },
+        {
+          "smd": "armor.smd",
+          "group": "ArmorUndVest",
+          "vertices": 395,
+          "triangles": 624,
+          "materials": [
+            "Chest_BM"
+          ]
+        },
+        {
+          "smd": "hand_white.smd",
+          "group": "Hands",
+          "vertices": 662,
+          "triangles": 1298,
+          "materials": [
+            "HAND_white"
+          ]
+        },
+        {
+          "smd": "hand_glove.smd",
+          "group": "Hands",
+          "vertices": 1362,
+          "triangles": 2696,
+          "materials": [
+            "arms_glove"
+          ]
+        },
+        {
+          "smd": "officer_belt.smd",
+          "group": "Belt",
+          "vertices": 160,
+          "triangles": 234,
+          "materials": [
+            "gear"
+          ]
+        },
+        {
+          "smd": "officer_holster.smd",
+          "group": "Pistol Holster",
+          "vertices": 814,
+          "triangles": 1532,
+          "materials": [
+            "vichy"
+          ]
+        }
+      ],
+      "bones": 58,
+      "base_smds": [
+        "male_08_reference.smd"
+      ]
+    },
+    {
+      "id": "orpo_male_09",
+      "qc": "Groennerland OrdnungPolizei/models/groennerlandordnungpolizei/m09_orpodec/Male_09.qc",
+      "bodygroups": {
+        "Body": [
+          "ordnungpolizeibody.smd"
+        ],
+        "Badge": [
+          null,
+          "ordnungpolizei_badge.smd"
+        ],
+        "Hats": [
+          null,
+          "male_09_ordpol_helmet.smd",
+          "male_09_hat_erdim.smd",
+          "male_09_beret.smd"
+        ],
+        "Visor": [
+          null,
+          "visorup.smd",
+          "visordown.smd"
+        ],
+        "Bodycam": [
+          null,
+          "bodycam.smd"
+        ],
+        "Armband": [
+          null,
+          "mp_armband.smd"
+        ],
+        "ArmorUndVest": [
+          null,
+          "armor.smd"
+        ],
+        "Hands": [
+          "hand_white.smd",
+          "hand_glove.smd"
+        ],
+        "Belt": [
+          null,
+          "officer_belt.smd"
+        ],
+        "Pistol Holster": [
+          null,
+          "officer_holster.smd"
+        ]
+      },
+      "reference": {
+        "Body": "ordnungpolizeibody.smd",
+        "Badge": "ordnungpolizei_badge.smd",
+        "Hats": "male_09_ordpol_helmet.smd",
+        "Visor": null,
+        "Bodycam": "bodycam.smd",
+        "Armband": "mp_armband.smd",
+        "ArmorUndVest": "armor.smd",
+        "Hands": "hand_glove.smd",
+        "Belt": "officer_belt.smd",
+        "Pistol Holster": "officer_holster.smd"
+      },
+      "skinfamilies": [],
+      "meshes": [
+        {
+          "smd": "male_09_reference.smd",
+          "group": "Base",
+          "vertices": 1159,
+          "triangles": 2217,
+          "materials": [
+            "mouth",
+            "eyeball_r",
+            "eyeball_l",
+            "erdim_cylmap"
+          ]
+        },
+        {
+          "smd": "ordnungpolizeibody.smd",
+          "group": "Body",
+          "vertices": 863,
+          "triangles": 1709,
+          "materials": [
+            "ordnungpolizeitop_od",
+            "ordnungpolizeilower_od"
+          ]
+        },
+        {
+          "smd": "ordnungpolizei_badge.smd",
+          "group": "Badge",
+          "vertices": 95,
+          "triangles": 161,
+          "materials": [
+            "OrdnungPolizei_Badge"
+          ]
+        },
+        {
+          "smd": "male_09_ordpol_helmet.smd",
+          "group": "Hats",
+          "vertices": 5413,
+          "triangles": 10592,
+          "materials": [
+            "helmet"
+          ]
+        },
+        {
+          "smd": "male_09_hat_erdim.smd",
+          "group": "Hats",
+          "vertices": 94,
+          "triangles": 184,
+          "materials": [
+            "patrolcap1_od"
+          ]
+        },
+        {
+          "smd": "male_09_beret.smd",
+          "group": "Hats",
+          "vertices": 294,
+          "triangles": 552,
+          "materials": [
+            "beret"
+          ]
+        },
+        {
+          "smd": "visorup.smd",
+          "group": "Visor",
+          "vertices": 300,
+          "triangles": 512,
+          "materials": [
+            "visor_glass_col",
+            "visor_col"
+          ]
+        },
+        {
+          "smd": "visordown.smd",
+          "group": "Visor",
+          "vertices": 300,
+          "triangles": 512,
+          "materials": [
+            "visor_glass_col",
+            "visor_col"
+          ]
+        },
+        {
+          "smd": "bodycam.smd",
+          "group": "Bodycam",
+          "vertices": 614,
+          "triangles": 1178,
+          "materials": [
+            "bodycam"
+          ]
+        },
+        {
+          "smd": "mp_armband.smd",
+          "group": "Armband",
+          "vertices": 576,
+          "triangles": 1152,
+          "materials": [
+            "mp_arm"
+          ],
+          "weight_totals": {
+            "ValveBiped.Bip01_L_UpperArm": 576.0
+          },
+          "bounds_min": [
+            7.163418769836426,
+            -1.1860929727554321,
+            49.37255859375
+          ],
+          "bounds_max": [
+            14.124073028564453,
+            5.5967302322387695,
+            59.93390655517578
+          ]
+        },
+        {
+          "smd": "armor.smd",
+          "group": "ArmorUndVest",
+          "vertices": 395,
+          "triangles": 624,
+          "materials": [
+            "Chest_BM"
+          ]
+        },
+        {
+          "smd": "hand_white.smd",
+          "group": "Hands",
+          "vertices": 662,
+          "triangles": 1298,
+          "materials": [
+            "HAND_white"
+          ]
+        },
+        {
+          "smd": "hand_glove.smd",
+          "group": "Hands",
+          "vertices": 1362,
+          "triangles": 2696,
+          "materials": [
+            "arms_glove"
+          ]
+        },
+        {
+          "smd": "officer_belt.smd",
+          "group": "Belt",
+          "vertices": 160,
+          "triangles": 234,
+          "materials": [
+            "gear"
+          ]
+        },
+        {
+          "smd": "officer_holster.smd",
+          "group": "Pistol Holster",
+          "vertices": 814,
+          "triangles": 1532,
+          "materials": [
+            "vichy"
+          ]
+        }
+      ],
+      "bones": 58,
+      "base_smds": [
+        "male_09_reference.smd"
+      ]
+    }
+  ],
+  "materials": {
+    "arms_glove": {
+      "vmt": "models/body_ordnung/arms_glove.vmt",
+      "diffuse": "Models\\body_ordnung/arms_glove",
+      "diffuse_found": true,
+      "normal": "Models\\body_ordnung/arms_glove_n",
+      "normal_found": true
+    },
+    "beret": {
+      "vmt": "models/hats/capandberet/beret.vmt",
+      "diffuse": "models/hats/capandberet/beret",
+      "diffuse_found": true,
+      "normal": "models/hats/capandberet/beret_n",
+      "normal_found": true
+    },
+    "bodycam": {
+      "vmt": "models/body_ordnung/bodycam.vmt",
+      "diffuse": "models/body_ordnung/bodycam",
+      "diffuse_found": true
+    },
+    "Chest_BM": {
+      "vmt": "models/body_ordnung/chest_bm.vmt",
+      "diffuse": "models\\body_ordnung\\Chest_Black",
+      "diffuse_found": true,
+      "normal": "models\\body_ordnung\\Chest_NM",
+      "normal_found": true
+    },
+    "citizen_sheet": {
+      "vmt": null
+    },
+    "erdim_cylmap": {
+      "vmt": "models/body_ordnung/faces/erdim_cylmap.vmt",
+      "diffuse": "models/body_ordnung/faces/erdim_cylmap",
+      "diffuse_found": true
+    },
+    "eric_facemap": {
+      "vmt": "models/body_ordnung/faces/eric_facemap.vmt",
+      "diffuse": "models/body_ordnung/faces/eric_facemap",
+      "diffuse_found": true
+    },
+    "eyeball_l": {
+      "vmt": "models/eyes_ordnung/eyeball_l.vmt",
+      "iris": "models/eyes_ordnung\\eye-iris-blue",
+      "iris_found": true,
+      "eye_preview": "Original iris texture; approximate model-space projection, not full EyeRefract."
+    },
+    "eyeball_r": {
+      "vmt": "models/eyes_ordnung/eyeball_r.vmt",
+      "iris": "models/eyes_ordnung\\eye-iris-blue",
+      "iris_found": true,
+      "eye_preview": "Original iris texture; approximate model-space projection, not full EyeRefract."
+    },
+    "gear": {
+      "vmt": "models/body_ordnung/gear.vmt",
+      "diffuse": "models/body_ordnung/gear",
+      "diffuse_found": true,
+      "normal": "models/body_ordnung/gear_bump",
+      "normal_found": true
+    },
+    "HAND_white": {
+      "vmt": "models/body_ordnung/hand_white.vmt",
+      "diffuse": "Models/body_ordnung/HAND_white",
+      "diffuse_found": true
+    },
+    "helmet": {
+      "vmt": "models/hats/helmets/helmet.vmt",
+      "diffuse": "models/hats/helmets/helmet",
+      "diffuse_found": true,
+      "normal": "models/hats/helmets/texture_NORM",
+      "normal_found": true
+    },
+    "mike_facemap": {
+      "vmt": "models/body_ordnung/faces/mike_facemap.vmt",
+      "diffuse": "models/body_ordnung/faces/mike_facemap",
+      "diffuse_found": true
+    },
+    "mouth": {
+      "vmt": "models/body_ordnung/faces/mouth.vmt",
+      "diffuse": "Models\\body_ordnung/faces\\mouth",
+      "diffuse_found": true
+    },
+    "mp_arm": {
+      "vmt": "models/body_ordnung/mp_arm.vmt",
+      "diffuse": "models/body_ordnung/mp_arm",
+      "diffuse_found": true
+    },
+    "OrdnungPolizei_Badge": {
+      "vmt": "models/body_ordnung/OrdnungPolizei_Badge.vmt",
+      "diffuse": "models\\body_ordnung/OrdnungPolizei_Badge",
+      "diffuse_found": true,
+      "normal": "models\\body_ordnung\\bage_n",
+      "normal_found": true
+    },
+    "ordnungpolizeilower_od": {
+      "vmt": "models/body_ordnung/ordnungpolizeilower_od.vmt",
+      "diffuse": "models/body_ordnung/ordnungpolizeiLower_OD",
+      "diffuse_found": true,
+      "normal": "models/body_ordnung/ordnungpolizeiLower_n",
+      "normal_found": true
+    },
+    "ordnungpolizeitop_od": {
+      "vmt": "models/body_ordnung/ordnungpolizeitop_od.vmt",
+      "diffuse": "models/body_ordnung/ordnungpolizeitop_od",
+      "diffuse_found": true,
+      "normal": "models/body_ordnung/ordnungpolizeitop_n",
+      "normal_found": true
+    },
+    "patrolcap1_od": {
+      "vmt": "models/hats/capandberet/patrolcap1_od.vmt",
+      "diffuse": "models/hats/capandberet/patrolcap1_OD",
+      "diffuse_found": true
+    },
+    "vance_facemap": {
+      "vmt": "models/body_ordnung/faces/vance_facemap.vmt",
+      "diffuse": "models/body_ordnung/faces/vance_facemap",
+      "diffuse_found": true
+    },
+    "vichy": {
+      "vmt": "models/body_ordnung/vichy.vmt",
+      "diffuse": "models\\body_ordnung/vichy",
+      "diffuse_found": true,
+      "normal": "models\\body_ordnung/ger_rad_offgear_nml",
+      "normal_found": true
+    },
+    "visor_col": {
+      "vmt": "models/hats/helmets/visor_col.vmt",
+      "diffuse": "models/hats/helmets/visor_col",
+      "diffuse_found": true,
+      "normal": "models/hats/helmets/visor_nml",
+      "normal_found": true
+    },
+    "visor_glass_col": {
+      "vmt": "models/hats/helmets/visor_glass_col.vmt",
+      "diffuse": "models/hats/helmets/visor_glass_col",
+      "diffuse_found": true,
+      "normal": "models/hats/helmets/visor_glass_nml",
+      "normal_found": true
+    }
+  },
+  "notes": [
+    "Reference renders are selected existing bodygroups, not QC defaults.",
+    "Blender Principled adaptation, not full Source shader parity.",
+    "VTA/physics/animation not imported; original files retained."
+  ]
+}

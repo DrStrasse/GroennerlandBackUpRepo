@@ -1,0 +1,16 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/CWTCSS/ID_3_D_clean_grey"
+	"$bumpmap" "models/CWTCSS/ID_3_N_2"
+
+   	"$halflambert" "1"
+	"$phong" 1
+	"$phongboost" ".8"
+            "$phongexponent" "6"
+	"$phongfresnelranges" "[.1 .3 .1]"
+
+	$rimlight               1
+	$rimlightexponent       100
+	$rimlightboost          .1
+}
+
