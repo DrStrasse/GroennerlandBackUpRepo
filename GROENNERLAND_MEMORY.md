@@ -3,11 +3,42 @@
 **Обновлено:** 14 декабря 2026 года.  
 **Назначение:** основной справочник для продолжения работы над авторскими Source/GMod-моделями, дизайном униформы, снаряжением и технической доводкой.  
 **Полевой человек:** `design/v04/human_mounts_v04.blend`.  
-**Текущие офисный/парадный человек V07 (исправление фуражек):** `design/v07/{human_office,human_parade}.blend`.  
+**Текущие рабочие офисный/парадный человек V09 (плотное плетение погон):** `design/v09/{human_office,human_parade}.blend`. V07–V08 сохранены отдельными предыдущими версиями.  
 **Парадное исследование киборга V05:** `design/v05/cyborg_parade.blend`.  
-**Текущий статус:** полевой человек V04, исправленные офисный/парадный человек V07 (форма от V06, новые фуражки) и парадное исследование киборга V05. **Не финальные подтверждённые GMod-сборки.**
+**Текущий статус:** полевой человек V04, рабочие офисный/парадный человек V09 (форма от V06, фуражки V07–V08, исправленное плотное плетение погон) и парадное исследование киборга V05. **V09 ещё не утверждена автором по внешнему виду. Не финальные подтверждённые GMod-сборки.**
 
 > Начинать продолжение работы с разделов 1–4 и 9–11. Не повторять уже завершённую подготовку архивов. Не терять замечания автора при переходе к другой модели. Этот документ — проектная память в файле, а не переобучение модели и не гарантия автоматической памяти в другой беседе. Для переноса проекта в новый чат передать этот MD вместе с нужными ассетами.
+
+
+## Актуальные замечания автора и обязательные проверки — 14.12.2026
+
+Этот блок — актуальное дополнение к общей истории ниже. Старые записи «в работе», «только локально» и «не выгружено» описывают состояние на момент записи; для последней загрузки смотреть самый новый раздел резервирования и его отчёт.
+
+### Погоны: замечание к V08, которое нельзя потерять
+
+> «Погоны сравни. У тебя плетение никакое. Тонкая слишком.»
+
+- **Что отвергнуто:** плетение V08 выглядит как тонкий одиночный проволочный шнур с большими пустотами, а не как плотная плетёная основа погона. Это замечание относится именно к плетению, а не является отказом от всей формы или схемы званий.
+- **Визуальный ориентир:** плотная широкая объёмная коса из многожильных жгутов с читаемым чередованием «сверху/снизу», занимающая большую часть ширины погона. Недостаточно просто утолстить прежние две петли. Не оставлять свободно обрезанные концы; концы должны быть конструктивно убраны/закреплены.
+- **Настоящий референс плетения:** `uploads/Screenshot_20261214-175939.png`. `Screenshot_20261214-175919.png` и `Screenshot_20261214-175844.png` показывают старый рендер V08 для сравнения, а не образец желаемой косы.
+- Референс используется для формы и плотности плетения. Он **не разрешает менять авторские звания, ведомства, знаки или переносить историческую символику**.
+- Сохранить подтверждённую систему: плетение с №9; серебристое №9–12; золотое №13–16; №13–15 с 1/2/3 крупными золотыми ромбами; №16 с авторской эмблемой. На обоих плечах одинаковые знаки. №0–8 не переделывать без отдельной причины.
+- **Что сделано в V09:** новая коса из трёх широких переплетённых жгутов, по семь геометрических шнуров в каждом; концы убраны в подложку. Знаки приподняты целиком на креплениях, чтобы не прорезать косу. Это техническое решение ассистента по референсу, **не отдельное требование автора о точном количестве жил**.
+- **Статус приёмки:** показана новая V09 и сравнение в одинаковом ракурсе. Автор поручил выгрузить версию, но явного утверждения качества нового плетения ещё не дал. Поручение сохранить/выгрузить не считать утверждением внешнего вида.
+- **Что проверять дальше:** плотность и силуэт в сравнении с референсом; настоящие проходы жгутов сверху/снизу; отсутствие заметных самопересечений и свободных концов; посадку на обоих плечах; читаемость звёзд/ромбов/эмблемы; приемлемость детализации после bake/LOD в игровом масштабе. Тесты весов и отсутствие нулевых треугольников не доказывают отсутствие коллизий.
+
+### Остальные недавние замечания остаются обязательными
+
+- Ромб фуражки ниже на 2–3 мм, цельный и жёсткий; верхний угол не должен повторять складку или перегиб ткани. В V08 сделан сдвиг 2,5 мм в принятом масштабе модели. В V09 фуражку не меняли.
+- Единая форма фуражек на основе понравившейся парадной; ровная лента; козырёк целиком чёрный, без захода зелёного материала. Не возвращать старую ошибочную окраску по высоте/центроиду.
+- Цвет полос с №1 ведомственный: пехота жёлтый, жандармерия красный, полиция голубой, Комитет/Гестапо тёмно-синий. Не подменять авторский канон исторической схемой.
+- Названия специальных званий №5–15 не заданы: не выдумывать. Точная авторская эмблема №16 всё ещё не воспроизведена: используется явно обозначенная приближённая реконструкция, нужен настоящий исходник.
+- **Важно об именах файлов:** новый `uploads/image-4.png` сейчас является скриншотом GitHub Deploy key, а не ранее отсутствовавшим исходником эмблемы. Совпадение имени не означает, что логотип получен.
+- Сохранять отдельные версии и реальные Blender-рендеры; исходники не перезаписывать. Единый Markdown обновлять вместе с изменениями. Новые модели не объявлять проверенными в Source/GMod без соответствующей игровой проверки.
+
+### Сохранение на GitHub
+
+Автор отдельно напомнил: «Не забудь замечания мои дополнить и дописать в Markdown». Этот блок добавлен до выгрузки V09; он должен попасть на GitHub вместе с моделями, рендерами, скриптами и исходными скриншотами замечаний. Ссылки и фактический результат загрузки фиксировать после успешного push и проверки. Пароли, токены и приватные SSH-ключи в проект/репозиторий не включать.
 
 ## Содержание
 1. Актуальное состояние и ближайшие задачи
@@ -843,3 +874,23 @@ User explicitly requested immediate upload of everything and repository link. Gi
 
 ### V07–V08 GitHub sync — verified uploaded assets
 User authorized replacement SSH deploykey. All current project changes through V08 uploaded incrementally, preserving prior history. Asset commit `d40183cc6f71294e2e7be88cc6e1a279ea6af78a`; 97 new/changed files copied, 743 current unique LFS objects confirmed remotely downloadable, 37 new unique objects. Full inventory hashes checked against Git blobs/LFS pointers; local Git fsck, canonical LFS pointers and new LFS payload SHA256 checks passed. Unchanged source hashes reused from verified inventory after size/mtime comparison. Final receipt commit follows this asset commit; exact final SHA is in local `backup/V08_SYNC_STATUS.json` and user reply. See `backup/V08_SYNC_VERIFICATION.json`. Full remote payload redownload not performed. No game/runtime acceptance implied. Private deploykey remains temporary under /tmp and is NOT backed up.
+
+## V09 — user rejected thin braid, replacement in progress
+User attached three real screenshots `uploads/Screenshot_20261214-175919.png`, `Screenshot_20261214-175939.png` (reference dense gold plait), `Screenshot_20261214-175844.png`. Criticism: V08braid too thin, inadequate. Agreed: not merely thicken old two wires; replace with dense broad volumetric multi-cord plait across most shoulder width. User reference controls braid geometry only; no imported historical/SS insignia or rank changes.
+New independent `design/v09`: read-only V08bases retained. `scripts/refine_braid_v09.py` replaces ONLY unanchored metal wire components of ranks9–16 in flatlibrary. 3interlaced bundles ×7parallel geometric cords; diameter.064unit; seven-cord bundlewidth.364unit vsV08singlewire.090 (~4x). Lateral envelope1.344/board1.64 (~82% width, NOT projected area coverage). Centerline cos(theta) lateral and sin(2theta) height creates alternating over/under. 2cycles along3.82units. Ends tucked under backing over.30unit, no exposed cut cord ends. New braid material copies with fine Bump; original stars/rank0–8materials unaffected.
+New braid maxheight~.367; rigid stars/emblem lifted.11unit as complete pieces to clear braid; mount stems extended from original backing. Rank16logo still provisional old reconstruction, not fixed/exact. Colors/rankcounts preserved. No changes to cap,uniform,belt,ribbons.
+`scripts/fit_braid_v09.py`: fits library to V08actual shoulder field only, not to existing braid/stars; shares identical fitted meshes across fourfamilies for9–16;64rankobjectsmodified perhuman,16unique fittedmeshes. Allnonrank meshvertices exactly unchanged; originalrigs retained. `V09_SWITCH_RANK.py` switches bothshoulders0–16. New files alreadysaved (office/parade/library); renders/QA/package still pending at this note.
+Initialpreview showed dense much-improved braid but exposed cut ends; rejected internally, builderpatched to bury ends, finalpipeline `v09-b5160b38` rerunningallrenders. Earlier`v09-eeedd840`stopped intentionally. DirectV09renders and staticcomparisonHTML expected. Need visually inspect finalbeforeclaimcomplete.
+GitHubpreviousV08backup verified546d1e0f3ae635aa082f7ce95d1d94118866877f. CurrenttemporarySSHkey `/tmp/groennerland-github-backup-v08-key` ABSENT again thisturn; doNOT claimV09uploaded. ExistingremoteV08safe. Publickeydoesnotrestoreprivatekey; renewedwriteauthorization required ifpushrequested.
+
+### V09 — completed local correction / verified results
+Finalpipelinev09-b5160b38exit0: rebuiltlibrary,twofittedforms,9actualPNG renders(3librarydetails/catalog+3perhuman). Actualsame-cameracomparisonusesV08paradeshoulder16 andV09paradeshoulder16. Reviewednewgoldflatoblique andofficefittedgold16: dense3×7cordplait, no oldwireframe, cordends tucked into backing. Densebraidfullwidth envelope1.344units; referenceonlybraidstructure, nothistoricalrankdevices.
+QAprocessv09-5c4329acexit0bothmodels:58bones,V08rest/hierarchyunchanged,136rankobjects,0badweights/0unweighted/0zeroareatriangles,0missingUV,0pairmismatch. Rigidposeedgedistanceerrorhead35<3.73e−6,torso15<6.58e−6,arms25=0. Syntheticrigidityonly,notcollision/runtime. Non-rankgeometryexactlyunchanged checkedwhilebuilding. Sharedmesh9–16reducesmemory; detailedmastermeshesstillneedbake/LODoptimizationbeforegame.
+Deliverables `design/v09/Preview.html` staticembeddedcomparisonwith9figures, `ranks09_16_labeled.jpg`,9rawPNGs,3blends,`V09_Working_models.zip`,READMEandQAJSON. Packagegeneratedby`scripts/package_braid_v09.py`; UIshouldopenPreview. V08unchangedandbackedup; V09localonly. PriorV08GitHubSSHprivatekeyabsent: doNOTclaimpushorautosync.
+
+### V09 GitHub upload requested — authorization blocked
+User said «выгружай». GitHub connector unsupported. Rechecked keys: neither prior /tmpprivatekey exists, noSSHagent, ~/.ssh empty. No upload claim. Generated temporary replacement `/tmp/groennerland-github-backup-v09-key`, public `backup/github-backup-v09.pub`; private never inprojectbackup. Need user addpublicdeploykeywithwriteaccess. V09readyzipandfilespresent. On userconfirmation immediately checkkeyexists and authenticate, then incrementalsyncpreservingremote546d1e0history; includeV09,screenshots,allnewnotes/scripts and receipts. Adapt sync_github_v08.py to currentkey/newstage/status without rereading oldcoldstageGitpack that hung; use freshshallowclone+GIT_LFS_SKIP_SMUDGE ifnecessary; verifynewpayloads andremoteLFSavailability. CurrentremoteverifiedthroughV08only.
+
+
+### V09 — повторная авторизация подтверждена, выгрузка возобновлена
+Автор показал Deploy key KeyDep22 с Read/write. SHA256 публичного ключа совпал с новым служебным V09ключом; SSH ls-remote успешно подтвердил main `546d1e0f3ae635aa082f7ce95d1d94118866877f`. Прерывание ответа произошло после проверки доступа, до начала выгрузки; поэтому не считать прерванную попытку загрузкой. Перед новым push дополнен актуальный русскоязычный раздел замечаний и обновлена шапка до V09. Итог ниже дописывается только после проверки GitHub.
