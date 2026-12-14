@@ -1,0 +1,540 @@
+Tracking "*.deb"
+Tracking "*.msi"
+Tracking "*.whl"
+Tracking "*.tar.gz"
+Tracking "*.tar.xz"
+Updated Git hooks.
+Git LFS initialized.
+HASHED 100/3546 COPIED 100
+HASHED 200/3546 COPIED 200
+HASHED 300/3546 COPIED 300
+HASHED 400/3546 COPIED 338
+HASHED 500/3546 COPIED 338
+HASHED 600/3546 COPIED 338
+HASHED 700/3546 COPIED 338
+HASHED 800/3546 COPIED 338
+HASHED 900/3546 COPIED 338
+HASHED 1000/3546 COPIED 338
+HASHED 1100/3546 COPIED 338
+HASHED 1200/3546 COPIED 338
+HASHED 1300/3546 COPIED 338
+HASHED 1400/3546 COPIED 338
+HASHED 1500/3546 COPIED 338
+HASHED 1600/3546 COPIED 338
+HASHED 1700/3546 COPIED 338
+HASHED 1800/3546 COPIED 338
+HASHED 1900/3546 COPIED 338
+HASHED 2000/3546 COPIED 338
+HASHED 2100/3546 COPIED 338
+HASHED 2200/3546 COPIED 338
+HASHED 2300/3546 COPIED 338
+HASHED 2400/3546 COPIED 338
+HASHED 2500/3546 COPIED 338
+HASHED 2600/3546 COPIED 343
+HASHED 2700/3546 COPIED 347
+HASHED 2800/3546 COPIED 348
+HASHED 2900/3546 COPIED 348
+HASHED 3000/3546 COPIED 348
+HASHED 3100/3546 COPIED 348
+HASHED 3200/3546 COPIED 348
+HASHED 3300/3546 COPIED 348
+HASHED 3400/3546 COPIED 348
+HASHED 3500/3546 COPIED 440
+"design/v10/V10_Working_models.zip" already supported
+"design/v11/V11_Source_workbench.zip" already supported
+"design/v11/V11_Working_models.zip" already supported
+"forces_output/army/army_workbench.blend" already supported
+"forces_output/cwtc/cwtc_workbench.blend" already supported
+"forces_output/orpo/orpo_workbench.blend" already supported
+Tracking "google_drive/CWTC SuperSoldier.zip"
+"google_drive/GroennerOfficersUndScientists.zip" already supported
+Tracking "google_drive/Groennerland Wehrmacht.zip"
+"groenner_output/AGroenner_workbench.blend" already supported
+"output/Groenner_SMD_workbench.blend" already supported
+"output/Groenner_SMD_workbench.blend1" already supported
+Tracking "tools/packages/blender/blender-4.5.9-linux-x64.tar.xz"
+Tracking "tools/packages/blender/blender-4.5.9.tar.xz"
+Tracking "tools/packages/wine/libwine_10.0~repack-6_amd64.deb"
+Tracking "tools/packages/wine/wine-mono-9.4.0-x86.msi"
+[main fe772e9] Back up all new V12 offline tool archives, structured Source project, male and field audits, release gates and handoff notes
+ 463 files changed, 2770928 insertions(+), 17 deletions(-)
+ create mode 100644 backup/V11_SYNC_RUN.log
+ create mode 100644 backup/V11_SYNC_STATUS.json
+ create mode 100644 release/README.md
+ create mode 100644 release/candidate_addon/README.md
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/army/office/palette.vmt
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/army/office/palette.vtf
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/army/office/tex_00.vmt
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/army/office/tex_00.vtf
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/army/office/tex_01.vmt
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/army/office/tex_01.vtf
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/army/office/tex_02.vmt
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/army/office/tex_02.vtf
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/army/office/tex_03.vmt
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/army/office/tex_03.vtf
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/army/office/tex_04.vmt
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/army/office/tex_04.vtf
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/army/parade/palette.vmt
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/army/parade/palette.vtf
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/army/parade/tex_00.vmt
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/army/parade/tex_00.vtf
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/army/parade/tex_01.vmt
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/army/parade/tex_01.vtf
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/army/parade/tex_02.vmt
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/army/parade/tex_02.vtf
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/army/parade/tex_03.vmt
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/army/parade/tex_03.vtf
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/fg/office/palette.vmt
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/fg/office/palette.vtf
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/fg/office/tex_00.vmt
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/fg/office/tex_00.vtf
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/fg/office/tex_01.vmt
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/fg/office/tex_01.vtf
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/fg/office/tex_02.vmt
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/fg/office/tex_02.vtf
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/fg/office/tex_03.vmt
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/fg/office/tex_03.vtf
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/fg/office/tex_04.vmt
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/fg/office/tex_04.vtf
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/fg/office/tex_05.vmt
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/fg/office/tex_05.vtf
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/fg/parade/palette.vmt
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/fg/parade/palette.vtf
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/fg/parade/tex_00.vmt
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/fg/parade/tex_00.vtf
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/fg/parade/tex_01.vmt
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/fg/parade/tex_01.vtf
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/fg/parade/tex_02.vmt
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/fg/parade/tex_02.vtf
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/fg/parade/tex_03.vmt
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/fg/parade/tex_03.vtf
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/fg/parade/tex_04.vmt
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/fg/parade/tex_04.vtf
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/orpo/office/palette.vmt
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/orpo/office/palette.vtf
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/orpo/office/tex_00.vmt
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/orpo/office/tex_00.vtf
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/orpo/office/tex_01.vmt
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/orpo/office/tex_01.vtf
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/orpo/office/tex_02.vmt
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/orpo/office/tex_02.vtf
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/orpo/office/tex_03.vmt
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/orpo/office/tex_03.vtf
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/orpo/office/tex_04.vmt
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/orpo/office/tex_04.vtf
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/orpo/parade/palette.vmt
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/orpo/parade/palette.vtf
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/orpo/parade/tex_00.vmt
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/orpo/parade/tex_00.vtf
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/orpo/parade/tex_01.vmt
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/orpo/parade/tex_01.vtf
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/orpo/parade/tex_02.vmt
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/orpo/parade/tex_02.vtf
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/orpo/parade/tex_03.vmt
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/orpo/parade/tex_03.vtf
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/sec/office/palette.vmt
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/sec/office/palette.vtf
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/sec/office/tex_00.vmt
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/sec/office/tex_00.vtf
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/sec/office/tex_01.vmt
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/sec/office/tex_01.vtf
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/sec/office/tex_02.vmt
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/sec/office/tex_02.vtf
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/sec/office/tex_03.vmt
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/sec/office/tex_03.vtf
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/sec/office/tex_04.vmt
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/sec/office/tex_04.vtf
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/sec/parade/palette.vmt
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/sec/parade/palette.vtf
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/sec/parade/tex_00.vmt
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/sec/parade/tex_00.vtf
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/sec/parade/tex_01.vmt
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/sec/parade/tex_01.vtf
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/sec/parade/tex_02.vmt
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/sec/parade/tex_02.vtf
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/sec/parade/tex_03.vmt
+ create mode 100644 release/candidate_addon/materials/models/groennerland/humans/male_04/sec/parade/tex_03.vtf
+ create mode 100644 release/ready/README.md
+ create mode 100644 release/ready/index.json
+ create mode 100644 reports/HANDOFF_STATUS.json
+ create mode 100644 reports/field_parts.json
+ create mode 100644 reports/field_parts.log
+ create mode 100644 reports/male_sources.json
+ create mode 100644 reports/negative_binary_test.json
+ create mode 100644 reports/proot_apt.log
+ create mode 100644 reports/python_wheels.log
+ create mode 100644 reports/recovery_smoke.log
+ create mode 100644 reports/source_project.json
+ create mode 100644 reports/tools_fetch.log
+ create mode 100644 reports/wine_apt.log
+ create mode 100644 reports/wine_mono_setup.log
+ create mode 100644 scripts/audit_field_parts.py
+ create mode 100644 scripts/audit_male_sources.py
+ create mode 100644 scripts/check_compiled_set.py
+ create mode 100644 scripts/check_source_project.py
+ create mode 100644 scripts/fetch_handoff_tools.py
+ create mode 100644 scripts/lock_handoff_tools.py
+ create mode 100644 scripts/structure_source_project.py
+ create mode 100644 scripts/sync_github_v12.py
+ create mode 100644 source/README.md
+ create mode 100644 source/materialsrc/humans/male_04/army/office/palette.png
+ create mode 100644 source/materialsrc/humans/male_04/army/office/tex_00.png
+ create mode 100644 source/materialsrc/humans/male_04/army/office/tex_01.png
+ create mode 100644 source/materialsrc/humans/male_04/army/office/tex_02.png
+ create mode 100644 source/materialsrc/humans/male_04/army/office/tex_03.png
+ create mode 100644 source/materialsrc/humans/male_04/army/office/tex_04.png
+ create mode 100644 source/materialsrc/humans/male_04/army/parade/palette.png
+ create mode 100644 source/materialsrc/humans/male_04/army/parade/tex_00.png
+ create mode 100644 source/materialsrc/humans/male_04/army/parade/tex_01.png
+ create mode 100644 source/materialsrc/humans/male_04/army/parade/tex_02.png
+ create mode 100644 source/materialsrc/humans/male_04/army/parade/tex_03.png
+ create mode 100644 source/materialsrc/humans/male_04/fg/office/palette.png
+ create mode 100644 source/materialsrc/humans/male_04/fg/office/tex_00.png
+ create mode 100644 source/materialsrc/humans/male_04/fg/office/tex_01.png
+ create mode 100644 source/materialsrc/humans/male_04/fg/office/tex_02.png
+ create mode 100644 source/materialsrc/humans/male_04/fg/office/tex_03.png
+ create mode 100644 source/materialsrc/humans/male_04/fg/office/tex_04.png
+ create mode 100644 source/materialsrc/humans/male_04/fg/office/tex_05.png
+ create mode 100644 source/materialsrc/humans/male_04/fg/parade/palette.png
+ create mode 100644 source/materialsrc/humans/male_04/fg/parade/tex_00.png
+ create mode 100644 source/materialsrc/humans/male_04/fg/parade/tex_01.png
+ create mode 100644 source/materialsrc/humans/male_04/fg/parade/tex_02.png
+ create mode 100644 source/materialsrc/humans/male_04/fg/parade/tex_03.png
+ create mode 100644 source/materialsrc/humans/male_04/fg/parade/tex_04.png
+ create mode 100644 source/materialsrc/humans/male_04/orpo/office/palette.png
+ create mode 100644 source/materialsrc/humans/male_04/orpo/office/tex_00.png
+ create mode 100644 source/materialsrc/humans/male_04/orpo/office/tex_01.png
+ create mode 100644 source/materialsrc/humans/male_04/orpo/office/tex_02.png
+ create mode 100644 source/materialsrc/humans/male_04/orpo/office/tex_03.png
+ create mode 100644 source/materialsrc/humans/male_04/orpo/office/tex_04.png
+ create mode 100644 source/materialsrc/humans/male_04/orpo/parade/palette.png
+ create mode 100644 source/materialsrc/humans/male_04/orpo/parade/tex_00.png
+ create mode 100644 source/materialsrc/humans/male_04/orpo/parade/tex_01.png
+ create mode 100644 source/materialsrc/humans/male_04/orpo/parade/tex_02.png
+ create mode 100644 source/materialsrc/humans/male_04/orpo/parade/tex_03.png
+ create mode 100644 source/materialsrc/humans/male_04/sec/office/palette.png
+ create mode 100644 source/materialsrc/humans/male_04/sec/office/tex_00.png
+ create mode 100644 source/materialsrc/humans/male_04/sec/office/tex_01.png
+ create mode 100644 source/materialsrc/humans/male_04/sec/office/tex_02.png
+ create mode 100644 source/materialsrc/humans/male_04/sec/office/tex_03.png
+ create mode 100644 source/materialsrc/humans/male_04/sec/office/tex_04.png
+ create mode 100644 source/materialsrc/humans/male_04/sec/parade/palette.png
+ create mode 100644 source/materialsrc/humans/male_04/sec/parade/tex_00.png
+ create mode 100644 source/materialsrc/humans/male_04/sec/parade/tex_01.png
+ create mode 100644 source/materialsrc/humans/male_04/sec/parade/tex_02.png
+ create mode 100644 source/materialsrc/humans/male_04/sec/parade/tex_03.png
+ create mode 100644 source/modelsrc/humans/male_04/army/office/anim/idle.smd
+ create mode 100644 source/modelsrc/humans/male_04/army/office/mesh/body.smd
+ create mode 100644 source/modelsrc/humans/male_04/army/office/mesh/rank_00.smd
+ create mode 100644 source/modelsrc/humans/male_04/army/office/mesh/rank_01.smd
+ create mode 100644 source/modelsrc/humans/male_04/army/office/mesh/rank_02.smd
+ create mode 100644 source/modelsrc/humans/male_04/army/office/mesh/rank_03.smd
+ create mode 100644 source/modelsrc/humans/male_04/army/office/mesh/rank_04.smd
+ create mode 100644 source/modelsrc/humans/male_04/army/office/mesh/rank_05.smd
+ create mode 100644 source/modelsrc/humans/male_04/army/office/mesh/rank_06.smd
+ create mode 100644 source/modelsrc/humans/male_04/army/office/mesh/rank_07.smd
+ create mode 100644 source/modelsrc/humans/male_04/army/office/mesh/rank_08.smd
+ create mode 100644 source/modelsrc/humans/male_04/army/office/mesh/rank_09.smd
+ create mode 100644 source/modelsrc/humans/male_04/army/office/mesh/rank_10.smd
+ create mode 100644 source/modelsrc/humans/male_04/army/office/mesh/rank_11.smd
+ create mode 100644 source/modelsrc/humans/male_04/army/office/mesh/rank_12.smd
+ create mode 100644 source/modelsrc/humans/male_04/army/office/mesh/rank_13.smd
+ create mode 100644 source/modelsrc/humans/male_04/army/office/mesh/rank_14.smd
+ create mode 100644 source/modelsrc/humans/male_04/army/office/mesh/rank_15.smd
+ create mode 100644 source/modelsrc/humans/male_04/army/office/mesh/rank_16.smd
+ create mode 100644 source/modelsrc/humans/male_04/army/office/status.json
+ create mode 100644 source/modelsrc/humans/male_04/army/office/uniform.qc
+ create mode 100644 source/modelsrc/humans/male_04/army/parade/anim/idle.smd
+ create mode 100644 source/modelsrc/humans/male_04/army/parade/mesh/body.smd
+ create mode 100644 source/modelsrc/humans/male_04/army/parade/mesh/rank_00.smd
+ create mode 100644 source/modelsrc/humans/male_04/army/parade/mesh/rank_01.smd
+ create mode 100644 source/modelsrc/humans/male_04/army/parade/mesh/rank_02.smd
+ create mode 100644 source/modelsrc/humans/male_04/army/parade/mesh/rank_03.smd
+ create mode 100644 source/modelsrc/humans/male_04/army/parade/mesh/rank_04.smd
+ create mode 100644 source/modelsrc/humans/male_04/army/parade/mesh/rank_05.smd
+ create mode 100644 source/modelsrc/humans/male_04/army/parade/mesh/rank_06.smd
+ create mode 100644 source/modelsrc/humans/male_04/army/parade/mesh/rank_07.smd
+ create mode 100644 source/modelsrc/humans/male_04/army/parade/mesh/rank_08.smd
+ create mode 100644 source/modelsrc/humans/male_04/army/parade/mesh/rank_09.smd
+ create mode 100644 source/modelsrc/humans/male_04/army/parade/mesh/rank_10.smd
+ create mode 100644 source/modelsrc/humans/male_04/army/parade/mesh/rank_11.smd
+ create mode 100644 source/modelsrc/humans/male_04/army/parade/mesh/rank_12.smd
+ create mode 100644 source/modelsrc/humans/male_04/army/parade/mesh/rank_13.smd
+ create mode 100644 source/modelsrc/humans/male_04/army/parade/mesh/rank_14.smd
+ create mode 100644 source/modelsrc/humans/male_04/army/parade/mesh/rank_15.smd
+ create mode 100644 source/modelsrc/humans/male_04/army/parade/mesh/rank_16.smd
+ create mode 100644 source/modelsrc/humans/male_04/army/parade/status.json
+ create mode 100644 source/modelsrc/humans/male_04/army/parade/uniform.qc
+ create mode 100644 source/modelsrc/humans/male_04/fg/office/anim/idle.smd
+ create mode 100644 source/modelsrc/humans/male_04/fg/office/mesh/body.smd
+ create mode 100644 source/modelsrc/humans/male_04/fg/office/mesh/rank_00.smd
+ create mode 100644 source/modelsrc/humans/male_04/fg/office/mesh/rank_01.smd
+ create mode 100644 source/modelsrc/humans/male_04/fg/office/mesh/rank_02.smd
+ create mode 100644 source/modelsrc/humans/male_04/fg/office/mesh/rank_03.smd
+ create mode 100644 source/modelsrc/humans/male_04/fg/office/mesh/rank_04.smd
+ create mode 100644 source/modelsrc/humans/male_04/fg/office/mesh/rank_05.smd
+ create mode 100644 source/modelsrc/humans/male_04/fg/office/mesh/rank_06.smd
+ create mode 100644 source/modelsrc/humans/male_04/fg/office/mesh/rank_07.smd
+ create mode 100644 source/modelsrc/humans/male_04/fg/office/mesh/rank_08.smd
+ create mode 100644 source/modelsrc/humans/male_04/fg/office/mesh/rank_09.smd
+ create mode 100644 source/modelsrc/humans/male_04/fg/office/mesh/rank_10.smd
+ create mode 100644 source/modelsrc/humans/male_04/fg/office/mesh/rank_11.smd
+ create mode 100644 source/modelsrc/humans/male_04/fg/office/mesh/rank_12.smd
+ create mode 100644 source/modelsrc/humans/male_04/fg/office/mesh/rank_13.smd
+ create mode 100644 source/modelsrc/humans/male_04/fg/office/mesh/rank_14.smd
+ create mode 100644 source/modelsrc/humans/male_04/fg/office/mesh/rank_15.smd
+ create mode 100644 source/modelsrc/humans/male_04/fg/office/mesh/rank_16.smd
+ create mode 100644 source/modelsrc/humans/male_04/fg/office/status.json
+ create mode 100644 source/modelsrc/humans/male_04/fg/office/uniform.qc
+ create mode 100644 source/modelsrc/humans/male_04/fg/parade/anim/idle.smd
+ create mode 100644 source/modelsrc/humans/male_04/fg/parade/mesh/body.smd
+ create mode 100644 source/modelsrc/humans/male_04/fg/parade/mesh/rank_00.smd
+ create mode 100644 source/modelsrc/humans/male_04/fg/parade/mesh/rank_01.smd
+ create mode 100644 source/modelsrc/humans/male_04/fg/parade/mesh/rank_02.smd
+ create mode 100644 source/modelsrc/humans/male_04/fg/parade/mesh/rank_03.smd
+ create mode 100644 source/modelsrc/humans/male_04/fg/parade/mesh/rank_04.smd
+ create mode 100644 source/modelsrc/humans/male_04/fg/parade/mesh/rank_05.smd
+ create mode 100644 source/modelsrc/humans/male_04/fg/parade/mesh/rank_06.smd
+ create mode 100644 source/modelsrc/humans/male_04/fg/parade/mesh/rank_07.smd
+ create mode 100644 source/modelsrc/humans/male_04/fg/parade/mesh/rank_08.smd
+ create mode 100644 source/modelsrc/humans/male_04/fg/parade/mesh/rank_09.smd
+ create mode 100644 source/modelsrc/humans/male_04/fg/parade/mesh/rank_10.smd
+ create mode 100644 source/modelsrc/humans/male_04/fg/parade/mesh/rank_11.smd
+ create mode 100644 source/modelsrc/humans/male_04/fg/parade/mesh/rank_12.smd
+ create mode 100644 source/modelsrc/humans/male_04/fg/parade/mesh/rank_13.smd
+ create mode 100644 source/modelsrc/humans/male_04/fg/parade/mesh/rank_14.smd
+ create mode 100644 source/modelsrc/humans/male_04/fg/parade/mesh/rank_15.smd
+ create mode 100644 source/modelsrc/humans/male_04/fg/parade/mesh/rank_16.smd
+ create mode 100644 source/modelsrc/humans/male_04/fg/parade/status.json
+ create mode 100644 source/modelsrc/humans/male_04/fg/parade/uniform.qc
+ create mode 100644 source/modelsrc/humans/male_04/orpo/office/anim/idle.smd
+ create mode 100644 source/modelsrc/humans/male_04/orpo/office/mesh/body.smd
+ create mode 100644 source/modelsrc/humans/male_04/orpo/office/mesh/rank_00.smd
+ create mode 100644 source/modelsrc/humans/male_04/orpo/office/mesh/rank_01.smd
+ create mode 100644 source/modelsrc/humans/male_04/orpo/office/mesh/rank_02.smd
+ create mode 100644 source/modelsrc/humans/male_04/orpo/office/mesh/rank_03.smd
+ create mode 100644 source/modelsrc/humans/male_04/orpo/office/mesh/rank_04.smd
+ create mode 100644 source/modelsrc/humans/male_04/orpo/office/mesh/rank_05.smd
+ create mode 100644 source/modelsrc/humans/male_04/orpo/office/mesh/rank_06.smd
+ create mode 100644 source/modelsrc/humans/male_04/orpo/office/mesh/rank_07.smd
+ create mode 100644 source/modelsrc/humans/male_04/orpo/office/mesh/rank_08.smd
+ create mode 100644 source/modelsrc/humans/male_04/orpo/office/mesh/rank_09.smd
+ create mode 100644 source/modelsrc/humans/male_04/orpo/office/mesh/rank_10.smd
+ create mode 100644 source/modelsrc/humans/male_04/orpo/office/mesh/rank_11.smd
+ create mode 100644 source/modelsrc/humans/male_04/orpo/office/mesh/rank_12.smd
+ create mode 100644 source/modelsrc/humans/male_04/orpo/office/mesh/rank_13.smd
+ create mode 100644 source/modelsrc/humans/male_04/orpo/office/mesh/rank_14.smd
+ create mode 100644 source/modelsrc/humans/male_04/orpo/office/mesh/rank_15.smd
+ create mode 100644 source/modelsrc/humans/male_04/orpo/office/mesh/rank_16.smd
+ create mode 100644 source/modelsrc/humans/male_04/orpo/office/status.json
+ create mode 100644 source/modelsrc/humans/male_04/orpo/office/uniform.qc
+ create mode 100644 source/modelsrc/humans/male_04/orpo/parade/anim/idle.smd
+ create mode 100644 source/modelsrc/humans/male_04/orpo/parade/mesh/body.smd
+ create mode 100644 source/modelsrc/humans/male_04/orpo/parade/mesh/rank_00.smd
+ create mode 100644 source/modelsrc/humans/male_04/orpo/parade/mesh/rank_01.smd
+ create mode 100644 source/modelsrc/humans/male_04/orpo/parade/mesh/rank_02.smd
+ create mode 100644 source/modelsrc/humans/male_04/orpo/parade/mesh/rank_03.smd
+ create mode 100644 source/modelsrc/humans/male_04/orpo/parade/mesh/rank_04.smd
+ create mode 100644 source/modelsrc/humans/male_04/orpo/parade/mesh/rank_05.smd
+ create mode 100644 source/modelsrc/humans/male_04/orpo/parade/mesh/rank_06.smd
+ create mode 100644 source/modelsrc/humans/male_04/orpo/parade/mesh/rank_07.smd
+ create mode 100644 source/modelsrc/humans/male_04/orpo/parade/mesh/rank_08.smd
+ create mode 100644 source/modelsrc/humans/male_04/orpo/parade/mesh/rank_09.smd
+ create mode 100644 source/modelsrc/humans/male_04/orpo/parade/mesh/rank_10.smd
+ create mode 100644 source/modelsrc/humans/male_04/orpo/parade/mesh/rank_11.smd
+ create mode 100644 source/modelsrc/humans/male_04/orpo/parade/mesh/rank_12.smd
+ create mode 100644 source/modelsrc/humans/male_04/orpo/parade/mesh/rank_13.smd
+ create mode 100644 source/modelsrc/humans/male_04/orpo/parade/mesh/rank_14.smd
+ create mode 100644 source/modelsrc/humans/male_04/orpo/parade/mesh/rank_15.smd
+ create mode 100644 source/modelsrc/humans/male_04/orpo/parade/mesh/rank_16.smd
+ create mode 100644 source/modelsrc/humans/male_04/orpo/parade/status.json
+ create mode 100644 source/modelsrc/humans/male_04/orpo/parade/uniform.qc
+ create mode 100644 source/modelsrc/humans/male_04/sec/office/anim/idle.smd
+ create mode 100644 source/modelsrc/humans/male_04/sec/office/mesh/body.smd
+ create mode 100644 source/modelsrc/humans/male_04/sec/office/mesh/rank_00.smd
+ create mode 100644 source/modelsrc/humans/male_04/sec/office/mesh/rank_01.smd
+ create mode 100644 source/modelsrc/humans/male_04/sec/office/mesh/rank_02.smd
+ create mode 100644 source/modelsrc/humans/male_04/sec/office/mesh/rank_03.smd
+ create mode 100644 source/modelsrc/humans/male_04/sec/office/mesh/rank_04.smd
+ create mode 100644 source/modelsrc/humans/male_04/sec/office/mesh/rank_05.smd
+ create mode 100644 source/modelsrc/humans/male_04/sec/office/mesh/rank_06.smd
+ create mode 100644 source/modelsrc/humans/male_04/sec/office/mesh/rank_07.smd
+ create mode 100644 source/modelsrc/humans/male_04/sec/office/mesh/rank_08.smd
+ create mode 100644 source/modelsrc/humans/male_04/sec/office/mesh/rank_09.smd
+ create mode 100644 source/modelsrc/humans/male_04/sec/office/mesh/rank_10.smd
+ create mode 100644 source/modelsrc/humans/male_04/sec/office/mesh/rank_11.smd
+ create mode 100644 source/modelsrc/humans/male_04/sec/office/mesh/rank_12.smd
+ create mode 100644 source/modelsrc/humans/male_04/sec/office/mesh/rank_13.smd
+ create mode 100644 source/modelsrc/humans/male_04/sec/office/mesh/rank_14.smd
+ create mode 100644 source/modelsrc/humans/male_04/sec/office/mesh/rank_15.smd
+ create mode 100644 source/modelsrc/humans/male_04/sec/office/mesh/rank_16.smd
+ create mode 100644 source/modelsrc/humans/male_04/sec/office/status.json
+ create mode 100644 source/modelsrc/humans/male_04/sec/office/uniform.qc
+ create mode 100644 source/modelsrc/humans/male_04/sec/parade/anim/idle.smd
+ create mode 100644 source/modelsrc/humans/male_04/sec/parade/mesh/body.smd
+ create mode 100644 source/modelsrc/humans/male_04/sec/parade/mesh/rank_00.smd
+ create mode 100644 source/modelsrc/humans/male_04/sec/parade/mesh/rank_01.smd
+ create mode 100644 source/modelsrc/humans/male_04/sec/parade/mesh/rank_02.smd
+ create mode 100644 source/modelsrc/humans/male_04/sec/parade/mesh/rank_03.smd
+ create mode 100644 source/modelsrc/humans/male_04/sec/parade/mesh/rank_04.smd
+ create mode 100644 source/modelsrc/humans/male_04/sec/parade/mesh/rank_05.smd
+ create mode 100644 source/modelsrc/humans/male_04/sec/parade/mesh/rank_06.smd
+ create mode 100644 source/modelsrc/humans/male_04/sec/parade/mesh/rank_07.smd
+ create mode 100644 source/modelsrc/humans/male_04/sec/parade/mesh/rank_08.smd
+ create mode 100644 source/modelsrc/humans/male_04/sec/parade/mesh/rank_09.smd
+ create mode 100644 source/modelsrc/humans/male_04/sec/parade/mesh/rank_10.smd
+ create mode 100644 source/modelsrc/humans/male_04/sec/parade/mesh/rank_11.smd
+ create mode 100644 source/modelsrc/humans/male_04/sec/parade/mesh/rank_12.smd
+ create mode 100644 source/modelsrc/humans/male_04/sec/parade/mesh/rank_13.smd
+ create mode 100644 source/modelsrc/humans/male_04/sec/parade/mesh/rank_14.smd
+ create mode 100644 source/modelsrc/humans/male_04/sec/parade/mesh/rank_15.smd
+ create mode 100644 source/modelsrc/humans/male_04/sec/parade/mesh/rank_16.smd
+ create mode 100644 source/modelsrc/humans/male_04/sec/parade/status.json
+ create mode 100644 source/modelsrc/humans/male_04/sec/parade/uniform.qc
+ create mode 100644 source/policy.json
+ create mode 100644 source/project.json
+ create mode 100644 toolchain/ARCHIVES.json
+ create mode 100644 toolchain/BLENDER_SOURCE.json
+ create mode 100644 toolchain/Dockerfile
+ create mode 100644 toolchain/LOCK.json
+ create mode 100644 toolchain/NEXT_AGENT.md
+ create mode 100644 toolchain/README.md
+ create mode 100644 toolchain/SOURCES.md
+ create mode 100644 toolchain/WINE_PACKAGES.json
+ create mode 100644 toolchain/compiler_paths.example.json
+ create mode 100644 toolchain/requirements.txt
+ create mode 100644 toolchain/restore.py
+ create mode 100755 toolchain/wine_rootless_experimental.sh
+ create mode 100644 tools/Crowbar_0.74/licenses/LICENSE.txt
+ create mode 100644 tools/packages/addons/BlenderSourceTools.tar.gz
+ create mode 100644 tools/packages/addons/Crowbar_v0.74_source.tar.gz
+ create mode 100644 tools/packages/addons/SourceIO.tar.gz
+ create mode 100644 tools/packages/blender/blender-4.5.9-linux-x64.tar.xz
+ create mode 100644 tools/packages/blender/blender-4.5.9.sha256
+ create mode 100644 tools/packages/blender/blender-4.5.9.tar.xz
+ create mode 100644 tools/packages/git_lfs/git-lfs-linux-amd64-v3.8.1.tar.gz
+ create mode 100644 tools/packages/python/backports_zstd-1.9.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+ create mode 100644 tools/packages/python/brotli-1.2.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+ create mode 100644 tools/packages/python/certifi-2026.11.20-py3-none-any.whl
+ create mode 100644 tools/packages/python/charset_normalizer-3.5.3-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl
+ create mode 100644 tools/packages/python/idna-3.22-py3-none-any.whl
+ create mode 100644 tools/packages/python/inflate64-1.0.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+ create mode 100644 tools/packages/python/multivolumefile-0.2.3-py3-none-any.whl
+ create mode 100644 tools/packages/python/numpy-2.3.5-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+ create mode 100644 tools/packages/python/pillow-13.0.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+ create mode 100644 tools/packages/python/psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl
+ create mode 100644 tools/packages/python/py7zr-1.1.4-py3-none-any.whl
+ create mode 100644 tools/packages/python/pybcj-1.0.8-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+ create mode 100644 tools/packages/python/pycryptodomex-3.24.2-cp37-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+ create mode 100644 tools/packages/python/pyppmd-1.3.3-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+ create mode 100644 tools/packages/python/requests-2.33.0-py3-none-any.whl
+ create mode 100644 tools/packages/python/texttable-1.7.5-py2.py3-none-any.whl
+ create mode 100644 tools/packages/python/urllib3-2.8.0-py3-none-any.whl
+ create mode 100644 tools/packages/wine/iso-codes_4.18.0-1_all.deb
+ create mode 100644 tools/packages/wine/libabsl20240722_20240722.0-4_amd64.deb
+ create mode 100644 tools/packages/wine/libaom3_3.12.1-1+deb13u1_amd64.deb
+ create mode 100644 tools/packages/wine/libasyncns0_0.8-6+b5_amd64.deb
+ create mode 100644 tools/packages/wine/libavcodec61_7%3a7.1.5-0+deb13u1_amd64.deb
+ create mode 100644 tools/packages/wine/libavformat61_7%3a7.1.5-0+deb13u1_amd64.deb
+ create mode 100644 tools/packages/wine/libavif16_1.2.1-1.2_amd64.deb
+ create mode 100644 tools/packages/wine/libavutil59_7%3a7.1.5-0+deb13u1_amd64.deb
+ create mode 100644 tools/packages/wine/libbluray2_1%3a1.3.4-1+b2_amd64.deb
+ create mode 100644 tools/packages/wine/libcapi20-3t64_1%3a3.27-3.2+b1_amd64.deb
+ create mode 100644 tools/packages/wine/libchromaprint1_1.5.1-7_amd64.deb
+ create mode 100644 tools/packages/wine/libcjson1_1.7.18-3.1+deb13u1_amd64.deb
+ create mode 100644 tools/packages/wine/libcodec2-1.2_1.2.0-3_amd64.deb
+ create mode 100644 tools/packages/wine/libdvdnav4_6.1.1-3+b1_amd64.deb
+ create mode 100644 tools/packages/wine/libdvdread8t64_6.1.3-2_amd64.deb
+ create mode 100644 tools/packages/wine/libflac14_1.5.0+ds-2_amd64.deb
+ create mode 100644 tools/packages/wine/libgav1-1_0.19.0-3+b1_amd64.deb
+ create mode 100644 tools/packages/wine/libgd3_2.3.3-14~deb13u1_amd64.deb
+ create mode 100644 tools/packages/wine/libgme0_0.6.3-7+b2_amd64.deb
+ create mode 100644 tools/packages/wine/libgphoto2-6t64_2.5.31-4_amd64.deb
+ create mode 100644 tools/packages/wine/libgphoto2-port12t64_2.5.31-4_amd64.deb
+ create mode 100644 tools/packages/wine/libgsm1_1.0.22-1+b2_amd64.deb
+ create mode 100644 tools/packages/wine/libgstreamer-plugins-base1.0-0_1.26.2-1+deb13u2_amd64.deb
+ create mode 100644 tools/packages/wine/libgstreamer1.0-0_1.26.2-2_amd64.deb
+ create mode 100644 tools/packages/wine/libimagequant0_2.18.0-1+b2_amd64.deb
+ create mode 100644 tools/packages/wine/libmp3lame0_3.100-6+b3_amd64.deb
+ create mode 100644 tools/packages/wine/libmpg123-0t64_1.32.10-1+deb13u1_amd64.deb
+ create mode 100644 tools/packages/wine/libnorm1t64_1.5.9+dfsg-3.1+b2_amd64.deb
+ create mode 100644 tools/packages/wine/libnuma1_2.0.19-1_amd64.deb
+ create mode 100644 tools/packages/wine/libogg0_1.3.5-3+b2_amd64.deb
+ create mode 100644 tools/packages/wine/libopenmpt0t64_0.7.13-1+b1_amd64.deb
+ create mode 100644 tools/packages/wine/libopus0_1.5.2-2_amd64.deb
+ create mode 100644 tools/packages/wine/liborc-0.4-0t64_1%3a0.4.41-1_amd64.deb
+ create mode 100644 tools/packages/wine/libpcap0.8t64_1.10.5-2_amd64.deb
+ create mode 100644 tools/packages/wine/libpgm-5.3-0t64_5.3.128~dfsg-2.1+b1_amd64.deb
+ create mode 100644 tools/packages/wine/libpulse0_17.0+dfsg1-2+b1_amd64.deb
+ create mode 100644 tools/packages/wine/librabbitmq4_0.15.0-1+deb13u2_amd64.deb
+ create mode 100644 tools/packages/wine/librav1e0.7_0.7.1-9+b2_amd64.deb
+ create mode 100644 tools/packages/wine/librist4_0.2.11+dfsg-1_amd64.deb
+ create mode 100644 tools/packages/wine/libshine3_3.1.1-2+b2_amd64.deb
+ create mode 100644 tools/packages/wine/libsnappy1v5_1.2.2-1_amd64.deb
+ create mode 100644 tools/packages/wine/libsndfile1_1.2.2-2+deb13u1_amd64.deb
+ create mode 100644 tools/packages/wine/libsodium23_1.0.18-1+deb13u1_amd64.deb
+ create mode 100644 tools/packages/wine/libsoxr0_0.1.3-4+b2_amd64.deb
+ create mode 100644 tools/packages/wine/libspeex1_1.2.1-3_amd64.deb
+ create mode 100644 tools/packages/wine/libsrt1.5-gnutls_1.5.4-1+deb13u1_amd64.deb
+ create mode 100644 tools/packages/wine/libssh-4_0.11.5-0+deb13u1_amd64.deb
+ create mode 100644 tools/packages/wine/libsvtav1enc2_2.3.0+dfsg-1_amd64.deb
+ create mode 100644 tools/packages/wine/libswresample5_7%3a7.1.5-0+deb13u1_amd64.deb
+ create mode 100644 tools/packages/wine/libtalloc2_2%3a2.4.3+samba4.22.11+dfsg-0+deb13u1_amd64.deb
+ create mode 100644 tools/packages/wine/libtheoradec1_1.2.0~alpha1+dfsg-6_amd64.deb
+ create mode 100644 tools/packages/wine/libtheoraenc1_1.2.0~alpha1+dfsg-6_amd64.deb
+ create mode 100644 tools/packages/wine/libtwolame0_0.4.0-2+b2_amd64.deb
+ create mode 100644 tools/packages/wine/libudfread0_1.1.2-1+b2_amd64.deb
+ create mode 100644 tools/packages/wine/libusb-1.0-0_2%3a1.0.28-1_amd64.deb
+ create mode 100644 tools/packages/wine/libva-drm2_2.22.0-3_amd64.deb
+ create mode 100644 tools/packages/wine/libva-x11-2_2.22.0-3_amd64.deb
+ create mode 100644 tools/packages/wine/libva2_2.22.0-3_amd64.deb
+ create mode 100644 tools/packages/wine/libvdpau1_1.5-3+b1_amd64.deb
+ create mode 100644 tools/packages/wine/libvorbis0a_1.3.7-3_amd64.deb
+ create mode 100644 tools/packages/wine/libvorbisenc2_1.3.7-3_amd64.deb
+ create mode 100644 tools/packages/wine/libvorbisfile3_1.3.7-3_amd64.deb
+ create mode 100644 tools/packages/wine/libvpl2_1%3a2.14.0-1+b1_amd64.deb
+ create mode 100644 tools/packages/wine/libvpx9_1.15.0-2.1+deb13u1_amd64.deb
+ create mode 100644 tools/packages/wine/libwayland-egl1_1.23.1-3_amd64.deb
+ create mode 100644 tools/packages/wine/libwine_10.0~repack-6_amd64.deb
+ create mode 100644 tools/packages/wine/libx264-164_2%3a0.164.3108+git31e19f9-2+b1_amd64.deb
+ create mode 100644 tools/packages/wine/libx265-215_4.1-2_amd64.deb
+ create mode 100644 tools/packages/wine/libxkbregistry0_1.7.0-2_amd64.deb
+ create mode 100644 tools/packages/wine/libxvidcore4_2%3a1.3.7-1+b2_amd64.deb
+ create mode 100644 tools/packages/wine/libyuv0_0.0.1904.20250204-1_amd64.deb
+ create mode 100644 tools/packages/wine/libz-mingw-w64_1.3.1+dfsg-2_all.deb
+ create mode 100644 tools/packages/wine/libzmq5_4.3.5-1+b3_amd64.deb
+ create mode 100644 tools/packages/wine/libzvbi-common_0.2.44-1_all.deb
+ create mode 100644 tools/packages/wine/libzvbi0t64_0.2.44-1_amd64.deb
+ create mode 100644 tools/packages/wine/metadata/deb.debian.org_debian_dists_trixie_InRelease
+ create mode 100644 tools/packages/wine/metadata/debian.sources
+ create mode 100644 tools/packages/wine/ocl-icd-libopencl1_2.3.3-1_amd64.deb
+ create mode 100644 tools/packages/wine/proot_5.1.0-1.3+b1_amd64.deb
+ create mode 100644 tools/packages/wine/wine-mono-9.4.0-x86.msi
+ create mode 100644 tools/packages/wine/wine64_10.0~repack-6_amd64.deb
+ create mode 100644 tools/refs/source_sdk_2013/LICENSE
+ create mode 100644 tools/refs/source_sdk_2013/ORIGIN.json
+ create mode 100644 tools/refs/source_sdk_2013/README.md
+ create mode 100644 tools/refs/source_sdk_2013/studio.h
+V12_ASSET_COMMIT fe772e9439e142870157d51526b8702f094c652b
+Uploading LFS objects: 100% (102/102), 759 MB | 33 MB/s, done.
+To github.com:DrStrasse/GroennerlandBackUpRepo.git
+   c614958..fe772e9  main -> main
+REMOTE_LFS_AVAILABLE 100/943
+REMOTE_LFS_AVAILABLE 200/943
+REMOTE_LFS_AVAILABLE 300/943
+REMOTE_LFS_AVAILABLE 400/943
+REMOTE_LFS_AVAILABLE 500/943
+REMOTE_LFS_AVAILABLE 600/943
+REMOTE_LFS_AVAILABLE 700/943
+REMOTE_LFS_AVAILABLE 800/943
+REMOTE_LFS_AVAILABLE 900/943
+REMOTE_LFS_AVAILABLE 943/943
+Git LFS fsck OK
+MANIFEST_COMMITTED_HASHES_OK 3546 plain 2303 lfs_paths 1243
+[main d6d9973] Record verified V12 remote backup, full inventory and sync receipt
+ 5 files changed, 52 insertions(+), 19 deletions(-)
+ create mode 100644 backup/V12_SYNC_VERIFICATION.json
+To github.com:DrStrasse/GroennerlandBackUpRepo.git
+   fe772e9..d6d9973  main -> main
+MANIFEST_COMMITTED_HASHES_OK 3546 plain 2303 lfs_paths 1243
+V12_GITHUB_SYNC_VERIFIED d6d99730582b6396dc5e93e25b396752ef0e38c8

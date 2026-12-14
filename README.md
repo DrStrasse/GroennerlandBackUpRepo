@@ -1,4 +1,4 @@
-# Groennerland — V12 toolchain handoff
+# Groennerland — V13 cap / trouser correction
 
 Start with [canonical project memory](GROENNERLAND_MEMORY.md) and [next agent checklist](toolchain/NEXT_AGENT.md).
 
@@ -8,8 +8,8 @@ Start with [canonical project memory](GROENNERLAND_MEMORY.md) and [next agent ch
 - [Candidate VMT/VTF](release/candidate_addon/materials/) — real files, not a ready compiled addon
 - [Ready builds](release/ready/) — currently no verified newly compiled models; index is explicit
 - [Audits and checks](reports/)
-- [Current visual masters/gallery](design/v11/) — V12 is a handoff, not a new visual model iteration
+- [V13 visual masters and static gallery](design/v13/) — corrected cap materials, straps / cords and trouser-bottom coloring; V11 Source exports are stale relative to V13
 
 Crowbar is cached but is a frontend, not the matching game studiomdl. No matching game compiler was present, no new MDL was compiled. Rootless Wine GUI experiment failed; Dockerfile is an unbuilt recipe. VTA/eyes/animations/bake/LOD/physics and male identity/bind reviews remain required. Upload is not runtime or author acceptance.
 
-Backup inventory: BACKUP_MANIFEST.json; sync checks: backup/V12_SYNC_VERIFICATION.json. Never upload private keys, game credentials or user Wine prefixes. Original inputs and earlier versions are preserved.
+Backup inventory: BACKUP_MANIFEST.json; sync checks: backup/V13_SYNC_VERIFICATION.json. Never upload private keys, game credentials or user Wine prefixes. Original inputs and earlier versions are preserved.

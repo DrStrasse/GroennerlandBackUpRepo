@@ -1,0 +1,42 @@
+{
+  "variant": "fg_parade",
+  "source": "design/v11/fg_parade.blend",
+  "changes": [],
+  "not_compiled": true,
+  "badge_rigid_y_shift": -0.16675106048583999,
+  "badge_z_unchanged": true,
+  "pants": {
+    "components_vertices": [
+      114,
+      114,
+      389
+    ],
+    "faces_reassigned": 75,
+    "cloth_miscolored": 0,
+    "shoe_miscolored": 0,
+    "geometry_uv_weights_unchanged": true
+  },
+  "stripe_hem_z": {
+    "-1": 2.29,
+    "1": 2.21
+  },
+  "qa": {
+    "new_vertices": 13429,
+    "new_triangles": 26048,
+    "unweighted": 0,
+    "bad_weights": 0,
+    "zero_area": 0,
+    "missing_uv": []
+  },
+  "crown_shape_sha256": "189871e0997c88b01ac04a1da0c3b264bb5b6a5260f3e43e9584c7e1e0aa9394",
+  "visor_shape_sha256": "87bbbb109bcc276782c977c27b5fcffc7fd156907c2d2689b0eeec356c90a1d0",
+  "crown_max_z": 74.55838775634766,
+  "old_crown_max_z": 74.55838775634766,
+  "new_band_z": [
+    70.89,
+    72.16
+  ],
+  "strap": "double multifilament silver cord with sliders",
+  "temple_studs_degrees": 96,
+  "non_target_geometry_unchanged": true
+}

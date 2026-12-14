@@ -1,0 +1,43 @@
+{
+  "variant": "orpo_parade",
+  "source": "design/v11/orpo_parade.blend",
+  "changes": [],
+  "not_compiled": true,
+  "crown_geometry_preserved": true,
+  "badge_rigid_y_shift": -0.01500001907348647,
+  "badge_z_unchanged": true,
+  "pants": {
+    "components_vertices": [
+      114,
+      114,
+      389
+    ],
+    "faces_reassigned": 75,
+    "cloth_miscolored": 0,
+    "shoe_miscolored": 0,
+    "geometry_uv_weights_unchanged": true
+  },
+  "stripe_hem_z": {
+    "-1": 0,
+    "1": 0
+  },
+  "qa": {
+    "new_vertices": 11434,
+    "new_triangles": 22194,
+    "unweighted": 0,
+    "bad_weights": 0,
+    "zero_area": 0,
+    "missing_uv": []
+  },
+  "crown_shape_sha256": "e0f366a2c3708ece49207978de4aaa49bcabc0d9b668c270c31f05f287313b2d",
+  "visor_shape_sha256": "87bbbb109bcc276782c977c27b5fcffc7fd156907c2d2689b0eeec356c90a1d0",
+  "crown_max_z": 74.55838775634766,
+  "old_crown_max_z": 74.55838775634766,
+  "new_band_z": [
+    68.94621276855469,
+    72.53760528564453
+  ],
+  "strap": "double multifilament silver cord with sliders",
+  "temple_studs_degrees": 96,
+  "non_target_geometry_unchanged": true
+}

@@ -1,3 +1,7 @@
+# Latest visual iteration: V13
+
+See `design/v13/README.md`, `gallery.html`, `audit.json` and canonical `GROENNERLAND_MEMORY.md`. V13 corrects cap band materials, strap/cord construction and trouser/shoe coloring in new Blender masters. V11 structured Source exports and candidate VTFs are NOT refreshed for V13. Re-export / bake / optimize before compiling; do not claim V11 Source validation as V13 validation. `rejected_prototype/` is intentionally rejected history, not current geometry.
+
 # Next agent — resume here
 
 1. Read the canonical `../GROENNERLAND_MEMORY.md`, especially its latest V12 handoff section. Legacy notes describe earlier states; use the latest verified sync receipt.
