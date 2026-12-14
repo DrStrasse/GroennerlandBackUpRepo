@@ -1,13 +1,13 @@
 {
   "date": "2026-12-14",
   "repository": "DrStrasse/GroennerlandBackUpRepo",
-  "file_count": 2468,
-  "bytes_total": 2362706815,
+  "file_count": 2473,
+  "bytes_total": 2362718468,
   "files": [
     {
       "path": "GROENNERLAND_MEMORY.md",
-      "bytes": 120714,
-      "sha256": "85bc26130fa4a49c2abeb2822bcab609598c02b94757db7d0f0b15ec1c3c3d02"
+      "bytes": 123131,
+      "sha256": "00b030256089aeaea24865534fb3af1b61425cfdcbc4641721ca14bd01dbbdcb"
     },
     {
       "path": "audit_output/Audit_preview.html",
@@ -8636,8 +8636,8 @@
     },
     {
       "path": "scripts/run_github_backup.py",
-      "bytes": 13514,
-      "sha256": "63b710b3e6c9601a37bf5feab4f081df219329d5e45879d45ed4e80779f0aa0e"
+      "bytes": 17660,
+      "sha256": "4a44dd8c390d262028218abbe1ce8a2e867d5c2a05f68e24c3962e9ab8fd0562"
     },
     {
       "path": "scripts/shoulder_surface.py",
@@ -12321,8 +12321,8 @@
     },
     {
       "path": "backup/GITHUB_SETUP.md",
-      "bytes": 5468,
-      "sha256": "889d9b29ded9fc49b872a84712323ea5cd9b0e0c63e371fe3f92b557472e6f03"
+      "bytes": 3292,
+      "sha256": "3a00b179684892a8fc905616aef6852554e09726497c5eeef3a8b944b79aa8e4"
     },
     {
       "path": "backup/github-backup.pub",
@@ -12343,6 +12343,31 @@
       "path": "backup/project_inventory.json",
       "bytes": 284147,
       "sha256": "393f4a7c9581e67f74e431494177d122579a0ac4db775fa2a94644378c4a3552"
+    },
+    {
+      "path": "backup/BACKUP_RESULT.md",
+      "bytes": 2214,
+      "sha256": "b5372f0fde5bda64b549e13babe7f16ba8a112e58c338e8664f2a894a344655a"
+    },
+    {
+      "path": "backup/RESTORE_SAMPLE_VERIFICATION.json",
+      "bytes": 951,
+      "sha256": "3ef7fc23782922fa7f3fb79d0d4db8e3e6c6aea860a5458e3e7a0fd852f6f894"
+    },
+    {
+      "path": "scripts/resume_github_verification.py",
+      "bytes": 262,
+      "sha256": "ff023316f5d115bd12453d6aa197720eae689fc17eca1fe3f40ec948e65e469a"
+    },
+    {
+      "path": "scripts/verify_github_restore_samples.py",
+      "bytes": 2147,
+      "sha256": "0b603e268831e80ef7dd1536321aa773497a02157abd3d00f4883be8064a40b5"
+    },
+    {
+      "path": "scripts/check_backup_manifest_git.py",
+      "bytes": 1692,
+      "sha256": "48a1a1d549422a83981a1b5e011b0b552e91ae36399a6787de214fa5959a47ce"
     }
   ],
   "excluded": [

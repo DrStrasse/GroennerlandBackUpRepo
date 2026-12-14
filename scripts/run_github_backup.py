@@ -65,7 +65,7 @@ def verify_remote_lfs():
  for r in data.get('files',[]):objects[r['oid']]=r['size']
  auth=subprocess.run(SSH+['git@ssh.github.com','git-lfs-authenticate',REPO+'.git','download'],env=ENV,capture_output=True,text=True,check=True)
  a=json.loads(auth.stdout);href=a['href'];expected='https://github.com/'+REPO+'.git/info/lfs'
- if href.rstrip('/')!=expected:raise RuntimeError('Unexpected LFS authentication endpoint; refusing credential forwarding')
+ if href.rstrip('/') not in {expected,'https://lfs.github.com/'+REPO}:raise RuntimeError('Unexpected LFS authentication endpoint; refusing credential forwarding')
  headers=dict(a.get('header',{}));headers['Content-Type']='application/vnd.git-lfs+json';headers['Accept']='application/vnd.git-lfs+json'
  pairs=list(objects.items());checked=0
  for start in range(0,len(pairs),100):
@@ -112,6 +112,33 @@ def main():
  (STAGE/'BACKUP_MANIFEST.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2));(ROOT/'backup/FULL_BACKUP_MANIFEST.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2))
  status('full_project_git_add');commit=add_commit('Back up all project sources, models, textures, renders and tools using Git LFS');status('uploading_assets',assets_commit=commit);log('ASSETS_COMMIT_READY '+commit)
  push_and_check(commit);status('verifying_remote_lfs');log('ASSET_PUSH_FINISHED '+commit)
+ count,total=verify_remote_lfs();status('local_git_integrity_check');git('fsck','--full');git('lfs','fsck')
+ tracked=set(git('ls-tree','-r','--name-only','HEAD',capture=True).splitlines());missing=[r['path'] for r in records if r['path'] not in tracked]
+ if missing:raise RuntimeError('Source inventory paths absent from committed tree: '+', '.join(missing))
+ verification={'repository':REPO,'asset_commit':commit,'notes_checkpoint':state['notes_checkpoint'],'file_count':len(records),'source_bytes':manifest['bytes_total'],'remote_lfs_objects_available':count,'remote_lfs_unique_bytes':total,'checks':['Remote main matches uploaded asset commit','All inventory paths exist in the committed tree','Every current LFS object was reported downloadable by the authenticated remote download batch API','Local git fsck and git lfs fsck passed'],'limitations':['Full remote LFS payloads were not all downloaded a second time; upload success plus authenticated availability metadata verified','Installed Blender, caches and credentials excluded; tool sources/versions retained'],'completed_at':time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime())}
+ (STAGE/'BACKUP_VERIFICATION.json').write_text(json.dumps(verification,ensure_ascii=False,indent=2));(ROOT/'backup/BACKUP_VERIFICATION.json').write_text(json.dumps(verification,ensure_ascii=False,indent=2))
+ # Record final verified state in the ONE canonical project memory, then sync that single changed file.
+ memory=ROOT/'GROENNERLAND_MEMORY.md';text=memory.read_text();text+='\n\n## GitHub backup — verified completion\nFull project backup uploaded to `'+REPO+'`. Asset commit `'+commit+'`; notes checkpoint `'+state['notes_checkpoint']+'`. '+str(len(records))+' source files / '+str(manifest['bytes_total'])+' bytes inventoried with SHA256. '+str(count)+' unique LFS objects confirmed downloadable via authenticated remote batch API. Local Git/LFS integrity checks passed; all manifest paths are committed. Full LFS payload redownload was not performed. See `backup/BACKUP_VERIFICATION.json` and root repository `BACKUP_MANIFEST.json`. Installed Blender, cache, credentials and nested tool Git metadata are excluded. Third-party tool sources/licenses included. Original remote history preserved; no force-push and no paid plans/settings changes. The exposed PAT was never used; revoke it. Remove the temporary Deploy key when ongoing backup is no longer needed.\n';memory.write_text(text);shutil.copy2(memory,STAGE/'GROENNERLAND_MEMORY.md')
+ # The final receipt changes the canonical memory. Refresh its hash so a restore does not report a false mismatch.
+ for r in manifest['files']:
+  if r['path']=='GROENNERLAND_MEMORY.md':
+   r['bytes']=memory.stat().st_size;r['sha256']=hashlib.sha256(memory.read_bytes()).hexdigest()
+ manifest['bytes_total']=sum(r['bytes'] for r in manifest['files'])
+ verification['source_bytes']=manifest['bytes_total']
+ (STAGE/'BACKUP_MANIFEST.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2));(ROOT/'backup/FULL_BACKUP_MANIFEST.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2))
+ for dest in [STAGE/'BACKUP_VERIFICATION.json',STAGE/'backup/BACKUP_VERIFICATION.json',ROOT/'backup/BACKUP_VERIFICATION.json']:dest.write_text(json.dumps(verification,ensure_ascii=False,indent=2))
+ status('publishing_verification',remote_lfs_objects_verified=count)
+ final=add_commit('Record verified remote backup and integrity results');push_and_check(final)
+ status('complete',complete=True,final_commit=final,remote_lfs_objects_verified=count,completed_at=verification['completed_at'],current_file=None);log('FULL_BACKUP_VERIFIED '+final)
+
+def resume_verification():
+ global state
+ state=json.loads(STATUS.read_text())
+ if not state.get('assets_commit'):raise RuntimeError('No uploaded asset commit to verify')
+ commit=state['assets_commit']
+ if git('ls-remote','origin','refs/heads/main',capture=True).split()[0]!=commit:raise RuntimeError('Remote changed; inspect before resuming')
+ manifest=json.loads((STAGE/'BACKUP_MANIFEST.json').read_text());records=manifest['files']
+ status('verifying_remote_lfs',error=None)
  count,total=verify_remote_lfs();status('local_git_integrity_check');git('fsck','--full');git('lfs','fsck')
  tracked=set(git('ls-tree','-r','--name-only','HEAD',capture=True).splitlines());missing=[r['path'] for r in records if r['path'] not in tracked]
  if missing:raise RuntimeError('Source inventory paths absent from committed tree: '+', '.join(missing))

@@ -2,8 +2,8 @@
   "repository": "DrStrasse/GroennerlandBackUpRepo",
   "asset_commit": "9598c2bc99a0179c70d894db56ad771ba4fcd2be",
   "notes_checkpoint": "0bbd770b091ad06f5da22e805bc5a123e8e7397c",
-  "file_count": 2468,
-  "source_bytes": 2362706815,
+  "file_count": 2473,
+  "source_bytes": 2362718468,
   "remote_lfs_objects_available": 706,
   "remote_lfs_unique_bytes": 1878384256,
   "checks": [
@@ -13,8 +13,10 @@
     "Local git fsck and git lfs fsck passed"
   ],
   "limitations": [
-    "Full remote LFS payloads were not all downloaded a second time; upload success plus authenticated availability metadata verified",
+    "Four selected remote payloads were fully downloaded and matched source size/SHA256; the remaining objects were checked via authenticated availability metadata, successful upload and local LFS fsck.",
     "Installed Blender, caches and credentials excluded; tool sources/versions retained"
   ],
-  "completed_at": "2026-12-14T09:29:50Z"
+  "completed_at": "2026-12-14T09:29:50Z",
+  "restore_samples_verified": 4,
+  "restore_samples_receipt": "backup/RESTORE_SAMPLE_VERIFICATION.json"
 }
