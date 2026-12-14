@@ -1,3 +1,7 @@
+# Latest visual iteration: V14
+
+See `design/v14/README.md`, `gallery.html`, `audit.json` and canonical memory. Author positively assessed V13 cap; preserve it. V14 removes rejected false pocket welts (permitted no-pocket choice), clips/caps old closure ends below the throat opening, and fixes collar palette: uniform outer tunic cloth, dark inner neck facing, no rectangular spill. New Blender copies only. Source exports remain V11, stale for V14; no newly compiled MDL. Do not describe this visual correction as animation / physics / runtime acceptance.
+
 # Latest visual iteration: V13
 
 See `design/v13/README.md`, `gallery.html`, `audit.json` and canonical `GROENNERLAND_MEMORY.md`. V13 corrects cap band materials, strap/cord construction and trouser/shoe coloring in new Blender masters. V11 structured Source exports and candidate VTFs are NOT refreshed for V13. Re-export / bake / optimize before compiling; do not claim V11 Source validation as V13 validation. `rejected_prototype/` is intentionally rejected history, not current geometry.

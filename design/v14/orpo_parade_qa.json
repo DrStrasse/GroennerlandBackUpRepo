@@ -1,0 +1,392 @@
+{
+  "variant": "orpo_parade",
+  "source": "design/v13/orpo_parade.blend",
+  "pocket_choice": "no pockets; rejected surface welt imitations removed",
+  "removed": [
+    {
+      "name": "V05_welt_lower",
+      "vertices": 150,
+      "triangles": 288
+    },
+    {
+      "name": "V05_welt_lower.001",
+      "vertices": 150,
+      "triangles": 288
+    },
+    {
+      "name": "V05_welt_lower.002",
+      "vertices": 150,
+      "triangles": 288
+    },
+    {
+      "name": "V05_welt_lower.003",
+      "vertices": 150,
+      "triangles": 288
+    },
+    {
+      "name": "V05_welt_pocket",
+      "vertices": 150,
+      "triangles": 288
+    },
+    {
+      "name": "V05_welt_pocket.001",
+      "vertices": 150,
+      "triangles": 288
+    },
+    {
+      "name": "V05_welt_pocket.002",
+      "vertices": 150,
+      "triangles": 288
+    },
+    {
+      "name": "V05_welt_pocket.003",
+      "vertices": 150,
+      "triangles": 288
+    }
+  ],
+  "author_cap_approval": "V13 cap positively assessed; preserved unchanged",
+  "compiled": false,
+  "collar": {
+    "classification": "UV-connected inner neck / facing panels darkened; outer collar and body uniformly cloth; shoulder spill removed; cuffs unchanged",
+    "construction_panels": [
+      {
+        "count": 19,
+        "bbox": [
+          [
+            -6.218499183654785,
+            6.264503002166748
+          ],
+          [
+            -4.868503093719482,
+            5.008200168609619
+          ],
+          [
+            33.85369110107422,
+            33.85371398925781
+          ]
+        ],
+        "classification": "unchanged sleeve / hem / shoulder panel"
+      },
+      {
+        "count": 2,
+        "bbox": [
+          [
+            21.430971145629883,
+            22.58547019958496
+          ],
+          [
+            1.647475004196167,
+            3.196974992752075
+          ],
+          [
+            40.27015686035156,
+            41.38566970825195
+          ]
+        ],
+        "classification": "unchanged sleeve / hem / shoulder panel"
+      },
+      {
+        "count": 526,
+        "bbox": [
+          [
+            7.404738903045654,
+            24.087966918945312
+          ],
+          [
+            -1.6338050365447998,
+            5.234595775604248
+          ],
+          [
+            38.83865737915039,
+            59.90525436401367
+          ]
+        ],
+        "classification": "unchanged sleeve / hem / shoulder panel"
+      },
+      {
+        "count": 1145,
+        "bbox": [
+          [
+            -9.056600570678711,
+            9.208807945251465
+          ],
+          [
+            -5.626699924468994,
+            6.0739030838012695
+          ],
+          [
+            32.010711669921875,
+            64.18305969238281
+          ]
+        ],
+        "classification": "body"
+      },
+      {
+        "count": 2,
+        "bbox": [
+          [
+            -6.539402008056641,
+            -6.063201904296875
+          ],
+          [
+            -3.2777979373931885,
+            2.738900899887085
+          ],
+          [
+            32.70079803466797,
+            33.85369873046875
+          ]
+        ],
+        "classification": "unchanged sleeve / hem / shoulder panel"
+      },
+      {
+        "count": 526,
+        "bbox": [
+          [
+            -24.252288818359375,
+            -7.334400177001953
+          ],
+          [
+            -1.6322040557861328,
+            5.249687194824219
+          ],
+          [
+            38.945709228515625,
+            59.8621826171875
+          ]
+        ],
+        "classification": "unchanged sleeve / hem / shoulder panel"
+      },
+      {
+        "count": 54,
+        "bbox": [
+          [
+            -2.5917999744415283,
+            2.582200050354004
+          ],
+          [
+            -3.2565019130706787,
+            2.3203999996185303
+          ],
+          [
+            58.3162956237793,
+            62.674991607666016
+          ]
+        ],
+        "classification": "inner neck / facing"
+      },
+      {
+        "count": 29,
+        "bbox": [
+          [
+            -9.114700317382812,
+            -1.975000023841858
+          ],
+          [
+            -0.060892000794410706,
+            3.3926029205322266
+          ],
+          [
+            59.45079040527344,
+            62.30918502807617
+          ]
+        ],
+        "classification": "unchanged sleeve / hem / shoulder panel"
+      },
+      {
+        "count": 88,
+        "bbox": [
+          [
+            -2.802500009536743,
+            2.7002999782562256
+          ],
+          [
+            -3.589801073074341,
+            2.8399100303649902
+          ],
+          [
+            58.63188552856445,
+            64.24046325683594
+          ]
+        ],
+        "classification": "inner neck / facing"
+      },
+      {
+        "count": 8,
+        "bbox": [
+          [
+            -0.8234000205993652,
+            -0.025599999353289604
+          ],
+          [
+            -3.3424019813537598,
+            -2.526700973510742
+          ],
+          [
+            58.31639099121094,
+            61.227787017822266
+          ]
+        ],
+        "classification": "inner neck / facing"
+      },
+      {
+        "count": 2,
+        "bbox": [
+          [
+            -0.6065999865531921,
+            0.6053000092506409
+          ],
+          [
+            -3.3424019813537598,
+            -2.961601972579956
+          ],
+          [
+            58.3162956237793,
+            58.63188552856445
+          ]
+        ],
+        "classification": "inner neck / facing"
+      },
+      {
+        "count": 29,
+        "bbox": [
+          [
+            -2.5917999744415283,
+            2.582200050354004
+          ],
+          [
+            -3.1712019443511963,
+            2.6294100284576416
+          ],
+          [
+            60.92768859863281,
+            64.15296936035156
+          ]
+        ],
+        "classification": "inner neck / facing"
+      },
+      {
+        "count": 7,
+        "bbox": [
+          [
+            -0.025599999353289604,
+            0.7405999898910522
+          ],
+          [
+            -3.3424019813537598,
+            -2.529202938079834
+          ],
+          [
+            58.3162956237793,
+            61.22698974609375
+          ]
+        ],
+        "classification": "inner neck / facing"
+      },
+      {
+        "count": 2,
+        "bbox": [
+          [
+            -22.741588592529297,
+            -21.592586517333984
+          ],
+          [
+            1.8568739891052246,
+            3.4231739044189453
+          ],
+          [
+            40.39630126953125,
+            41.53810119628906
+          ]
+        ],
+        "classification": "unchanged sleeve / hem / shoulder panel"
+      },
+      {
+        "count": 58,
+        "bbox": [
+          [
+            -7.558300971984863,
+            7.551400184631348
+          ],
+          [
+            -5.5106987953186035,
+            5.950798988342285
+          ],
+          [
+            31.987503051757812,
+            32.36040115356445
+          ]
+        ],
+        "classification": "unchanged sleeve / hem / shoulder panel"
+      },
+      {
+        "count": 29,
+        "bbox": [
+          [
+            1.9630980491638184,
+            9.327407836914062
+          ],
+          [
+            -0.00800199992954731,
+            3.3925979137420654
+          ],
+          [
+            59.681251525878906,
+            62.303077697753906
+          ]
+        ],
+        "classification": "unchanged sleeve / hem / shoulder panel"
+      },
+      {
+        "count": 49,
+        "bbox": [
+          [
+            -7.071200847625732,
+            7.063601016998291
+          ],
+          [
+            -5.239099025726318,
+            5.653698921203613
+          ],
+          [
+            31.987503051757812,
+            33.85371398925781
+          ]
+        ],
+        "classification": "unchanged sleeve / hem / shoulder panel"
+      }
+    ],
+    "collar_faces": 188,
+    "faces_recolored": 163,
+    "geometry_uv_weights_unchanged": true
+  },
+  "unchanged_visible_and_cap_meshes_checked": 60,
+  "unexpected_mesh_changes": [],
+  "rig_unchanged": true,
+  "cap_geometry_uv_weights_materials_unchanged": true,
+  "tunic_unweighted": 0,
+  "tunic_bad_weights": 0,
+  "closure_trim": [
+    {
+      "name": "V05_center_fly",
+      "old_max_z": 60.005615234375,
+      "new_max_z": 58.20000076293945,
+      "old_vertices": 486,
+      "new_vertices": 456,
+      "end_capped": true,
+      "max_weights": 3,
+      "uv_present": true
+    },
+    {
+      "name": "V05_parade_fly_edge",
+      "old_max_z": 60.00752258300781,
+      "new_max_z": 58.20000076293945,
+      "old_vertices": 486,
+      "new_vertices": 456,
+      "end_capped": true,
+      "max_weights": 3,
+      "uv_present": true
+    }
+  ],
+  "closure_reason": "Old center closure ran to z60 inside neck opening (lowest facing about z58.316); clipped and capped at z58.20. No rods extend into throat."
+}

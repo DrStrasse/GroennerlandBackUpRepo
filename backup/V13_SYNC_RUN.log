@@ -1,0 +1,175 @@
+"*.deb" already supported
+"*.msi" already supported
+"*.whl" already supported
+"*.tar.gz" already supported
+"*.tar.xz" already supported
+Updated Git hooks.
+Git LFS initialized.
+HASHED 100/3637 COPIED 2
+HASHED 200/3637 COPIED 2
+HASHED 300/3637 COPIED 2
+HASHED 400/3637 COPIED 3
+HASHED 500/3637 COPIED 3
+HASHED 600/3637 COPIED 3
+HASHED 700/3637 COPIED 3
+HASHED 800/3637 COPIED 3
+HASHED 900/3637 COPIED 3
+HASHED 1000/3637 COPIED 3
+HASHED 1100/3637 COPIED 3
+HASHED 1200/3637 COPIED 3
+HASHED 1300/3637 COPIED 4
+HASHED 1400/3637 COPIED 78
+HASHED 1500/3637 COPIED 78
+HASHED 1600/3637 COPIED 78
+HASHED 1700/3637 COPIED 78
+HASHED 1800/3637 COPIED 78
+HASHED 1900/3637 COPIED 78
+HASHED 2000/3637 COPIED 78
+HASHED 2100/3637 COPIED 78
+HASHED 2200/3637 COPIED 78
+HASHED 2300/3637 COPIED 78
+HASHED 2400/3637 COPIED 78
+HASHED 2500/3637 COPIED 78
+HASHED 2600/3637 COPIED 78
+HASHED 2700/3637 COPIED 83
+HASHED 2800/3637 COPIED 86
+HASHED 2900/3637 COPIED 86
+HASHED 3000/3637 COPIED 86
+HASHED 3100/3637 COPIED 86
+HASHED 3200/3637 COPIED 86
+HASHED 3300/3637 COPIED 86
+HASHED 3400/3637 COPIED 86
+HASHED 3500/3637 COPIED 86
+HASHED 3600/3637 COPIED 86
+"design/v10/V10_Working_models.zip" already supported
+"design/v11/V11_Source_workbench.zip" already supported
+"design/v11/V11_Working_models.zip" already supported
+Tracking "design/v13/v13_masters.zip"
+"forces_output/army/army_workbench.blend" already supported
+"forces_output/cwtc/cwtc_workbench.blend" already supported
+"forces_output/orpo/orpo_workbench.blend" already supported
+Tracking "google_drive/CWTC SuperSoldier.zip"
+"google_drive/GroennerOfficersUndScientists.zip" already supported
+Tracking "google_drive/Groennerland Wehrmacht.zip"
+"groenner_output/AGroenner_workbench.blend" already supported
+"output/Groenner_SMD_workbench.blend" already supported
+"output/Groenner_SMD_workbench.blend1" already supported
+"tools/packages/blender/blender-4.5.9-linux-x64.tar.xz" already supported
+"tools/packages/blender/blender-4.5.9.tar.xz" already supported
+"tools/packages/wine/libwine_10.0~repack-6_amd64.deb" already supported
+"tools/packages/wine/wine-mono-9.4.0-x86.msi" already supported
+[main 457f418] Back up V13 cap and trouser corrections, Blender masters, actual renders, rejected prototype and QA notes
+ 96 files changed, 34496 insertions(+), 17 deletions(-)
+ create mode 100644 backup/V12_SYNC_RUN.log
+ create mode 100644 backup/V12_SYNC_STATUS.json
+ create mode 100644 design/v13/README.md
+ create mode 100644 design/v13/army_office.blend
+ create mode 100644 design/v13/army_office_cap.png
+ create mode 100644 design/v13/army_office_feet.png
+ create mode 100644 design/v13/army_office_full.png
+ create mode 100644 design/v13/army_office_qa.json
+ create mode 100644 design/v13/army_parade.blend
+ create mode 100644 design/v13/army_parade_cap.png
+ create mode 100644 design/v13/army_parade_feet.png
+ create mode 100644 design/v13/army_parade_full.png
+ create mode 100644 design/v13/army_parade_qa.json
+ create mode 100644 design/v13/audit.json
+ create mode 100644 design/v13/audit_render.log
+ create mode 100644 design/v13/band_boundary.json
+ create mode 100644 design/v13/batch.log
+ create mode 100644 design/v13/before_fg_office_cap.png
+ create mode 100644 design/v13/before_fg_parade_cap.png
+ create mode 100644 design/v13/before_fg_parade_feet.png
+ create mode 100644 design/v13/cap_uv_islands.json
+ create mode 100644 design/v13/controls.log
+ create mode 100644 design/v13/fg_office.blend
+ create mode 100644 design/v13/fg_office_cap.png
+ create mode 100644 design/v13/fg_office_cap_front.png
+ create mode 100644 design/v13/fg_office_feet.png
+ create mode 100644 design/v13/fg_office_full.png
+ create mode 100644 design/v13/fg_office_qa.json
+ create mode 100644 design/v13/fg_office_upper.png
+ create mode 100644 design/v13/fg_parade.blend
+ create mode 100644 design/v13/fg_parade_cap.png
+ create mode 100644 design/v13/fg_parade_cap_front.png
+ create mode 100644 design/v13/fg_parade_cap_side.png
+ create mode 100644 design/v13/fg_parade_feet.png
+ create mode 100644 design/v13/fg_parade_full.png
+ create mode 100644 design/v13/fg_parade_qa.json
+ create mode 100644 design/v13/fg_parade_upper.png
+ create mode 100644 design/v13/gallery.html
+ create mode 100644 design/v13/geometry_before.json
+ create mode 100644 design/v13/inspect.log
+ create mode 100644 design/v13/internal_cap_review.jpg
+ create mode 100644 design/v13/internal_feet_review.jpg
+ create mode 100644 design/v13/internal_full_review.jpg
+ create mode 100644 design/v13/manifest.json
+ create mode 100644 design/v13/orpo_office.blend
+ create mode 100644 design/v13/orpo_office_cap.png
+ create mode 100644 design/v13/orpo_office_feet.png
+ create mode 100644 design/v13/orpo_office_full.png
+ create mode 100644 design/v13/orpo_office_qa.json
+ create mode 100644 design/v13/orpo_parade.blend
+ create mode 100644 design/v13/orpo_parade_cap.png
+ create mode 100644 design/v13/orpo_parade_feet.png
+ create mode 100644 design/v13/orpo_parade_full.png
+ create mode 100644 design/v13/orpo_parade_qa.json
+ create mode 100644 design/v13/prototype.log
+ create mode 100644 design/v13/prototype2.log
+ create mode 100644 design/v13/rejected_prototype/fg_parade.blend
+ create mode 100644 design/v13/rejected_prototype/fg_parade_cap.png
+ create mode 100644 design/v13/rejected_prototype/fg_parade_cap_front.png
+ create mode 100644 design/v13/rejected_prototype/fg_parade_cap_side.png
+ create mode 100644 design/v13/rejected_prototype/fg_parade_feet.png
+ create mode 100644 design/v13/rejected_prototype/fg_parade_qa.json
+ create mode 100644 design/v13/rejected_prototype/fg_parade_upper.png
+ create mode 100644 design/v13/sec_office.blend
+ create mode 100644 design/v13/sec_office_cap.png
+ create mode 100644 design/v13/sec_office_feet.png
+ create mode 100644 design/v13/sec_office_full.png
+ create mode 100644 design/v13/sec_office_qa.json
+ create mode 100644 design/v13/sec_parade.blend
+ create mode 100644 design/v13/sec_parade_cap.png
+ create mode 100644 design/v13/sec_parade_feet.png
+ create mode 100644 design/v13/sec_parade_full.png
+ create mode 100644 design/v13/sec_parade_qa.json
+ create mode 100644 design/v13/status.json
+ create mode 100644 design/v13/uv_before.json
+ create mode 100644 design/v13/uv_inspect.log
+ create mode 100644 design/v13/v13_masters.zip
+ create mode 100644 reports/V13_STATUS.json
+ create mode 100644 scripts/audit_render_v13.py
+ create mode 100644 scripts/fix_cap_pants_v13.py
+ create mode 100644 scripts/fix_cap_pants_v13_rejected_prototype.py
+ create mode 100644 scripts/inspect_cap_pants_v13.py
+ create mode 100644 scripts/inspect_cap_uv_v13.py
+ create mode 100644 scripts/package_v13.py
+ create mode 100644 scripts/render_controls_v13.py
+ create mode 100644 scripts/sync_github_v13.py
+ create mode 100644 "uploads/\320\241\320\275\320\270\320\274\320\276\320\272 \321\215\320\272\321\200\320\260\320\275\320\260 2026-12-14 201747.png"
+ create mode 100644 "uploads/\320\241\320\275\320\270\320\274\320\276\320\272 \321\215\320\272\321\200\320\260\320\275\320\260 2026-12-14 201753.png"
+ create mode 100644 "uploads/\320\241\320\275\320\270\320\274\320\276\320\272 \321\215\320\272\321\200\320\260\320\275\320\260 2026-12-14 213221.png"
+ create mode 100644 "uploads/\320\241\320\275\320\270\320\274\320\276\320\272 \321\215\320\272\321\200\320\260\320\275\320\260 2026-12-14 213225.png"
+V13_ASSET_COMMIT 457f418b0b7f02a7fd2c13afc185de069c4b5201
+Uploading LFS objects: 100% (54/54), 414 MB | 59 MB/s, done.
+To github.com:DrStrasse/GroennerlandBackUpRepo.git
+   d6d9973..457f418  main -> main
+REMOTE_LFS_AVAILABLE 100/997
+REMOTE_LFS_AVAILABLE 200/997
+REMOTE_LFS_AVAILABLE 300/997
+REMOTE_LFS_AVAILABLE 400/997
+REMOTE_LFS_AVAILABLE 500/997
+REMOTE_LFS_AVAILABLE 600/997
+REMOTE_LFS_AVAILABLE 700/997
+REMOTE_LFS_AVAILABLE 800/997
+REMOTE_LFS_AVAILABLE 900/997
+REMOTE_LFS_AVAILABLE 997/997
+Git LFS fsck OK
+MANIFEST_COMMITTED_HASHES_OK 3637 plain 2340 lfs_paths 1297
+[main 6485e0c] Record verified V13 remote backup, full inventory and sync receipt
+ 5 files changed, 50 insertions(+), 17 deletions(-)
+ create mode 100644 backup/V13_SYNC_VERIFICATION.json
+To github.com:DrStrasse/GroennerlandBackUpRepo.git
+   457f418..6485e0c  main -> main
+MANIFEST_COMMITTED_HASHES_OK 3637 plain 2340 lfs_paths 1297
+V13_GITHUB_SYNC_VERIFIED 6485e0c2fe90380f53811269aec59aa4cb083972
