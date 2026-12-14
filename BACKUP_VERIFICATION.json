@@ -1,14 +1,14 @@
 {
   "repository": "DrStrasse/GroennerlandBackUpRepo",
-  "asset_commit": "64288fe7c3ef21ca0ac84a89e7b6962e2384d2b8",
-  "previous_commit": "8ccf9d480caaac02f8c7bbead4a75a99e9c2c404",
-  "file_count": 4356,
-  "source_bytes": 6092453880,
-  "changed_files_copied": 654,
-  "changed_bytes_copied": 840090467,
-  "new_unique_lfs_objects": 63,
-  "all_current_lfs_objects_available": 1093,
-  "all_current_lfs_bytes": 4687872121,
+  "asset_commit": "7531f5084da3157143df320b63631c05fde2a713",
+  "previous_commit": "7ea780ca14560e7278a9337e292a5034d1f3117a",
+  "file_count": 5571,
+  "source_bytes": 7733049127,
+  "changed_files_copied": 1217,
+  "changed_bytes_copied": 1640835361,
+  "new_unique_lfs_objects": 65,
+  "all_current_lfs_objects_available": 1158,
+  "all_current_lfs_bytes": 5591757746,
   "checks": [
     "Remote main matched uploaded asset commit",
     "All current LFS objects reported downloadable by authenticated remote batch API",
@@ -19,11 +19,11 @@
     "Full LFS payloads not all downloaded a second time",
     "Unchanged source hashes reused from previous verified inventory after source size and nanosecond mtime matched prior preserved staging copy",
     "Source/GMod runtime acceptance not part of backup",
-    "V15 is a visual correction iteration, not author acceptance; legacy source/ still represents V11; current compile/v15 contains newly exported diagnostic candidates, not production-ready models",
+    "V16 has 15 locally complete source sets verified by static checks and SMD/VTA import, not compiled/game-accepted; cyborg locomotion remains unfinished",
     "Rank16 emblem remains a provisional reconstruction",
     "Historical construction adapted to author canon; not an exact historical reproduction",
     "Crowbar cached; rootless Wine GUI initialization not validated; no matching studiomdl compilation",
-    "No face shape keys in V10/V11 office/parade masters; VTA integration is pending"
+    "Current clean human QC folders include native VTA; older V10/V11 Blendermasters remain unchanged. Three large private Drive archives not downloaded due to connector limit"
   ],
-  "verified_at": "2026-12-14T21:45:37Z"
+  "verified_at": "2026-12-14T22:55:05Z"
 }
