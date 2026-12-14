@@ -1,3 +1,15 @@
+# Current handoff — V16 (overrides historical paths below)
+
+- Read `GROENNERLAND_MEMORY.md` latest V16 sections and `compile/v16/README.md`. Clean source archive is `compile/v16/clean_sources_v16.zip`, 15 QC sets/293 local inputs. QC, all local SMD/VTA/idle/ragdoll/physics live together per model. Materials and texture sources outside model folders.
+- 11 genuine human VTA sets,4painted/equipped cyborg variants. Native face/eyes/physics inputs included; no fabricated cyborg VTA. All15static checks and independent SMD/VTA import passed;115VTF decoded. One BST warning retained, independently checked by direct exact-coordinate matching. See reports/v16 and completion marker in V16_ROUNDTRIP_RUN.log.
+- Matching compiler/game tests NOT performed. Cyborg locomotion NOT implemented. External stock human include-MDLs resolved by installed game. Neck fit after restoring native full head, flex/eye motion, attachments/physics/bake/LOD/gameplay still need visual/runtime review. Do not call sources a finished playable release.
+- New masters/renders/gallery: design/v16/cyborg_*.blend, gallery.html. Human accepted V13/V14 and badge-front V15 constraints preserved. New cyborg masters have used textures packed/unused datablocks purged.
+- Original sources: sources/v16/source_library_v16.zip (20source files/16originalQCsets), ZIP integrity passed. Three private archives over100MiB still missing; exact IDs/MD5 in DRIVE_SOURCES.json. Avoid asking user to reupload files already collected. No claim of complete Drive mirror.
+- Latest backup script scripts/sync_github_v16.py includes sources/. Check backup/V16_SYNC_STATUS.json and V16_SYNC_VERIFICATION.json for actual completion/SHA. Auth only temporary /tmp, excluded. V16 local packaging alone is not a verified upload.
+
+---
+# Historical handoff (superseded where conflicting)
+
 # Current iteration: V15 — read this before legacy notes below
 
 - Canonical record: `GROENNERLAND_MEMORY.md`. Current visual masters: `design/v15/`: eight male04 department office/parade variants, genuine male07/male09 FG parade, plus repaired V15 cyborg field copy. V14 construction and accepted V13 cap are retained. Exact cap badge front preserved; only rear thickness extended into supporting cloth. Saved-master audit is static, not animation acceptance.

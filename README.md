@@ -1,16 +1,12 @@
-# Groennerland — V15 supported badge, male07 / male09 and manual Source inputs
+# Groennerland — V16 clean model inputs and painted/equipped cyborgs
 
-Start with [canonical project memory](GROENNERLAND_MEMORY.md) and [next agent checklist](toolchain/NEXT_AGENT.md).
+Start with [canonical memory](GROENNERLAND_MEMORY.md) and [current instructions](compile/v16/README.md).
 
-- [Actual tool archives](tools/packages/) — Blender, source, addons, Git LFS, Wine/PRoot/Mono and Python wheels. Use Git LFS pull.
-- [Recovery and known limitations](toolchain/README.md)
-- [Current manual compilation candidates](compile/v15/) — 13 real QC/SMD/material sets with explicit diagnostic status, native compile/collection helpers and path index. NOT production ready.
-- [Legacy V11 QC/SMD inputs](source/modelsrc/) and [editable V11 texture inputs](source/materialsrc/)
-- [Candidate VMT/VTF](release/candidate_addon/materials/) — real files, not a ready compiled addon
-- [Ready builds](release/ready/) — currently no verified newly compiled models; index is explicit
-- [Audits and checks](reports/)
-- [V15 visual masters and static gallery](design/v15/) — thickened supported diamond with exact accepted front; real male07 / male09 faces; V13/V14 construction preserved
+- [Clean compiler archive](compile/v16/clean_sources_v16.zip): 15 QC folders, all local SMD/VTA/animations/physics together; 11 humans and four cyborgs. Includes runtime materials, editable texture extractions and compiler/collection helpers. **Not compiled or game-accepted.**
+- [Actual cyborg masters, renders and gallery](design/v16/) — woodland/urban/winter/parade. Equipment is weighted geometry; gameplay behavior and full NPC locomotion remain unfinished.
+- [Gathered Drive originals](sources/v16/) — 20 project files and 16 original QC sets, kept separate from current model inputs. Three large private archives remain unavailable above connector 100MiB limit. This is not a complete Drive mirror.
+- [Static/import QA](reports/v16/) — 15 local sets passed, all SMD/physics roundtrip, complete human VTA direct-coordinate verification, 115 VTF decoded. One BST shrinkwrap reference warning retained and independently checked.
+- [Recovery/toolchain](toolchain/) and [tool packages](tools/packages/) — use Git LFS pull. Installed caches/private credentials are excluded.
+- [Earlier versions](design/v15/) remain preserved. Accepted cap-diamond front and V13/V14 constructions were not intentionally changed.
 
-Crowbar is cached but is a frontend, not the matching game studiomdl. No matching game compiler was present, no new MDL was compiled. Rootless Wine GUI experiment failed; Dockerfile is an unbuilt recipe. VTA/eyes/animations/bake/LOD/physics and male identity/bind reviews remain required. Upload is not runtime or author acceptance.
-
-Backup inventory: BACKUP_MANIFEST.json; sync checks: backup/V15_SYNC_VERIFICATION.json. Never upload private keys, game credentials or user Wine prefixes. Original inputs and earlier versions are preserved.
+No matching studiomdl/runtime test has run here. Base-game include models are external dependencies. New MDL/VVD/VTX/PHY are not fabricated. Full backup inventory: BACKUP_MANIFEST.json; sync verification: backup/V16_SYNC_VERIFICATION.json.

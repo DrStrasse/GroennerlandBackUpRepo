@@ -1,0 +1,225 @@
+[
+  {
+    "variant": "cyborg_woodland",
+    "folder": "modelsrc/cyborgs/core/woodland",
+    "vta": "NOT_APPLICABLE: rigid cyborg head; native source QC contains no flexfile/VTA. No fake empty VTA created.",
+    "physics_source": "forces_source/cwtc/CWTC SuperSoldier/models/cwtcssv2/CWTC_SupSol_dec/CWTC_SuperSoldierv2_physics.smd",
+    "animations": "Local native ragdoll plus reference only; full NPC locomotion not yet retargeted/implemented.",
+    "gear_groups": [
+      "helmet",
+      "power",
+      "radio",
+      "sensors",
+      "service",
+      "terminal"
+    ],
+    "scene_smd_checks": [
+      {
+        "smd": "body.smd",
+        "max_export_to_scene": 9.5367431640625e-06,
+        "max_scene_to_export": 9.5367431640625e-06,
+        "pass": true
+      },
+      {
+        "smd": "part_helmet.smd",
+        "max_export_to_scene": 9.830249609876773e-07,
+        "max_scene_to_export": 9.830249609876773e-07,
+        "pass": true
+      },
+      {
+        "smd": "part_power.smd",
+        "max_export_to_scene": 7.662848474865314e-06,
+        "max_scene_to_export": 7.662848474865314e-06,
+        "pass": true
+      },
+      {
+        "smd": "part_radio.smd",
+        "max_export_to_scene": 1.5078915112098912e-06,
+        "max_scene_to_export": 1.5078915112098912e-06,
+        "pass": true
+      },
+      {
+        "smd": "part_sensors.smd",
+        "max_export_to_scene": 1.1920928955078125e-06,
+        "max_scene_to_export": 1.1920928955078125e-06,
+        "pass": true
+      },
+      {
+        "smd": "part_service.smd",
+        "max_export_to_scene": 3.960906724387314e-06,
+        "max_scene_to_export": 3.960906724387314e-06,
+        "pass": true
+      },
+      {
+        "smd": "part_terminal.smd",
+        "max_export_to_scene": 4.046097274112981e-06,
+        "max_scene_to_export": 4.046097274112981e-06,
+        "pass": true
+      }
+    ],
+    "compiled": false,
+    "runtime_validated": false
+  },
+  {
+    "variant": "cyborg_urban",
+    "folder": "modelsrc/cyborgs/core/urban",
+    "vta": "NOT_APPLICABLE: rigid cyborg head; native source QC contains no flexfile/VTA. No fake empty VTA created.",
+    "physics_source": "forces_source/cwtc/CWTC SuperSoldier/models/cwtcssv2/CWTC_SupSol_dec/CWTC_SuperSoldierv2_physics.smd",
+    "animations": "Local native ragdoll plus reference only; full NPC locomotion not yet retargeted/implemented.",
+    "gear_groups": [
+      "helmet",
+      "power",
+      "radio",
+      "sensors",
+      "service",
+      "terminal"
+    ],
+    "scene_smd_checks": [
+      {
+        "smd": "body.smd",
+        "max_export_to_scene": 9.5367431640625e-06,
+        "max_scene_to_export": 9.5367431640625e-06,
+        "pass": true
+      },
+      {
+        "smd": "part_helmet.smd",
+        "max_export_to_scene": 9.830249609876773e-07,
+        "max_scene_to_export": 9.830249609876773e-07,
+        "pass": true
+      },
+      {
+        "smd": "part_power.smd",
+        "max_export_to_scene": 7.662848474865314e-06,
+        "max_scene_to_export": 7.662848474865314e-06,
+        "pass": true
+      },
+      {
+        "smd": "part_radio.smd",
+        "max_export_to_scene": 1.5078915112098912e-06,
+        "max_scene_to_export": 1.5078915112098912e-06,
+        "pass": true
+      },
+      {
+        "smd": "part_sensors.smd",
+        "max_export_to_scene": 1.1920928955078125e-06,
+        "max_scene_to_export": 1.1920928955078125e-06,
+        "pass": true
+      },
+      {
+        "smd": "part_service.smd",
+        "max_export_to_scene": 3.960906724387314e-06,
+        "max_scene_to_export": 3.960906724387314e-06,
+        "pass": true
+      },
+      {
+        "smd": "part_terminal.smd",
+        "max_export_to_scene": 4.046097274112981e-06,
+        "max_scene_to_export": 4.046097274112981e-06,
+        "pass": true
+      }
+    ],
+    "compiled": false,
+    "runtime_validated": false
+  },
+  {
+    "variant": "cyborg_winter",
+    "folder": "modelsrc/cyborgs/core/winter",
+    "vta": "NOT_APPLICABLE: rigid cyborg head; native source QC contains no flexfile/VTA. No fake empty VTA created.",
+    "physics_source": "forces_source/cwtc/CWTC SuperSoldier/models/cwtcssv2/CWTC_SupSol_dec/CWTC_SuperSoldierv2_physics.smd",
+    "animations": "Local native ragdoll plus reference only; full NPC locomotion not yet retargeted/implemented.",
+    "gear_groups": [
+      "helmet",
+      "power",
+      "radio",
+      "sensors",
+      "service",
+      "terminal"
+    ],
+    "scene_smd_checks": [
+      {
+        "smd": "body.smd",
+        "max_export_to_scene": 9.5367431640625e-06,
+        "max_scene_to_export": 9.5367431640625e-06,
+        "pass": true
+      },
+      {
+        "smd": "part_helmet.smd",
+        "max_export_to_scene": 9.830249609876773e-07,
+        "max_scene_to_export": 9.830249609876773e-07,
+        "pass": true
+      },
+      {
+        "smd": "part_power.smd",
+        "max_export_to_scene": 7.662848474865314e-06,
+        "max_scene_to_export": 7.662848474865314e-06,
+        "pass": true
+      },
+      {
+        "smd": "part_radio.smd",
+        "max_export_to_scene": 1.5078915112098912e-06,
+        "max_scene_to_export": 1.5078915112098912e-06,
+        "pass": true
+      },
+      {
+        "smd": "part_sensors.smd",
+        "max_export_to_scene": 1.1920928955078125e-06,
+        "max_scene_to_export": 1.1920928955078125e-06,
+        "pass": true
+      },
+      {
+        "smd": "part_service.smd",
+        "max_export_to_scene": 3.960906724387314e-06,
+        "max_scene_to_export": 3.960906724387314e-06,
+        "pass": true
+      },
+      {
+        "smd": "part_terminal.smd",
+        "max_export_to_scene": 4.046097274112981e-06,
+        "max_scene_to_export": 4.046097274112981e-06,
+        "pass": true
+      }
+    ],
+    "compiled": false,
+    "runtime_validated": false
+  },
+  {
+    "variant": "cyborg_parade",
+    "folder": "modelsrc/cyborgs/core/parade",
+    "vta": "NOT_APPLICABLE: rigid cyborg head; native source QC contains no flexfile/VTA. No fake empty VTA created.",
+    "physics_source": "forces_source/cwtc/CWTC SuperSoldier/models/cwtcssv2/CWTC_SupSol_dec/CWTC_SuperSoldierv2_physics.smd",
+    "animations": "Local native ragdoll plus reference only; full NPC locomotion not yet retargeted/implemented.",
+    "gear_groups": [
+      "sensors",
+      "service",
+      "terminal"
+    ],
+    "scene_smd_checks": [
+      {
+        "smd": "body.smd",
+        "max_export_to_scene": 9.5367431640625e-06,
+        "max_scene_to_export": 9.5367431640625e-06,
+        "pass": true
+      },
+      {
+        "smd": "part_sensors.smd",
+        "max_export_to_scene": 1.1920928955078125e-06,
+        "max_scene_to_export": 1.1920928955078125e-06,
+        "pass": true
+      },
+      {
+        "smd": "part_service.smd",
+        "max_export_to_scene": 4.271620127838105e-06,
+        "max_scene_to_export": 4.271620127838105e-06,
+        "pass": true
+      },
+      {
+        "smd": "part_terminal.smd",
+        "max_export_to_scene": 4.2649612623790745e-06,
+        "max_scene_to_export": 4.2649612623790745e-06,
+        "pass": true
+      }
+    ],
+    "compiled": false,
+    "runtime_validated": false
+  }
+]

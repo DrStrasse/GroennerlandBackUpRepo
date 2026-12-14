@@ -1,0 +1,5405 @@
+[
+  {
+    "qc": "modelsrc/cyborgs/core/parade/model.qc",
+    "folder": "modelsrc/cyborgs/core/parade",
+    "variant": "cyborgs_core_parade",
+    "modelname": "groennerland/cyborgs/core/parade.mdl",
+    "cdmaterials": "models/groennerland/cyborgs/core/parade/",
+    "local_inputs_complete": true,
+    "errors": [],
+    "warnings": [],
+    "local_files": [
+      "body.smd",
+      "idle.smd",
+      "model.qc",
+      "part_sensors.smd",
+      "part_service.smd",
+      "part_terminal.smd",
+      "physics.smd",
+      "ragdoll.smd"
+    ],
+    "vta": null,
+    "bones": 75,
+    "physics_triangles": 726,
+    "mesh_reports": [
+      {
+        "file": "body.smd",
+        "bones": 75,
+        "triangles": 30811,
+        "materials": [
+          "palette",
+          "tex_00",
+          "tex_01"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 16004,
+        "split_vertices_upper_bound": 17005
+      },
+      {
+        "file": "idle.smd",
+        "bones": 75,
+        "triangles": 0,
+        "materials": [],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0
+      },
+      {
+        "file": "part_sensors.smd",
+        "bones": 75,
+        "triangles": 456,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 236,
+        "split_vertices_upper_bound": 1324
+      },
+      {
+        "file": "part_service.smd",
+        "bones": 75,
+        "triangles": 2384,
+        "materials": [
+          "palette",
+          "tex_02"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1216,
+        "split_vertices_upper_bound": 4759
+      },
+      {
+        "file": "part_terminal.smd",
+        "bones": 75,
+        "triangles": 108,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 56,
+        "split_vertices_upper_bound": 300
+      },
+      {
+        "file": "physics.smd",
+        "bones": 75,
+        "triangles": 726,
+        "materials": [
+          "phy"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 726,
+        "nonfinite": 0,
+        "unique_positions": 401,
+        "split_vertices_upper_bound": 401
+      },
+      {
+        "file": "ragdoll.smd",
+        "bones": 75,
+        "triangles": 0,
+        "materials": [],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0
+      }
+    ],
+    "export_zero_area_removed": {
+      "body.smd": 0,
+      "idle.smd": 0,
+      "part_sensors.smd": 0,
+      "part_service.smd": 0,
+      "part_terminal.smd": 0,
+      "physics.smd": 0,
+      "ragdoll.smd": 0
+    },
+    "external_animation_models": [],
+    "external_engine_textures": [],
+    "compiled": false,
+    "production_ready": false,
+    "limits": "Local completeness and static checks only; external game assets resolved by the real installed compiler/game, runtime and articulation remain untested."
+  },
+  {
+    "qc": "modelsrc/cyborgs/core/urban/model.qc",
+    "folder": "modelsrc/cyborgs/core/urban",
+    "variant": "cyborgs_core_urban",
+    "modelname": "groennerland/cyborgs/core/urban.mdl",
+    "cdmaterials": "models/groennerland/cyborgs/core/urban/",
+    "local_inputs_complete": true,
+    "errors": [],
+    "warnings": [],
+    "local_files": [
+      "body.smd",
+      "idle.smd",
+      "model.qc",
+      "part_helmet.smd",
+      "part_power.smd",
+      "part_radio.smd",
+      "part_sensors.smd",
+      "part_service.smd",
+      "part_terminal.smd",
+      "physics.smd",
+      "ragdoll.smd"
+    ],
+    "vta": null,
+    "bones": 75,
+    "physics_triangles": 726,
+    "mesh_reports": [
+      {
+        "file": "body.smd",
+        "bones": 75,
+        "triangles": 31217,
+        "materials": [
+          "palette",
+          "tex_00",
+          "tex_01",
+          "tex_02"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 16266,
+        "split_vertices_upper_bound": 20847
+      },
+      {
+        "file": "idle.smd",
+        "bones": 75,
+        "triangles": 0,
+        "materials": [],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0
+      },
+      {
+        "file": "part_helmet.smd",
+        "bones": 75,
+        "triangles": 1020,
+        "materials": [
+          "tex_00"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 516,
+        "split_vertices_upper_bound": 847
+      },
+      {
+        "file": "part_power.smd",
+        "bones": 75,
+        "triangles": 8954,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 4589,
+        "split_vertices_upper_bound": 11282
+      },
+      {
+        "file": "part_radio.smd",
+        "bones": 75,
+        "triangles": 456,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 248,
+        "split_vertices_upper_bound": 1070
+      },
+      {
+        "file": "part_sensors.smd",
+        "bones": 75,
+        "triangles": 456,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 236,
+        "split_vertices_upper_bound": 1324
+      },
+      {
+        "file": "part_service.smd",
+        "bones": 75,
+        "triangles": 192,
+        "materials": [
+          "palette",
+          "tex_03"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 100,
+        "split_vertices_upper_bound": 536
+      },
+      {
+        "file": "part_terminal.smd",
+        "bones": 75,
+        "triangles": 516,
+        "materials": [
+          "palette",
+          "tex_03"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 268,
+        "split_vertices_upper_bound": 1438
+      },
+      {
+        "file": "physics.smd",
+        "bones": 75,
+        "triangles": 726,
+        "materials": [
+          "phy"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 726,
+        "nonfinite": 0,
+        "unique_positions": 401,
+        "split_vertices_upper_bound": 401
+      },
+      {
+        "file": "ragdoll.smd",
+        "bones": 75,
+        "triangles": 0,
+        "materials": [],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0
+      }
+    ],
+    "export_zero_area_removed": {
+      "body.smd": 0,
+      "idle.smd": 0,
+      "part_helmet.smd": 0,
+      "part_power.smd": 0,
+      "part_radio.smd": 0,
+      "part_sensors.smd": 0,
+      "part_service.smd": 0,
+      "part_terminal.smd": 0,
+      "physics.smd": 0,
+      "ragdoll.smd": 0
+    },
+    "external_animation_models": [],
+    "external_engine_textures": [],
+    "compiled": false,
+    "production_ready": false,
+    "limits": "Local completeness and static checks only; external game assets resolved by the real installed compiler/game, runtime and articulation remain untested."
+  },
+  {
+    "qc": "modelsrc/cyborgs/core/winter/model.qc",
+    "folder": "modelsrc/cyborgs/core/winter",
+    "variant": "cyborgs_core_winter",
+    "modelname": "groennerland/cyborgs/core/winter.mdl",
+    "cdmaterials": "models/groennerland/cyborgs/core/winter/",
+    "local_inputs_complete": true,
+    "errors": [],
+    "warnings": [],
+    "local_files": [
+      "body.smd",
+      "idle.smd",
+      "model.qc",
+      "part_helmet.smd",
+      "part_power.smd",
+      "part_radio.smd",
+      "part_sensors.smd",
+      "part_service.smd",
+      "part_terminal.smd",
+      "physics.smd",
+      "ragdoll.smd"
+    ],
+    "vta": null,
+    "bones": 75,
+    "physics_triangles": 726,
+    "mesh_reports": [
+      {
+        "file": "body.smd",
+        "bones": 75,
+        "triangles": 31217,
+        "materials": [
+          "palette",
+          "tex_00",
+          "tex_01",
+          "tex_02"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 16266,
+        "split_vertices_upper_bound": 20847
+      },
+      {
+        "file": "idle.smd",
+        "bones": 75,
+        "triangles": 0,
+        "materials": [],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0
+      },
+      {
+        "file": "part_helmet.smd",
+        "bones": 75,
+        "triangles": 1020,
+        "materials": [
+          "tex_00"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 516,
+        "split_vertices_upper_bound": 847
+      },
+      {
+        "file": "part_power.smd",
+        "bones": 75,
+        "triangles": 8954,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 4589,
+        "split_vertices_upper_bound": 11282
+      },
+      {
+        "file": "part_radio.smd",
+        "bones": 75,
+        "triangles": 456,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 248,
+        "split_vertices_upper_bound": 1070
+      },
+      {
+        "file": "part_sensors.smd",
+        "bones": 75,
+        "triangles": 456,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 236,
+        "split_vertices_upper_bound": 1324
+      },
+      {
+        "file": "part_service.smd",
+        "bones": 75,
+        "triangles": 192,
+        "materials": [
+          "palette",
+          "tex_03"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 100,
+        "split_vertices_upper_bound": 536
+      },
+      {
+        "file": "part_terminal.smd",
+        "bones": 75,
+        "triangles": 516,
+        "materials": [
+          "palette",
+          "tex_03"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 268,
+        "split_vertices_upper_bound": 1438
+      },
+      {
+        "file": "physics.smd",
+        "bones": 75,
+        "triangles": 726,
+        "materials": [
+          "phy"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 726,
+        "nonfinite": 0,
+        "unique_positions": 401,
+        "split_vertices_upper_bound": 401
+      },
+      {
+        "file": "ragdoll.smd",
+        "bones": 75,
+        "triangles": 0,
+        "materials": [],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0
+      }
+    ],
+    "export_zero_area_removed": {
+      "body.smd": 0,
+      "idle.smd": 0,
+      "part_helmet.smd": 0,
+      "part_power.smd": 0,
+      "part_radio.smd": 0,
+      "part_sensors.smd": 0,
+      "part_service.smd": 0,
+      "part_terminal.smd": 0,
+      "physics.smd": 0,
+      "ragdoll.smd": 0
+    },
+    "external_animation_models": [],
+    "external_engine_textures": [],
+    "compiled": false,
+    "production_ready": false,
+    "limits": "Local completeness and static checks only; external game assets resolved by the real installed compiler/game, runtime and articulation remain untested."
+  },
+  {
+    "qc": "modelsrc/cyborgs/core/woodland/model.qc",
+    "folder": "modelsrc/cyborgs/core/woodland",
+    "variant": "cyborgs_core_woodland",
+    "modelname": "groennerland/cyborgs/core/woodland.mdl",
+    "cdmaterials": "models/groennerland/cyborgs/core/woodland/",
+    "local_inputs_complete": true,
+    "errors": [],
+    "warnings": [],
+    "local_files": [
+      "body.smd",
+      "idle.smd",
+      "model.qc",
+      "part_helmet.smd",
+      "part_power.smd",
+      "part_radio.smd",
+      "part_sensors.smd",
+      "part_service.smd",
+      "part_terminal.smd",
+      "physics.smd",
+      "ragdoll.smd"
+    ],
+    "vta": null,
+    "bones": 75,
+    "physics_triangles": 726,
+    "mesh_reports": [
+      {
+        "file": "body.smd",
+        "bones": 75,
+        "triangles": 31217,
+        "materials": [
+          "palette",
+          "tex_00",
+          "tex_01",
+          "tex_02"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 16266,
+        "split_vertices_upper_bound": 20847
+      },
+      {
+        "file": "idle.smd",
+        "bones": 75,
+        "triangles": 0,
+        "materials": [],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0
+      },
+      {
+        "file": "part_helmet.smd",
+        "bones": 75,
+        "triangles": 1020,
+        "materials": [
+          "tex_00"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 516,
+        "split_vertices_upper_bound": 847
+      },
+      {
+        "file": "part_power.smd",
+        "bones": 75,
+        "triangles": 8954,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 4589,
+        "split_vertices_upper_bound": 11282
+      },
+      {
+        "file": "part_radio.smd",
+        "bones": 75,
+        "triangles": 456,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 248,
+        "split_vertices_upper_bound": 1070
+      },
+      {
+        "file": "part_sensors.smd",
+        "bones": 75,
+        "triangles": 456,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 236,
+        "split_vertices_upper_bound": 1324
+      },
+      {
+        "file": "part_service.smd",
+        "bones": 75,
+        "triangles": 192,
+        "materials": [
+          "palette",
+          "tex_03"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 100,
+        "split_vertices_upper_bound": 536
+      },
+      {
+        "file": "part_terminal.smd",
+        "bones": 75,
+        "triangles": 516,
+        "materials": [
+          "palette",
+          "tex_03"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 268,
+        "split_vertices_upper_bound": 1438
+      },
+      {
+        "file": "physics.smd",
+        "bones": 75,
+        "triangles": 726,
+        "materials": [
+          "phy"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 726,
+        "nonfinite": 0,
+        "unique_positions": 401,
+        "split_vertices_upper_bound": 401
+      },
+      {
+        "file": "ragdoll.smd",
+        "bones": 75,
+        "triangles": 0,
+        "materials": [],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0
+      }
+    ],
+    "export_zero_area_removed": {
+      "body.smd": 0,
+      "idle.smd": 0,
+      "part_helmet.smd": 0,
+      "part_power.smd": 0,
+      "part_radio.smd": 0,
+      "part_sensors.smd": 0,
+      "part_service.smd": 0,
+      "part_terminal.smd": 0,
+      "physics.smd": 0,
+      "ragdoll.smd": 0
+    },
+    "external_animation_models": [],
+    "external_engine_textures": [],
+    "compiled": false,
+    "production_ready": false,
+    "limits": "Local completeness and static checks only; external game assets resolved by the real installed compiler/game, runtime and articulation remain untested."
+  },
+  {
+    "qc": "modelsrc/humans/male_04/army/field/model.qc",
+    "folder": "modelsrc/humans/male_04/army/field",
+    "variant": "humans_male_04_army_field",
+    "modelname": "groennerland/humans/male_04/army/field.mdl",
+    "cdmaterials": "models/groennerland/humans/male_04/army/field/",
+    "local_inputs_complete": true,
+    "errors": [],
+    "warnings": [],
+    "local_files": [
+      "body.smd",
+      "face.vta",
+      "head.smd",
+      "idle.smd",
+      "model.qc",
+      "part_belt.smd",
+      "part_gear.smd",
+      "part_helmet.smd",
+      "part_knee.smd",
+      "part_vest.smd",
+      "physics.smd",
+      "ragdoll.smd"
+    ],
+    "vta": {
+      "frames": 33,
+      "neutral_vertices": 1295,
+      "head_match_max": 0.0,
+      "max_animation_displacement": 1.088473400944459,
+      "qc_frames_present": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ]
+    },
+    "bones": 58,
+    "physics_triangles": 280,
+    "mesh_reports": [
+      {
+        "file": "body.smd",
+        "bones": 58,
+        "triangles": 4405,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2225,
+        "split_vertices_upper_bound": 2273
+      },
+      {
+        "file": "head.smd",
+        "bones": 58,
+        "triangles": 2133,
+        "materials": [
+          "eric_facemap",
+          "eyeball_l_blue",
+          "eyeball_r_blue",
+          "mouth"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1115,
+        "split_vertices_upper_bound": 1295
+      },
+      {
+        "file": "idle.smd",
+        "bones": 58,
+        "triangles": 0,
+        "materials": [],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0
+      },
+      {
+        "file": "part_belt.smd",
+        "bones": 58,
+        "triangles": 2023,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1155,
+        "split_vertices_upper_bound": 3733
+      },
+      {
+        "file": "part_gear.smd",
+        "bones": 58,
+        "triangles": 5546,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 3292,
+        "split_vertices_upper_bound": 13195
+      },
+      {
+        "file": "part_helmet.smd",
+        "bones": 58,
+        "triangles": 2078,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1091,
+        "split_vertices_upper_bound": 5323
+      },
+      {
+        "file": "part_knee.smd",
+        "bones": 58,
+        "triangles": 9537,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 5165,
+        "split_vertices_upper_bound": 22244
+      },
+      {
+        "file": "part_vest.smd",
+        "bones": 58,
+        "triangles": 3220,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2782,
+        "split_vertices_upper_bound": 4988
+      },
+      {
+        "file": "physics.smd",
+        "bones": 58,
+        "triangles": 280,
+        "materials": [
+          "phy"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 280,
+        "nonfinite": 0,
+        "unique_positions": 178,
+        "split_vertices_upper_bound": 178
+      },
+      {
+        "file": "ragdoll.smd",
+        "bones": 58,
+        "triangles": 0,
+        "materials": [],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0
+      }
+    ],
+    "export_zero_area_removed": {
+      "body.smd": 0,
+      "head.smd": 0,
+      "idle.smd": 0,
+      "part_belt.smd": 0,
+      "part_gear.smd": 0,
+      "part_helmet.smd": 0,
+      "part_knee.smd": 0,
+      "part_vest.smd": 0,
+      "physics.smd": 0,
+      "ragdoll.smd": 0
+    },
+    "external_animation_models": [
+      "humans/male_shared.mdl",
+      "humans/male_ss.mdl",
+      "humans/male_gestures.mdl",
+      "humans/male_postures.mdl"
+    ],
+    "external_engine_textures": [
+      "Engine/eye-cornea"
+    ],
+    "compiled": false,
+    "production_ready": false,
+    "limits": "Local completeness and static checks only; external game assets resolved by the real installed compiler/game, runtime and articulation remain untested."
+  },
+  {
+    "qc": "modelsrc/humans/male_04/army/office/model.qc",
+    "folder": "modelsrc/humans/male_04/army/office",
+    "variant": "humans_male_04_army_office",
+    "modelname": "groennerland/humans/male_04/army/office.mdl",
+    "cdmaterials": "models/groennerland/humans/male_04/army/office/",
+    "local_inputs_complete": true,
+    "errors": [],
+    "warnings": [
+      "All-state triangles exceed conservative 65536 review target, not a universal per-model hard limit"
+    ],
+    "local_files": [
+      "body.smd",
+      "face.vta",
+      "head.smd",
+      "idle.smd",
+      "model.qc",
+      "physics.smd",
+      "ragdoll.smd",
+      "rank_00.smd",
+      "rank_01.smd",
+      "rank_02.smd",
+      "rank_03.smd",
+      "rank_04.smd",
+      "rank_05.smd",
+      "rank_06.smd",
+      "rank_07.smd",
+      "rank_08.smd",
+      "rank_09.smd",
+      "rank_10.smd",
+      "rank_11.smd",
+      "rank_12.smd",
+      "rank_13.smd",
+      "rank_14.smd",
+      "rank_15.smd",
+      "rank_16.smd"
+    ],
+    "vta": {
+      "frames": 33,
+      "neutral_vertices": 1295,
+      "head_match_max": 0.0,
+      "max_animation_displacement": 1.0884734011326251,
+      "qc_frames_present": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ]
+    },
+    "bones": 58,
+    "physics_triangles": 280,
+    "mesh_reports": [
+      {
+        "file": "body.smd",
+        "bones": 58,
+        "triangles": 12347,
+        "materials": [
+          "palette",
+          "tex_00"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 6438,
+        "split_vertices_upper_bound": 10191
+      },
+      {
+        "file": "head.smd",
+        "bones": 58,
+        "triangles": 2133,
+        "materials": [
+          "eric_facemap",
+          "eyeball_l_blue",
+          "eyeball_r_blue",
+          "mouth"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1115,
+        "split_vertices_upper_bound": 1295
+      },
+      {
+        "file": "idle.smd",
+        "bones": 58,
+        "triangles": 0,
+        "materials": [],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0
+      },
+      {
+        "file": "physics.smd",
+        "bones": 58,
+        "triangles": 280,
+        "materials": [
+          "phy"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 280,
+        "nonfinite": 0,
+        "unique_positions": 178,
+        "split_vertices_upper_bound": 178
+      },
+      {
+        "file": "ragdoll.smd",
+        "bones": 58,
+        "triangles": 0,
+        "materials": [],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0
+      },
+      {
+        "file": "rank_00.smd",
+        "bones": 58,
+        "triangles": 3048,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1532,
+        "split_vertices_upper_bound": 1532
+      },
+      {
+        "file": "rank_01.smd",
+        "bones": 58,
+        "triangles": 3072,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1548,
+        "split_vertices_upper_bound": 1548
+      },
+      {
+        "file": "rank_02.smd",
+        "bones": 58,
+        "triangles": 3096,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1564,
+        "split_vertices_upper_bound": 1564
+      },
+      {
+        "file": "rank_03.smd",
+        "bones": 58,
+        "triangles": 3120,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1580,
+        "split_vertices_upper_bound": 1580
+      },
+      {
+        "file": "rank_04.smd",
+        "bones": 58,
+        "triangles": 3220,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1630,
+        "split_vertices_upper_bound": 1630
+      },
+      {
+        "file": "rank_05.smd",
+        "bones": 58,
+        "triangles": 3368,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1712,
+        "split_vertices_upper_bound": 1712
+      },
+      {
+        "file": "rank_06.smd",
+        "bones": 58,
+        "triangles": 3516,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1794,
+        "split_vertices_upper_bound": 1794
+      },
+      {
+        "file": "rank_07.smd",
+        "bones": 58,
+        "triangles": 3344,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1696,
+        "split_vertices_upper_bound": 1696
+      },
+      {
+        "file": "rank_08.smd",
+        "bones": 58,
+        "triangles": 3492,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1778,
+        "split_vertices_upper_bound": 1778
+      },
+      {
+        "file": "rank_09.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2580,
+        "split_vertices_upper_bound": 3101
+      },
+      {
+        "file": "rank_10.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2544,
+        "split_vertices_upper_bound": 2987
+      },
+      {
+        "file": "rank_11.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2556,
+        "split_vertices_upper_bound": 3034
+      },
+      {
+        "file": "rank_12.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2568,
+        "split_vertices_upper_bound": 3069
+      },
+      {
+        "file": "rank_13.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2540,
+        "split_vertices_upper_bound": 2859
+      },
+      {
+        "file": "rank_14.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2552,
+        "split_vertices_upper_bound": 2899
+      },
+      {
+        "file": "rank_15.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2564,
+        "split_vertices_upper_bound": 2934
+      },
+      {
+        "file": "rank_16.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2572,
+        "split_vertices_upper_bound": 3353
+      }
+    ],
+    "export_zero_area_removed": {
+      "body.smd": 0,
+      "head.smd": 0,
+      "idle.smd": 0,
+      "physics.smd": 0,
+      "ragdoll.smd": 0,
+      "rank_00.smd": 0,
+      "rank_01.smd": 0,
+      "rank_02.smd": 0,
+      "rank_03.smd": 0,
+      "rank_04.smd": 0,
+      "rank_05.smd": 0,
+      "rank_06.smd": 0,
+      "rank_07.smd": 0,
+      "rank_08.smd": 0,
+      "rank_09.smd": 0,
+      "rank_10.smd": 0,
+      "rank_11.smd": 0,
+      "rank_12.smd": 0,
+      "rank_13.smd": 0,
+      "rank_14.smd": 0,
+      "rank_15.smd": 0,
+      "rank_16.smd": 0
+    },
+    "external_animation_models": [
+      "humans/male_shared.mdl",
+      "humans/male_ss.mdl",
+      "humans/male_gestures.mdl",
+      "humans/male_postures.mdl"
+    ],
+    "external_engine_textures": [
+      "Engine/eye-cornea"
+    ],
+    "compiled": false,
+    "production_ready": false,
+    "limits": "Local completeness and static checks only; external game assets resolved by the real installed compiler/game, runtime and articulation remain untested."
+  },
+  {
+    "qc": "modelsrc/humans/male_04/army/parade/model.qc",
+    "folder": "modelsrc/humans/male_04/army/parade",
+    "variant": "humans_male_04_army_parade",
+    "modelname": "groennerland/humans/male_04/army/parade.mdl",
+    "cdmaterials": "models/groennerland/humans/male_04/army/parade/",
+    "local_inputs_complete": true,
+    "errors": [],
+    "warnings": [
+      "All-state triangles exceed conservative 65536 review target, not a universal per-model hard limit"
+    ],
+    "local_files": [
+      "body.smd",
+      "face.vta",
+      "head.smd",
+      "idle.smd",
+      "model.qc",
+      "physics.smd",
+      "ragdoll.smd",
+      "rank_00.smd",
+      "rank_01.smd",
+      "rank_02.smd",
+      "rank_03.smd",
+      "rank_04.smd",
+      "rank_05.smd",
+      "rank_06.smd",
+      "rank_07.smd",
+      "rank_08.smd",
+      "rank_09.smd",
+      "rank_10.smd",
+      "rank_11.smd",
+      "rank_12.smd",
+      "rank_13.smd",
+      "rank_14.smd",
+      "rank_15.smd",
+      "rank_16.smd"
+    ],
+    "vta": {
+      "frames": 33,
+      "neutral_vertices": 1295,
+      "head_match_max": 0.0,
+      "max_animation_displacement": 1.0884734011326251,
+      "qc_frames_present": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ]
+    },
+    "bones": 58,
+    "physics_triangles": 280,
+    "mesh_reports": [
+      {
+        "file": "body.smd",
+        "bones": 58,
+        "triangles": 18859,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 9760,
+        "split_vertices_upper_bound": 15969
+      },
+      {
+        "file": "head.smd",
+        "bones": 58,
+        "triangles": 2133,
+        "materials": [
+          "eric_facemap",
+          "eyeball_l_blue",
+          "eyeball_r_blue",
+          "mouth"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1115,
+        "split_vertices_upper_bound": 1295
+      },
+      {
+        "file": "idle.smd",
+        "bones": 58,
+        "triangles": 0,
+        "materials": [],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0
+      },
+      {
+        "file": "physics.smd",
+        "bones": 58,
+        "triangles": 280,
+        "materials": [
+          "phy"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 280,
+        "nonfinite": 0,
+        "unique_positions": 178,
+        "split_vertices_upper_bound": 178
+      },
+      {
+        "file": "ragdoll.smd",
+        "bones": 58,
+        "triangles": 0,
+        "materials": [],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0
+      },
+      {
+        "file": "rank_00.smd",
+        "bones": 58,
+        "triangles": 3048,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1532,
+        "split_vertices_upper_bound": 1532
+      },
+      {
+        "file": "rank_01.smd",
+        "bones": 58,
+        "triangles": 3072,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1548,
+        "split_vertices_upper_bound": 1548
+      },
+      {
+        "file": "rank_02.smd",
+        "bones": 58,
+        "triangles": 3096,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1564,
+        "split_vertices_upper_bound": 1564
+      },
+      {
+        "file": "rank_03.smd",
+        "bones": 58,
+        "triangles": 3120,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1580,
+        "split_vertices_upper_bound": 1580
+      },
+      {
+        "file": "rank_04.smd",
+        "bones": 58,
+        "triangles": 3220,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1630,
+        "split_vertices_upper_bound": 1630
+      },
+      {
+        "file": "rank_05.smd",
+        "bones": 58,
+        "triangles": 3368,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1712,
+        "split_vertices_upper_bound": 1712
+      },
+      {
+        "file": "rank_06.smd",
+        "bones": 58,
+        "triangles": 3516,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1794,
+        "split_vertices_upper_bound": 1794
+      },
+      {
+        "file": "rank_07.smd",
+        "bones": 58,
+        "triangles": 3344,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1696,
+        "split_vertices_upper_bound": 1696
+      },
+      {
+        "file": "rank_08.smd",
+        "bones": 58,
+        "triangles": 3492,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1778,
+        "split_vertices_upper_bound": 1778
+      },
+      {
+        "file": "rank_09.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2580,
+        "split_vertices_upper_bound": 3101
+      },
+      {
+        "file": "rank_10.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2544,
+        "split_vertices_upper_bound": 2987
+      },
+      {
+        "file": "rank_11.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2556,
+        "split_vertices_upper_bound": 3034
+      },
+      {
+        "file": "rank_12.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2568,
+        "split_vertices_upper_bound": 3069
+      },
+      {
+        "file": "rank_13.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2540,
+        "split_vertices_upper_bound": 2859
+      },
+      {
+        "file": "rank_14.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2552,
+        "split_vertices_upper_bound": 2899
+      },
+      {
+        "file": "rank_15.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2564,
+        "split_vertices_upper_bound": 2934
+      },
+      {
+        "file": "rank_16.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2572,
+        "split_vertices_upper_bound": 3353
+      }
+    ],
+    "export_zero_area_removed": {
+      "body.smd": 0,
+      "head.smd": 0,
+      "idle.smd": 0,
+      "physics.smd": 0,
+      "ragdoll.smd": 0,
+      "rank_00.smd": 0,
+      "rank_01.smd": 0,
+      "rank_02.smd": 0,
+      "rank_03.smd": 0,
+      "rank_04.smd": 0,
+      "rank_05.smd": 0,
+      "rank_06.smd": 0,
+      "rank_07.smd": 0,
+      "rank_08.smd": 0,
+      "rank_09.smd": 0,
+      "rank_10.smd": 0,
+      "rank_11.smd": 0,
+      "rank_12.smd": 0,
+      "rank_13.smd": 0,
+      "rank_14.smd": 0,
+      "rank_15.smd": 0,
+      "rank_16.smd": 0
+    },
+    "external_animation_models": [
+      "humans/male_shared.mdl",
+      "humans/male_ss.mdl",
+      "humans/male_gestures.mdl",
+      "humans/male_postures.mdl"
+    ],
+    "external_engine_textures": [
+      "Engine/eye-cornea"
+    ],
+    "compiled": false,
+    "production_ready": false,
+    "limits": "Local completeness and static checks only; external game assets resolved by the real installed compiler/game, runtime and articulation remain untested."
+  },
+  {
+    "qc": "modelsrc/humans/male_04/fg/office/model.qc",
+    "folder": "modelsrc/humans/male_04/fg/office",
+    "variant": "humans_male_04_fg_office",
+    "modelname": "groennerland/humans/male_04/fg/office.mdl",
+    "cdmaterials": "models/groennerland/humans/male_04/fg/office/",
+    "local_inputs_complete": true,
+    "errors": [],
+    "warnings": [
+      "body.smd: UV-degenerate 128",
+      "All-state triangles exceed conservative 65536 review target, not a universal per-model hard limit"
+    ],
+    "local_files": [
+      "body.smd",
+      "face.vta",
+      "head.smd",
+      "idle.smd",
+      "model.qc",
+      "physics.smd",
+      "ragdoll.smd",
+      "rank_00.smd",
+      "rank_01.smd",
+      "rank_02.smd",
+      "rank_03.smd",
+      "rank_04.smd",
+      "rank_05.smd",
+      "rank_06.smd",
+      "rank_07.smd",
+      "rank_08.smd",
+      "rank_09.smd",
+      "rank_10.smd",
+      "rank_11.smd",
+      "rank_12.smd",
+      "rank_13.smd",
+      "rank_14.smd",
+      "rank_15.smd",
+      "rank_16.smd"
+    ],
+    "vta": {
+      "frames": 33,
+      "neutral_vertices": 1295,
+      "head_match_max": 0.0,
+      "max_animation_displacement": 1.0884734011326251,
+      "qc_frames_present": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ]
+    },
+    "bones": 58,
+    "physics_triangles": 280,
+    "mesh_reports": [
+      {
+        "file": "body.smd",
+        "bones": 58,
+        "triangles": 13499,
+        "materials": [
+          "palette",
+          "tex_00",
+          "tex_05"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 128,
+        "nonfinite": 0,
+        "unique_positions": 7014,
+        "split_vertices_upper_bound": 10857
+      },
+      {
+        "file": "head.smd",
+        "bones": 58,
+        "triangles": 2133,
+        "materials": [
+          "eric_facemap",
+          "eyeball_l_blue",
+          "eyeball_r_blue",
+          "mouth"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1115,
+        "split_vertices_upper_bound": 1295
+      },
+      {
+        "file": "idle.smd",
+        "bones": 58,
+        "triangles": 0,
+        "materials": [],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0
+      },
+      {
+        "file": "physics.smd",
+        "bones": 58,
+        "triangles": 280,
+        "materials": [
+          "phy"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 280,
+        "nonfinite": 0,
+        "unique_positions": 178,
+        "split_vertices_upper_bound": 178
+      },
+      {
+        "file": "ragdoll.smd",
+        "bones": 58,
+        "triangles": 0,
+        "materials": [],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0
+      },
+      {
+        "file": "rank_00.smd",
+        "bones": 58,
+        "triangles": 3048,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1532,
+        "split_vertices_upper_bound": 1532
+      },
+      {
+        "file": "rank_01.smd",
+        "bones": 58,
+        "triangles": 3072,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1548,
+        "split_vertices_upper_bound": 1548
+      },
+      {
+        "file": "rank_02.smd",
+        "bones": 58,
+        "triangles": 3096,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1564,
+        "split_vertices_upper_bound": 1564
+      },
+      {
+        "file": "rank_03.smd",
+        "bones": 58,
+        "triangles": 3120,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1580,
+        "split_vertices_upper_bound": 1580
+      },
+      {
+        "file": "rank_04.smd",
+        "bones": 58,
+        "triangles": 3220,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1630,
+        "split_vertices_upper_bound": 1630
+      },
+      {
+        "file": "rank_05.smd",
+        "bones": 58,
+        "triangles": 3368,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1712,
+        "split_vertices_upper_bound": 1712
+      },
+      {
+        "file": "rank_06.smd",
+        "bones": 58,
+        "triangles": 3516,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1794,
+        "split_vertices_upper_bound": 1794
+      },
+      {
+        "file": "rank_07.smd",
+        "bones": 58,
+        "triangles": 3344,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1696,
+        "split_vertices_upper_bound": 1696
+      },
+      {
+        "file": "rank_08.smd",
+        "bones": 58,
+        "triangles": 3492,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1778,
+        "split_vertices_upper_bound": 1778
+      },
+      {
+        "file": "rank_09.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2580,
+        "split_vertices_upper_bound": 3101
+      },
+      {
+        "file": "rank_10.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2544,
+        "split_vertices_upper_bound": 2987
+      },
+      {
+        "file": "rank_11.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2556,
+        "split_vertices_upper_bound": 3034
+      },
+      {
+        "file": "rank_12.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2568,
+        "split_vertices_upper_bound": 3069
+      },
+      {
+        "file": "rank_13.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2540,
+        "split_vertices_upper_bound": 2859
+      },
+      {
+        "file": "rank_14.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2552,
+        "split_vertices_upper_bound": 2899
+      },
+      {
+        "file": "rank_15.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2564,
+        "split_vertices_upper_bound": 2934
+      },
+      {
+        "file": "rank_16.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2572,
+        "split_vertices_upper_bound": 3353
+      }
+    ],
+    "export_zero_area_removed": {
+      "body.smd": 0,
+      "head.smd": 0,
+      "idle.smd": 0,
+      "physics.smd": 0,
+      "ragdoll.smd": 0,
+      "rank_00.smd": 0,
+      "rank_01.smd": 0,
+      "rank_02.smd": 0,
+      "rank_03.smd": 0,
+      "rank_04.smd": 0,
+      "rank_05.smd": 0,
+      "rank_06.smd": 0,
+      "rank_07.smd": 0,
+      "rank_08.smd": 0,
+      "rank_09.smd": 0,
+      "rank_10.smd": 0,
+      "rank_11.smd": 0,
+      "rank_12.smd": 0,
+      "rank_13.smd": 0,
+      "rank_14.smd": 0,
+      "rank_15.smd": 0,
+      "rank_16.smd": 0
+    },
+    "external_animation_models": [
+      "humans/male_shared.mdl",
+      "humans/male_ss.mdl",
+      "humans/male_gestures.mdl",
+      "humans/male_postures.mdl"
+    ],
+    "external_engine_textures": [
+      "Engine/eye-cornea"
+    ],
+    "compiled": false,
+    "production_ready": false,
+    "limits": "Local completeness and static checks only; external game assets resolved by the real installed compiler/game, runtime and articulation remain untested."
+  },
+  {
+    "qc": "modelsrc/humans/male_04/fg/parade/model.qc",
+    "folder": "modelsrc/humans/male_04/fg/parade",
+    "variant": "humans_male_04_fg_parade",
+    "modelname": "groennerland/humans/male_04/fg/parade.mdl",
+    "cdmaterials": "models/groennerland/humans/male_04/fg/parade/",
+    "local_inputs_complete": true,
+    "errors": [],
+    "warnings": [
+      "body.smd: UV-degenerate 128",
+      "All-state triangles exceed conservative 65536 review target, not a universal per-model hard limit"
+    ],
+    "local_files": [
+      "body.smd",
+      "face.vta",
+      "head.smd",
+      "idle.smd",
+      "model.qc",
+      "physics.smd",
+      "ragdoll.smd",
+      "rank_00.smd",
+      "rank_01.smd",
+      "rank_02.smd",
+      "rank_03.smd",
+      "rank_04.smd",
+      "rank_05.smd",
+      "rank_06.smd",
+      "rank_07.smd",
+      "rank_08.smd",
+      "rank_09.smd",
+      "rank_10.smd",
+      "rank_11.smd",
+      "rank_12.smd",
+      "rank_13.smd",
+      "rank_14.smd",
+      "rank_15.smd",
+      "rank_16.smd"
+    ],
+    "vta": {
+      "frames": 33,
+      "neutral_vertices": 1295,
+      "head_match_max": 0.0,
+      "max_animation_displacement": 1.0884734011326251,
+      "qc_frames_present": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ]
+    },
+    "bones": 58,
+    "physics_triangles": 280,
+    "mesh_reports": [
+      {
+        "file": "body.smd",
+        "bones": 58,
+        "triangles": 20011,
+        "materials": [
+          "palette",
+          "tex_04"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 128,
+        "nonfinite": 0,
+        "unique_positions": 10336,
+        "split_vertices_upper_bound": 16635
+      },
+      {
+        "file": "head.smd",
+        "bones": 58,
+        "triangles": 2133,
+        "materials": [
+          "eric_facemap",
+          "eyeball_l_blue",
+          "eyeball_r_blue",
+          "mouth"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1115,
+        "split_vertices_upper_bound": 1295
+      },
+      {
+        "file": "idle.smd",
+        "bones": 58,
+        "triangles": 0,
+        "materials": [],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0
+      },
+      {
+        "file": "physics.smd",
+        "bones": 58,
+        "triangles": 280,
+        "materials": [
+          "phy"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 280,
+        "nonfinite": 0,
+        "unique_positions": 178,
+        "split_vertices_upper_bound": 178
+      },
+      {
+        "file": "ragdoll.smd",
+        "bones": 58,
+        "triangles": 0,
+        "materials": [],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0
+      },
+      {
+        "file": "rank_00.smd",
+        "bones": 58,
+        "triangles": 3048,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1532,
+        "split_vertices_upper_bound": 1532
+      },
+      {
+        "file": "rank_01.smd",
+        "bones": 58,
+        "triangles": 3072,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1548,
+        "split_vertices_upper_bound": 1548
+      },
+      {
+        "file": "rank_02.smd",
+        "bones": 58,
+        "triangles": 3096,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1564,
+        "split_vertices_upper_bound": 1564
+      },
+      {
+        "file": "rank_03.smd",
+        "bones": 58,
+        "triangles": 3120,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1580,
+        "split_vertices_upper_bound": 1580
+      },
+      {
+        "file": "rank_04.smd",
+        "bones": 58,
+        "triangles": 3220,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1630,
+        "split_vertices_upper_bound": 1630
+      },
+      {
+        "file": "rank_05.smd",
+        "bones": 58,
+        "triangles": 3368,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1712,
+        "split_vertices_upper_bound": 1712
+      },
+      {
+        "file": "rank_06.smd",
+        "bones": 58,
+        "triangles": 3516,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1794,
+        "split_vertices_upper_bound": 1794
+      },
+      {
+        "file": "rank_07.smd",
+        "bones": 58,
+        "triangles": 3344,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1696,
+        "split_vertices_upper_bound": 1696
+      },
+      {
+        "file": "rank_08.smd",
+        "bones": 58,
+        "triangles": 3492,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1778,
+        "split_vertices_upper_bound": 1778
+      },
+      {
+        "file": "rank_09.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2580,
+        "split_vertices_upper_bound": 3101
+      },
+      {
+        "file": "rank_10.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2544,
+        "split_vertices_upper_bound": 2987
+      },
+      {
+        "file": "rank_11.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2556,
+        "split_vertices_upper_bound": 3034
+      },
+      {
+        "file": "rank_12.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2568,
+        "split_vertices_upper_bound": 3069
+      },
+      {
+        "file": "rank_13.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2540,
+        "split_vertices_upper_bound": 2859
+      },
+      {
+        "file": "rank_14.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2552,
+        "split_vertices_upper_bound": 2899
+      },
+      {
+        "file": "rank_15.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2564,
+        "split_vertices_upper_bound": 2934
+      },
+      {
+        "file": "rank_16.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2572,
+        "split_vertices_upper_bound": 3353
+      }
+    ],
+    "export_zero_area_removed": {
+      "body.smd": 0,
+      "head.smd": 0,
+      "idle.smd": 0,
+      "physics.smd": 0,
+      "ragdoll.smd": 0,
+      "rank_00.smd": 0,
+      "rank_01.smd": 0,
+      "rank_02.smd": 0,
+      "rank_03.smd": 0,
+      "rank_04.smd": 0,
+      "rank_05.smd": 0,
+      "rank_06.smd": 0,
+      "rank_07.smd": 0,
+      "rank_08.smd": 0,
+      "rank_09.smd": 0,
+      "rank_10.smd": 0,
+      "rank_11.smd": 0,
+      "rank_12.smd": 0,
+      "rank_13.smd": 0,
+      "rank_14.smd": 0,
+      "rank_15.smd": 0,
+      "rank_16.smd": 0
+    },
+    "external_animation_models": [
+      "humans/male_shared.mdl",
+      "humans/male_ss.mdl",
+      "humans/male_gestures.mdl",
+      "humans/male_postures.mdl"
+    ],
+    "external_engine_textures": [
+      "Engine/eye-cornea"
+    ],
+    "compiled": false,
+    "production_ready": false,
+    "limits": "Local completeness and static checks only; external game assets resolved by the real installed compiler/game, runtime and articulation remain untested."
+  },
+  {
+    "qc": "modelsrc/humans/male_04/orpo/office/model.qc",
+    "folder": "modelsrc/humans/male_04/orpo/office",
+    "variant": "humans_male_04_orpo_office",
+    "modelname": "groennerland/humans/male_04/orpo/office.mdl",
+    "cdmaterials": "models/groennerland/humans/male_04/orpo/office/",
+    "local_inputs_complete": true,
+    "errors": [],
+    "warnings": [
+      "All-state triangles exceed conservative 65536 review target, not a universal per-model hard limit"
+    ],
+    "local_files": [
+      "body.smd",
+      "face.vta",
+      "head.smd",
+      "idle.smd",
+      "model.qc",
+      "physics.smd",
+      "ragdoll.smd",
+      "rank_00.smd",
+      "rank_01.smd",
+      "rank_02.smd",
+      "rank_03.smd",
+      "rank_04.smd",
+      "rank_05.smd",
+      "rank_06.smd",
+      "rank_07.smd",
+      "rank_08.smd",
+      "rank_09.smd",
+      "rank_10.smd",
+      "rank_11.smd",
+      "rank_12.smd",
+      "rank_13.smd",
+      "rank_14.smd",
+      "rank_15.smd",
+      "rank_16.smd"
+    ],
+    "vta": {
+      "frames": 33,
+      "neutral_vertices": 1295,
+      "head_match_max": 0.0,
+      "max_animation_displacement": 1.0884734011326251,
+      "qc_frames_present": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ]
+    },
+    "bones": 58,
+    "physics_triangles": 280,
+    "mesh_reports": [
+      {
+        "file": "body.smd",
+        "bones": 58,
+        "triangles": 12347,
+        "materials": [
+          "palette",
+          "tex_00"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 6438,
+        "split_vertices_upper_bound": 10191
+      },
+      {
+        "file": "head.smd",
+        "bones": 58,
+        "triangles": 2133,
+        "materials": [
+          "eric_facemap",
+          "eyeball_l_blue",
+          "eyeball_r_blue",
+          "mouth"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1115,
+        "split_vertices_upper_bound": 1295
+      },
+      {
+        "file": "idle.smd",
+        "bones": 58,
+        "triangles": 0,
+        "materials": [],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0
+      },
+      {
+        "file": "physics.smd",
+        "bones": 58,
+        "triangles": 280,
+        "materials": [
+          "phy"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 280,
+        "nonfinite": 0,
+        "unique_positions": 178,
+        "split_vertices_upper_bound": 178
+      },
+      {
+        "file": "ragdoll.smd",
+        "bones": 58,
+        "triangles": 0,
+        "materials": [],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0
+      },
+      {
+        "file": "rank_00.smd",
+        "bones": 58,
+        "triangles": 3048,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1532,
+        "split_vertices_upper_bound": 1532
+      },
+      {
+        "file": "rank_01.smd",
+        "bones": 58,
+        "triangles": 3072,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1548,
+        "split_vertices_upper_bound": 1548
+      },
+      {
+        "file": "rank_02.smd",
+        "bones": 58,
+        "triangles": 3096,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1564,
+        "split_vertices_upper_bound": 1564
+      },
+      {
+        "file": "rank_03.smd",
+        "bones": 58,
+        "triangles": 3120,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1580,
+        "split_vertices_upper_bound": 1580
+      },
+      {
+        "file": "rank_04.smd",
+        "bones": 58,
+        "triangles": 3220,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1630,
+        "split_vertices_upper_bound": 1630
+      },
+      {
+        "file": "rank_05.smd",
+        "bones": 58,
+        "triangles": 3368,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1712,
+        "split_vertices_upper_bound": 1712
+      },
+      {
+        "file": "rank_06.smd",
+        "bones": 58,
+        "triangles": 3516,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1794,
+        "split_vertices_upper_bound": 1794
+      },
+      {
+        "file": "rank_07.smd",
+        "bones": 58,
+        "triangles": 3344,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1696,
+        "split_vertices_upper_bound": 1696
+      },
+      {
+        "file": "rank_08.smd",
+        "bones": 58,
+        "triangles": 3492,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1778,
+        "split_vertices_upper_bound": 1778
+      },
+      {
+        "file": "rank_09.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2580,
+        "split_vertices_upper_bound": 3101
+      },
+      {
+        "file": "rank_10.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2544,
+        "split_vertices_upper_bound": 2987
+      },
+      {
+        "file": "rank_11.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2556,
+        "split_vertices_upper_bound": 3034
+      },
+      {
+        "file": "rank_12.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2568,
+        "split_vertices_upper_bound": 3069
+      },
+      {
+        "file": "rank_13.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2540,
+        "split_vertices_upper_bound": 2859
+      },
+      {
+        "file": "rank_14.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2552,
+        "split_vertices_upper_bound": 2899
+      },
+      {
+        "file": "rank_15.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2564,
+        "split_vertices_upper_bound": 2934
+      },
+      {
+        "file": "rank_16.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2572,
+        "split_vertices_upper_bound": 3353
+      }
+    ],
+    "export_zero_area_removed": {
+      "body.smd": 0,
+      "head.smd": 0,
+      "idle.smd": 0,
+      "physics.smd": 0,
+      "ragdoll.smd": 0,
+      "rank_00.smd": 0,
+      "rank_01.smd": 0,
+      "rank_02.smd": 0,
+      "rank_03.smd": 0,
+      "rank_04.smd": 0,
+      "rank_05.smd": 0,
+      "rank_06.smd": 0,
+      "rank_07.smd": 0,
+      "rank_08.smd": 0,
+      "rank_09.smd": 0,
+      "rank_10.smd": 0,
+      "rank_11.smd": 0,
+      "rank_12.smd": 0,
+      "rank_13.smd": 0,
+      "rank_14.smd": 0,
+      "rank_15.smd": 0,
+      "rank_16.smd": 0
+    },
+    "external_animation_models": [
+      "humans/male_shared.mdl",
+      "humans/male_ss.mdl",
+      "humans/male_gestures.mdl",
+      "humans/male_postures.mdl"
+    ],
+    "external_engine_textures": [
+      "Engine/eye-cornea"
+    ],
+    "compiled": false,
+    "production_ready": false,
+    "limits": "Local completeness and static checks only; external game assets resolved by the real installed compiler/game, runtime and articulation remain untested."
+  },
+  {
+    "qc": "modelsrc/humans/male_04/orpo/parade/model.qc",
+    "folder": "modelsrc/humans/male_04/orpo/parade",
+    "variant": "humans_male_04_orpo_parade",
+    "modelname": "groennerland/humans/male_04/orpo/parade.mdl",
+    "cdmaterials": "models/groennerland/humans/male_04/orpo/parade/",
+    "local_inputs_complete": true,
+    "errors": [],
+    "warnings": [
+      "All-state triangles exceed conservative 65536 review target, not a universal per-model hard limit"
+    ],
+    "local_files": [
+      "body.smd",
+      "face.vta",
+      "head.smd",
+      "idle.smd",
+      "model.qc",
+      "physics.smd",
+      "ragdoll.smd",
+      "rank_00.smd",
+      "rank_01.smd",
+      "rank_02.smd",
+      "rank_03.smd",
+      "rank_04.smd",
+      "rank_05.smd",
+      "rank_06.smd",
+      "rank_07.smd",
+      "rank_08.smd",
+      "rank_09.smd",
+      "rank_10.smd",
+      "rank_11.smd",
+      "rank_12.smd",
+      "rank_13.smd",
+      "rank_14.smd",
+      "rank_15.smd",
+      "rank_16.smd"
+    ],
+    "vta": {
+      "frames": 33,
+      "neutral_vertices": 1295,
+      "head_match_max": 0.0,
+      "max_animation_displacement": 1.0884734011326251,
+      "qc_frames_present": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ]
+    },
+    "bones": 58,
+    "physics_triangles": 280,
+    "mesh_reports": [
+      {
+        "file": "body.smd",
+        "bones": 58,
+        "triangles": 18859,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 9760,
+        "split_vertices_upper_bound": 15969
+      },
+      {
+        "file": "head.smd",
+        "bones": 58,
+        "triangles": 2133,
+        "materials": [
+          "eric_facemap",
+          "eyeball_l_blue",
+          "eyeball_r_blue",
+          "mouth"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1115,
+        "split_vertices_upper_bound": 1295
+      },
+      {
+        "file": "idle.smd",
+        "bones": 58,
+        "triangles": 0,
+        "materials": [],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0
+      },
+      {
+        "file": "physics.smd",
+        "bones": 58,
+        "triangles": 280,
+        "materials": [
+          "phy"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 280,
+        "nonfinite": 0,
+        "unique_positions": 178,
+        "split_vertices_upper_bound": 178
+      },
+      {
+        "file": "ragdoll.smd",
+        "bones": 58,
+        "triangles": 0,
+        "materials": [],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0
+      },
+      {
+        "file": "rank_00.smd",
+        "bones": 58,
+        "triangles": 3048,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1532,
+        "split_vertices_upper_bound": 1532
+      },
+      {
+        "file": "rank_01.smd",
+        "bones": 58,
+        "triangles": 3072,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1548,
+        "split_vertices_upper_bound": 1548
+      },
+      {
+        "file": "rank_02.smd",
+        "bones": 58,
+        "triangles": 3096,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1564,
+        "split_vertices_upper_bound": 1564
+      },
+      {
+        "file": "rank_03.smd",
+        "bones": 58,
+        "triangles": 3120,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1580,
+        "split_vertices_upper_bound": 1580
+      },
+      {
+        "file": "rank_04.smd",
+        "bones": 58,
+        "triangles": 3220,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1630,
+        "split_vertices_upper_bound": 1630
+      },
+      {
+        "file": "rank_05.smd",
+        "bones": 58,
+        "triangles": 3368,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1712,
+        "split_vertices_upper_bound": 1712
+      },
+      {
+        "file": "rank_06.smd",
+        "bones": 58,
+        "triangles": 3516,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1794,
+        "split_vertices_upper_bound": 1794
+      },
+      {
+        "file": "rank_07.smd",
+        "bones": 58,
+        "triangles": 3344,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1696,
+        "split_vertices_upper_bound": 1696
+      },
+      {
+        "file": "rank_08.smd",
+        "bones": 58,
+        "triangles": 3492,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1778,
+        "split_vertices_upper_bound": 1778
+      },
+      {
+        "file": "rank_09.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2580,
+        "split_vertices_upper_bound": 3101
+      },
+      {
+        "file": "rank_10.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2544,
+        "split_vertices_upper_bound": 2987
+      },
+      {
+        "file": "rank_11.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2556,
+        "split_vertices_upper_bound": 3034
+      },
+      {
+        "file": "rank_12.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2568,
+        "split_vertices_upper_bound": 3069
+      },
+      {
+        "file": "rank_13.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2540,
+        "split_vertices_upper_bound": 2859
+      },
+      {
+        "file": "rank_14.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2552,
+        "split_vertices_upper_bound": 2899
+      },
+      {
+        "file": "rank_15.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2564,
+        "split_vertices_upper_bound": 2934
+      },
+      {
+        "file": "rank_16.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2572,
+        "split_vertices_upper_bound": 3353
+      }
+    ],
+    "export_zero_area_removed": {
+      "body.smd": 0,
+      "head.smd": 0,
+      "idle.smd": 0,
+      "physics.smd": 0,
+      "ragdoll.smd": 0,
+      "rank_00.smd": 0,
+      "rank_01.smd": 0,
+      "rank_02.smd": 0,
+      "rank_03.smd": 0,
+      "rank_04.smd": 0,
+      "rank_05.smd": 0,
+      "rank_06.smd": 0,
+      "rank_07.smd": 0,
+      "rank_08.smd": 0,
+      "rank_09.smd": 0,
+      "rank_10.smd": 0,
+      "rank_11.smd": 0,
+      "rank_12.smd": 0,
+      "rank_13.smd": 0,
+      "rank_14.smd": 0,
+      "rank_15.smd": 0,
+      "rank_16.smd": 0
+    },
+    "external_animation_models": [
+      "humans/male_shared.mdl",
+      "humans/male_ss.mdl",
+      "humans/male_gestures.mdl",
+      "humans/male_postures.mdl"
+    ],
+    "external_engine_textures": [
+      "Engine/eye-cornea"
+    ],
+    "compiled": false,
+    "production_ready": false,
+    "limits": "Local completeness and static checks only; external game assets resolved by the real installed compiler/game, runtime and articulation remain untested."
+  },
+  {
+    "qc": "modelsrc/humans/male_04/sec/office/model.qc",
+    "folder": "modelsrc/humans/male_04/sec/office",
+    "variant": "humans_male_04_sec_office",
+    "modelname": "groennerland/humans/male_04/sec/office.mdl",
+    "cdmaterials": "models/groennerland/humans/male_04/sec/office/",
+    "local_inputs_complete": true,
+    "errors": [],
+    "warnings": [
+      "All-state triangles exceed conservative 65536 review target, not a universal per-model hard limit"
+    ],
+    "local_files": [
+      "body.smd",
+      "face.vta",
+      "head.smd",
+      "idle.smd",
+      "model.qc",
+      "physics.smd",
+      "ragdoll.smd",
+      "rank_00.smd",
+      "rank_01.smd",
+      "rank_02.smd",
+      "rank_03.smd",
+      "rank_04.smd",
+      "rank_05.smd",
+      "rank_06.smd",
+      "rank_07.smd",
+      "rank_08.smd",
+      "rank_09.smd",
+      "rank_10.smd",
+      "rank_11.smd",
+      "rank_12.smd",
+      "rank_13.smd",
+      "rank_14.smd",
+      "rank_15.smd",
+      "rank_16.smd"
+    ],
+    "vta": {
+      "frames": 33,
+      "neutral_vertices": 1295,
+      "head_match_max": 0.0,
+      "max_animation_displacement": 1.0884734011326251,
+      "qc_frames_present": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ]
+    },
+    "bones": 58,
+    "physics_triangles": 280,
+    "mesh_reports": [
+      {
+        "file": "body.smd",
+        "bones": 58,
+        "triangles": 12347,
+        "materials": [
+          "palette",
+          "tex_00"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 6438,
+        "split_vertices_upper_bound": 10191
+      },
+      {
+        "file": "head.smd",
+        "bones": 58,
+        "triangles": 2133,
+        "materials": [
+          "eric_facemap",
+          "eyeball_l_blue",
+          "eyeball_r_blue",
+          "mouth"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1115,
+        "split_vertices_upper_bound": 1295
+      },
+      {
+        "file": "idle.smd",
+        "bones": 58,
+        "triangles": 0,
+        "materials": [],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0
+      },
+      {
+        "file": "physics.smd",
+        "bones": 58,
+        "triangles": 280,
+        "materials": [
+          "phy"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 280,
+        "nonfinite": 0,
+        "unique_positions": 178,
+        "split_vertices_upper_bound": 178
+      },
+      {
+        "file": "ragdoll.smd",
+        "bones": 58,
+        "triangles": 0,
+        "materials": [],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0
+      },
+      {
+        "file": "rank_00.smd",
+        "bones": 58,
+        "triangles": 3048,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1532,
+        "split_vertices_upper_bound": 1532
+      },
+      {
+        "file": "rank_01.smd",
+        "bones": 58,
+        "triangles": 3072,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1548,
+        "split_vertices_upper_bound": 1548
+      },
+      {
+        "file": "rank_02.smd",
+        "bones": 58,
+        "triangles": 3096,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1564,
+        "split_vertices_upper_bound": 1564
+      },
+      {
+        "file": "rank_03.smd",
+        "bones": 58,
+        "triangles": 3120,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1580,
+        "split_vertices_upper_bound": 1580
+      },
+      {
+        "file": "rank_04.smd",
+        "bones": 58,
+        "triangles": 3220,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1630,
+        "split_vertices_upper_bound": 1630
+      },
+      {
+        "file": "rank_05.smd",
+        "bones": 58,
+        "triangles": 3368,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1712,
+        "split_vertices_upper_bound": 1712
+      },
+      {
+        "file": "rank_06.smd",
+        "bones": 58,
+        "triangles": 3516,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1794,
+        "split_vertices_upper_bound": 1794
+      },
+      {
+        "file": "rank_07.smd",
+        "bones": 58,
+        "triangles": 3344,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1696,
+        "split_vertices_upper_bound": 1696
+      },
+      {
+        "file": "rank_08.smd",
+        "bones": 58,
+        "triangles": 3492,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1778,
+        "split_vertices_upper_bound": 1778
+      },
+      {
+        "file": "rank_09.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2580,
+        "split_vertices_upper_bound": 3101
+      },
+      {
+        "file": "rank_10.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2544,
+        "split_vertices_upper_bound": 2987
+      },
+      {
+        "file": "rank_11.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2556,
+        "split_vertices_upper_bound": 3034
+      },
+      {
+        "file": "rank_12.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2568,
+        "split_vertices_upper_bound": 3069
+      },
+      {
+        "file": "rank_13.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2540,
+        "split_vertices_upper_bound": 2859
+      },
+      {
+        "file": "rank_14.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2552,
+        "split_vertices_upper_bound": 2899
+      },
+      {
+        "file": "rank_15.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2564,
+        "split_vertices_upper_bound": 2934
+      },
+      {
+        "file": "rank_16.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2572,
+        "split_vertices_upper_bound": 3353
+      }
+    ],
+    "export_zero_area_removed": {
+      "body.smd": 0,
+      "head.smd": 0,
+      "idle.smd": 0,
+      "physics.smd": 0,
+      "ragdoll.smd": 0,
+      "rank_00.smd": 0,
+      "rank_01.smd": 0,
+      "rank_02.smd": 0,
+      "rank_03.smd": 0,
+      "rank_04.smd": 0,
+      "rank_05.smd": 0,
+      "rank_06.smd": 0,
+      "rank_07.smd": 0,
+      "rank_08.smd": 0,
+      "rank_09.smd": 0,
+      "rank_10.smd": 0,
+      "rank_11.smd": 0,
+      "rank_12.smd": 0,
+      "rank_13.smd": 0,
+      "rank_14.smd": 0,
+      "rank_15.smd": 0,
+      "rank_16.smd": 0
+    },
+    "external_animation_models": [
+      "humans/male_shared.mdl",
+      "humans/male_ss.mdl",
+      "humans/male_gestures.mdl",
+      "humans/male_postures.mdl"
+    ],
+    "external_engine_textures": [
+      "Engine/eye-cornea"
+    ],
+    "compiled": false,
+    "production_ready": false,
+    "limits": "Local completeness and static checks only; external game assets resolved by the real installed compiler/game, runtime and articulation remain untested."
+  },
+  {
+    "qc": "modelsrc/humans/male_04/sec/parade/model.qc",
+    "folder": "modelsrc/humans/male_04/sec/parade",
+    "variant": "humans_male_04_sec_parade",
+    "modelname": "groennerland/humans/male_04/sec/parade.mdl",
+    "cdmaterials": "models/groennerland/humans/male_04/sec/parade/",
+    "local_inputs_complete": true,
+    "errors": [],
+    "warnings": [
+      "All-state triangles exceed conservative 65536 review target, not a universal per-model hard limit"
+    ],
+    "local_files": [
+      "body.smd",
+      "face.vta",
+      "head.smd",
+      "idle.smd",
+      "model.qc",
+      "physics.smd",
+      "ragdoll.smd",
+      "rank_00.smd",
+      "rank_01.smd",
+      "rank_02.smd",
+      "rank_03.smd",
+      "rank_04.smd",
+      "rank_05.smd",
+      "rank_06.smd",
+      "rank_07.smd",
+      "rank_08.smd",
+      "rank_09.smd",
+      "rank_10.smd",
+      "rank_11.smd",
+      "rank_12.smd",
+      "rank_13.smd",
+      "rank_14.smd",
+      "rank_15.smd",
+      "rank_16.smd"
+    ],
+    "vta": {
+      "frames": 33,
+      "neutral_vertices": 1295,
+      "head_match_max": 0.0,
+      "max_animation_displacement": 1.0884734011326251,
+      "qc_frames_present": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ]
+    },
+    "bones": 58,
+    "physics_triangles": 280,
+    "mesh_reports": [
+      {
+        "file": "body.smd",
+        "bones": 58,
+        "triangles": 18859,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 9760,
+        "split_vertices_upper_bound": 15969
+      },
+      {
+        "file": "head.smd",
+        "bones": 58,
+        "triangles": 2133,
+        "materials": [
+          "eric_facemap",
+          "eyeball_l_blue",
+          "eyeball_r_blue",
+          "mouth"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1115,
+        "split_vertices_upper_bound": 1295
+      },
+      {
+        "file": "idle.smd",
+        "bones": 58,
+        "triangles": 0,
+        "materials": [],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0
+      },
+      {
+        "file": "physics.smd",
+        "bones": 58,
+        "triangles": 280,
+        "materials": [
+          "phy"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 280,
+        "nonfinite": 0,
+        "unique_positions": 178,
+        "split_vertices_upper_bound": 178
+      },
+      {
+        "file": "ragdoll.smd",
+        "bones": 58,
+        "triangles": 0,
+        "materials": [],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0
+      },
+      {
+        "file": "rank_00.smd",
+        "bones": 58,
+        "triangles": 3048,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1532,
+        "split_vertices_upper_bound": 1532
+      },
+      {
+        "file": "rank_01.smd",
+        "bones": 58,
+        "triangles": 3072,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1548,
+        "split_vertices_upper_bound": 1548
+      },
+      {
+        "file": "rank_02.smd",
+        "bones": 58,
+        "triangles": 3096,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1564,
+        "split_vertices_upper_bound": 1564
+      },
+      {
+        "file": "rank_03.smd",
+        "bones": 58,
+        "triangles": 3120,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1580,
+        "split_vertices_upper_bound": 1580
+      },
+      {
+        "file": "rank_04.smd",
+        "bones": 58,
+        "triangles": 3220,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1630,
+        "split_vertices_upper_bound": 1630
+      },
+      {
+        "file": "rank_05.smd",
+        "bones": 58,
+        "triangles": 3368,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1712,
+        "split_vertices_upper_bound": 1712
+      },
+      {
+        "file": "rank_06.smd",
+        "bones": 58,
+        "triangles": 3516,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1794,
+        "split_vertices_upper_bound": 1794
+      },
+      {
+        "file": "rank_07.smd",
+        "bones": 58,
+        "triangles": 3344,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1696,
+        "split_vertices_upper_bound": 1696
+      },
+      {
+        "file": "rank_08.smd",
+        "bones": 58,
+        "triangles": 3492,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1778,
+        "split_vertices_upper_bound": 1778
+      },
+      {
+        "file": "rank_09.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2580,
+        "split_vertices_upper_bound": 3101
+      },
+      {
+        "file": "rank_10.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2544,
+        "split_vertices_upper_bound": 2987
+      },
+      {
+        "file": "rank_11.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2556,
+        "split_vertices_upper_bound": 3034
+      },
+      {
+        "file": "rank_12.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2568,
+        "split_vertices_upper_bound": 3069
+      },
+      {
+        "file": "rank_13.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2540,
+        "split_vertices_upper_bound": 2859
+      },
+      {
+        "file": "rank_14.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2552,
+        "split_vertices_upper_bound": 2899
+      },
+      {
+        "file": "rank_15.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2564,
+        "split_vertices_upper_bound": 2934
+      },
+      {
+        "file": "rank_16.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2572,
+        "split_vertices_upper_bound": 3353
+      }
+    ],
+    "export_zero_area_removed": {
+      "body.smd": 0,
+      "head.smd": 0,
+      "idle.smd": 0,
+      "physics.smd": 0,
+      "ragdoll.smd": 0,
+      "rank_00.smd": 0,
+      "rank_01.smd": 0,
+      "rank_02.smd": 0,
+      "rank_03.smd": 0,
+      "rank_04.smd": 0,
+      "rank_05.smd": 0,
+      "rank_06.smd": 0,
+      "rank_07.smd": 0,
+      "rank_08.smd": 0,
+      "rank_09.smd": 0,
+      "rank_10.smd": 0,
+      "rank_11.smd": 0,
+      "rank_12.smd": 0,
+      "rank_13.smd": 0,
+      "rank_14.smd": 0,
+      "rank_15.smd": 0,
+      "rank_16.smd": 0
+    },
+    "external_animation_models": [
+      "humans/male_shared.mdl",
+      "humans/male_ss.mdl",
+      "humans/male_gestures.mdl",
+      "humans/male_postures.mdl"
+    ],
+    "external_engine_textures": [
+      "Engine/eye-cornea"
+    ],
+    "compiled": false,
+    "production_ready": false,
+    "limits": "Local completeness and static checks only; external game assets resolved by the real installed compiler/game, runtime and articulation remain untested."
+  },
+  {
+    "qc": "modelsrc/humans/male_07/fg/parade/model.qc",
+    "folder": "modelsrc/humans/male_07/fg/parade",
+    "variant": "humans_male_07_fg_parade",
+    "modelname": "groennerland/humans/male_07/fg/parade.mdl",
+    "cdmaterials": "models/groennerland/humans/male_07/fg/parade/",
+    "local_inputs_complete": true,
+    "errors": [],
+    "warnings": [
+      "body.smd: UV-degenerate 128",
+      "All-state triangles exceed conservative 65536 review target, not a universal per-model hard limit"
+    ],
+    "local_files": [
+      "body.smd",
+      "face.vta",
+      "head.smd",
+      "idle.smd",
+      "model.qc",
+      "physics.smd",
+      "ragdoll.smd",
+      "rank_00.smd",
+      "rank_01.smd",
+      "rank_02.smd",
+      "rank_03.smd",
+      "rank_04.smd",
+      "rank_05.smd",
+      "rank_06.smd",
+      "rank_07.smd",
+      "rank_08.smd",
+      "rank_09.smd",
+      "rank_10.smd",
+      "rank_11.smd",
+      "rank_12.smd",
+      "rank_13.smd",
+      "rank_14.smd",
+      "rank_15.smd",
+      "rank_16.smd"
+    ],
+    "vta": {
+      "frames": 31,
+      "neutral_vertices": 1235,
+      "head_match_max": 0.0,
+      "max_animation_displacement": 0.7630410853648684,
+      "qc_frames_present": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ]
+    },
+    "bones": 58,
+    "physics_triangles": 280,
+    "mesh_reports": [
+      {
+        "file": "body.smd",
+        "bones": 58,
+        "triangles": 20011,
+        "materials": [
+          "palette",
+          "tex_04"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 128,
+        "nonfinite": 0,
+        "unique_positions": 10336,
+        "split_vertices_upper_bound": 16635
+      },
+      {
+        "file": "head.smd",
+        "bones": 58,
+        "triangles": 2061,
+        "materials": [
+          "eyeball_l",
+          "eyeball_r",
+          "mike_facemap",
+          "mouth"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1082,
+        "split_vertices_upper_bound": 1235
+      },
+      {
+        "file": "idle.smd",
+        "bones": 58,
+        "triangles": 0,
+        "materials": [],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0
+      },
+      {
+        "file": "physics.smd",
+        "bones": 58,
+        "triangles": 280,
+        "materials": [
+          "phy"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 280,
+        "nonfinite": 0,
+        "unique_positions": 178,
+        "split_vertices_upper_bound": 178
+      },
+      {
+        "file": "ragdoll.smd",
+        "bones": 58,
+        "triangles": 0,
+        "materials": [],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0
+      },
+      {
+        "file": "rank_00.smd",
+        "bones": 58,
+        "triangles": 3048,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1532,
+        "split_vertices_upper_bound": 1532
+      },
+      {
+        "file": "rank_01.smd",
+        "bones": 58,
+        "triangles": 3072,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1548,
+        "split_vertices_upper_bound": 1548
+      },
+      {
+        "file": "rank_02.smd",
+        "bones": 58,
+        "triangles": 3096,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1564,
+        "split_vertices_upper_bound": 1564
+      },
+      {
+        "file": "rank_03.smd",
+        "bones": 58,
+        "triangles": 3120,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1580,
+        "split_vertices_upper_bound": 1580
+      },
+      {
+        "file": "rank_04.smd",
+        "bones": 58,
+        "triangles": 3220,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1630,
+        "split_vertices_upper_bound": 1630
+      },
+      {
+        "file": "rank_05.smd",
+        "bones": 58,
+        "triangles": 3368,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1712,
+        "split_vertices_upper_bound": 1712
+      },
+      {
+        "file": "rank_06.smd",
+        "bones": 58,
+        "triangles": 3516,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1794,
+        "split_vertices_upper_bound": 1794
+      },
+      {
+        "file": "rank_07.smd",
+        "bones": 58,
+        "triangles": 3344,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1696,
+        "split_vertices_upper_bound": 1696
+      },
+      {
+        "file": "rank_08.smd",
+        "bones": 58,
+        "triangles": 3492,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1778,
+        "split_vertices_upper_bound": 1778
+      },
+      {
+        "file": "rank_09.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2580,
+        "split_vertices_upper_bound": 3101
+      },
+      {
+        "file": "rank_10.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2544,
+        "split_vertices_upper_bound": 2987
+      },
+      {
+        "file": "rank_11.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2556,
+        "split_vertices_upper_bound": 3034
+      },
+      {
+        "file": "rank_12.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2568,
+        "split_vertices_upper_bound": 3069
+      },
+      {
+        "file": "rank_13.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2540,
+        "split_vertices_upper_bound": 2859
+      },
+      {
+        "file": "rank_14.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2552,
+        "split_vertices_upper_bound": 2899
+      },
+      {
+        "file": "rank_15.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2564,
+        "split_vertices_upper_bound": 2934
+      },
+      {
+        "file": "rank_16.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2572,
+        "split_vertices_upper_bound": 3353
+      }
+    ],
+    "export_zero_area_removed": {
+      "body.smd": 0,
+      "head.smd": 0,
+      "idle.smd": 0,
+      "physics.smd": 0,
+      "ragdoll.smd": 0,
+      "rank_00.smd": 0,
+      "rank_01.smd": 0,
+      "rank_02.smd": 0,
+      "rank_03.smd": 0,
+      "rank_04.smd": 0,
+      "rank_05.smd": 0,
+      "rank_06.smd": 0,
+      "rank_07.smd": 0,
+      "rank_08.smd": 0,
+      "rank_09.smd": 0,
+      "rank_10.smd": 0,
+      "rank_11.smd": 0,
+      "rank_12.smd": 0,
+      "rank_13.smd": 0,
+      "rank_14.smd": 0,
+      "rank_15.smd": 0,
+      "rank_16.smd": 0
+    },
+    "external_animation_models": [
+      "humans/male_shared.mdl",
+      "humans/male_ss.mdl",
+      "humans/male_gestures.mdl",
+      "humans/male_postures.mdl"
+    ],
+    "external_engine_textures": [
+      "Engine/eye-cornea"
+    ],
+    "compiled": false,
+    "production_ready": false,
+    "limits": "Local completeness and static checks only; external game assets resolved by the real installed compiler/game, runtime and articulation remain untested."
+  },
+  {
+    "qc": "modelsrc/humans/male_09/fg/parade/model.qc",
+    "folder": "modelsrc/humans/male_09/fg/parade",
+    "variant": "humans_male_09_fg_parade",
+    "modelname": "groennerland/humans/male_09/fg/parade.mdl",
+    "cdmaterials": "models/groennerland/humans/male_09/fg/parade/",
+    "local_inputs_complete": true,
+    "errors": [],
+    "warnings": [
+      "body.smd: UV-degenerate 128",
+      "All-state triangles exceed conservative 65536 review target, not a universal per-model hard limit"
+    ],
+    "local_files": [
+      "body.smd",
+      "face.vta",
+      "head.smd",
+      "idle.smd",
+      "model.qc",
+      "physics.smd",
+      "ragdoll.smd",
+      "rank_00.smd",
+      "rank_01.smd",
+      "rank_02.smd",
+      "rank_03.smd",
+      "rank_04.smd",
+      "rank_05.smd",
+      "rank_06.smd",
+      "rank_07.smd",
+      "rank_08.smd",
+      "rank_09.smd",
+      "rank_10.smd",
+      "rank_11.smd",
+      "rank_12.smd",
+      "rank_13.smd",
+      "rank_14.smd",
+      "rank_15.smd",
+      "rank_16.smd"
+    ],
+    "vta": {
+      "frames": 33,
+      "neutral_vertices": 1353,
+      "head_match_max": 0.0,
+      "max_animation_displacement": 1.160586930280408,
+      "qc_frames_present": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ]
+    },
+    "bones": 58,
+    "physics_triangles": 280,
+    "mesh_reports": [
+      {
+        "file": "body.smd",
+        "bones": 58,
+        "triangles": 20011,
+        "materials": [
+          "palette",
+          "tex_04"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 128,
+        "nonfinite": 0,
+        "unique_positions": 10336,
+        "split_vertices_upper_bound": 16635
+      },
+      {
+        "file": "head.smd",
+        "bones": 58,
+        "triangles": 2225,
+        "materials": [
+          "erdim_facemap",
+          "eyeball_l_blue-yellow",
+          "eyeball_r_blue-yellow",
+          "mouth"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1163,
+        "split_vertices_upper_bound": 1353
+      },
+      {
+        "file": "idle.smd",
+        "bones": 58,
+        "triangles": 0,
+        "materials": [],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0
+      },
+      {
+        "file": "physics.smd",
+        "bones": 58,
+        "triangles": 280,
+        "materials": [
+          "phy"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 280,
+        "nonfinite": 0,
+        "unique_positions": 178,
+        "split_vertices_upper_bound": 178
+      },
+      {
+        "file": "ragdoll.smd",
+        "bones": 58,
+        "triangles": 0,
+        "materials": [],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0
+      },
+      {
+        "file": "rank_00.smd",
+        "bones": 58,
+        "triangles": 3048,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1532,
+        "split_vertices_upper_bound": 1532
+      },
+      {
+        "file": "rank_01.smd",
+        "bones": 58,
+        "triangles": 3072,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1548,
+        "split_vertices_upper_bound": 1548
+      },
+      {
+        "file": "rank_02.smd",
+        "bones": 58,
+        "triangles": 3096,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1564,
+        "split_vertices_upper_bound": 1564
+      },
+      {
+        "file": "rank_03.smd",
+        "bones": 58,
+        "triangles": 3120,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1580,
+        "split_vertices_upper_bound": 1580
+      },
+      {
+        "file": "rank_04.smd",
+        "bones": 58,
+        "triangles": 3220,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1630,
+        "split_vertices_upper_bound": 1630
+      },
+      {
+        "file": "rank_05.smd",
+        "bones": 58,
+        "triangles": 3368,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1712,
+        "split_vertices_upper_bound": 1712
+      },
+      {
+        "file": "rank_06.smd",
+        "bones": 58,
+        "triangles": 3516,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1794,
+        "split_vertices_upper_bound": 1794
+      },
+      {
+        "file": "rank_07.smd",
+        "bones": 58,
+        "triangles": 3344,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1696,
+        "split_vertices_upper_bound": 1696
+      },
+      {
+        "file": "rank_08.smd",
+        "bones": 58,
+        "triangles": 3492,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 1778,
+        "split_vertices_upper_bound": 1778
+      },
+      {
+        "file": "rank_09.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2580,
+        "split_vertices_upper_bound": 3101
+      },
+      {
+        "file": "rank_10.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2544,
+        "split_vertices_upper_bound": 2987
+      },
+      {
+        "file": "rank_11.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2556,
+        "split_vertices_upper_bound": 3034
+      },
+      {
+        "file": "rank_12.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2568,
+        "split_vertices_upper_bound": 3069
+      },
+      {
+        "file": "rank_13.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2540,
+        "split_vertices_upper_bound": 2859
+      },
+      {
+        "file": "rank_14.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2552,
+        "split_vertices_upper_bound": 2899
+      },
+      {
+        "file": "rank_15.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2564,
+        "split_vertices_upper_bound": 2934
+      },
+      {
+        "file": "rank_16.smd",
+        "bones": 58,
+        "triangles": 4800,
+        "materials": [
+          "palette"
+        ],
+        "bad_weights": 0,
+        "bad_bone_indices": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "nonfinite": 0,
+        "unique_positions": 2572,
+        "split_vertices_upper_bound": 3353
+      }
+    ],
+    "export_zero_area_removed": {
+      "body.smd": 0,
+      "head.smd": 0,
+      "idle.smd": 0,
+      "physics.smd": 0,
+      "ragdoll.smd": 0,
+      "rank_00.smd": 0,
+      "rank_01.smd": 0,
+      "rank_02.smd": 0,
+      "rank_03.smd": 0,
+      "rank_04.smd": 0,
+      "rank_05.smd": 0,
+      "rank_06.smd": 0,
+      "rank_07.smd": 0,
+      "rank_08.smd": 0,
+      "rank_09.smd": 0,
+      "rank_10.smd": 0,
+      "rank_11.smd": 0,
+      "rank_12.smd": 0,
+      "rank_13.smd": 0,
+      "rank_14.smd": 0,
+      "rank_15.smd": 0,
+      "rank_16.smd": 0
+    },
+    "external_animation_models": [
+      "humans/male_shared.mdl",
+      "humans/male_ss.mdl",
+      "humans/male_gestures.mdl",
+      "humans/male_postures.mdl"
+    ],
+    "external_engine_textures": [
+      "Engine/eye-cornea"
+    ],
+    "compiled": false,
+    "production_ready": false,
+    "limits": "Local completeness and static checks only; external game assets resolved by the real installed compiler/game, runtime and articulation remain untested."
+  }
+]

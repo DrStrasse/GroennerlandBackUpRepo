@@ -1,0 +1,99 @@
+{
+  "variant": "urban",
+  "source": "design/v15/cyborg_core_field.blend",
+  "new_equipment_objects": 36,
+  "mounts": [
+    {
+      "name": "cell_A",
+      "bone": "NPCMedium-Spine2",
+      "support_point": [
+        -2.6500000953674316,
+        8.706222534179688,
+        52.0
+      ],
+      "dock_embed": 0.06,
+      "back": true
+    },
+    {
+      "name": "cell_B",
+      "bone": "NPCMedium-Spine2",
+      "support_point": [
+        2.6500000953674316,
+        8.706241607666016,
+        52.0
+      ],
+      "dock_embed": 0.06,
+      "back": true
+    },
+    {
+      "name": "encrypted_radio",
+      "bone": "NPCMedium-Spine3",
+      "support_point": [
+        -6.0,
+        6.513660430908203,
+        58.0
+      ],
+      "dock_embed": 0.06,
+      "back": true
+    },
+    {
+      "name": "portable_terminal",
+      "bone": "NPCMedium-R-Thigh",
+      "support_point": [
+        -5.800000190734863,
+        -6.186485290527344,
+        34.5
+      ],
+      "dock_embed": 0.06,
+      "back": false
+    },
+    {
+      "name": "reserve_power",
+      "bone": "NPCMedium-Pelvis",
+      "support_point": [
+        6.400000095367432,
+        -4.155387878417969,
+        41.20000076293945
+      ],
+      "dock_embed": 0.06,
+      "back": false
+    },
+    {
+      "name": "service_terminal",
+      "bone": "NPCMedium-Spine2",
+      "support_point": [
+        -3.0,
+        -9.999996185302734,
+        55.20000076293945
+      ],
+      "dock_embed": 0.06,
+      "back": false
+    },
+    {
+      "name": "optical_sensor",
+      "bone": "NPCMedium-Head",
+      "support_point": [
+        2.5,
+        -4.307838439941406,
+        68.5
+      ],
+      "dock_embed": 0.06,
+      "back": false
+    }
+  ],
+  "bad_weights": 0,
+  "common_skeleton_bones": 75,
+  "gear_groups": [
+    "power",
+    "radio",
+    "sensors",
+    "service",
+    "terminal"
+  ],
+  "compiled": false,
+  "not_validated": [
+    "Equipment articulation/cable behavior in motion",
+    "Source compiler and game",
+    "Final LOD/normal baking"
+  ]
+}

@@ -1,0 +1,17 @@
+V16_HUMAN_ASSEMBLED male04_army_field 33 0.4577548966658805
+V16_HUMAN_ASSEMBLED male04_army_office 33 3.942272243376362e-05
+V16_HUMAN_ASSEMBLED male04_army_parade 33 3.942272243376362e-05
+V16_HUMAN_ASSEMBLED male04_fg_office 33 3.942272243376362e-05
+V16_HUMAN_ASSEMBLED male04_fg_parade 33 3.942272243376362e-05
+V16_HUMAN_ASSEMBLED male04_orpo_office 33 3.942272243376362e-05
+V16_HUMAN_ASSEMBLED male04_orpo_parade 33 3.942272243376362e-05
+V16_HUMAN_ASSEMBLED male04_sec_office 33 3.942272243376362e-05
+V16_HUMAN_ASSEMBLED male04_sec_parade 33 3.942272243376362e-05
+Traceback (most recent call last):
+  File "/home/user/scripts/assemble_clean_humans_v16.py", line 32, in <module>
+    before=np.array([list(map(float,v[1:4])) for v in oldface]);after=np.array([list(map(float,v[1:4])) for _,vs in head['triangles'] for v in vs]);head_error=max(cKDTree(before).query(after)[0]);assert head_error<.001 or row['variant']=='male04_army_field',('Native head does not match current master export',row['variant'],head_error)
+                                                                                                                                                                                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('Native head does not match current master export', 'male07_fg_parade', np.float64(1.644229445903914))
+V16_HUMAN_ASSEMBLED male07_fg_parade 31 2.9200534411958407e-05
+V16_HUMAN_ASSEMBLED male09_fg_parade 33 5.680206993634766e-05
+V16_CLEAN_HUMANS_COMPLETE 11

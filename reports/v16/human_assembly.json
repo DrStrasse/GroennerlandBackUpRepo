@@ -1,0 +1,749 @@
+[
+  {
+    "variant": "male04_army_field",
+    "folder": "modelsrc/humans/male_04/army/field",
+    "source_head": "decompiled/male04_dec",
+    "current_master_head_match_max": 0.4577548966658805,
+    "native_head_restored_for_vta": true,
+    "vta": {
+      "original_non_head_reference_vertices_excluded": 24479,
+      "frames": 33,
+      "neutral_vertices": 1295,
+      "original_reference_match_max": 0,
+      "current_head_reference_match_max": 6.969528719443507e-10
+    },
+    "materials": {
+      "copied": [
+        "eric_facemap.vtf",
+        "eric_facemap_n.vtf",
+        "eye-iris-blue.vtf",
+        "eye-reflection-cubemap-.vtf",
+        "eyeball_l_ambient.vtf",
+        "eyeball_r_ambient.vtf",
+        "mouth.vtf"
+      ],
+      "engine_dependencies": [
+        "engine/eye-cornea"
+      ]
+    },
+    "files": [
+      "body.smd",
+      "face.vta",
+      "head.smd",
+      "idle.smd",
+      "model.qc",
+      "part_belt.smd",
+      "part_gear.smd",
+      "part_helmet.smd",
+      "part_knee.smd",
+      "part_vest.smd",
+      "physics.smd",
+      "ragdoll.smd"
+    ],
+    "external_animation_models": [
+      "humans/male_shared.mdl",
+      "humans/male_ss.mdl",
+      "humans/male_gestures.mdl",
+      "humans/male_postures.mdl"
+    ],
+    "omitted_original_custom_animation_dependencies": [
+      "m_anm.mdl",
+      "m_shd.mdl",
+      "m_gst.mdl",
+      "m_pst.mdl"
+    ],
+    "physics_source": "male04 native collision on common male04 garment rig; not armor-exact hull fitting",
+    "compiled": false,
+    "runtime_validated": false
+  },
+  {
+    "variant": "male04_army_office",
+    "folder": "modelsrc/humans/male_04/army/office",
+    "source_head": "decompiled/male04_dec",
+    "current_master_head_match_max": 3.942272243376362e-05,
+    "native_head_restored_for_vta": false,
+    "vta": {
+      "original_non_head_reference_vertices_excluded": 24479,
+      "frames": 33,
+      "neutral_vertices": 1295,
+      "original_reference_match_max": 0,
+      "current_head_reference_match_max": 7.615652400974218e-10
+    },
+    "materials": {
+      "copied": [
+        "eric_facemap.vtf",
+        "eric_facemap_n.vtf",
+        "eye-iris-blue.vtf",
+        "eye-reflection-cubemap-.vtf",
+        "eyeball_l_ambient.vtf",
+        "eyeball_r_ambient.vtf",
+        "mouth.vtf"
+      ],
+      "engine_dependencies": [
+        "engine/eye-cornea"
+      ]
+    },
+    "files": [
+      "body.smd",
+      "face.vta",
+      "head.smd",
+      "idle.smd",
+      "model.qc",
+      "physics.smd",
+      "ragdoll.smd",
+      "rank_00.smd",
+      "rank_01.smd",
+      "rank_02.smd",
+      "rank_03.smd",
+      "rank_04.smd",
+      "rank_05.smd",
+      "rank_06.smd",
+      "rank_07.smd",
+      "rank_08.smd",
+      "rank_09.smd",
+      "rank_10.smd",
+      "rank_11.smd",
+      "rank_12.smd",
+      "rank_13.smd",
+      "rank_14.smd",
+      "rank_15.smd",
+      "rank_16.smd"
+    ],
+    "external_animation_models": [
+      "humans/male_shared.mdl",
+      "humans/male_ss.mdl",
+      "humans/male_gestures.mdl",
+      "humans/male_postures.mdl"
+    ],
+    "omitted_original_custom_animation_dependencies": [
+      "m_anm.mdl",
+      "m_shd.mdl",
+      "m_gst.mdl",
+      "m_pst.mdl"
+    ],
+    "physics_source": "male04 native collision on common male04 garment rig; not armor-exact hull fitting",
+    "compiled": false,
+    "runtime_validated": false
+  },
+  {
+    "variant": "male04_army_parade",
+    "folder": "modelsrc/humans/male_04/army/parade",
+    "source_head": "decompiled/male04_dec",
+    "current_master_head_match_max": 3.942272243376362e-05,
+    "native_head_restored_for_vta": false,
+    "vta": {
+      "original_non_head_reference_vertices_excluded": 24479,
+      "frames": 33,
+      "neutral_vertices": 1295,
+      "original_reference_match_max": 0,
+      "current_head_reference_match_max": 7.615652400974218e-10
+    },
+    "materials": {
+      "copied": [
+        "eric_facemap.vtf",
+        "eric_facemap_n.vtf",
+        "eye-iris-blue.vtf",
+        "eye-reflection-cubemap-.vtf",
+        "eyeball_l_ambient.vtf",
+        "eyeball_r_ambient.vtf",
+        "mouth.vtf"
+      ],
+      "engine_dependencies": [
+        "engine/eye-cornea"
+      ]
+    },
+    "files": [
+      "body.smd",
+      "face.vta",
+      "head.smd",
+      "idle.smd",
+      "model.qc",
+      "physics.smd",
+      "ragdoll.smd",
+      "rank_00.smd",
+      "rank_01.smd",
+      "rank_02.smd",
+      "rank_03.smd",
+      "rank_04.smd",
+      "rank_05.smd",
+      "rank_06.smd",
+      "rank_07.smd",
+      "rank_08.smd",
+      "rank_09.smd",
+      "rank_10.smd",
+      "rank_11.smd",
+      "rank_12.smd",
+      "rank_13.smd",
+      "rank_14.smd",
+      "rank_15.smd",
+      "rank_16.smd"
+    ],
+    "external_animation_models": [
+      "humans/male_shared.mdl",
+      "humans/male_ss.mdl",
+      "humans/male_gestures.mdl",
+      "humans/male_postures.mdl"
+    ],
+    "omitted_original_custom_animation_dependencies": [
+      "m_anm.mdl",
+      "m_shd.mdl",
+      "m_gst.mdl",
+      "m_pst.mdl"
+    ],
+    "physics_source": "male04 native collision on common male04 garment rig; not armor-exact hull fitting",
+    "compiled": false,
+    "runtime_validated": false
+  },
+  {
+    "variant": "male04_fg_office",
+    "folder": "modelsrc/humans/male_04/fg/office",
+    "source_head": "decompiled/male04_dec",
+    "current_master_head_match_max": 3.942272243376362e-05,
+    "native_head_restored_for_vta": false,
+    "vta": {
+      "original_non_head_reference_vertices_excluded": 24479,
+      "frames": 33,
+      "neutral_vertices": 1295,
+      "original_reference_match_max": 0,
+      "current_head_reference_match_max": 7.615652400974218e-10
+    },
+    "materials": {
+      "copied": [
+        "eric_facemap.vtf",
+        "eric_facemap_n.vtf",
+        "eye-iris-blue.vtf",
+        "eye-reflection-cubemap-.vtf",
+        "eyeball_l_ambient.vtf",
+        "eyeball_r_ambient.vtf",
+        "mouth.vtf"
+      ],
+      "engine_dependencies": [
+        "engine/eye-cornea"
+      ]
+    },
+    "files": [
+      "body.smd",
+      "face.vta",
+      "head.smd",
+      "idle.smd",
+      "model.qc",
+      "physics.smd",
+      "ragdoll.smd",
+      "rank_00.smd",
+      "rank_01.smd",
+      "rank_02.smd",
+      "rank_03.smd",
+      "rank_04.smd",
+      "rank_05.smd",
+      "rank_06.smd",
+      "rank_07.smd",
+      "rank_08.smd",
+      "rank_09.smd",
+      "rank_10.smd",
+      "rank_11.smd",
+      "rank_12.smd",
+      "rank_13.smd",
+      "rank_14.smd",
+      "rank_15.smd",
+      "rank_16.smd"
+    ],
+    "external_animation_models": [
+      "humans/male_shared.mdl",
+      "humans/male_ss.mdl",
+      "humans/male_gestures.mdl",
+      "humans/male_postures.mdl"
+    ],
+    "omitted_original_custom_animation_dependencies": [
+      "m_anm.mdl",
+      "m_shd.mdl",
+      "m_gst.mdl",
+      "m_pst.mdl"
+    ],
+    "physics_source": "male04 native collision on common male04 garment rig; not armor-exact hull fitting",
+    "compiled": false,
+    "runtime_validated": false
+  },
+  {
+    "variant": "male04_fg_parade",
+    "folder": "modelsrc/humans/male_04/fg/parade",
+    "source_head": "decompiled/male04_dec",
+    "current_master_head_match_max": 3.942272243376362e-05,
+    "native_head_restored_for_vta": false,
+    "vta": {
+      "original_non_head_reference_vertices_excluded": 24479,
+      "frames": 33,
+      "neutral_vertices": 1295,
+      "original_reference_match_max": 0,
+      "current_head_reference_match_max": 7.615652400974218e-10
+    },
+    "materials": {
+      "copied": [
+        "eric_facemap.vtf",
+        "eric_facemap_n.vtf",
+        "eye-iris-blue.vtf",
+        "eye-reflection-cubemap-.vtf",
+        "eyeball_l_ambient.vtf",
+        "eyeball_r_ambient.vtf",
+        "mouth.vtf"
+      ],
+      "engine_dependencies": [
+        "engine/eye-cornea"
+      ]
+    },
+    "files": [
+      "body.smd",
+      "face.vta",
+      "head.smd",
+      "idle.smd",
+      "model.qc",
+      "physics.smd",
+      "ragdoll.smd",
+      "rank_00.smd",
+      "rank_01.smd",
+      "rank_02.smd",
+      "rank_03.smd",
+      "rank_04.smd",
+      "rank_05.smd",
+      "rank_06.smd",
+      "rank_07.smd",
+      "rank_08.smd",
+      "rank_09.smd",
+      "rank_10.smd",
+      "rank_11.smd",
+      "rank_12.smd",
+      "rank_13.smd",
+      "rank_14.smd",
+      "rank_15.smd",
+      "rank_16.smd"
+    ],
+    "external_animation_models": [
+      "humans/male_shared.mdl",
+      "humans/male_ss.mdl",
+      "humans/male_gestures.mdl",
+      "humans/male_postures.mdl"
+    ],
+    "omitted_original_custom_animation_dependencies": [
+      "m_anm.mdl",
+      "m_shd.mdl",
+      "m_gst.mdl",
+      "m_pst.mdl"
+    ],
+    "physics_source": "male04 native collision on common male04 garment rig; not armor-exact hull fitting",
+    "compiled": false,
+    "runtime_validated": false
+  },
+  {
+    "variant": "male04_orpo_office",
+    "folder": "modelsrc/humans/male_04/orpo/office",
+    "source_head": "decompiled/male04_dec",
+    "current_master_head_match_max": 3.942272243376362e-05,
+    "native_head_restored_for_vta": false,
+    "vta": {
+      "original_non_head_reference_vertices_excluded": 24479,
+      "frames": 33,
+      "neutral_vertices": 1295,
+      "original_reference_match_max": 0,
+      "current_head_reference_match_max": 7.615652400974218e-10
+    },
+    "materials": {
+      "copied": [
+        "eric_facemap.vtf",
+        "eric_facemap_n.vtf",
+        "eye-iris-blue.vtf",
+        "eye-reflection-cubemap-.vtf",
+        "eyeball_l_ambient.vtf",
+        "eyeball_r_ambient.vtf",
+        "mouth.vtf"
+      ],
+      "engine_dependencies": [
+        "engine/eye-cornea"
+      ]
+    },
+    "files": [
+      "body.smd",
+      "face.vta",
+      "head.smd",
+      "idle.smd",
+      "model.qc",
+      "physics.smd",
+      "ragdoll.smd",
+      "rank_00.smd",
+      "rank_01.smd",
+      "rank_02.smd",
+      "rank_03.smd",
+      "rank_04.smd",
+      "rank_05.smd",
+      "rank_06.smd",
+      "rank_07.smd",
+      "rank_08.smd",
+      "rank_09.smd",
+      "rank_10.smd",
+      "rank_11.smd",
+      "rank_12.smd",
+      "rank_13.smd",
+      "rank_14.smd",
+      "rank_15.smd",
+      "rank_16.smd"
+    ],
+    "external_animation_models": [
+      "humans/male_shared.mdl",
+      "humans/male_ss.mdl",
+      "humans/male_gestures.mdl",
+      "humans/male_postures.mdl"
+    ],
+    "omitted_original_custom_animation_dependencies": [
+      "m_anm.mdl",
+      "m_shd.mdl",
+      "m_gst.mdl",
+      "m_pst.mdl"
+    ],
+    "physics_source": "male04 native collision on common male04 garment rig; not armor-exact hull fitting",
+    "compiled": false,
+    "runtime_validated": false
+  },
+  {
+    "variant": "male04_orpo_parade",
+    "folder": "modelsrc/humans/male_04/orpo/parade",
+    "source_head": "decompiled/male04_dec",
+    "current_master_head_match_max": 3.942272243376362e-05,
+    "native_head_restored_for_vta": false,
+    "vta": {
+      "original_non_head_reference_vertices_excluded": 24479,
+      "frames": 33,
+      "neutral_vertices": 1295,
+      "original_reference_match_max": 0,
+      "current_head_reference_match_max": 7.615652400974218e-10
+    },
+    "materials": {
+      "copied": [
+        "eric_facemap.vtf",
+        "eric_facemap_n.vtf",
+        "eye-iris-blue.vtf",
+        "eye-reflection-cubemap-.vtf",
+        "eyeball_l_ambient.vtf",
+        "eyeball_r_ambient.vtf",
+        "mouth.vtf"
+      ],
+      "engine_dependencies": [
+        "engine/eye-cornea"
+      ]
+    },
+    "files": [
+      "body.smd",
+      "face.vta",
+      "head.smd",
+      "idle.smd",
+      "model.qc",
+      "physics.smd",
+      "ragdoll.smd",
+      "rank_00.smd",
+      "rank_01.smd",
+      "rank_02.smd",
+      "rank_03.smd",
+      "rank_04.smd",
+      "rank_05.smd",
+      "rank_06.smd",
+      "rank_07.smd",
+      "rank_08.smd",
+      "rank_09.smd",
+      "rank_10.smd",
+      "rank_11.smd",
+      "rank_12.smd",
+      "rank_13.smd",
+      "rank_14.smd",
+      "rank_15.smd",
+      "rank_16.smd"
+    ],
+    "external_animation_models": [
+      "humans/male_shared.mdl",
+      "humans/male_ss.mdl",
+      "humans/male_gestures.mdl",
+      "humans/male_postures.mdl"
+    ],
+    "omitted_original_custom_animation_dependencies": [
+      "m_anm.mdl",
+      "m_shd.mdl",
+      "m_gst.mdl",
+      "m_pst.mdl"
+    ],
+    "physics_source": "male04 native collision on common male04 garment rig; not armor-exact hull fitting",
+    "compiled": false,
+    "runtime_validated": false
+  },
+  {
+    "variant": "male04_sec_office",
+    "folder": "modelsrc/humans/male_04/sec/office",
+    "source_head": "decompiled/male04_dec",
+    "current_master_head_match_max": 3.942272243376362e-05,
+    "native_head_restored_for_vta": false,
+    "vta": {
+      "original_non_head_reference_vertices_excluded": 24479,
+      "frames": 33,
+      "neutral_vertices": 1295,
+      "original_reference_match_max": 0,
+      "current_head_reference_match_max": 7.615652400974218e-10
+    },
+    "materials": {
+      "copied": [
+        "eric_facemap.vtf",
+        "eric_facemap_n.vtf",
+        "eye-iris-blue.vtf",
+        "eye-reflection-cubemap-.vtf",
+        "eyeball_l_ambient.vtf",
+        "eyeball_r_ambient.vtf",
+        "mouth.vtf"
+      ],
+      "engine_dependencies": [
+        "engine/eye-cornea"
+      ]
+    },
+    "files": [
+      "body.smd",
+      "face.vta",
+      "head.smd",
+      "idle.smd",
+      "model.qc",
+      "physics.smd",
+      "ragdoll.smd",
+      "rank_00.smd",
+      "rank_01.smd",
+      "rank_02.smd",
+      "rank_03.smd",
+      "rank_04.smd",
+      "rank_05.smd",
+      "rank_06.smd",
+      "rank_07.smd",
+      "rank_08.smd",
+      "rank_09.smd",
+      "rank_10.smd",
+      "rank_11.smd",
+      "rank_12.smd",
+      "rank_13.smd",
+      "rank_14.smd",
+      "rank_15.smd",
+      "rank_16.smd"
+    ],
+    "external_animation_models": [
+      "humans/male_shared.mdl",
+      "humans/male_ss.mdl",
+      "humans/male_gestures.mdl",
+      "humans/male_postures.mdl"
+    ],
+    "omitted_original_custom_animation_dependencies": [
+      "m_anm.mdl",
+      "m_shd.mdl",
+      "m_gst.mdl",
+      "m_pst.mdl"
+    ],
+    "physics_source": "male04 native collision on common male04 garment rig; not armor-exact hull fitting",
+    "compiled": false,
+    "runtime_validated": false
+  },
+  {
+    "variant": "male04_sec_parade",
+    "folder": "modelsrc/humans/male_04/sec/parade",
+    "source_head": "decompiled/male04_dec",
+    "current_master_head_match_max": 3.942272243376362e-05,
+    "native_head_restored_for_vta": false,
+    "vta": {
+      "original_non_head_reference_vertices_excluded": 24479,
+      "frames": 33,
+      "neutral_vertices": 1295,
+      "original_reference_match_max": 0,
+      "current_head_reference_match_max": 7.615652400974218e-10
+    },
+    "materials": {
+      "copied": [
+        "eric_facemap.vtf",
+        "eric_facemap_n.vtf",
+        "eye-iris-blue.vtf",
+        "eye-reflection-cubemap-.vtf",
+        "eyeball_l_ambient.vtf",
+        "eyeball_r_ambient.vtf",
+        "mouth.vtf"
+      ],
+      "engine_dependencies": [
+        "engine/eye-cornea"
+      ]
+    },
+    "files": [
+      "body.smd",
+      "face.vta",
+      "head.smd",
+      "idle.smd",
+      "model.qc",
+      "physics.smd",
+      "ragdoll.smd",
+      "rank_00.smd",
+      "rank_01.smd",
+      "rank_02.smd",
+      "rank_03.smd",
+      "rank_04.smd",
+      "rank_05.smd",
+      "rank_06.smd",
+      "rank_07.smd",
+      "rank_08.smd",
+      "rank_09.smd",
+      "rank_10.smd",
+      "rank_11.smd",
+      "rank_12.smd",
+      "rank_13.smd",
+      "rank_14.smd",
+      "rank_15.smd",
+      "rank_16.smd"
+    ],
+    "external_animation_models": [
+      "humans/male_shared.mdl",
+      "humans/male_ss.mdl",
+      "humans/male_gestures.mdl",
+      "humans/male_postures.mdl"
+    ],
+    "omitted_original_custom_animation_dependencies": [
+      "m_anm.mdl",
+      "m_shd.mdl",
+      "m_gst.mdl",
+      "m_pst.mdl"
+    ],
+    "physics_source": "male04 native collision on common male04 garment rig; not armor-exact hull fitting",
+    "compiled": false,
+    "runtime_validated": false
+  },
+  {
+    "variant": "male07_fg_parade",
+    "folder": "modelsrc/humans/male_07/fg/parade",
+    "source_head": "decompiled/male07_dec",
+    "current_master_head_match_max": 2.9200534411958407e-05,
+    "native_head_restored_for_vta": false,
+    "vta": {
+      "original_non_head_reference_vertices_excluded": 24479,
+      "frames": 31,
+      "neutral_vertices": 1235,
+      "original_reference_match_max": 0,
+      "current_head_reference_match_max": 7.112088728242642e-10
+    },
+    "materials": {
+      "copied": [
+        "eye-iris-lt.vtf",
+        "eye-reflection-cubemap-.vtf",
+        "eyeball_l_ambient.vtf",
+        "eyeball_r_ambient.vtf",
+        "mike_facemap.vtf",
+        "mike_facemap_n.vtf",
+        "mouth.vtf"
+      ],
+      "engine_dependencies": [
+        "engine/eye-cornea"
+      ]
+    },
+    "files": [
+      "body.smd",
+      "face.vta",
+      "head.smd",
+      "idle.smd",
+      "model.qc",
+      "physics.smd",
+      "ragdoll.smd",
+      "rank_00.smd",
+      "rank_01.smd",
+      "rank_02.smd",
+      "rank_03.smd",
+      "rank_04.smd",
+      "rank_05.smd",
+      "rank_06.smd",
+      "rank_07.smd",
+      "rank_08.smd",
+      "rank_09.smd",
+      "rank_10.smd",
+      "rank_11.smd",
+      "rank_12.smd",
+      "rank_13.smd",
+      "rank_14.smd",
+      "rank_15.smd",
+      "rank_16.smd"
+    ],
+    "external_animation_models": [
+      "humans/male_shared.mdl",
+      "humans/male_ss.mdl",
+      "humans/male_gestures.mdl",
+      "humans/male_postures.mdl"
+    ],
+    "omitted_original_custom_animation_dependencies": [
+      "m_anm.mdl",
+      "m_shd.mdl",
+      "m_gst.mdl",
+      "m_pst.mdl"
+    ],
+    "physics_source": "male04 native collision on common male04 garment rig; not armor-exact hull fitting",
+    "compiled": false,
+    "runtime_validated": false
+  },
+  {
+    "variant": "male09_fg_parade",
+    "folder": "modelsrc/humans/male_09/fg/parade",
+    "source_head": "decompiled/male09_dec",
+    "current_master_head_match_max": 5.680206993634766e-05,
+    "native_head_restored_for_vta": false,
+    "vta": {
+      "original_non_head_reference_vertices_excluded": 24664,
+      "frames": 33,
+      "neutral_vertices": 1353,
+      "original_reference_match_max": 0,
+      "current_head_reference_match_max": 8.1204861132786e-10
+    },
+    "materials": {
+      "copied": [
+        "erdim_facemap.vtf",
+        "erdim_facemap_n.vtf",
+        "eye-iris-blue-yellow.vtf",
+        "eye-reflection-cubemap-.vtf",
+        "eyeball_l_ambient.vtf",
+        "eyeball_r_ambient.vtf",
+        "mouth.vtf"
+      ],
+      "engine_dependencies": [
+        "engine/eye-cornea"
+      ]
+    },
+    "files": [
+      "body.smd",
+      "face.vta",
+      "head.smd",
+      "idle.smd",
+      "model.qc",
+      "physics.smd",
+      "ragdoll.smd",
+      "rank_00.smd",
+      "rank_01.smd",
+      "rank_02.smd",
+      "rank_03.smd",
+      "rank_04.smd",
+      "rank_05.smd",
+      "rank_06.smd",
+      "rank_07.smd",
+      "rank_08.smd",
+      "rank_09.smd",
+      "rank_10.smd",
+      "rank_11.smd",
+      "rank_12.smd",
+      "rank_13.smd",
+      "rank_14.smd",
+      "rank_15.smd",
+      "rank_16.smd"
+    ],
+    "external_animation_models": [
+      "humans/male_shared.mdl",
+      "humans/male_ss.mdl",
+      "humans/male_gestures.mdl",
+      "humans/male_postures.mdl"
+    ],
+    "omitted_original_custom_animation_dependencies": [
+      "m_anm.mdl",
+      "m_shd.mdl",
+      "m_gst.mdl",
+      "m_pst.mdl"
+    ],
+    "physics_source": "male04 native collision on common male04 garment rig; not armor-exact hull fitting",
+    "compiled": false,
+    "runtime_validated": false
+  }
+]

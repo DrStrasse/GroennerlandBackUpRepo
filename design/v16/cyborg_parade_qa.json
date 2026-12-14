@@ -1,0 +1,64 @@
+{
+  "variant": "parade",
+  "source": "design/v05/cyborg_parade.blend",
+  "new_equipment_objects": 13,
+  "mounts": [
+    {
+      "name": "service_terminal",
+      "bone": "NPCMedium-Spine2",
+      "support_point": [
+        -3.0,
+        -8.715225219726562,
+        55.20000076293945
+      ],
+      "dock_embed": 0.06,
+      "back": false
+    },
+    {
+      "name": "optical_sensor",
+      "bone": "NPCMedium-Head",
+      "support_point": [
+        2.5,
+        -4.307838439941406,
+        68.5
+      ],
+      "dock_embed": 0.06,
+      "back": false
+    },
+    {
+      "name": "parade_serial_plate",
+      "bone": "NPCMedium-Spine2",
+      "support_point": [
+        2.5,
+        -8.731029510498047,
+        57.5
+      ],
+      "dock_embed": 0.06,
+      "back": false
+    },
+    {
+      "name": "service_ident",
+      "bone": "NPCMedium-Spine2",
+      "support_point": [
+        3.0,
+        -8.721996307373047,
+        54.29999923706055
+      ],
+      "dock_embed": 0.06,
+      "back": false
+    }
+  ],
+  "bad_weights": 0,
+  "common_skeleton_bones": 75,
+  "gear_groups": [
+    "sensors",
+    "service",
+    "terminal"
+  ],
+  "compiled": false,
+  "not_validated": [
+    "Equipment articulation/cable behavior in motion",
+    "Source compiler and game",
+    "Final LOD/normal baking"
+  ]
+}

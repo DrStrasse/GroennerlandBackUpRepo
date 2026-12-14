@@ -1,0 +1,746 @@
+"*.deb" already supported
+"*.msi" already supported
+"*.whl" already supported
+"*.tar.gz" already supported
+"*.tar.xz" already supported
+Updated Git hooks.
+Git LFS initialized.
+HASHED 100/4356 COPIED 100
+HASHED 200/4356 COPIED 200
+HASHED 300/4356 COPIED 300
+HASHED 400/4356 COPIED 400
+HASHED 500/4356 COPIED 500
+HASHED 600/4356 COPIED 584
+HASHED 700/4356 COPIED 584
+HASHED 800/4356 COPIED 584
+HASHED 900/4356 COPIED 584
+HASHED 1000/4356 COPIED 588
+HASHED 1100/4356 COPIED 588
+HASHED 1200/4356 COPIED 588
+HASHED 1300/4356 COPIED 588
+HASHED 1400/4356 COPIED 588
+HASHED 1500/4356 COPIED 588
+HASHED 1600/4356 COPIED 588
+HASHED 1700/4356 COPIED 588
+HASHED 1800/4356 COPIED 588
+HASHED 1900/4356 COPIED 588
+HASHED 2000/4356 COPIED 588
+HASHED 2100/4356 COPIED 635
+HASHED 2200/4356 COPIED 635
+HASHED 2300/4356 COPIED 635
+HASHED 2400/4356 COPIED 635
+HASHED 2500/4356 COPIED 635
+HASHED 2600/4356 COPIED 635
+HASHED 2700/4356 COPIED 635
+HASHED 2800/4356 COPIED 635
+HASHED 2900/4356 COPIED 635
+HASHED 3000/4356 COPIED 635
+HASHED 3100/4356 COPIED 635
+HASHED 3200/4356 COPIED 635
+HASHED 3300/4356 COPIED 635
+HASHED 3400/4356 COPIED 644
+HASHED 3500/4356 COPIED 650
+HASHED 3600/4356 COPIED 650
+HASHED 3700/4356 COPIED 650
+HASHED 3800/4356 COPIED 650
+HASHED 3900/4356 COPIED 650
+HASHED 4000/4356 COPIED 650
+HASHED 4100/4356 COPIED 650
+HASHED 4200/4356 COPIED 650
+HASHED 4300/4356 COPIED 650
+Tracking "compile/v15/manual_sources_v15.zip"
+"design/v10/V10_Working_models.zip" already supported
+"design/v11/V11_Source_workbench.zip" already supported
+"design/v11/V11_Working_models.zip" already supported
+"design/v13/v13_masters.zip" already supported
+"design/v14/v14_masters.zip" already supported
+"forces_output/army/army_workbench.blend" already supported
+"forces_output/cwtc/cwtc_workbench.blend" already supported
+"forces_output/orpo/orpo_workbench.blend" already supported
+Tracking "google_drive/CWTC SuperSoldier.zip"
+"google_drive/GroennerOfficersUndScientists.zip" already supported
+Tracking "google_drive/Groennerland Wehrmacht.zip"
+"groenner_output/AGroenner_workbench.blend" already supported
+"output/Groenner_SMD_workbench.blend" already supported
+"output/Groenner_SMD_workbench.blend1" already supported
+"tools/packages/blender/blender-4.5.9-linux-x64.tar.xz" already supported
+"tools/packages/blender/blender-4.5.9.tar.xz" already supported
+"tools/packages/wine/libwine_10.0~repack-6_amd64.deb" already supported
+"tools/packages/wine/wine-mono-9.4.0-x86.msi" already supported
+[main 64288fe] Back up V15 supported cap diamond, genuine male07 / male09 heads and manual Source candidate tree, Blender masters, actual renders, construction-panel audit and QA notes
+ 657 files changed, 3914995 insertions(+), 18 deletions(-)
+ create mode 100644 backup/V14_SYNC_RUN.log
+ create mode 100644 backup/V14_SYNC_STATUS.json
+ create mode 100644 compile/v15/EXPORT_RUN.log
+ create mode 100644 compile/v15/PACKAGE_RUN.log
+ create mode 100644 compile/v15/QA_HISTORY.json
+ create mode 100644 compile/v15/README.md
+ create mode 100644 compile/v15/ROUNDTRIP.json
+ create mode 100644 compile/v15/ROUNDTRIP_RUN.log
+ create mode 100644 compile/v15/SOURCE_STATUS.md
+ create mode 100644 compile/v15/VALIDATION_RUN.log
+ create mode 100644 compile/v15/addon/README.md
+ create mode 100644 compile/v15/addon/materials/models/groennerland/cyborgs/core/field/palette.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/cyborgs/core/field/palette.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/cyborgs/core/field/tex_00.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/cyborgs/core/field/tex_00.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/cyborgs/core/field/tex_01.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/cyborgs/core/field/tex_01.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/cyborgs/core/field/tex_02.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/cyborgs/core/field/tex_02.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/cyborgs/core/field/tex_03.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/cyborgs/core/field/tex_03.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/cyborgs/core/field/tex_04.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/cyborgs/core/field/tex_04.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/cyborgs/core/parade/palette.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/cyborgs/core/parade/palette.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/cyborgs/core/parade/tex_00.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/cyborgs/core/parade/tex_00.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/cyborgs/core/parade/tex_01.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/cyborgs/core/parade/tex_01.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/army/field/palette.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/army/field/palette.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/army/field/tex_00.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/army/field/tex_00.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/army/field/tex_01.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/army/field/tex_01.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/army/field/tex_02.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/army/field/tex_02.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/army/field/tex_03.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/army/field/tex_03.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/army/office/palette.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/army/office/palette.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/army/office/tex_00.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/army/office/tex_00.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/army/office/tex_01.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/army/office/tex_01.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/army/office/tex_02.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/army/office/tex_02.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/army/office/tex_03.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/army/office/tex_03.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/army/office/tex_04.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/army/office/tex_04.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/army/parade/palette.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/army/parade/palette.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/army/parade/tex_00.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/army/parade/tex_00.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/army/parade/tex_01.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/army/parade/tex_01.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/army/parade/tex_02.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/army/parade/tex_02.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/army/parade/tex_03.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/army/parade/tex_03.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/fg/office/palette.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/fg/office/palette.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/fg/office/tex_00.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/fg/office/tex_00.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/fg/office/tex_01.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/fg/office/tex_01.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/fg/office/tex_02.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/fg/office/tex_02.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/fg/office/tex_03.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/fg/office/tex_03.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/fg/office/tex_04.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/fg/office/tex_04.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/fg/office/tex_05.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/fg/office/tex_05.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/fg/parade/palette.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/fg/parade/palette.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/fg/parade/tex_00.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/fg/parade/tex_00.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/fg/parade/tex_01.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/fg/parade/tex_01.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/fg/parade/tex_02.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/fg/parade/tex_02.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/fg/parade/tex_03.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/fg/parade/tex_03.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/fg/parade/tex_04.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/fg/parade/tex_04.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/orpo/office/palette.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/orpo/office/palette.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/orpo/office/tex_00.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/orpo/office/tex_00.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/orpo/office/tex_01.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/orpo/office/tex_01.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/orpo/office/tex_02.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/orpo/office/tex_02.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/orpo/office/tex_03.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/orpo/office/tex_03.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/orpo/office/tex_04.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/orpo/office/tex_04.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/orpo/parade/palette.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/orpo/parade/palette.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/orpo/parade/tex_00.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/orpo/parade/tex_00.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/orpo/parade/tex_01.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/orpo/parade/tex_01.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/orpo/parade/tex_02.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/orpo/parade/tex_02.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/orpo/parade/tex_03.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/orpo/parade/tex_03.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/sec/office/palette.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/sec/office/palette.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/sec/office/tex_00.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/sec/office/tex_00.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/sec/office/tex_01.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/sec/office/tex_01.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/sec/office/tex_02.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/sec/office/tex_02.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/sec/office/tex_03.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/sec/office/tex_03.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/sec/office/tex_04.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/sec/office/tex_04.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/sec/parade/palette.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/sec/parade/palette.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/sec/parade/tex_00.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/sec/parade/tex_00.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/sec/parade/tex_01.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/sec/parade/tex_01.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/sec/parade/tex_02.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/sec/parade/tex_02.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/sec/parade/tex_03.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_04/sec/parade/tex_03.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_07/fg/parade/palette.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_07/fg/parade/palette.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_07/fg/parade/tex_00.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_07/fg/parade/tex_00.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_07/fg/parade/tex_01.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_07/fg/parade/tex_01.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_07/fg/parade/tex_02.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_07/fg/parade/tex_02.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_07/fg/parade/tex_03.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_07/fg/parade/tex_03.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_07/fg/parade/tex_04.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_07/fg/parade/tex_04.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_09/fg/parade/palette.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_09/fg/parade/palette.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_09/fg/parade/tex_00.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_09/fg/parade/tex_00.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_09/fg/parade/tex_01.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_09/fg/parade/tex_01.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_09/fg/parade/tex_02.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_09/fg/parade/tex_02.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_09/fg/parade/tex_03.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_09/fg/parade/tex_03.vtf
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_09/fg/parade/tex_04.vmt
+ create mode 100644 compile/v15/addon/materials/models/groennerland/humans/male_09/fg/parade/tex_04.vtf
+ create mode 100644 compile/v15/collect_compiled.py
+ create mode 100644 compile/v15/compile_all.py
+ create mode 100644 compile/v15/export_logs/cyborg_core_field.log
+ create mode 100644 compile/v15/export_logs/cyborg_core_parade.log
+ create mode 100644 compile/v15/export_logs/male04_army_field.log
+ create mode 100644 compile/v15/export_logs/male04_army_office.log
+ create mode 100644 compile/v15/export_logs/male04_army_parade.log
+ create mode 100644 compile/v15/export_logs/male04_fg_office.log
+ create mode 100644 compile/v15/export_logs/male04_fg_parade.log
+ create mode 100644 compile/v15/export_logs/male04_orpo_office.log
+ create mode 100644 compile/v15/export_logs/male04_orpo_parade.log
+ create mode 100644 compile/v15/export_logs/male04_sec_office.log
+ create mode 100644 compile/v15/export_logs/male04_sec_parade.log
+ create mode 100644 compile/v15/export_logs/male07_fg_parade.log
+ create mode 100644 compile/v15/export_logs/male09_fg_parade.log
+ create mode 100644 compile/v15/index.json
+ create mode 100644 compile/v15/manifest.json
+ create mode 100644 compile/v15/manual_sources_v15.zip
+ create mode 100644 compile/v15/materialsrc/cyborgs/core/field/palette.png
+ create mode 100644 compile/v15/materialsrc/cyborgs/core/field/palette.vmt
+ create mode 100644 compile/v15/materialsrc/cyborgs/core/field/tex_00.png
+ create mode 100644 compile/v15/materialsrc/cyborgs/core/field/tex_00.vmt
+ create mode 100644 compile/v15/materialsrc/cyborgs/core/field/tex_01.png
+ create mode 100644 compile/v15/materialsrc/cyborgs/core/field/tex_01.vmt
+ create mode 100644 compile/v15/materialsrc/cyborgs/core/field/tex_02.png
+ create mode 100644 compile/v15/materialsrc/cyborgs/core/field/tex_02.vmt
+ create mode 100644 compile/v15/materialsrc/cyborgs/core/field/tex_03.png
+ create mode 100644 compile/v15/materialsrc/cyborgs/core/field/tex_03.vmt
+ create mode 100644 compile/v15/materialsrc/cyborgs/core/field/tex_04.png
+ create mode 100644 compile/v15/materialsrc/cyborgs/core/field/tex_04.vmt
+ create mode 100644 compile/v15/materialsrc/cyborgs/core/parade/palette.png
+ create mode 100644 compile/v15/materialsrc/cyborgs/core/parade/palette.vmt
+ create mode 100644 compile/v15/materialsrc/cyborgs/core/parade/tex_00.png
+ create mode 100644 compile/v15/materialsrc/cyborgs/core/parade/tex_00.vmt
+ create mode 100644 compile/v15/materialsrc/cyborgs/core/parade/tex_01.png
+ create mode 100644 compile/v15/materialsrc/cyborgs/core/parade/tex_01.vmt
+ create mode 100644 compile/v15/materialsrc/humans/male_04/army/field/palette.png
+ create mode 100644 compile/v15/materialsrc/humans/male_04/army/field/palette.vmt
+ create mode 100644 compile/v15/materialsrc/humans/male_04/army/field/tex_00.png
+ create mode 100644 compile/v15/materialsrc/humans/male_04/army/field/tex_00.vmt
+ create mode 100644 compile/v15/materialsrc/humans/male_04/army/field/tex_01.png
+ create mode 100644 compile/v15/materialsrc/humans/male_04/army/field/tex_01.vmt
+ create mode 100644 compile/v15/materialsrc/humans/male_04/army/field/tex_02.png
+ create mode 100644 compile/v15/materialsrc/humans/male_04/army/field/tex_02.vmt
+ create mode 100644 compile/v15/materialsrc/humans/male_04/army/field/tex_03.png
+ create mode 100644 compile/v15/materialsrc/humans/male_04/army/field/tex_03.vmt
+ create mode 100644 compile/v15/materialsrc/humans/male_04/army/office/palette.png
+ create mode 100644 compile/v15/materialsrc/humans/male_04/army/office/palette.vmt
+ create mode 100644 compile/v15/materialsrc/humans/male_04/army/office/tex_00.png
+ create mode 100644 compile/v15/materialsrc/humans/male_04/army/office/tex_00.vmt
+ create mode 100644 compile/v15/materialsrc/humans/male_04/army/office/tex_01.png
+ create mode 100644 compile/v15/materialsrc/humans/male_04/army/office/tex_01.vmt
+ create mode 100644 compile/v15/materialsrc/humans/male_04/army/office/tex_02.png
+ create mode 100644 compile/v15/materialsrc/humans/male_04/army/office/tex_02.vmt
+ create mode 100644 compile/v15/materialsrc/humans/male_04/army/office/tex_03.png
+ create mode 100644 compile/v15/materialsrc/humans/male_04/army/office/tex_03.vmt
+ create mode 100644 compile/v15/materialsrc/humans/male_04/army/office/tex_04.png
+ create mode 100644 compile/v15/materialsrc/humans/male_04/army/office/tex_04.vmt
+ create mode 100644 compile/v15/materialsrc/humans/male_04/army/parade/palette.png
+ create mode 100644 compile/v15/materialsrc/humans/male_04/army/parade/palette.vmt
+ create mode 100644 compile/v15/materialsrc/humans/male_04/army/parade/tex_00.png
+ create mode 100644 compile/v15/materialsrc/humans/male_04/army/parade/tex_00.vmt
+ create mode 100644 compile/v15/materialsrc/humans/male_04/army/parade/tex_01.png
+ create mode 100644 compile/v15/materialsrc/humans/male_04/army/parade/tex_01.vmt
+ create mode 100644 compile/v15/materialsrc/humans/male_04/army/parade/tex_02.png
+ create mode 100644 compile/v15/materialsrc/humans/male_04/army/parade/tex_02.vmt
+ create mode 100644 compile/v15/materialsrc/humans/male_04/army/parade/tex_03.png
+ create mode 100644 compile/v15/materialsrc/humans/male_04/army/parade/tex_03.vmt
+ create mode 100644 compile/v15/materialsrc/humans/male_04/fg/office/palette.png
+ create mode 100644 compile/v15/materialsrc/humans/male_04/fg/office/palette.vmt
+ create mode 100644 compile/v15/materialsrc/humans/male_04/fg/office/tex_00.png
+ create mode 100644 compile/v15/materialsrc/humans/male_04/fg/office/tex_00.vmt
+ create mode 100644 compile/v15/materialsrc/humans/male_04/fg/office/tex_01.png
+ create mode 100644 compile/v15/materialsrc/humans/male_04/fg/office/tex_01.vmt
+ create mode 100644 compile/v15/materialsrc/humans/male_04/fg/office/tex_02.png
+ create mode 100644 compile/v15/materialsrc/humans/male_04/fg/office/tex_02.vmt
+ create mode 100644 compile/v15/materialsrc/humans/male_04/fg/office/tex_03.png
+ create mode 100644 compile/v15/materialsrc/humans/male_04/fg/office/tex_03.vmt
+ create mode 100644 compile/v15/materialsrc/humans/male_04/fg/office/tex_04.png
+ create mode 100644 compile/v15/materialsrc/humans/male_04/fg/office/tex_04.vmt
+ create mode 100644 compile/v15/materialsrc/humans/male_04/fg/office/tex_05.png
+ create mode 100644 compile/v15/materialsrc/humans/male_04/fg/office/tex_05.vmt
+ create mode 100644 compile/v15/materialsrc/humans/male_04/fg/parade/palette.png
+ create mode 100644 compile/v15/materialsrc/humans/male_04/fg/parade/palette.vmt
+ create mode 100644 compile/v15/materialsrc/humans/male_04/fg/parade/tex_00.png
+ create mode 100644 compile/v15/materialsrc/humans/male_04/fg/parade/tex_00.vmt
+ create mode 100644 compile/v15/materialsrc/humans/male_04/fg/parade/tex_01.png
+ create mode 100644 compile/v15/materialsrc/humans/male_04/fg/parade/tex_01.vmt
+ create mode 100644 compile/v15/materialsrc/humans/male_04/fg/parade/tex_02.png
+ create mode 100644 compile/v15/materialsrc/humans/male_04/fg/parade/tex_02.vmt
+ create mode 100644 compile/v15/materialsrc/humans/male_04/fg/parade/tex_03.png
+ create mode 100644 compile/v15/materialsrc/humans/male_04/fg/parade/tex_03.vmt
+ create mode 100644 compile/v15/materialsrc/humans/male_04/fg/parade/tex_04.png
+ create mode 100644 compile/v15/materialsrc/humans/male_04/fg/parade/tex_04.vmt
+ create mode 100644 compile/v15/materialsrc/humans/male_04/orpo/office/palette.png
+ create mode 100644 compile/v15/materialsrc/humans/male_04/orpo/office/palette.vmt
+ create mode 100644 compile/v15/materialsrc/humans/male_04/orpo/office/tex_00.png
+ create mode 100644 compile/v15/materialsrc/humans/male_04/orpo/office/tex_00.vmt
+ create mode 100644 compile/v15/materialsrc/humans/male_04/orpo/office/tex_01.png
+ create mode 100644 compile/v15/materialsrc/humans/male_04/orpo/office/tex_01.vmt
+ create mode 100644 compile/v15/materialsrc/humans/male_04/orpo/office/tex_02.png
+ create mode 100644 compile/v15/materialsrc/humans/male_04/orpo/office/tex_02.vmt
+ create mode 100644 compile/v15/materialsrc/humans/male_04/orpo/office/tex_03.png
+ create mode 100644 compile/v15/materialsrc/humans/male_04/orpo/office/tex_03.vmt
+ create mode 100644 compile/v15/materialsrc/humans/male_04/orpo/office/tex_04.png
+ create mode 100644 compile/v15/materialsrc/humans/male_04/orpo/office/tex_04.vmt
+ create mode 100644 compile/v15/materialsrc/humans/male_04/orpo/parade/palette.png
+ create mode 100644 compile/v15/materialsrc/humans/male_04/orpo/parade/palette.vmt
+ create mode 100644 compile/v15/materialsrc/humans/male_04/orpo/parade/tex_00.png
+ create mode 100644 compile/v15/materialsrc/humans/male_04/orpo/parade/tex_00.vmt
+ create mode 100644 compile/v15/materialsrc/humans/male_04/orpo/parade/tex_01.png
+ create mode 100644 compile/v15/materialsrc/humans/male_04/orpo/parade/tex_01.vmt
+ create mode 100644 compile/v15/materialsrc/humans/male_04/orpo/parade/tex_02.png
+ create mode 100644 compile/v15/materialsrc/humans/male_04/orpo/parade/tex_02.vmt
+ create mode 100644 compile/v15/materialsrc/humans/male_04/orpo/parade/tex_03.png
+ create mode 100644 compile/v15/materialsrc/humans/male_04/orpo/parade/tex_03.vmt
+ create mode 100644 compile/v15/materialsrc/humans/male_04/sec/office/palette.png
+ create mode 100644 compile/v15/materialsrc/humans/male_04/sec/office/palette.vmt
+ create mode 100644 compile/v15/materialsrc/humans/male_04/sec/office/tex_00.png
+ create mode 100644 compile/v15/materialsrc/humans/male_04/sec/office/tex_00.vmt
+ create mode 100644 compile/v15/materialsrc/humans/male_04/sec/office/tex_01.png
+ create mode 100644 compile/v15/materialsrc/humans/male_04/sec/office/tex_01.vmt
+ create mode 100644 compile/v15/materialsrc/humans/male_04/sec/office/tex_02.png
+ create mode 100644 compile/v15/materialsrc/humans/male_04/sec/office/tex_02.vmt
+ create mode 100644 compile/v15/materialsrc/humans/male_04/sec/office/tex_03.png
+ create mode 100644 compile/v15/materialsrc/humans/male_04/sec/office/tex_03.vmt
+ create mode 100644 compile/v15/materialsrc/humans/male_04/sec/office/tex_04.png
+ create mode 100644 compile/v15/materialsrc/humans/male_04/sec/office/tex_04.vmt
+ create mode 100644 compile/v15/materialsrc/humans/male_04/sec/parade/palette.png
+ create mode 100644 compile/v15/materialsrc/humans/male_04/sec/parade/palette.vmt
+ create mode 100644 compile/v15/materialsrc/humans/male_04/sec/parade/tex_00.png
+ create mode 100644 compile/v15/materialsrc/humans/male_04/sec/parade/tex_00.vmt
+ create mode 100644 compile/v15/materialsrc/humans/male_04/sec/parade/tex_01.png
+ create mode 100644 compile/v15/materialsrc/humans/male_04/sec/parade/tex_01.vmt
+ create mode 100644 compile/v15/materialsrc/humans/male_04/sec/parade/tex_02.png
+ create mode 100644 compile/v15/materialsrc/humans/male_04/sec/parade/tex_02.vmt
+ create mode 100644 compile/v15/materialsrc/humans/male_04/sec/parade/tex_03.png
+ create mode 100644 compile/v15/materialsrc/humans/male_04/sec/parade/tex_03.vmt
+ create mode 100644 compile/v15/materialsrc/humans/male_07/fg/parade/palette.png
+ create mode 100644 compile/v15/materialsrc/humans/male_07/fg/parade/palette.vmt
+ create mode 100644 compile/v15/materialsrc/humans/male_07/fg/parade/tex_00.png
+ create mode 100644 compile/v15/materialsrc/humans/male_07/fg/parade/tex_00.vmt
+ create mode 100644 compile/v15/materialsrc/humans/male_07/fg/parade/tex_01.png
+ create mode 100644 compile/v15/materialsrc/humans/male_07/fg/parade/tex_01.vmt
+ create mode 100644 compile/v15/materialsrc/humans/male_07/fg/parade/tex_02.png
+ create mode 100644 compile/v15/materialsrc/humans/male_07/fg/parade/tex_02.vmt
+ create mode 100644 compile/v15/materialsrc/humans/male_07/fg/parade/tex_03.png
+ create mode 100644 compile/v15/materialsrc/humans/male_07/fg/parade/tex_03.vmt
+ create mode 100644 compile/v15/materialsrc/humans/male_07/fg/parade/tex_04.png
+ create mode 100644 compile/v15/materialsrc/humans/male_07/fg/parade/tex_04.vmt
+ create mode 100644 compile/v15/materialsrc/humans/male_09/fg/parade/palette.png
+ create mode 100644 compile/v15/materialsrc/humans/male_09/fg/parade/palette.vmt
+ create mode 100644 compile/v15/materialsrc/humans/male_09/fg/parade/tex_00.png
+ create mode 100644 compile/v15/materialsrc/humans/male_09/fg/parade/tex_00.vmt
+ create mode 100644 compile/v15/materialsrc/humans/male_09/fg/parade/tex_01.png
+ create mode 100644 compile/v15/materialsrc/humans/male_09/fg/parade/tex_01.vmt
+ create mode 100644 compile/v15/materialsrc/humans/male_09/fg/parade/tex_02.png
+ create mode 100644 compile/v15/materialsrc/humans/male_09/fg/parade/tex_02.vmt
+ create mode 100644 compile/v15/materialsrc/humans/male_09/fg/parade/tex_03.png
+ create mode 100644 compile/v15/materialsrc/humans/male_09/fg/parade/tex_03.vmt
+ create mode 100644 compile/v15/materialsrc/humans/male_09/fg/parade/tex_04.png
+ create mode 100644 compile/v15/materialsrc/humans/male_09/fg/parade/tex_04.vmt
+ create mode 100644 compile/v15/modelsrc/cyborgs/core/field/SOURCE_STATUS.md
+ create mode 100644 compile/v15/modelsrc/cyborgs/core/field/anim/idle.smd
+ create mode 100644 compile/v15/modelsrc/cyborgs/core/field/export_report.json
+ create mode 100644 compile/v15/modelsrc/cyborgs/core/field/mesh/body.smd
+ create mode 100644 compile/v15/modelsrc/cyborgs/core/field/smd_roundtrip.json
+ create mode 100644 compile/v15/modelsrc/cyborgs/core/field/status.json
+ create mode 100644 compile/v15/modelsrc/cyborgs/core/field/uniform_diagnostic.qc
+ create mode 100644 compile/v15/modelsrc/cyborgs/core/parade/SOURCE_STATUS.md
+ create mode 100644 compile/v15/modelsrc/cyborgs/core/parade/anim/idle.smd
+ create mode 100644 compile/v15/modelsrc/cyborgs/core/parade/export_report.json
+ create mode 100644 compile/v15/modelsrc/cyborgs/core/parade/mesh/body.smd
+ create mode 100644 compile/v15/modelsrc/cyborgs/core/parade/smd_roundtrip.json
+ create mode 100644 compile/v15/modelsrc/cyborgs/core/parade/status.json
+ create mode 100644 compile/v15/modelsrc/cyborgs/core/parade/uniform_diagnostic.qc
+ create mode 100644 compile/v15/modelsrc/humans/male_04/army/field/SOURCE_STATUS.md
+ create mode 100644 compile/v15/modelsrc/humans/male_04/army/field/anim/idle.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/army/field/export_report.json
+ create mode 100644 compile/v15/modelsrc/humans/male_04/army/field/mesh/body.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/army/field/mesh/part_belt.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/army/field/mesh/part_gear.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/army/field/mesh/part_helmet.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/army/field/mesh/part_knee.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/army/field/mesh/part_vest.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/army/field/smd_roundtrip.json
+ create mode 100644 compile/v15/modelsrc/humans/male_04/army/field/status.json
+ create mode 100644 compile/v15/modelsrc/humans/male_04/army/field/uniform_diagnostic.qc
+ create mode 100644 compile/v15/modelsrc/humans/male_04/army/office/SOURCE_STATUS.md
+ create mode 100644 compile/v15/modelsrc/humans/male_04/army/office/anim/idle.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/army/office/export_report.json
+ create mode 100644 compile/v15/modelsrc/humans/male_04/army/office/mesh/body.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/army/office/mesh/rank_00.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/army/office/mesh/rank_01.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/army/office/mesh/rank_02.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/army/office/mesh/rank_03.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/army/office/mesh/rank_04.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/army/office/mesh/rank_05.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/army/office/mesh/rank_06.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/army/office/mesh/rank_07.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/army/office/mesh/rank_08.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/army/office/mesh/rank_09.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/army/office/mesh/rank_10.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/army/office/mesh/rank_11.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/army/office/mesh/rank_12.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/army/office/mesh/rank_13.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/army/office/mesh/rank_14.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/army/office/mesh/rank_15.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/army/office/mesh/rank_16.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/army/office/smd_roundtrip.json
+ create mode 100644 compile/v15/modelsrc/humans/male_04/army/office/status.json
+ create mode 100644 compile/v15/modelsrc/humans/male_04/army/office/uniform_diagnostic.qc
+ create mode 100644 compile/v15/modelsrc/humans/male_04/army/parade/SOURCE_STATUS.md
+ create mode 100644 compile/v15/modelsrc/humans/male_04/army/parade/anim/idle.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/army/parade/export_report.json
+ create mode 100644 compile/v15/modelsrc/humans/male_04/army/parade/mesh/body.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/army/parade/mesh/rank_00.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/army/parade/mesh/rank_01.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/army/parade/mesh/rank_02.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/army/parade/mesh/rank_03.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/army/parade/mesh/rank_04.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/army/parade/mesh/rank_05.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/army/parade/mesh/rank_06.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/army/parade/mesh/rank_07.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/army/parade/mesh/rank_08.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/army/parade/mesh/rank_09.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/army/parade/mesh/rank_10.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/army/parade/mesh/rank_11.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/army/parade/mesh/rank_12.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/army/parade/mesh/rank_13.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/army/parade/mesh/rank_14.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/army/parade/mesh/rank_15.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/army/parade/mesh/rank_16.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/army/parade/smd_roundtrip.json
+ create mode 100644 compile/v15/modelsrc/humans/male_04/army/parade/status.json
+ create mode 100644 compile/v15/modelsrc/humans/male_04/army/parade/uniform_diagnostic.qc
+ create mode 100644 compile/v15/modelsrc/humans/male_04/fg/office/SOURCE_STATUS.md
+ create mode 100644 compile/v15/modelsrc/humans/male_04/fg/office/anim/idle.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/fg/office/export_report.json
+ create mode 100644 compile/v15/modelsrc/humans/male_04/fg/office/mesh/body.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/fg/office/mesh/rank_00.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/fg/office/mesh/rank_01.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/fg/office/mesh/rank_02.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/fg/office/mesh/rank_03.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/fg/office/mesh/rank_04.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/fg/office/mesh/rank_05.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/fg/office/mesh/rank_06.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/fg/office/mesh/rank_07.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/fg/office/mesh/rank_08.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/fg/office/mesh/rank_09.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/fg/office/mesh/rank_10.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/fg/office/mesh/rank_11.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/fg/office/mesh/rank_12.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/fg/office/mesh/rank_13.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/fg/office/mesh/rank_14.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/fg/office/mesh/rank_15.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/fg/office/mesh/rank_16.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/fg/office/smd_roundtrip.json
+ create mode 100644 compile/v15/modelsrc/humans/male_04/fg/office/status.json
+ create mode 100644 compile/v15/modelsrc/humans/male_04/fg/office/uniform_diagnostic.qc
+ create mode 100644 compile/v15/modelsrc/humans/male_04/fg/parade/SOURCE_STATUS.md
+ create mode 100644 compile/v15/modelsrc/humans/male_04/fg/parade/anim/idle.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/fg/parade/export_report.json
+ create mode 100644 compile/v15/modelsrc/humans/male_04/fg/parade/mesh/body.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/fg/parade/mesh/rank_00.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/fg/parade/mesh/rank_01.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/fg/parade/mesh/rank_02.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/fg/parade/mesh/rank_03.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/fg/parade/mesh/rank_04.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/fg/parade/mesh/rank_05.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/fg/parade/mesh/rank_06.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/fg/parade/mesh/rank_07.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/fg/parade/mesh/rank_08.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/fg/parade/mesh/rank_09.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/fg/parade/mesh/rank_10.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/fg/parade/mesh/rank_11.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/fg/parade/mesh/rank_12.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/fg/parade/mesh/rank_13.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/fg/parade/mesh/rank_14.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/fg/parade/mesh/rank_15.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/fg/parade/mesh/rank_16.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/fg/parade/smd_roundtrip.json
+ create mode 100644 compile/v15/modelsrc/humans/male_04/fg/parade/status.json
+ create mode 100644 compile/v15/modelsrc/humans/male_04/fg/parade/uniform_diagnostic.qc
+ create mode 100644 compile/v15/modelsrc/humans/male_04/orpo/office/SOURCE_STATUS.md
+ create mode 100644 compile/v15/modelsrc/humans/male_04/orpo/office/anim/idle.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/orpo/office/export_report.json
+ create mode 100644 compile/v15/modelsrc/humans/male_04/orpo/office/mesh/body.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/orpo/office/mesh/rank_00.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/orpo/office/mesh/rank_01.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/orpo/office/mesh/rank_02.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/orpo/office/mesh/rank_03.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/orpo/office/mesh/rank_04.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/orpo/office/mesh/rank_05.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/orpo/office/mesh/rank_06.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/orpo/office/mesh/rank_07.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/orpo/office/mesh/rank_08.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/orpo/office/mesh/rank_09.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/orpo/office/mesh/rank_10.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/orpo/office/mesh/rank_11.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/orpo/office/mesh/rank_12.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/orpo/office/mesh/rank_13.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/orpo/office/mesh/rank_14.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/orpo/office/mesh/rank_15.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/orpo/office/mesh/rank_16.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/orpo/office/smd_roundtrip.json
+ create mode 100644 compile/v15/modelsrc/humans/male_04/orpo/office/status.json
+ create mode 100644 compile/v15/modelsrc/humans/male_04/orpo/office/uniform_diagnostic.qc
+ create mode 100644 compile/v15/modelsrc/humans/male_04/orpo/parade/SOURCE_STATUS.md
+ create mode 100644 compile/v15/modelsrc/humans/male_04/orpo/parade/anim/idle.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/orpo/parade/export_report.json
+ create mode 100644 compile/v15/modelsrc/humans/male_04/orpo/parade/mesh/body.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/orpo/parade/mesh/rank_00.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/orpo/parade/mesh/rank_01.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/orpo/parade/mesh/rank_02.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/orpo/parade/mesh/rank_03.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/orpo/parade/mesh/rank_04.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/orpo/parade/mesh/rank_05.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/orpo/parade/mesh/rank_06.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/orpo/parade/mesh/rank_07.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/orpo/parade/mesh/rank_08.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/orpo/parade/mesh/rank_09.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/orpo/parade/mesh/rank_10.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/orpo/parade/mesh/rank_11.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/orpo/parade/mesh/rank_12.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/orpo/parade/mesh/rank_13.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/orpo/parade/mesh/rank_14.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/orpo/parade/mesh/rank_15.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/orpo/parade/mesh/rank_16.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/orpo/parade/smd_roundtrip.json
+ create mode 100644 compile/v15/modelsrc/humans/male_04/orpo/parade/status.json
+ create mode 100644 compile/v15/modelsrc/humans/male_04/orpo/parade/uniform_diagnostic.qc
+ create mode 100644 compile/v15/modelsrc/humans/male_04/sec/office/SOURCE_STATUS.md
+ create mode 100644 compile/v15/modelsrc/humans/male_04/sec/office/anim/idle.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/sec/office/export_report.json
+ create mode 100644 compile/v15/modelsrc/humans/male_04/sec/office/mesh/body.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/sec/office/mesh/rank_00.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/sec/office/mesh/rank_01.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/sec/office/mesh/rank_02.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/sec/office/mesh/rank_03.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/sec/office/mesh/rank_04.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/sec/office/mesh/rank_05.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/sec/office/mesh/rank_06.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/sec/office/mesh/rank_07.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/sec/office/mesh/rank_08.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/sec/office/mesh/rank_09.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/sec/office/mesh/rank_10.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/sec/office/mesh/rank_11.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/sec/office/mesh/rank_12.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/sec/office/mesh/rank_13.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/sec/office/mesh/rank_14.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/sec/office/mesh/rank_15.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/sec/office/mesh/rank_16.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/sec/office/smd_roundtrip.json
+ create mode 100644 compile/v15/modelsrc/humans/male_04/sec/office/status.json
+ create mode 100644 compile/v15/modelsrc/humans/male_04/sec/office/uniform_diagnostic.qc
+ create mode 100644 compile/v15/modelsrc/humans/male_04/sec/parade/SOURCE_STATUS.md
+ create mode 100644 compile/v15/modelsrc/humans/male_04/sec/parade/anim/idle.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/sec/parade/export_report.json
+ create mode 100644 compile/v15/modelsrc/humans/male_04/sec/parade/mesh/body.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/sec/parade/mesh/rank_00.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/sec/parade/mesh/rank_01.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/sec/parade/mesh/rank_02.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/sec/parade/mesh/rank_03.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/sec/parade/mesh/rank_04.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/sec/parade/mesh/rank_05.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/sec/parade/mesh/rank_06.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/sec/parade/mesh/rank_07.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/sec/parade/mesh/rank_08.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/sec/parade/mesh/rank_09.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/sec/parade/mesh/rank_10.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/sec/parade/mesh/rank_11.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/sec/parade/mesh/rank_12.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/sec/parade/mesh/rank_13.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/sec/parade/mesh/rank_14.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/sec/parade/mesh/rank_15.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/sec/parade/mesh/rank_16.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_04/sec/parade/smd_roundtrip.json
+ create mode 100644 compile/v15/modelsrc/humans/male_04/sec/parade/status.json
+ create mode 100644 compile/v15/modelsrc/humans/male_04/sec/parade/uniform_diagnostic.qc
+ create mode 100644 compile/v15/modelsrc/humans/male_07/fg/parade/SOURCE_STATUS.md
+ create mode 100644 compile/v15/modelsrc/humans/male_07/fg/parade/anim/idle.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_07/fg/parade/export_report.json
+ create mode 100644 compile/v15/modelsrc/humans/male_07/fg/parade/mesh/body.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_07/fg/parade/mesh/rank_00.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_07/fg/parade/mesh/rank_01.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_07/fg/parade/mesh/rank_02.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_07/fg/parade/mesh/rank_03.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_07/fg/parade/mesh/rank_04.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_07/fg/parade/mesh/rank_05.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_07/fg/parade/mesh/rank_06.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_07/fg/parade/mesh/rank_07.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_07/fg/parade/mesh/rank_08.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_07/fg/parade/mesh/rank_09.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_07/fg/parade/mesh/rank_10.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_07/fg/parade/mesh/rank_11.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_07/fg/parade/mesh/rank_12.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_07/fg/parade/mesh/rank_13.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_07/fg/parade/mesh/rank_14.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_07/fg/parade/mesh/rank_15.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_07/fg/parade/mesh/rank_16.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_07/fg/parade/smd_roundtrip.json
+ create mode 100644 compile/v15/modelsrc/humans/male_07/fg/parade/status.json
+ create mode 100644 compile/v15/modelsrc/humans/male_07/fg/parade/uniform_diagnostic.qc
+ create mode 100644 compile/v15/modelsrc/humans/male_09/fg/parade/SOURCE_STATUS.md
+ create mode 100644 compile/v15/modelsrc/humans/male_09/fg/parade/anim/idle.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_09/fg/parade/export_report.json
+ create mode 100644 compile/v15/modelsrc/humans/male_09/fg/parade/mesh/body.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_09/fg/parade/mesh/rank_00.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_09/fg/parade/mesh/rank_01.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_09/fg/parade/mesh/rank_02.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_09/fg/parade/mesh/rank_03.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_09/fg/parade/mesh/rank_04.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_09/fg/parade/mesh/rank_05.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_09/fg/parade/mesh/rank_06.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_09/fg/parade/mesh/rank_07.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_09/fg/parade/mesh/rank_08.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_09/fg/parade/mesh/rank_09.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_09/fg/parade/mesh/rank_10.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_09/fg/parade/mesh/rank_11.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_09/fg/parade/mesh/rank_12.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_09/fg/parade/mesh/rank_13.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_09/fg/parade/mesh/rank_14.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_09/fg/parade/mesh/rank_15.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_09/fg/parade/mesh/rank_16.smd
+ create mode 100644 compile/v15/modelsrc/humans/male_09/fg/parade/smd_roundtrip.json
+ create mode 100644 compile/v15/modelsrc/humans/male_09/fg/parade/status.json
+ create mode 100644 compile/v15/modelsrc/humans/male_09/fg/parade/uniform_diagnostic.qc
+ create mode 100644 compile/v15/paths.csv
+ create mode 100644 design/v15/README.md
+ create mode 100644 design/v15/audit.json
+ create mode 100644 design/v15/audit.log
+ create mode 100644 design/v15/batch.log
+ create mode 100644 design/v15/cyborg_core_field.blend
+ create mode 100644 design/v15/cyborg_core_field_full.png
+ create mode 100644 design/v15/cyborg_core_field_qa.json
+ create mode 100644 design/v15/cyborg_rig.log
+ create mode 100644 design/v15/field_component_inspect.json
+ create mode 100644 design/v15/field_component_inspect.log
+ create mode 100644 design/v15/field_origin_inspect.json
+ create mode 100644 design/v15/field_origin_inspect.log
+ create mode 100644 design/v15/field_smd_render.log
+ create mode 100644 design/v15/gallery.html
+ create mode 100644 design/v15/inspect.log
+ create mode 100644 design/v15/inspection.json
+ create mode 100644 design/v15/male04_army_field_smd_before_transform_fix.png
+ create mode 100644 design/v15/male04_army_field_smd_check.png
+ create mode 100644 design/v15/male04_army_office.blend
+ create mode 100644 design/v15/male04_army_office_qa.json
+ create mode 100644 design/v15/male04_army_parade.blend
+ create mode 100644 design/v15/male04_army_parade_qa.json
+ create mode 100644 design/v15/male04_fg_office.blend
+ create mode 100644 design/v15/male04_fg_office_badge.png
+ create mode 100644 design/v15/male04_fg_office_qa.json
+ create mode 100644 design/v15/male04_fg_parade.blend
+ create mode 100644 design/v15/male04_fg_parade_badge.png
+ create mode 100644 design/v15/male04_fg_parade_badge_side.png
+ create mode 100644 design/v15/male04_fg_parade_qa.json
+ create mode 100644 design/v15/male04_orpo_office.blend
+ create mode 100644 design/v15/male04_orpo_office_qa.json
+ create mode 100644 design/v15/male04_orpo_parade.blend
+ create mode 100644 design/v15/male04_orpo_parade_qa.json
+ create mode 100644 design/v15/male04_sec_office.blend
+ create mode 100644 design/v15/male04_sec_office_qa.json
+ create mode 100644 design/v15/male04_sec_parade.blend
+ create mode 100644 design/v15/male04_sec_parade_qa.json
+ create mode 100644 design/v15/male07_fg_parade.blend
+ create mode 100644 design/v15/male07_fg_parade_full.png
+ create mode 100644 design/v15/male07_fg_parade_qa.json
+ create mode 100644 design/v15/male07_fg_parade_upper.png
+ create mode 100644 design/v15/male09_fg_parade.blend
+ create mode 100644 design/v15/male09_fg_parade_full.png
+ create mode 100644 design/v15/male09_fg_parade_qa.json
+ create mode 100644 design/v15/male09_fg_parade_upper.png
+ create mode 100644 design/v15/manifest.json
+ create mode 100644 design/v15/prototype.log
+ create mode 100644 reports/V15_CYBORG_EXPORT_INITIAL_FAILURE.md
+ create mode 100644 reports/V15_FINAL_SUMMARY.json
+ create mode 100644 reports/V15_FIRST_VALIDATION.json
+ create mode 100644 reports/V15_FIRST_VALIDATION.log
+ create mode 100644 scripts/audit_badges_v15.py
+ create mode 100644 scripts/build_badge_males_v15.py
+ create mode 100644 scripts/export_uniform_v15.py
+ create mode 100644 scripts/finalize_package_v15.py
+ create mode 100644 scripts/finish_compile_bundle_v15.py
+ create mode 100644 scripts/inspect_field_components_v15.py
+ create mode 100644 scripts/inspect_field_origin_v15.py
+ create mode 100644 scripts/inspect_v15.py
+ create mode 100644 scripts/make_exporter_v15.py
+ create mode 100644 scripts/package_visuals_v15.py
+ create mode 100644 scripts/render_field_export_v15.py
+ create mode 100644 scripts/rig_cyborg_field_v15.py
+ create mode 100644 scripts/roundtrip_sources_v15.py
+ create mode 100644 scripts/run_exports_v15.py
+ create mode 100644 scripts/sync_github_v15.py
+ create mode 100644 uploads/image-6.png
+V15_ASSET_COMMIT 64288fe7c3ef21ca0ac84a89e7b6962e2384d2b8
+Uploading LFS objects: 100% (63/63), 473 MB | 52 MB/s, done.
+To github.com:DrStrasse/GroennerlandBackUpRepo.git
+   8ccf9d4..64288fe  main -> main
+REMOTE_LFS_AVAILABLE 100/1093
+REMOTE_LFS_AVAILABLE 200/1093
+REMOTE_LFS_AVAILABLE 300/1093
+REMOTE_LFS_AVAILABLE 400/1093
+REMOTE_LFS_AVAILABLE 500/1093
+REMOTE_LFS_AVAILABLE 600/1093
+REMOTE_LFS_AVAILABLE 700/1093
+REMOTE_LFS_AVAILABLE 800/1093
+REMOTE_LFS_AVAILABLE 900/1093
+REMOTE_LFS_AVAILABLE 1000/1093
+REMOTE_LFS_AVAILABLE 1093/1093
+Git LFS fsck OK
+MANIFEST_COMMITTED_HASHES_OK 4356 plain 2859 lfs_paths 1497
+[main 7ea780c] Record verified V15 remote backup, full inventory and sync receipt
+ 5 files changed, 50 insertions(+), 17 deletions(-)
+ create mode 100644 backup/V15_SYNC_VERIFICATION.json
+To github.com:DrStrasse/GroennerlandBackUpRepo.git
+   64288fe..7ea780c  main -> main
+MANIFEST_COMMITTED_HASHES_OK 4356 plain 2859 lfs_paths 1497
+V15_GITHUB_SYNC_VERIFIED 7ea780ca14560e7278a9337e292a5034d1f3117a

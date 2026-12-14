@@ -1,0 +1,166 @@
+{
+  "variant": "cyborg_core_parade",
+  "purpose": "Compilation diagnostic candidate, NOT production LOD/bake/runtime acceptance",
+  "exporter": "Blender Source Tools",
+  "bones": 75,
+  "rank_reduction": [
+    {
+      "name": "V05_C_center_service_seam",
+      "triangles_before": 828,
+      "triangles_after": 330,
+      "kind": "export-only old curve/detail simplification"
+    },
+    {
+      "name": "V05_C_fitted_sternum_casing",
+      "triangles_before": 2600,
+      "triangles_after": 1040,
+      "kind": "export-only old curve/detail simplification"
+    },
+    {
+      "name": "V05_C_fitted_sternum_casing_seal",
+      "triangles_before": 1200,
+      "triangles_after": 480,
+      "kind": "export-only old curve/detail simplification"
+    },
+    {
+      "name": "V05_C_rear_service_cover",
+      "triangles_before": 2600,
+      "triangles_after": 1040,
+      "kind": "export-only old curve/detail simplification"
+    },
+    {
+      "name": "V05_C_rear_service_cover_seal",
+      "triangles_before": 1200,
+      "triangles_after": 480,
+      "kind": "export-only old curve/detail simplification"
+    }
+  ],
+  "blockers": [
+    "No studiomdl runtime in this sandbox: compilation not executed",
+    "Eyes baked static for diagnostic view, no engine eyeball tracking",
+    "Source flex/VTA wiring and production animation not included in this diagnostic QC",
+    "Rank braid diagnostic decimation, final high-to-low normal bake and LOD review pending",
+    "Simple ragdoll physics remains separate pending verified convex hulls",
+    "Palette shader approximates Blender materials, not render parity"
+  ],
+  "bodygroups": [],
+  "field_parts": [
+    {
+      "category": "sensors",
+      "smd": "part_sensors.smd",
+      "objects": [
+        "V16_optical_sensor",
+        "V16_optical_sensor_dock",
+        "V16_sensor_lens",
+        "V16_sensor_lens.001"
+      ]
+    },
+    {
+      "category": "service",
+      "smd": "part_service.smd",
+      "objects": [
+        "V16_ident_blue",
+        "V16_parade_serial",
+        "V16_parade_serial_plate",
+        "V16_parade_serial_plate_dock",
+        "V16_service_ident",
+        "V16_service_ident_dock",
+        "V16_service_screen",
+        "V16_service_terminal"
+      ]
+    },
+    {
+      "category": "terminal",
+      "smd": "part_terminal.smd",
+      "objects": [
+        "V16_service_terminal_dock"
+      ]
+    }
+  ],
+  "export_scene_coordinate_checks": [
+    {
+      "smd": "body.smd",
+      "max_export_to_scene": 9.5367431640625e-06,
+      "max_scene_to_export": 9.5367431640625e-06,
+      "pass": true
+    },
+    {
+      "smd": "part_sensors.smd",
+      "max_export_to_scene": 1.1920928955078125e-06,
+      "max_scene_to_export": 1.1920928955078125e-06,
+      "pass": true
+    },
+    {
+      "smd": "part_service.smd",
+      "max_export_to_scene": 4.271620127838105e-06,
+      "max_scene_to_export": 4.271620127838105e-06,
+      "pass": true
+    },
+    {
+      "smd": "part_terminal.smd",
+      "max_export_to_scene": 4.2649612623790745e-06,
+      "max_scene_to_export": 4.2649612623790745e-06,
+      "pass": true
+    }
+  ],
+  "layout": {
+    "rel": "cyborgs/core/parade",
+    "runtime": "models/groennerland/cyborgs/core/parade",
+    "modelname": "groennerland/cyborgs/core/parade.mdl"
+  },
+  "source_master": "/home/user/design/v16/cyborg_parade.blend",
+  "static_reference_only": true,
+  "independent_rank_bodygroups": false,
+  "texture_map": {
+    "cwtc_cwtc_supersoldierv2_eyeball_r_preview": {
+      "material": "tex_00",
+      "source_image": "eye_static_0",
+      "file": "tex_00.png"
+    },
+    "cwtc_cwtc_supersoldierv2_eyeball_l_preview": {
+      "material": "tex_01",
+      "source_image": "eye_static_1",
+      "file": "tex_01.png"
+    },
+    "V16_terminal_display": {
+      "material": "tex_02",
+      "source_image": "terminal.png",
+      "file": "tex_02.png"
+    }
+  },
+  "flat_colors": {
+    "V16_technical_graphite": [
+      0.012000000104308128,
+      0.01899999938905239,
+      0.02199999988079071
+    ],
+    "V16_joint_rubber": [
+      0.006000000052154064,
+      0.008999999612569809,
+      0.009999999776482582
+    ],
+    "V16_ceremonial_ivory": [
+      0.5600000023841858,
+      0.5899999737739563,
+      0.550000011920929
+    ],
+    "V16_housing": [
+      0.024000000208616257,
+      0.03799999877810478,
+      0.041999999433755875
+    ],
+    "V16_status_blue": [
+      0.10999999940395355,
+      0.36000001430511475,
+      0.4399999976158142
+    ],
+    "V16_satin_titanium": [
+      0.23000000417232513,
+      0.2800000011920929,
+      0.28999999165534973
+    ]
+  },
+  "source_materials": 4,
+  "master_blend_unchanged": true,
+  "export_input_mesh_vertices": 16004
+}
