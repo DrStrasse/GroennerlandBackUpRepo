@@ -1,3 +1,24 @@
+# V34 — один полный архив для компиляции
+
+## [Скачать полный V34 — compile_sources_v34.zip](compile/v34/compile_sources_v34.zip)
+
+На странице архива нажмите **Download raw file**. Размер — 226 911 952 байта (~227 МБ).
+
+**V30/V32/V33 отдельно скачивать и накладывать больше не нужно.** В одном архиве лежат обычные папки `v34/modelsrc/`, `v34/addon/materials/`, все SMD/VTA/VRD и 16 QC. Текущие изменения уже внесены в стандартные файлы. Отдельной папки экспериментального QC, вложенных патчей или обязательного установщика нет.
+
+1. Распаковать ZIP.
+2. Скопировать `v34/addon/materials/` в `garrysmod/materials/`.
+3. В Crowbar выбрать нужный `model.qc` из `v34/modelsrc/` и компилировать своим подходящим StudioMDL.
+
+[Инструкция](compile/v34/README.md) · [Список моделей](compile/v34/paths.csv) · [SHA256](compile/v34/SHA256SUMS.txt) · [Известные ограничения](compile/v34/KNOWN_ISSUES.md).
+
+Модели и материалы используют единый namespace **groennerland/v34/**. Исходники/материалы полные; StudioMDL и установленная игра с её стандартными анимациями нужны отдельно. Проверены зависимости 16/16 QC и хеши всего архива. **Реальная компиляция и игра здесь не запускались.** Номер V34 не устраняет оставшиеся дефекты наколенников/других частей — они перечислены в ограничениях.
+
+---
+
+<details>
+<summary>Архив предыдущих версий и история поставок</summary>
+
 # V32 / V33 — SMD по обычным путям и готовые ZIP исходников
 
 | Версия | Открыть SMD в репозитории | Скачать ZIP |
@@ -93,3 +114,5 @@ Start with [canonical memory](GROENNERLAND_MEMORY.md) and [current instructions]
 - [Earlier versions](design/v15/) remain preserved. Accepted cap-diamond front and V13/V14 constructions were not intentionally changed.
 
 No matching studiomdl/runtime test has run here. Base-game include models are external dependencies. New MDL/VVD/VTX/PHY are not fabricated. Full backup inventory: BACKUP_MANIFEST.json; sync verification: backup/V16_SYNC_VERIFICATION.json.
+
+</details>
