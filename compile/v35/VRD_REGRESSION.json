@@ -1,0 +1,93 @@
+{
+  "version": "v35",
+  "revision": "vrd_fix1",
+  "scope": "VRD source and standalone lookup-function regression ONLY; no StudioMDL or game execution",
+  "baseline_negative_regression": "PASS: rejected original VRD with 12 unresolved namespaced parent/driver references",
+  "revised_positive_regression": "PASS: all 16 references across four helpers resolve uniquely; parents/triggers checked",
+  "cpp_string_lookup_comparisons": 1984,
+  "cpp_matches_python": true,
+  "changed_members_including_manifest": [
+    "modelsrc/h/m04/army/fld/knee.vrd",
+    "KNOWN_ISSUES.md",
+    "README.md",
+    "validate_inputs.py",
+    "manifest.json"
+  ],
+  "all_16_qc_byte_identical": true,
+  "all_smd_vta_vtf_vmt_byte_identical": true,
+  "helper_and_driver_roles_not_swapped": true,
+  "trigger_and_basepos_bytes_unchanged": true,
+  "compiler_executed": false,
+  "native_compile_success_claimed": false,
+  "tables": [
+    {
+      "file": "knee.vrd",
+      "references": [
+        "GroenKnee_Shoes_L",
+        "Bip01_L_Thigh",
+        "Bip01_L_Thigh",
+        "Bip01_L_Calf"
+      ],
+      "resolved_bones": [
+        "GroenKnee_Shoes_L",
+        "ValveBiped.Bip01_L_Thigh",
+        "ValveBiped.Bip01_L_Thigh",
+        "ValveBiped.Bip01_L_Calf"
+      ],
+      "triggers": 14
+    },
+    {
+      "file": "knee.vrd",
+      "references": [
+        "GroenKnee_Shoes_R",
+        "Bip01_R_Thigh",
+        "Bip01_R_Thigh",
+        "Bip01_R_Calf"
+      ],
+      "resolved_bones": [
+        "GroenKnee_Shoes_R",
+        "ValveBiped.Bip01_R_Thigh",
+        "ValveBiped.Bip01_R_Thigh",
+        "ValveBiped.Bip01_R_Calf"
+      ],
+      "triggers": 14
+    },
+    {
+      "file": "knee.vrd",
+      "references": [
+        "GroenKnee_Jack_L",
+        "Bip01_L_Thigh",
+        "Bip01_L_Thigh",
+        "Bip01_L_Calf"
+      ],
+      "resolved_bones": [
+        "GroenKnee_Jack_L",
+        "ValveBiped.Bip01_L_Thigh",
+        "ValveBiped.Bip01_L_Thigh",
+        "ValveBiped.Bip01_L_Calf"
+      ],
+      "triggers": 14
+    },
+    {
+      "file": "knee.vrd",
+      "references": [
+        "GroenKnee_Jack_R",
+        "Bip01_R_Thigh",
+        "Bip01_R_Thigh",
+        "Bip01_R_Calf"
+      ],
+      "resolved_bones": [
+        "GroenKnee_Jack_R",
+        "ValveBiped.Bip01_R_Thigh",
+        "ValveBiped.Bip01_R_Thigh",
+        "ValveBiped.Bip01_R_Calf"
+      ],
+      "triggers": 14
+    }
+  ],
+  "source_references": [
+    "https://raw.githubusercontent.com/nillerusr/source-engine/master/utils/studiomdl/simplify.cpp",
+    "https://raw.githubusercontent.com/GenaSG/BB/master/src/utils/studiomdl/studiomdl.cpp",
+    "https://developer.valvesoftware.com/wiki/$proceduralbones"
+  ]
+}

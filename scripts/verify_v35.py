@@ -6,7 +6,8 @@ from types import SimpleNamespace
 import hashlib,json,zipfile,csv,io,re,sys,contextlib,collections
 from qc_order_v35 import units
 from v35_naming import bodygroups
-R=Path('/home/user');D=R/'compile/v35';B=R/'compile/v34';Z=Path('/tmp/groennerland-v35-delivery/sources_v35.zip');assert Z.is_file()
+from v35_vrd import vrd_source_errors,fix_vrd_references
+R=Path('/home/user');D=R/'compile/v35';B=R/'compile/v34';Z=Path(sys.argv[1]) if len(sys.argv)>1 else Path('/tmp/groennerland-v35-delivery/sources_v35.zip');assert Z.is_file()
 def sha(data):return hashlib.sha256(data).hexdigest()
 def split_smd(data):
  lines=data.splitlines(keepends=True);mode=False;skip=0;geometry=[];materials=[]
@@ -41,7 +42,7 @@ with zipfile.ZipFile(Z) as z:
    for b in iter(lambda:f.read(1024*1024),b''):h.update(b);size+=len(b)
   assert size==row['bytes'] and h.hexdigest()==row['sha256'],rel
  print('V35_ALL_ARCHIVE_HASHES_PASS',len(entries),flush=True)
- mapping=dict(list(csv.reader(io.StringIO(z.read('v35/names.csv').decode())))[1:]);newidx=json.loads(z.read('v35/index.json'));oldidx=json.loads((B/'index.json').read_text());assert len(newidx['variants'])==16;all_smd=0;all_vtf=0;all_vta=0;all_vmt=0;physics=0;source_group_count=0;old_inline=0;max_resolved=0
+ mapping=dict(list(csv.reader(io.StringIO(z.read('v35/names.csv').decode())))[1:]);newidx=json.loads(z.read('v35/index.json'));oldidx=json.loads((B/'index.json').read_text());assert len(newidx['variants'])==16;all_smd=0;all_vtf=0;all_vta=0;all_vmt=0;physics=0;source_group_count=0;old_inline=0;max_resolved=0;vrd_files=0
  for old,new in zip(oldidx['variants'],newidx['variants']):
   assert old['variant']==new['variant'];qc=z.read('v35/'+new['qc']).decode();source_group_count+=check_qc(qc,new['expected_bodygroups']);oldqc=(B/old['qc']).read_text();old_inline+=len(re.findall(r'(?m)^\$bodygroup[^\n]*\{',oldqc))
   assert re.findall(r'\$modelname\s+"([^"]+)"',qc)==[new['modelname']];assert len(new['modelname'].encode())<=63
@@ -74,6 +75,7 @@ with zipfile.ZipFile(Z) as z:
      resolved0=next(('addon/materials/'+p+mat0+'.vmt' for p in oldsearch if (B/('addon/materials/'+p+mat0+'.vmt')).is_file()),None);assert resolved0
      resolved1=next(('addon/materials/'+p+mat1+'.vmt' for p in newsearch if 'v35/addon/materials/'+p+mat1+'.vmt' in files),None);assert resolved1==mapping[resolved0],(dest,mat0,mat1,resolved1,mapping[resolved0]);max_resolved=max(max_resolved,len(resolved1[len('addon/materials/'):]))
    elif name.endswith('.vta'):assert sha((B/rel).read_bytes())==entries[dest]['sha256'];all_vta+=1
+   elif name.endswith('.vrd'):assert fix_vrd_references((B/rel).read_bytes())==z.read('v35/'+dest);vrd_files+=1
  for old,new in mapping.items():
   if old.endswith('.vtf'):assert sha((B/old).read_bytes())==entries[new]['sha256'];all_vtf+=1
  # Invert texture reference rewrites and compare every other VMT byte exactly.
@@ -103,6 +105,12 @@ with zipfile.ZipFile(Z) as z:
    return f if 'b' in mode else io.TextIOWrapper(f,encoding='utf-8')
   def read_text(self,*args,**kwargs):return z.read('v35/'+self.key).decode('utf-8')
   def __str__(self):return self.key
+ vrd_tables=[]
+ for r in newidx['variants']:
+  errors,checks=vrd_source_errors(APath(),r,z.read('v35/'+r['qc']).decode());assert not errors,errors;vrd_tables.extend(checks)
+ assert vrd_files==1 and len(vrd_tables)==4
+ assert all(t['triggers']==14 for t in vrd_tables)
+ print('VRD_XSI_REFERENCES_PARENTS_AND_TRIGGERS_PASS',len(vrd_tables),flush=True)
  code=z.read('v35/validate_inputs.py').decode();needle='root=Path(__file__).resolve().parent';assert code.count(needle)==1;code=code.replace(needle,'root=archive_root');out=io.StringIO();prev=sys.argv;sys.argv=['validate_inputs.py','--hashes'];exitcode=0
  try:
   with contextlib.redirect_stdout(out):
@@ -110,4 +118,4 @@ with zipfile.ZipFile(Z) as z:
    except SystemExit as e:exitcode=e.code or 0
  finally:sys.argv=prev
  (D/'DELIVERED_VALIDATOR.log').write_text(out.getvalue());assert exitcode==0,out.getvalue()[-5000:]
- report={'version':'v35','status':'PASS_ARCHIVE_SOURCE_REFERENCES_AND_QC_LINT_ONLY','archive_files_verified':len(files),'qc_sets':16,'bodygroups_multiline_checked':source_group_count,'qc_section_order_and_original_directive_content_checked':16,'bodypart_and_state_indices_preserved':True,'old_inline_bodygroups_reformatted':old_inline,'orphan_studio_options':0,'smd_non_material_content_unchanged':all_smd,'physics_files_byte_identical':physics,'vtf_byte_identical':all_vtf,'vta_byte_identical':all_vta,'vmt_non_path_content_unchanged':all_vmt,'material_resolution_identity_preserved':True,'max_resolved_material_file_path_bytes':max_resolved,'delivered_source_validator':'16 sets + hashes PASS on read-only ZIP filesystem','compiler_executed':False,'native_compile_success_claimed':False,'user_v34_compile_error':'unknown command studio'};(D/'QA_REPORT.json').write_text(json.dumps(report,indent=2)+'\n');print(json.dumps(report,indent=2),flush=True)
+ report={'version':'v35','revision':'vrd_fix1','vrd_files_checked':vrd_files,'vrd_helper_tables_checked':len(vrd_tables),'vrd_reference_resolution_and_parentage_passed':True,'vrd_trigger_counts':[t['triggers'] for t in vrd_tables],'status':'PASS_ARCHIVE_SOURCE_REFERENCES_AND_QC_LINT_ONLY','archive_files_verified':len(files),'qc_sets':16,'bodygroups_multiline_checked':source_group_count,'qc_section_order_and_original_directive_content_checked':16,'bodypart_and_state_indices_preserved':True,'old_inline_bodygroups_reformatted':old_inline,'orphan_studio_options':0,'smd_non_material_content_unchanged':all_smd,'physics_files_byte_identical':physics,'vtf_byte_identical':all_vtf,'vta_byte_identical':all_vta,'vmt_non_path_content_unchanged':all_vmt,'material_resolution_identity_preserved':True,'max_resolved_material_file_path_bytes':max_resolved,'delivered_source_validator':'16 sets + hashes PASS on read-only ZIP filesystem','compiler_executed':False,'native_compile_success_claimed':False,'user_v34_compile_error':'unknown command studio','initial_v35_user_native_compile':'FAILED Missing control bone GroenKnee_Shoes_L for procedural bone ValveBiped.Bip01_L_Calf','revised_v35_native_compile':'NOT_RUN'};(D/'QA_REPORT.json').write_text(json.dumps(report,indent=2)+'\n');print(json.dumps(report,indent=2),flush=True)

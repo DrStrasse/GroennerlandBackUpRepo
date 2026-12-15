@@ -6,6 +6,7 @@ from pathlib import Path,PurePosixPath
 import re,json,hashlib,zipfile,io,csv,copy,sys
 from v35_naming import *
 from qc_order_v35 import reorder
+from v35_vrd import fix_vrd_references
 R=Path('/home/user');B=R/'compile/v34';D=R/'compile/v35';T=Path('/tmp/groennerland-v35-delivery');D.mkdir(exist_ok=True);T.mkdir(exist_ok=True);Z=T/'sources_v35.zip';assert not Z.exists(),'V35 ZIP exists; inspect before rerun'
 idx=json.loads((B/'index.json').read_text());plans={};texts={};filemap={};rows_by_folder={};matmap={};texmap={};maprows=[]
 def add(old,new,mode='raw',row=None):
@@ -23,7 +24,7 @@ assert len({PurePosixPath(v).name for v in matmap.values()})==len(matmap),'VMT b
 for row in idx['variants']:
  oldfolder=row['folder'];newfolder=folder(oldfolder);rows_by_folder[oldfolder]=row
  for name in row['local_files']:
-  old=oldfolder+'/'+name;new=newfolder+'/'+sourcefile(name);add(old,new,'qc' if name.endswith('.qc') else 'smd' if name.endswith('.smd') else 'raw',row['variant'])
+  old=oldfolder+'/'+name;new=newfolder+'/'+sourcefile(name);add(old,new,'qc' if name.endswith('.qc') else 'smd' if name.endswith('.smd') else 'vrd' if name.endswith('.vrd') else 'raw',row['variant'])
 # Fail on accidentally omitted source files.
 assert set(filemap).issuperset(p.relative_to(B).as_posix() for p in (B/'modelsrc').rglob('*') if p.is_file())
 mat_by_variant={};old_search={}
@@ -86,6 +87,8 @@ texts['index.json']=(json.dumps(newidx,ensure_ascii=False,indent=2)+'\n').encode
 for name in ['compile_all.py','check_compiled_set.py','collect_compiled.py','install_materials.py','validate_inputs.py']:
  text=(B/name).read_text().replace('groennerland/v34','gr/v35').replace("'v34'","'v35'").replace('"v34"','"v35"')
  if name=='validate_inputs.py':
+  text=text.replace('p=argparse.ArgumentParser()', (R/'scripts/v35_vrd.py').read_text()+'\np=argparse.ArgumentParser()',1)
+  text=text.replace(' skin=re.search(', " vrd_errors,vrd_checks=vrd_source_errors(root,r,text);errors.extend(vrd_errors)\n skin=re.search(",1)
   for old in ['part_knee.smd','part_knee_jackboots.smd','part_knee_combatboots.smd','physics.smd']:text=text.replace(old,sourcefile(old))
  texts[name]=text.encode()
 texts['KNOWN_ISSUES.md']=('''# V35: известные ограничения
@@ -138,6 +141,7 @@ with zipfile.ZipFile(Z,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=6) as 
   else:
    data=p.read_bytes()
    if mode=='vmt':out=vmt(data)
+   elif mode=='vrd':out=fix_vrd_references(data)
    elif mode=='qc':out=qc(data,oldrows[plan['row']])
    else:out=smd(data,oldrows[plan['row']],p.name);SMD+=1
    z.writestr('v35/'+new,out);h=digest(out);size=len(out)

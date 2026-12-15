@@ -1,5 +1,15 @@
 {
   "version": "v35",
+  "revision": "vrd_fix1",
+  "vrd_files_checked": 1,
+  "vrd_helper_tables_checked": 4,
+  "vrd_reference_resolution_and_parentage_passed": true,
+  "vrd_trigger_counts": [
+    14,
+    14,
+    14,
+    14
+  ],
   "status": "PASS_ARCHIVE_SOURCE_REFERENCES_AND_QC_LINT_ONLY",
   "archive_files_verified": 1348,
   "qc_sets": 16,
@@ -18,5 +28,7 @@
   "delivered_source_validator": "16 sets + hashes PASS on read-only ZIP filesystem",
   "compiler_executed": false,
   "native_compile_success_claimed": false,
-  "user_v34_compile_error": "unknown command studio"
+  "user_v34_compile_error": "unknown command studio",
+  "initial_v35_user_native_compile": "FAILED Missing control bone GroenKnee_Shoes_L for procedural bone ValveBiped.Bip01_L_Calf",
+  "revised_v35_native_compile": "NOT_RUN"
 }
