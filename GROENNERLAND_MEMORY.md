@@ -1,3 +1,19 @@
+## LATEST — INDIVIDUAL CAPS + ACTUAL QC FILENAMES FULL ARCHIVE PUBLISHED/VERIFIED
+
+Active request addressed: individually fit both cap_of/cap_pa for m07/m09 across4svcdepartments(16SMD); m04capsunchanged. Fit measured to independent head upper crosssections with forehead correctionm07. SameZshifts m07-.42990338SU,m09-.219365108SU; m07scaleXY1.02313006/1.04383417,shiftXY-.09067726/.17475187; m09scaleXY1.14006144/.99782115,shiftXY-.03387878/.07062696. Metalbadge rigidshift(notstretched),allrig/weights/UV/material/triangleindicespreserved. Preview actual-sourcecomparisons shown via present_file previews/v35_caps_qc/comparison.html BEFOREpackaging/publication. UservisualapprovalNOTyetreceived. Do not claimaccepted.
+
+Screenshot /home/user/uploads/20261215194937_1.jpg isolatedstand-offmatchesrearholstermountingloopscomponents8/12,notseparatelyidentifiedpistolmesh. Corrected14attachmentvertices togap.008SU(.2032mm),compressedloopstand-offto30%,12svcholsterSMD,96/548faceschanged. Mainholsterbody/flap/allothercomponentsEXACT;acceptedwholeholsterpositionnotmoved. Be precise: no independentlyidentifiedvisiblegunmesh; notclaimhiddenpistolfitted. Previousacceptedhorizontaland+4mmplacementpreserved.
+
+Every16actualQCfilerenamed(m04/m07/m09_{army/fg/orpo/sec}_svc;army_fld;cyb_core_unified.qc). No genericmodel.qcdups;QCcontentbyteexactincludingexistingreadablem4/m7/m9MDLnames. indexlocal_files,paths,names,currentdocs/reportsupdated. Criticalhiddenrunnerbugfixed compile_all.py qc_sha256=input_hashes[qc.name] (notmodel.qc). dry-run16inclknownblockedPASS. 16/16validator+hashPASS;262VTFzeroerrorsandbyteexactpreviousfix,482VMT/646otherSMD/16VRD_VTAunchanged. Cybgeometry/chestplateuntouched. NativeStudioMDL/gameNOTRUN.
+
+NewFULLarchive 241674728bytes,1487members,SHA256 b45b2e11fa503543ee43a74b6671da613faa0cff9de5e972e366c5c0f60e3f27
+URL https://github.com/DrStrasse/GroennerlandBackUpRepo/blob/d201b608da7f3c4eb9b5c84e158724b56bd1364b/compile/v35/sources_v35.zip
+Archivecommit d201b608da7f3c4eb9b5c84e158724b56bd1364b;actualremoteLFSfullbyteshashverified. CompleteordinaryarchiveNOTpatch. Revisionindividual_caps_named_qc_mounts_fit1,root /var/tmp/gr43/release/v35,ZIP/var/tmp/gr43/sources_v35.zip. Oldgr42baselineindependentlyverifiedimmutableagainstpublished36ae071c…ZIP. Receiptsbackup/V35_CAPS_NAMED_QC_PUBLICATION.json;handoffbackup/V35_CAPS_NAMED_QC_HANDOFF.json. Currentmetadata compile/v35 inclQC_FILENAME_CHANGES.csv,CAP_MOUNT_FIT_REPORT.json,QC_RENAME_AND_FIT_QA.json,CAPS_AND_MOUNTS_PREVIEW.html. Persistent8comparisonJPG+HTML previews/v35_caps_qc/. Trials/components+allrawrenders/var/tmp/gr43. Staging/package/publishscriptsfinishedone-shotDONOTRERUN.
+
+Maintainallpreviousapprovals:clothB,holsterinward/+4mm,glasses3styles/fit2,right-armbandscolorslogos/bodygroupindices,cyborgchestplatelocked. All262VTFpriorNoMIP/NoLODfixpreserved. Usermustinstallactualgame/materials beforecompile. ModernGMod64materialcapneeded(max39). Awaituservisualreview/newnativecompilefeedback.
+
+---
+
 ## LATEST — SINGLE-MIP VTF FLAGS FIX FULL ARCHIVE PUBLISHED/REMOTE VERIFIED
 
 User reported repeated StudioMDL warnings on m07/m09: one mip withoutNoLOD/NoMIP, compilerfixing. Whole262VTFauditfound8actualbadfiles:gl_oval/gl_round/gl_dark/gl_lens.vtf,officer_band_orpo/komitet/gestapo.vtf (sharedaccessories,flags0x2000->0x2300),h/fld/plain.vtf(flags0->0x300). SetNoMIP0x100+NoLOD0x200ONLYbytes20..23flagsfield. ALLpixels/alpha/allotherbytesexact. Other254VTFincludingwovenfullmipsbyteexact. AllQC,m4/m7/m9$modelnames,SMD,VMT,VRD,VTA,physics,animationsbyteexactpreviousnamedmodels.
