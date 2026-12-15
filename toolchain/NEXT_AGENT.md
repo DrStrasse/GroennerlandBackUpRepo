@@ -1,3 +1,15 @@
+## ACTIVE TRAIN V04 — USER REJECTED V03 CAB FURNITURE; REBUILT USING ACTUAL V35 CHARACTERS
+
+User: "А вот халтурить в кабине не надо...терминал нормальный...сидушку адекватную...возьми тех персонажей тело что делали". RemovedV03twoboxconsoles/chairs. Builtsharedthinworktop/hollowkneepockets,tiltedterminals,keycaps,traction/brakelevers,toggles,backupgauges,pedals;properseatwithslides/scissorsuspension/bolsters/lumbar/back/headrest/armrests/adjustmenthandles. ExternalapprovedV03hullUNTOUCHED,separatebeampropspreserved.
+
+READONLYactualcanonicalV35SMDmale04/07/09army/svc: body.smdALWAYSON +body_of.smdOVERLAY +lo_jb_std/head/hand_glove/belt/holster. IMPORTANTbody_ofaloneISNOTfulltorso;firsttestcaughtandcorrected,finalfitincludesbody.smd. 21SMDhashesverifiedbefore/after,charactersandcanonicaluserholsterNOTMODIFIED. Standingmeshheightsm041.8395,m071.8286,m091.8340m. Posedactualm07andm09copieswithValveBipedbinds+weightsat1:1/.0254mSU,NOrescale. Finalproofcutaway03showsFULLmale07seated(notgenericmannequin),m09measured/posedbutrenderhidden. FitcopieseparatecollectionFIT_ONLY_V35_CHARACTERS_NOT_TRAIN_EXPORTmustNOTbeexportedwithtrain. Eyeproxy6.4165maboverail,bridgefloor5.09m=>1.3265mabovefloor;seatcushiontop5.5975m,footmeshmin5.1242m. Approxfitonly,noanimation/collision/nativeacceptance. Bodyhashdifferentfacesdueheaders/materials,donotclaimbyteidenticalbodyfiles.
+
+Source /var/tmp/gr_train_v04/cyberpunk_monorail_cab_v04.blend;4rawrenders /var/tmp/gr_train_v04/renders,fitreportCAB_FIT_QA.json. Persistentprojects/cyberpunk_monorail/preview_v04.html(4images~502KB)shownuserandCAB_FIT_QA_V04.json. HTMLpreviewlightcv2denoise7;rawrendersunchanged. Scriptsrefine_monorail_cab_v04.pythenverify_monorail_cab_v04.py(secondcorrectsfullbody+screenUVandcutawayhides). BuildsDONE. Worktreebranchprops/cyberpunk-monorail-v01;newGitHubdirprojects/cyberpunk_monorail/v04,receiptbackup/CYBERPUNK_MONORAIL_V04_PUBLICATION.jsonforcommit. MainUNCHANGED. NofinalUV/LOD/VPhysics/QC/SMDyet,noStudioMDL/game. NextcontinueproperSourceprepwithwalkablecabcollisionandexcludeFIT_ONLYmeshes;waituserfeedbackoncabifany.
+
+Spacepressure:losslesslygzipped6oldgenerateddesignlogs(v04_renders,v03_renders,v04_final_renders,v02_build,v02_fit,v02_final);nocharactersourcechanges. Keeplargeoutputs/var/tmp,homequota~1MBfree. Neverdeleteborrowedgitobjects.
+
+---
+
 ## ACTIVE TRAIN V03 — USER APPROVED V02 SILHOUETTE, FIRST DETAIL PASS DONE
 
 UserpraisedV02("Во красота...хайпово,круто"),asked+10–15cmheight,and2OR4lowerarmourcoversperside(undecided). Assistantrecommended2longand+15cm. Userthen"Начинай более детальную проработку". ImplementedV03:upperhull+150mm,guideway/chassisunchanged,2longskirtsPERsidewithsmallerinspectionhatchesunderneathstill4drivecassettes. PreserveapprovedV02long45mfacetedhullandintegratedcab. Count2isassistantinterpretationNOTexplicituservote,canreviseifasked.
