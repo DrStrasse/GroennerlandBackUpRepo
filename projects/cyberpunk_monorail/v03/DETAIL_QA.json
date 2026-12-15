@@ -1,0 +1,111 @@
+{
+  "iteration": "V03_FIRST_DETAIL_PASS",
+  "v02_silhouette_user_approved": true,
+  "upper_body_height_added_m": 0.15,
+  "guideway_interface_unchanged": true,
+  "lower_armor_sections_per_side": 2,
+  "lower_armor_choice": "assistant recommended two; user proceeded to detailing without explicit two-vs-four final vote",
+  "hidden_power_cassettes": 4,
+  "independent_prop_collections": [
+    "gr_m1_locomotive_blockout",
+    "gr_monorail_straight_12m_blockout",
+    "gr_monorail_straight_12m_pier_blockout",
+    "gr_monorail_signal_blockout",
+    "gr_relay_cabinet_blockout",
+    "gr_track_junction_box_blockout"
+  ],
+  "source_bounds": {
+    "gr_m1_locomotive_blockout": {
+      "mesh_objects": 863,
+      "polygons": 46830,
+      "bounds_min_m": [
+        -22.44499969482422,
+        -3.6044600009918213,
+        -0.7719061970710754
+      ],
+      "bounds_max_m": [
+        22.57229995727539,
+        3.3600001335144043,
+        8.649999618530273
+      ]
+    },
+    "gr_monorail_straight_12m_blockout": {
+      "mesh_objects": 13,
+      "polygons": 702,
+      "bounds_min_m": [
+        -6.0,
+        -1.2000000476837158,
+        -1.7999999523162842
+      ],
+      "bounds_max_m": [
+        6.0,
+        1.2000000476837158,
+        0.0
+      ]
+    },
+    "gr_monorail_straight_12m_pier_blockout": {
+      "mesh_objects": 18,
+      "polygons": 988,
+      "bounds_min_m": [
+        -6.0,
+        -1.7000000476837158,
+        -8.0
+      ],
+      "bounds_max_m": [
+        6.0,
+        1.7000000476837158,
+        0.0
+      ]
+    },
+    "gr_monorail_signal_blockout": {
+      "mesh_objects": 10,
+      "polygons": 876,
+      "bounds_min_m": [
+        -0.6000000238418579,
+        -0.4000000059604645,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.6000000238418579,
+        0.4000000059604645,
+        4.03000020980835
+      ]
+    },
+    "gr_relay_cabinet_blockout": {
+      "mesh_objects": 14,
+      "polygons": 756,
+      "bounds_min_m": [
+        -0.5600000023841858,
+        -0.4300000071525574,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.5600000023841858,
+        0.4300000071525574,
+        2.2750000953674316
+      ]
+    },
+    "gr_track_junction_box_blockout": {
+      "mesh_objects": 4,
+      "polygons": 232,
+      "bounds_min_m": [
+        -0.36000001430511475,
+        -0.3700000047683716,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.36000001430511475,
+        0.3700000047683716,
+        0.5299999713897705
+      ]
+    }
+  },
+  "surface_intersections_beam_5_positions": [],
+  "cab_entry_floor_top_m": 3.32,
+  "cab_operator_bridge_top_m": 5.09,
+  "cab_window_eye_alignment_refined": true,
+  "source_compilation_ready": false,
+  "collision_UV_LOD_material_baking_pending": true,
+  "native_compiler_executed": false,
+  "game_executed": false
+}
