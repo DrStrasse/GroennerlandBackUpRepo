@@ -1,0 +1,526 @@
+{
+  "patch": "v32_patch1_cuffs_cumulative",
+  "base_version": "v30_rc1",
+  "base_archive_sha256": "18430ed6b822b8f2661f3dbd18b486520093ad6ae751972f1d198343f8589f88",
+  "includes_v31_antenna_patch": true,
+  "replacements": [
+    {
+      "path": "modelsrc/humans/male_04/army/service/lower_combatboots_general.smd",
+      "payload": "payload/c15a12689f15a7b43150574ca549f82ebfe9908e34edeb73c33e758de8ad57c5.smd",
+      "sha256": "c15a12689f15a7b43150574ca549f82ebfe9908e34edeb73c33e758de8ad57c5",
+      "base_sha256": "dc453cccf1f9c7733d6ea36a0b86f8bb42747fe1e0c0dd123811cb731fe3aabd",
+      "bytes": 4410224
+    },
+    {
+      "path": "modelsrc/humans/male_04/army/service/lower_combatboots_officer.smd",
+      "payload": "payload/2f1550de1ac6186b4499b8e01f020694a6cf339e2c72a2aa0632b77c93e4b922.smd",
+      "sha256": "2f1550de1ac6186b4499b8e01f020694a6cf339e2c72a2aa0632b77c93e4b922",
+      "base_sha256": "bbe80f4bc5b7d4e7ff891b135b4d89ecddf607e002d4e6981a907c4cc698192b",
+      "bytes": 4036135
+    },
+    {
+      "path": "modelsrc/humans/male_04/army/service/lower_combatboots_plain.smd",
+      "payload": "payload/a2bf174a41bd40e6134a1d64aa29909e1908dfa0b81bc1bb104af0a30ab2fed0.smd",
+      "sha256": "a2bf174a41bd40e6134a1d64aa29909e1908dfa0b81bc1bb104af0a30ab2fed0",
+      "base_sha256": "0a2f41a94901e88d8f2f1f453613d3cebcbb441cf4f39b9c19b1b151927e4029",
+      "bytes": 3843842
+    },
+    {
+      "path": "modelsrc/humans/male_04/army/service/lower_jackboots_general.smd",
+      "payload": "payload/b5fc840adcec36541a56f5e40f10213f25424142b454329bd0762bd72a2f6753.smd",
+      "sha256": "b5fc840adcec36541a56f5e40f10213f25424142b454329bd0762bd72a2f6753",
+      "base_sha256": "d854263b0ad002df5c21fc9ece5b43a71789b9a083d45e077316de47774ae08d",
+      "bytes": 4671963
+    },
+    {
+      "path": "modelsrc/humans/male_04/army/service/lower_jackboots_officer.smd",
+      "payload": "payload/43d4ac832d591eb12c5f327506b88140cab7dc4c12ca3e8f2196baa33cac2f02.smd",
+      "sha256": "43d4ac832d591eb12c5f327506b88140cab7dc4c12ca3e8f2196baa33cac2f02",
+      "base_sha256": "040792f38a5213344c3492b0741a765b4e877f985f7104c4f7d6a7626861d92c",
+      "bytes": 4360744
+    },
+    {
+      "path": "modelsrc/humans/male_04/army/service/lower_jackboots_plain.smd",
+      "payload": "payload/6909f1d26bf59bb7bd3d2c03c632acda4d6586e739d49106d93103c1786b5613.smd",
+      "sha256": "6909f1d26bf59bb7bd3d2c03c632acda4d6586e739d49106d93103c1786b5613",
+      "base_sha256": "16ee59163c4e33fd19e16de313089f0a07a95f704d46cbde9b6d58246f50fc97",
+      "bytes": 4199071
+    },
+    {
+      "path": "modelsrc/humans/male_04/fg/service/lower_combatboots_general.smd",
+      "payload": "payload/c15a12689f15a7b43150574ca549f82ebfe9908e34edeb73c33e758de8ad57c5.smd",
+      "sha256": "c15a12689f15a7b43150574ca549f82ebfe9908e34edeb73c33e758de8ad57c5",
+      "base_sha256": "dc453cccf1f9c7733d6ea36a0b86f8bb42747fe1e0c0dd123811cb731fe3aabd",
+      "bytes": 4410224
+    },
+    {
+      "path": "modelsrc/humans/male_04/fg/service/lower_combatboots_officer.smd",
+      "payload": "payload/2f1550de1ac6186b4499b8e01f020694a6cf339e2c72a2aa0632b77c93e4b922.smd",
+      "sha256": "2f1550de1ac6186b4499b8e01f020694a6cf339e2c72a2aa0632b77c93e4b922",
+      "base_sha256": "bbe80f4bc5b7d4e7ff891b135b4d89ecddf607e002d4e6981a907c4cc698192b",
+      "bytes": 4036135
+    },
+    {
+      "path": "modelsrc/humans/male_04/fg/service/lower_combatboots_plain.smd",
+      "payload": "payload/a2bf174a41bd40e6134a1d64aa29909e1908dfa0b81bc1bb104af0a30ab2fed0.smd",
+      "sha256": "a2bf174a41bd40e6134a1d64aa29909e1908dfa0b81bc1bb104af0a30ab2fed0",
+      "base_sha256": "0a2f41a94901e88d8f2f1f453613d3cebcbb441cf4f39b9c19b1b151927e4029",
+      "bytes": 3843842
+    },
+    {
+      "path": "modelsrc/humans/male_04/fg/service/lower_jackboots_general.smd",
+      "payload": "payload/b5fc840adcec36541a56f5e40f10213f25424142b454329bd0762bd72a2f6753.smd",
+      "sha256": "b5fc840adcec36541a56f5e40f10213f25424142b454329bd0762bd72a2f6753",
+      "base_sha256": "d854263b0ad002df5c21fc9ece5b43a71789b9a083d45e077316de47774ae08d",
+      "bytes": 4671963
+    },
+    {
+      "path": "modelsrc/humans/male_04/fg/service/lower_jackboots_officer.smd",
+      "payload": "payload/43d4ac832d591eb12c5f327506b88140cab7dc4c12ca3e8f2196baa33cac2f02.smd",
+      "sha256": "43d4ac832d591eb12c5f327506b88140cab7dc4c12ca3e8f2196baa33cac2f02",
+      "base_sha256": "040792f38a5213344c3492b0741a765b4e877f985f7104c4f7d6a7626861d92c",
+      "bytes": 4360744
+    },
+    {
+      "path": "modelsrc/humans/male_04/fg/service/lower_jackboots_plain.smd",
+      "payload": "payload/6909f1d26bf59bb7bd3d2c03c632acda4d6586e739d49106d93103c1786b5613.smd",
+      "sha256": "6909f1d26bf59bb7bd3d2c03c632acda4d6586e739d49106d93103c1786b5613",
+      "base_sha256": "16ee59163c4e33fd19e16de313089f0a07a95f704d46cbde9b6d58246f50fc97",
+      "bytes": 4199071
+    },
+    {
+      "path": "modelsrc/humans/male_04/orpo/service/lower_combatboots_general.smd",
+      "payload": "payload/c15a12689f15a7b43150574ca549f82ebfe9908e34edeb73c33e758de8ad57c5.smd",
+      "sha256": "c15a12689f15a7b43150574ca549f82ebfe9908e34edeb73c33e758de8ad57c5",
+      "base_sha256": "dc453cccf1f9c7733d6ea36a0b86f8bb42747fe1e0c0dd123811cb731fe3aabd",
+      "bytes": 4410224
+    },
+    {
+      "path": "modelsrc/humans/male_04/orpo/service/lower_combatboots_officer.smd",
+      "payload": "payload/2f1550de1ac6186b4499b8e01f020694a6cf339e2c72a2aa0632b77c93e4b922.smd",
+      "sha256": "2f1550de1ac6186b4499b8e01f020694a6cf339e2c72a2aa0632b77c93e4b922",
+      "base_sha256": "bbe80f4bc5b7d4e7ff891b135b4d89ecddf607e002d4e6981a907c4cc698192b",
+      "bytes": 4036135
+    },
+    {
+      "path": "modelsrc/humans/male_04/orpo/service/lower_combatboots_plain.smd",
+      "payload": "payload/a2bf174a41bd40e6134a1d64aa29909e1908dfa0b81bc1bb104af0a30ab2fed0.smd",
+      "sha256": "a2bf174a41bd40e6134a1d64aa29909e1908dfa0b81bc1bb104af0a30ab2fed0",
+      "base_sha256": "0a2f41a94901e88d8f2f1f453613d3cebcbb441cf4f39b9c19b1b151927e4029",
+      "bytes": 3843842
+    },
+    {
+      "path": "modelsrc/humans/male_04/orpo/service/lower_jackboots_general.smd",
+      "payload": "payload/b5fc840adcec36541a56f5e40f10213f25424142b454329bd0762bd72a2f6753.smd",
+      "sha256": "b5fc840adcec36541a56f5e40f10213f25424142b454329bd0762bd72a2f6753",
+      "base_sha256": "d854263b0ad002df5c21fc9ece5b43a71789b9a083d45e077316de47774ae08d",
+      "bytes": 4671963
+    },
+    {
+      "path": "modelsrc/humans/male_04/orpo/service/lower_jackboots_officer.smd",
+      "payload": "payload/43d4ac832d591eb12c5f327506b88140cab7dc4c12ca3e8f2196baa33cac2f02.smd",
+      "sha256": "43d4ac832d591eb12c5f327506b88140cab7dc4c12ca3e8f2196baa33cac2f02",
+      "base_sha256": "040792f38a5213344c3492b0741a765b4e877f985f7104c4f7d6a7626861d92c",
+      "bytes": 4360744
+    },
+    {
+      "path": "modelsrc/humans/male_04/orpo/service/lower_jackboots_plain.smd",
+      "payload": "payload/6909f1d26bf59bb7bd3d2c03c632acda4d6586e739d49106d93103c1786b5613.smd",
+      "sha256": "6909f1d26bf59bb7bd3d2c03c632acda4d6586e739d49106d93103c1786b5613",
+      "base_sha256": "16ee59163c4e33fd19e16de313089f0a07a95f704d46cbde9b6d58246f50fc97",
+      "bytes": 4199071
+    },
+    {
+      "path": "modelsrc/humans/male_04/sec/service/lower_combatboots_general.smd",
+      "payload": "payload/c15a12689f15a7b43150574ca549f82ebfe9908e34edeb73c33e758de8ad57c5.smd",
+      "sha256": "c15a12689f15a7b43150574ca549f82ebfe9908e34edeb73c33e758de8ad57c5",
+      "base_sha256": "dc453cccf1f9c7733d6ea36a0b86f8bb42747fe1e0c0dd123811cb731fe3aabd",
+      "bytes": 4410224
+    },
+    {
+      "path": "modelsrc/humans/male_04/sec/service/lower_combatboots_officer.smd",
+      "payload": "payload/2f1550de1ac6186b4499b8e01f020694a6cf339e2c72a2aa0632b77c93e4b922.smd",
+      "sha256": "2f1550de1ac6186b4499b8e01f020694a6cf339e2c72a2aa0632b77c93e4b922",
+      "base_sha256": "bbe80f4bc5b7d4e7ff891b135b4d89ecddf607e002d4e6981a907c4cc698192b",
+      "bytes": 4036135
+    },
+    {
+      "path": "modelsrc/humans/male_04/sec/service/lower_combatboots_plain.smd",
+      "payload": "payload/a2bf174a41bd40e6134a1d64aa29909e1908dfa0b81bc1bb104af0a30ab2fed0.smd",
+      "sha256": "a2bf174a41bd40e6134a1d64aa29909e1908dfa0b81bc1bb104af0a30ab2fed0",
+      "base_sha256": "0a2f41a94901e88d8f2f1f453613d3cebcbb441cf4f39b9c19b1b151927e4029",
+      "bytes": 3843842
+    },
+    {
+      "path": "modelsrc/humans/male_04/sec/service/lower_jackboots_general.smd",
+      "payload": "payload/b5fc840adcec36541a56f5e40f10213f25424142b454329bd0762bd72a2f6753.smd",
+      "sha256": "b5fc840adcec36541a56f5e40f10213f25424142b454329bd0762bd72a2f6753",
+      "base_sha256": "d854263b0ad002df5c21fc9ece5b43a71789b9a083d45e077316de47774ae08d",
+      "bytes": 4671963
+    },
+    {
+      "path": "modelsrc/humans/male_04/sec/service/lower_jackboots_officer.smd",
+      "payload": "payload/43d4ac832d591eb12c5f327506b88140cab7dc4c12ca3e8f2196baa33cac2f02.smd",
+      "sha256": "43d4ac832d591eb12c5f327506b88140cab7dc4c12ca3e8f2196baa33cac2f02",
+      "base_sha256": "040792f38a5213344c3492b0741a765b4e877f985f7104c4f7d6a7626861d92c",
+      "bytes": 4360744
+    },
+    {
+      "path": "modelsrc/humans/male_04/sec/service/lower_jackboots_plain.smd",
+      "payload": "payload/6909f1d26bf59bb7bd3d2c03c632acda4d6586e739d49106d93103c1786b5613.smd",
+      "sha256": "6909f1d26bf59bb7bd3d2c03c632acda4d6586e739d49106d93103c1786b5613",
+      "base_sha256": "16ee59163c4e33fd19e16de313089f0a07a95f704d46cbde9b6d58246f50fc97",
+      "bytes": 4199071
+    },
+    {
+      "path": "modelsrc/humans/male_07/army/service/lower_combatboots_general.smd",
+      "payload": "payload/c15a12689f15a7b43150574ca549f82ebfe9908e34edeb73c33e758de8ad57c5.smd",
+      "sha256": "c15a12689f15a7b43150574ca549f82ebfe9908e34edeb73c33e758de8ad57c5",
+      "base_sha256": "dc453cccf1f9c7733d6ea36a0b86f8bb42747fe1e0c0dd123811cb731fe3aabd",
+      "bytes": 4410224
+    },
+    {
+      "path": "modelsrc/humans/male_07/army/service/lower_combatboots_officer.smd",
+      "payload": "payload/2f1550de1ac6186b4499b8e01f020694a6cf339e2c72a2aa0632b77c93e4b922.smd",
+      "sha256": "2f1550de1ac6186b4499b8e01f020694a6cf339e2c72a2aa0632b77c93e4b922",
+      "base_sha256": "bbe80f4bc5b7d4e7ff891b135b4d89ecddf607e002d4e6981a907c4cc698192b",
+      "bytes": 4036135
+    },
+    {
+      "path": "modelsrc/humans/male_07/army/service/lower_combatboots_plain.smd",
+      "payload": "payload/a2bf174a41bd40e6134a1d64aa29909e1908dfa0b81bc1bb104af0a30ab2fed0.smd",
+      "sha256": "a2bf174a41bd40e6134a1d64aa29909e1908dfa0b81bc1bb104af0a30ab2fed0",
+      "base_sha256": "0a2f41a94901e88d8f2f1f453613d3cebcbb441cf4f39b9c19b1b151927e4029",
+      "bytes": 3843842
+    },
+    {
+      "path": "modelsrc/humans/male_07/army/service/lower_jackboots_general.smd",
+      "payload": "payload/b5fc840adcec36541a56f5e40f10213f25424142b454329bd0762bd72a2f6753.smd",
+      "sha256": "b5fc840adcec36541a56f5e40f10213f25424142b454329bd0762bd72a2f6753",
+      "base_sha256": "d854263b0ad002df5c21fc9ece5b43a71789b9a083d45e077316de47774ae08d",
+      "bytes": 4671963
+    },
+    {
+      "path": "modelsrc/humans/male_07/army/service/lower_jackboots_officer.smd",
+      "payload": "payload/43d4ac832d591eb12c5f327506b88140cab7dc4c12ca3e8f2196baa33cac2f02.smd",
+      "sha256": "43d4ac832d591eb12c5f327506b88140cab7dc4c12ca3e8f2196baa33cac2f02",
+      "base_sha256": "040792f38a5213344c3492b0741a765b4e877f985f7104c4f7d6a7626861d92c",
+      "bytes": 4360744
+    },
+    {
+      "path": "modelsrc/humans/male_07/army/service/lower_jackboots_plain.smd",
+      "payload": "payload/6909f1d26bf59bb7bd3d2c03c632acda4d6586e739d49106d93103c1786b5613.smd",
+      "sha256": "6909f1d26bf59bb7bd3d2c03c632acda4d6586e739d49106d93103c1786b5613",
+      "base_sha256": "16ee59163c4e33fd19e16de313089f0a07a95f704d46cbde9b6d58246f50fc97",
+      "bytes": 4199071
+    },
+    {
+      "path": "modelsrc/humans/male_07/fg/service/lower_combatboots_general.smd",
+      "payload": "payload/c15a12689f15a7b43150574ca549f82ebfe9908e34edeb73c33e758de8ad57c5.smd",
+      "sha256": "c15a12689f15a7b43150574ca549f82ebfe9908e34edeb73c33e758de8ad57c5",
+      "base_sha256": "dc453cccf1f9c7733d6ea36a0b86f8bb42747fe1e0c0dd123811cb731fe3aabd",
+      "bytes": 4410224
+    },
+    {
+      "path": "modelsrc/humans/male_07/fg/service/lower_combatboots_officer.smd",
+      "payload": "payload/2f1550de1ac6186b4499b8e01f020694a6cf339e2c72a2aa0632b77c93e4b922.smd",
+      "sha256": "2f1550de1ac6186b4499b8e01f020694a6cf339e2c72a2aa0632b77c93e4b922",
+      "base_sha256": "bbe80f4bc5b7d4e7ff891b135b4d89ecddf607e002d4e6981a907c4cc698192b",
+      "bytes": 4036135
+    },
+    {
+      "path": "modelsrc/humans/male_07/fg/service/lower_combatboots_plain.smd",
+      "payload": "payload/a2bf174a41bd40e6134a1d64aa29909e1908dfa0b81bc1bb104af0a30ab2fed0.smd",
+      "sha256": "a2bf174a41bd40e6134a1d64aa29909e1908dfa0b81bc1bb104af0a30ab2fed0",
+      "base_sha256": "0a2f41a94901e88d8f2f1f453613d3cebcbb441cf4f39b9c19b1b151927e4029",
+      "bytes": 3843842
+    },
+    {
+      "path": "modelsrc/humans/male_07/fg/service/lower_jackboots_general.smd",
+      "payload": "payload/b5fc840adcec36541a56f5e40f10213f25424142b454329bd0762bd72a2f6753.smd",
+      "sha256": "b5fc840adcec36541a56f5e40f10213f25424142b454329bd0762bd72a2f6753",
+      "base_sha256": "d854263b0ad002df5c21fc9ece5b43a71789b9a083d45e077316de47774ae08d",
+      "bytes": 4671963
+    },
+    {
+      "path": "modelsrc/humans/male_07/fg/service/lower_jackboots_officer.smd",
+      "payload": "payload/43d4ac832d591eb12c5f327506b88140cab7dc4c12ca3e8f2196baa33cac2f02.smd",
+      "sha256": "43d4ac832d591eb12c5f327506b88140cab7dc4c12ca3e8f2196baa33cac2f02",
+      "base_sha256": "040792f38a5213344c3492b0741a765b4e877f985f7104c4f7d6a7626861d92c",
+      "bytes": 4360744
+    },
+    {
+      "path": "modelsrc/humans/male_07/fg/service/lower_jackboots_plain.smd",
+      "payload": "payload/6909f1d26bf59bb7bd3d2c03c632acda4d6586e739d49106d93103c1786b5613.smd",
+      "sha256": "6909f1d26bf59bb7bd3d2c03c632acda4d6586e739d49106d93103c1786b5613",
+      "base_sha256": "16ee59163c4e33fd19e16de313089f0a07a95f704d46cbde9b6d58246f50fc97",
+      "bytes": 4199071
+    },
+    {
+      "path": "modelsrc/humans/male_07/orpo/service/lower_combatboots_general.smd",
+      "payload": "payload/c15a12689f15a7b43150574ca549f82ebfe9908e34edeb73c33e758de8ad57c5.smd",
+      "sha256": "c15a12689f15a7b43150574ca549f82ebfe9908e34edeb73c33e758de8ad57c5",
+      "base_sha256": "dc453cccf1f9c7733d6ea36a0b86f8bb42747fe1e0c0dd123811cb731fe3aabd",
+      "bytes": 4410224
+    },
+    {
+      "path": "modelsrc/humans/male_07/orpo/service/lower_combatboots_officer.smd",
+      "payload": "payload/2f1550de1ac6186b4499b8e01f020694a6cf339e2c72a2aa0632b77c93e4b922.smd",
+      "sha256": "2f1550de1ac6186b4499b8e01f020694a6cf339e2c72a2aa0632b77c93e4b922",
+      "base_sha256": "bbe80f4bc5b7d4e7ff891b135b4d89ecddf607e002d4e6981a907c4cc698192b",
+      "bytes": 4036135
+    },
+    {
+      "path": "modelsrc/humans/male_07/orpo/service/lower_combatboots_plain.smd",
+      "payload": "payload/a2bf174a41bd40e6134a1d64aa29909e1908dfa0b81bc1bb104af0a30ab2fed0.smd",
+      "sha256": "a2bf174a41bd40e6134a1d64aa29909e1908dfa0b81bc1bb104af0a30ab2fed0",
+      "base_sha256": "0a2f41a94901e88d8f2f1f453613d3cebcbb441cf4f39b9c19b1b151927e4029",
+      "bytes": 3843842
+    },
+    {
+      "path": "modelsrc/humans/male_07/orpo/service/lower_jackboots_general.smd",
+      "payload": "payload/b5fc840adcec36541a56f5e40f10213f25424142b454329bd0762bd72a2f6753.smd",
+      "sha256": "b5fc840adcec36541a56f5e40f10213f25424142b454329bd0762bd72a2f6753",
+      "base_sha256": "d854263b0ad002df5c21fc9ece5b43a71789b9a083d45e077316de47774ae08d",
+      "bytes": 4671963
+    },
+    {
+      "path": "modelsrc/humans/male_07/orpo/service/lower_jackboots_officer.smd",
+      "payload": "payload/43d4ac832d591eb12c5f327506b88140cab7dc4c12ca3e8f2196baa33cac2f02.smd",
+      "sha256": "43d4ac832d591eb12c5f327506b88140cab7dc4c12ca3e8f2196baa33cac2f02",
+      "base_sha256": "040792f38a5213344c3492b0741a765b4e877f985f7104c4f7d6a7626861d92c",
+      "bytes": 4360744
+    },
+    {
+      "path": "modelsrc/humans/male_07/orpo/service/lower_jackboots_plain.smd",
+      "payload": "payload/6909f1d26bf59bb7bd3d2c03c632acda4d6586e739d49106d93103c1786b5613.smd",
+      "sha256": "6909f1d26bf59bb7bd3d2c03c632acda4d6586e739d49106d93103c1786b5613",
+      "base_sha256": "16ee59163c4e33fd19e16de313089f0a07a95f704d46cbde9b6d58246f50fc97",
+      "bytes": 4199071
+    },
+    {
+      "path": "modelsrc/humans/male_07/sec/service/lower_combatboots_general.smd",
+      "payload": "payload/c15a12689f15a7b43150574ca549f82ebfe9908e34edeb73c33e758de8ad57c5.smd",
+      "sha256": "c15a12689f15a7b43150574ca549f82ebfe9908e34edeb73c33e758de8ad57c5",
+      "base_sha256": "dc453cccf1f9c7733d6ea36a0b86f8bb42747fe1e0c0dd123811cb731fe3aabd",
+      "bytes": 4410224
+    },
+    {
+      "path": "modelsrc/humans/male_07/sec/service/lower_combatboots_officer.smd",
+      "payload": "payload/2f1550de1ac6186b4499b8e01f020694a6cf339e2c72a2aa0632b77c93e4b922.smd",
+      "sha256": "2f1550de1ac6186b4499b8e01f020694a6cf339e2c72a2aa0632b77c93e4b922",
+      "base_sha256": "bbe80f4bc5b7d4e7ff891b135b4d89ecddf607e002d4e6981a907c4cc698192b",
+      "bytes": 4036135
+    },
+    {
+      "path": "modelsrc/humans/male_07/sec/service/lower_combatboots_plain.smd",
+      "payload": "payload/a2bf174a41bd40e6134a1d64aa29909e1908dfa0b81bc1bb104af0a30ab2fed0.smd",
+      "sha256": "a2bf174a41bd40e6134a1d64aa29909e1908dfa0b81bc1bb104af0a30ab2fed0",
+      "base_sha256": "0a2f41a94901e88d8f2f1f453613d3cebcbb441cf4f39b9c19b1b151927e4029",
+      "bytes": 3843842
+    },
+    {
+      "path": "modelsrc/humans/male_07/sec/service/lower_jackboots_general.smd",
+      "payload": "payload/b5fc840adcec36541a56f5e40f10213f25424142b454329bd0762bd72a2f6753.smd",
+      "sha256": "b5fc840adcec36541a56f5e40f10213f25424142b454329bd0762bd72a2f6753",
+      "base_sha256": "d854263b0ad002df5c21fc9ece5b43a71789b9a083d45e077316de47774ae08d",
+      "bytes": 4671963
+    },
+    {
+      "path": "modelsrc/humans/male_07/sec/service/lower_jackboots_officer.smd",
+      "payload": "payload/43d4ac832d591eb12c5f327506b88140cab7dc4c12ca3e8f2196baa33cac2f02.smd",
+      "sha256": "43d4ac832d591eb12c5f327506b88140cab7dc4c12ca3e8f2196baa33cac2f02",
+      "base_sha256": "040792f38a5213344c3492b0741a765b4e877f985f7104c4f7d6a7626861d92c",
+      "bytes": 4360744
+    },
+    {
+      "path": "modelsrc/humans/male_07/sec/service/lower_jackboots_plain.smd",
+      "payload": "payload/6909f1d26bf59bb7bd3d2c03c632acda4d6586e739d49106d93103c1786b5613.smd",
+      "sha256": "6909f1d26bf59bb7bd3d2c03c632acda4d6586e739d49106d93103c1786b5613",
+      "base_sha256": "16ee59163c4e33fd19e16de313089f0a07a95f704d46cbde9b6d58246f50fc97",
+      "bytes": 4199071
+    },
+    {
+      "path": "modelsrc/humans/male_09/army/service/lower_combatboots_general.smd",
+      "payload": "payload/c15a12689f15a7b43150574ca549f82ebfe9908e34edeb73c33e758de8ad57c5.smd",
+      "sha256": "c15a12689f15a7b43150574ca549f82ebfe9908e34edeb73c33e758de8ad57c5",
+      "base_sha256": "dc453cccf1f9c7733d6ea36a0b86f8bb42747fe1e0c0dd123811cb731fe3aabd",
+      "bytes": 4410224
+    },
+    {
+      "path": "modelsrc/humans/male_09/army/service/lower_combatboots_officer.smd",
+      "payload": "payload/2f1550de1ac6186b4499b8e01f020694a6cf339e2c72a2aa0632b77c93e4b922.smd",
+      "sha256": "2f1550de1ac6186b4499b8e01f020694a6cf339e2c72a2aa0632b77c93e4b922",
+      "base_sha256": "bbe80f4bc5b7d4e7ff891b135b4d89ecddf607e002d4e6981a907c4cc698192b",
+      "bytes": 4036135
+    },
+    {
+      "path": "modelsrc/humans/male_09/army/service/lower_combatboots_plain.smd",
+      "payload": "payload/a2bf174a41bd40e6134a1d64aa29909e1908dfa0b81bc1bb104af0a30ab2fed0.smd",
+      "sha256": "a2bf174a41bd40e6134a1d64aa29909e1908dfa0b81bc1bb104af0a30ab2fed0",
+      "base_sha256": "0a2f41a94901e88d8f2f1f453613d3cebcbb441cf4f39b9c19b1b151927e4029",
+      "bytes": 3843842
+    },
+    {
+      "path": "modelsrc/humans/male_09/army/service/lower_jackboots_general.smd",
+      "payload": "payload/b5fc840adcec36541a56f5e40f10213f25424142b454329bd0762bd72a2f6753.smd",
+      "sha256": "b5fc840adcec36541a56f5e40f10213f25424142b454329bd0762bd72a2f6753",
+      "base_sha256": "d854263b0ad002df5c21fc9ece5b43a71789b9a083d45e077316de47774ae08d",
+      "bytes": 4671963
+    },
+    {
+      "path": "modelsrc/humans/male_09/army/service/lower_jackboots_officer.smd",
+      "payload": "payload/43d4ac832d591eb12c5f327506b88140cab7dc4c12ca3e8f2196baa33cac2f02.smd",
+      "sha256": "43d4ac832d591eb12c5f327506b88140cab7dc4c12ca3e8f2196baa33cac2f02",
+      "base_sha256": "040792f38a5213344c3492b0741a765b4e877f985f7104c4f7d6a7626861d92c",
+      "bytes": 4360744
+    },
+    {
+      "path": "modelsrc/humans/male_09/army/service/lower_jackboots_plain.smd",
+      "payload": "payload/6909f1d26bf59bb7bd3d2c03c632acda4d6586e739d49106d93103c1786b5613.smd",
+      "sha256": "6909f1d26bf59bb7bd3d2c03c632acda4d6586e739d49106d93103c1786b5613",
+      "base_sha256": "16ee59163c4e33fd19e16de313089f0a07a95f704d46cbde9b6d58246f50fc97",
+      "bytes": 4199071
+    },
+    {
+      "path": "modelsrc/humans/male_09/fg/service/lower_combatboots_general.smd",
+      "payload": "payload/c15a12689f15a7b43150574ca549f82ebfe9908e34edeb73c33e758de8ad57c5.smd",
+      "sha256": "c15a12689f15a7b43150574ca549f82ebfe9908e34edeb73c33e758de8ad57c5",
+      "base_sha256": "dc453cccf1f9c7733d6ea36a0b86f8bb42747fe1e0c0dd123811cb731fe3aabd",
+      "bytes": 4410224
+    },
+    {
+      "path": "modelsrc/humans/male_09/fg/service/lower_combatboots_officer.smd",
+      "payload": "payload/2f1550de1ac6186b4499b8e01f020694a6cf339e2c72a2aa0632b77c93e4b922.smd",
+      "sha256": "2f1550de1ac6186b4499b8e01f020694a6cf339e2c72a2aa0632b77c93e4b922",
+      "base_sha256": "bbe80f4bc5b7d4e7ff891b135b4d89ecddf607e002d4e6981a907c4cc698192b",
+      "bytes": 4036135
+    },
+    {
+      "path": "modelsrc/humans/male_09/fg/service/lower_combatboots_plain.smd",
+      "payload": "payload/a2bf174a41bd40e6134a1d64aa29909e1908dfa0b81bc1bb104af0a30ab2fed0.smd",
+      "sha256": "a2bf174a41bd40e6134a1d64aa29909e1908dfa0b81bc1bb104af0a30ab2fed0",
+      "base_sha256": "0a2f41a94901e88d8f2f1f453613d3cebcbb441cf4f39b9c19b1b151927e4029",
+      "bytes": 3843842
+    },
+    {
+      "path": "modelsrc/humans/male_09/fg/service/lower_jackboots_general.smd",
+      "payload": "payload/b5fc840adcec36541a56f5e40f10213f25424142b454329bd0762bd72a2f6753.smd",
+      "sha256": "b5fc840adcec36541a56f5e40f10213f25424142b454329bd0762bd72a2f6753",
+      "base_sha256": "d854263b0ad002df5c21fc9ece5b43a71789b9a083d45e077316de47774ae08d",
+      "bytes": 4671963
+    },
+    {
+      "path": "modelsrc/humans/male_09/fg/service/lower_jackboots_officer.smd",
+      "payload": "payload/43d4ac832d591eb12c5f327506b88140cab7dc4c12ca3e8f2196baa33cac2f02.smd",
+      "sha256": "43d4ac832d591eb12c5f327506b88140cab7dc4c12ca3e8f2196baa33cac2f02",
+      "base_sha256": "040792f38a5213344c3492b0741a765b4e877f985f7104c4f7d6a7626861d92c",
+      "bytes": 4360744
+    },
+    {
+      "path": "modelsrc/humans/male_09/fg/service/lower_jackboots_plain.smd",
+      "payload": "payload/6909f1d26bf59bb7bd3d2c03c632acda4d6586e739d49106d93103c1786b5613.smd",
+      "sha256": "6909f1d26bf59bb7bd3d2c03c632acda4d6586e739d49106d93103c1786b5613",
+      "base_sha256": "16ee59163c4e33fd19e16de313089f0a07a95f704d46cbde9b6d58246f50fc97",
+      "bytes": 4199071
+    },
+    {
+      "path": "modelsrc/humans/male_09/orpo/service/lower_combatboots_general.smd",
+      "payload": "payload/c15a12689f15a7b43150574ca549f82ebfe9908e34edeb73c33e758de8ad57c5.smd",
+      "sha256": "c15a12689f15a7b43150574ca549f82ebfe9908e34edeb73c33e758de8ad57c5",
+      "base_sha256": "dc453cccf1f9c7733d6ea36a0b86f8bb42747fe1e0c0dd123811cb731fe3aabd",
+      "bytes": 4410224
+    },
+    {
+      "path": "modelsrc/humans/male_09/orpo/service/lower_combatboots_officer.smd",
+      "payload": "payload/2f1550de1ac6186b4499b8e01f020694a6cf339e2c72a2aa0632b77c93e4b922.smd",
+      "sha256": "2f1550de1ac6186b4499b8e01f020694a6cf339e2c72a2aa0632b77c93e4b922",
+      "base_sha256": "bbe80f4bc5b7d4e7ff891b135b4d89ecddf607e002d4e6981a907c4cc698192b",
+      "bytes": 4036135
+    },
+    {
+      "path": "modelsrc/humans/male_09/orpo/service/lower_combatboots_plain.smd",
+      "payload": "payload/a2bf174a41bd40e6134a1d64aa29909e1908dfa0b81bc1bb104af0a30ab2fed0.smd",
+      "sha256": "a2bf174a41bd40e6134a1d64aa29909e1908dfa0b81bc1bb104af0a30ab2fed0",
+      "base_sha256": "0a2f41a94901e88d8f2f1f453613d3cebcbb441cf4f39b9c19b1b151927e4029",
+      "bytes": 3843842
+    },
+    {
+      "path": "modelsrc/humans/male_09/orpo/service/lower_jackboots_general.smd",
+      "payload": "payload/b5fc840adcec36541a56f5e40f10213f25424142b454329bd0762bd72a2f6753.smd",
+      "sha256": "b5fc840adcec36541a56f5e40f10213f25424142b454329bd0762bd72a2f6753",
+      "base_sha256": "d854263b0ad002df5c21fc9ece5b43a71789b9a083d45e077316de47774ae08d",
+      "bytes": 4671963
+    },
+    {
+      "path": "modelsrc/humans/male_09/orpo/service/lower_jackboots_officer.smd",
+      "payload": "payload/43d4ac832d591eb12c5f327506b88140cab7dc4c12ca3e8f2196baa33cac2f02.smd",
+      "sha256": "43d4ac832d591eb12c5f327506b88140cab7dc4c12ca3e8f2196baa33cac2f02",
+      "base_sha256": "040792f38a5213344c3492b0741a765b4e877f985f7104c4f7d6a7626861d92c",
+      "bytes": 4360744
+    },
+    {
+      "path": "modelsrc/humans/male_09/orpo/service/lower_jackboots_plain.smd",
+      "payload": "payload/6909f1d26bf59bb7bd3d2c03c632acda4d6586e739d49106d93103c1786b5613.smd",
+      "sha256": "6909f1d26bf59bb7bd3d2c03c632acda4d6586e739d49106d93103c1786b5613",
+      "base_sha256": "16ee59163c4e33fd19e16de313089f0a07a95f704d46cbde9b6d58246f50fc97",
+      "bytes": 4199071
+    },
+    {
+      "path": "modelsrc/humans/male_09/sec/service/lower_combatboots_general.smd",
+      "payload": "payload/c15a12689f15a7b43150574ca549f82ebfe9908e34edeb73c33e758de8ad57c5.smd",
+      "sha256": "c15a12689f15a7b43150574ca549f82ebfe9908e34edeb73c33e758de8ad57c5",
+      "base_sha256": "dc453cccf1f9c7733d6ea36a0b86f8bb42747fe1e0c0dd123811cb731fe3aabd",
+      "bytes": 4410224
+    },
+    {
+      "path": "modelsrc/humans/male_09/sec/service/lower_combatboots_officer.smd",
+      "payload": "payload/2f1550de1ac6186b4499b8e01f020694a6cf339e2c72a2aa0632b77c93e4b922.smd",
+      "sha256": "2f1550de1ac6186b4499b8e01f020694a6cf339e2c72a2aa0632b77c93e4b922",
+      "base_sha256": "bbe80f4bc5b7d4e7ff891b135b4d89ecddf607e002d4e6981a907c4cc698192b",
+      "bytes": 4036135
+    },
+    {
+      "path": "modelsrc/humans/male_09/sec/service/lower_combatboots_plain.smd",
+      "payload": "payload/a2bf174a41bd40e6134a1d64aa29909e1908dfa0b81bc1bb104af0a30ab2fed0.smd",
+      "sha256": "a2bf174a41bd40e6134a1d64aa29909e1908dfa0b81bc1bb104af0a30ab2fed0",
+      "base_sha256": "0a2f41a94901e88d8f2f1f453613d3cebcbb441cf4f39b9c19b1b151927e4029",
+      "bytes": 3843842
+    },
+    {
+      "path": "modelsrc/humans/male_09/sec/service/lower_jackboots_general.smd",
+      "payload": "payload/b5fc840adcec36541a56f5e40f10213f25424142b454329bd0762bd72a2f6753.smd",
+      "sha256": "b5fc840adcec36541a56f5e40f10213f25424142b454329bd0762bd72a2f6753",
+      "base_sha256": "d854263b0ad002df5c21fc9ece5b43a71789b9a083d45e077316de47774ae08d",
+      "bytes": 4671963
+    },
+    {
+      "path": "modelsrc/humans/male_09/sec/service/lower_jackboots_officer.smd",
+      "payload": "payload/43d4ac832d591eb12c5f327506b88140cab7dc4c12ca3e8f2196baa33cac2f02.smd",
+      "sha256": "43d4ac832d591eb12c5f327506b88140cab7dc4c12ca3e8f2196baa33cac2f02",
+      "base_sha256": "040792f38a5213344c3492b0741a765b4e877f985f7104c4f7d6a7626861d92c",
+      "bytes": 4360744
+    },
+    {
+      "path": "modelsrc/humans/male_09/sec/service/lower_jackboots_plain.smd",
+      "payload": "payload/6909f1d26bf59bb7bd3d2c03c632acda4d6586e739d49106d93103c1786b5613.smd",
+      "sha256": "6909f1d26bf59bb7bd3d2c03c632acda4d6586e739d49106d93103c1786b5613",
+      "base_sha256": "16ee59163c4e33fd19e16de313089f0a07a95f704d46cbde9b6d58246f50fc97",
+      "bytes": 4199071
+    },
+    {
+      "path": "modelsrc/cyborgs/core/unified/parade_part_helmet.smd",
+      "payload": "payload/eb3460d457b92aa50c6f7947fff1877debdbc3f1cadff65a2af31d02a7793b22.smd",
+      "sha256": "eb3460d457b92aa50c6f7947fff1877debdbc3f1cadff65a2af31d02a7793b22",
+      "base_sha256": "97d06a323f79f1266173986bcb493742b772d2c8b7c24f85415befe218946dfd",
+      "bytes": 2148887
+    }
+  ],
+  "unique_payloads": 7,
+  "human_service_variants": 72,
+  "human_service_qcs": 12,
+  "field_footwear_changed": false,
+  "runtime_namespace_unchanged": true,
+  "compiled": false,
+  "game_accepted": false
+}

@@ -1,0 +1,2340 @@
+{
+  "static": [
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_general.smd",
+      "expected_cloth_trim_lower_triangles_preserved": 5434,
+      "all_preserved_triangles_are_original": true,
+      "source_triangles": 6722,
+      "candidate_triangles": 10914,
+      "bad_normals": 0,
+      "bad_weights": 0,
+      "zero_area_triangles": 0,
+      "new_normal_winding_disagreements": 0,
+      "pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_officer.smd",
+      "expected_cloth_trim_lower_triangles_preserved": 4532,
+      "all_preserved_triangles_are_original": true,
+      "source_triangles": 5820,
+      "candidate_triangles": 10012,
+      "bad_normals": 0,
+      "bad_weights": 0,
+      "zero_area_triangles": 0,
+      "new_normal_winding_disagreements": 0,
+      "pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_plain.smd",
+      "expected_cloth_trim_lower_triangles_preserved": 4068,
+      "all_preserved_triangles_are_original": true,
+      "source_triangles": 5356,
+      "candidate_triangles": 9548,
+      "bad_normals": 0,
+      "bad_weights": 0,
+      "zero_area_triangles": 0,
+      "new_normal_winding_disagreements": 0,
+      "pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_general.smd",
+      "expected_cloth_trim_lower_triangles_preserved": 2125,
+      "all_preserved_triangles_are_original": true,
+      "source_triangles": 3341,
+      "candidate_triangles": 11117,
+      "bad_normals": 0,
+      "bad_weights": 0,
+      "zero_area_triangles": 0,
+      "new_normal_winding_disagreements": 0,
+      "pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_officer.smd",
+      "expected_cloth_trim_lower_triangles_preserved": 1383,
+      "all_preserved_triangles_are_original": true,
+      "source_triangles": 2599,
+      "candidate_triangles": 10375,
+      "bad_normals": 0,
+      "bad_weights": 0,
+      "zero_area_triangles": 0,
+      "new_normal_winding_disagreements": 0,
+      "pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_plain.smd",
+      "expected_cloth_trim_lower_triangles_preserved": 997,
+      "all_preserved_triangles_are_original": true,
+      "source_triangles": 2213,
+      "candidate_triangles": 9989,
+      "bad_normals": 0,
+      "bad_weights": 0,
+      "zero_area_triangles": 0,
+      "new_normal_winding_disagreements": 0,
+      "pass": true
+    }
+  ],
+  "motion": [
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_general.smd",
+      "clip": "rest",
+      "frame": 0,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.017916784243425354,
+      "signed_gap_max": 0.11171347403433174,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_general.smd",
+      "clip": "authored_crouch",
+      "frame": 0,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.017916784243425354,
+      "signed_gap_max": 0.1117136882385239,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_general.smd",
+      "clip": "authored_crouch",
+      "frame": 1,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.014747035285836319,
+      "signed_gap_max": 0.11171370092779398,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_general.smd",
+      "clip": "authored_crouch",
+      "frame": 2,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.01727144530741498,
+      "signed_gap_max": 0.11171373724937439,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_general.smd",
+      "clip": "authored_crouch",
+      "frame": 3,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.016322173294611275,
+      "signed_gap_max": 0.11171308159828186,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_general.smd",
+      "clip": "authored_crouch",
+      "frame": 4,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.017271442018682137,
+      "signed_gap_max": 0.11171325296163559,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_general.smd",
+      "clip": "authored_crouch",
+      "frame": 5,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.016322173294611275,
+      "signed_gap_max": 0.11171308159828186,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_general.smd",
+      "clip": "authored_crouch",
+      "frame": 6,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.01727144530741498,
+      "signed_gap_max": 0.11171373724937439,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_general.smd",
+      "clip": "authored_crouch",
+      "frame": 7,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.014747035285836319,
+      "signed_gap_max": 0.11171370092779398,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_general.smd",
+      "clip": "authored_crouch",
+      "frame": 8,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.017916784243425354,
+      "signed_gap_max": 0.1117136882385239,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_general.smd",
+      "clip": "walk",
+      "frame": 0,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.017916784243425354,
+      "signed_gap_max": 0.1117136882385239,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_general.smd",
+      "clip": "walk",
+      "frame": 1,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.01727120077703148,
+      "signed_gap_max": 0.11171341149429281,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_general.smd",
+      "clip": "walk",
+      "frame": 2,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.017916399679961614,
+      "signed_gap_max": 0.1117136542161461,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_general.smd",
+      "clip": "walk",
+      "frame": 3,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.01632167459683842,
+      "signed_gap_max": 0.11171352438395843,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_general.smd",
+      "clip": "walk",
+      "frame": 4,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.014746673172339797,
+      "signed_gap_max": 0.11171375686535612,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_general.smd",
+      "clip": "walk",
+      "frame": 5,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.01632167459683842,
+      "signed_gap_max": 0.11171352438395843,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_general.smd",
+      "clip": "walk",
+      "frame": 6,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.017916399679961614,
+      "signed_gap_max": 0.1117136542161461,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_general.smd",
+      "clip": "walk",
+      "frame": 7,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.01727120077703148,
+      "signed_gap_max": 0.11171341149429281,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_general.smd",
+      "clip": "walk",
+      "frame": 8,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.017916784243425354,
+      "signed_gap_max": 0.1117136882385239,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_general.smd",
+      "clip": "ankle_flex",
+      "frame": 0,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.017916784243425354,
+      "signed_gap_max": 0.1117136882385239,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_general.smd",
+      "clip": "ankle_flex",
+      "frame": 1,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.017916784243425354,
+      "signed_gap_max": 0.1117136882385239,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_general.smd",
+      "clip": "ankle_flex",
+      "frame": 2,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.017916784243425354,
+      "signed_gap_max": 0.1117136882385239,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_general.smd",
+      "clip": "ankle_flex",
+      "frame": 3,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.017916784243425354,
+      "signed_gap_max": 0.1117136882385239,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_general.smd",
+      "clip": "ankle_flex",
+      "frame": 4,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.017916784243425354,
+      "signed_gap_max": 0.1117136882385239,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_general.smd",
+      "clip": "ankle_flex",
+      "frame": 5,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.017916784243425354,
+      "signed_gap_max": 0.1117136882385239,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_general.smd",
+      "clip": "ankle_flex",
+      "frame": 6,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.017916784243425354,
+      "signed_gap_max": 0.1117136882385239,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_general.smd",
+      "clip": "ankle_flex",
+      "frame": 7,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.017916784243425354,
+      "signed_gap_max": 0.1117136882385239,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_general.smd",
+      "clip": "ankle_flex",
+      "frame": 8,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.017916784243425354,
+      "signed_gap_max": 0.1117136882385239,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_general.smd",
+      "clip": "kneel",
+      "frame": 0,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.017916784243425354,
+      "signed_gap_max": 0.1117136882385239,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_general.smd",
+      "clip": "kneel",
+      "frame": 1,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.016321756222168915,
+      "signed_gap_max": 0.11171348486095667,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_general.smd",
+      "clip": "kneel",
+      "frame": 2,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.017271526798140258,
+      "signed_gap_max": 0.11171366274356842,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_general.smd",
+      "clip": "kneel",
+      "frame": 3,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.014747314802662004,
+      "signed_gap_max": 0.11171445809304714,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_general.smd",
+      "clip": "kneel",
+      "frame": 4,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.017916645272634923,
+      "signed_gap_max": 0.11171357333660126,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_general.smd",
+      "clip": "kneel",
+      "frame": 5,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.014747314802662004,
+      "signed_gap_max": 0.11171445809304714,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_general.smd",
+      "clip": "kneel",
+      "frame": 6,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.017271526798140258,
+      "signed_gap_max": 0.11171366274356842,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_general.smd",
+      "clip": "kneel",
+      "frame": 7,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.016321756222168915,
+      "signed_gap_max": 0.11171348486095667,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_general.smd",
+      "clip": "kneel",
+      "frame": 8,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.017916784243425354,
+      "signed_gap_max": 0.1117136882385239,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_officer.smd",
+      "clip": "rest",
+      "frame": 0,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.014747287961654365,
+      "signed_gap_max": 0.11237890436677844,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_officer.smd",
+      "clip": "authored_crouch",
+      "frame": 0,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.014747289475053549,
+      "signed_gap_max": 0.11237884850561386,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_officer.smd",
+      "clip": "authored_crouch",
+      "frame": 1,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.014747035285836319,
+      "signed_gap_max": 0.11237943405285478,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_officer.smd",
+      "clip": "authored_crouch",
+      "frame": 2,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.016322045936249197,
+      "signed_gap_max": 0.11237920075654984,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_officer.smd",
+      "clip": "authored_crouch",
+      "frame": 3,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.016709420189727098,
+      "signed_gap_max": 0.11237810365855694,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_officer.smd",
+      "clip": "authored_crouch",
+      "frame": 4,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.016321776434779167,
+      "signed_gap_max": 0.11237868666648865,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_officer.smd",
+      "clip": "authored_crouch",
+      "frame": 5,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.016709420189727098,
+      "signed_gap_max": 0.11237810365855694,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_officer.smd",
+      "clip": "authored_crouch",
+      "frame": 6,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.016322045936249197,
+      "signed_gap_max": 0.11237920075654984,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_officer.smd",
+      "clip": "authored_crouch",
+      "frame": 7,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.014747035285836319,
+      "signed_gap_max": 0.11237943405285478,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_officer.smd",
+      "clip": "authored_crouch",
+      "frame": 8,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.014747289475053549,
+      "signed_gap_max": 0.11237884850561386,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_officer.smd",
+      "clip": "walk",
+      "frame": 0,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.014747289475053549,
+      "signed_gap_max": 0.11237884850561386,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_officer.smd",
+      "clip": "walk",
+      "frame": 1,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.01632174158748967,
+      "signed_gap_max": 0.11237928690388799,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_officer.smd",
+      "clip": "walk",
+      "frame": 2,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.016321554172463948,
+      "signed_gap_max": 0.11237977724522352,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_officer.smd",
+      "clip": "walk",
+      "frame": 3,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.01632167459683842,
+      "signed_gap_max": 0.11237820982933044,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_officer.smd",
+      "clip": "walk",
+      "frame": 4,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.014746673172339797,
+      "signed_gap_max": 0.11237914673984051,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_officer.smd",
+      "clip": "walk",
+      "frame": 5,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.01632167459683842,
+      "signed_gap_max": 0.11237820982933044,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_officer.smd",
+      "clip": "walk",
+      "frame": 6,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.016321554172463948,
+      "signed_gap_max": 0.11237977724522352,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_officer.smd",
+      "clip": "walk",
+      "frame": 7,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.01632174158748967,
+      "signed_gap_max": 0.11237928690388799,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_officer.smd",
+      "clip": "walk",
+      "frame": 8,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.014747289475053549,
+      "signed_gap_max": 0.11237884850561386,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_officer.smd",
+      "clip": "ankle_flex",
+      "frame": 0,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.014747289475053549,
+      "signed_gap_max": 0.11237884850561386,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_officer.smd",
+      "clip": "ankle_flex",
+      "frame": 1,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.016321577597409487,
+      "signed_gap_max": 0.11237884850561386,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_officer.smd",
+      "clip": "ankle_flex",
+      "frame": 2,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.014747289475053549,
+      "signed_gap_max": 0.11237884850561386,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_officer.smd",
+      "clip": "ankle_flex",
+      "frame": 3,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.014747289475053549,
+      "signed_gap_max": 0.11237884850561386,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_officer.smd",
+      "clip": "ankle_flex",
+      "frame": 4,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.014747289475053549,
+      "signed_gap_max": 0.11237884850561386,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_officer.smd",
+      "clip": "ankle_flex",
+      "frame": 5,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.014747289475053549,
+      "signed_gap_max": 0.11237884850561386,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_officer.smd",
+      "clip": "ankle_flex",
+      "frame": 6,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.014747289475053549,
+      "signed_gap_max": 0.11237884850561386,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_officer.smd",
+      "clip": "ankle_flex",
+      "frame": 7,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.016321577597409487,
+      "signed_gap_max": 0.11237884850561386,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_officer.smd",
+      "clip": "ankle_flex",
+      "frame": 8,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.014747289475053549,
+      "signed_gap_max": 0.11237884850561386,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_officer.smd",
+      "clip": "kneel",
+      "frame": 0,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.014747289475053549,
+      "signed_gap_max": 0.11237884850561386,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_officer.smd",
+      "clip": "kneel",
+      "frame": 1,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.016321756222168915,
+      "signed_gap_max": 0.11237889248877764,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_officer.smd",
+      "clip": "kneel",
+      "frame": 2,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.01791661564493552,
+      "signed_gap_max": 0.11237872100900859,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_officer.smd",
+      "clip": "kneel",
+      "frame": 3,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.016321227652952075,
+      "signed_gap_max": 0.11237902892753482,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_officer.smd",
+      "clip": "kneel",
+      "frame": 4,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.01791666739154607,
+      "signed_gap_max": 0.11237889970652759,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_officer.smd",
+      "clip": "kneel",
+      "frame": 5,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.016321227652952075,
+      "signed_gap_max": 0.11237902892753482,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_officer.smd",
+      "clip": "kneel",
+      "frame": 6,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.01791661564493552,
+      "signed_gap_max": 0.11237872100900859,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_officer.smd",
+      "clip": "kneel",
+      "frame": 7,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.016321756222168915,
+      "signed_gap_max": 0.11237889248877764,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_officer.smd",
+      "clip": "kneel",
+      "frame": 8,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.014747289475053549,
+      "signed_gap_max": 0.11237884850561386,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_plain.smd",
+      "clip": "rest",
+      "frame": 0,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.016321576200425625,
+      "signed_gap_max": 0.11237890436677844,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_plain.smd",
+      "clip": "authored_crouch",
+      "frame": 0,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.016321577597409487,
+      "signed_gap_max": 0.11237884850561386,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_plain.smd",
+      "clip": "authored_crouch",
+      "frame": 1,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.014747035285836319,
+      "signed_gap_max": 0.11237943405285478,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_plain.smd",
+      "clip": "authored_crouch",
+      "frame": 2,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.01791646690980997,
+      "signed_gap_max": 0.11237920075654984,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_plain.smd",
+      "clip": "authored_crouch",
+      "frame": 3,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.016322173294611275,
+      "signed_gap_max": 0.11237810365855694,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_plain.smd",
+      "clip": "authored_crouch",
+      "frame": 4,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.01791626517660916,
+      "signed_gap_max": 0.11237868666648865,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_plain.smd",
+      "clip": "authored_crouch",
+      "frame": 5,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.016322173294611275,
+      "signed_gap_max": 0.11237810365855694,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_plain.smd",
+      "clip": "authored_crouch",
+      "frame": 6,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.01791646690980997,
+      "signed_gap_max": 0.11237920075654984,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_plain.smd",
+      "clip": "authored_crouch",
+      "frame": 7,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.014747035285836319,
+      "signed_gap_max": 0.11237943405285478,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_plain.smd",
+      "clip": "authored_crouch",
+      "frame": 8,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.016321577597409487,
+      "signed_gap_max": 0.11237884850561386,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_plain.smd",
+      "clip": "walk",
+      "frame": 0,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.016321577597409487,
+      "signed_gap_max": 0.11237884850561386,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_plain.smd",
+      "clip": "walk",
+      "frame": 1,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.01632174158748967,
+      "signed_gap_max": 0.11237928690388799,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_plain.smd",
+      "clip": "walk",
+      "frame": 2,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.016321554172463948,
+      "signed_gap_max": 0.11237977724522352,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_plain.smd",
+      "clip": "walk",
+      "frame": 3,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.01632167459683842,
+      "signed_gap_max": 0.11237820982933044,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_plain.smd",
+      "clip": "walk",
+      "frame": 4,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.014746673172339797,
+      "signed_gap_max": 0.11237914673984051,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_plain.smd",
+      "clip": "walk",
+      "frame": 5,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.01632167459683842,
+      "signed_gap_max": 0.11237820982933044,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_plain.smd",
+      "clip": "walk",
+      "frame": 6,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.016321554172463948,
+      "signed_gap_max": 0.11237977724522352,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_plain.smd",
+      "clip": "walk",
+      "frame": 7,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.01632174158748967,
+      "signed_gap_max": 0.11237928690388799,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_plain.smd",
+      "clip": "walk",
+      "frame": 8,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.016321577597409487,
+      "signed_gap_max": 0.11237884850561386,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_plain.smd",
+      "clip": "ankle_flex",
+      "frame": 0,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.016321577597409487,
+      "signed_gap_max": 0.11237884850561386,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_plain.smd",
+      "clip": "ankle_flex",
+      "frame": 1,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.016321577597409487,
+      "signed_gap_max": 0.11237884850561386,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_plain.smd",
+      "clip": "ankle_flex",
+      "frame": 2,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.016321577597409487,
+      "signed_gap_max": 0.11237884850561386,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_plain.smd",
+      "clip": "ankle_flex",
+      "frame": 3,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.016321577597409487,
+      "signed_gap_max": 0.11237884850561386,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_plain.smd",
+      "clip": "ankle_flex",
+      "frame": 4,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.016321577597409487,
+      "signed_gap_max": 0.11237884850561386,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_plain.smd",
+      "clip": "ankle_flex",
+      "frame": 5,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.016321577597409487,
+      "signed_gap_max": 0.11237884850561386,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_plain.smd",
+      "clip": "ankle_flex",
+      "frame": 6,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.016321577597409487,
+      "signed_gap_max": 0.11237884850561386,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_plain.smd",
+      "clip": "ankle_flex",
+      "frame": 7,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.016321577597409487,
+      "signed_gap_max": 0.11237884850561386,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_plain.smd",
+      "clip": "ankle_flex",
+      "frame": 8,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.016321577597409487,
+      "signed_gap_max": 0.11237884850561386,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_plain.smd",
+      "clip": "kneel",
+      "frame": 0,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.016321577597409487,
+      "signed_gap_max": 0.11237884850561386,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_plain.smd",
+      "clip": "kneel",
+      "frame": 1,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.016321756222168915,
+      "signed_gap_max": 0.11237889248877764,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_plain.smd",
+      "clip": "kneel",
+      "frame": 2,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.01791661645984277,
+      "signed_gap_max": 0.11237872100900859,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_plain.smd",
+      "clip": "kneel",
+      "frame": 3,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.01791629777289927,
+      "signed_gap_max": 0.11237902892753482,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_plain.smd",
+      "clip": "kneel",
+      "frame": 4,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.017916666460223496,
+      "signed_gap_max": 0.11237889970652759,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_plain.smd",
+      "clip": "kneel",
+      "frame": 5,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.01791629777289927,
+      "signed_gap_max": 0.11237902892753482,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_plain.smd",
+      "clip": "kneel",
+      "frame": 6,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.01791661645984277,
+      "signed_gap_max": 0.11237872100900859,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_plain.smd",
+      "clip": "kneel",
+      "frame": 7,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.016321756222168915,
+      "signed_gap_max": 0.11237889248877764,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_plain.smd",
+      "clip": "kneel",
+      "frame": 8,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.016321577597409487,
+      "signed_gap_max": 0.11237884850561386,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_general.smd",
+      "clip": "rest",
+      "frame": 0,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.009484353013249347,
+      "signed_gap_max": 0.11985105089843273,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_general.smd",
+      "clip": "authored_crouch",
+      "frame": 0,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.009484353344305418,
+      "signed_gap_max": 0.11985126638319343,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_general.smd",
+      "clip": "authored_crouch",
+      "frame": 1,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": -0.014360541630594525,
+      "signed_gap_max": 0.13678373116999865,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_general.smd",
+      "clip": "authored_crouch",
+      "frame": 2,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": -0.027440847421530634,
+      "signed_gap_max": 0.14680352725554258,
+      "pass": true,
+      "stricter_fit_target_pass": false
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_general.smd",
+      "clip": "authored_crouch",
+      "frame": 3,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": -0.03282857523299754,
+      "signed_gap_max": 0.16081785812275484,
+      "pass": true,
+      "stricter_fit_target_pass": false
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_general.smd",
+      "clip": "authored_crouch",
+      "frame": 4,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": -0.034086839761585,
+      "signed_gap_max": 0.16480027927900665,
+      "pass": true,
+      "stricter_fit_target_pass": false
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_general.smd",
+      "clip": "authored_crouch",
+      "frame": 5,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": -0.03282857523299754,
+      "signed_gap_max": 0.16081785812275484,
+      "pass": true,
+      "stricter_fit_target_pass": false
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_general.smd",
+      "clip": "authored_crouch",
+      "frame": 6,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": -0.027440847421530634,
+      "signed_gap_max": 0.14680352725554258,
+      "pass": true,
+      "stricter_fit_target_pass": false
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_general.smd",
+      "clip": "authored_crouch",
+      "frame": 7,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": -0.014360541630594525,
+      "signed_gap_max": 0.13678373116999865,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_general.smd",
+      "clip": "authored_crouch",
+      "frame": 8,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.009484353344305418,
+      "signed_gap_max": 0.11985126638319343,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_general.smd",
+      "clip": "walk",
+      "frame": 0,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.009484353344305418,
+      "signed_gap_max": 0.11985126638319343,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_general.smd",
+      "clip": "walk",
+      "frame": 1,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.0014991248526712297,
+      "signed_gap_max": 0.1182785709570453,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_general.smd",
+      "clip": "walk",
+      "frame": 2,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": -0.009996952954679728,
+      "signed_gap_max": 0.1192106381058693,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_general.smd",
+      "clip": "walk",
+      "frame": 3,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": -0.015450377714618213,
+      "signed_gap_max": 0.12447796878404915,
+      "pass": true,
+      "stricter_fit_target_pass": false
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_general.smd",
+      "clip": "walk",
+      "frame": 4,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": -0.01666240334975555,
+      "signed_gap_max": 0.12721796403639019,
+      "pass": true,
+      "stricter_fit_target_pass": false
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_general.smd",
+      "clip": "walk",
+      "frame": 5,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": -0.015450377714618213,
+      "signed_gap_max": 0.12447796878404915,
+      "pass": true,
+      "stricter_fit_target_pass": false
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_general.smd",
+      "clip": "walk",
+      "frame": 6,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": -0.009996952954679728,
+      "signed_gap_max": 0.1192106381058693,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_general.smd",
+      "clip": "walk",
+      "frame": 7,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.0014991248526712297,
+      "signed_gap_max": 0.1182785709570453,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_general.smd",
+      "clip": "walk",
+      "frame": 8,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.009484353344305418,
+      "signed_gap_max": 0.11985126638319343,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_general.smd",
+      "clip": "ankle_flex",
+      "frame": 0,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.009484353344305418,
+      "signed_gap_max": 0.11985126638319343,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_general.smd",
+      "clip": "ankle_flex",
+      "frame": 1,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.009484353344305418,
+      "signed_gap_max": 0.11985126638319343,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_general.smd",
+      "clip": "ankle_flex",
+      "frame": 2,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.009484353344305418,
+      "signed_gap_max": 0.11985126638319343,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_general.smd",
+      "clip": "ankle_flex",
+      "frame": 3,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.009484353344305418,
+      "signed_gap_max": 0.11985126638319343,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_general.smd",
+      "clip": "ankle_flex",
+      "frame": 4,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.009484353344305418,
+      "signed_gap_max": 0.11985126638319343,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_general.smd",
+      "clip": "ankle_flex",
+      "frame": 5,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.009484353344305418,
+      "signed_gap_max": 0.11985126638319343,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_general.smd",
+      "clip": "ankle_flex",
+      "frame": 6,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.009484353344305418,
+      "signed_gap_max": 0.11985126638319343,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_general.smd",
+      "clip": "ankle_flex",
+      "frame": 7,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.009484353344305418,
+      "signed_gap_max": 0.11985126638319343,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_general.smd",
+      "clip": "ankle_flex",
+      "frame": 8,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.009484353344305418,
+      "signed_gap_max": 0.11985126638319343,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_general.smd",
+      "clip": "kneel",
+      "frame": 0,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.009484353344305418,
+      "signed_gap_max": 0.11985126638319343,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_general.smd",
+      "clip": "kneel",
+      "frame": 1,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": -0.018352153841988184,
+      "signed_gap_max": 0.1309815242420882,
+      "pass": true,
+      "stricter_fit_target_pass": false
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_general.smd",
+      "clip": "kneel",
+      "frame": 2,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": -0.03265900106634945,
+      "signed_gap_max": 0.16032224998343736,
+      "pass": true,
+      "stricter_fit_target_pass": false
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_general.smd",
+      "clip": "kneel",
+      "frame": 3,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": -0.035349828423932195,
+      "signed_gap_max": 0.1726560550305294,
+      "pass": true,
+      "stricter_fit_target_pass": false
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_general.smd",
+      "clip": "kneel",
+      "frame": 4,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": -0.032799713080748916,
+      "signed_gap_max": 0.17526847526823985,
+      "pass": true,
+      "stricter_fit_target_pass": false
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_general.smd",
+      "clip": "kneel",
+      "frame": 5,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": -0.035349828423932195,
+      "signed_gap_max": 0.1726560550305294,
+      "pass": true,
+      "stricter_fit_target_pass": false
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_general.smd",
+      "clip": "kneel",
+      "frame": 6,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": -0.03265900106634945,
+      "signed_gap_max": 0.16032224998343736,
+      "pass": true,
+      "stricter_fit_target_pass": false
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_general.smd",
+      "clip": "kneel",
+      "frame": 7,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": -0.018352153841988184,
+      "signed_gap_max": 0.1309815242420882,
+      "pass": true,
+      "stricter_fit_target_pass": false
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_general.smd",
+      "clip": "kneel",
+      "frame": 8,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.009484353344305418,
+      "signed_gap_max": 0.11985126638319343,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_officer.smd",
+      "clip": "rest",
+      "frame": 0,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.009484352562139975,
+      "signed_gap_max": 0.12222414882853627,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_officer.smd",
+      "clip": "authored_crouch",
+      "frame": 0,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.009484353577136062,
+      "signed_gap_max": 0.12222414964344352,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_officer.smd",
+      "clip": "authored_crouch",
+      "frame": 1,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": -0.014360764941557136,
+      "signed_gap_max": 0.13678373116999865,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_officer.smd",
+      "clip": "authored_crouch",
+      "frame": 2,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": -0.027446148684248328,
+      "signed_gap_max": 0.15270394273102283,
+      "pass": true,
+      "stricter_fit_target_pass": false
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_officer.smd",
+      "clip": "authored_crouch",
+      "frame": 3,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": -0.03284265717957169,
+      "signed_gap_max": 0.17431698739528656,
+      "pass": true,
+      "stricter_fit_target_pass": false
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_officer.smd",
+      "clip": "authored_crouch",
+      "frame": 4,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": -0.034102920326404274,
+      "signed_gap_max": 0.1819886639714241,
+      "pass": true,
+      "stricter_fit_target_pass": false
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_officer.smd",
+      "clip": "authored_crouch",
+      "frame": 5,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": -0.03284265717957169,
+      "signed_gap_max": 0.17431698739528656,
+      "pass": true,
+      "stricter_fit_target_pass": false
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_officer.smd",
+      "clip": "authored_crouch",
+      "frame": 6,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": -0.027446148684248328,
+      "signed_gap_max": 0.15270394273102283,
+      "pass": true,
+      "stricter_fit_target_pass": false
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_officer.smd",
+      "clip": "authored_crouch",
+      "frame": 7,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": -0.014360764941557136,
+      "signed_gap_max": 0.13678373116999865,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_officer.smd",
+      "clip": "authored_crouch",
+      "frame": 8,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.009484353577136062,
+      "signed_gap_max": 0.12222414964344352,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_officer.smd",
+      "clip": "walk",
+      "frame": 0,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.009484353577136062,
+      "signed_gap_max": 0.12222414964344352,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_officer.smd",
+      "clip": "walk",
+      "frame": 1,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.0014992320711826324,
+      "signed_gap_max": 0.12350185727700591,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_officer.smd",
+      "clip": "walk",
+      "frame": 2,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": -0.009997264249250293,
+      "signed_gap_max": 0.12272619316354394,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_officer.smd",
+      "clip": "walk",
+      "frame": 3,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": -0.015450762140623908,
+      "signed_gap_max": 0.12447796878404915,
+      "pass": true,
+      "stricter_fit_target_pass": false
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_officer.smd",
+      "clip": "walk",
+      "frame": 4,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": -0.01666320170591007,
+      "signed_gap_max": 0.12721796403639019,
+      "pass": true,
+      "stricter_fit_target_pass": false
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_officer.smd",
+      "clip": "walk",
+      "frame": 5,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": -0.015450762140623908,
+      "signed_gap_max": 0.12447796878404915,
+      "pass": true,
+      "stricter_fit_target_pass": false
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_officer.smd",
+      "clip": "walk",
+      "frame": 6,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": -0.009997264249250293,
+      "signed_gap_max": 0.12272619316354394,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_officer.smd",
+      "clip": "walk",
+      "frame": 7,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.0014992320711826324,
+      "signed_gap_max": 0.12350185727700591,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_officer.smd",
+      "clip": "walk",
+      "frame": 8,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.009484353577136062,
+      "signed_gap_max": 0.12222414964344352,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_officer.smd",
+      "clip": "ankle_flex",
+      "frame": 0,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.009484353577136062,
+      "signed_gap_max": 0.12222414964344352,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_officer.smd",
+      "clip": "ankle_flex",
+      "frame": 1,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.009484353577136062,
+      "signed_gap_max": 0.12222414964344352,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_officer.smd",
+      "clip": "ankle_flex",
+      "frame": 2,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.009484353577136062,
+      "signed_gap_max": 0.12222414964344352,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_officer.smd",
+      "clip": "ankle_flex",
+      "frame": 3,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.009484353577136062,
+      "signed_gap_max": 0.12222414964344352,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_officer.smd",
+      "clip": "ankle_flex",
+      "frame": 4,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.009484353577136062,
+      "signed_gap_max": 0.12222414964344352,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_officer.smd",
+      "clip": "ankle_flex",
+      "frame": 5,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.009484353577136062,
+      "signed_gap_max": 0.12222414964344352,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_officer.smd",
+      "clip": "ankle_flex",
+      "frame": 6,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.009484353577136062,
+      "signed_gap_max": 0.12222414964344352,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_officer.smd",
+      "clip": "ankle_flex",
+      "frame": 7,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.009484353577136062,
+      "signed_gap_max": 0.12222414964344352,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_officer.smd",
+      "clip": "ankle_flex",
+      "frame": 8,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.009484353577136062,
+      "signed_gap_max": 0.12222414964344352,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_officer.smd",
+      "clip": "kneel",
+      "frame": 0,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.009484353577136062,
+      "signed_gap_max": 0.12222414964344352,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_officer.smd",
+      "clip": "kneel",
+      "frame": 1,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": -0.018353957020735834,
+      "signed_gap_max": 0.1309815242420882,
+      "pass": true,
+      "stricter_fit_target_pass": false
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_officer.smd",
+      "clip": "kneel",
+      "frame": 2,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": -0.032672268454916775,
+      "signed_gap_max": 0.16650729440152645,
+      "pass": true,
+      "stricter_fit_target_pass": false
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_officer.smd",
+      "clip": "kneel",
+      "frame": 3,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": -0.03537075174972415,
+      "signed_gap_max": 0.19309628382325172,
+      "pass": true,
+      "stricter_fit_target_pass": false
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_officer.smd",
+      "clip": "kneel",
+      "frame": 4,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": -0.032799713080748916,
+      "signed_gap_max": 0.20192150957882404,
+      "pass": true,
+      "stricter_fit_target_pass": false
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_officer.smd",
+      "clip": "kneel",
+      "frame": 5,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": -0.03537075174972415,
+      "signed_gap_max": 0.19309628382325172,
+      "pass": true,
+      "stricter_fit_target_pass": false
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_officer.smd",
+      "clip": "kneel",
+      "frame": 6,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": -0.032672268454916775,
+      "signed_gap_max": 0.16650729440152645,
+      "pass": true,
+      "stricter_fit_target_pass": false
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_officer.smd",
+      "clip": "kneel",
+      "frame": 7,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": -0.018353957020735834,
+      "signed_gap_max": 0.1309815242420882,
+      "pass": true,
+      "stricter_fit_target_pass": false
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_officer.smd",
+      "clip": "kneel",
+      "frame": 8,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.009484353577136062,
+      "signed_gap_max": 0.12222414964344352,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_plain.smd",
+      "clip": "rest",
+      "frame": 0,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.009484476777288364,
+      "signed_gap_max": 0.12222414882853627,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_plain.smd",
+      "clip": "authored_crouch",
+      "frame": 0,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.009484571979555767,
+      "signed_gap_max": 0.12222414964344352,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_plain.smd",
+      "clip": "authored_crouch",
+      "frame": 1,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": -0.01436076543177478,
+      "signed_gap_max": 0.13678373116999865,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_plain.smd",
+      "clip": "authored_crouch",
+      "frame": 2,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": -0.02744652799447067,
+      "signed_gap_max": 0.15270394273102283,
+      "pass": true,
+      "stricter_fit_target_pass": false
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_plain.smd",
+      "clip": "authored_crouch",
+      "frame": 3,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": -0.032843627384863794,
+      "signed_gap_max": 0.17431698739528656,
+      "pass": true,
+      "stricter_fit_target_pass": false
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_plain.smd",
+      "clip": "authored_crouch",
+      "frame": 4,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": -0.03410428378265351,
+      "signed_gap_max": 0.1819886639714241,
+      "pass": true,
+      "stricter_fit_target_pass": false
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_plain.smd",
+      "clip": "authored_crouch",
+      "frame": 5,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": -0.032843627384863794,
+      "signed_gap_max": 0.17431698739528656,
+      "pass": true,
+      "stricter_fit_target_pass": false
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_plain.smd",
+      "clip": "authored_crouch",
+      "frame": 6,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": -0.02744652799447067,
+      "signed_gap_max": 0.15270394273102283,
+      "pass": true,
+      "stricter_fit_target_pass": false
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_plain.smd",
+      "clip": "authored_crouch",
+      "frame": 7,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": -0.01436076543177478,
+      "signed_gap_max": 0.13678373116999865,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_plain.smd",
+      "clip": "authored_crouch",
+      "frame": 8,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.009484571979555767,
+      "signed_gap_max": 0.12222414964344352,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_plain.smd",
+      "clip": "walk",
+      "frame": 0,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.009484571979555767,
+      "signed_gap_max": 0.12222414964344352,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_plain.smd",
+      "clip": "walk",
+      "frame": 1,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.0014992320711826324,
+      "signed_gap_max": 0.12350185727700591,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_plain.smd",
+      "clip": "walk",
+      "frame": 2,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": -0.009997264249250293,
+      "signed_gap_max": 0.12272619316354394,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_plain.smd",
+      "clip": "walk",
+      "frame": 3,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": -0.015450955193013982,
+      "signed_gap_max": 0.12447796878404915,
+      "pass": true,
+      "stricter_fit_target_pass": false
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_plain.smd",
+      "clip": "walk",
+      "frame": 4,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": -0.01666317539081774,
+      "signed_gap_max": 0.12721796403639019,
+      "pass": true,
+      "stricter_fit_target_pass": false
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_plain.smd",
+      "clip": "walk",
+      "frame": 5,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": -0.015450955193013982,
+      "signed_gap_max": 0.12447796878404915,
+      "pass": true,
+      "stricter_fit_target_pass": false
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_plain.smd",
+      "clip": "walk",
+      "frame": 6,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": -0.009997264249250293,
+      "signed_gap_max": 0.12272619316354394,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_plain.smd",
+      "clip": "walk",
+      "frame": 7,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.0014992320711826324,
+      "signed_gap_max": 0.12350185727700591,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_plain.smd",
+      "clip": "walk",
+      "frame": 8,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.009484571979555767,
+      "signed_gap_max": 0.12222414964344352,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_plain.smd",
+      "clip": "ankle_flex",
+      "frame": 0,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.009484571979555767,
+      "signed_gap_max": 0.12222414964344352,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_plain.smd",
+      "clip": "ankle_flex",
+      "frame": 1,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.009484571979555767,
+      "signed_gap_max": 0.12222414964344352,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_plain.smd",
+      "clip": "ankle_flex",
+      "frame": 2,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.009484571979555767,
+      "signed_gap_max": 0.12222414964344352,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_plain.smd",
+      "clip": "ankle_flex",
+      "frame": 3,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.009484571979555767,
+      "signed_gap_max": 0.12222414964344352,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_plain.smd",
+      "clip": "ankle_flex",
+      "frame": 4,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.009484571979555767,
+      "signed_gap_max": 0.12222414964344352,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_plain.smd",
+      "clip": "ankle_flex",
+      "frame": 5,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.009484571979555767,
+      "signed_gap_max": 0.12222414964344352,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_plain.smd",
+      "clip": "ankle_flex",
+      "frame": 6,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.009484571979555767,
+      "signed_gap_max": 0.12222414964344352,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_plain.smd",
+      "clip": "ankle_flex",
+      "frame": 7,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.009484571979555767,
+      "signed_gap_max": 0.12222414964344352,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_plain.smd",
+      "clip": "ankle_flex",
+      "frame": 8,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.009484571979555767,
+      "signed_gap_max": 0.12222414964344352,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_plain.smd",
+      "clip": "kneel",
+      "frame": 0,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.009484571979555767,
+      "signed_gap_max": 0.12222414964344352,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_plain.smd",
+      "clip": "kneel",
+      "frame": 1,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": -0.018353738851146773,
+      "signed_gap_max": 0.1309815242420882,
+      "pass": true,
+      "stricter_fit_target_pass": false
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_plain.smd",
+      "clip": "kneel",
+      "frame": 2,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": -0.032673210836946964,
+      "signed_gap_max": 0.16650729440152645,
+      "pass": true,
+      "stricter_fit_target_pass": false
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_plain.smd",
+      "clip": "kneel",
+      "frame": 3,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": -0.035372563637793064,
+      "signed_gap_max": 0.19309628382325172,
+      "pass": true,
+      "stricter_fit_target_pass": false
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_plain.smd",
+      "clip": "kneel",
+      "frame": 4,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": -0.032799713080748916,
+      "signed_gap_max": 0.20192150957882404,
+      "pass": true,
+      "stricter_fit_target_pass": false
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_plain.smd",
+      "clip": "kneel",
+      "frame": 5,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": -0.035372563637793064,
+      "signed_gap_max": 0.19309628382325172,
+      "pass": true,
+      "stricter_fit_target_pass": false
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_plain.smd",
+      "clip": "kneel",
+      "frame": 6,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": -0.032673210836946964,
+      "signed_gap_max": 0.16650729440152645,
+      "pass": true,
+      "stricter_fit_target_pass": false
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_plain.smd",
+      "clip": "kneel",
+      "frame": 7,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": -0.018353738851146773,
+      "signed_gap_max": 0.1309815242420882,
+      "pass": true,
+      "stricter_fit_target_pass": false
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_plain.smd",
+      "clip": "kneel",
+      "frame": 8,
+      "dense_vertex_edge_and_face_probes": 11264,
+      "signed_gap_min": 0.009484571979555767,
+      "signed_gap_max": 0.12222414964344352,
+      "pass": true,
+      "stricter_fit_target_pass": true
+    }
+  ],
+  "imports": [
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_general.smd",
+      "bidirectional_position_error": 0.0,
+      "pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_officer.smd",
+      "bidirectional_position_error": 0.0,
+      "pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_combatboots_plain.smd",
+      "bidirectional_position_error": 0.0,
+      "pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_general.smd",
+      "bidirectional_position_error": 0.0,
+      "pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_officer.smd",
+      "bidirectional_position_error": 0.0,
+      "pass": true
+    },
+    {
+      "file": "modelsrc/humans/male_09/sec/service/lower_jackboots_plain.smd",
+      "bidirectional_position_error": 0.0,
+      "pass": true
+    }
+  ],
+  "unique_files": 6,
+  "covered_variants": 72,
+  "motion_cases": 222,
+  "passed_motion_cases": 222,
+  "stricter_fit_target_passed": 177,
+  "all_pass": true,
+  "full_volume_collision_test": false,
+  "game_animations_used": false,
+  "compiled": false,
+  "game_accepted": false
+}
