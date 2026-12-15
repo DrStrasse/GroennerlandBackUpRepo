@@ -1,9 +1,80 @@
 {
   "version": "v35",
+  "revision": "final_fittings2",
   "qc_sets": 16,
   "compiler_executed_here": false,
   "runtime_accepted": false,
   "files": [
+    {
+      "path": "ADDITIONS.csv",
+      "bytes": 1273,
+      "sha256": "6e8de8853262c403809c18207e973d1002f24dc4948fa6258cafe587a72418f7"
+    },
+    {
+      "path": "CYBORG_REFINEMENT.json",
+      "bytes": 8915,
+      "sha256": "58164fcbacc3801335a55a712927efafa1e7125ef96fd5fd5b1e303933ded7a0"
+    },
+    {
+      "path": "FINAL_CHANGES.md",
+      "bytes": 1548,
+      "sha256": "a5b2315c7773c25aefe6f3f7013d9a6a679dc5836546a0d1eae07a6c64741f5c"
+    },
+    {
+      "path": "FINAL_PREVIEW.jpg",
+      "bytes": 162252,
+      "sha256": "e1c19dfd920883410186b9e382cb27033ef62414d9316410b52fd920e491998b"
+    },
+    {
+      "path": "FINAL_QA.json",
+      "bytes": 11930,
+      "sha256": "a17a528e0014f1406eaf38418ea2669d39c8cdc07c459922f2fd49d305123ca2"
+    },
+    {
+      "path": "FITTING_FIXES.md",
+      "bytes": 2760,
+      "sha256": "979d5484648aef82db66f297aea20db8dd9b20a84acfc2c614341b7b0a455956"
+    },
+    {
+      "path": "FITTING_SOURCE_QA.json",
+      "bytes": 15182,
+      "sha256": "14e52051a634bf26a1b483cf37714f6d92021772d6fede123017610fc977da91"
+    },
+    {
+      "path": "HUMAN_REFINEMENT.json",
+      "bytes": 72350,
+      "sha256": "39bbc71a7eff5b73bd3b0d7a70445b8a56d0ebbf02453bbb91d5e54ced40f1fe"
+    },
+    {
+      "path": "KNOWN_ISSUES.md",
+      "bytes": 4037,
+      "sha256": "df48340b79c7eb4d5bb3167be84e965e838ca30893623370fbc6b11e31f0a05c"
+    },
+    {
+      "path": "POSE_TESTS.json",
+      "bytes": 460981,
+      "sha256": "eb643a4f23b7bd1544fece3a3a879c71c9487f1e985c33a993b88a16ecb033b9"
+    },
+    {
+      "path": "README.md",
+      "bytes": 7124,
+      "sha256": "fdf5342880293ab60e77caf48b2cbf4d768bd968adc0125d13a91bbd84c15b7d"
+    },
+    {
+      "path": "SCOPE_AUDIT.json",
+      "bytes": 501,
+      "sha256": "6b15363a7283eed61e92b363f18fed1b5b3da3944af76ec2de8d131110013e32"
+    },
+    {
+      "path": "SOURCE_VALIDATION.json",
+      "bytes": 99506,
+      "sha256": "736a1db02d7dc71722dc73af9ae3b75e9b9b2350d5240cfec5724e57e3c7cd8e"
+    },
+    {
+      "path": "SOURCE_VALIDATION.log",
+      "bytes": 539,
+      "sha256": "272bc4a7df93c992b106c5a64931c92ab163b5749291bb517e57b706a214e608"
+    },
     {
       "path": "addon/materials/models/gr/v35/cyb/par/c_par_pal.vmt",
       "bytes": 85,
@@ -203,6 +274,21 @@
       "path": "addon/materials/models/gr/v35/cyb/wood/wood_tex03.vtf",
       "bytes": 3495324,
       "sha256": "48c508629f8c472abb720748056c45efec538b7635f76b5bb864df24741512c5"
+    },
+    {
+      "path": "addon/materials/models/gr/v35/h/fld/fld_cloth.vmt",
+      "bytes": 81,
+      "sha256": "849f9e16dfd6712f9119ee26fa3dc4e245bc24734b0c3ef216bbe812ffc01d65"
+    },
+    {
+      "path": "addon/materials/models/gr/v35/h/fld/fld_wood.vmt",
+      "bytes": 89,
+      "sha256": "a338a9b92c6ca5b8e93d904fee9ec2254e13c193b0c46c8a0c950f683c43a876"
+    },
+    {
+      "path": "addon/materials/models/gr/v35/h/fld/plain.vtf",
+      "bytes": 1104,
+      "sha256": "58466fe6ebaa5c7fefd1ac890cf6aca4ae8f9715bae14a1039e5a825b00b4a10"
     },
     {
       "path": "addon/materials/models/gr/v35/h/m04/army/fld/eye_cube.vtf",
@@ -3490,6 +3576,31 @@
       "sha256": "d67a65cd0a67849c935e8f679d2ff0af95c47c7cd31ae1e4438797b1561aec09"
     },
     {
+      "path": "check_compiled_set.py",
+      "bytes": 2351,
+      "sha256": "6e154029b5b7f1451badfcdaf1ad4ce162342e5fb8513845388f94ec6403ae52"
+    },
+    {
+      "path": "collect_compiled.py",
+      "bytes": 3873,
+      "sha256": "ce073ee9dc6c3bba268e32a45eb08989cf290b8ca542c1c6432d5247d4b592b8"
+    },
+    {
+      "path": "compile_all.py",
+      "bytes": 4831,
+      "sha256": "bf54dc764a75a1dd0b2d05a1d496ef8f451d9f58a2b71764e0172dfe659f9efc"
+    },
+    {
+      "path": "index.json",
+      "bytes": 34725,
+      "sha256": "f1922057ce9ad53840906fed4b6caf7e1fade9865ad9cbf885a6c58a5b640dd2"
+    },
+    {
+      "path": "install_materials.py",
+      "bytes": 1324,
+      "sha256": "8b28d2ff3e00d67509f60bbe33d7e189ffc1f0bb45d58fe6065c33880c5ac321"
+    },
+    {
       "path": "modelsrc/cyb/idle.smd",
       "bytes": 6890,
       "sha256": "d440075bd9dc9a88f3add681f0975652169c624c4526ea59801af959b1521b66"
@@ -3501,8 +3612,8 @@
     },
     {
       "path": "modelsrc/cyb/pa_body.smd",
-      "bytes": 12182532,
-      "sha256": "cf454e4702445c1b5181af5845df2d5d2f11540aa7219773577a05f05d234d4d"
+      "bytes": 12262240,
+      "sha256": "1f1a6b1482279ea84bbc22ab9ab1a0b4991e767734e2eeecfa6afc8c04c089d2"
     },
     {
       "path": "modelsrc/cyb/pa_goggles.smd",
@@ -3526,8 +3637,8 @@
     },
     {
       "path": "modelsrc/cyb/ur_body.smd",
-      "bytes": 9576515,
-      "sha256": "3d803f4b5f52592244a020f85f46829b2fd117b7f8132b1f7730a03e6c7d8cc2"
+      "bytes": 9858088,
+      "sha256": "a085274ab41cdfaa82d244735b84b114ee0bb207e715f64e9d4f8f98cf264303"
     },
     {
       "path": "modelsrc/cyb/ur_helm.smd",
@@ -3536,8 +3647,8 @@
     },
     {
       "path": "modelsrc/cyb/ur_power.smd",
-      "bytes": 2518677,
-      "sha256": "c2bf8b190607ae46096492f9b8975572aedc7473c64f314ca1bf38ed4d311b24"
+      "bytes": 2540337,
+      "sha256": "17f4f1a87e2fac39a4c3d5ccb6447269b15c33d630de04a885020e049c4f2cfb"
     },
     {
       "path": "modelsrc/cyb/ur_radio.smd",
@@ -3551,18 +3662,18 @@
     },
     {
       "path": "modelsrc/cyb/ur_svc.smd",
-      "bytes": 63330,
-      "sha256": "46bc20274d62d8bc6b3bcab79ad82c10226d65bd5ab916ac8dcda2b1ecdd6ecf"
+      "bytes": 67938,
+      "sha256": "e9052e0a226e385539c3538ea64239befdd7b83771afec0d4a3f3d17d89d5ebb"
     },
     {
       "path": "modelsrc/cyb/ur_term.smd",
-      "bytes": 156069,
-      "sha256": "c51d6bb0c852de189ce55e2894f4fbbd291b5e2b2f4df14b0b9b22f1f05c6068"
+      "bytes": 169767,
+      "sha256": "bbea159b64cc202464a698fb779910f4524a2da1c1c256098bf098b215cecf57"
     },
     {
       "path": "modelsrc/cyb/wd_body.smd",
-      "bytes": 9607732,
-      "sha256": "9eb1a5d455d0d64d770fdba89dcfa429d038e6d9e03378fad09e8e9ad3722fcd"
+      "bytes": 9889305,
+      "sha256": "b7476a2eecf892a66711cabe30f71e47ffe9c802890c055244910f6c6b8e23a4"
     },
     {
       "path": "modelsrc/cyb/wd_helm.smd",
@@ -3571,8 +3682,8 @@
     },
     {
       "path": "modelsrc/cyb/wd_power.smd",
-      "bytes": 2527631,
-      "sha256": "f6ae525ee534d9cf737a1217ad9ab9b4f558a98636bce8a985247754150ee30a"
+      "bytes": 2549291,
+      "sha256": "89225c1e8ad43062cb9904a2effac76608456187b8a6526530a66a4505845b74"
     },
     {
       "path": "modelsrc/cyb/wd_radio.smd",
@@ -3586,18 +3697,18 @@
     },
     {
       "path": "modelsrc/cyb/wd_svc.smd",
-      "bytes": 63522,
-      "sha256": "f48208db7c82ff5d80eff55fe18497d4d0ec52308a988f23d30d31fae4a68c76"
+      "bytes": 68130,
+      "sha256": "3db96a3e0b1d3b19ae6d99a62a692c1c18344c0b4743054897b61ad68a4ce52b"
     },
     {
       "path": "modelsrc/cyb/wd_term.smd",
-      "bytes": 156585,
-      "sha256": "26c46740e19f32b066eb02b9974a3e02797d21e4be1a45f9a52a16fc63321d57"
+      "bytes": 170283,
+      "sha256": "c9d739d2c394a07a4b58a5fc93048cc8640d09fb9258ec8a26fff3458fb4c553"
     },
     {
       "path": "modelsrc/cyb/wi_body.smd",
-      "bytes": 9576515,
-      "sha256": "9ffa34e73e502f3beddfa770636a1dde3152ecd3ba898734dee307b7b66643ee"
+      "bytes": 9858088,
+      "sha256": "3f37c987d97ce43fef89c4b64443234aa581260c7fb577fc47e5a54e94d70b7d"
     },
     {
       "path": "modelsrc/cyb/wi_helm.smd",
@@ -3606,8 +3717,8 @@
     },
     {
       "path": "modelsrc/cyb/wi_power.smd",
-      "bytes": 2518677,
-      "sha256": "a63b8ab255a54efa47048f0ecd2457911e3005d7069f20556c29a1195c5561b4"
+      "bytes": 2540337,
+      "sha256": "592b6f21298e4697bba9538eefcbede4645f03e7d41a5af4ab820f30f3c11ec6"
     },
     {
       "path": "modelsrc/cyb/wi_radio.smd",
@@ -3621,23 +3732,23 @@
     },
     {
       "path": "modelsrc/cyb/wi_svc.smd",
-      "bytes": 63330,
-      "sha256": "baad9e6f2c1ce8af357b428c35c92da83fdf49088f84c216cd5b566aa78d453f"
+      "bytes": 67938,
+      "sha256": "948933dc66f4cdfacd801b9c1bb32d465fbb19d61bb4c9aa1777418f12a3cd10"
     },
     {
       "path": "modelsrc/cyb/wi_term.smd",
-      "bytes": 156069,
-      "sha256": "b7402a0c1133b55753a1b2f9dcf1afff0b0602f133712054bd96575acb44dd7c"
+      "bytes": 169767,
+      "sha256": "288372a8ec05f5e042bb681eb0c7880b1c9a45f107eb66e244a4d5b603be73ef"
     },
     {
       "path": "modelsrc/h/m04/army/fld/belt.smd",
-      "bytes": 606492,
-      "sha256": "d4996ca58de55f807613d31b317cf9fa8889911fb15b598222566e2177170565"
+      "bytes": 2031788,
+      "sha256": "a566511630058a92f8ac19d0d8a78e0e0954325848db23656b2018ccca021138"
     },
     {
       "path": "modelsrc/h/m04/army/fld/body.smd",
-      "bytes": 311126,
-      "sha256": "3320932e70fe9d6ae904c916e9ce65469552a9fd4f01966ca16844369e872f23"
+      "bytes": 324411,
+      "sha256": "75babc4da984360e2e709012340189c96f6b7f00b9c2c9917bcee3787abc048f"
     },
     {
       "path": "modelsrc/h/m04/army/fld/face.vta",
@@ -3696,53 +3807,53 @@
     },
     {
       "path": "modelsrc/h/m04/army/fld/lo_cb_gen.smd",
-      "bytes": 2610789,
-      "sha256": "1c83910067af6a767c78b6b2d43a17b6b0246d74b86ca846dbb0cd2716eb721d"
+      "bytes": 2641163,
+      "sha256": "1047c2f9b43d5833e7e3628f5ece4dfeb4b91272c3b3858ed26946dba3d6312d"
     },
     {
       "path": "modelsrc/h/m04/army/fld/lo_cb_off.smd",
-      "bytes": 2254567,
-      "sha256": "c2c1706eed1324ef93a04a37d1a1efc7fb262a0cdf16e1edc8906fa95bef50f2"
+      "bytes": 2276601,
+      "sha256": "eb47ba2403ddd8a3d5d71f727b169bba5f2303d09d935e86ba78c34238e22da8"
     },
     {
       "path": "modelsrc/h/m04/army/fld/lo_cb_std.smd",
-      "bytes": 2071592,
-      "sha256": "77e22b6710e9c1ceb0b0d3adb335d1af79b7d60e59f7fd0a16be45517a453ef8"
+      "bytes": 2078590,
+      "sha256": "eb4cf575a1234e5e07e74c7fdc5212318a5c22e19a6ede291ec382400ef194aa"
     },
     {
       "path": "modelsrc/h/m04/army/fld/lo_jb_gen.smd",
-      "bytes": 1277359,
-      "sha256": "0f1d983814cf0056e095149a643b14de51b85d06c559a131ab7129705fcee6a2"
+      "bytes": 1293924,
+      "sha256": "47eefe02a14fc2382ce47b3f3ed9e954ff731a209aa6ec61b489ca482653da12"
     },
     {
       "path": "modelsrc/h/m04/army/fld/lo_jb_off.smd",
-      "bytes": 981157,
-      "sha256": "58edd18ecc8abb1ff955e061413bee853b8dd3a4c617388c5a8600b9d6d3c54f"
+      "bytes": 990814,
+      "sha256": "100660c308c8612755c1c284e3e45cebb0d9b5d39717e735d99eda008acca145"
     },
     {
       "path": "modelsrc/h/m04/army/fld/lo_jb_std.smd",
-      "bytes": 827153,
-      "sha256": "aee6da8c5fb71d5ed99680c951f331003adc79496fa4ca727bd7e2c625a7cf1f"
+      "bytes": 833201,
+      "sha256": "0004f0716f26a2c1a9d0379b052521972a7c868b0b576a3d42b7951c13bafe84"
     },
     {
       "path": "modelsrc/h/m04/army/fld/lo_sh_gen.smd",
-      "bytes": 1500675,
-      "sha256": "d05b79ca3790646a98c6fe0a2bfd21098eb522ab6c6bd6a430c0144b3cfd4736"
+      "bytes": 1530069,
+      "sha256": "37c74befcec535cd5631c1117bc9c343f6e8299300c1cbe2ae17064754eec549"
     },
     {
       "path": "modelsrc/h/m04/army/fld/lo_sh_off.smd",
-      "bytes": 802276,
-      "sha256": "2a27ece6ecf97121e54b1f891523643d8687cb1fde8ad1b3dd195d5b2ab4bfcc"
+      "bytes": 818840,
+      "sha256": "de3b85ee36e29b1688b9d24575d3e628eb71b95f4089b8f0458cedcffe4e158d"
     },
     {
       "path": "modelsrc/h/m04/army/fld/lo_sh_std.smd",
-      "bytes": 457218,
-      "sha256": "d8feac05007acab6d4eff838eeaadfc48193e3e0bd948d0f996701897050d2a9"
+      "bytes": 467124,
+      "sha256": "99fb6143f4a0d3034a2dbdc0d4f474baa1a79c2b611564f29680f3ff27d9f5d7"
     },
     {
       "path": "modelsrc/h/m04/army/fld/model.qc",
-      "bytes": 15585,
-      "sha256": "16d4661190a0fc4135a53bfd7f23ea2bcebf2ae1ddad44215f08a824acdb23ac"
+      "bytes": 15765,
+      "sha256": "57ecdd6f98110cad181fa6b2723437e0385d9a09d6a99ee7d573c02e399ea3ce"
     },
     {
       "path": "modelsrc/h/m04/army/fld/phys.smd",
@@ -3810,19 +3921,24 @@
       "sha256": "f146c91b09e1ee15f8ac8666a59e434b592e8ea69f896519ac446a314cf2b4a8"
     },
     {
+      "path": "modelsrc/h/m04/army/svc/holster.smd",
+      "bytes": 199636,
+      "sha256": "8eb9fed8b9db9420bde4e59835fd9f3c590008b9e8bb47a00208bb1d29095f96"
+    },
+    {
       "path": "modelsrc/h/m04/army/svc/idle.smd",
       "bytes": 5600,
       "sha256": "fdca5e64493dde172bffd263badafe5592bb02c19b17039b807cb8153aa21c11"
     },
     {
       "path": "modelsrc/h/m04/army/svc/lo_cb_gen.smd",
-      "bytes": 4388396,
-      "sha256": "e5b0a06389c228c5b60b24c39f26b7f36e89ca575770c9f68c1ad3f02c9857e2"
+      "bytes": 4400183,
+      "sha256": "fd3db85f5b8a29c5105ce52408c25d946f4b403f8d33ad39602b4b1d38ab8675"
     },
     {
       "path": "modelsrc/h/m04/army/svc/lo_cb_off.smd",
-      "bytes": 4016111,
-      "sha256": "894a7c323e96afaaeb3f2fe2ff41fcb76b9fce31a366657b16ffeb82023dce9e"
+      "bytes": 4027898,
+      "sha256": "9b3f3f53dc5b1d37ba85bd57a160b8595275c82dea9a3e8ba0a39f14f3c6d981"
     },
     {
       "path": "modelsrc/h/m04/army/svc/lo_cb_std.smd",
@@ -3861,8 +3977,8 @@
     },
     {
       "path": "modelsrc/h/m04/army/svc/model.qc",
-      "bytes": 16889,
-      "sha256": "26942c62f20da33ec4acf17c23295e620aff78c142ec4ab1fdd69832ae2b3c88"
+      "bytes": 16944,
+      "sha256": "5e995201af5be1fbf354ef377d9b0411c4ba57b2c9cec66a9858848b05efb76e"
     },
     {
       "path": "modelsrc/h/m04/army/svc/phys.smd",
@@ -3921,68 +4037,68 @@
     },
     {
       "path": "modelsrc/h/m04/army/svc/rank_04.smd",
-      "bytes": 1999694,
-      "sha256": "d49ee76ffeaee9a717ee9992c013f7b8c9659835a397e018dbc26db80b484e2e"
+      "bytes": 2092478,
+      "sha256": "052af09e3f1ff75168da19be571b7cbca675192b6c6c179b09706a9177ba2cfb"
     },
     {
       "path": "modelsrc/h/m04/army/svc/rank_05.smd",
-      "bytes": 2044749,
-      "sha256": "aabf20d0b392476b8e3062fafc30c32096576d50830ff73f0af15aee7907b61b"
+      "bytes": 2145531,
+      "sha256": "55b49e7085146675eb1d1312a127c4246af18175f11b9d48ceb2ceb96e6fd218"
     },
     {
       "path": "modelsrc/h/m04/army/svc/rank_06.smd",
-      "bytes": 2089804,
-      "sha256": "e0500dd8c1e632bde749ffb8dc957a58b57ac49dea2a6d0449f512669fbadc66"
+      "bytes": 2198611,
+      "sha256": "70c640e4722ec10454d49ba33c4dab94bd06f4e725d6a70c9e097eec936fa19e"
     },
     {
       "path": "modelsrc/h/m04/army/svc/rank_07.smd",
-      "bytes": 1024771,
-      "sha256": "d957a6effbd086325979e0b8174b1a89345133b14088a24dabb6f77b28431a68"
+      "bytes": 1125888,
+      "sha256": "fef97d83faf885aea60f00968a27702a08d95fa19263793b51a7dfd8615f3ea8"
     },
     {
       "path": "modelsrc/h/m04/army/svc/rank_08.smd",
-      "bytes": 1069824,
-      "sha256": "e0723914a287f21fec14f714f8df1bca3fabb15e8570cfc0b87397f743f9685d"
+      "bytes": 1178961,
+      "sha256": "cac10c2c6c3585f96c28009428623a136f920f003bf14ebfa84e6facb3080b66"
     },
     {
       "path": "modelsrc/h/m04/army/svc/rank_09.smd",
-      "bytes": 1468363,
-      "sha256": "7ea8a554d41aee7951394aa2c4db9a8e40f1eecc53752f16a9a19170eea18fc2"
+      "bytes": 1723592,
+      "sha256": "51118e86037c359853f8aaa6e3ade65abe4cec330bc6ad74ea15587694e9ba89"
     },
     {
       "path": "modelsrc/h/m04/army/svc/rank_10.smd",
-      "bytes": 1468323,
-      "sha256": "7e3a94b4874ca26669a88427cefcbe1faaef81b82bef19e802275126f3f6d664"
+      "bytes": 1723636,
+      "sha256": "1c169418a5ce57b683d5aa7dd4447a3487f408597ece791908c806184f2d36cf"
     },
     {
       "path": "modelsrc/h/m04/army/svc/rank_11.smd",
-      "bytes": 1468331,
-      "sha256": "7ac5d27dc2a32f871339a823b676baed0adbc90a007c8e7275a5721e18b9b524"
+      "bytes": 1723637,
+      "sha256": "ec8856de64abf8d181a5c43b5ab9fbea21f79524d817a7c60cdca9a9def66d3d"
     },
     {
       "path": "modelsrc/h/m04/army/svc/rank_12.smd",
-      "bytes": 1468335,
-      "sha256": "329516c5e0c6762db2b47d3969ae0eb16fee628d6120bb808baab56d82ff8258"
+      "bytes": 1723643,
+      "sha256": "7c421d8485d1913240355db287ce1454e11db902afbef01e0e788ae03121fac6"
     },
     {
       "path": "modelsrc/h/m04/army/svc/rank_13.smd",
-      "bytes": 3414843,
-      "sha256": "b5ee76a531b9f975e0678d7a7d06e7ac5bedcfdd7537c262504a7fb034891ff2"
+      "bytes": 3414113,
+      "sha256": "5a66e82b0142f1b19bb66ba6361b2c43590d34b28cbdbd910f224e5a5327ef0f"
     },
     {
       "path": "modelsrc/h/m04/army/svc/rank_14.smd",
-      "bytes": 3811900,
-      "sha256": "f755f026562dce427b5f36de33bfd1d6894056db088e2fae5e038fd36a13da5c"
+      "bytes": 3811167,
+      "sha256": "58b1f2eae3b6bfdb25d19e04de414a650c7c8c66ec368787f9cd81b1a6c754c3"
     },
     {
       "path": "modelsrc/h/m04/army/svc/rank_15.smd",
-      "bytes": 4209140,
-      "sha256": "e43c040a3f9963b8b2a857f287e83ea6eda6663ec119235fbb623ebfb7e0667b"
+      "bytes": 4208312,
+      "sha256": "d665bffdc15ff4a2a55ba9d221698850b2e5fc93c70bea80606aaaa357abbebc"
     },
     {
       "path": "modelsrc/h/m04/army/svc/rank_16.smd",
-      "bytes": 4748976,
-      "sha256": "f9b373ce55c4d13ea4294fb535546a47e9e2dfdeab4197606d41de0fa7ee60cf"
+      "bytes": 4748292,
+      "sha256": "c9c3af66e8e1c972d137e007621051f54f069e7ffa3cb491ababb0fbc369abfa"
     },
     {
       "path": "modelsrc/h/m04/fg/svc/belt.smd",
@@ -4035,19 +4151,24 @@
       "sha256": "0e3666af4ccba0064ba734e99d24cbd391922a7ef2e334478ef3486dcdcf9bad"
     },
     {
+      "path": "modelsrc/h/m04/fg/svc/holster.smd",
+      "bytes": 198540,
+      "sha256": "af30aa71aa6881c36cc9865303347b97e1881349e6b9a97bf9ad3861d9b83093"
+    },
+    {
       "path": "modelsrc/h/m04/fg/svc/idle.smd",
       "bytes": 5600,
       "sha256": "fdca5e64493dde172bffd263badafe5592bb02c19b17039b807cb8153aa21c11"
     },
     {
       "path": "modelsrc/h/m04/fg/svc/lo_cb_gen.smd",
-      "bytes": 4366568,
-      "sha256": "c5d8b3e40d667a74c7bbf0c7b3f48390761de9d237de3ea3af12fecfc315472f"
+      "bytes": 4378355,
+      "sha256": "9eb601ab86023742d94f6e3e8a83adfdfe3d54949e7cfa4d498c45d43fcfda70"
     },
     {
       "path": "modelsrc/h/m04/fg/svc/lo_cb_off.smd",
-      "bytes": 3996087,
-      "sha256": "b5ea5e558bae894373a80e9c5e59aba99539af91fac1c33705c1f8fb9b87bf12"
+      "bytes": 4007874,
+      "sha256": "82170268f591405871dbf125e58425687428c94415ae94e371554caa9a698921"
     },
     {
       "path": "modelsrc/h/m04/fg/svc/lo_cb_std.smd",
@@ -4086,8 +4207,8 @@
     },
     {
       "path": "modelsrc/h/m04/fg/svc/model.qc",
-      "bytes": 16881,
-      "sha256": "1e72a4cd8cd4465c3db0956a61bf50d4328551cc223f3be153f10b14dd381dbb"
+      "bytes": 16936,
+      "sha256": "69855b63b8c87b078dc49bf1e543fe2ab0f2db4f0ac36d2b23188108e579798b"
     },
     {
       "path": "modelsrc/h/m04/fg/svc/phys.smd",
@@ -4146,68 +4267,68 @@
     },
     {
       "path": "modelsrc/h/m04/fg/svc/rank_04.smd",
-      "bytes": 1987606,
-      "sha256": "57a129efbd1ea2670f854bd0f8f30b1707b29e60d1f2167caded6508fd3318b7"
+      "bytes": 2080390,
+      "sha256": "48151e8ba5210e244c19d8b629956e815b00149921a6f7bd2ea726b3a5bf5e3c"
     },
     {
       "path": "modelsrc/h/m04/fg/svc/rank_05.smd",
-      "bytes": 2032365,
-      "sha256": "350f6d11264e68748349ddf9fe8d9b53e4e9cbc6ee478699089a36177c09d210"
+      "bytes": 2133147,
+      "sha256": "5f9e9c472de323c26b43d66119b8f7c9320ede03c1401df98c5275c1d5089bbe"
     },
     {
       "path": "modelsrc/h/m04/fg/svc/rank_06.smd",
-      "bytes": 2077124,
-      "sha256": "cc8f48f13ceb00673cafbd924221975206b371cb0542bf95a264c578731412e8"
+      "bytes": 2185931,
+      "sha256": "ee0a9fa63296aab9fd23d93568b521677cd5ddc46ed8e13120e62bb6d4a675ee"
     },
     {
       "path": "modelsrc/h/m04/fg/svc/rank_07.smd",
-      "bytes": 1018083,
-      "sha256": "ad4b03165d19b641551eaa2737b496e807a615828a1c7060dbb9b0b074acfefd"
+      "bytes": 1119200,
+      "sha256": "bff0b69fc8285a2046f889221e8e797aab6c511f3bb063786ee8353da09975da"
     },
     {
       "path": "modelsrc/h/m04/fg/svc/rank_08.smd",
-      "bytes": 1062840,
-      "sha256": "f1222827deec26b02e471189c2b4270ffbd9a24b67bb9286f0c1659e01a954df"
+      "bytes": 1171977,
+      "sha256": "cb540711cb7ca2f2d533de84a379a68ffb28f71b1a252367f920d25e937621d9"
     },
     {
       "path": "modelsrc/h/m04/fg/svc/rank_09.smd",
-      "bytes": 1458763,
-      "sha256": "93e223337f03115e96f764792555eaf99962531ec68ca016b48ca229ce9b704c"
+      "bytes": 1713992,
+      "sha256": "47b10d995ddefb20880d43d40d55662d2d96045f9e7716ca151efcb1e5a98db1"
     },
     {
       "path": "modelsrc/h/m04/fg/svc/rank_10.smd",
-      "bytes": 1458723,
-      "sha256": "95b2beeaa478b68a983f913ce26ae216833275a69ade20576c547746458dd9bb"
+      "bytes": 1714036,
+      "sha256": "f8809a45d3f83d5ff5bfa5c2e296ebb6c31feb7e11fb9daa8820bb03611677ee"
     },
     {
       "path": "modelsrc/h/m04/fg/svc/rank_11.smd",
-      "bytes": 1458731,
-      "sha256": "b0f0e4658906a758d72f77322fec6384c59825c82ed2a6b2f55142ca7a96688c"
+      "bytes": 1714037,
+      "sha256": "73967d1ee1eb01912ba2d1a203cbffc2fea8abcdeaca9953626119c7fabfd8c0"
     },
     {
       "path": "modelsrc/h/m04/fg/svc/rank_12.smd",
-      "bytes": 1458735,
-      "sha256": "57c5af7fa1c8516ca62a9f32835b9beec26b316c14181f2414208a8c22a6abc1"
+      "bytes": 1714043,
+      "sha256": "6eacd39caddccb82099b00145ad39507a7e0088783fd501616593278cda8e8a2"
     },
     {
       "path": "modelsrc/h/m04/fg/svc/rank_13.smd",
-      "bytes": 3395659,
-      "sha256": "0d5190cbff83715a48d9f3da2747aa0d4ccf65d03b06e71ff62a5ea96891caa2"
+      "bytes": 3394929,
+      "sha256": "121faaa67e17dba68d05bb3f34207f68105ca4952e444b98262be00541bc9c32"
     },
     {
       "path": "modelsrc/h/m04/fg/svc/rank_14.smd",
-      "bytes": 3790572,
-      "sha256": "c88c6abb640408eeb1f725d265b537bbdd5b46029ddf9fd0f132d60e78c6eb43"
+      "bytes": 3789839,
+      "sha256": "06ebdcf609e094e5d320b9ec7a4f2714d639b3058d268c787d48e5a43c95f5e4"
     },
     {
       "path": "modelsrc/h/m04/fg/svc/rank_15.smd",
-      "bytes": 4185668,
-      "sha256": "4ea66f4955e621c8e373b636da402e85e01313045da4c59bd7a6b748bac662c8"
+      "bytes": 4184840,
+      "sha256": "befecde24c1af13c71bbe3afa88dbf5cc5c8e43fd82a2395f0f8c34a81082fc8"
     },
     {
       "path": "modelsrc/h/m04/fg/svc/rank_16.smd",
-      "bytes": 4722408,
-      "sha256": "219435c98cb889fecf582016687c899c596aae2dbafdeda3d09c6ad3f14dff53"
+      "bytes": 4721724,
+      "sha256": "07d3989ba690e2d5c9cd591a3dfbe5fa9bd603bc701a847a3999cd4b17168a86"
     },
     {
       "path": "modelsrc/h/m04/orpo/svc/belt.smd",
@@ -4260,19 +4381,24 @@
       "sha256": "3df927d13db68f6c222c453f75ced422b2896618fa8f236a206729fe94b0a478"
     },
     {
+      "path": "modelsrc/h/m04/orpo/svc/holster.smd",
+      "bytes": 199636,
+      "sha256": "0174e47e837f523a83ee900197dde25dd9cff30a7262e1feddcb3c3529cee8c9"
+    },
+    {
       "path": "modelsrc/h/m04/orpo/svc/idle.smd",
       "bytes": 5600,
       "sha256": "fdca5e64493dde172bffd263badafe5592bb02c19b17039b807cb8153aa21c11"
     },
     {
       "path": "modelsrc/h/m04/orpo/svc/lo_cb_gen.smd",
-      "bytes": 4388396,
-      "sha256": "766a12ee0a5287b5e6954184180bc3e30739cfa6dc9d12de57af3679173c3810"
+      "bytes": 4400183,
+      "sha256": "9ed7bf89495ea94e1f796966ec23ac5f5a44f72fc71c80086101c43d88041307"
     },
     {
       "path": "modelsrc/h/m04/orpo/svc/lo_cb_off.smd",
-      "bytes": 4016111,
-      "sha256": "0771db2496de3d47c9bc7997efeb6f5c3966994a23c8779440502e300b653822"
+      "bytes": 4027898,
+      "sha256": "2628fe0d75d7fde8a68a1db015ab971ed268e264e7342b45d713d428d554fb37"
     },
     {
       "path": "modelsrc/h/m04/orpo/svc/lo_cb_std.smd",
@@ -4311,8 +4437,8 @@
     },
     {
       "path": "modelsrc/h/m04/orpo/svc/model.qc",
-      "bytes": 16889,
-      "sha256": "92ef9c81e37138e5101eb609313cb00b4dcd8665b9049fe18f09c1215c0b12e1"
+      "bytes": 16944,
+      "sha256": "8f5e8ffb4a7a1b84fa95f0d6d8a98adb9295a156846c1467daaf822a2dee7a6d"
     },
     {
       "path": "modelsrc/h/m04/orpo/svc/phys.smd",
@@ -4371,68 +4497,68 @@
     },
     {
       "path": "modelsrc/h/m04/orpo/svc/rank_04.smd",
-      "bytes": 1999694,
-      "sha256": "46c779b64f40b00cea7dc5c92983b51f123fff5cc8a4aff1cd84fa435c30394b"
+      "bytes": 2092478,
+      "sha256": "54af6b7e15768b16999773735f97b389800e0284ae00394268249fb57bd828f7"
     },
     {
       "path": "modelsrc/h/m04/orpo/svc/rank_05.smd",
-      "bytes": 2044749,
-      "sha256": "ca463b7bc1dc50242847ff5ed80c83b6ae301c9fe18294ca1602675b77715d8a"
+      "bytes": 2145531,
+      "sha256": "fce5495315d49f31b3f1c187ce1573b82ff659a35bb42b973d2aa3f4a5e2cc62"
     },
     {
       "path": "modelsrc/h/m04/orpo/svc/rank_06.smd",
-      "bytes": 2089804,
-      "sha256": "53b43270d109b8ba99e064b564e571e4f2a69b1da27e5f3a97c68ca5bad751af"
+      "bytes": 2198611,
+      "sha256": "f5c6a6a7cc92589321c3219675f346ef5a8538e25acb04188ed434af000b04a4"
     },
     {
       "path": "modelsrc/h/m04/orpo/svc/rank_07.smd",
-      "bytes": 1024771,
-      "sha256": "2aa88c3fd102b6ff9ade308c7c173be89bf6e0b12dbc4a5c318bced57d6b2670"
+      "bytes": 1125888,
+      "sha256": "d6313a204bf96c236d2bb47ae866281933d6bb6cfe81fdd418f11931dfa3065a"
     },
     {
       "path": "modelsrc/h/m04/orpo/svc/rank_08.smd",
-      "bytes": 1069824,
-      "sha256": "6145aeb14c53839feda2630af3faeb637121b64f6916602aa0b67377c6fb7b12"
+      "bytes": 1178961,
+      "sha256": "dab01c1495501c3c41dbee19393d14122ffea740a383ddce88609369c81af4e0"
     },
     {
       "path": "modelsrc/h/m04/orpo/svc/rank_09.smd",
-      "bytes": 1468363,
-      "sha256": "0678e5067ba1e54e8c350335b384fb546a8deac76630cf8a7983dd11dcdd6b1a"
+      "bytes": 1723592,
+      "sha256": "047e8465011e01a4ee266e732a89eb44cf547a53be7dd7564e281e95dc09e08d"
     },
     {
       "path": "modelsrc/h/m04/orpo/svc/rank_10.smd",
-      "bytes": 1468323,
-      "sha256": "7a62b716d282526983a02ff285e388774e8ee6dd33a26fb0bb4c109e4667d5a8"
+      "bytes": 1723636,
+      "sha256": "29299d963897834bd652331c3486f140651aeeb66bfb8e5f5b349b8c7696b05d"
     },
     {
       "path": "modelsrc/h/m04/orpo/svc/rank_11.smd",
-      "bytes": 1468331,
-      "sha256": "4e09e245969b205685872e7013f7b4ac906d8b9844aec45e94046782dda1d22b"
+      "bytes": 1723637,
+      "sha256": "3296895964de9d8f95a68a7ceceb9729b936f9279d6cfdda879ccef5ba6d5272"
     },
     {
       "path": "modelsrc/h/m04/orpo/svc/rank_12.smd",
-      "bytes": 1468335,
-      "sha256": "17c2a1167254ed5162ec727ee9e95e54449813f968a8d8382981903a7918b963"
+      "bytes": 1723643,
+      "sha256": "614ee23dc1fbda7354f25519e78458dbd6b6971d8f8825576d8a3525f3d5fd41"
     },
     {
       "path": "modelsrc/h/m04/orpo/svc/rank_13.smd",
-      "bytes": 3414843,
-      "sha256": "495102c3fbfc2fd169dc1cc32dfe45f156c2ac3b404302ff4d693cb87c02af76"
+      "bytes": 3414113,
+      "sha256": "34c247fa3a265a767c60fe32d47d14c61be3aa81cf8e63f099b2778e5c88ac20"
     },
     {
       "path": "modelsrc/h/m04/orpo/svc/rank_14.smd",
-      "bytes": 3811900,
-      "sha256": "92702649b13938d344d059e7cb0416cbb84554259d2b9dd93d4faf9ad729efa6"
+      "bytes": 3811167,
+      "sha256": "b780e1bb9cc175328a7e93e261d38ebf322681456e0e1181215e7f6aac563291"
     },
     {
       "path": "modelsrc/h/m04/orpo/svc/rank_15.smd",
-      "bytes": 4209140,
-      "sha256": "cb38ddd38502221b6c4c71087926be8191e545002372ab2ba3204badb815878c"
+      "bytes": 4208312,
+      "sha256": "7ae6ecd0c386d0286df0ceeff7e57aadc96f86394180c9355f7dfe2f89029ced"
     },
     {
       "path": "modelsrc/h/m04/orpo/svc/rank_16.smd",
-      "bytes": 4748976,
-      "sha256": "e92c74d322ea87800bbfdaf06b48cf52f0d9a5b818f0f2f03c570319d3fa5edd"
+      "bytes": 4748292,
+      "sha256": "4fd0620297ee7b77b370d1352d309fa6647c611d2c8498cec88b7205aeb8f0cc"
     },
     {
       "path": "modelsrc/h/m04/sec/svc/belt.smd",
@@ -4485,19 +4611,24 @@
       "sha256": "00d4093ee37fb86bebf219fe506e0ff9d8380b1afadd2f142fd95f8d3b0d3f15"
     },
     {
+      "path": "modelsrc/h/m04/sec/svc/holster.smd",
+      "bytes": 199088,
+      "sha256": "7c9fbc7160606b7bca58e119b50fd139797650a22d5c608dbce0f180fa7d9eb9"
+    },
+    {
       "path": "modelsrc/h/m04/sec/svc/idle.smd",
       "bytes": 5600,
       "sha256": "fdca5e64493dde172bffd263badafe5592bb02c19b17039b807cb8153aa21c11"
     },
     {
       "path": "modelsrc/h/m04/sec/svc/lo_cb_gen.smd",
-      "bytes": 4377482,
-      "sha256": "19a1e907b210b1a020976a6696c2d973b97bcb06ba8aa8ba7cafce6152fa203d"
+      "bytes": 4389269,
+      "sha256": "a062c4bc82ffdf06ff33e3a74940ce33650503a7bda734f446441faccc68852f"
     },
     {
       "path": "modelsrc/h/m04/sec/svc/lo_cb_off.smd",
-      "bytes": 4006099,
-      "sha256": "e2f473aaf926761e1e9b851c8d637c0074e6d71d4731a019c209b3af2c570f7a"
+      "bytes": 4017886,
+      "sha256": "cd429c627427c34addd9952a1de7c6ce8b884b845c8ee27ecc00cfb22f198d14"
     },
     {
       "path": "modelsrc/h/m04/sec/svc/lo_cb_std.smd",
@@ -4536,8 +4667,8 @@
     },
     {
       "path": "modelsrc/h/m04/sec/svc/model.qc",
-      "bytes": 16851,
-      "sha256": "ac7a00a15b1292b067f3af6b005fe70a1f86f2c784cf97c35e5a4eeaf61b93e6"
+      "bytes": 16906,
+      "sha256": "d7119abdb5e2c4c78400780d76c56c2752038ab38e42372f0b0b8d01214ebe1f"
     },
     {
       "path": "modelsrc/h/m04/sec/svc/phys.smd",
@@ -4596,78 +4727,78 @@
     },
     {
       "path": "modelsrc/h/m04/sec/svc/rank_04.smd",
-      "bytes": 1993650,
-      "sha256": "61f18e45646c1342c964620b37b09066f100310aa8c2aaa49ffe4519217da3bb"
+      "bytes": 2086434,
+      "sha256": "1204b7de4c3923aa0f614dc7e08bb0f58403e2374173f230b625dfe30490b86d"
     },
     {
       "path": "modelsrc/h/m04/sec/svc/rank_05.smd",
-      "bytes": 2038557,
-      "sha256": "66ea7dcd7cc60f9391bc4ffdee6a8715498496d429b852671b9653246eeb50c7"
+      "bytes": 2139339,
+      "sha256": "6e3e0d6327ee75df6b9da16be2091a643bc88b8cbb2733c998d628f4e021b47d"
     },
     {
       "path": "modelsrc/h/m04/sec/svc/rank_06.smd",
-      "bytes": 2083464,
-      "sha256": "d16b3c1eca50cf6d31fd7da98f0b1b67267776331f5cb29d862da02ef81eaa57"
+      "bytes": 2192271,
+      "sha256": "2f1e92a374e7cb8de146ba58982ace0dcc0ee2cfdd39217379ea77798da6fd80"
     },
     {
       "path": "modelsrc/h/m04/sec/svc/rank_07.smd",
-      "bytes": 1021427,
-      "sha256": "864a59c76083424d0cdc3090a8819288f9e3d8214723af30939abb2548d200de"
+      "bytes": 1122544,
+      "sha256": "5b1db7fbc89b3da498fff121231aabda09be653e7fd1530028dda384d366815b"
     },
     {
       "path": "modelsrc/h/m04/sec/svc/rank_08.smd",
-      "bytes": 1066332,
-      "sha256": "6852b7a0bca4e4033fd4696853fbbb3efdddd82048e63fc2343b35362d87ccf4"
+      "bytes": 1175469,
+      "sha256": "ddee0153abf06c4c15d8d0844f6e79db17029d43ed0fb43e03b9c29f61a8d7bf"
     },
     {
       "path": "modelsrc/h/m04/sec/svc/rank_09.smd",
-      "bytes": 1463563,
-      "sha256": "a9628ccbc59aae34755617a86622ff525844b0d1cf4d73ed82a2496c7b0b3988"
+      "bytes": 1718792,
+      "sha256": "d2d857132c8ea3e09a2229f2e8cb2573ebfa4ce9fbcee8104164f258e87a151b"
     },
     {
       "path": "modelsrc/h/m04/sec/svc/rank_10.smd",
-      "bytes": 1463523,
-      "sha256": "c29a1476bda1ba0582ceb5bf5f96261dde4ae1e4c6f32ed7535b5872706c71cf"
+      "bytes": 1718836,
+      "sha256": "8ba8ee95766aac6823ca166e35bc76f172cddfe2d9744c174c5d2b9191315bdd"
     },
     {
       "path": "modelsrc/h/m04/sec/svc/rank_11.smd",
-      "bytes": 1463531,
-      "sha256": "b847ab6d8dd85b0f67f054c37575448122fe4c6fbb5e77f22dbc19e5a54f0785"
+      "bytes": 1718837,
+      "sha256": "317cb70f2db90747d76e16b67cf8d8e80cc9857b2bf2d46492df24ce9ed745e9"
     },
     {
       "path": "modelsrc/h/m04/sec/svc/rank_12.smd",
-      "bytes": 1463535,
-      "sha256": "9d0e61ef7d4deebb60ebe210f8302ace997dcdbe1bde6b14d25acecebb4a4ac1"
+      "bytes": 1718843,
+      "sha256": "a68591399e7741720bdbb529d793df6c3d00ff3d93d930138c14f2be38e9f05b"
     },
     {
       "path": "modelsrc/h/m04/sec/svc/rank_13.smd",
-      "bytes": 3405251,
-      "sha256": "5bfd26bfdafce82fdb311f605112402d0337c0b7fbc618a77383e9088da539f7"
+      "bytes": 3404521,
+      "sha256": "77e1975bfde1370785d1d7fb1a908fe873ed7ae384c840e7129c57ba8e927bec"
     },
     {
       "path": "modelsrc/h/m04/sec/svc/rank_14.smd",
-      "bytes": 3801236,
-      "sha256": "1c1ebb4353c136ed11cb1d929dfc44f722c74329a149697132178d5167537ed1"
+      "bytes": 3800503,
+      "sha256": "b68e928c7b0aad06fb3d4cb0ff89cef99fc5571571ded5a85a6c33afbd6ff71c"
     },
     {
       "path": "modelsrc/h/m04/sec/svc/rank_15.smd",
-      "bytes": 4197404,
-      "sha256": "5338f1a44b9e88bde06f3a3fde449ce05738a89459501a0d5674ad5d0211f19a"
+      "bytes": 4196576,
+      "sha256": "a78f45af3d70152cf64b47bff8e1c00583b23b6f2f2944b56a61704ff8c58a06"
     },
     {
       "path": "modelsrc/h/m04/sec/svc/rank_16.smd",
-      "bytes": 4735692,
-      "sha256": "0925932df425ff5ecd0d74848f9cefe94fa98975418836a417a002425cc7a464"
+      "bytes": 4735008,
+      "sha256": "5bb74189f2f79413f6e3a1e9670a711f2d569643f818274db6de013bdc7ce4ff"
     },
     {
       "path": "modelsrc/h/m07/army/fld/belt.smd",
-      "bytes": 606492,
-      "sha256": "d4996ca58de55f807613d31b317cf9fa8889911fb15b598222566e2177170565"
+      "bytes": 2031788,
+      "sha256": "a566511630058a92f8ac19d0d8a78e0e0954325848db23656b2018ccca021138"
     },
     {
       "path": "modelsrc/h/m07/army/fld/body.smd",
-      "bytes": 311126,
-      "sha256": "3320932e70fe9d6ae904c916e9ce65469552a9fd4f01966ca16844369e872f23"
+      "bytes": 324411,
+      "sha256": "75babc4da984360e2e709012340189c96f6b7f00b9c2c9917bcee3787abc048f"
     },
     {
       "path": "modelsrc/h/m07/army/fld/face.vta",
@@ -4711,53 +4842,53 @@
     },
     {
       "path": "modelsrc/h/m07/army/fld/lo_cb_gen.smd",
-      "bytes": 2610789,
-      "sha256": "1c83910067af6a767c78b6b2d43a17b6b0246d74b86ca846dbb0cd2716eb721d"
+      "bytes": 2641163,
+      "sha256": "1047c2f9b43d5833e7e3628f5ece4dfeb4b91272c3b3858ed26946dba3d6312d"
     },
     {
       "path": "modelsrc/h/m07/army/fld/lo_cb_off.smd",
-      "bytes": 2254567,
-      "sha256": "c2c1706eed1324ef93a04a37d1a1efc7fb262a0cdf16e1edc8906fa95bef50f2"
+      "bytes": 2276601,
+      "sha256": "eb47ba2403ddd8a3d5d71f727b169bba5f2303d09d935e86ba78c34238e22da8"
     },
     {
       "path": "modelsrc/h/m07/army/fld/lo_cb_std.smd",
-      "bytes": 2071592,
-      "sha256": "77e22b6710e9c1ceb0b0d3adb335d1af79b7d60e59f7fd0a16be45517a453ef8"
+      "bytes": 2078590,
+      "sha256": "eb4cf575a1234e5e07e74c7fdc5212318a5c22e19a6ede291ec382400ef194aa"
     },
     {
       "path": "modelsrc/h/m07/army/fld/lo_jb_gen.smd",
-      "bytes": 1277359,
-      "sha256": "0f1d983814cf0056e095149a643b14de51b85d06c559a131ab7129705fcee6a2"
+      "bytes": 1293924,
+      "sha256": "47eefe02a14fc2382ce47b3f3ed9e954ff731a209aa6ec61b489ca482653da12"
     },
     {
       "path": "modelsrc/h/m07/army/fld/lo_jb_off.smd",
-      "bytes": 981157,
-      "sha256": "58edd18ecc8abb1ff955e061413bee853b8dd3a4c617388c5a8600b9d6d3c54f"
+      "bytes": 990814,
+      "sha256": "100660c308c8612755c1c284e3e45cebb0d9b5d39717e735d99eda008acca145"
     },
     {
       "path": "modelsrc/h/m07/army/fld/lo_jb_std.smd",
-      "bytes": 827153,
-      "sha256": "aee6da8c5fb71d5ed99680c951f331003adc79496fa4ca727bd7e2c625a7cf1f"
+      "bytes": 833201,
+      "sha256": "0004f0716f26a2c1a9d0379b052521972a7c868b0b576a3d42b7951c13bafe84"
     },
     {
       "path": "modelsrc/h/m07/army/fld/lo_sh_gen.smd",
-      "bytes": 1500675,
-      "sha256": "d05b79ca3790646a98c6fe0a2bfd21098eb522ab6c6bd6a430c0144b3cfd4736"
+      "bytes": 1530069,
+      "sha256": "37c74befcec535cd5631c1117bc9c343f6e8299300c1cbe2ae17064754eec549"
     },
     {
       "path": "modelsrc/h/m07/army/fld/lo_sh_off.smd",
-      "bytes": 802276,
-      "sha256": "2a27ece6ecf97121e54b1f891523643d8687cb1fde8ad1b3dd195d5b2ab4bfcc"
+      "bytes": 818840,
+      "sha256": "de3b85ee36e29b1688b9d24575d3e628eb71b95f4089b8f0458cedcffe4e158d"
     },
     {
       "path": "modelsrc/h/m07/army/fld/lo_sh_std.smd",
-      "bytes": 457218,
-      "sha256": "d8feac05007acab6d4eff838eeaadfc48193e3e0bd948d0f996701897050d2a9"
+      "bytes": 467124,
+      "sha256": "99fb6143f4a0d3034a2dbdc0d4f474baa1a79c2b611564f29680f3ff27d9f5d7"
     },
     {
       "path": "modelsrc/h/m07/army/fld/model.qc",
-      "bytes": 15500,
-      "sha256": "1e289e57c303403a87fd93b7ee53b5b32ebc0dcdd8fc83c8d383765c03a7c577"
+      "bytes": 15680,
+      "sha256": "a1e32e62d1dffce513e723253ec603b64cb611c0a430dc1be7b689a02b28c48f"
     },
     {
       "path": "modelsrc/h/m07/army/fld/phys.smd",
@@ -4825,19 +4956,24 @@
       "sha256": "2a45535b176b680fd10455b7b606cc73aa88ecefbc9c5f4c3749c926d4dca563"
     },
     {
+      "path": "modelsrc/h/m07/army/svc/holster.smd",
+      "bytes": 199636,
+      "sha256": "a4aa001425f14f5647569fb8040b0a267534e5da523104fdaf0e80c4ac929028"
+    },
+    {
       "path": "modelsrc/h/m07/army/svc/idle.smd",
       "bytes": 5600,
       "sha256": "fdca5e64493dde172bffd263badafe5592bb02c19b17039b807cb8153aa21c11"
     },
     {
       "path": "modelsrc/h/m07/army/svc/lo_cb_gen.smd",
-      "bytes": 4388396,
-      "sha256": "1291622281910ec4cddc7a8b8258d24cd719e7ae2ae6cc5ed7f96ceda933bcb1"
+      "bytes": 4400183,
+      "sha256": "3a9fdafdc270ba1ca4b57fec86ea87ef88dd75e4354b304d8c5c39fa9bb454bf"
     },
     {
       "path": "modelsrc/h/m07/army/svc/lo_cb_off.smd",
-      "bytes": 4016111,
-      "sha256": "fece85e99b2df208a748e5e09c669d6d5dafd9515415f0fdfd4c39f21ddc8efa"
+      "bytes": 4027898,
+      "sha256": "68e10ae6b16ca126bc09cbd93c4297e47954af56aac66ac13f4d7b48a44dc0aa"
     },
     {
       "path": "modelsrc/h/m07/army/svc/lo_cb_std.smd",
@@ -4876,8 +5012,8 @@
     },
     {
       "path": "modelsrc/h/m07/army/svc/model.qc",
-      "bytes": 16851,
-      "sha256": "1bf466e0b4a7bf25082e969d43c8cc4bd2437cb350a3b7e5be29f6ec0aaea6d7"
+      "bytes": 16906,
+      "sha256": "a9f24a2537a2b991f7c1f3a511324eff17ccdaf7b256ed675bc1eeefc4cc41af"
     },
     {
       "path": "modelsrc/h/m07/army/svc/phys.smd",
@@ -4936,68 +5072,68 @@
     },
     {
       "path": "modelsrc/h/m07/army/svc/rank_04.smd",
-      "bytes": 1999694,
-      "sha256": "439608fcd8d821ceda353577a3a70614ea41172fb106d035ab823a2cd3f98a4d"
+      "bytes": 2092478,
+      "sha256": "9f34f65b8c458c6e555ea613920b7f45db698b86047a87e829d4875548e7df92"
     },
     {
       "path": "modelsrc/h/m07/army/svc/rank_05.smd",
-      "bytes": 2044749,
-      "sha256": "515284165ec14769ddd7797ad1a414ba46c010c5730873c51539da6512ddcca8"
+      "bytes": 2145531,
+      "sha256": "b00a37dad51bff1e645ee2ea7aa81b83d05dcc2aff7fd24d920ed2acc3dbb0c9"
     },
     {
       "path": "modelsrc/h/m07/army/svc/rank_06.smd",
-      "bytes": 2089804,
-      "sha256": "79f55cbe605cbfedce93a016ced765d7026fb7abe0391443dfe3117c96107524"
+      "bytes": 2198611,
+      "sha256": "68f3ef88ed5bdf4c500896c84455551789a28e43445142dc4432f69c2daeebab"
     },
     {
       "path": "modelsrc/h/m07/army/svc/rank_07.smd",
-      "bytes": 1024771,
-      "sha256": "cfccc48d07ee4b33dcf11dd3edb478aa103fdfed3ae6c807fc78a28d6242a2dd"
+      "bytes": 1125888,
+      "sha256": "581552cd98358a09d0f31ccfc7fc79ba9d48a5e8fa0d0feee13919d63e704ee5"
     },
     {
       "path": "modelsrc/h/m07/army/svc/rank_08.smd",
-      "bytes": 1069824,
-      "sha256": "8bca0949bdc8484a13135c7aec565345a9f6c6558b991c6242a87f42b1b5dbd8"
+      "bytes": 1178961,
+      "sha256": "da9d43e17e154d9f2525f065bb97e0a3d8f794b0b0b927902ec056def43f45bf"
     },
     {
       "path": "modelsrc/h/m07/army/svc/rank_09.smd",
-      "bytes": 1468363,
-      "sha256": "bb42add2f8494c30cb06b1bbc2e6976e2aac826c5aa7b49b12c8db827c189435"
+      "bytes": 1723592,
+      "sha256": "41f49e2e33be6cfab4e364d61cb0310fd74268d65b293ef03d6a70611a3bee8a"
     },
     {
       "path": "modelsrc/h/m07/army/svc/rank_10.smd",
-      "bytes": 1468323,
-      "sha256": "2e9bc461f6235db3e207f7352664b46035bc46a9cb1ab11604061ddec410b3d9"
+      "bytes": 1723636,
+      "sha256": "c5d48a801ff7830022fca7a3399e00844464c4d61ba5fa9b1b1512fc760af88d"
     },
     {
       "path": "modelsrc/h/m07/army/svc/rank_11.smd",
-      "bytes": 1468331,
-      "sha256": "827c81e0054fd3736dd7450f7cb7e93de15222ebf046465bffa19f365d6b63f3"
+      "bytes": 1723637,
+      "sha256": "c1b32d2a02b9dcee3ef7d9135043acad5520abf8228b05ab9a3a52293b987baa"
     },
     {
       "path": "modelsrc/h/m07/army/svc/rank_12.smd",
-      "bytes": 1468335,
-      "sha256": "7a81c732bfba04620e3b8cb6cf3b43f1d4bcd178c00d17ced497d3a45c69961e"
+      "bytes": 1723643,
+      "sha256": "e114c99119a29478d94dccce079c23445985bc9987e98d233774fad200a7e493"
     },
     {
       "path": "modelsrc/h/m07/army/svc/rank_13.smd",
-      "bytes": 3414843,
-      "sha256": "53abfd7f30a2e8d07f14aeed91401ec945a644f846695c9bca30c764b790e336"
+      "bytes": 3414113,
+      "sha256": "78c98feb8988c9e246b83392301edd7c9188fe50d67d09d9a2f9e0672f9d550a"
     },
     {
       "path": "modelsrc/h/m07/army/svc/rank_14.smd",
-      "bytes": 3811900,
-      "sha256": "477e105d5ec174c8d821f37f4e724a650d852202e40ae71b478f81dd7139108b"
+      "bytes": 3811167,
+      "sha256": "49018312b2cf48135e40f50fe896d1d7f1d213ef84a24c6e966801e32291dfcf"
     },
     {
       "path": "modelsrc/h/m07/army/svc/rank_15.smd",
-      "bytes": 4209140,
-      "sha256": "c994d0c5a42472eeb26700c4a6f1f66876222b81964c83e43f6a90bffa85458b"
+      "bytes": 4208312,
+      "sha256": "8e551cb6c1f483e0bb2cfaec707971cafe73593cb14b8ab1ff4f921df913a948"
     },
     {
       "path": "modelsrc/h/m07/army/svc/rank_16.smd",
-      "bytes": 4748976,
-      "sha256": "9bada4d3c88f11ddbeb0bedf001009b013a09dc0243891b902158485db0185ef"
+      "bytes": 4748292,
+      "sha256": "2e07c153e607640779157649ba1ec5a0ba68923ff31ca18846034db9b7e4a8a6"
     },
     {
       "path": "modelsrc/h/m07/fg/svc/belt.smd",
@@ -5050,19 +5186,24 @@
       "sha256": "736b079cb98f1878a7959e470c5df1cc20e62d949e967f38e668f2d77f3daf38"
     },
     {
+      "path": "modelsrc/h/m07/fg/svc/holster.smd",
+      "bytes": 198540,
+      "sha256": "ebc474d44cc47012e12e5d1fa28e3318202a87732b068c1aa57b5560d9e8f199"
+    },
+    {
       "path": "modelsrc/h/m07/fg/svc/idle.smd",
       "bytes": 5600,
       "sha256": "fdca5e64493dde172bffd263badafe5592bb02c19b17039b807cb8153aa21c11"
     },
     {
       "path": "modelsrc/h/m07/fg/svc/lo_cb_gen.smd",
-      "bytes": 4366568,
-      "sha256": "0fdded5b6850da8cdade7333ef25419741ecb3f0ea55458c7c323b30af1db835"
+      "bytes": 4378355,
+      "sha256": "ca856aaa695dfb3f9ac05ff30288054e7728dd0886d41272ec64411aef57bcd2"
     },
     {
       "path": "modelsrc/h/m07/fg/svc/lo_cb_off.smd",
-      "bytes": 3996087,
-      "sha256": "12b43f833b35a2b37be21f2d27b178b40d953fc4f0513543865228600d7daeec"
+      "bytes": 4007874,
+      "sha256": "863bf5b8623b22dec92bf31b1452882a838e670de4902556b0a5d73aa46cbd4f"
     },
     {
       "path": "modelsrc/h/m07/fg/svc/lo_cb_std.smd",
@@ -5101,8 +5242,8 @@
     },
     {
       "path": "modelsrc/h/m07/fg/svc/model.qc",
-      "bytes": 16843,
-      "sha256": "eec15462accf5cc203908a1cc9af2a54db06d2d7863e8e24ef56d99bb02a7388"
+      "bytes": 16898,
+      "sha256": "4fcece2a175e15ee4d90925925e21329876ef9278fee370f0f1c9d40616d8ff4"
     },
     {
       "path": "modelsrc/h/m07/fg/svc/phys.smd",
@@ -5161,68 +5302,68 @@
     },
     {
       "path": "modelsrc/h/m07/fg/svc/rank_04.smd",
-      "bytes": 1987606,
-      "sha256": "eb360f41e79ff1371531009ae7e90ae7f1ee33a314275b5ab2f4ad37c5146163"
+      "bytes": 2080390,
+      "sha256": "9413d8bc12dbf9f60d609849339a7f5cb095b6debc2527bade9affb28be29aff"
     },
     {
       "path": "modelsrc/h/m07/fg/svc/rank_05.smd",
-      "bytes": 2032365,
-      "sha256": "b25041cbe65f27d70cd2ff81179b1e2854cc258838b2633a3b9c2fdfba019b80"
+      "bytes": 2133147,
+      "sha256": "cdc86f016d814957c07281aa1b1eadea949344a114f94d2bd0078f89e91caa43"
     },
     {
       "path": "modelsrc/h/m07/fg/svc/rank_06.smd",
-      "bytes": 2077124,
-      "sha256": "7e647a483056bb44d8cf5a5cf8a0628dfc880fc9ae4ec4bc10c0d89bbe6f2312"
+      "bytes": 2185931,
+      "sha256": "90992858ffe02f37d61fa2123eb805c29fbcfea1deb404f9c6940019f51dcf2d"
     },
     {
       "path": "modelsrc/h/m07/fg/svc/rank_07.smd",
-      "bytes": 1018083,
-      "sha256": "3fbc356f40cdb904c3cf1be4311840c10d92d59f7b86f8f4b4594fb0ec9dc6e6"
+      "bytes": 1119200,
+      "sha256": "92ddf7c43c820146d4b88117915c5f050e7142a4f966136d5043383f78f60f44"
     },
     {
       "path": "modelsrc/h/m07/fg/svc/rank_08.smd",
-      "bytes": 1062840,
-      "sha256": "d07aec7bec436ec5d825e0bb4500dd62596007e9350d31705079b58305c6150e"
+      "bytes": 1171977,
+      "sha256": "486b56719fde8304294b4da78c8bed51b8377a6c67e98c2faefea35b1a6e30cb"
     },
     {
       "path": "modelsrc/h/m07/fg/svc/rank_09.smd",
-      "bytes": 1458763,
-      "sha256": "118bd0fd781778ccf65c3130f6508099ab75ef5a53211fc1f8001b9fcebf00b0"
+      "bytes": 1713992,
+      "sha256": "cb21b17c1ca318cb606ff557bf8965c3b1b75780b81e7ad5d96bac421b3476a2"
     },
     {
       "path": "modelsrc/h/m07/fg/svc/rank_10.smd",
-      "bytes": 1458723,
-      "sha256": "928497823927ad9e0e618b55a4c605f4568293d2fffb7ac9ba7b734199ab13ba"
+      "bytes": 1714036,
+      "sha256": "16742bbf61f460a88e3056b94de753f379cd07e73c51e56d702307130d30b67e"
     },
     {
       "path": "modelsrc/h/m07/fg/svc/rank_11.smd",
-      "bytes": 1458731,
-      "sha256": "e73490df62fa4f698af8db53344c8a2a66f6410d390f99488ac4bbaa117dc2e0"
+      "bytes": 1714037,
+      "sha256": "21b1eaf2e37036d5a3f416f130e248a8f908c5e1ea93ad1c2e5f46d544db38c8"
     },
     {
       "path": "modelsrc/h/m07/fg/svc/rank_12.smd",
-      "bytes": 1458735,
-      "sha256": "abe3f3f8c760cc78b9b99a177bd6f31f411d9823a3dd0af647992edf040e2ed3"
+      "bytes": 1714043,
+      "sha256": "09203e637025c7f4754f170774e90f707482af9de35be4585f2bc33a3e006cbd"
     },
     {
       "path": "modelsrc/h/m07/fg/svc/rank_13.smd",
-      "bytes": 3395659,
-      "sha256": "aa60745a9cb538f3e9051020fdbcd1b3c8e7d5d38b3e38e464c9fb161b3ba3ee"
+      "bytes": 3394929,
+      "sha256": "1da9201d7d878e1f5c19893710086fe89ceece8cdd73392b2b4a0e386be47576"
     },
     {
       "path": "modelsrc/h/m07/fg/svc/rank_14.smd",
-      "bytes": 3790572,
-      "sha256": "693c4c99505338c921c072dcee0ebae76549e36aad459c1962ed7689ebc36e40"
+      "bytes": 3789839,
+      "sha256": "fd58f9ed02cfed5d5f56b73daddeeebf0802bab12326ddd5b3192eec10b81fac"
     },
     {
       "path": "modelsrc/h/m07/fg/svc/rank_15.smd",
-      "bytes": 4185668,
-      "sha256": "bebd930f542bd872740f3cd6073c47832814415184a41ef14fcc6aeb37020ba6"
+      "bytes": 4184840,
+      "sha256": "818ad8c21effa99b0285d721f06b704f55969a729b8e1a4d933ddf8759c76e6e"
     },
     {
       "path": "modelsrc/h/m07/fg/svc/rank_16.smd",
-      "bytes": 4722408,
-      "sha256": "45a3802a8c14d8a69fa1e53d8f80098461052a8b77d8e45b490613ef4c6d5750"
+      "bytes": 4721724,
+      "sha256": "5c118542534da4d87c6dc39e53984ca6fef6bf729c32a83f6a0d1b770779663f"
     },
     {
       "path": "modelsrc/h/m07/orpo/svc/belt.smd",
@@ -5275,19 +5416,24 @@
       "sha256": "83a2d322e7270a39ec6aeb8566bbb8607fa31a2c65be73e0d11de9410f75c77b"
     },
     {
+      "path": "modelsrc/h/m07/orpo/svc/holster.smd",
+      "bytes": 199636,
+      "sha256": "5fe9adf28656f8d58debb080e375c53408182883ac65e89c373e1c6cb17d29e1"
+    },
+    {
       "path": "modelsrc/h/m07/orpo/svc/idle.smd",
       "bytes": 5600,
       "sha256": "fdca5e64493dde172bffd263badafe5592bb02c19b17039b807cb8153aa21c11"
     },
     {
       "path": "modelsrc/h/m07/orpo/svc/lo_cb_gen.smd",
-      "bytes": 4388396,
-      "sha256": "99431a9f2748942b725008e8639fe263bd29ec4104647a0f4079709848eb066c"
+      "bytes": 4400183,
+      "sha256": "ce97b8b660322a4d06f35cf72309b52b1c176e955f54d7217d201f910edc9c8a"
     },
     {
       "path": "modelsrc/h/m07/orpo/svc/lo_cb_off.smd",
-      "bytes": 4016111,
-      "sha256": "22221cd4e32dc31a2c3a1b596c2fb916672b2dff9f2f927c223afdecd3924853"
+      "bytes": 4027898,
+      "sha256": "dd3920011ab130e85280f0b19473e578b82cd4d56a6c54eafbdfed3a4c48666d"
     },
     {
       "path": "modelsrc/h/m07/orpo/svc/lo_cb_std.smd",
@@ -5326,8 +5472,8 @@
     },
     {
       "path": "modelsrc/h/m07/orpo/svc/model.qc",
-      "bytes": 16851,
-      "sha256": "dcdab286c70b2b69736c6c7bd494c48e4cd85a26506b7906f716997af1ea9777"
+      "bytes": 16906,
+      "sha256": "508ec8c677679d5e0a23edf602e2473b2fab7bd7520785a3f4678bcbd28686a1"
     },
     {
       "path": "modelsrc/h/m07/orpo/svc/phys.smd",
@@ -5386,68 +5532,68 @@
     },
     {
       "path": "modelsrc/h/m07/orpo/svc/rank_04.smd",
-      "bytes": 1999694,
-      "sha256": "1a587c039196e9b4386fc96bd23ba3a06ed78305854a6043b8c00423025d05c2"
+      "bytes": 2092478,
+      "sha256": "b56cdf458121e977a59cf4f656c67d120284980fb503389f7eb9d1efe4abce86"
     },
     {
       "path": "modelsrc/h/m07/orpo/svc/rank_05.smd",
-      "bytes": 2044749,
-      "sha256": "01ec0f24aa444824562b38148b58511e7ef4cfa88d3d013c2eecc30fcfdab23d"
+      "bytes": 2145531,
+      "sha256": "5c468f7839971c50ef70273993cf523540f917841cb556417cdddc1b45e7d388"
     },
     {
       "path": "modelsrc/h/m07/orpo/svc/rank_06.smd",
-      "bytes": 2089804,
-      "sha256": "cd4447a8ccbb26ce05befb17ec128fd1faf44c378eb045a8c4e3377a2b4113d2"
+      "bytes": 2198611,
+      "sha256": "a99235a676cea5fed076d2fce7949135e162c3a336e38514d85856ec72df020b"
     },
     {
       "path": "modelsrc/h/m07/orpo/svc/rank_07.smd",
-      "bytes": 1024771,
-      "sha256": "43c21f8c256119859295f093a871e00fa71950e8705580fd90aab5b952fc93e5"
+      "bytes": 1125888,
+      "sha256": "9934f8380ce187cc8c705b007dc8c641119b8133136f8bfb321e67c6c4e323e0"
     },
     {
       "path": "modelsrc/h/m07/orpo/svc/rank_08.smd",
-      "bytes": 1069824,
-      "sha256": "03a30cfa42ba07ab5b60d87497b3ae8ab2fa9a82bd48aa14a9704538ba5d56c2"
+      "bytes": 1178961,
+      "sha256": "2fd65a919a90fab3729d8236ba02990a3cbcd2be5d338ac0ded124bd61d12608"
     },
     {
       "path": "modelsrc/h/m07/orpo/svc/rank_09.smd",
-      "bytes": 1468363,
-      "sha256": "cb28fb0861580934d8758a9215898e329dc02681a047ac99652beaebd72ae053"
+      "bytes": 1723592,
+      "sha256": "d06085ccd8253a0a1ed99cc10631e6594b5c9cefd7f1fc546131c28d65af393b"
     },
     {
       "path": "modelsrc/h/m07/orpo/svc/rank_10.smd",
-      "bytes": 1468323,
-      "sha256": "71b0b3fbd4245d656c03da028b9df6227b3b8b3057ef7b3857b55f838b5e0ab0"
+      "bytes": 1723636,
+      "sha256": "b12a12d12795ad0ed4ffa07a4eaa1b6e2545667e580f9a20b7ab2331bf3eec14"
     },
     {
       "path": "modelsrc/h/m07/orpo/svc/rank_11.smd",
-      "bytes": 1468331,
-      "sha256": "57772c41d5b042d76776850dc26a043d0cd08c809efcfa6166f3db2d93af5b9d"
+      "bytes": 1723637,
+      "sha256": "db8fb55d1c71ace837414211d1ab6846c82186e782a508b830d68a85cd9a5073"
     },
     {
       "path": "modelsrc/h/m07/orpo/svc/rank_12.smd",
-      "bytes": 1468335,
-      "sha256": "908f8c4bea7945c734668f493aba9aad995012baac2af51f943738389b54ed7f"
+      "bytes": 1723643,
+      "sha256": "60fb507938293ae3c213d284bd2e8a54550df1fac218a4dd932a867e14479108"
     },
     {
       "path": "modelsrc/h/m07/orpo/svc/rank_13.smd",
-      "bytes": 3414843,
-      "sha256": "a5487f3f0e6aeaf6b5526aac5c93a643ba4b8b0a5c1b3f940eb7660d9e11cd83"
+      "bytes": 3414113,
+      "sha256": "32e561e23195fe2ed9e9bedb8f8e8e5dcc57f74a546d27b15b1b8e257f8de814"
     },
     {
       "path": "modelsrc/h/m07/orpo/svc/rank_14.smd",
-      "bytes": 3811900,
-      "sha256": "20145e156cdbb6e543b684e1998600d321ca62f1e61ebd6c305cea7138950d8e"
+      "bytes": 3811167,
+      "sha256": "cfe28a2f807dc5cbbdac6c7c75e5a69e67fe010be5c74d5bb070428168143cc9"
     },
     {
       "path": "modelsrc/h/m07/orpo/svc/rank_15.smd",
-      "bytes": 4209140,
-      "sha256": "0f51abfea0c709f2eb29214497bcbdcf079bfef38897c99c3c4c6bab848e1489"
+      "bytes": 4208312,
+      "sha256": "d9395c9d2390bf512a95f3f4284c49117394a8948dc31820e3b9253b023f9034"
     },
     {
       "path": "modelsrc/h/m07/orpo/svc/rank_16.smd",
-      "bytes": 4748976,
-      "sha256": "174c535040ca15e68e0f51d9ec1e8e3d38ef7147e6cfb34faa36250129bc0e8c"
+      "bytes": 4748292,
+      "sha256": "ec744668bae85729ec9db74e4ee32eaa15b3310e384034c3ef0ac7854d5180da"
     },
     {
       "path": "modelsrc/h/m07/sec/svc/belt.smd",
@@ -5500,19 +5646,24 @@
       "sha256": "a0dfdf0a030698b3d31dc0fb9ae147e076e668ccd973c7a94f0d3b53989c9c8b"
     },
     {
+      "path": "modelsrc/h/m07/sec/svc/holster.smd",
+      "bytes": 199088,
+      "sha256": "7edaf7f997fcc830bdf5a0926e396be71084421053d31b0000c7aa32d6964162"
+    },
+    {
       "path": "modelsrc/h/m07/sec/svc/idle.smd",
       "bytes": 5600,
       "sha256": "fdca5e64493dde172bffd263badafe5592bb02c19b17039b807cb8153aa21c11"
     },
     {
       "path": "modelsrc/h/m07/sec/svc/lo_cb_gen.smd",
-      "bytes": 4377482,
-      "sha256": "6ae44cd3083e25c2e61141558ff99d61357ac715b317391d4371d3cfacb449e2"
+      "bytes": 4389269,
+      "sha256": "70d80f6ee5868bf75afe7e09c0c6f09539d2c38fdea78d8700448d4f567ceaa5"
     },
     {
       "path": "modelsrc/h/m07/sec/svc/lo_cb_off.smd",
-      "bytes": 4006099,
-      "sha256": "e88062aa73eb2741eaa296f1e19fe3916d70f16f2ca5d2bc953235d01137ffb5"
+      "bytes": 4017886,
+      "sha256": "4df158a5a47f5cbb13b58ffba0e13ca302c5caf67d82a3c09b2bf1d305e29de3"
     },
     {
       "path": "modelsrc/h/m07/sec/svc/lo_cb_std.smd",
@@ -5551,8 +5702,8 @@
     },
     {
       "path": "modelsrc/h/m07/sec/svc/model.qc",
-      "bytes": 16813,
-      "sha256": "f82f70ec3ac0d8c9607cd62de48ead386dc6e70f664b2bf0532c2b719f5bb351"
+      "bytes": 16868,
+      "sha256": "a3fa19711b46d2870bd4e9d94a3ebed1828aa0f8b2a02f0faec290aa3bd74bee"
     },
     {
       "path": "modelsrc/h/m07/sec/svc/phys.smd",
@@ -5611,78 +5762,78 @@
     },
     {
       "path": "modelsrc/h/m07/sec/svc/rank_04.smd",
-      "bytes": 1993650,
-      "sha256": "9f14dbdcfd725fbae71db2352ccf8c3dc265871191e17db03ceaeb35f5f767c1"
+      "bytes": 2086434,
+      "sha256": "37e2d50bdae93dd59553341045357c686b645fd2fa8a7f9cde9a78f833436623"
     },
     {
       "path": "modelsrc/h/m07/sec/svc/rank_05.smd",
-      "bytes": 2038557,
-      "sha256": "398a2491cc6c34ddd0c6fe9eb0491eb41698bc495a857d801bb545c7107fd239"
+      "bytes": 2139339,
+      "sha256": "70597ad1a71a290c49b89d2a4d9bee97bfc62c8787cdecf597217fb43a050113"
     },
     {
       "path": "modelsrc/h/m07/sec/svc/rank_06.smd",
-      "bytes": 2083464,
-      "sha256": "923935e132615a87d0f4972d7dee955cd915d4673d462ddf2dfa8a9858f904f1"
+      "bytes": 2192271,
+      "sha256": "f19090f720f2ffc68c0a8d588daf71abb284659aedc25a06ef714a47857b50cc"
     },
     {
       "path": "modelsrc/h/m07/sec/svc/rank_07.smd",
-      "bytes": 1021427,
-      "sha256": "55a76f18da6af25befc10af113c1acc18489455294409de75f4895fe9d310789"
+      "bytes": 1122544,
+      "sha256": "d39c27b729e3c7d512c2cc39e5037622aca3d1fa7c2513869724f4776bbb04fa"
     },
     {
       "path": "modelsrc/h/m07/sec/svc/rank_08.smd",
-      "bytes": 1066332,
-      "sha256": "bbe4740f304e93b75aa9329d283145dee4ba06b42dff3af7fca663e978823259"
+      "bytes": 1175469,
+      "sha256": "dee9f8dafc90ba213b3db49a3c4ee923ee5b60021df514a11e621dd05823db9f"
     },
     {
       "path": "modelsrc/h/m07/sec/svc/rank_09.smd",
-      "bytes": 1463563,
-      "sha256": "2a24a4353feaeb6b2939683b6bd6bfcfc3f0c02de9a7baf43aba4540dee8f830"
+      "bytes": 1718792,
+      "sha256": "82e9d87d58b0cf47b9482ec0a5454d4f6b770cff80bba0d6932c60d847ccf20e"
     },
     {
       "path": "modelsrc/h/m07/sec/svc/rank_10.smd",
-      "bytes": 1463523,
-      "sha256": "cb1443d176c47f7c96343d0aa0d58efca284edfcca27d81afc4a6338dc121673"
+      "bytes": 1718836,
+      "sha256": "218344cdb3022d2fc4d15197b8d29f06fb2b6ccf2f6063f1e10ddea56b24dde4"
     },
     {
       "path": "modelsrc/h/m07/sec/svc/rank_11.smd",
-      "bytes": 1463531,
-      "sha256": "58843eb69ce10142cbc370e20427408a1ee6d91dc98f22787a00fa2bc263220b"
+      "bytes": 1718837,
+      "sha256": "6727747e3fb100ad33b2869f909bf2cd3952b493e498c66e61872159279b9c92"
     },
     {
       "path": "modelsrc/h/m07/sec/svc/rank_12.smd",
-      "bytes": 1463535,
-      "sha256": "71d841a4922a1f28b8cecc68e3c1eb184d1516deb7cd9895f0b1405d721457c5"
+      "bytes": 1718843,
+      "sha256": "940a560dfa4181dca324a65343540fcd67872d58bce2f57e9998f5a7d924e880"
     },
     {
       "path": "modelsrc/h/m07/sec/svc/rank_13.smd",
-      "bytes": 3405251,
-      "sha256": "dd96c37475ab1998211fc724cdf57645ba40e3de43321e38fba8d5145082f8d8"
+      "bytes": 3404521,
+      "sha256": "b99e018dc9a08d3f90205c3eb369250f92d20b06f6974535555124024ffdb352"
     },
     {
       "path": "modelsrc/h/m07/sec/svc/rank_14.smd",
-      "bytes": 3801236,
-      "sha256": "d0d53de9962999e7ea84924052ab7b0c5c177e575d5926a331a4f9b86690482d"
+      "bytes": 3800503,
+      "sha256": "aaf12e313357c67142e30c461ab228e05ddd95d857c68d14d39f072b663d6167"
     },
     {
       "path": "modelsrc/h/m07/sec/svc/rank_15.smd",
-      "bytes": 4197404,
-      "sha256": "28327dca149469ea7febc169caed8e9d331dc210a76decf858bc5995f8530c49"
+      "bytes": 4196576,
+      "sha256": "43e23f5fd6a0b429269df38b41e239e4da437bea058e440738dbdb90cc6a7617"
     },
     {
       "path": "modelsrc/h/m07/sec/svc/rank_16.smd",
-      "bytes": 4735692,
-      "sha256": "9129f0d6563944d3ac6c0ed20ce794f286c43d39fbb41e6b69d4e7856b89db5d"
+      "bytes": 4735008,
+      "sha256": "9538195d860d2c9750e7f691a07ea73ffedcdfa7dff5af5302f461a80165341c"
     },
     {
       "path": "modelsrc/h/m09/army/fld/belt.smd",
-      "bytes": 606492,
-      "sha256": "d4996ca58de55f807613d31b317cf9fa8889911fb15b598222566e2177170565"
+      "bytes": 2031788,
+      "sha256": "a566511630058a92f8ac19d0d8a78e0e0954325848db23656b2018ccca021138"
     },
     {
       "path": "modelsrc/h/m09/army/fld/body.smd",
-      "bytes": 311126,
-      "sha256": "3320932e70fe9d6ae904c916e9ce65469552a9fd4f01966ca16844369e872f23"
+      "bytes": 324411,
+      "sha256": "75babc4da984360e2e709012340189c96f6b7f00b9c2c9917bcee3787abc048f"
     },
     {
       "path": "modelsrc/h/m09/army/fld/face.vta",
@@ -5726,53 +5877,53 @@
     },
     {
       "path": "modelsrc/h/m09/army/fld/lo_cb_gen.smd",
-      "bytes": 2610789,
-      "sha256": "1c83910067af6a767c78b6b2d43a17b6b0246d74b86ca846dbb0cd2716eb721d"
+      "bytes": 2641163,
+      "sha256": "1047c2f9b43d5833e7e3628f5ece4dfeb4b91272c3b3858ed26946dba3d6312d"
     },
     {
       "path": "modelsrc/h/m09/army/fld/lo_cb_off.smd",
-      "bytes": 2254567,
-      "sha256": "c2c1706eed1324ef93a04a37d1a1efc7fb262a0cdf16e1edc8906fa95bef50f2"
+      "bytes": 2276601,
+      "sha256": "eb47ba2403ddd8a3d5d71f727b169bba5f2303d09d935e86ba78c34238e22da8"
     },
     {
       "path": "modelsrc/h/m09/army/fld/lo_cb_std.smd",
-      "bytes": 2071592,
-      "sha256": "77e22b6710e9c1ceb0b0d3adb335d1af79b7d60e59f7fd0a16be45517a453ef8"
+      "bytes": 2078590,
+      "sha256": "eb4cf575a1234e5e07e74c7fdc5212318a5c22e19a6ede291ec382400ef194aa"
     },
     {
       "path": "modelsrc/h/m09/army/fld/lo_jb_gen.smd",
-      "bytes": 1277359,
-      "sha256": "0f1d983814cf0056e095149a643b14de51b85d06c559a131ab7129705fcee6a2"
+      "bytes": 1293924,
+      "sha256": "47eefe02a14fc2382ce47b3f3ed9e954ff731a209aa6ec61b489ca482653da12"
     },
     {
       "path": "modelsrc/h/m09/army/fld/lo_jb_off.smd",
-      "bytes": 981157,
-      "sha256": "58edd18ecc8abb1ff955e061413bee853b8dd3a4c617388c5a8600b9d6d3c54f"
+      "bytes": 990814,
+      "sha256": "100660c308c8612755c1c284e3e45cebb0d9b5d39717e735d99eda008acca145"
     },
     {
       "path": "modelsrc/h/m09/army/fld/lo_jb_std.smd",
-      "bytes": 827153,
-      "sha256": "aee6da8c5fb71d5ed99680c951f331003adc79496fa4ca727bd7e2c625a7cf1f"
+      "bytes": 833201,
+      "sha256": "0004f0716f26a2c1a9d0379b052521972a7c868b0b576a3d42b7951c13bafe84"
     },
     {
       "path": "modelsrc/h/m09/army/fld/lo_sh_gen.smd",
-      "bytes": 1500675,
-      "sha256": "d05b79ca3790646a98c6fe0a2bfd21098eb522ab6c6bd6a430c0144b3cfd4736"
+      "bytes": 1530069,
+      "sha256": "37c74befcec535cd5631c1117bc9c343f6e8299300c1cbe2ae17064754eec549"
     },
     {
       "path": "modelsrc/h/m09/army/fld/lo_sh_off.smd",
-      "bytes": 802276,
-      "sha256": "2a27ece6ecf97121e54b1f891523643d8687cb1fde8ad1b3dd195d5b2ab4bfcc"
+      "bytes": 818840,
+      "sha256": "de3b85ee36e29b1688b9d24575d3e628eb71b95f4089b8f0458cedcffe4e158d"
     },
     {
       "path": "modelsrc/h/m09/army/fld/lo_sh_std.smd",
-      "bytes": 457218,
-      "sha256": "d8feac05007acab6d4eff838eeaadfc48193e3e0bd948d0f996701897050d2a9"
+      "bytes": 467124,
+      "sha256": "99fb6143f4a0d3034a2dbdc0d4f474baa1a79c2b611564f29680f3ff27d9f5d7"
     },
     {
       "path": "modelsrc/h/m09/army/fld/model.qc",
-      "bytes": 15560,
-      "sha256": "fb570f12afd35610aff1ab8648993b1fda7a99b200cc56f1cff52db5a7fe9aa1"
+      "bytes": 15740,
+      "sha256": "cd07ffef016fd394a47cc302999d4355f511bdbea62384134e0547065e215db8"
     },
     {
       "path": "modelsrc/h/m09/army/fld/phys.smd",
@@ -5840,19 +5991,24 @@
       "sha256": "9a99b3d6163031b0d283cfafe8cc43b2d120e8b21b3fbe6b18beaf24d3dd818d"
     },
     {
+      "path": "modelsrc/h/m09/army/svc/holster.smd",
+      "bytes": 199636,
+      "sha256": "4b0b4f8256290cd2b3e91fc46c1924cd043d46efd4ba43dbc902bf0ed4bb3d0a"
+    },
+    {
       "path": "modelsrc/h/m09/army/svc/idle.smd",
       "bytes": 5600,
       "sha256": "fdca5e64493dde172bffd263badafe5592bb02c19b17039b807cb8153aa21c11"
     },
     {
       "path": "modelsrc/h/m09/army/svc/lo_cb_gen.smd",
-      "bytes": 4388396,
-      "sha256": "ad5221c43750c9d76b6a7ea30ac5d0e8e5b70a4feaef44688d2edaefa37dca29"
+      "bytes": 4400183,
+      "sha256": "678e2ff0952725b88fb68c19e59749425c4841ee7b15c1617c754c02fa8b1038"
     },
     {
       "path": "modelsrc/h/m09/army/svc/lo_cb_off.smd",
-      "bytes": 4016111,
-      "sha256": "91932d515ae044c6e828f3917dd6b99099b3314a464e8b40bfc11ec9ed778d04"
+      "bytes": 4027898,
+      "sha256": "c6ef92158bbc5e468cffd7b2640a364bdbcc128cbcc1efc12f36312b9a86b780"
     },
     {
       "path": "modelsrc/h/m09/army/svc/lo_cb_std.smd",
@@ -5891,8 +6047,8 @@
     },
     {
       "path": "modelsrc/h/m09/army/svc/model.qc",
-      "bytes": 16907,
-      "sha256": "75faa5978b00437b96c03068e70b7a597537dc9f78c6207c8af08a79421683bf"
+      "bytes": 16962,
+      "sha256": "c22726284977dd55defab274172181ce3ad3849cc0c4df17b43bd0628dba4c99"
     },
     {
       "path": "modelsrc/h/m09/army/svc/phys.smd",
@@ -5951,68 +6107,68 @@
     },
     {
       "path": "modelsrc/h/m09/army/svc/rank_04.smd",
-      "bytes": 1999694,
-      "sha256": "2da53aa9d1911b876d31d5dca3c2ab653bfcded5a61d68cdec02de3e65006784"
+      "bytes": 2092478,
+      "sha256": "8bf8a0beb123ee8926c29d46e2bffc1846ead9a813d97d2fb11dee205e1dc328"
     },
     {
       "path": "modelsrc/h/m09/army/svc/rank_05.smd",
-      "bytes": 2044749,
-      "sha256": "6300fa3deeaf36e4e7de033f31657cea3e4080d6faad14c9e55cee5641a1f0c8"
+      "bytes": 2145531,
+      "sha256": "4129f7510ed28eeb5034b2518863b3f15612cca4a097cc534426566bf594304b"
     },
     {
       "path": "modelsrc/h/m09/army/svc/rank_06.smd",
-      "bytes": 2089804,
-      "sha256": "14fa84a4c4fba0cd226b122a32f941c5ce912915c5118c5092e86e66f7ae51ae"
+      "bytes": 2198611,
+      "sha256": "3ce56dd8ce296683e33f7a70db85eb8fe4fb6ff453ff6476bd51c57b0c8a84fe"
     },
     {
       "path": "modelsrc/h/m09/army/svc/rank_07.smd",
-      "bytes": 1024771,
-      "sha256": "b1e8365225760aea6eb18b5290e0fc702282ae1fbf2adcd3aa91a28a816635d0"
+      "bytes": 1125888,
+      "sha256": "0b77360ce0f46d93a23397d0e3b2c96829cfff327a1b2f85513b93c900d3a9e2"
     },
     {
       "path": "modelsrc/h/m09/army/svc/rank_08.smd",
-      "bytes": 1069824,
-      "sha256": "bff602d0a5928ab5d7484a26eb275db87b7f0d49127b81c573c5f9bdbc095ec9"
+      "bytes": 1178961,
+      "sha256": "ceec93ea94a6b892dc8b2e3d47f53fb7c415d70ab5fd95881e6b647f668ceb28"
     },
     {
       "path": "modelsrc/h/m09/army/svc/rank_09.smd",
-      "bytes": 1468363,
-      "sha256": "78c3535c49e1e169aa57c1658b6cac44d328c2fd91ee530c90c0cd433ea59482"
+      "bytes": 1723592,
+      "sha256": "93e94dff58a62b10bb00c35bc7dd5063755a3f1ec5a59de07b028953c664fd87"
     },
     {
       "path": "modelsrc/h/m09/army/svc/rank_10.smd",
-      "bytes": 1468323,
-      "sha256": "595fd93005dcc25533915ab318037ec40e99e5b4e2c9aac32ef936a547adf96c"
+      "bytes": 1723636,
+      "sha256": "15af89ea61b1fc906005cb1315b0e8ff18c12cf00b3c142d486b712abc81ffe9"
     },
     {
       "path": "modelsrc/h/m09/army/svc/rank_11.smd",
-      "bytes": 1468331,
-      "sha256": "6c1bfd70de46beec8f1bfd59ef001bc463d5630b4c43a7cae6766cfb36328e3c"
+      "bytes": 1723637,
+      "sha256": "0b306e9904305661a1d15982ee91ef0f6ecda9246aa08d09f674d06c9eda948e"
     },
     {
       "path": "modelsrc/h/m09/army/svc/rank_12.smd",
-      "bytes": 1468335,
-      "sha256": "fa22dbd220d96b2f4068b0883fbe6d6b857fd851b3c7c206ef5b9d550dbbb0e3"
+      "bytes": 1723643,
+      "sha256": "f2cf49fdb02e04a3d2b71be7cada561af05d942a87dd5ea5e2b66d522636e8d0"
     },
     {
       "path": "modelsrc/h/m09/army/svc/rank_13.smd",
-      "bytes": 3414843,
-      "sha256": "2dbb4f5c6143caded3fdc2479d8dc7a5d1114c3320c04a3249acbe86412061d6"
+      "bytes": 3414113,
+      "sha256": "5fe0de4882671779ad246b37e78ca1c204a62c3ae14990ddddbfee78db6136e2"
     },
     {
       "path": "modelsrc/h/m09/army/svc/rank_14.smd",
-      "bytes": 3811900,
-      "sha256": "f256e9a03acf99024c83ef7be5c4cc4999987885de077a2d2ddca30c94c6d6b1"
+      "bytes": 3811167,
+      "sha256": "450e69524ab23be64250c9a07e69fb65aff8cf58adb89a0195a9c2809f711cf8"
     },
     {
       "path": "modelsrc/h/m09/army/svc/rank_15.smd",
-      "bytes": 4209140,
-      "sha256": "e8c9a15c0bf473531fa2d33ff1aab8bc5c2368ac0e14b67fe57d00177aa3c663"
+      "bytes": 4208312,
+      "sha256": "a3501b136c898f4d51bd5303002cc10808add8f058eebd8115666b98eb4ed130"
     },
     {
       "path": "modelsrc/h/m09/army/svc/rank_16.smd",
-      "bytes": 4748976,
-      "sha256": "125882a040f7d3b0fe3129b4bdd33631c1e71ae28562053adc8cb2bbfd062b0b"
+      "bytes": 4748292,
+      "sha256": "9b97279696256a96d1e12c344046f1c605434f4d145e663d3d8e1a8e3f3faaca"
     },
     {
       "path": "modelsrc/h/m09/fg/svc/belt.smd",
@@ -6065,19 +6221,24 @@
       "sha256": "30ed7852d8ed9540d0873c152ef334e1de22f95bcd94092de2c0f2470c7c4b49"
     },
     {
+      "path": "modelsrc/h/m09/fg/svc/holster.smd",
+      "bytes": 198540,
+      "sha256": "18363e951c208fb84023cd43455002b613f2ad0304cfa2d2b0c74b42a6a4c585"
+    },
+    {
       "path": "modelsrc/h/m09/fg/svc/idle.smd",
       "bytes": 5600,
       "sha256": "fdca5e64493dde172bffd263badafe5592bb02c19b17039b807cb8153aa21c11"
     },
     {
       "path": "modelsrc/h/m09/fg/svc/lo_cb_gen.smd",
-      "bytes": 4366568,
-      "sha256": "8aec8e5319daf387c4a8f124c163602087cbd406410babc33f5ed05fbef403c2"
+      "bytes": 4378355,
+      "sha256": "b1a07f62d115e1d7c021a6f3abb07b71d2a35daea3c451903242c3ad091f2ab8"
     },
     {
       "path": "modelsrc/h/m09/fg/svc/lo_cb_off.smd",
-      "bytes": 3996087,
-      "sha256": "176147b7dfb6e8b482ab644832641ce92d45a7692868101b07cd5304f27f79ec"
+      "bytes": 4007874,
+      "sha256": "eb8a4f84055a4a6faf47e3a6ba98ea013ea2d02a910240165cc97526b4bb9170"
     },
     {
       "path": "modelsrc/h/m09/fg/svc/lo_cb_std.smd",
@@ -6116,8 +6277,8 @@
     },
     {
       "path": "modelsrc/h/m09/fg/svc/model.qc",
-      "bytes": 16899,
-      "sha256": "07dda634ceb2b8270b6e337bbcaeaf4aaeaa5569f8ec2fe259fb2cbbf6acbfc5"
+      "bytes": 16954,
+      "sha256": "cb17d7cb78d9355dbf85fcda9dbbb8f97b12ac18e50e9c45ee20a4926d2c0b77"
     },
     {
       "path": "modelsrc/h/m09/fg/svc/phys.smd",
@@ -6176,68 +6337,68 @@
     },
     {
       "path": "modelsrc/h/m09/fg/svc/rank_04.smd",
-      "bytes": 1987606,
-      "sha256": "fe71a5e923359202c091de154978031b687a729131c768b1f985e5aca1451cd3"
+      "bytes": 2080390,
+      "sha256": "dd38b4599c83e18418f4dffcb8e1dbd946c566c72f96fb090e5a928acdb73611"
     },
     {
       "path": "modelsrc/h/m09/fg/svc/rank_05.smd",
-      "bytes": 2032365,
-      "sha256": "9edfb65354336fb32b8b99bad7b155ed8c9f37dd5f01b1e91b1846f51f63217b"
+      "bytes": 2133147,
+      "sha256": "5948589593ed87732e662ad9c379efb20bb76194a4e5659b7d5d1deb9a49317f"
     },
     {
       "path": "modelsrc/h/m09/fg/svc/rank_06.smd",
-      "bytes": 2077124,
-      "sha256": "606047530ac96b4f36565b0a99a70f7681ddbc0d8b17e8ff9666a2af0e769fe4"
+      "bytes": 2185931,
+      "sha256": "de48355fb2d7489b6083521d9cd8152a52b7cb55767a2398224ab88183523894"
     },
     {
       "path": "modelsrc/h/m09/fg/svc/rank_07.smd",
-      "bytes": 1018083,
-      "sha256": "4437b2544ce49f122a2ad6eeb0c06fef7706fee989690490d0125f11355b975b"
+      "bytes": 1119200,
+      "sha256": "9836abe826da5e772913499fe54079e49dcca06b959974a347414f1abf88683f"
     },
     {
       "path": "modelsrc/h/m09/fg/svc/rank_08.smd",
-      "bytes": 1062840,
-      "sha256": "3e8267b12035a0e1ed11b581812ef8439bd3b42626867d039c296b1f425f79cf"
+      "bytes": 1171977,
+      "sha256": "e152d5c7d5a32aaba3347fefe5f33106c96540d7437b7a1588242ff1e353162c"
     },
     {
       "path": "modelsrc/h/m09/fg/svc/rank_09.smd",
-      "bytes": 1458763,
-      "sha256": "64eff817c614305b84ddd8735e257248265d713aba03a6d102662fd65a1747d8"
+      "bytes": 1713992,
+      "sha256": "51a457915ddb9ad5caf0b953b6c0bcace9f1c9aaa09c2b2e70cfdd1ad078fa58"
     },
     {
       "path": "modelsrc/h/m09/fg/svc/rank_10.smd",
-      "bytes": 1458723,
-      "sha256": "275a7b0dccd9dbb2c6164d9d75b8d7c4ce39312e38b8a028ecb758a1d693baa8"
+      "bytes": 1714036,
+      "sha256": "7efe708b32803c7b196ff16d19ac1a61fdfbf7461c27e8dfa1edb532573ccb26"
     },
     {
       "path": "modelsrc/h/m09/fg/svc/rank_11.smd",
-      "bytes": 1458731,
-      "sha256": "eecbde70e5614a9d7c1a9b27f4bfb89b39b22ec8f5311398244c527fb57f1816"
+      "bytes": 1714037,
+      "sha256": "74742fcd0490d6333d76e4149d89d30865087ae82406108d87b23a4379099d34"
     },
     {
       "path": "modelsrc/h/m09/fg/svc/rank_12.smd",
-      "bytes": 1458735,
-      "sha256": "db9768d2c7857010a33415408f13e8724db522db154eb28966b512cb98fcd4c3"
+      "bytes": 1714043,
+      "sha256": "f87a0e235cfdc29afc4bed8c69a78cf1680bb26061a35adf4c7d089423ff3cef"
     },
     {
       "path": "modelsrc/h/m09/fg/svc/rank_13.smd",
-      "bytes": 3395659,
-      "sha256": "0fc13364e9460eacbb4f834f184f419a5fd794a1ec9e9015c8d82878e5c56f1f"
+      "bytes": 3394929,
+      "sha256": "5616f323b1dba82d3552c17150d245e7435ba7aa56203696aa107c6c6c7e759f"
     },
     {
       "path": "modelsrc/h/m09/fg/svc/rank_14.smd",
-      "bytes": 3790572,
-      "sha256": "1aea3a5770ffafa1b29a085df7f8e9166e4f52aa64dcad163e479819ff3df73b"
+      "bytes": 3789839,
+      "sha256": "135690d155f3a68792031ed7295a660d4e7259781d3dc81969d1cc9ac4f9b443"
     },
     {
       "path": "modelsrc/h/m09/fg/svc/rank_15.smd",
-      "bytes": 4185668,
-      "sha256": "3b73189517aec6a5d9336addd09a35614ba5c9d83234b264c819e57f563c1090"
+      "bytes": 4184840,
+      "sha256": "68ac08e9549f6af59fcffdf0c3025d7f6f12800be195d25853d6c69efd2064fd"
     },
     {
       "path": "modelsrc/h/m09/fg/svc/rank_16.smd",
-      "bytes": 4722408,
-      "sha256": "741e69e5397709016a0c5657f985a10aa6f828153e94b8a3dd4f4a87cb2553d0"
+      "bytes": 4721724,
+      "sha256": "523b64975e5fec37ba0a5a52f0bbdd7c837549c0e56dbf5fe9704246d7f0a781"
     },
     {
       "path": "modelsrc/h/m09/orpo/svc/belt.smd",
@@ -6290,19 +6451,24 @@
       "sha256": "2178a41eccd81399c423d649a456910bb80b39b835fda3b763b0abd295737290"
     },
     {
+      "path": "modelsrc/h/m09/orpo/svc/holster.smd",
+      "bytes": 199636,
+      "sha256": "ac2d92a57db38ff352b22520f6d52af287fca58955c469a567cb7417babb5419"
+    },
+    {
       "path": "modelsrc/h/m09/orpo/svc/idle.smd",
       "bytes": 5600,
       "sha256": "fdca5e64493dde172bffd263badafe5592bb02c19b17039b807cb8153aa21c11"
     },
     {
       "path": "modelsrc/h/m09/orpo/svc/lo_cb_gen.smd",
-      "bytes": 4388396,
-      "sha256": "3136cc8d79c36fad2c36a39d7481c4a932918e562070932bee6c767aff70b78c"
+      "bytes": 4400183,
+      "sha256": "db48b697def930ef3f8c396d5978253826c3ca63423826595645f844fc60e1c3"
     },
     {
       "path": "modelsrc/h/m09/orpo/svc/lo_cb_off.smd",
-      "bytes": 4016111,
-      "sha256": "a7d717f852dc0b6ecb5e45ee5dae94545a27bd5cb85890d7d50104f8524c9f20"
+      "bytes": 4027898,
+      "sha256": "c49b151ae819f0c60cbfcacd89e9825bd2ed0407360d40c352c5ec58614a7eb2"
     },
     {
       "path": "modelsrc/h/m09/orpo/svc/lo_cb_std.smd",
@@ -6341,8 +6507,8 @@
     },
     {
       "path": "modelsrc/h/m09/orpo/svc/model.qc",
-      "bytes": 16907,
-      "sha256": "217a4a4afa46b6635d7caa55ba449a9e6994418c14ae8f6f8b5f202f2f898e10"
+      "bytes": 16962,
+      "sha256": "bafe7f3f7dbac64ac60247ee21ffd7a066dd19ec05ea1afc0d03eb6e27cb7c8f"
     },
     {
       "path": "modelsrc/h/m09/orpo/svc/phys.smd",
@@ -6401,68 +6567,68 @@
     },
     {
       "path": "modelsrc/h/m09/orpo/svc/rank_04.smd",
-      "bytes": 1999694,
-      "sha256": "7aa393a36328cf847552b250dfcdac5297bf134af4d487ee66f0eb19dcf7a3b1"
+      "bytes": 2092478,
+      "sha256": "3485b07a09393c31c3c92bd2aed251c3be9821accff8b8fa6622a0c208506ae3"
     },
     {
       "path": "modelsrc/h/m09/orpo/svc/rank_05.smd",
-      "bytes": 2044749,
-      "sha256": "8a832027de64e76bd51a8d7086c880363c6868498b2365454821e6675d8cedab"
+      "bytes": 2145531,
+      "sha256": "921710b3ec5fc844ec4fa39b4974ad2fb27dd358c930077ca1bf03332362734e"
     },
     {
       "path": "modelsrc/h/m09/orpo/svc/rank_06.smd",
-      "bytes": 2089804,
-      "sha256": "bb4e0880865cbac8d13060920df3bd0eadaa30143ceef1e0d9ac51c0aec93cb8"
+      "bytes": 2198611,
+      "sha256": "a470f7a296ece9c6a98c32a5ed8ac1b3e1e149848310c08284f3a251315e614c"
     },
     {
       "path": "modelsrc/h/m09/orpo/svc/rank_07.smd",
-      "bytes": 1024771,
-      "sha256": "8162eda6de1d76a9304b279d62be6fd4f029433cd70fcfa63c95d2b50224b003"
+      "bytes": 1125888,
+      "sha256": "09f23e8778458f2a8e3054ecf8eb331bdf36f6031d4a45aecd776532300cf515"
     },
     {
       "path": "modelsrc/h/m09/orpo/svc/rank_08.smd",
-      "bytes": 1069824,
-      "sha256": "6a2505b4376d413a29c6dbba8ae59ba3eeeed03ab887d29d37f371460ae1e2b3"
+      "bytes": 1178961,
+      "sha256": "e5854da8fbd79f668ee9f75cd558e6eb74ab2f5094cfb67e4a25f0fe72db34b6"
     },
     {
       "path": "modelsrc/h/m09/orpo/svc/rank_09.smd",
-      "bytes": 1468363,
-      "sha256": "2a1ed9aaf5c6a4e3a4fbe8686b3d0490c03a29359bbc2a98c7addd725018c521"
+      "bytes": 1723592,
+      "sha256": "4368aa235258bf2084e8786998d665d44c55dc7ce2de20c283fbe8b6897062d4"
     },
     {
       "path": "modelsrc/h/m09/orpo/svc/rank_10.smd",
-      "bytes": 1468323,
-      "sha256": "77825c7036eff879da1e544a9409eb5e48b114a3303b520bc5ea7841215d2402"
+      "bytes": 1723636,
+      "sha256": "20bb95c602bed58deedbf8030754968c848e8a62043817bfeeacc3dafe27b424"
     },
     {
       "path": "modelsrc/h/m09/orpo/svc/rank_11.smd",
-      "bytes": 1468331,
-      "sha256": "48d13f41350b52091afe67b1d3c33978f5443240f2489d2889fb323fafec6c78"
+      "bytes": 1723637,
+      "sha256": "fb5c0d1a5141529417094ee2ae4237aca796730e81fdfe9c76edf65b726c42ed"
     },
     {
       "path": "modelsrc/h/m09/orpo/svc/rank_12.smd",
-      "bytes": 1468335,
-      "sha256": "b6769b6876155619469bd523a864bc0dba8b0c0f254030708e7df2610318f954"
+      "bytes": 1723643,
+      "sha256": "59819fed935580022d0b4cf795faacc367f99197e8839a8ac4689895f59c2ac3"
     },
     {
       "path": "modelsrc/h/m09/orpo/svc/rank_13.smd",
-      "bytes": 3414843,
-      "sha256": "26419b5075836e06b6c31189c601df39eb33548ec45a53e726782e84987b658d"
+      "bytes": 3414113,
+      "sha256": "4c00d511c7e4416b7eb15121fec727daedc36c5f2ebe8418accc11af60d4462d"
     },
     {
       "path": "modelsrc/h/m09/orpo/svc/rank_14.smd",
-      "bytes": 3811900,
-      "sha256": "b95b8e3904025ef6d5075b3acd438b1a5b16c5e1fc9bf8ca75f25b042f731129"
+      "bytes": 3811167,
+      "sha256": "345dea029495fcc4f5249c25377ce68f3fdbb02887c45028c30637b1142abfae"
     },
     {
       "path": "modelsrc/h/m09/orpo/svc/rank_15.smd",
-      "bytes": 4209140,
-      "sha256": "4b8be1139218ad77e8eea8408c51ff358b71cb6a8aa736032f5227a8f1bb3947"
+      "bytes": 4208312,
+      "sha256": "1272d9f4bd32d1b9578dc0e171d573c3deaccc7f98a42eaca0391d38c0179c02"
     },
     {
       "path": "modelsrc/h/m09/orpo/svc/rank_16.smd",
-      "bytes": 4748976,
-      "sha256": "6a942e5bd193f6d28cb087d6dde05759b98768d68b82ed9808d4230eb6729d44"
+      "bytes": 4748292,
+      "sha256": "3317b31069c246b0218492ae281b5081d7f9858b5aeef25707b412657729189d"
     },
     {
       "path": "modelsrc/h/m09/sec/svc/belt.smd",
@@ -6515,19 +6681,24 @@
       "sha256": "777eaca4b6fa2a28b020ffb780244ff5d4d67ccc9d1c1757b550e8d8d31ecf1c"
     },
     {
+      "path": "modelsrc/h/m09/sec/svc/holster.smd",
+      "bytes": 199088,
+      "sha256": "256490fc28c00a0c8645f751d9b5b937958d36186ba8b895fef63935e4a264ee"
+    },
+    {
       "path": "modelsrc/h/m09/sec/svc/idle.smd",
       "bytes": 5600,
       "sha256": "fdca5e64493dde172bffd263badafe5592bb02c19b17039b807cb8153aa21c11"
     },
     {
       "path": "modelsrc/h/m09/sec/svc/lo_cb_gen.smd",
-      "bytes": 4377482,
-      "sha256": "8b13040c5b39afd8a4805cb99f772ef6b1e2cf3d2b749ecb600c9fd2fb312211"
+      "bytes": 4389269,
+      "sha256": "d71e99b9679097aa456dd36793105100914d3c0d6b52b3f687d9b9e128e6724b"
     },
     {
       "path": "modelsrc/h/m09/sec/svc/lo_cb_off.smd",
-      "bytes": 4006099,
-      "sha256": "716acce9b2b3e0dcd6998a255cc4ef96bef41dd64b16f1c8b32351d7a1f13fa8"
+      "bytes": 4017886,
+      "sha256": "e759906fbeb1b095789e770b5c90e611e1b02b8af7e0b17d9a1d04abab43241d"
     },
     {
       "path": "modelsrc/h/m09/sec/svc/lo_cb_std.smd",
@@ -6566,8 +6737,8 @@
     },
     {
       "path": "modelsrc/h/m09/sec/svc/model.qc",
-      "bytes": 16869,
-      "sha256": "4994501c32ebc8d1e216e23cb46e7ff7c309b48fd9926976e4d0f1e1d24e0627"
+      "bytes": 16924,
+      "sha256": "df2ad9be3c2dafa7e9613ff9d8b41ff63bd77b0c886b19b9c8a4b5c218ff39bf"
     },
     {
       "path": "modelsrc/h/m09/sec/svc/phys.smd",
@@ -6626,103 +6797,68 @@
     },
     {
       "path": "modelsrc/h/m09/sec/svc/rank_04.smd",
-      "bytes": 1993650,
-      "sha256": "7c819b2a58df8f3577e8147ac619bb824ad374b018776201eaa5ec870e90168f"
+      "bytes": 2086434,
+      "sha256": "4779fc0cf252b0b26231490ff3bdde7e775fe8fd08173b60115ef2c23f1c19a0"
     },
     {
       "path": "modelsrc/h/m09/sec/svc/rank_05.smd",
-      "bytes": 2038557,
-      "sha256": "9d5e4af0d1937d130184b93559a0e9a842a2fd1a197a00f23e455573c0807441"
+      "bytes": 2139339,
+      "sha256": "1d5d03b1df0128e76e4a5dae888cebf9f4c1b71ffb3ac8721460109c16d4fb94"
     },
     {
       "path": "modelsrc/h/m09/sec/svc/rank_06.smd",
-      "bytes": 2083464,
-      "sha256": "1a4d770504cf4bd5d63f90cd912781c4286a1a55f494ab9d43779a83a5a23501"
+      "bytes": 2192271,
+      "sha256": "d0fffa3af40be676da5c893c21dacb94ae1b8b3e230134cb25135696f28a9c1c"
     },
     {
       "path": "modelsrc/h/m09/sec/svc/rank_07.smd",
-      "bytes": 1021427,
-      "sha256": "7bd4e1c08c7be4513e5b1afbf7467a1fda996815064d1ed95a364175f2f05bbd"
+      "bytes": 1122544,
+      "sha256": "8b64a41a3b07358846c429b7ce400fabc4efd848741f189da364e27aed55efb8"
     },
     {
       "path": "modelsrc/h/m09/sec/svc/rank_08.smd",
-      "bytes": 1066332,
-      "sha256": "a0c1ee5d332b3b76b98b6783fb320c708fd691913443c625904645281a0e512d"
+      "bytes": 1175469,
+      "sha256": "7425697648bb41c5305201e59b1dc5d41e00f2f4fd6567de5a2094f78fd27966"
     },
     {
       "path": "modelsrc/h/m09/sec/svc/rank_09.smd",
-      "bytes": 1463563,
-      "sha256": "803796452233fe20aa756a9d7d9f9388c1a8989a641f594874c1f67e26f97590"
+      "bytes": 1718792,
+      "sha256": "e5950647aab86ef595bcc791d6475346a766b0e9f4d1cbb8741ef4be1fffd8e7"
     },
     {
       "path": "modelsrc/h/m09/sec/svc/rank_10.smd",
-      "bytes": 1463523,
-      "sha256": "c9e8fad886381621a7d92cea5161d720be6c27de3f64ea493b2fb715b713b041"
+      "bytes": 1718836,
+      "sha256": "f3af81507a8fb5df1b9e3bba6eb2c080fa5938f1a10d58705d7d6b5cc74a1852"
     },
     {
       "path": "modelsrc/h/m09/sec/svc/rank_11.smd",
-      "bytes": 1463531,
-      "sha256": "d02cdf22901cdfe03a81aad01efe7969a18f30cd01d3174bf8637457fe668645"
+      "bytes": 1718837,
+      "sha256": "2cd8f3f861f1df703dd475289b80624008b46e633784d678e28bfc03c42862cd"
     },
     {
       "path": "modelsrc/h/m09/sec/svc/rank_12.smd",
-      "bytes": 1463535,
-      "sha256": "0c78847f5632842939278bb55f4f09cdbddb63a6ff54412c35d7a72ba1e945e3"
+      "bytes": 1718843,
+      "sha256": "a0c008a73c49ef34c05e5fedc25f8995b8119e5efd1f4503a7fc0e62397e8c5e"
     },
     {
       "path": "modelsrc/h/m09/sec/svc/rank_13.smd",
-      "bytes": 3405251,
-      "sha256": "8da4203ce13809c9bf7e9467b8e36cae49de5681b05c7b9cb919c0ffaba7fb78"
+      "bytes": 3404521,
+      "sha256": "6ae73ab59834f088c4ac5d9eef0532e17d7341e59474a12aa81331564f5e7daa"
     },
     {
       "path": "modelsrc/h/m09/sec/svc/rank_14.smd",
-      "bytes": 3801236,
-      "sha256": "cb822cdbe9cc71856c22adb7225e37a8da5df25cfcfff1e6b4503f9f640c42ac"
+      "bytes": 3800503,
+      "sha256": "021b25e0242463e182a306f4a6d30f83da84b08d84b78da86d8ce548820e9553"
     },
     {
       "path": "modelsrc/h/m09/sec/svc/rank_15.smd",
-      "bytes": 4197404,
-      "sha256": "4d83539d9d118ac992f8f1d0769df6ee505c635a3d18c7522b6cafe3e779abf6"
+      "bytes": 4196576,
+      "sha256": "b3eb9a4f2ff91bc3a74cb68c7faeffdc056732ebf2a9302ab7633978504e0d3f"
     },
     {
       "path": "modelsrc/h/m09/sec/svc/rank_16.smd",
-      "bytes": 4735692,
-      "sha256": "154240052ac393f143ca5423daad1354ec2f80e1b764e22cd9ef4741c12ea2d0"
-    },
-    {
-      "path": "KNOWN_ISSUES.md",
-      "bytes": 11186,
-      "sha256": "6e5427cfe273bc4fe33c539178cdf7ed2323437223605c4ed4454fc16db460ad"
-    },
-    {
-      "path": "README.md",
-      "bytes": 5626,
-      "sha256": "209353c54a8029140df15c991c11954eecebfa137efe03024b131a70c8bd2fa1"
-    },
-    {
-      "path": "check_compiled_set.py",
-      "bytes": 2351,
-      "sha256": "6e154029b5b7f1451badfcdaf1ad4ce162342e5fb8513845388f94ec6403ae52"
-    },
-    {
-      "path": "collect_compiled.py",
-      "bytes": 3873,
-      "sha256": "ce073ee9dc6c3bba268e32a45eb08989cf290b8ca542c1c6432d5247d4b592b8"
-    },
-    {
-      "path": "compile_all.py",
-      "bytes": 4831,
-      "sha256": "bf54dc764a75a1dd0b2d05a1d496ef8f451d9f58a2b71764e0172dfe659f9efc"
-    },
-    {
-      "path": "index.json",
-      "bytes": 33977,
-      "sha256": "bb73be430e23e77ea0d0b5310fbc9919d31e1c53a23a7186bd748084d786a282"
-    },
-    {
-      "path": "install_materials.py",
-      "bytes": 1324,
-      "sha256": "8b28d2ff3e00d67509f60bbe33d7e189ffc1f0bb45d58fe6065c33880c5ac321"
+      "bytes": 4735008,
+      "sha256": "9c722c3af0276e718a8128246d3fe032874725c04c247a5ddd63f3586f70d823"
     },
     {
       "path": "names.csv",
@@ -6739,7 +6875,5 @@
       "bytes": 10680,
       "sha256": "d18edb4ce1e68ffafc68ebe205882df218940d37966b129a9f0fe338ece240c1"
     }
-  ],
-  "revision": "vrd_fix1",
-  "native_compile_success_claimed": false
+  ]
 }

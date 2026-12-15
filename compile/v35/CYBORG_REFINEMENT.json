@@ -1,0 +1,288 @@
+{
+  "changes": [
+    {
+      "file": "modelsrc/cyb/pa_body.smd",
+      "changed_vertex_records": 27581,
+      "sha256": "1f1a6b1482279ea84bbc22ab9ab1a0b4991e767734e2eeecfa6afc8c04c089d2",
+      "soft_regions": [
+        {
+          "group": 0,
+          "vertices": 4728,
+          "frozen_hand_or_constant_anchors": 1783,
+          "weight_roughness_before": 5.271952097841665e-05,
+          "weight_roughness_after": 3.570131370423984e-05,
+          "max_weight_change": 1.0
+        },
+        {
+          "group": 2,
+          "vertices": 534,
+          "frozen_hand_or_constant_anchors": 171,
+          "weight_roughness_before": 1.0226367357209033e-05,
+          "weight_roughness_after": 6.094721195248741e-06,
+          "max_weight_change": 0.04178317943689347
+        },
+        {
+          "group": 3,
+          "vertices": 534,
+          "frozen_hand_or_constant_anchors": 172,
+          "weight_roughness_before": 1.0383223207077232e-05,
+          "weight_roughness_after": 6.1654534917026905e-06,
+          "max_weight_change": 0.0394292027538195
+        }
+      ],
+      "front_mount": null,
+      "groin_guard_groups": [],
+      "rig_unchanged": true
+    },
+    {
+      "file": "modelsrc/cyb/ur_body.smd",
+      "changed_vertex_records": 31031,
+      "sha256": "a085274ab41cdfaa82d244735b84b114ee0bb207e715f64e9d4f8f98cf264303",
+      "soft_regions": [
+        {
+          "group": 0,
+          "vertices": 4728,
+          "frozen_hand_or_constant_anchors": 1783,
+          "weight_roughness_before": 5.271952097841665e-05,
+          "weight_roughness_after": 3.570131370423984e-05,
+          "max_weight_change": 1.0
+        },
+        {
+          "group": 2,
+          "vertices": 534,
+          "frozen_hand_or_constant_anchors": 171,
+          "weight_roughness_before": 1.0226367357209033e-05,
+          "weight_roughness_after": 6.094721195248741e-06,
+          "max_weight_change": 0.04178317943689347
+        },
+        {
+          "group": 3,
+          "vertices": 534,
+          "frozen_hand_or_constant_anchors": 172,
+          "weight_roughness_before": 1.0383223207077232e-05,
+          "weight_roughness_after": 6.1654534917026905e-06,
+          "max_weight_change": 0.0394292027538195
+        }
+      ],
+      "front_mount": {
+        "groups": [
+          39,
+          50,
+          51,
+          52,
+          53
+        ],
+        "plate_group": 39,
+        "front_assembly_translation_y": 1.9524748368982179,
+        "front_rigid_bone": "NPCMedium-Spine2",
+        "backing_vertex_records_surface_weighted": 288,
+        "target_back_plane_y": -7.147525163101782
+      },
+      "groin_guard_groups": [
+        13
+      ],
+      "rig_unchanged": true
+    },
+    {
+      "file": "modelsrc/cyb/ur_svc.smd",
+      "changed_vertex_records": 576,
+      "sha256": "e9052e0a226e385539c3538ea64239befdd7b83771afec0d4a3f3d17d89d5ebb"
+    },
+    {
+      "file": "modelsrc/cyb/ur_term.smd",
+      "changed_vertex_records": 324,
+      "sha256": "9f709d01c048acbe58383806ae37cde7a1a37e7a02bb550531649a18c364a345"
+    },
+    {
+      "file": "modelsrc/cyb/ur_term.smd",
+      "changed_vertex_records": 1224,
+      "sha256": "bbea159b64cc202464a698fb779910f4524a2da1c1c256098bf098b215cecf57",
+      "lower_terminal_groups": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "translation_y": 0.24978399204046564,
+      "rigid_bone": "NPCMedium-R-Thigh"
+    },
+    {
+      "file": "modelsrc/cyb/ur_power.smd",
+      "changed_vertex_records": 108,
+      "sha256": "17f4f1a87e2fac39a4c3d5ccb6447269b15c33d630de04a885020e049c4f2cfb",
+      "flexible_conduit_groups": [
+        38
+      ],
+      "lower_reserve_pack_preserved": true,
+      "upper_hard_cassettes_preserved": true
+    },
+    {
+      "file": "modelsrc/cyb/wd_body.smd",
+      "changed_vertex_records": 31031,
+      "sha256": "b7476a2eecf892a66711cabe30f71e47ffe9c802890c055244910f6c6b8e23a4",
+      "soft_regions": [
+        {
+          "group": 0,
+          "vertices": 4728,
+          "frozen_hand_or_constant_anchors": 1783,
+          "weight_roughness_before": 5.271952097841665e-05,
+          "weight_roughness_after": 3.570131370423984e-05,
+          "max_weight_change": 1.0
+        },
+        {
+          "group": 2,
+          "vertices": 534,
+          "frozen_hand_or_constant_anchors": 171,
+          "weight_roughness_before": 1.0226367357209033e-05,
+          "weight_roughness_after": 6.094721195248741e-06,
+          "max_weight_change": 0.04178317943689347
+        },
+        {
+          "group": 3,
+          "vertices": 534,
+          "frozen_hand_or_constant_anchors": 172,
+          "weight_roughness_before": 1.0383223207077232e-05,
+          "weight_roughness_after": 6.1654534917026905e-06,
+          "max_weight_change": 0.0394292027538195
+        }
+      ],
+      "front_mount": {
+        "groups": [
+          39,
+          50,
+          51,
+          52,
+          53
+        ],
+        "plate_group": 39,
+        "front_assembly_translation_y": 1.9524748368982179,
+        "front_rigid_bone": "NPCMedium-Spine2",
+        "backing_vertex_records_surface_weighted": 288,
+        "target_back_plane_y": -7.147525163101782
+      },
+      "groin_guard_groups": [
+        13
+      ],
+      "rig_unchanged": true
+    },
+    {
+      "file": "modelsrc/cyb/wd_svc.smd",
+      "changed_vertex_records": 576,
+      "sha256": "3db96a3e0b1d3b19ae6d99a62a692c1c18344c0b4743054897b61ad68a4ce52b"
+    },
+    {
+      "file": "modelsrc/cyb/wd_term.smd",
+      "changed_vertex_records": 324,
+      "sha256": "95b076c033227b61002e814b89f0b26a6efe2504bcabac4c5bf8b9805409021b"
+    },
+    {
+      "file": "modelsrc/cyb/wd_term.smd",
+      "changed_vertex_records": 1224,
+      "sha256": "c9d739d2c394a07a4b58a5fc93048cc8640d09fb9258ec8a26fff3458fb4c553",
+      "lower_terminal_groups": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "translation_y": 0.24978399204046564,
+      "rigid_bone": "NPCMedium-R-Thigh"
+    },
+    {
+      "file": "modelsrc/cyb/wd_power.smd",
+      "changed_vertex_records": 108,
+      "sha256": "89225c1e8ad43062cb9904a2effac76608456187b8a6526530a66a4505845b74",
+      "flexible_conduit_groups": [
+        38
+      ],
+      "lower_reserve_pack_preserved": true,
+      "upper_hard_cassettes_preserved": true
+    },
+    {
+      "file": "modelsrc/cyb/wi_body.smd",
+      "changed_vertex_records": 31031,
+      "sha256": "3f37c987d97ce43fef89c4b64443234aa581260c7fb577fc47e5a54e94d70b7d",
+      "soft_regions": [
+        {
+          "group": 0,
+          "vertices": 4728,
+          "frozen_hand_or_constant_anchors": 1783,
+          "weight_roughness_before": 5.271952097841665e-05,
+          "weight_roughness_after": 3.570131370423984e-05,
+          "max_weight_change": 1.0
+        },
+        {
+          "group": 2,
+          "vertices": 534,
+          "frozen_hand_or_constant_anchors": 171,
+          "weight_roughness_before": 1.0226367357209033e-05,
+          "weight_roughness_after": 6.094721195248741e-06,
+          "max_weight_change": 0.04178317943689347
+        },
+        {
+          "group": 3,
+          "vertices": 534,
+          "frozen_hand_or_constant_anchors": 172,
+          "weight_roughness_before": 1.0383223207077232e-05,
+          "weight_roughness_after": 6.1654534917026905e-06,
+          "max_weight_change": 0.0394292027538195
+        }
+      ],
+      "front_mount": {
+        "groups": [
+          39,
+          50,
+          51,
+          52,
+          53
+        ],
+        "plate_group": 39,
+        "front_assembly_translation_y": 1.9524748368982179,
+        "front_rigid_bone": "NPCMedium-Spine2",
+        "backing_vertex_records_surface_weighted": 288,
+        "target_back_plane_y": -7.147525163101782
+      },
+      "groin_guard_groups": [
+        13
+      ],
+      "rig_unchanged": true
+    },
+    {
+      "file": "modelsrc/cyb/wi_svc.smd",
+      "changed_vertex_records": 576,
+      "sha256": "948933dc66f4cdfacd801b9c1bb32d465fbb19d61bb4c9aa1777418f12a3cd10"
+    },
+    {
+      "file": "modelsrc/cyb/wi_term.smd",
+      "changed_vertex_records": 324,
+      "sha256": "bf3cda8ab673d28c2ca2f679cd631876d93f566688142612baa9fe05cc35f993"
+    },
+    {
+      "file": "modelsrc/cyb/wi_term.smd",
+      "changed_vertex_records": 1224,
+      "sha256": "288372a8ec05f5e042bb681eb0c7880b1c9a45f107eb66e244a4d5b603be73ef",
+      "lower_terminal_groups": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "translation_y": 0.24978399204046564,
+      "rigid_bone": "NPCMedium-R-Thigh"
+    },
+    {
+      "file": "modelsrc/cyb/wi_power.smd",
+      "changed_vertex_records": 108,
+      "sha256": "592b6f21298e4697bba9538eefcbede4645f03e7d41a5af4ab820f30f3c11ec6",
+      "flexible_conduit_groups": [
+        38
+      ],
+      "lower_reserve_pack_preserved": true,
+      "upper_hard_cassettes_preserved": true
+    }
+  ],
+  "skeleton_nodes_parentage_bind_unchanged": true,
+  "new_bones": 0,
+  "bone_names_changed": 0,
+  "native_compiler_executed": false
+}

@@ -1,3 +1,19 @@
+## CURRENT: V35 final_fittings2 — latest user-authorized scope
+
+The previous “only three repairs/no QC changes” limit was expanded by the user: preserve those repairs and accepted VRD; improve cyborg whole-body soft weights and plate/equipment seating; lift only upper officer/general epaulette layers 3–5 mm; human field camouflage copied from cyborg with plain retained; existing field pistol holster as a **separate last officer bodygroup**, blank/on; test field human and cyborg poses without node/hierarchy/bind changes. No arbitrary redesign.
+
+Current final candidate: `/var/tmp/gr36/final/v35`, sourced from immutable three-repair ZIP SHA256 fd0cdd6e030783ea3c6cb59204b4e5b5d78d6948bd71d8e4c87aadca5a49e0ca. Base `/var/tmp/gr36/base/v35` and previous published/history files must not be modified. Final publication receipt: `backup/V35_FINAL_PUBLICATION.json` (inspect phase/commit; do not invent a published result). One complete ordinary `compile/v35/sources_v35.zip`, no patch application or hidden/hash payloads. Existing short model/material paths remain `gr/v35`; new mappings `ADDITIONS.csv`.
+
+Implemented: upper layers 3 mm, 156 rank SMD; 12 separate holster SMD/groups; 3 field bodies + 27 lower SMD with cloth-only UV/skin changes; original cyborg woodland VTF reused exactly, skin 0 plain / skin 1 woodland. Cyborg soft weights/contact edits in 13 existing SMD. Prior field belts, lower power components, boot/lace geometry, accepted VRD unchanged. All original SMD node/parent/bind headers exact. Preserve old office/parade and all existing bodygroup indices. New holster is last bodygroup, 0 blank / 1 on, belt remains independent.
+
+Strict QC still mandatory: header, `{`, each unindented studio/blank, `}` on individual lines, blank lines inside. Existing directive units remain byte-identical. Only explicitly authorized new holster/field-skin/material-path directives added. No general reformat.
+
+Source validator passed 16/16 sets. Diagnostic pose report: 47 meshes × 46 samples = 2162; five authored motions × 9 frames + rest. Final samples finite, no nondegenerate rest faces shrink below 1% area. Shoulder smoothing regression found during testing was removed by retaining original clavicle-dominant weights. Existing rag SMD have 101 identical frames: NOT actual moving game clips. **Native StudioMDL and game NOT RUN.** Never equate regex/hash/FK/Blender QA with engine acceptance; no fully collision-free claim. Historical knee/elbow/face/runtime limitations remain in KNOWN_ISSUES.md.
+
+Build/QA scripts: v35_final_common.py, refine_v35_cyborg.py, refine_v35_humans.py, test_v35_final_poses.py, audit_v35_final.py, assemble_v35_final.py, preview_v35_final.py; reports `/var/tmp/gr36/reports`. Use root disk `/var/tmp` for large scratch; home nearly full. Never delete historical archives or mutate hardlinked source trees for space. Never rerun a one-shot assembler/packager/publisher unchanged after success; inspect receipts first.
+
+---
+
 # Обязательное замечание пользователя: строгий синтаксис QC
 
 Пользователь прямо запретил самовольное изменение порядка записи и структуры QC. Компилятор строг к строкам, символам, регистру и переносам. Нельзя уплотнять блоки, объединять команды в одну строку или применять произвольный автоформаттер. Это обязательное правило дальнейшей работы с проектом.
@@ -72,3 +88,9 @@ studio "part_belt.smd"
 Ревизия `vrd_fix1` сокращает только 12 parent/driver-ссылок в четырёх `<helper>` файла `knee.vrd`: убран namespace `ValveBiped.` в ссылках VRD. Сами имена костей/родителей в SMD не меняются. НЕЛЬЗЯ менять местами helper и driver: диагностическая строка в найденном коде StudioMDL печатает их в обратном порядке относительно текста ошибки. Триггеры/basepos не менять.
 
 Добавлена отрицательная регрессия (исходный VRD должен быть отклонён) и положительная (все 16 ссылок helper/parent/driver-parent/driver однозначно разрешаются). C++-тест только функции сопоставления строк — НЕ настоящий StudioMDL. Проверено, что 16 QC, все SMD/VTA/VTF/VMT побайтно прежние. Успех нативной компиляции исправленного архива и работа в игре остаются неподтверждёнными.
+
+## Последний запрос: строго три геометрические правки, остальное не трогать
+
+Пользователь подтвердил основную работу, прислал `uploads/20261215170434_1.jpg` и `uploads/20261215170620_1.jpg`, поручил немедленно исправить: (1) поясной ремень и пистолетную кобуру полевого солдата; (2) посадку нижнего блока power киборга; (3) шнурки офицерских берцев всех форм/ведомств. Отдельно выделил: ОСТАЛЬНОЕ НИЧЕГО НЕ МЕНЯТЬ И НЕ ТРОГАТЬ.
+
+Допустимая область: только целевые компоненты в трёх полевых `belt.smd`, нижний резервный модуль в трёх `*_power.smd`, только компоненты шнуровки в офицерских/генеральских `lo_cb_off.smd`/`lo_cb_gen.smd` всех 15 человеческих комплектов. Не менять QC вообще, VRD, материалы/текстуры, прочую геометрию, узлы/позы скелета, UV и индексы вариантов. Коррекция весов допускается только на шнурках для совпадения с поверхностью берца. Изменения проверить по строкам/компонентам и по манифесту всего полного архива.

@@ -1,0 +1,4002 @@
+{
+  "version": "v35",
+  "sets": [
+    {
+      "variant": "humans_male_04_army_service",
+      "errors": [],
+      "mesh_tests": [
+        {
+          "file": "body.smd",
+          "triangles": 4562,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "cap_of.smd",
+          "triangles": 3758,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "cap_pa.smd",
+          "triangles": 5210,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "head.smd",
+          "triangles": 2133,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "idle.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_cb_gen.smd",
+          "triangles": 10914,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_cb_off.smd",
+          "triangles": 10012,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_cb_std.smd",
+          "triangles": 9548,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_jb_gen.smd",
+          "triangles": 11117,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_jb_off.smd",
+          "triangles": 10375,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_jb_std.smd",
+          "triangles": 9989,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_sh_gen.smd",
+          "triangles": 3901,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_sh_off.smd",
+          "triangles": 2091,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_sh_std.smd",
+          "triangles": 1195,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "belt.smd",
+          "triangles": 3880,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "hand_bare.smd",
+          "triangles": 15728,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "hand_glove.smd",
+          "triangles": 2696,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "phys.smd",
+          "triangles": 280,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rag.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_00.smd",
+          "triangles": 3048,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_01.smd",
+          "triangles": 3544,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_02.smd",
+          "triangles": 5384,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_03.smd",
+          "triangles": 6552,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_04.smd",
+          "triangles": 6044,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_05.smd",
+          "triangles": 6192,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_06.smd",
+          "triangles": 6340,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_07.smd",
+          "triangles": 3344,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_08.smd",
+          "triangles": 3492,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_09.smd",
+          "triangles": 4800,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_10.smd",
+          "triangles": 4800,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_11.smd",
+          "triangles": 4800,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_12.smd",
+          "triangles": 4800,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_13.smd",
+          "triangles": 9592,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_14.smd",
+          "triangles": 10664,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_15.smd",
+          "triangles": 11736,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_16.smd",
+          "triangles": 13284,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "body_of.smd",
+          "triangles": 2222,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "body_pa.smd",
+          "triangles": 5274,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "qa_down.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "qa_up.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "qa_reach.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "qa_crouch.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "qa_twist.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "holster.smd",
+          "triangles": 548,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        }
+      ],
+      "materials": 29,
+      "bodygroups": {
+        "rank": 18,
+        "hands": 2,
+        "lowerbody": 9,
+        "uniform": 2,
+        "cap": 3,
+        "belt": 2,
+        "holster": 2
+      },
+      "compiled": false
+    },
+    {
+      "variant": "humans_male_07_army_service",
+      "errors": [],
+      "mesh_tests": [
+        {
+          "file": "body.smd",
+          "triangles": 4562,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "cap_of.smd",
+          "triangles": 3758,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "cap_pa.smd",
+          "triangles": 5210,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "head.smd",
+          "triangles": 2061,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "idle.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_cb_gen.smd",
+          "triangles": 10914,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_cb_off.smd",
+          "triangles": 10012,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_cb_std.smd",
+          "triangles": 9548,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_jb_gen.smd",
+          "triangles": 11117,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_jb_off.smd",
+          "triangles": 10375,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_jb_std.smd",
+          "triangles": 9989,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_sh_gen.smd",
+          "triangles": 3901,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_sh_off.smd",
+          "triangles": 2091,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_sh_std.smd",
+          "triangles": 1195,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "belt.smd",
+          "triangles": 3880,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "hand_bare.smd",
+          "triangles": 15728,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "hand_glove.smd",
+          "triangles": 2696,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "phys.smd",
+          "triangles": 280,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rag.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_00.smd",
+          "triangles": 3048,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_01.smd",
+          "triangles": 3544,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_02.smd",
+          "triangles": 5384,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_03.smd",
+          "triangles": 6552,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_04.smd",
+          "triangles": 6044,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_05.smd",
+          "triangles": 6192,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_06.smd",
+          "triangles": 6340,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_07.smd",
+          "triangles": 3344,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_08.smd",
+          "triangles": 3492,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_09.smd",
+          "triangles": 4800,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_10.smd",
+          "triangles": 4800,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_11.smd",
+          "triangles": 4800,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_12.smd",
+          "triangles": 4800,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_13.smd",
+          "triangles": 9592,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_14.smd",
+          "triangles": 10664,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_15.smd",
+          "triangles": 11736,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_16.smd",
+          "triangles": 13284,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "body_of.smd",
+          "triangles": 2222,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "body_pa.smd",
+          "triangles": 5274,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "qa_down.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "qa_up.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "qa_reach.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "qa_crouch.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "qa_twist.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "holster.smd",
+          "triangles": 548,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        }
+      ],
+      "materials": 29,
+      "bodygroups": {
+        "rank": 18,
+        "hands": 2,
+        "lowerbody": 9,
+        "uniform": 2,
+        "cap": 3,
+        "belt": 2,
+        "holster": 2
+      },
+      "compiled": false
+    },
+    {
+      "variant": "humans_male_09_army_service",
+      "errors": [],
+      "mesh_tests": [
+        {
+          "file": "body.smd",
+          "triangles": 4562,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "cap_of.smd",
+          "triangles": 3758,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "cap_pa.smd",
+          "triangles": 5210,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "head.smd",
+          "triangles": 2225,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "idle.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_cb_gen.smd",
+          "triangles": 10914,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_cb_off.smd",
+          "triangles": 10012,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_cb_std.smd",
+          "triangles": 9548,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_jb_gen.smd",
+          "triangles": 11117,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_jb_off.smd",
+          "triangles": 10375,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_jb_std.smd",
+          "triangles": 9989,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_sh_gen.smd",
+          "triangles": 3901,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_sh_off.smd",
+          "triangles": 2091,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_sh_std.smd",
+          "triangles": 1195,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "belt.smd",
+          "triangles": 3880,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "hand_bare.smd",
+          "triangles": 15728,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "hand_glove.smd",
+          "triangles": 2696,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "phys.smd",
+          "triangles": 280,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rag.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_00.smd",
+          "triangles": 3048,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_01.smd",
+          "triangles": 3544,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_02.smd",
+          "triangles": 5384,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_03.smd",
+          "triangles": 6552,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_04.smd",
+          "triangles": 6044,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_05.smd",
+          "triangles": 6192,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_06.smd",
+          "triangles": 6340,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_07.smd",
+          "triangles": 3344,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_08.smd",
+          "triangles": 3492,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_09.smd",
+          "triangles": 4800,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_10.smd",
+          "triangles": 4800,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_11.smd",
+          "triangles": 4800,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_12.smd",
+          "triangles": 4800,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_13.smd",
+          "triangles": 9592,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_14.smd",
+          "triangles": 10664,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_15.smd",
+          "triangles": 11736,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_16.smd",
+          "triangles": 13284,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "body_of.smd",
+          "triangles": 2222,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "body_pa.smd",
+          "triangles": 5274,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "qa_down.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "qa_up.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "qa_reach.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "qa_crouch.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "qa_twist.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "holster.smd",
+          "triangles": 548,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        }
+      ],
+      "materials": 29,
+      "bodygroups": {
+        "rank": 18,
+        "hands": 2,
+        "lowerbody": 9,
+        "uniform": 2,
+        "cap": 3,
+        "belt": 2,
+        "holster": 2
+      },
+      "compiled": false
+    },
+    {
+      "variant": "humans_male_04_fg_service",
+      "errors": [],
+      "mesh_tests": [
+        {
+          "file": "body.smd",
+          "triangles": 4562,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "cap_of.smd",
+          "triangles": 3758,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "cap_pa.smd",
+          "triangles": 5210,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "head.smd",
+          "triangles": 2133,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "idle.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_cb_gen.smd",
+          "triangles": 10914,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_cb_off.smd",
+          "triangles": 10012,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_cb_std.smd",
+          "triangles": 9548,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_jb_gen.smd",
+          "triangles": 11117,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_jb_off.smd",
+          "triangles": 10375,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_jb_std.smd",
+          "triangles": 9989,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_sh_gen.smd",
+          "triangles": 3901,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_sh_off.smd",
+          "triangles": 2091,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_sh_std.smd",
+          "triangles": 1195,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "belt.smd",
+          "triangles": 3880,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "hand_bare.smd",
+          "triangles": 15728,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "hand_glove.smd",
+          "triangles": 2696,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "phys.smd",
+          "triangles": 280,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rag.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_00.smd",
+          "triangles": 3048,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_01.smd",
+          "triangles": 3544,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_02.smd",
+          "triangles": 5384,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_03.smd",
+          "triangles": 6552,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_04.smd",
+          "triangles": 6044,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_05.smd",
+          "triangles": 6192,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_06.smd",
+          "triangles": 6340,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_07.smd",
+          "triangles": 3344,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_08.smd",
+          "triangles": 3492,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_09.smd",
+          "triangles": 4800,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_10.smd",
+          "triangles": 4800,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_11.smd",
+          "triangles": 4800,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_12.smd",
+          "triangles": 4800,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_13.smd",
+          "triangles": 9592,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_14.smd",
+          "triangles": 10664,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_15.smd",
+          "triangles": 11736,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_16.smd",
+          "triangles": 13284,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "body_of.smd",
+          "triangles": 3374,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "body_pa.smd",
+          "triangles": 6426,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "qa_down.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "qa_up.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "qa_reach.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "qa_crouch.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "qa_twist.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "holster.smd",
+          "triangles": 548,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        }
+      ],
+      "materials": 31,
+      "bodygroups": {
+        "rank": 18,
+        "hands": 2,
+        "lowerbody": 9,
+        "uniform": 2,
+        "cap": 3,
+        "belt": 2,
+        "holster": 2
+      },
+      "compiled": false
+    },
+    {
+      "variant": "humans_male_07_fg_service",
+      "errors": [],
+      "mesh_tests": [
+        {
+          "file": "body.smd",
+          "triangles": 4562,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "cap_of.smd",
+          "triangles": 3758,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "cap_pa.smd",
+          "triangles": 5210,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "head.smd",
+          "triangles": 2061,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "idle.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_cb_gen.smd",
+          "triangles": 10914,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_cb_off.smd",
+          "triangles": 10012,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_cb_std.smd",
+          "triangles": 9548,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_jb_gen.smd",
+          "triangles": 11117,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_jb_off.smd",
+          "triangles": 10375,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_jb_std.smd",
+          "triangles": 9989,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_sh_gen.smd",
+          "triangles": 3901,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_sh_off.smd",
+          "triangles": 2091,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_sh_std.smd",
+          "triangles": 1195,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "belt.smd",
+          "triangles": 3880,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "hand_bare.smd",
+          "triangles": 15728,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "hand_glove.smd",
+          "triangles": 2696,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "phys.smd",
+          "triangles": 280,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rag.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_00.smd",
+          "triangles": 3048,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_01.smd",
+          "triangles": 3544,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_02.smd",
+          "triangles": 5384,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_03.smd",
+          "triangles": 6552,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_04.smd",
+          "triangles": 6044,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_05.smd",
+          "triangles": 6192,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_06.smd",
+          "triangles": 6340,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_07.smd",
+          "triangles": 3344,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_08.smd",
+          "triangles": 3492,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_09.smd",
+          "triangles": 4800,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_10.smd",
+          "triangles": 4800,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_11.smd",
+          "triangles": 4800,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_12.smd",
+          "triangles": 4800,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_13.smd",
+          "triangles": 9592,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_14.smd",
+          "triangles": 10664,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_15.smd",
+          "triangles": 11736,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_16.smd",
+          "triangles": 13284,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "body_of.smd",
+          "triangles": 3374,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "body_pa.smd",
+          "triangles": 6426,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "qa_down.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "qa_up.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "qa_reach.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "qa_crouch.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "qa_twist.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "holster.smd",
+          "triangles": 548,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        }
+      ],
+      "materials": 31,
+      "bodygroups": {
+        "rank": 18,
+        "hands": 2,
+        "lowerbody": 9,
+        "uniform": 2,
+        "cap": 3,
+        "belt": 2,
+        "holster": 2
+      },
+      "compiled": false
+    },
+    {
+      "variant": "humans_male_09_fg_service",
+      "errors": [],
+      "mesh_tests": [
+        {
+          "file": "body.smd",
+          "triangles": 4562,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "cap_of.smd",
+          "triangles": 3758,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "cap_pa.smd",
+          "triangles": 5210,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "head.smd",
+          "triangles": 2225,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "idle.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_cb_gen.smd",
+          "triangles": 10914,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_cb_off.smd",
+          "triangles": 10012,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_cb_std.smd",
+          "triangles": 9548,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_jb_gen.smd",
+          "triangles": 11117,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_jb_off.smd",
+          "triangles": 10375,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_jb_std.smd",
+          "triangles": 9989,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_sh_gen.smd",
+          "triangles": 3901,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_sh_off.smd",
+          "triangles": 2091,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_sh_std.smd",
+          "triangles": 1195,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "belt.smd",
+          "triangles": 3880,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "hand_bare.smd",
+          "triangles": 15728,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "hand_glove.smd",
+          "triangles": 2696,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "phys.smd",
+          "triangles": 280,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rag.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_00.smd",
+          "triangles": 3048,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_01.smd",
+          "triangles": 3544,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_02.smd",
+          "triangles": 5384,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_03.smd",
+          "triangles": 6552,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_04.smd",
+          "triangles": 6044,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_05.smd",
+          "triangles": 6192,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_06.smd",
+          "triangles": 6340,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_07.smd",
+          "triangles": 3344,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_08.smd",
+          "triangles": 3492,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_09.smd",
+          "triangles": 4800,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_10.smd",
+          "triangles": 4800,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_11.smd",
+          "triangles": 4800,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_12.smd",
+          "triangles": 4800,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_13.smd",
+          "triangles": 9592,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_14.smd",
+          "triangles": 10664,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_15.smd",
+          "triangles": 11736,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_16.smd",
+          "triangles": 13284,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "body_of.smd",
+          "triangles": 3374,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "body_pa.smd",
+          "triangles": 6426,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "qa_down.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "qa_up.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "qa_reach.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "qa_crouch.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "qa_twist.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "holster.smd",
+          "triangles": 548,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        }
+      ],
+      "materials": 31,
+      "bodygroups": {
+        "rank": 18,
+        "hands": 2,
+        "lowerbody": 9,
+        "uniform": 2,
+        "cap": 3,
+        "belt": 2,
+        "holster": 2
+      },
+      "compiled": false
+    },
+    {
+      "variant": "humans_male_04_orpo_service",
+      "errors": [],
+      "mesh_tests": [
+        {
+          "file": "body.smd",
+          "triangles": 4562,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "cap_of.smd",
+          "triangles": 3758,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "cap_pa.smd",
+          "triangles": 5210,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "head.smd",
+          "triangles": 2133,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "idle.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_cb_gen.smd",
+          "triangles": 10914,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_cb_off.smd",
+          "triangles": 10012,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_cb_std.smd",
+          "triangles": 9548,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_jb_gen.smd",
+          "triangles": 11117,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_jb_off.smd",
+          "triangles": 10375,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_jb_std.smd",
+          "triangles": 9989,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_sh_gen.smd",
+          "triangles": 3901,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_sh_off.smd",
+          "triangles": 2091,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_sh_std.smd",
+          "triangles": 1195,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "belt.smd",
+          "triangles": 3880,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "hand_bare.smd",
+          "triangles": 15728,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "hand_glove.smd",
+          "triangles": 2696,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "phys.smd",
+          "triangles": 280,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rag.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_00.smd",
+          "triangles": 3048,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_01.smd",
+          "triangles": 3544,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_02.smd",
+          "triangles": 5384,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_03.smd",
+          "triangles": 6552,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_04.smd",
+          "triangles": 6044,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_05.smd",
+          "triangles": 6192,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_06.smd",
+          "triangles": 6340,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_07.smd",
+          "triangles": 3344,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_08.smd",
+          "triangles": 3492,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_09.smd",
+          "triangles": 4800,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_10.smd",
+          "triangles": 4800,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_11.smd",
+          "triangles": 4800,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_12.smd",
+          "triangles": 4800,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_13.smd",
+          "triangles": 9592,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_14.smd",
+          "triangles": 10664,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_15.smd",
+          "triangles": 11736,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_16.smd",
+          "triangles": 13284,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "body_of.smd",
+          "triangles": 2222,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "body_pa.smd",
+          "triangles": 5274,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "qa_down.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "qa_up.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "qa_reach.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "qa_crouch.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "qa_twist.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "holster.smd",
+          "triangles": 548,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        }
+      ],
+      "materials": 29,
+      "bodygroups": {
+        "rank": 18,
+        "hands": 2,
+        "lowerbody": 9,
+        "uniform": 2,
+        "cap": 3,
+        "belt": 2,
+        "holster": 2
+      },
+      "compiled": false
+    },
+    {
+      "variant": "humans_male_07_orpo_service",
+      "errors": [],
+      "mesh_tests": [
+        {
+          "file": "body.smd",
+          "triangles": 4562,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "cap_of.smd",
+          "triangles": 3758,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "cap_pa.smd",
+          "triangles": 5210,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "head.smd",
+          "triangles": 2061,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "idle.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_cb_gen.smd",
+          "triangles": 10914,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_cb_off.smd",
+          "triangles": 10012,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_cb_std.smd",
+          "triangles": 9548,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_jb_gen.smd",
+          "triangles": 11117,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_jb_off.smd",
+          "triangles": 10375,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_jb_std.smd",
+          "triangles": 9989,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_sh_gen.smd",
+          "triangles": 3901,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_sh_off.smd",
+          "triangles": 2091,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_sh_std.smd",
+          "triangles": 1195,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "belt.smd",
+          "triangles": 3880,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "hand_bare.smd",
+          "triangles": 15728,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "hand_glove.smd",
+          "triangles": 2696,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "phys.smd",
+          "triangles": 280,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rag.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_00.smd",
+          "triangles": 3048,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_01.smd",
+          "triangles": 3544,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_02.smd",
+          "triangles": 5384,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_03.smd",
+          "triangles": 6552,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_04.smd",
+          "triangles": 6044,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_05.smd",
+          "triangles": 6192,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_06.smd",
+          "triangles": 6340,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_07.smd",
+          "triangles": 3344,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_08.smd",
+          "triangles": 3492,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_09.smd",
+          "triangles": 4800,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_10.smd",
+          "triangles": 4800,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_11.smd",
+          "triangles": 4800,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_12.smd",
+          "triangles": 4800,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_13.smd",
+          "triangles": 9592,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_14.smd",
+          "triangles": 10664,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_15.smd",
+          "triangles": 11736,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_16.smd",
+          "triangles": 13284,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "body_of.smd",
+          "triangles": 2222,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "body_pa.smd",
+          "triangles": 5274,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "qa_down.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "qa_up.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "qa_reach.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "qa_crouch.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "qa_twist.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "holster.smd",
+          "triangles": 548,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        }
+      ],
+      "materials": 29,
+      "bodygroups": {
+        "rank": 18,
+        "hands": 2,
+        "lowerbody": 9,
+        "uniform": 2,
+        "cap": 3,
+        "belt": 2,
+        "holster": 2
+      },
+      "compiled": false
+    },
+    {
+      "variant": "humans_male_09_orpo_service",
+      "errors": [],
+      "mesh_tests": [
+        {
+          "file": "body.smd",
+          "triangles": 4562,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "cap_of.smd",
+          "triangles": 3758,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "cap_pa.smd",
+          "triangles": 5210,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "head.smd",
+          "triangles": 2225,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "idle.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_cb_gen.smd",
+          "triangles": 10914,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_cb_off.smd",
+          "triangles": 10012,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_cb_std.smd",
+          "triangles": 9548,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_jb_gen.smd",
+          "triangles": 11117,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_jb_off.smd",
+          "triangles": 10375,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_jb_std.smd",
+          "triangles": 9989,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_sh_gen.smd",
+          "triangles": 3901,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_sh_off.smd",
+          "triangles": 2091,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_sh_std.smd",
+          "triangles": 1195,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "belt.smd",
+          "triangles": 3880,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "hand_bare.smd",
+          "triangles": 15728,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "hand_glove.smd",
+          "triangles": 2696,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "phys.smd",
+          "triangles": 280,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rag.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_00.smd",
+          "triangles": 3048,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_01.smd",
+          "triangles": 3544,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_02.smd",
+          "triangles": 5384,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_03.smd",
+          "triangles": 6552,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_04.smd",
+          "triangles": 6044,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_05.smd",
+          "triangles": 6192,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_06.smd",
+          "triangles": 6340,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_07.smd",
+          "triangles": 3344,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_08.smd",
+          "triangles": 3492,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_09.smd",
+          "triangles": 4800,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_10.smd",
+          "triangles": 4800,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_11.smd",
+          "triangles": 4800,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_12.smd",
+          "triangles": 4800,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_13.smd",
+          "triangles": 9592,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_14.smd",
+          "triangles": 10664,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_15.smd",
+          "triangles": 11736,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_16.smd",
+          "triangles": 13284,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "body_of.smd",
+          "triangles": 2222,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "body_pa.smd",
+          "triangles": 5274,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "qa_down.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "qa_up.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "qa_reach.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "qa_crouch.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "qa_twist.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "holster.smd",
+          "triangles": 548,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        }
+      ],
+      "materials": 29,
+      "bodygroups": {
+        "rank": 18,
+        "hands": 2,
+        "lowerbody": 9,
+        "uniform": 2,
+        "cap": 3,
+        "belt": 2,
+        "holster": 2
+      },
+      "compiled": false
+    },
+    {
+      "variant": "humans_male_04_sec_service",
+      "errors": [],
+      "mesh_tests": [
+        {
+          "file": "body.smd",
+          "triangles": 4562,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "cap_of.smd",
+          "triangles": 3758,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "cap_pa.smd",
+          "triangles": 5210,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "head.smd",
+          "triangles": 2133,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "idle.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_cb_gen.smd",
+          "triangles": 10914,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_cb_off.smd",
+          "triangles": 10012,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_cb_std.smd",
+          "triangles": 9548,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_jb_gen.smd",
+          "triangles": 11117,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_jb_off.smd",
+          "triangles": 10375,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_jb_std.smd",
+          "triangles": 9989,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_sh_gen.smd",
+          "triangles": 3901,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_sh_off.smd",
+          "triangles": 2091,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_sh_std.smd",
+          "triangles": 1195,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "belt.smd",
+          "triangles": 3880,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "hand_bare.smd",
+          "triangles": 15728,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "hand_glove.smd",
+          "triangles": 2696,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "phys.smd",
+          "triangles": 280,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rag.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_00.smd",
+          "triangles": 3048,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_01.smd",
+          "triangles": 3544,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_02.smd",
+          "triangles": 5384,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_03.smd",
+          "triangles": 6552,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_04.smd",
+          "triangles": 6044,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_05.smd",
+          "triangles": 6192,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_06.smd",
+          "triangles": 6340,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_07.smd",
+          "triangles": 3344,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_08.smd",
+          "triangles": 3492,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_09.smd",
+          "triangles": 4800,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_10.smd",
+          "triangles": 4800,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_11.smd",
+          "triangles": 4800,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_12.smd",
+          "triangles": 4800,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_13.smd",
+          "triangles": 9592,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_14.smd",
+          "triangles": 10664,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_15.smd",
+          "triangles": 11736,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_16.smd",
+          "triangles": 13284,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "body_of.smd",
+          "triangles": 2222,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "body_pa.smd",
+          "triangles": 5274,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "qa_down.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "qa_up.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "qa_reach.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "qa_crouch.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "qa_twist.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "holster.smd",
+          "triangles": 548,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        }
+      ],
+      "materials": 29,
+      "bodygroups": {
+        "rank": 18,
+        "hands": 2,
+        "lowerbody": 9,
+        "uniform": 2,
+        "cap": 3,
+        "belt": 2,
+        "holster": 2
+      },
+      "compiled": false
+    },
+    {
+      "variant": "humans_male_07_sec_service",
+      "errors": [],
+      "mesh_tests": [
+        {
+          "file": "body.smd",
+          "triangles": 4562,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "cap_of.smd",
+          "triangles": 3758,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "cap_pa.smd",
+          "triangles": 5210,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "head.smd",
+          "triangles": 2061,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "idle.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_cb_gen.smd",
+          "triangles": 10914,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_cb_off.smd",
+          "triangles": 10012,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_cb_std.smd",
+          "triangles": 9548,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_jb_gen.smd",
+          "triangles": 11117,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_jb_off.smd",
+          "triangles": 10375,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_jb_std.smd",
+          "triangles": 9989,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_sh_gen.smd",
+          "triangles": 3901,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_sh_off.smd",
+          "triangles": 2091,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_sh_std.smd",
+          "triangles": 1195,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "belt.smd",
+          "triangles": 3880,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "hand_bare.smd",
+          "triangles": 15728,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "hand_glove.smd",
+          "triangles": 2696,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "phys.smd",
+          "triangles": 280,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rag.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_00.smd",
+          "triangles": 3048,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_01.smd",
+          "triangles": 3544,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_02.smd",
+          "triangles": 5384,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_03.smd",
+          "triangles": 6552,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_04.smd",
+          "triangles": 6044,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_05.smd",
+          "triangles": 6192,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_06.smd",
+          "triangles": 6340,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_07.smd",
+          "triangles": 3344,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_08.smd",
+          "triangles": 3492,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_09.smd",
+          "triangles": 4800,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_10.smd",
+          "triangles": 4800,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_11.smd",
+          "triangles": 4800,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_12.smd",
+          "triangles": 4800,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_13.smd",
+          "triangles": 9592,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_14.smd",
+          "triangles": 10664,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_15.smd",
+          "triangles": 11736,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_16.smd",
+          "triangles": 13284,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "body_of.smd",
+          "triangles": 2222,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "body_pa.smd",
+          "triangles": 5274,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "qa_down.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "qa_up.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "qa_reach.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "qa_crouch.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "qa_twist.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "holster.smd",
+          "triangles": 548,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        }
+      ],
+      "materials": 29,
+      "bodygroups": {
+        "rank": 18,
+        "hands": 2,
+        "lowerbody": 9,
+        "uniform": 2,
+        "cap": 3,
+        "belt": 2,
+        "holster": 2
+      },
+      "compiled": false
+    },
+    {
+      "variant": "humans_male_09_sec_service",
+      "errors": [],
+      "mesh_tests": [
+        {
+          "file": "body.smd",
+          "triangles": 4562,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "cap_of.smd",
+          "triangles": 3758,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "cap_pa.smd",
+          "triangles": 5210,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "head.smd",
+          "triangles": 2225,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "idle.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_cb_gen.smd",
+          "triangles": 10914,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_cb_off.smd",
+          "triangles": 10012,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_cb_std.smd",
+          "triangles": 9548,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_jb_gen.smd",
+          "triangles": 11117,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_jb_off.smd",
+          "triangles": 10375,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_jb_std.smd",
+          "triangles": 9989,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_sh_gen.smd",
+          "triangles": 3901,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_sh_off.smd",
+          "triangles": 2091,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_sh_std.smd",
+          "triangles": 1195,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "belt.smd",
+          "triangles": 3880,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "hand_bare.smd",
+          "triangles": 15728,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "hand_glove.smd",
+          "triangles": 2696,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "phys.smd",
+          "triangles": 280,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rag.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_00.smd",
+          "triangles": 3048,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_01.smd",
+          "triangles": 3544,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_02.smd",
+          "triangles": 5384,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_03.smd",
+          "triangles": 6552,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_04.smd",
+          "triangles": 6044,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_05.smd",
+          "triangles": 6192,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_06.smd",
+          "triangles": 6340,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_07.smd",
+          "triangles": 3344,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_08.smd",
+          "triangles": 3492,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_09.smd",
+          "triangles": 4800,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_10.smd",
+          "triangles": 4800,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_11.smd",
+          "triangles": 4800,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_12.smd",
+          "triangles": 4800,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_13.smd",
+          "triangles": 9592,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_14.smd",
+          "triangles": 10664,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_15.smd",
+          "triangles": 11736,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rank_16.smd",
+          "triangles": 13284,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "body_of.smd",
+          "triangles": 2222,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "body_pa.smd",
+          "triangles": 5274,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "qa_down.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "qa_up.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "qa_reach.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "qa_crouch.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "qa_twist.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "holster.smd",
+          "triangles": 548,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        }
+      ],
+      "materials": 29,
+      "bodygroups": {
+        "rank": 18,
+        "hands": 2,
+        "lowerbody": 9,
+        "uniform": 2,
+        "cap": 3,
+        "belt": 2,
+        "holster": 2
+      },
+      "compiled": false
+    },
+    {
+      "variant": "humans_male_04_army_field",
+      "errors": [],
+      "mesh_tests": [
+        {
+          "file": "body.smd",
+          "triangles": 923,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "head.smd",
+          "triangles": 2133,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "idle.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_cb_gen.smd",
+          "triangles": 6722,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_cb_off.smd",
+          "triangles": 5820,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_cb_std.smd",
+          "triangles": 5356,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_jb_gen.smd",
+          "triangles": 3341,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_jb_off.smd",
+          "triangles": 2599,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_jb_std.smd",
+          "triangles": 2213,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_sh_gen.smd",
+          "triangles": 3901,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_sh_off.smd",
+          "triangles": 2091,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_sh_std.smd",
+          "triangles": 1195,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "belt.smd",
+          "triangles": 5929,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "gear.smd",
+          "triangles": 5546,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "hand_bare.smd",
+          "triangles": 15728,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "hand_glove.smd",
+          "triangles": 2696,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "helmet.smd",
+          "triangles": 2078,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "knee.smd",
+          "triangles": 13060,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "knee_cb.smd",
+          "triangles": 13060,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "knee_jb.smd",
+          "triangles": 13260,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "vest.smd",
+          "triangles": 3220,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "phys.smd",
+          "triangles": 280,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rag.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        }
+      ],
+      "materials": 9,
+      "bodygroups": {
+        "belt": 2,
+        "gear": 2,
+        "helmet": 2,
+        "knee": 4,
+        "vest": 2,
+        "hands": 2,
+        "lowerbody": 9
+      },
+      "compiled": false
+    },
+    {
+      "variant": "humans_male_07_army_field",
+      "errors": [],
+      "mesh_tests": [
+        {
+          "file": "body.smd",
+          "triangles": 923,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "head.smd",
+          "triangles": 2061,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "idle.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_cb_gen.smd",
+          "triangles": 6722,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_cb_off.smd",
+          "triangles": 5820,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_cb_std.smd",
+          "triangles": 5356,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_jb_gen.smd",
+          "triangles": 3341,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_jb_off.smd",
+          "triangles": 2599,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_jb_std.smd",
+          "triangles": 2213,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_sh_gen.smd",
+          "triangles": 3901,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_sh_off.smd",
+          "triangles": 2091,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_sh_std.smd",
+          "triangles": 1195,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "belt.smd",
+          "triangles": 5929,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "gear.smd",
+          "triangles": 5546,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "hand_bare.smd",
+          "triangles": 15728,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "hand_glove.smd",
+          "triangles": 2696,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "helmet.smd",
+          "triangles": 2078,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "knee.smd",
+          "triangles": 9537,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "vest.smd",
+          "triangles": 3220,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "phys.smd",
+          "triangles": 280,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rag.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        }
+      ],
+      "materials": 9,
+      "bodygroups": {
+        "belt": 2,
+        "gear": 2,
+        "helmet": 2,
+        "knee": 2,
+        "vest": 2,
+        "hands": 2,
+        "lowerbody": 9
+      },
+      "compiled": false
+    },
+    {
+      "variant": "humans_male_09_army_field",
+      "errors": [],
+      "mesh_tests": [
+        {
+          "file": "body.smd",
+          "triangles": 923,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "head.smd",
+          "triangles": 2225,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "idle.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_cb_gen.smd",
+          "triangles": 6722,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_cb_off.smd",
+          "triangles": 5820,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_cb_std.smd",
+          "triangles": 5356,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_jb_gen.smd",
+          "triangles": 3341,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_jb_off.smd",
+          "triangles": 2599,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_jb_std.smd",
+          "triangles": 2213,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_sh_gen.smd",
+          "triangles": 3901,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_sh_off.smd",
+          "triangles": 2091,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "lo_sh_std.smd",
+          "triangles": 1195,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "belt.smd",
+          "triangles": 5929,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "gear.smd",
+          "triangles": 5546,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "hand_bare.smd",
+          "triangles": 15728,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "hand_glove.smd",
+          "triangles": 2696,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "helmet.smd",
+          "triangles": 2078,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "knee.smd",
+          "triangles": 9537,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "vest.smd",
+          "triangles": 3220,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "phys.smd",
+          "triangles": 280,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rag.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        }
+      ],
+      "materials": 9,
+      "bodygroups": {
+        "belt": 2,
+        "gear": 2,
+        "helmet": 2,
+        "knee": 2,
+        "vest": 2,
+        "hands": 2,
+        "lowerbody": 9
+      },
+      "compiled": false
+    },
+    {
+      "variant": "cyborgs_core_unified",
+      "errors": [],
+      "mesh_tests": [
+        {
+          "file": "idle.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "pa_body.smd",
+          "triangles": 39291,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "pa_goggles.smd",
+          "triangles": 10616,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "pa_helm.smd",
+          "triangles": 6460,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "phys.smd",
+          "triangles": 726,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "rag.smd",
+          "triangles": 0,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "ur_body.smd",
+          "triangles": 31217,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "ur_helm.smd",
+          "triangles": 1020,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "ur_power.smd",
+          "triangles": 8954,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "ur_radio.smd",
+          "triangles": 456,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "ur_sens.smd",
+          "triangles": 456,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "ur_svc.smd",
+          "triangles": 192,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "ur_term.smd",
+          "triangles": 516,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "wi_body.smd",
+          "triangles": 31217,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "wi_helm.smd",
+          "triangles": 1020,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "wi_power.smd",
+          "triangles": 8954,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "wi_radio.smd",
+          "triangles": 456,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "wi_sens.smd",
+          "triangles": 456,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "wi_svc.smd",
+          "triangles": 192,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "wi_term.smd",
+          "triangles": 516,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "wd_body.smd",
+          "triangles": 31217,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "wd_helm.smd",
+          "triangles": 1020,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "wd_power.smd",
+          "triangles": 8954,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "wd_radio.smd",
+          "triangles": 456,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "wd_sens.smd",
+          "triangles": 456,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "wd_svc.smd",
+          "triangles": 192,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        },
+        {
+          "file": "wd_term.smd",
+          "triangles": 516,
+          "bad_vertices_weights": 0,
+          "bad_unit_normals": 0
+        }
+      ],
+      "materials": 20,
+      "bodygroups": {
+        "configuration": 4,
+        "goggles": 2,
+        "helmet": 5,
+        "power": 4,
+        "radio": 4,
+        "sensors": 4,
+        "service": 4,
+        "terminal": 4
+      },
+      "compiled": false
+    }
+  ],
+  "errors": [],
+  "hashes_checked": false,
+  "compiled": false,
+  "game_accepted": false
+}
