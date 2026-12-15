@@ -1,0 +1,145 @@
+{
+  "iteration": "V05_STRUCTURAL_CAB_RAILS_AND_STAIRS",
+  "cab_lower_box_connected_to_frame": true,
+  "cab_plinth_top_m": 3.2,
+  "cab_entry_floor_m": 3.32,
+  "walkway_top_m": 2.2,
+  "walkway_width_m": 1.12,
+  "external_rail_height_m": 1.1,
+  "rail_max_nominal_post_spacing_m": 1.45,
+  "external_stairs": {
+    "flights": 2,
+    "steps_per_flight": 7,
+    "riser_m": 0.16,
+    "going_m": 0.28,
+    "tread_width_m": 1.0,
+    "landing_length_m": 2.16
+  },
+  "internal_stairs": {
+    "flights": 2,
+    "steps_per_flight": 5,
+    "riser_m": 0.177,
+    "going_m": 0.23,
+    "tread_width_m": 1.0,
+    "turn_landing_m": [
+      1.2,
+      1.1
+    ]
+  },
+  "entry_door_nominal_clear_width_m": 1.4,
+  "entry_door_nominal_clear_height_m": 2.3,
+  "entry_door_guardrail_crosses_opening": false,
+  "cab_source_characters_read_only_hashes_rechecked": 21,
+  "character_sources_modified": false,
+  "loco_includes_track": false,
+  "fit_only_characters_export": false,
+  "engineering_certification": false,
+  "native_compiler_executed": false,
+  "game_executed": false,
+  "dynamic_player_collision_and_walkthrough_pending": true,
+  "standing_actual_m07_on_landing": {
+    "M07_ENTRY_STANDING": {
+      "face": "m07",
+      "pose": "standing",
+      "hip_joint_m": [
+        -17.780000686645508,
+        -3.240000009536743,
+        3.319999933242798
+      ],
+      "eye_proxy_m": [
+        -17.698213577270508,
+        -3.2430479526519775,
+        5.026117324829102
+      ],
+      "eye_proxy_note": "QC m07 eye-height reference transformed by Head1; face-specific eye details not final",
+      "foot_mesh_min_z_m": 3.319999933242798,
+      "head_top_z_m": 5.148608684539795,
+      "part_bounds": {
+        "body": {
+          "min": [
+            -17.932100296020508,
+            -3.484651565551758,
+            4.315937042236328
+          ],
+          "max": [
+            -17.645231246948242,
+            -2.9955039024353027,
+            4.951707363128662
+          ]
+        },
+        "body_of": {
+          "min": [
+            -17.93427848815918,
+            -3.488609790802002,
+            4.216091632843018
+          ],
+          "max": [
+            -17.635452270507812,
+            -2.9965567588806152,
+            4.798279762268066
+          ]
+        },
+        "lo_jb_std": {
+          "min": [
+            -17.913850784301758,
+            -3.4198317527770996,
+            3.319999933242798
+          ],
+          "max": [
+            -17.59082794189453,
+            -3.0536177158355713,
+            4.36038875579834
+          ]
+        },
+        "head": {
+          "min": [
+            -17.888002395629883,
+            -3.333479642868042,
+            4.833637714385986
+          ],
+          "max": [
+            -17.637165069580078,
+            -3.1539247035980225,
+            5.148608684539795
+          ]
+        },
+        "hand_glove": {
+          "min": [
+            -17.860877990722656,
+            -3.4655637741088867,
+            4.038419723510742
+          ],
+          "max": [
+            -17.725486755371094,
+            -3.014425277709961,
+            4.260992050170898
+          ]
+        },
+        "belt": {
+          "min": [
+            -17.914928436279297,
+            -3.425954818725586,
+            4.385529518127441
+          ],
+          "max": [
+            -17.623477935791016,
+            -3.0545623302459717,
+            4.438870429992676
+          ]
+        },
+        "holster": {
+          "min": [
+            -17.883237838745117,
+            -3.4675846099853516,
+            4.250359058380127
+          ],
+          "max": [
+            -17.703161239624023,
+            -3.391348361968994,
+            4.497016906738281
+          ]
+        }
+      }
+    }
+  }
+}
