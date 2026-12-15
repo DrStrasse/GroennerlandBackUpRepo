@@ -1,3 +1,20 @@
+# V32 / V33 — SMD по обычным путям и готовые ZIP исходников
+
+| Версия | Открыть SMD в репозитории | Скачать ZIP |
+|---|---|---|
+| V32: 72 служебных низа + шлем с антенной V31 | [sources/v32/modelsrc](sources/v32/modelsrc) | [V32_CHANGED_SMD_named_paths.zip](compile/direct_smd_sources/V32_CHANGED_SMD_named_paths.zip) |
+| V33: 3 экспериментальных наколенника + QC/VRD | [sources/v33_experimental/modelsrc/humans/male_04/army/field](sources/v33_experimental/modelsrc/humans/male_04/army/field) | [V33_EXPERIMENT_SMD_QC_VRD.zip](compile/direct_smd_sources/V33_EXPERIMENT_SMD_QC_VRD.zip) |
+
+SMD лежат с нормальными именами (`lower_jackboots_plain.smd`, `part_knee_shoes.smd` и т. д.), без поиска по хешам. ZIP открываются обычным архиватором; установщик для получения SMD не нужен. Для ZIP на GitHub используйте **Download raw file**, а не скачивание Git LFS pointer.
+
+Это **изменённые части**, а не полные персонажи: остальные исходники/материалы берутся из [неизменённой базы V30 RC1](compile/v30_rc1/compile_test_v30_rc1.zip). [Инструкция V32](sources/v32/README.md), [инструкция V33](sources/v33_experimental/README.md), [SHA256 двух архивов](compile/direct_smd_sources/SHA256SUMS.txt).
+
+Для самостоятельной компиляции также сохранён уже подготовленный [комплект V32 + отдельный V33](compile/user_compile_kit_v1_bundle/groennerland_user_compile_kit_v1.zip) и [его инструкция](compile/user_compile_kit_v1_bundle/README_RU.md).
+
+**V33 — эксперимент, не принятый ремонт:** подкладка и ремни имеют известные дефекты. QC использует отдельное имя `groennerland/v33_experimental/...`; стабильные QC не заменены. **StudioMDL и игра здесь не запускались.** Старые V30/V31/V32 архивы и история сохранены без изменений. [Текущие ограничения](reports/v33/REPAIR_STATUS.md).
+
+---
+
 # V32 patch 1 — кромки сапог, веса и прежняя антенна V31
 
 - [Скачать накопительный патч поверх V30](compile/v32_patch1/cuffs_cumulative_patch_v32_1.zip) — Download raw file или Git LFS.

@@ -1,0 +1,23 @@
+{
+  "status": "VERIFIED_SOURCE_COMPILE_KIT_NOT_COMPILED",
+  "archive": "compile/user_compile_kit_v1_bundle/groennerland_user_compile_kit_v1.zip",
+  "bytes": 8810569,
+  "sha256": "bb924e7a8a54195863090a2ad0a74ec04ff7409a3522d1bf7670c620529d5f21",
+  "members": 20,
+  "all_archive_members_hash_verified": true,
+  "nested_experimental_payload_verified": true,
+  "stable_source_inputs_checked": 1403,
+  "stable_qc_dependency_validation_passed": 16,
+  "experimental_qcs": 1,
+  "dry_run_plans": {
+    "stable-service": 12,
+    "stable-all": 16,
+    "v33": 1
+  },
+  "unit_tests_passed": 9,
+  "base_archive_bundled": false,
+  "base_archive_required": "compile_test_v30_rc1.zip (213249166 bytes, pinned SHA in README)",
+  "compiler_executed": false,
+  "runtime_accepted": false,
+  "uploaded_or_published": false
+}

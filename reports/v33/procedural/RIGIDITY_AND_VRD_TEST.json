@@ -1,0 +1,1174 @@
+{
+  "scope": "Independent text roundtrip and length preservation. Not compiled/runtime.",
+  "helpers": [
+    "GroenKnee_Shoes_L",
+    "GroenKnee_Shoes_R",
+    "GroenKnee_Jack_L",
+    "GroenKnee_Jack_R"
+  ],
+  "stock_bones_unchanged": true,
+  "cases": [
+    {
+      "footwear": "shoes",
+      "pose": "rest",
+      "frame": 0,
+      "vrd_matrix_roundtrip_error": 8.106231689453125e-06,
+      "cup_edge_length_ratio_min": 0.999917250390049,
+      "cup_edge_length_ratio_max": 1.0000888232694516,
+      "pass": true
+    },
+    {
+      "footwear": "shoes",
+      "pose": "left_step",
+      "frame": 0,
+      "vrd_matrix_roundtrip_error": 8.106231689453125e-06,
+      "cup_edge_length_ratio_min": 0.9999198960775678,
+      "cup_edge_length_ratio_max": 1.0000876119910835,
+      "pass": true
+    },
+    {
+      "footwear": "shoes",
+      "pose": "left_step",
+      "frame": 1,
+      "vrd_matrix_roundtrip_error": 2.9087066650390625e-05,
+      "cup_edge_length_ratio_min": 0.999920970290219,
+      "cup_edge_length_ratio_max": 1.000075979613346,
+      "pass": true
+    },
+    {
+      "footwear": "shoes",
+      "pose": "left_step",
+      "frame": 2,
+      "vrd_matrix_roundtrip_error": 7.2479248046875e-05,
+      "cup_edge_length_ratio_min": 0.999920970290219,
+      "cup_edge_length_ratio_max": 1.0001005963955432,
+      "pass": true
+    },
+    {
+      "footwear": "shoes",
+      "pose": "left_step",
+      "frame": 3,
+      "vrd_matrix_roundtrip_error": 6.389617919921875e-05,
+      "cup_edge_length_ratio_min": 0.999920970290219,
+      "cup_edge_length_ratio_max": 1.0000719590169458,
+      "pass": true
+    },
+    {
+      "footwear": "shoes",
+      "pose": "left_step",
+      "frame": 4,
+      "vrd_matrix_roundtrip_error": 5.626678466796875e-05,
+      "cup_edge_length_ratio_min": 0.999896453102957,
+      "cup_edge_length_ratio_max": 1.000103494885664,
+      "pass": true
+    },
+    {
+      "footwear": "shoes",
+      "pose": "left_step",
+      "frame": 5,
+      "vrd_matrix_roundtrip_error": 6.389617919921875e-05,
+      "cup_edge_length_ratio_min": 0.999920970290219,
+      "cup_edge_length_ratio_max": 1.0000719590169458,
+      "pass": true
+    },
+    {
+      "footwear": "shoes",
+      "pose": "left_step",
+      "frame": 6,
+      "vrd_matrix_roundtrip_error": 7.2479248046875e-05,
+      "cup_edge_length_ratio_min": 0.999920970290219,
+      "cup_edge_length_ratio_max": 1.0001005963955432,
+      "pass": true
+    },
+    {
+      "footwear": "shoes",
+      "pose": "left_step",
+      "frame": 7,
+      "vrd_matrix_roundtrip_error": 2.9087066650390625e-05,
+      "cup_edge_length_ratio_min": 0.999920970290219,
+      "cup_edge_length_ratio_max": 1.000075979613346,
+      "pass": true
+    },
+    {
+      "footwear": "shoes",
+      "pose": "left_step",
+      "frame": 8,
+      "vrd_matrix_roundtrip_error": 8.106231689453125e-06,
+      "cup_edge_length_ratio_min": 0.9999198960775678,
+      "cup_edge_length_ratio_max": 1.0000876119910835,
+      "pass": true
+    },
+    {
+      "footwear": "shoes",
+      "pose": "right_step",
+      "frame": 0,
+      "vrd_matrix_roundtrip_error": 8.106231689453125e-06,
+      "cup_edge_length_ratio_min": 0.9999198960775678,
+      "cup_edge_length_ratio_max": 1.0000876119910835,
+      "pass": true
+    },
+    {
+      "footwear": "shoes",
+      "pose": "right_step",
+      "frame": 1,
+      "vrd_matrix_roundtrip_error": 1.5735626220703125e-05,
+      "cup_edge_length_ratio_min": 0.9999185207050891,
+      "cup_edge_length_ratio_max": 1.0001117308939764,
+      "pass": true
+    },
+    {
+      "footwear": "shoes",
+      "pose": "right_step",
+      "frame": 2,
+      "vrd_matrix_roundtrip_error": 2.09808349609375e-05,
+      "cup_edge_length_ratio_min": 0.9999198960775678,
+      "cup_edge_length_ratio_max": 1.0000876119910835,
+      "pass": true
+    },
+    {
+      "footwear": "shoes",
+      "pose": "right_step",
+      "frame": 3,
+      "vrd_matrix_roundtrip_error": 3.719329833984375e-05,
+      "cup_edge_length_ratio_min": 0.9999198960775678,
+      "cup_edge_length_ratio_max": 1.0000876119910835,
+      "pass": true
+    },
+    {
+      "footwear": "shoes",
+      "pose": "right_step",
+      "frame": 4,
+      "vrd_matrix_roundtrip_error": 4.00543212890625e-05,
+      "cup_edge_length_ratio_min": 0.9999071041564305,
+      "cup_edge_length_ratio_max": 1.0000987460532664,
+      "pass": true
+    },
+    {
+      "footwear": "shoes",
+      "pose": "right_step",
+      "frame": 5,
+      "vrd_matrix_roundtrip_error": 3.719329833984375e-05,
+      "cup_edge_length_ratio_min": 0.9999198960775678,
+      "cup_edge_length_ratio_max": 1.0000876119910835,
+      "pass": true
+    },
+    {
+      "footwear": "shoes",
+      "pose": "right_step",
+      "frame": 6,
+      "vrd_matrix_roundtrip_error": 2.09808349609375e-05,
+      "cup_edge_length_ratio_min": 0.9999198960775678,
+      "cup_edge_length_ratio_max": 1.0000876119910835,
+      "pass": true
+    },
+    {
+      "footwear": "shoes",
+      "pose": "right_step",
+      "frame": 7,
+      "vrd_matrix_roundtrip_error": 1.5735626220703125e-05,
+      "cup_edge_length_ratio_min": 0.9999185207050891,
+      "cup_edge_length_ratio_max": 1.0001117308939764,
+      "pass": true
+    },
+    {
+      "footwear": "shoes",
+      "pose": "right_step",
+      "frame": 8,
+      "vrd_matrix_roundtrip_error": 8.106231689453125e-06,
+      "cup_edge_length_ratio_min": 0.9999198960775678,
+      "cup_edge_length_ratio_max": 1.0000876119910835,
+      "pass": true
+    },
+    {
+      "footwear": "shoes",
+      "pose": "crouch",
+      "frame": 0,
+      "vrd_matrix_roundtrip_error": 8.106231689453125e-06,
+      "cup_edge_length_ratio_min": 0.9999198960775678,
+      "cup_edge_length_ratio_max": 1.0000876119910835,
+      "pass": true
+    },
+    {
+      "footwear": "shoes",
+      "pose": "crouch",
+      "frame": 1,
+      "vrd_matrix_roundtrip_error": 5.817413330078125e-05,
+      "cup_edge_length_ratio_min": 0.9999186226474148,
+      "cup_edge_length_ratio_max": 1.0001009786644806,
+      "pass": true
+    },
+    {
+      "footwear": "shoes",
+      "pose": "crouch",
+      "frame": 2,
+      "vrd_matrix_roundtrip_error": 8.7738037109375e-05,
+      "cup_edge_length_ratio_min": 0.9999090339935695,
+      "cup_edge_length_ratio_max": 1.000099771936747,
+      "pass": true
+    },
+    {
+      "footwear": "shoes",
+      "pose": "crouch",
+      "frame": 3,
+      "vrd_matrix_roundtrip_error": 0.000110626220703125,
+      "cup_edge_length_ratio_min": 0.9999152627708213,
+      "cup_edge_length_ratio_max": 1.0000790543224731,
+      "pass": false
+    },
+    {
+      "footwear": "shoes",
+      "pose": "crouch",
+      "frame": 4,
+      "vrd_matrix_roundtrip_error": 3.62396240234375e-05,
+      "cup_edge_length_ratio_min": 0.9999178426538342,
+      "cup_edge_length_ratio_max": 1.000081200477953,
+      "pass": true
+    },
+    {
+      "footwear": "shoes",
+      "pose": "crouch",
+      "frame": 5,
+      "vrd_matrix_roundtrip_error": 0.000110626220703125,
+      "cup_edge_length_ratio_min": 0.9999152627708213,
+      "cup_edge_length_ratio_max": 1.0000790543224731,
+      "pass": false
+    },
+    {
+      "footwear": "shoes",
+      "pose": "crouch",
+      "frame": 6,
+      "vrd_matrix_roundtrip_error": 8.7738037109375e-05,
+      "cup_edge_length_ratio_min": 0.9999090339935695,
+      "cup_edge_length_ratio_max": 1.000099771936747,
+      "pass": true
+    },
+    {
+      "footwear": "shoes",
+      "pose": "crouch",
+      "frame": 7,
+      "vrd_matrix_roundtrip_error": 5.817413330078125e-05,
+      "cup_edge_length_ratio_min": 0.9999186226474148,
+      "cup_edge_length_ratio_max": 1.0001009786644806,
+      "pass": true
+    },
+    {
+      "footwear": "shoes",
+      "pose": "crouch",
+      "frame": 8,
+      "vrd_matrix_roundtrip_error": 8.106231689453125e-06,
+      "cup_edge_length_ratio_min": 0.9999198960775678,
+      "cup_edge_length_ratio_max": 1.0000876119910835,
+      "pass": true
+    },
+    {
+      "footwear": "shoes",
+      "pose": "kneel",
+      "frame": 0,
+      "vrd_matrix_roundtrip_error": 8.106231689453125e-06,
+      "cup_edge_length_ratio_min": 0.9999198960775678,
+      "cup_edge_length_ratio_max": 1.0000876119910835,
+      "pass": true
+    },
+    {
+      "footwear": "shoes",
+      "pose": "kneel",
+      "frame": 1,
+      "vrd_matrix_roundtrip_error": 0.00018215179443359375,
+      "cup_edge_length_ratio_min": 0.9999039241857871,
+      "cup_edge_length_ratio_max": 1.0000922026098986,
+      "pass": false
+    },
+    {
+      "footwear": "shoes",
+      "pose": "kneel",
+      "frame": 2,
+      "vrd_matrix_roundtrip_error": 4.00543212890625e-05,
+      "cup_edge_length_ratio_min": 0.9999212521935067,
+      "cup_edge_length_ratio_max": 1.000113045791632,
+      "pass": true
+    },
+    {
+      "footwear": "shoes",
+      "pose": "kneel",
+      "frame": 3,
+      "vrd_matrix_roundtrip_error": 4.1961669921875e-05,
+      "cup_edge_length_ratio_min": 0.9999429500772238,
+      "cup_edge_length_ratio_max": 1.0000616701254272,
+      "pass": true
+    },
+    {
+      "footwear": "shoes",
+      "pose": "kneel",
+      "frame": 4,
+      "vrd_matrix_roundtrip_error": 5.340576171875e-05,
+      "cup_edge_length_ratio_min": 0.9999052405244188,
+      "cup_edge_length_ratio_max": 1.0001114267368922,
+      "pass": true
+    },
+    {
+      "footwear": "shoes",
+      "pose": "kneel",
+      "frame": 5,
+      "vrd_matrix_roundtrip_error": 4.1961669921875e-05,
+      "cup_edge_length_ratio_min": 0.9999429500772238,
+      "cup_edge_length_ratio_max": 1.0000616701254272,
+      "pass": true
+    },
+    {
+      "footwear": "shoes",
+      "pose": "kneel",
+      "frame": 6,
+      "vrd_matrix_roundtrip_error": 4.00543212890625e-05,
+      "cup_edge_length_ratio_min": 0.9999212521935067,
+      "cup_edge_length_ratio_max": 1.000113045791632,
+      "pass": true
+    },
+    {
+      "footwear": "shoes",
+      "pose": "kneel",
+      "frame": 7,
+      "vrd_matrix_roundtrip_error": 0.00018215179443359375,
+      "cup_edge_length_ratio_min": 0.9999039241857871,
+      "cup_edge_length_ratio_max": 1.0000922026098986,
+      "pass": false
+    },
+    {
+      "footwear": "shoes",
+      "pose": "kneel",
+      "frame": 8,
+      "vrd_matrix_roundtrip_error": 8.106231689453125e-06,
+      "cup_edge_length_ratio_min": 0.9999198960775678,
+      "cup_edge_length_ratio_max": 1.0000876119910835,
+      "pass": true
+    },
+    {
+      "footwear": "shoes",
+      "pose": "heldout_0",
+      "frame": 0,
+      "vrd_matrix_roundtrip_error": 4.57763671875e-05,
+      "cup_edge_length_ratio_min": 0.9999498208104395,
+      "cup_edge_length_ratio_max": 1.0000940495764943,
+      "pass": true
+    },
+    {
+      "footwear": "shoes",
+      "pose": "heldout_1",
+      "frame": 0,
+      "vrd_matrix_roundtrip_error": 4.57763671875e-05,
+      "cup_edge_length_ratio_min": 0.9999375173068554,
+      "cup_edge_length_ratio_max": 1.0000710198232083,
+      "pass": true
+    },
+    {
+      "footwear": "shoes",
+      "pose": "heldout_2",
+      "frame": 0,
+      "vrd_matrix_roundtrip_error": 7.05718994140625e-05,
+      "cup_edge_length_ratio_min": 0.9999192151176587,
+      "cup_edge_length_ratio_max": 1.0000729100779207,
+      "pass": true
+    },
+    {
+      "footwear": "shoes",
+      "pose": "heldout_3",
+      "frame": 0,
+      "vrd_matrix_roundtrip_error": 5.7220458984375e-05,
+      "cup_edge_length_ratio_min": 0.999929659816254,
+      "cup_edge_length_ratio_max": 1.00009483252584,
+      "pass": true
+    },
+    {
+      "footwear": "shoes",
+      "pose": "heldout_4",
+      "frame": 0,
+      "vrd_matrix_roundtrip_error": 6.341934204101562e-05,
+      "cup_edge_length_ratio_min": 0.999931319796305,
+      "cup_edge_length_ratio_max": 1.0000704461286762,
+      "pass": true
+    },
+    {
+      "footwear": "shoes",
+      "pose": "heldout_5",
+      "frame": 0,
+      "vrd_matrix_roundtrip_error": 4.76837158203125e-05,
+      "cup_edge_length_ratio_min": 0.9999003830210177,
+      "cup_edge_length_ratio_max": 1.0000914523860185,
+      "pass": true
+    },
+    {
+      "footwear": "jackboots",
+      "pose": "rest",
+      "frame": 0,
+      "vrd_matrix_roundtrip_error": 8.106231689453125e-06,
+      "cup_edge_length_ratio_min": 0.999924204731833,
+      "cup_edge_length_ratio_max": 1.0000958546976166,
+      "pass": true
+    },
+    {
+      "footwear": "jackboots",
+      "pose": "left_step",
+      "frame": 0,
+      "vrd_matrix_roundtrip_error": 8.106231689453125e-06,
+      "cup_edge_length_ratio_min": 0.999924204731833,
+      "cup_edge_length_ratio_max": 1.0000958546976166,
+      "pass": true
+    },
+    {
+      "footwear": "jackboots",
+      "pose": "left_step",
+      "frame": 1,
+      "vrd_matrix_roundtrip_error": 2.9087066650390625e-05,
+      "cup_edge_length_ratio_min": 0.999924204731833,
+      "cup_edge_length_ratio_max": 1.0000958546976166,
+      "pass": true
+    },
+    {
+      "footwear": "jackboots",
+      "pose": "left_step",
+      "frame": 2,
+      "vrd_matrix_roundtrip_error": 7.2479248046875e-05,
+      "cup_edge_length_ratio_min": 0.999918940809619,
+      "cup_edge_length_ratio_max": 1.0000958546976166,
+      "pass": true
+    },
+    {
+      "footwear": "jackboots",
+      "pose": "left_step",
+      "frame": 3,
+      "vrd_matrix_roundtrip_error": 6.389617919921875e-05,
+      "cup_edge_length_ratio_min": 0.9999051702079589,
+      "cup_edge_length_ratio_max": 1.0000958546976166,
+      "pass": true
+    },
+    {
+      "footwear": "jackboots",
+      "pose": "left_step",
+      "frame": 4,
+      "vrd_matrix_roundtrip_error": 5.626678466796875e-05,
+      "cup_edge_length_ratio_min": 0.999924204731833,
+      "cup_edge_length_ratio_max": 1.0000958546976166,
+      "pass": true
+    },
+    {
+      "footwear": "jackboots",
+      "pose": "left_step",
+      "frame": 5,
+      "vrd_matrix_roundtrip_error": 6.389617919921875e-05,
+      "cup_edge_length_ratio_min": 0.9999051702079589,
+      "cup_edge_length_ratio_max": 1.0000958546976166,
+      "pass": true
+    },
+    {
+      "footwear": "jackboots",
+      "pose": "left_step",
+      "frame": 6,
+      "vrd_matrix_roundtrip_error": 7.2479248046875e-05,
+      "cup_edge_length_ratio_min": 0.999918940809619,
+      "cup_edge_length_ratio_max": 1.0000958546976166,
+      "pass": true
+    },
+    {
+      "footwear": "jackboots",
+      "pose": "left_step",
+      "frame": 7,
+      "vrd_matrix_roundtrip_error": 2.9087066650390625e-05,
+      "cup_edge_length_ratio_min": 0.999924204731833,
+      "cup_edge_length_ratio_max": 1.0000958546976166,
+      "pass": true
+    },
+    {
+      "footwear": "jackboots",
+      "pose": "left_step",
+      "frame": 8,
+      "vrd_matrix_roundtrip_error": 8.106231689453125e-06,
+      "cup_edge_length_ratio_min": 0.999924204731833,
+      "cup_edge_length_ratio_max": 1.0000958546976166,
+      "pass": true
+    },
+    {
+      "footwear": "jackboots",
+      "pose": "right_step",
+      "frame": 0,
+      "vrd_matrix_roundtrip_error": 8.106231689453125e-06,
+      "cup_edge_length_ratio_min": 0.999924204731833,
+      "cup_edge_length_ratio_max": 1.0000958546976166,
+      "pass": true
+    },
+    {
+      "footwear": "jackboots",
+      "pose": "right_step",
+      "frame": 1,
+      "vrd_matrix_roundtrip_error": 1.5735626220703125e-05,
+      "cup_edge_length_ratio_min": 0.9999383942787041,
+      "cup_edge_length_ratio_max": 1.000054462796863,
+      "pass": true
+    },
+    {
+      "footwear": "jackboots",
+      "pose": "right_step",
+      "frame": 2,
+      "vrd_matrix_roundtrip_error": 2.09808349609375e-05,
+      "cup_edge_length_ratio_min": 0.9999383942787041,
+      "cup_edge_length_ratio_max": 1.000054462796863,
+      "pass": true
+    },
+    {
+      "footwear": "jackboots",
+      "pose": "right_step",
+      "frame": 3,
+      "vrd_matrix_roundtrip_error": 3.719329833984375e-05,
+      "cup_edge_length_ratio_min": 0.9999118118788918,
+      "cup_edge_length_ratio_max": 1.0000709562468506,
+      "pass": true
+    },
+    {
+      "footwear": "jackboots",
+      "pose": "right_step",
+      "frame": 4,
+      "vrd_matrix_roundtrip_error": 4.00543212890625e-05,
+      "cup_edge_length_ratio_min": 0.9999383942787041,
+      "cup_edge_length_ratio_max": 1.0000804923972795,
+      "pass": true
+    },
+    {
+      "footwear": "jackboots",
+      "pose": "right_step",
+      "frame": 5,
+      "vrd_matrix_roundtrip_error": 3.719329833984375e-05,
+      "cup_edge_length_ratio_min": 0.9999118118788918,
+      "cup_edge_length_ratio_max": 1.0000709562468506,
+      "pass": true
+    },
+    {
+      "footwear": "jackboots",
+      "pose": "right_step",
+      "frame": 6,
+      "vrd_matrix_roundtrip_error": 2.09808349609375e-05,
+      "cup_edge_length_ratio_min": 0.9999383942787041,
+      "cup_edge_length_ratio_max": 1.000054462796863,
+      "pass": true
+    },
+    {
+      "footwear": "jackboots",
+      "pose": "right_step",
+      "frame": 7,
+      "vrd_matrix_roundtrip_error": 1.5735626220703125e-05,
+      "cup_edge_length_ratio_min": 0.9999383942787041,
+      "cup_edge_length_ratio_max": 1.000054462796863,
+      "pass": true
+    },
+    {
+      "footwear": "jackboots",
+      "pose": "right_step",
+      "frame": 8,
+      "vrd_matrix_roundtrip_error": 8.106231689453125e-06,
+      "cup_edge_length_ratio_min": 0.999924204731833,
+      "cup_edge_length_ratio_max": 1.0000958546976166,
+      "pass": true
+    },
+    {
+      "footwear": "jackboots",
+      "pose": "crouch",
+      "frame": 0,
+      "vrd_matrix_roundtrip_error": 8.106231689453125e-06,
+      "cup_edge_length_ratio_min": 0.999924204731833,
+      "cup_edge_length_ratio_max": 1.0000958546976166,
+      "pass": true
+    },
+    {
+      "footwear": "jackboots",
+      "pose": "crouch",
+      "frame": 1,
+      "vrd_matrix_roundtrip_error": 5.817413330078125e-05,
+      "cup_edge_length_ratio_min": 0.9999367508765004,
+      "cup_edge_length_ratio_max": 1.000099097619263,
+      "pass": true
+    },
+    {
+      "footwear": "jackboots",
+      "pose": "crouch",
+      "frame": 2,
+      "vrd_matrix_roundtrip_error": 8.7738037109375e-05,
+      "cup_edge_length_ratio_min": 0.9999265920347584,
+      "cup_edge_length_ratio_max": 1.00006962242583,
+      "pass": true
+    },
+    {
+      "footwear": "jackboots",
+      "pose": "crouch",
+      "frame": 3,
+      "vrd_matrix_roundtrip_error": 0.000110626220703125,
+      "cup_edge_length_ratio_min": 0.9999371873011825,
+      "cup_edge_length_ratio_max": 1.0000685980043937,
+      "pass": false
+    },
+    {
+      "footwear": "jackboots",
+      "pose": "crouch",
+      "frame": 4,
+      "vrd_matrix_roundtrip_error": 3.62396240234375e-05,
+      "cup_edge_length_ratio_min": 0.999923614539916,
+      "cup_edge_length_ratio_max": 1.0000942132557165,
+      "pass": true
+    },
+    {
+      "footwear": "jackboots",
+      "pose": "crouch",
+      "frame": 5,
+      "vrd_matrix_roundtrip_error": 0.000110626220703125,
+      "cup_edge_length_ratio_min": 0.9999371873011825,
+      "cup_edge_length_ratio_max": 1.0000685980043937,
+      "pass": false
+    },
+    {
+      "footwear": "jackboots",
+      "pose": "crouch",
+      "frame": 6,
+      "vrd_matrix_roundtrip_error": 8.7738037109375e-05,
+      "cup_edge_length_ratio_min": 0.9999265920347584,
+      "cup_edge_length_ratio_max": 1.00006962242583,
+      "pass": true
+    },
+    {
+      "footwear": "jackboots",
+      "pose": "crouch",
+      "frame": 7,
+      "vrd_matrix_roundtrip_error": 5.817413330078125e-05,
+      "cup_edge_length_ratio_min": 0.9999367508765004,
+      "cup_edge_length_ratio_max": 1.000099097619263,
+      "pass": true
+    },
+    {
+      "footwear": "jackboots",
+      "pose": "crouch",
+      "frame": 8,
+      "vrd_matrix_roundtrip_error": 8.106231689453125e-06,
+      "cup_edge_length_ratio_min": 0.999924204731833,
+      "cup_edge_length_ratio_max": 1.0000958546976166,
+      "pass": true
+    },
+    {
+      "footwear": "jackboots",
+      "pose": "kneel",
+      "frame": 0,
+      "vrd_matrix_roundtrip_error": 8.106231689453125e-06,
+      "cup_edge_length_ratio_min": 0.999924204731833,
+      "cup_edge_length_ratio_max": 1.0000958546976166,
+      "pass": true
+    },
+    {
+      "footwear": "jackboots",
+      "pose": "kneel",
+      "frame": 1,
+      "vrd_matrix_roundtrip_error": 0.00018215179443359375,
+      "cup_edge_length_ratio_min": 0.9999257041253768,
+      "cup_edge_length_ratio_max": 1.0000898169555428,
+      "pass": false
+    },
+    {
+      "footwear": "jackboots",
+      "pose": "kneel",
+      "frame": 2,
+      "vrd_matrix_roundtrip_error": 4.00543212890625e-05,
+      "cup_edge_length_ratio_min": 0.9999204858711855,
+      "cup_edge_length_ratio_max": 1.0000998520467481,
+      "pass": true
+    },
+    {
+      "footwear": "jackboots",
+      "pose": "kneel",
+      "frame": 3,
+      "vrd_matrix_roundtrip_error": 4.1961669921875e-05,
+      "cup_edge_length_ratio_min": 0.9999178854368354,
+      "cup_edge_length_ratio_max": 1.0000759692250165,
+      "pass": true
+    },
+    {
+      "footwear": "jackboots",
+      "pose": "kneel",
+      "frame": 4,
+      "vrd_matrix_roundtrip_error": 5.340576171875e-05,
+      "cup_edge_length_ratio_min": 0.9998966063487265,
+      "cup_edge_length_ratio_max": 1.0000853240087857,
+      "pass": true
+    },
+    {
+      "footwear": "jackboots",
+      "pose": "kneel",
+      "frame": 5,
+      "vrd_matrix_roundtrip_error": 4.1961669921875e-05,
+      "cup_edge_length_ratio_min": 0.9999178854368354,
+      "cup_edge_length_ratio_max": 1.0000759692250165,
+      "pass": true
+    },
+    {
+      "footwear": "jackboots",
+      "pose": "kneel",
+      "frame": 6,
+      "vrd_matrix_roundtrip_error": 4.00543212890625e-05,
+      "cup_edge_length_ratio_min": 0.9999204858711855,
+      "cup_edge_length_ratio_max": 1.0000998520467481,
+      "pass": true
+    },
+    {
+      "footwear": "jackboots",
+      "pose": "kneel",
+      "frame": 7,
+      "vrd_matrix_roundtrip_error": 0.00018215179443359375,
+      "cup_edge_length_ratio_min": 0.9999257041253768,
+      "cup_edge_length_ratio_max": 1.0000898169555428,
+      "pass": false
+    },
+    {
+      "footwear": "jackboots",
+      "pose": "kneel",
+      "frame": 8,
+      "vrd_matrix_roundtrip_error": 8.106231689453125e-06,
+      "cup_edge_length_ratio_min": 0.999924204731833,
+      "cup_edge_length_ratio_max": 1.0000958546976166,
+      "pass": true
+    },
+    {
+      "footwear": "jackboots",
+      "pose": "heldout_0",
+      "frame": 0,
+      "vrd_matrix_roundtrip_error": 4.57763671875e-05,
+      "cup_edge_length_ratio_min": 0.9999505077528893,
+      "cup_edge_length_ratio_max": 1.0000351038338395,
+      "pass": true
+    },
+    {
+      "footwear": "jackboots",
+      "pose": "heldout_1",
+      "frame": 0,
+      "vrd_matrix_roundtrip_error": 4.57763671875e-05,
+      "cup_edge_length_ratio_min": 0.999936324657788,
+      "cup_edge_length_ratio_max": 1.0000623720302038,
+      "pass": true
+    },
+    {
+      "footwear": "jackboots",
+      "pose": "heldout_2",
+      "frame": 0,
+      "vrd_matrix_roundtrip_error": 7.05718994140625e-05,
+      "cup_edge_length_ratio_min": 0.9999556494684764,
+      "cup_edge_length_ratio_max": 1.000070312316653,
+      "pass": true
+    },
+    {
+      "footwear": "jackboots",
+      "pose": "heldout_3",
+      "frame": 0,
+      "vrd_matrix_roundtrip_error": 5.7220458984375e-05,
+      "cup_edge_length_ratio_min": 0.9999235165347393,
+      "cup_edge_length_ratio_max": 1.0000522710073079,
+      "pass": true
+    },
+    {
+      "footwear": "jackboots",
+      "pose": "heldout_4",
+      "frame": 0,
+      "vrd_matrix_roundtrip_error": 6.341934204101562e-05,
+      "cup_edge_length_ratio_min": 0.9999583475037853,
+      "cup_edge_length_ratio_max": 1.0000500144209272,
+      "pass": true
+    },
+    {
+      "footwear": "jackboots",
+      "pose": "heldout_5",
+      "frame": 0,
+      "vrd_matrix_roundtrip_error": 4.76837158203125e-05,
+      "cup_edge_length_ratio_min": 0.9998816575691677,
+      "cup_edge_length_ratio_max": 1.0000880975685897,
+      "pass": true
+    },
+    {
+      "footwear": "combatboots",
+      "pose": "rest",
+      "frame": 0,
+      "vrd_matrix_roundtrip_error": 8.106231689453125e-06,
+      "cup_edge_length_ratio_min": 0.999917250390049,
+      "cup_edge_length_ratio_max": 1.0000888232694516,
+      "pass": true
+    },
+    {
+      "footwear": "combatboots",
+      "pose": "left_step",
+      "frame": 0,
+      "vrd_matrix_roundtrip_error": 8.106231689453125e-06,
+      "cup_edge_length_ratio_min": 0.9999198960775678,
+      "cup_edge_length_ratio_max": 1.0000876119910835,
+      "pass": true
+    },
+    {
+      "footwear": "combatboots",
+      "pose": "left_step",
+      "frame": 1,
+      "vrd_matrix_roundtrip_error": 2.9087066650390625e-05,
+      "cup_edge_length_ratio_min": 0.999920970290219,
+      "cup_edge_length_ratio_max": 1.000075979613346,
+      "pass": true
+    },
+    {
+      "footwear": "combatboots",
+      "pose": "left_step",
+      "frame": 2,
+      "vrd_matrix_roundtrip_error": 7.2479248046875e-05,
+      "cup_edge_length_ratio_min": 0.999920970290219,
+      "cup_edge_length_ratio_max": 1.0001005963955432,
+      "pass": true
+    },
+    {
+      "footwear": "combatboots",
+      "pose": "left_step",
+      "frame": 3,
+      "vrd_matrix_roundtrip_error": 6.389617919921875e-05,
+      "cup_edge_length_ratio_min": 0.999920970290219,
+      "cup_edge_length_ratio_max": 1.0000719590169458,
+      "pass": true
+    },
+    {
+      "footwear": "combatboots",
+      "pose": "left_step",
+      "frame": 4,
+      "vrd_matrix_roundtrip_error": 5.626678466796875e-05,
+      "cup_edge_length_ratio_min": 0.999896453102957,
+      "cup_edge_length_ratio_max": 1.000103494885664,
+      "pass": true
+    },
+    {
+      "footwear": "combatboots",
+      "pose": "left_step",
+      "frame": 5,
+      "vrd_matrix_roundtrip_error": 6.389617919921875e-05,
+      "cup_edge_length_ratio_min": 0.999920970290219,
+      "cup_edge_length_ratio_max": 1.0000719590169458,
+      "pass": true
+    },
+    {
+      "footwear": "combatboots",
+      "pose": "left_step",
+      "frame": 6,
+      "vrd_matrix_roundtrip_error": 7.2479248046875e-05,
+      "cup_edge_length_ratio_min": 0.999920970290219,
+      "cup_edge_length_ratio_max": 1.0001005963955432,
+      "pass": true
+    },
+    {
+      "footwear": "combatboots",
+      "pose": "left_step",
+      "frame": 7,
+      "vrd_matrix_roundtrip_error": 2.9087066650390625e-05,
+      "cup_edge_length_ratio_min": 0.999920970290219,
+      "cup_edge_length_ratio_max": 1.000075979613346,
+      "pass": true
+    },
+    {
+      "footwear": "combatboots",
+      "pose": "left_step",
+      "frame": 8,
+      "vrd_matrix_roundtrip_error": 8.106231689453125e-06,
+      "cup_edge_length_ratio_min": 0.9999198960775678,
+      "cup_edge_length_ratio_max": 1.0000876119910835,
+      "pass": true
+    },
+    {
+      "footwear": "combatboots",
+      "pose": "right_step",
+      "frame": 0,
+      "vrd_matrix_roundtrip_error": 8.106231689453125e-06,
+      "cup_edge_length_ratio_min": 0.9999198960775678,
+      "cup_edge_length_ratio_max": 1.0000876119910835,
+      "pass": true
+    },
+    {
+      "footwear": "combatboots",
+      "pose": "right_step",
+      "frame": 1,
+      "vrd_matrix_roundtrip_error": 1.5735626220703125e-05,
+      "cup_edge_length_ratio_min": 0.9999185207050891,
+      "cup_edge_length_ratio_max": 1.0001117308939764,
+      "pass": true
+    },
+    {
+      "footwear": "combatboots",
+      "pose": "right_step",
+      "frame": 2,
+      "vrd_matrix_roundtrip_error": 2.09808349609375e-05,
+      "cup_edge_length_ratio_min": 0.9999198960775678,
+      "cup_edge_length_ratio_max": 1.0000876119910835,
+      "pass": true
+    },
+    {
+      "footwear": "combatboots",
+      "pose": "right_step",
+      "frame": 3,
+      "vrd_matrix_roundtrip_error": 3.719329833984375e-05,
+      "cup_edge_length_ratio_min": 0.9999198960775678,
+      "cup_edge_length_ratio_max": 1.0000876119910835,
+      "pass": true
+    },
+    {
+      "footwear": "combatboots",
+      "pose": "right_step",
+      "frame": 4,
+      "vrd_matrix_roundtrip_error": 4.00543212890625e-05,
+      "cup_edge_length_ratio_min": 0.9999071041564305,
+      "cup_edge_length_ratio_max": 1.0000987460532664,
+      "pass": true
+    },
+    {
+      "footwear": "combatboots",
+      "pose": "right_step",
+      "frame": 5,
+      "vrd_matrix_roundtrip_error": 3.719329833984375e-05,
+      "cup_edge_length_ratio_min": 0.9999198960775678,
+      "cup_edge_length_ratio_max": 1.0000876119910835,
+      "pass": true
+    },
+    {
+      "footwear": "combatboots",
+      "pose": "right_step",
+      "frame": 6,
+      "vrd_matrix_roundtrip_error": 2.09808349609375e-05,
+      "cup_edge_length_ratio_min": 0.9999198960775678,
+      "cup_edge_length_ratio_max": 1.0000876119910835,
+      "pass": true
+    },
+    {
+      "footwear": "combatboots",
+      "pose": "right_step",
+      "frame": 7,
+      "vrd_matrix_roundtrip_error": 1.5735626220703125e-05,
+      "cup_edge_length_ratio_min": 0.9999185207050891,
+      "cup_edge_length_ratio_max": 1.0001117308939764,
+      "pass": true
+    },
+    {
+      "footwear": "combatboots",
+      "pose": "right_step",
+      "frame": 8,
+      "vrd_matrix_roundtrip_error": 8.106231689453125e-06,
+      "cup_edge_length_ratio_min": 0.9999198960775678,
+      "cup_edge_length_ratio_max": 1.0000876119910835,
+      "pass": true
+    },
+    {
+      "footwear": "combatboots",
+      "pose": "crouch",
+      "frame": 0,
+      "vrd_matrix_roundtrip_error": 8.106231689453125e-06,
+      "cup_edge_length_ratio_min": 0.9999198960775678,
+      "cup_edge_length_ratio_max": 1.0000876119910835,
+      "pass": true
+    },
+    {
+      "footwear": "combatboots",
+      "pose": "crouch",
+      "frame": 1,
+      "vrd_matrix_roundtrip_error": 5.817413330078125e-05,
+      "cup_edge_length_ratio_min": 0.9999186226474148,
+      "cup_edge_length_ratio_max": 1.0001009786644806,
+      "pass": true
+    },
+    {
+      "footwear": "combatboots",
+      "pose": "crouch",
+      "frame": 2,
+      "vrd_matrix_roundtrip_error": 8.7738037109375e-05,
+      "cup_edge_length_ratio_min": 0.9999090339935695,
+      "cup_edge_length_ratio_max": 1.000099771936747,
+      "pass": true
+    },
+    {
+      "footwear": "combatboots",
+      "pose": "crouch",
+      "frame": 3,
+      "vrd_matrix_roundtrip_error": 0.000110626220703125,
+      "cup_edge_length_ratio_min": 0.9999152627708213,
+      "cup_edge_length_ratio_max": 1.0000790543224731,
+      "pass": false
+    },
+    {
+      "footwear": "combatboots",
+      "pose": "crouch",
+      "frame": 4,
+      "vrd_matrix_roundtrip_error": 3.62396240234375e-05,
+      "cup_edge_length_ratio_min": 0.9999178426538342,
+      "cup_edge_length_ratio_max": 1.000081200477953,
+      "pass": true
+    },
+    {
+      "footwear": "combatboots",
+      "pose": "crouch",
+      "frame": 5,
+      "vrd_matrix_roundtrip_error": 0.000110626220703125,
+      "cup_edge_length_ratio_min": 0.9999152627708213,
+      "cup_edge_length_ratio_max": 1.0000790543224731,
+      "pass": false
+    },
+    {
+      "footwear": "combatboots",
+      "pose": "crouch",
+      "frame": 6,
+      "vrd_matrix_roundtrip_error": 8.7738037109375e-05,
+      "cup_edge_length_ratio_min": 0.9999090339935695,
+      "cup_edge_length_ratio_max": 1.000099771936747,
+      "pass": true
+    },
+    {
+      "footwear": "combatboots",
+      "pose": "crouch",
+      "frame": 7,
+      "vrd_matrix_roundtrip_error": 5.817413330078125e-05,
+      "cup_edge_length_ratio_min": 0.9999186226474148,
+      "cup_edge_length_ratio_max": 1.0001009786644806,
+      "pass": true
+    },
+    {
+      "footwear": "combatboots",
+      "pose": "crouch",
+      "frame": 8,
+      "vrd_matrix_roundtrip_error": 8.106231689453125e-06,
+      "cup_edge_length_ratio_min": 0.9999198960775678,
+      "cup_edge_length_ratio_max": 1.0000876119910835,
+      "pass": true
+    },
+    {
+      "footwear": "combatboots",
+      "pose": "kneel",
+      "frame": 0,
+      "vrd_matrix_roundtrip_error": 8.106231689453125e-06,
+      "cup_edge_length_ratio_min": 0.9999198960775678,
+      "cup_edge_length_ratio_max": 1.0000876119910835,
+      "pass": true
+    },
+    {
+      "footwear": "combatboots",
+      "pose": "kneel",
+      "frame": 1,
+      "vrd_matrix_roundtrip_error": 0.00018215179443359375,
+      "cup_edge_length_ratio_min": 0.9999039241857871,
+      "cup_edge_length_ratio_max": 1.0000922026098986,
+      "pass": false
+    },
+    {
+      "footwear": "combatboots",
+      "pose": "kneel",
+      "frame": 2,
+      "vrd_matrix_roundtrip_error": 4.00543212890625e-05,
+      "cup_edge_length_ratio_min": 0.9999212521935067,
+      "cup_edge_length_ratio_max": 1.000113045791632,
+      "pass": true
+    },
+    {
+      "footwear": "combatboots",
+      "pose": "kneel",
+      "frame": 3,
+      "vrd_matrix_roundtrip_error": 4.1961669921875e-05,
+      "cup_edge_length_ratio_min": 0.9999429500772238,
+      "cup_edge_length_ratio_max": 1.0000616701254272,
+      "pass": true
+    },
+    {
+      "footwear": "combatboots",
+      "pose": "kneel",
+      "frame": 4,
+      "vrd_matrix_roundtrip_error": 5.340576171875e-05,
+      "cup_edge_length_ratio_min": 0.9999052405244188,
+      "cup_edge_length_ratio_max": 1.0001114267368922,
+      "pass": true
+    },
+    {
+      "footwear": "combatboots",
+      "pose": "kneel",
+      "frame": 5,
+      "vrd_matrix_roundtrip_error": 4.1961669921875e-05,
+      "cup_edge_length_ratio_min": 0.9999429500772238,
+      "cup_edge_length_ratio_max": 1.0000616701254272,
+      "pass": true
+    },
+    {
+      "footwear": "combatboots",
+      "pose": "kneel",
+      "frame": 6,
+      "vrd_matrix_roundtrip_error": 4.00543212890625e-05,
+      "cup_edge_length_ratio_min": 0.9999212521935067,
+      "cup_edge_length_ratio_max": 1.000113045791632,
+      "pass": true
+    },
+    {
+      "footwear": "combatboots",
+      "pose": "kneel",
+      "frame": 7,
+      "vrd_matrix_roundtrip_error": 0.00018215179443359375,
+      "cup_edge_length_ratio_min": 0.9999039241857871,
+      "cup_edge_length_ratio_max": 1.0000922026098986,
+      "pass": false
+    },
+    {
+      "footwear": "combatboots",
+      "pose": "kneel",
+      "frame": 8,
+      "vrd_matrix_roundtrip_error": 8.106231689453125e-06,
+      "cup_edge_length_ratio_min": 0.9999198960775678,
+      "cup_edge_length_ratio_max": 1.0000876119910835,
+      "pass": true
+    },
+    {
+      "footwear": "combatboots",
+      "pose": "heldout_0",
+      "frame": 0,
+      "vrd_matrix_roundtrip_error": 4.57763671875e-05,
+      "cup_edge_length_ratio_min": 0.9999498208104395,
+      "cup_edge_length_ratio_max": 1.0000940495764943,
+      "pass": true
+    },
+    {
+      "footwear": "combatboots",
+      "pose": "heldout_1",
+      "frame": 0,
+      "vrd_matrix_roundtrip_error": 4.57763671875e-05,
+      "cup_edge_length_ratio_min": 0.9999375173068554,
+      "cup_edge_length_ratio_max": 1.0000710198232083,
+      "pass": true
+    },
+    {
+      "footwear": "combatboots",
+      "pose": "heldout_2",
+      "frame": 0,
+      "vrd_matrix_roundtrip_error": 7.05718994140625e-05,
+      "cup_edge_length_ratio_min": 0.9999192151176587,
+      "cup_edge_length_ratio_max": 1.0000729100779207,
+      "pass": true
+    },
+    {
+      "footwear": "combatboots",
+      "pose": "heldout_3",
+      "frame": 0,
+      "vrd_matrix_roundtrip_error": 5.7220458984375e-05,
+      "cup_edge_length_ratio_min": 0.999929659816254,
+      "cup_edge_length_ratio_max": 1.00009483252584,
+      "pass": true
+    },
+    {
+      "footwear": "combatboots",
+      "pose": "heldout_4",
+      "frame": 0,
+      "vrd_matrix_roundtrip_error": 6.341934204101562e-05,
+      "cup_edge_length_ratio_min": 0.999931319796305,
+      "cup_edge_length_ratio_max": 1.0000704461286762,
+      "pass": true
+    },
+    {
+      "footwear": "combatboots",
+      "pose": "heldout_5",
+      "frame": 0,
+      "vrd_matrix_roundtrip_error": 4.76837158203125e-05,
+      "cup_edge_length_ratio_min": 0.9999003830210177,
+      "cup_edge_length_ratio_max": 1.0000914523860185,
+      "pass": true
+    }
+  ],
+  "all_pass": false
+}
