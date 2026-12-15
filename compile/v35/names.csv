@@ -696,7 +696,7 @@ addon/materials/models/groennerland/v34/humans/shared/orpo/uniform_office.vtf,ad
 addon/materials/models/groennerland/v34/humans/shared/orpo/uniform_parade.vtf,addon/materials/models/gr/v35/h/shared/orpo/cloth_pa.vtf
 addon/materials/models/groennerland/v34/humans/shared/sec/uniform_office.vtf,addon/materials/models/gr/v35/h/shared/sec/cloth_of.vtf
 addon/materials/models/groennerland/v34/humans/shared/sec/uniform_parade.vtf,addon/materials/models/gr/v35/h/shared/sec/cloth_pa.vtf
-modelsrc/humans/male_04/army/service/model.qc,modelsrc/h/m04/army/svc/model.qc
+modelsrc/humans/male_04/army/service/model.qc,modelsrc/h/m04/army/svc/m04_army_svc.qc
 modelsrc/humans/male_04/army/service/body.smd,modelsrc/h/m04/army/svc/body.smd
 modelsrc/humans/male_04/army/service/cap_office.smd,modelsrc/h/m04/army/svc/cap_of.smd
 modelsrc/humans/male_04/army/service/cap_parade.smd,modelsrc/h/m04/army/svc/cap_pa.smd
@@ -741,7 +741,7 @@ modelsrc/humans/male_04/army/service/qa_arms_overhead.smd,modelsrc/h/m04/army/sv
 modelsrc/humans/male_04/army/service/qa_forward_reach.smd,modelsrc/h/m04/army/svc/qa_reach.smd
 modelsrc/humans/male_04/army/service/qa_natural_crouch.smd,modelsrc/h/m04/army/svc/qa_crouch.smd
 modelsrc/humans/male_04/army/service/qa_torso_twist.smd,modelsrc/h/m04/army/svc/qa_twist.smd
-modelsrc/humans/male_07/army/service/model.qc,modelsrc/h/m07/army/svc/model.qc
+modelsrc/humans/male_07/army/service/model.qc,modelsrc/h/m07/army/svc/m07_army_svc.qc
 modelsrc/humans/male_07/army/service/body.smd,modelsrc/h/m07/army/svc/body.smd
 modelsrc/humans/male_07/army/service/cap_office.smd,modelsrc/h/m07/army/svc/cap_of.smd
 modelsrc/humans/male_07/army/service/cap_parade.smd,modelsrc/h/m07/army/svc/cap_pa.smd
@@ -786,7 +786,7 @@ modelsrc/humans/male_07/army/service/qa_arms_overhead.smd,modelsrc/h/m07/army/sv
 modelsrc/humans/male_07/army/service/qa_forward_reach.smd,modelsrc/h/m07/army/svc/qa_reach.smd
 modelsrc/humans/male_07/army/service/qa_natural_crouch.smd,modelsrc/h/m07/army/svc/qa_crouch.smd
 modelsrc/humans/male_07/army/service/qa_torso_twist.smd,modelsrc/h/m07/army/svc/qa_twist.smd
-modelsrc/humans/male_09/army/service/model.qc,modelsrc/h/m09/army/svc/model.qc
+modelsrc/humans/male_09/army/service/model.qc,modelsrc/h/m09/army/svc/m09_army_svc.qc
 modelsrc/humans/male_09/army/service/body.smd,modelsrc/h/m09/army/svc/body.smd
 modelsrc/humans/male_09/army/service/cap_office.smd,modelsrc/h/m09/army/svc/cap_of.smd
 modelsrc/humans/male_09/army/service/cap_parade.smd,modelsrc/h/m09/army/svc/cap_pa.smd
@@ -831,7 +831,7 @@ modelsrc/humans/male_09/army/service/qa_arms_overhead.smd,modelsrc/h/m09/army/sv
 modelsrc/humans/male_09/army/service/qa_forward_reach.smd,modelsrc/h/m09/army/svc/qa_reach.smd
 modelsrc/humans/male_09/army/service/qa_natural_crouch.smd,modelsrc/h/m09/army/svc/qa_crouch.smd
 modelsrc/humans/male_09/army/service/qa_torso_twist.smd,modelsrc/h/m09/army/svc/qa_twist.smd
-modelsrc/humans/male_04/fg/service/model.qc,modelsrc/h/m04/fg/svc/model.qc
+modelsrc/humans/male_04/fg/service/model.qc,modelsrc/h/m04/fg/svc/m04_fg_svc.qc
 modelsrc/humans/male_04/fg/service/body.smd,modelsrc/h/m04/fg/svc/body.smd
 modelsrc/humans/male_04/fg/service/cap_office.smd,modelsrc/h/m04/fg/svc/cap_of.smd
 modelsrc/humans/male_04/fg/service/cap_parade.smd,modelsrc/h/m04/fg/svc/cap_pa.smd
@@ -876,7 +876,7 @@ modelsrc/humans/male_04/fg/service/qa_arms_overhead.smd,modelsrc/h/m04/fg/svc/qa
 modelsrc/humans/male_04/fg/service/qa_forward_reach.smd,modelsrc/h/m04/fg/svc/qa_reach.smd
 modelsrc/humans/male_04/fg/service/qa_natural_crouch.smd,modelsrc/h/m04/fg/svc/qa_crouch.smd
 modelsrc/humans/male_04/fg/service/qa_torso_twist.smd,modelsrc/h/m04/fg/svc/qa_twist.smd
-modelsrc/humans/male_07/fg/service/model.qc,modelsrc/h/m07/fg/svc/model.qc
+modelsrc/humans/male_07/fg/service/model.qc,modelsrc/h/m07/fg/svc/m07_fg_svc.qc
 modelsrc/humans/male_07/fg/service/body.smd,modelsrc/h/m07/fg/svc/body.smd
 modelsrc/humans/male_07/fg/service/cap_office.smd,modelsrc/h/m07/fg/svc/cap_of.smd
 modelsrc/humans/male_07/fg/service/cap_parade.smd,modelsrc/h/m07/fg/svc/cap_pa.smd
@@ -921,7 +921,7 @@ modelsrc/humans/male_07/fg/service/qa_arms_overhead.smd,modelsrc/h/m07/fg/svc/qa
 modelsrc/humans/male_07/fg/service/qa_forward_reach.smd,modelsrc/h/m07/fg/svc/qa_reach.smd
 modelsrc/humans/male_07/fg/service/qa_natural_crouch.smd,modelsrc/h/m07/fg/svc/qa_crouch.smd
 modelsrc/humans/male_07/fg/service/qa_torso_twist.smd,modelsrc/h/m07/fg/svc/qa_twist.smd
-modelsrc/humans/male_09/fg/service/model.qc,modelsrc/h/m09/fg/svc/model.qc
+modelsrc/humans/male_09/fg/service/model.qc,modelsrc/h/m09/fg/svc/m09_fg_svc.qc
 modelsrc/humans/male_09/fg/service/body.smd,modelsrc/h/m09/fg/svc/body.smd
 modelsrc/humans/male_09/fg/service/cap_office.smd,modelsrc/h/m09/fg/svc/cap_of.smd
 modelsrc/humans/male_09/fg/service/cap_parade.smd,modelsrc/h/m09/fg/svc/cap_pa.smd
@@ -966,7 +966,7 @@ modelsrc/humans/male_09/fg/service/qa_arms_overhead.smd,modelsrc/h/m09/fg/svc/qa
 modelsrc/humans/male_09/fg/service/qa_forward_reach.smd,modelsrc/h/m09/fg/svc/qa_reach.smd
 modelsrc/humans/male_09/fg/service/qa_natural_crouch.smd,modelsrc/h/m09/fg/svc/qa_crouch.smd
 modelsrc/humans/male_09/fg/service/qa_torso_twist.smd,modelsrc/h/m09/fg/svc/qa_twist.smd
-modelsrc/humans/male_04/orpo/service/model.qc,modelsrc/h/m04/orpo/svc/model.qc
+modelsrc/humans/male_04/orpo/service/model.qc,modelsrc/h/m04/orpo/svc/m04_orpo_svc.qc
 modelsrc/humans/male_04/orpo/service/body.smd,modelsrc/h/m04/orpo/svc/body.smd
 modelsrc/humans/male_04/orpo/service/cap_office.smd,modelsrc/h/m04/orpo/svc/cap_of.smd
 modelsrc/humans/male_04/orpo/service/cap_parade.smd,modelsrc/h/m04/orpo/svc/cap_pa.smd
@@ -1011,7 +1011,7 @@ modelsrc/humans/male_04/orpo/service/qa_arms_overhead.smd,modelsrc/h/m04/orpo/sv
 modelsrc/humans/male_04/orpo/service/qa_forward_reach.smd,modelsrc/h/m04/orpo/svc/qa_reach.smd
 modelsrc/humans/male_04/orpo/service/qa_natural_crouch.smd,modelsrc/h/m04/orpo/svc/qa_crouch.smd
 modelsrc/humans/male_04/orpo/service/qa_torso_twist.smd,modelsrc/h/m04/orpo/svc/qa_twist.smd
-modelsrc/humans/male_07/orpo/service/model.qc,modelsrc/h/m07/orpo/svc/model.qc
+modelsrc/humans/male_07/orpo/service/model.qc,modelsrc/h/m07/orpo/svc/m07_orpo_svc.qc
 modelsrc/humans/male_07/orpo/service/body.smd,modelsrc/h/m07/orpo/svc/body.smd
 modelsrc/humans/male_07/orpo/service/cap_office.smd,modelsrc/h/m07/orpo/svc/cap_of.smd
 modelsrc/humans/male_07/orpo/service/cap_parade.smd,modelsrc/h/m07/orpo/svc/cap_pa.smd
@@ -1056,7 +1056,7 @@ modelsrc/humans/male_07/orpo/service/qa_arms_overhead.smd,modelsrc/h/m07/orpo/sv
 modelsrc/humans/male_07/orpo/service/qa_forward_reach.smd,modelsrc/h/m07/orpo/svc/qa_reach.smd
 modelsrc/humans/male_07/orpo/service/qa_natural_crouch.smd,modelsrc/h/m07/orpo/svc/qa_crouch.smd
 modelsrc/humans/male_07/orpo/service/qa_torso_twist.smd,modelsrc/h/m07/orpo/svc/qa_twist.smd
-modelsrc/humans/male_09/orpo/service/model.qc,modelsrc/h/m09/orpo/svc/model.qc
+modelsrc/humans/male_09/orpo/service/model.qc,modelsrc/h/m09/orpo/svc/m09_orpo_svc.qc
 modelsrc/humans/male_09/orpo/service/body.smd,modelsrc/h/m09/orpo/svc/body.smd
 modelsrc/humans/male_09/orpo/service/cap_office.smd,modelsrc/h/m09/orpo/svc/cap_of.smd
 modelsrc/humans/male_09/orpo/service/cap_parade.smd,modelsrc/h/m09/orpo/svc/cap_pa.smd
@@ -1101,7 +1101,7 @@ modelsrc/humans/male_09/orpo/service/qa_arms_overhead.smd,modelsrc/h/m09/orpo/sv
 modelsrc/humans/male_09/orpo/service/qa_forward_reach.smd,modelsrc/h/m09/orpo/svc/qa_reach.smd
 modelsrc/humans/male_09/orpo/service/qa_natural_crouch.smd,modelsrc/h/m09/orpo/svc/qa_crouch.smd
 modelsrc/humans/male_09/orpo/service/qa_torso_twist.smd,modelsrc/h/m09/orpo/svc/qa_twist.smd
-modelsrc/humans/male_04/sec/service/model.qc,modelsrc/h/m04/sec/svc/model.qc
+modelsrc/humans/male_04/sec/service/model.qc,modelsrc/h/m04/sec/svc/m04_sec_svc.qc
 modelsrc/humans/male_04/sec/service/body.smd,modelsrc/h/m04/sec/svc/body.smd
 modelsrc/humans/male_04/sec/service/cap_office.smd,modelsrc/h/m04/sec/svc/cap_of.smd
 modelsrc/humans/male_04/sec/service/cap_parade.smd,modelsrc/h/m04/sec/svc/cap_pa.smd
@@ -1146,7 +1146,7 @@ modelsrc/humans/male_04/sec/service/qa_arms_overhead.smd,modelsrc/h/m04/sec/svc/
 modelsrc/humans/male_04/sec/service/qa_forward_reach.smd,modelsrc/h/m04/sec/svc/qa_reach.smd
 modelsrc/humans/male_04/sec/service/qa_natural_crouch.smd,modelsrc/h/m04/sec/svc/qa_crouch.smd
 modelsrc/humans/male_04/sec/service/qa_torso_twist.smd,modelsrc/h/m04/sec/svc/qa_twist.smd
-modelsrc/humans/male_07/sec/service/model.qc,modelsrc/h/m07/sec/svc/model.qc
+modelsrc/humans/male_07/sec/service/model.qc,modelsrc/h/m07/sec/svc/m07_sec_svc.qc
 modelsrc/humans/male_07/sec/service/body.smd,modelsrc/h/m07/sec/svc/body.smd
 modelsrc/humans/male_07/sec/service/cap_office.smd,modelsrc/h/m07/sec/svc/cap_of.smd
 modelsrc/humans/male_07/sec/service/cap_parade.smd,modelsrc/h/m07/sec/svc/cap_pa.smd
@@ -1191,7 +1191,7 @@ modelsrc/humans/male_07/sec/service/qa_arms_overhead.smd,modelsrc/h/m07/sec/svc/
 modelsrc/humans/male_07/sec/service/qa_forward_reach.smd,modelsrc/h/m07/sec/svc/qa_reach.smd
 modelsrc/humans/male_07/sec/service/qa_natural_crouch.smd,modelsrc/h/m07/sec/svc/qa_crouch.smd
 modelsrc/humans/male_07/sec/service/qa_torso_twist.smd,modelsrc/h/m07/sec/svc/qa_twist.smd
-modelsrc/humans/male_09/sec/service/model.qc,modelsrc/h/m09/sec/svc/model.qc
+modelsrc/humans/male_09/sec/service/model.qc,modelsrc/h/m09/sec/svc/m09_sec_svc.qc
 modelsrc/humans/male_09/sec/service/body.smd,modelsrc/h/m09/sec/svc/body.smd
 modelsrc/humans/male_09/sec/service/cap_office.smd,modelsrc/h/m09/sec/svc/cap_of.smd
 modelsrc/humans/male_09/sec/service/cap_parade.smd,modelsrc/h/m09/sec/svc/cap_pa.smd
@@ -1250,7 +1250,7 @@ modelsrc/humans/male_04/army/field/lower_jackboots_plain.smd,modelsrc/h/m04/army
 modelsrc/humans/male_04/army/field/lower_shoes_general.smd,modelsrc/h/m04/army/fld/lo_sh_gen.smd
 modelsrc/humans/male_04/army/field/lower_shoes_officer.smd,modelsrc/h/m04/army/fld/lo_sh_off.smd
 modelsrc/humans/male_04/army/field/lower_shoes_plain.smd,modelsrc/h/m04/army/fld/lo_sh_std.smd
-modelsrc/humans/male_04/army/field/model.qc,modelsrc/h/m04/army/fld/model.qc
+modelsrc/humans/male_04/army/field/model.qc,modelsrc/h/m04/army/fld/m04_army_fld.qc
 modelsrc/humans/male_04/army/field/part_belt.smd,modelsrc/h/m04/army/fld/belt.smd
 modelsrc/humans/male_04/army/field/part_gear.smd,modelsrc/h/m04/army/fld/gear.smd
 modelsrc/humans/male_04/army/field/part_hands_bare.smd,modelsrc/h/m04/army/fld/hand_bare.smd
@@ -1262,7 +1262,7 @@ modelsrc/humans/male_04/army/field/part_knee_jackboots.smd,modelsrc/h/m04/army/f
 modelsrc/humans/male_04/army/field/part_vest.smd,modelsrc/h/m04/army/fld/vest.smd
 modelsrc/humans/male_04/army/field/physics.smd,modelsrc/h/m04/army/fld/phys.smd
 modelsrc/humans/male_04/army/field/ragdoll.smd,modelsrc/h/m04/army/fld/rag.smd
-modelsrc/humans/male_07/army/field/model.qc,modelsrc/h/m07/army/fld/model.qc
+modelsrc/humans/male_07/army/field/model.qc,modelsrc/h/m07/army/fld/m07_army_fld.qc
 modelsrc/humans/male_07/army/field/body.smd,modelsrc/h/m07/army/fld/body.smd
 modelsrc/humans/male_07/army/field/face.vta,modelsrc/h/m07/army/fld/face.vta
 modelsrc/humans/male_07/army/field/head.smd,modelsrc/h/m07/army/fld/head.smd
@@ -1285,7 +1285,7 @@ modelsrc/humans/male_07/army/field/part_knee.smd,modelsrc/h/m07/army/fld/knee.sm
 modelsrc/humans/male_07/army/field/part_vest.smd,modelsrc/h/m07/army/fld/vest.smd
 modelsrc/humans/male_07/army/field/physics.smd,modelsrc/h/m07/army/fld/phys.smd
 modelsrc/humans/male_07/army/field/ragdoll.smd,modelsrc/h/m07/army/fld/rag.smd
-modelsrc/humans/male_09/army/field/model.qc,modelsrc/h/m09/army/fld/model.qc
+modelsrc/humans/male_09/army/field/model.qc,modelsrc/h/m09/army/fld/m09_army_fld.qc
 modelsrc/humans/male_09/army/field/body.smd,modelsrc/h/m09/army/fld/body.smd
 modelsrc/humans/male_09/army/field/face.vta,modelsrc/h/m09/army/fld/face.vta
 modelsrc/humans/male_09/army/field/head.smd,modelsrc/h/m09/army/fld/head.smd
@@ -1308,7 +1308,7 @@ modelsrc/humans/male_09/army/field/part_knee.smd,modelsrc/h/m09/army/fld/knee.sm
 modelsrc/humans/male_09/army/field/part_vest.smd,modelsrc/h/m09/army/fld/vest.smd
 modelsrc/humans/male_09/army/field/physics.smd,modelsrc/h/m09/army/fld/phys.smd
 modelsrc/humans/male_09/army/field/ragdoll.smd,modelsrc/h/m09/army/fld/rag.smd
-modelsrc/cyborgs/core/unified/model.qc,modelsrc/cyb/model.qc
+modelsrc/cyborgs/core/unified/model.qc,modelsrc/cyb/cyb_core_unified.qc
 modelsrc/cyborgs/core/unified/idle.smd,modelsrc/cyb/idle.smd
 modelsrc/cyborgs/core/unified/parade_body.smd,modelsrc/cyb/pa_body.smd
 modelsrc/cyborgs/core/unified/parade_part_goggles.smd,modelsrc/cyb/pa_goggles.smd

@@ -1,3 +1,27 @@
+# V35 — отдельная посадка фуражек и понятные имена самих QC
+
+Полный самостоятельный архив; распаковать в новую пустую папку. Старые архивы не нужны.
+
+- Фуражки `cap_of` / `cap_pa` male_07 и male_09 подогнаны отдельно по верхней части каждой головы, во всех четырёх ведомствах. Male_04 не менялся. Металлический знак перенесён как жёсткая деталь, без растяжения.
+- Исправлено прилегание концов двух задних петель к корпусу закрытой кобуры. В исходнике не выявлен отдельный видимый меш пистолета: это не заявление о подгонке скрытого оружия. Сама кобура, клапан и ранее согласованное положение не сдвигались.
+- Переименованы **физические файлы всех16QC**: например `m07_sec_svc.qc`, `m09_fg_svc.qc`, `m04_army_fld.qc`; киборг — `cyb_core_unified.qc`. Старых дубликатов `model.qc` нет. Содержимое QC побайтно прежнее, включая читаемые имена выходных MDL. Обновлены index, пути и runner: хеш QC в квитанции компиляции теперь берётся по настоящему имени.
+- Все262VTF из предыдущего исправления NoMIP/NoLOD сохранены побайтно. ТканьB, очки, повязки, скелеты, веса, skin/bodygroup индексы и плита киборга сохранены.
+
+Таблица актуальных путей: `paths.csv`. Переименования: `QC_FILENAME_CHANGES.csv`. Геометрия: `CAP_MOUNT_FIT_REPORT.json`. Проверки: `QC_RENAME_AND_FIT_QA.json`. Старые отчёты ниже/рядом описывают исторические этапы, а не отменяют изменения этой ревизии.
+
+В Crowbar выбирайте файл с новым именем. Например `modelsrc/h/m07/sec/svc/m07_sec_svc.qc`. Перед нативной сборкой установите материалы новой папкиv35 в реальную папку игры:
+
+```text
+python install_materials.py --game "ПУТЬ_К_GarrysMod/garrysmod"
+python install_materials.py --game "ПУТЬ_К_GarrysMod/garrysmod" --verify-only
+```
+
+**Это проверки исходников и Blender-рендеры, не успешная нативная компиляция или проверка в игре.** Нужен современный GMod StudioMDL с лимитом64материалов. Известные ограничения в `KNOWN_ISSUES.md` остаются.
+
+---
+
+## Предыдущая история поставки
+
 # V35 — исправление флагов одномиповых VTF
 
 **Ревизия `named_models_vtf_singlemip_flags_fix1`. Полный обычный архив, не патч.** Имена `m4_… / m7_… / m9_…` сохранены.
@@ -110,8 +134,8 @@ python validate_inputs.py --hashes
 ## Обычная компиляция
 
 1. Скопируйте содержимое `addon/materials/` в `GarrysMod/garrysmod/materials/` (или используйте `install_materials.py`).
-2. В Crowbar откройте нужный `model.qc`; выберите свой StudioMDL Garry’s Mod и Game directory с `gameinfo.txt`.
-3. Примеры: `modelsrc/h/m04/sec/svc/model.qc`, `modelsrc/h/m04/army/fld/model.qc`, `modelsrc/cyb/model.qc`. Полная таблица — `paths.csv`.
+2. В Crowbar откройте нужный QC с именем лица и комплекта (см. `QC_FILENAME_CHANGES.csv`); выберите свой StudioMDL Garry’s Mod и Game directory с `gameinfo.txt`.
+3. Примеры: `modelsrc/h/m04/sec/svc/m04_sec_svc.qc`, `modelsrc/h/m04/army/fld/m04_army_fld.qc`, `modelsrc/cyb/cyb_core_unified.qc`. Полная таблица — `paths.csv`.
 4. Для проверки исходников: `python validate_inputs.py --hashes`. Это НЕ компиляция. Остальные штатные помощники `compile_all.py`, `check_compiled_set.py`, `collect_compiled.py` сохранены.
 
 Обозначения: h — человек; m04/m07/m09 — личность; svc — служебный; fld — поле; of/pa — офис/парад; cyb — киборг; lo — низ; sh/jb/cb — туфли/сапоги/берцы; std/off/gen — обычные/офицерские/генеральские. Прежняя карта имён — `names.csv`; добавленные обычные имена/материалы — `ADDITIONS.csv`.

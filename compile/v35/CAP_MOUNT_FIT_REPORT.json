@@ -1,0 +1,586 @@
+{
+  "status": "SOURCE_CHECKED_PENDING_USER_VISUAL_REVIEW",
+  "cap_fits": {
+    "m07": {
+      "scale_xyz": [
+        1.0231300625891913,
+        1.0438341747370115,
+        1.0
+      ],
+      "translation_SU": [
+        -0.0906772589687734,
+        0.17475187251226765,
+        -0.42990337999999895
+      ],
+      "translation_mm": [
+        -2.3032023778068442,
+        4.438697561811598,
+        -10.919545851999972
+      ],
+      "method": "Independent upper-skull cross-section fit to accepted m04 cap seating; original target head unchanged",
+      "sections": [
+        {
+          "depth_below_skull_top": 1.25,
+          "scale_xy": [
+            1.0502563315194366,
+            1.0890754667155045
+          ],
+          "shift_xy": [
+            -0.0905649926110027,
+            0.2546540912065651
+          ]
+        },
+        {
+          "depth_below_skull_top": 1.75,
+          "scale_xy": [
+            1.0315355374573745,
+            1.0374153030056337
+          ],
+          "shift_xy": [
+            -0.09078952532654412,
+            0.3772202910440794
+          ]
+        },
+        {
+          "depth_below_skull_top": 2.25,
+          "scale_xy": [
+            1.0147245877210078,
+            1.038352064904971
+          ],
+          "shift_xy": [
+            -0.08558034396354966,
+            0.5105662877318977
+          ]
+        },
+        {
+          "depth_below_skull_top": 2.75,
+          "scale_xy": [
+            0.999439679331554,
+            1.049316284569052
+          ],
+          "shift_xy": [
+            -0.09176854930697022,
+            0.4922834539804559
+          ]
+        }
+      ]
+    },
+    "m09": {
+      "scale_xyz": [
+        1.1400614382452794,
+        0.9978211455840176,
+        1.0
+      ],
+      "translation_SU": [
+        -0.03387877858703624,
+        0.07062695950084161,
+        -0.2193651080000052
+      ],
+      "translation_mm": [
+        -0.8605209761107204,
+        1.7939247713213766,
+        -5.571873743200132
+      ],
+      "method": "Independent upper-skull cross-section fit to accepted m04 cap seating; original target head unchanged",
+      "sections": [
+        {
+          "depth_below_skull_top": 1.25,
+          "scale_xy": [
+            1.0878031338858458,
+            0.9868932258496171
+          ],
+          "shift_xy": [
+            -0.01644154421461724,
+            0.013653287427381589
+          ]
+        },
+        {
+          "depth_below_skull_top": 1.75,
+          "scale_xy": [
+            1.127471281280816,
+            0.9727079467974319
+          ],
+          "shift_xy": [
+            -0.03633978315062308,
+            0.052470423148779866
+          ]
+        },
+        {
+          "depth_below_skull_top": 2.25,
+          "scale_xy": [
+            1.160463158314948,
+            1.0087490653184181
+          ],
+          "shift_xy": [
+            -0.0314177740234494,
+            0.08878349585290335
+          ]
+        },
+        {
+          "depth_below_skull_top": 2.75,
+          "scale_xy": [
+            1.1526515952097427,
+            1.0227040109281003
+          ],
+          "shift_xy": [
+            -0.04740957485471597,
+            0.1072362749526723
+          ]
+        }
+      ]
+    }
+  },
+  "cap_files": [
+    {
+      "file": "modelsrc/h/m07/army/svc/cap_of.smd",
+      "head": "m07",
+      "min_face_area_ratio": 0.999999999999958,
+      "badge_geometry_rigid_not_stretched": true,
+      "skeleton_weights_material_UV_topology_preserved": true
+    },
+    {
+      "file": "modelsrc/h/m07/army/svc/cap_pa.smd",
+      "head": "m07",
+      "min_face_area_ratio": 0.999999999999958,
+      "badge_geometry_rigid_not_stretched": true,
+      "skeleton_weights_material_UV_topology_preserved": true
+    },
+    {
+      "file": "modelsrc/h/m07/fg/svc/cap_of.smd",
+      "head": "m07",
+      "min_face_area_ratio": 0.999999999999958,
+      "badge_geometry_rigid_not_stretched": true,
+      "skeleton_weights_material_UV_topology_preserved": true
+    },
+    {
+      "file": "modelsrc/h/m07/fg/svc/cap_pa.smd",
+      "head": "m07",
+      "min_face_area_ratio": 0.999999999999958,
+      "badge_geometry_rigid_not_stretched": true,
+      "skeleton_weights_material_UV_topology_preserved": true
+    },
+    {
+      "file": "modelsrc/h/m07/orpo/svc/cap_of.smd",
+      "head": "m07",
+      "min_face_area_ratio": 0.999999999999958,
+      "badge_geometry_rigid_not_stretched": true,
+      "skeleton_weights_material_UV_topology_preserved": true
+    },
+    {
+      "file": "modelsrc/h/m07/orpo/svc/cap_pa.smd",
+      "head": "m07",
+      "min_face_area_ratio": 0.999999999999958,
+      "badge_geometry_rigid_not_stretched": true,
+      "skeleton_weights_material_UV_topology_preserved": true
+    },
+    {
+      "file": "modelsrc/h/m07/sec/svc/cap_of.smd",
+      "head": "m07",
+      "min_face_area_ratio": 0.999999999999958,
+      "badge_geometry_rigid_not_stretched": true,
+      "skeleton_weights_material_UV_topology_preserved": true
+    },
+    {
+      "file": "modelsrc/h/m07/sec/svc/cap_pa.smd",
+      "head": "m07",
+      "min_face_area_ratio": 0.999999999999958,
+      "badge_geometry_rigid_not_stretched": true,
+      "skeleton_weights_material_UV_topology_preserved": true
+    },
+    {
+      "file": "modelsrc/h/m09/army/svc/cap_of.smd",
+      "head": "m09",
+      "min_face_area_ratio": 0.9979137303306114,
+      "badge_geometry_rigid_not_stretched": true,
+      "skeleton_weights_material_UV_topology_preserved": true
+    },
+    {
+      "file": "modelsrc/h/m09/army/svc/cap_pa.smd",
+      "head": "m09",
+      "min_face_area_ratio": 0.9978260866691075,
+      "badge_geometry_rigid_not_stretched": true,
+      "skeleton_weights_material_UV_topology_preserved": true
+    },
+    {
+      "file": "modelsrc/h/m09/fg/svc/cap_of.smd",
+      "head": "m09",
+      "min_face_area_ratio": 0.9979137303306114,
+      "badge_geometry_rigid_not_stretched": true,
+      "skeleton_weights_material_UV_topology_preserved": true
+    },
+    {
+      "file": "modelsrc/h/m09/fg/svc/cap_pa.smd",
+      "head": "m09",
+      "min_face_area_ratio": 0.9978260866691075,
+      "badge_geometry_rigid_not_stretched": true,
+      "skeleton_weights_material_UV_topology_preserved": true
+    },
+    {
+      "file": "modelsrc/h/m09/orpo/svc/cap_of.smd",
+      "head": "m09",
+      "min_face_area_ratio": 0.9979137303306114,
+      "badge_geometry_rigid_not_stretched": true,
+      "skeleton_weights_material_UV_topology_preserved": true
+    },
+    {
+      "file": "modelsrc/h/m09/orpo/svc/cap_pa.smd",
+      "head": "m09",
+      "min_face_area_ratio": 0.9978260866691075,
+      "badge_geometry_rigid_not_stretched": true,
+      "skeleton_weights_material_UV_topology_preserved": true
+    },
+    {
+      "file": "modelsrc/h/m09/sec/svc/cap_of.smd",
+      "head": "m09",
+      "min_face_area_ratio": 0.9979137303306114,
+      "badge_geometry_rigid_not_stretched": true,
+      "skeleton_weights_material_UV_topology_preserved": true
+    },
+    {
+      "file": "modelsrc/h/m09/sec/svc/cap_pa.smd",
+      "head": "m09",
+      "min_face_area_ratio": 0.9978260866691075,
+      "badge_geometry_rigid_not_stretched": true,
+      "skeleton_weights_material_UV_topology_preserved": true
+    }
+  ],
+  "mounting_loop_anchor_checks": [
+    {
+      "old": [
+        -8.931656,
+        0.694213,
+        39.143940315
+      ],
+      "new": [
+        -8.978297445554762,
+        0.694213,
+        39.143940315
+      ],
+      "old_horizontal_gap_SU": 0.05464144555476125,
+      "new_horizontal_gap_SU": 0.008
+    },
+    {
+      "old": [
+        -8.790286,
+        -0.269431,
+        39.115372315
+      ],
+      "new": [
+        -8.837914797157197,
+        -0.269431,
+        39.115372315
+      ],
+      "old_horizontal_gap_SU": 0.05562879715719582,
+      "new_horizontal_gap_SU": 0.008
+    },
+    {
+      "old": [
+        -8.223793,
+        0.693267,
+        43.041481315
+      ],
+      "new": [
+        -8.361766264659641,
+        0.693267,
+        43.041481315
+      ],
+      "old_horizontal_gap_SU": 0.14597326465963967,
+      "new_horizontal_gap_SU": 0.008
+    },
+    {
+      "old": [
+        -7.970165,
+        -0.277994,
+        43.127724315
+      ],
+      "new": [
+        -8.202131276286767,
+        -0.277994,
+        43.127724315
+      ],
+      "old_horizontal_gap_SU": 0.2399662762867667,
+      "new_horizontal_gap_SU": 0.008
+    },
+    {
+      "old": [
+        -8.171271,
+        0.695875,
+        43.216946315
+      ],
+      "new": [
+        -8.334239996776297,
+        0.695875,
+        43.216946315
+      ],
+      "old_horizontal_gap_SU": 0.1709689967762955,
+      "new_horizontal_gap_SU": 0.008
+    },
+    {
+      "old": [
+        -8.519477,
+        -2.109802,
+        39.060826315
+      ],
+      "new": [
+        -8.56980937375683,
+        -2.109802,
+        39.060826315
+      ],
+      "old_horizontal_gap_SU": 0.058332373756828204,
+      "new_horizontal_gap_SU": 0.008
+    },
+    {
+      "old": [
+        -7.723035,
+        -2.122467,
+        43.035015315
+      ],
+      "new": [
+        -7.939202370150666,
+        -2.122467,
+        43.035015315
+      ],
+      "old_horizontal_gap_SU": 0.22416737015066612,
+      "new_horizontal_gap_SU": 0.008
+    },
+    {
+      "old": [
+        -7.737992,
+        -2.128161,
+        43.165054315
+      ],
+      "new": [
+        -7.917775775774396,
+        -2.128161,
+        43.165054315
+      ],
+      "old_horizontal_gap_SU": 0.18778377577439542,
+      "new_horizontal_gap_SU": 0.008
+    },
+    {
+      "old": [
+        -8.222407,
+        -0.306984,
+        42.854794315
+      ],
+      "new": [
+        -8.24114251042284,
+        -0.306984,
+        42.854794315
+      ],
+      "old_horizontal_gap_SU": 0.026735510422838615,
+      "new_horizontal_gap_SU": 0.008
+    },
+    {
+      "old": [
+        -7.950044,
+        -0.277722,
+        43.218434315
+      ],
+      "new": [
+        -8.18773935736732,
+        -0.277722,
+        43.218434315
+      ],
+      "old_horizontal_gap_SU": 0.2456953573673193,
+      "new_horizontal_gap_SU": 0.008
+    },
+    {
+      "old": [
+        -8.660846,
+        -1.146153,
+        39.089440315
+      ],
+      "new": [
+        -8.710185483379778,
+        -1.146153,
+        39.089440315
+      ],
+      "old_horizontal_gap_SU": 0.05733948337977779,
+      "new_horizontal_gap_SU": 0.008
+    },
+    {
+      "old": [
+        -8.086826,
+        -1.162889,
+        42.850086315
+      ],
+      "new": [
+        -8.112924158815156,
+        -1.162889,
+        42.850086315
+      ],
+      "old_horizontal_gap_SU": 0.03409815881515499,
+      "new_horizontal_gap_SU": 0.008
+    },
+    {
+      "old": [
+        -7.812132,
+        -1.129629,
+        43.203629315
+      ],
+      "new": [
+        -8.062112621326063,
+        -1.129629,
+        43.203629315
+      ],
+      "old_horizontal_gap_SU": 0.2579806213260625,
+      "new_horizontal_gap_SU": 0.008
+    },
+    {
+      "old": [
+        -7.883017,
+        -1.137882,
+        43.049214315
+      ],
+      "new": [
+        -8.085320744079683,
+        -1.137882,
+        43.049214315
+      ],
+      "old_horizontal_gap_SU": 0.210303744079682,
+      "new_horizontal_gap_SU": 0.008
+    }
+  ],
+  "loop_files": [
+    {
+      "file": "modelsrc/h/m04/army/svc/holster.smd",
+      "changed_faces": 96,
+      "holster_body_flap_pistol_envelope_other_components_exact": true,
+      "whole_assembly_translation": [
+        0,
+        0,
+        0
+      ],
+      "min_face_area_ratio": 0.1299857718070772
+    },
+    {
+      "file": "modelsrc/h/m04/fg/svc/holster.smd",
+      "changed_faces": 96,
+      "holster_body_flap_pistol_envelope_other_components_exact": true,
+      "whole_assembly_translation": [
+        0,
+        0,
+        0
+      ],
+      "min_face_area_ratio": 0.1299857718070772
+    },
+    {
+      "file": "modelsrc/h/m04/orpo/svc/holster.smd",
+      "changed_faces": 96,
+      "holster_body_flap_pistol_envelope_other_components_exact": true,
+      "whole_assembly_translation": [
+        0,
+        0,
+        0
+      ],
+      "min_face_area_ratio": 0.1299857718070772
+    },
+    {
+      "file": "modelsrc/h/m04/sec/svc/holster.smd",
+      "changed_faces": 96,
+      "holster_body_flap_pistol_envelope_other_components_exact": true,
+      "whole_assembly_translation": [
+        0,
+        0,
+        0
+      ],
+      "min_face_area_ratio": 0.1299857718070772
+    },
+    {
+      "file": "modelsrc/h/m07/army/svc/holster.smd",
+      "changed_faces": 96,
+      "holster_body_flap_pistol_envelope_other_components_exact": true,
+      "whole_assembly_translation": [
+        0,
+        0,
+        0
+      ],
+      "min_face_area_ratio": 0.1299857718070772
+    },
+    {
+      "file": "modelsrc/h/m07/fg/svc/holster.smd",
+      "changed_faces": 96,
+      "holster_body_flap_pistol_envelope_other_components_exact": true,
+      "whole_assembly_translation": [
+        0,
+        0,
+        0
+      ],
+      "min_face_area_ratio": 0.1299857718070772
+    },
+    {
+      "file": "modelsrc/h/m07/orpo/svc/holster.smd",
+      "changed_faces": 96,
+      "holster_body_flap_pistol_envelope_other_components_exact": true,
+      "whole_assembly_translation": [
+        0,
+        0,
+        0
+      ],
+      "min_face_area_ratio": 0.1299857718070772
+    },
+    {
+      "file": "modelsrc/h/m07/sec/svc/holster.smd",
+      "changed_faces": 96,
+      "holster_body_flap_pistol_envelope_other_components_exact": true,
+      "whole_assembly_translation": [
+        0,
+        0,
+        0
+      ],
+      "min_face_area_ratio": 0.1299857718070772
+    },
+    {
+      "file": "modelsrc/h/m09/army/svc/holster.smd",
+      "changed_faces": 96,
+      "holster_body_flap_pistol_envelope_other_components_exact": true,
+      "whole_assembly_translation": [
+        0,
+        0,
+        0
+      ],
+      "min_face_area_ratio": 0.1299857718070772
+    },
+    {
+      "file": "modelsrc/h/m09/fg/svc/holster.smd",
+      "changed_faces": 96,
+      "holster_body_flap_pistol_envelope_other_components_exact": true,
+      "whole_assembly_translation": [
+        0,
+        0,
+        0
+      ],
+      "min_face_area_ratio": 0.1299857718070772
+    },
+    {
+      "file": "modelsrc/h/m09/orpo/svc/holster.smd",
+      "changed_faces": 96,
+      "holster_body_flap_pistol_envelope_other_components_exact": true,
+      "whole_assembly_translation": [
+        0,
+        0,
+        0
+      ],
+      "min_face_area_ratio": 0.1299857718070772
+    },
+    {
+      "file": "modelsrc/h/m09/sec/svc/holster.smd",
+      "changed_faces": 96,
+      "holster_body_flap_pistol_envelope_other_components_exact": true,
+      "whole_assembly_translation": [
+        0,
+        0,
+        0
+      ],
+      "min_face_area_ratio": 0.1299857718070772
+    }
+  ],
+  "interpretation": "Stand-off part on screenshot matches two rear mounting-loop components 8 and 12. No separately named/exposed handgun mesh is identified; do not claim a hidden pistol has been independently fitted. Main closed holster body/flap remain fixed.",
+  "all_m04_caps_unchanged": true,
+  "accepted_holster_whole_position_unchanged": true,
+  "accepted_full_archive_not_replaced": true,
+  "QC_changes_separate_staging_task": true,
+  "native_compiler_executed": false,
+  "game_executed": false
+}
