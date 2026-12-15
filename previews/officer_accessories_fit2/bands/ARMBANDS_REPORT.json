@@ -1,0 +1,69 @@
+{
+  "preview_only": true,
+  "new_bands": [
+    {
+      "id": "orpo",
+      "logo_file": "ORPO_LOGO.png",
+      "logo_sha256": "bca6b75efa1fdb1b47558ebb71da156d13875bb65ad782a00d72164e27334597",
+      "black_exterior_only_removed": true,
+      "art_crop": [
+        23,
+        233,
+        892,
+        1418
+      ],
+      "triangles": 1152,
+      "arm": "ValveBiped.Bip01_R_UpperArm dominant, accepted FG weights unchanged",
+      "preview_smd": "modelsrc/h/m04/orpo/svc/armband_orpo.smd",
+      "material": "officer_band_orpo",
+      "base_texture": "addon/materials/models/gr/v35/accessories/officer_band_orpo.vtf",
+      "installed_in_accepted_package": false
+    },
+    {
+      "id": "komitet",
+      "logo_file": "KOMITET_LOGO.png",
+      "logo_sha256": "6c985f21cf43ab2d0e17876e880601fa5f2ff24c06440cefb6ce890844943d29",
+      "black_exterior_only_removed": true,
+      "art_crop": [
+        40,
+        404,
+        876,
+        1362
+      ],
+      "triangles": 1152,
+      "arm": "ValveBiped.Bip01_R_UpperArm dominant, accepted FG weights unchanged",
+      "preview_smd": "modelsrc/h/m04/sec/svc/armband_komitet.smd",
+      "material": "officer_band_komitet",
+      "base_texture": "addon/materials/models/gr/v35/accessories/officer_band_komitet.vtf",
+      "installed_in_accepted_package": false
+    },
+    {
+      "id": "gestapo",
+      "logo_file": "GESTAPO_LOGO.png",
+      "logo_sha256": "28c7ba8e6e27868147772bbc3a2b9b56167716701e98166db0a45aee7c6bdff8",
+      "black_exterior_only_removed": true,
+      "art_crop": [
+        40,
+        183,
+        876,
+        1537
+      ],
+      "triangles": 1152,
+      "arm": "ValveBiped.Bip01_R_UpperArm dominant, accepted FG weights unchanged",
+      "preview_smd": "modelsrc/h/m04/sec/svc/armband_gestapo.smd",
+      "material": "officer_band_gestapo",
+      "base_texture": "addon/materials/models/gr/v35/accessories/officer_band_gestapo.vtf",
+      "installed_in_accepted_package": false
+    }
+  ],
+  "received_logo_hashes": {
+    "FG_LOGO.png": "e002ebb3d13dc7ec8d2bd41d2561992fe66f540363f4efc26a763543cd5c6ada",
+    "GESTAPO_LOGO.png": "28c7ba8e6e27868147772bbc3a2b9b56167716701e98166db0a45aee7c6bdff8",
+    "KOMITET_LOGO.png": "6c985f21cf43ab2d0e17876e880601fa5f2ff24c06440cefb6ce890844943d29",
+    "ORPO_LOGO.png": "bca6b75efa1fdb1b47558ebb71da156d13875bb65ad782a00d72164e27334597"
+  },
+  "accepted_source_sha256": "efde2c8a1762fe3cb3de9a5e6e4acbddd01000e404d20459ec5cd5a91d07dcb6",
+  "QC_changed": false,
+  "compiled": false,
+  "game_executed": false
+}

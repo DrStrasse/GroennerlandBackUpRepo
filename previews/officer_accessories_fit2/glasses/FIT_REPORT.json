@@ -1,0 +1,448 @@
+{
+  "styles_approved": [
+    "01_oval",
+    "02_round",
+    "03_dark"
+  ],
+  "requested_change": "Reduce floating distance near nose; refit pads and temples",
+  "records": [
+    {
+      "id": "m04_01_oval",
+      "style": "01_oval",
+      "style_approved": true,
+      "head": "m04",
+      "reference_head_sha256": "f146c91b09e1ee15f8ac8666a59e434b592e8ea69f896519ac446a314cf2b4a8",
+      "candidate_triangles": 3596,
+      "min_rim_front_gap": 0.2140008646410855,
+      "bridge_center_old_front_gap": 1.214927299499512,
+      "bridge_center_new_front_gap": 0.054999999999999855,
+      "min_bridge_front_gap": 0.054999999999999855,
+      "min_pad_front_gap": 0.015000000000000069,
+      "actual_geometry_unsigned_surface_distances": {
+        "rim_-1": {
+          "min_surface_distance": 0.1968604028224945
+        },
+        "temple_-1": {
+          "min_surface_distance": 0.06242406368255615
+        },
+        "nosepad_-1": {
+          "min_surface_distance": 0.0007519720238633454
+        },
+        "pad_support_-1": {
+          "min_surface_distance": 0.05264900624752045
+        },
+        "rim_1": {
+          "min_surface_distance": 0.19435244798660278
+        },
+        "temple_1": {
+          "min_surface_distance": 0.0385979525744915
+        },
+        "nosepad_1": {
+          "min_surface_distance": 0.0037799449637532234
+        },
+        "pad_support_1": {
+          "min_surface_distance": 0.048449039459228516
+        },
+        "bridge": {
+          "min_surface_distance": 0.054880961775779724
+        }
+      },
+      "fit_status": "Static preview with sampled front and side ray fitting; unsigned nearest distances are not signed collision/full flex/runtime tests",
+      "accepted_archive_modified": false,
+      "installed_in_accepted_package": false
+    },
+    {
+      "id": "m04_02_round",
+      "style": "02_round",
+      "style_approved": true,
+      "head": "m04",
+      "reference_head_sha256": "f146c91b09e1ee15f8ac8666a59e434b592e8ea69f896519ac446a314cf2b4a8",
+      "candidate_triangles": 3596,
+      "min_rim_front_gap": 0.168345793303071,
+      "bridge_center_old_front_gap": 1.2119272994995118,
+      "bridge_center_new_front_gap": 0.054999999999999966,
+      "min_bridge_front_gap": 0.054999999999999966,
+      "min_pad_front_gap": 0.015000000000000069,
+      "actual_geometry_unsigned_surface_distances": {
+        "rim_-1": {
+          "min_surface_distance": 0.16675284504890442
+        },
+        "temple_-1": {
+          "min_surface_distance": 0.06234019249677658
+        },
+        "nosepad_-1": {
+          "min_surface_distance": 0.0007519720238633454
+        },
+        "pad_support_-1": {
+          "min_surface_distance": 0.055788327008485794
+        },
+        "rim_1": {
+          "min_surface_distance": 0.1648205816745758
+        },
+        "temple_1": {
+          "min_surface_distance": 0.0381363220512867
+        },
+        "nosepad_1": {
+          "min_surface_distance": 0.0037799449637532234
+        },
+        "pad_support_1": {
+          "min_surface_distance": 0.05031321942806244
+        },
+        "bridge": {
+          "min_surface_distance": 0.054880958050489426
+        }
+      },
+      "fit_status": "Static preview with sampled front and side ray fitting; unsigned nearest distances are not signed collision/full flex/runtime tests",
+      "accepted_archive_modified": false,
+      "installed_in_accepted_package": false
+    },
+    {
+      "id": "m04_03_dark",
+      "style": "03_dark",
+      "style_approved": true,
+      "head": "m04",
+      "reference_head_sha256": "f146c91b09e1ee15f8ac8666a59e434b592e8ea69f896519ac446a314cf2b4a8",
+      "candidate_triangles": 3596,
+      "min_rim_front_gap": 0.16960492639534103,
+      "bridge_center_old_front_gap": 1.1819272994995118,
+      "bridge_center_new_front_gap": 0.05499999999999933,
+      "min_bridge_front_gap": 0.05499999999999933,
+      "min_pad_front_gap": 0.015000000000000069,
+      "actual_geometry_unsigned_surface_distances": {
+        "rim_-1": {
+          "min_surface_distance": 0.11857692152261734
+        },
+        "temple_-1": {
+          "min_surface_distance": 0.06144377216696739
+        },
+        "nosepad_-1": {
+          "min_surface_distance": 0.0007519720238633454
+        },
+        "pad_support_-1": {
+          "min_surface_distance": 0.05264900624752045
+        },
+        "rim_1": {
+          "min_surface_distance": 0.1134987398982048
+        },
+        "temple_1": {
+          "min_surface_distance": 0.03324781730771065
+        },
+        "nosepad_1": {
+          "min_surface_distance": 0.0037799449637532234
+        },
+        "pad_support_1": {
+          "min_surface_distance": 0.048449039459228516
+        },
+        "bridge": {
+          "min_surface_distance": 0.054876647889614105
+        }
+      },
+      "fit_status": "Static preview with sampled front and side ray fitting; unsigned nearest distances are not signed collision/full flex/runtime tests",
+      "accepted_archive_modified": false,
+      "installed_in_accepted_package": false
+    },
+    {
+      "id": "m07_01_oval",
+      "style": "01_oval",
+      "style_approved": true,
+      "head": "m07",
+      "eye_center_alignment_offset": [
+        -0.09050049999999998,
+        0,
+        -0.7070013230000001
+      ],
+      "reference_head_sha256": "2a45535b176b680fd10455b7b606cc73aa88ecefbc9c5f4c3749c926d4dca563",
+      "candidate_triangles": 3596,
+      "min_rim_front_gap": 0.33904174130103126,
+      "bridge_center_old_front_gap": 1.3222356872558596,
+      "bridge_center_new_front_gap": 0.054999999999999855,
+      "min_bridge_front_gap": 0.054999999999999855,
+      "min_pad_front_gap": 0.015000000000000069,
+      "actual_geometry_unsigned_surface_distances": {
+        "rim_-1": {
+          "min_surface_distance": 0.19794049859046936
+        },
+        "temple_-1": {
+          "min_surface_distance": 0.05895831435918808
+        },
+        "nosepad_-1": {
+          "min_surface_distance": 0.0036351208109408617
+        },
+        "pad_support_-1": {
+          "min_surface_distance": 0.011925146915018559
+        },
+        "rim_1": {
+          "min_surface_distance": 0.19717830419540405
+        },
+        "temple_1": {
+          "min_surface_distance": 0.05451273173093796
+        },
+        "nosepad_1": {
+          "min_surface_distance": 0.001785467960871756
+        },
+        "pad_support_1": {
+          "min_surface_distance": 0.03134862333536148
+        },
+        "bridge": {
+          "min_surface_distance": 0.05469433590769768
+        }
+      },
+      "fit_status": "Static preview with sampled front and side ray fitting; unsigned nearest distances are not signed collision/full flex/runtime tests",
+      "accepted_archive_modified": false,
+      "installed_in_accepted_package": false
+    },
+    {
+      "id": "m07_02_round",
+      "style": "02_round",
+      "style_approved": true,
+      "head": "m07",
+      "eye_center_alignment_offset": [
+        -0.09050049999999998,
+        0,
+        -0.7070013230000001
+      ],
+      "reference_head_sha256": "2a45535b176b680fd10455b7b606cc73aa88ecefbc9c5f4c3749c926d4dca563",
+      "candidate_triangles": 3596,
+      "min_rim_front_gap": 0.2662744865775981,
+      "bridge_center_old_front_gap": 1.3192356872558595,
+      "bridge_center_new_front_gap": 0.054999999999999966,
+      "min_bridge_front_gap": 0.054999999999999966,
+      "min_pad_front_gap": 0.015000000000000069,
+      "actual_geometry_unsigned_surface_distances": {
+        "rim_-1": {
+          "min_surface_distance": 0.2112577110528946
+        },
+        "temple_-1": {
+          "min_surface_distance": 0.058741480112075806
+        },
+        "nosepad_-1": {
+          "min_surface_distance": 0.0036351208109408617
+        },
+        "pad_support_-1": {
+          "min_surface_distance": 0.012739717960357666
+        },
+        "rim_1": {
+          "min_surface_distance": 0.21812903881072998
+        },
+        "temple_1": {
+          "min_surface_distance": 0.05423969775438309
+        },
+        "nosepad_1": {
+          "min_surface_distance": 0.001785467960871756
+        },
+        "pad_support_1": {
+          "min_surface_distance": 0.032358571887016296
+        },
+        "bridge": {
+          "min_surface_distance": 0.046788930892944336
+        }
+      },
+      "fit_status": "Static preview with sampled front and side ray fitting; unsigned nearest distances are not signed collision/full flex/runtime tests",
+      "accepted_archive_modified": false,
+      "installed_in_accepted_package": false
+    },
+    {
+      "id": "m07_03_dark",
+      "style": "03_dark",
+      "style_approved": true,
+      "head": "m07",
+      "eye_center_alignment_offset": [
+        -0.09050049999999998,
+        0,
+        -0.7070013230000001
+      ],
+      "reference_head_sha256": "2a45535b176b680fd10455b7b606cc73aa88ecefbc9c5f4c3749c926d4dca563",
+      "candidate_triangles": 3596,
+      "min_rim_front_gap": 0.2336637719242592,
+      "bridge_center_old_front_gap": 1.2892356872558595,
+      "bridge_center_new_front_gap": 0.05499999999999933,
+      "min_bridge_front_gap": 0.05499999999999933,
+      "min_pad_front_gap": 0.015000000000000069,
+      "actual_geometry_unsigned_surface_distances": {
+        "rim_-1": {
+          "min_surface_distance": 0.10438594222068787
+        },
+        "temple_-1": {
+          "min_surface_distance": 0.056954897940158844
+        },
+        "nosepad_-1": {
+          "min_surface_distance": 0.0036351208109408617
+        },
+        "pad_support_-1": {
+          "min_surface_distance": 0.011925146915018559
+        },
+        "rim_1": {
+          "min_surface_distance": 0.1195685938000679
+        },
+        "temple_1": {
+          "min_surface_distance": 0.05149342864751816
+        },
+        "nosepad_1": {
+          "min_surface_distance": 0.001785467960871756
+        },
+        "pad_support_1": {
+          "min_surface_distance": 0.03134862333536148
+        },
+        "bridge": {
+          "min_surface_distance": 0.054682180285453796
+        }
+      },
+      "fit_status": "Static preview with sampled front and side ray fitting; unsigned nearest distances are not signed collision/full flex/runtime tests",
+      "accepted_archive_modified": false,
+      "installed_in_accepted_package": false
+    },
+    {
+      "id": "m09_01_oval",
+      "style": "01_oval",
+      "style_approved": true,
+      "head": "m09",
+      "eye_center_alignment_offset": [
+        0.02634499600000006,
+        0,
+        -0.2231836790000017
+      ],
+      "reference_head_sha256": "9a99b3d6163031b0d283cfafe8cc43b2d120e8b21b3fbe6b18beaf24d3dd818d",
+      "candidate_triangles": 3596,
+      "min_rim_front_gap": 0.16321741960823402,
+      "bridge_center_old_front_gap": 1.0789371566772463,
+      "bridge_center_new_front_gap": 0.054999999999999855,
+      "min_bridge_front_gap": 0.054999999999999855,
+      "min_pad_front_gap": 0.015000000000000069,
+      "actual_geometry_unsigned_surface_distances": {
+        "rim_-1": {
+          "min_surface_distance": 0.15479332208633423
+        },
+        "temple_-1": {
+          "min_surface_distance": 0.05600905045866966
+        },
+        "nosepad_-1": {
+          "min_surface_distance": 0.0010778488358482718
+        },
+        "pad_support_-1": {
+          "min_surface_distance": 0.035282202064991
+        },
+        "rim_1": {
+          "min_surface_distance": 0.22117380797863007
+        },
+        "temple_1": {
+          "min_surface_distance": 0.056319281458854675
+        },
+        "nosepad_1": {
+          "min_surface_distance": 0.004583693575114012
+        },
+        "pad_support_1": {
+          "min_surface_distance": 0.03686206787824631
+        },
+        "bridge": {
+          "min_surface_distance": 0.05421246588230133
+        }
+      },
+      "fit_status": "Static preview with sampled front and side ray fitting; unsigned nearest distances are not signed collision/full flex/runtime tests",
+      "accepted_archive_modified": false,
+      "installed_in_accepted_package": false
+    },
+    {
+      "id": "m09_02_round",
+      "style": "02_round",
+      "style_approved": true,
+      "head": "m09",
+      "eye_center_alignment_offset": [
+        0.02634499600000006,
+        0,
+        -0.2231836790000017
+      ],
+      "reference_head_sha256": "9a99b3d6163031b0d283cfafe8cc43b2d120e8b21b3fbe6b18beaf24d3dd818d",
+      "candidate_triangles": 3596,
+      "min_rim_front_gap": 0.14171317676314502,
+      "bridge_center_old_front_gap": 1.0759371566772462,
+      "bridge_center_new_front_gap": 0.054999999999999966,
+      "min_bridge_front_gap": 0.054999999999999966,
+      "min_pad_front_gap": 0.015000000000000069,
+      "actual_geometry_unsigned_surface_distances": {
+        "rim_-1": {
+          "min_surface_distance": 0.14053407311439514
+        },
+        "temple_-1": {
+          "min_surface_distance": 0.05559920519590378
+        },
+        "nosepad_-1": {
+          "min_surface_distance": 0.0010778488358482718
+        },
+        "pad_support_-1": {
+          "min_surface_distance": 0.036920566111803055
+        },
+        "rim_1": {
+          "min_surface_distance": 0.19356553256511688
+        },
+        "temple_1": {
+          "min_surface_distance": 0.055958669632673264
+        },
+        "nosepad_1": {
+          "min_surface_distance": 0.004583693575114012
+        },
+        "pad_support_1": {
+          "min_surface_distance": 0.038438115268945694
+        },
+        "bridge": {
+          "min_surface_distance": 0.05418555438518524
+        }
+      },
+      "fit_status": "Static preview with sampled front and side ray fitting; unsigned nearest distances are not signed collision/full flex/runtime tests",
+      "accepted_archive_modified": false,
+      "installed_in_accepted_package": false
+    },
+    {
+      "id": "m09_03_dark",
+      "style": "03_dark",
+      "style_approved": true,
+      "head": "m09",
+      "eye_center_alignment_offset": [
+        0.02634499600000006,
+        0,
+        -0.2231836790000017
+      ],
+      "reference_head_sha256": "9a99b3d6163031b0d283cfafe8cc43b2d120e8b21b3fbe6b18beaf24d3dd818d",
+      "candidate_triangles": 3596,
+      "min_rim_front_gap": 0.1168667366980754,
+      "bridge_center_old_front_gap": 1.0459371566772462,
+      "bridge_center_new_front_gap": 0.05499999999999933,
+      "min_bridge_front_gap": 0.05499999999999933,
+      "min_pad_front_gap": 0.015000000000000069,
+      "actual_geometry_unsigned_surface_distances": {
+        "rim_-1": {
+          "min_surface_distance": 0.10858042538166046
+        },
+        "temple_-1": {
+          "min_surface_distance": 0.05153457075357437
+        },
+        "nosepad_-1": {
+          "min_surface_distance": 0.0010778488358482718
+        },
+        "pad_support_-1": {
+          "min_surface_distance": 0.035282202064991
+        },
+        "rim_1": {
+          "min_surface_distance": 0.17045462131500244
+        },
+        "temple_1": {
+          "min_surface_distance": 0.05232355743646622
+        },
+        "nosepad_1": {
+          "min_surface_distance": 0.004583693575114012
+        },
+        "pad_support_1": {
+          "min_surface_distance": 0.03686206787824631
+        },
+        "bridge": {
+          "min_surface_distance": 0.05391473323106766
+        }
+      },
+      "fit_status": "Static preview with sampled front and side ray fitting; unsigned nearest distances are not signed collision/full flex/runtime tests",
+      "accepted_archive_modified": false,
+      "installed_in_accepted_package": false
+    }
+  ],
+  "compiled": false,
+  "game_executed": false,
+  "accepted_archive_modified": false
+}
