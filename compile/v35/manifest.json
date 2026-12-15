@@ -1,6 +1,6 @@
 {
   "version": "v35",
-  "revision": "approved_officers_named_models",
+  "revision": "named_models_vtf_singlemip_flags_fix1",
   "qc_sets": 16,
   "compiler_executed_here": false,
   "runtime_accepted": false,
@@ -27,8 +27,8 @@
     },
     {
       "path": "FINAL_CHANGES.md",
-      "bytes": 9599,
-      "sha256": "cf6ce69ce950beda137adfca81122282d8dfddf26fb04b0104223b18eb292678"
+      "bytes": 13607,
+      "sha256": "9e269dbbd36e0865404982338e17f4bede2f07aa06db565ea22679734824ef59"
     },
     {
       "path": "FINAL_PREVIEW.jpg",
@@ -37,8 +37,8 @@
     },
     {
       "path": "FINAL_QA.json",
-      "bytes": 1601,
-      "sha256": "c36cc3d0a67cc62368d034ab5db7d932c5b91201d75e2577422a0d9fcf377d23"
+      "bytes": 1814,
+      "sha256": "1a3c5ad06af49f429ca5b679e75def23c1ba288390863436ceb84b7cd06cf4e1"
     },
     {
       "path": "FITTING_FIXES.md",
@@ -67,8 +67,8 @@
     },
     {
       "path": "KNOWN_ISSUES.md",
-      "bytes": 4728,
-      "sha256": "ec5079ccce59aa08abacccc95fa78861b487f8ecaec2e8221999095e5f65eff9"
+      "bytes": 5323,
+      "sha256": "60594e3be02dad32d487963b93b64c26d4e312404d28effce4614b63b9517faf"
     },
     {
       "path": "MODELNAME_CHANGES.csv",
@@ -102,8 +102,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 17202,
-      "sha256": "4518cea65dd7832e32636aab72d1d92e43375890124730d7a3e76446ca49005a"
+      "bytes": 21210,
+      "sha256": "2a4975768714b264ed00356c18e049d63b88e74564e9587cc56874b6bd4e12ab"
     },
     {
       "path": "SCOPE_AUDIT.json",
@@ -112,13 +112,18 @@
     },
     {
       "path": "SOURCE_VALIDATION.json",
-      "bytes": 108257,
-      "sha256": "899a9e23846c6aef851d207e1e17911d1ec04da4e306d3271a354db9e659a895"
+      "bytes": 108356,
+      "sha256": "89aacfa45ff9417db8c6fa89e28bd75802e125a40a30e62a8e8fa0669e5aaee3"
     },
     {
       "path": "SOURCE_VALIDATION.log",
-      "bytes": 539,
-      "sha256": "272bc4a7df93c992b106c5a64931c92ab163b5749291bb517e57b706a214e608"
+      "bytes": 590,
+      "sha256": "66b54fc44e07c08859e1a8391860ccb7a17d952df0da77205c9cf06c704e37d6"
+    },
+    {
+      "path": "VTF_SINGLE_MIP_FIX_REPORT.json",
+      "bytes": 5996,
+      "sha256": "71b3473391af76226a4896185af3387bea0c075776c20271f92c55232b8fb97f"
     },
     {
       "path": "addon/materials/models/gr/v35/accessories/gl_dark.vmt",
@@ -128,7 +133,7 @@
     {
       "path": "addon/materials/models/gr/v35/accessories/gl_dark.vtf",
       "bytes": 336,
-      "sha256": "17f224d265a719e20a099ac586680d59cd5f3e99efb72cc1970dc46901fa0be0"
+      "sha256": "e93e9b0b4d8a1c66a3d51f1d5fda4a65a12384c644ada48fad1ef38d0b92e783"
     },
     {
       "path": "addon/materials/models/gr/v35/accessories/gl_lens.vmt",
@@ -138,7 +143,7 @@
     {
       "path": "addon/materials/models/gr/v35/accessories/gl_lens.vtf",
       "bytes": 336,
-      "sha256": "054490a906fc8da7ff50ae995d06682a6e5fe9116b5b651fc50fdc5f12584c0a"
+      "sha256": "4032ffbff4014cddc298b03f21cb38eaaede426c3609b384dd5629e7bbe2e24e"
     },
     {
       "path": "addon/materials/models/gr/v35/accessories/gl_oval.vmt",
@@ -148,7 +153,7 @@
     {
       "path": "addon/materials/models/gr/v35/accessories/gl_oval.vtf",
       "bytes": 336,
-      "sha256": "44d9783cf5557c541da1010eea677f28334795e9abd02e9d62900b65aed88604"
+      "sha256": "4582fd06738e88ec4aaa9ca7f4aa887fb190d24c95867c3d9dc9eab8e503579e"
     },
     {
       "path": "addon/materials/models/gr/v35/accessories/gl_round.vmt",
@@ -158,7 +163,7 @@
     {
       "path": "addon/materials/models/gr/v35/accessories/gl_round.vtf",
       "bytes": 336,
-      "sha256": "dd2f08e8be03f1130c6f7fbe0c7b5cdc0b3321faffafe45a0d537a1ff7607eb9"
+      "sha256": "38a2aca8d992e4f68bdc78e1d9b2db982fbff80679c59046fbddac4031755949"
     },
     {
       "path": "addon/materials/models/gr/v35/accessories/officer_band_gestapo.vmt",
@@ -168,7 +173,7 @@
     {
       "path": "addon/materials/models/gr/v35/accessories/officer_band_gestapo.vtf",
       "bytes": 4194384,
-      "sha256": "4aeb7ff7712be93618328149d80a2a764a97d54c50fa0c99f052671a071a609e"
+      "sha256": "8edafe6501c40e99dd1927305745119359f93de87d55a1549e14f9a73b68be42"
     },
     {
       "path": "addon/materials/models/gr/v35/accessories/officer_band_komitet.vmt",
@@ -178,7 +183,7 @@
     {
       "path": "addon/materials/models/gr/v35/accessories/officer_band_komitet.vtf",
       "bytes": 4194384,
-      "sha256": "138454af56c60a8bcc95e464e6ffc8dc70cdb4ef24b86276e26ea0fee83c201a"
+      "sha256": "ef979794a1fdf21d2f42d4fff7c5e23b8ec05f91643ca4df682fe254c358158e"
     },
     {
       "path": "addon/materials/models/gr/v35/accessories/officer_band_orpo.vmt",
@@ -188,7 +193,7 @@
     {
       "path": "addon/materials/models/gr/v35/accessories/officer_band_orpo.vtf",
       "bytes": 4194384,
-      "sha256": "59eb3247aa042f5c82456f6ccca04e7ebd85811e9d8ee74c9024fcc44aa9d94e"
+      "sha256": "a6003dc0a766e47c09e555385530440f0d7b38769df0bf3149314ec4bec99c7c"
     },
     {
       "path": "addon/materials/models/gr/v35/cloth/c_11171b.vtf",
@@ -553,7 +558,7 @@
     {
       "path": "addon/materials/models/gr/v35/h/fld/plain.vtf",
       "bytes": 1104,
-      "sha256": "58466fe6ebaa5c7fefd1ac890cf6aca4ae8f9715bae14a1039e5a825b00b4a10"
+      "sha256": "cc8be13917c551d96ab8742c9d4865deb741ad81b9d9ad861640de27667bdf63"
     },
     {
       "path": "addon/materials/models/gr/v35/h/m04/army/fld/eye_cube.vtf",
@@ -3857,8 +3862,8 @@
     },
     {
       "path": "index.json",
-      "bytes": 38901,
-      "sha256": "c09e6afbccda722008779b108ce196bb3223bce24dde059886ce79a61026151d"
+      "bytes": 38908,
+      "sha256": "716a5dbea1c38b275e45b11d4253163b741ba0367060295dfddca3b3fbf5d043"
     },
     {
       "path": "install_materials.py",
@@ -7407,8 +7412,8 @@
     },
     {
       "path": "validate_inputs.py",
-      "bytes": 10820,
-      "sha256": "aff62aad8ec966ff0aa5a2ebcae541563114cda02fc0aab23d8e40a5c924630f"
+      "bytes": 12017,
+      "sha256": "6a380924e4e35f374a53b482f12e668fe636fa29b1d72bac7d7ceb84d83f4f56"
     }
   ]
 }

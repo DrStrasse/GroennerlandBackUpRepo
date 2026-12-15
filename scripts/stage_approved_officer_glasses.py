@@ -14,7 +14,7 @@ def head_global(data,idx):
  v=data['frames'][0][idx];m=np.eye(4);m[:3,:3]=Rotation.from_euler('xyz',v[3:]).as_matrix();m[:3,3]=v[:3];parent=data['nodes'][idx][1];return head_global(data,parent)@m if parent>=0 else m
 styles=[('01_oval','gl_oval',(48,51,56)),('02_round','gl_round',(28,24,19)),('03_dark','gl_dark',(3,4,5))];changes=[]
 def vtf(dest,rgb):
- im=Image.new('RGBA',(8,8),(*rgb,255));hdr=bytearray(80);hdr[:4]=b'VTF\0';struct.pack_into('<III',hdr,4,7,2,80);struct.pack_into('<HHIHH',hdr,16,8,8,0x2000,1,0);struct.pack_into('<f',hdr,48,1);struct.pack_into('<I',hdr,52,0);hdr[56]=1;struct.pack_into('<I',hdr,57,0xffffffff);struct.pack_into('<H',hdr,63,1);dest.write_bytes(hdr+im.tobytes())
+ im=Image.new('RGBA',(8,8),(*rgb,255));hdr=bytearray(80);hdr[:4]=b'VTF\0';struct.pack_into('<III',hdr,4,7,2,80);struct.pack_into('<HHIHH',hdr,16,8,8,0x2300,1,0);struct.pack_into('<f',hdr,48,1);struct.pack_into('<I',hdr,52,0);hdr[56]=1;struct.pack_into('<I',hdr,57,0xffffffff);struct.pack_into('<H',hdr,63,1);dest.write_bytes(hdr+im.tobytes())
 M=W/'addon/materials/models/gr/v35/accessories';M.mkdir(parents=True,exist_ok=True)
 for key,name,rgb in styles:
  vtf(M/(name+'.vtf'),rgb);(M/(name+'.vmt')).write_text('"VertexLitGeneric"\n{\n    "$basetexture" "models/gr/v35/accessories/'+name+'"\n    "$model" "1"\n    "$phong" "1"\n    "$phongboost" "0.35"\n    "$phongexponent" "30"\n}\n')

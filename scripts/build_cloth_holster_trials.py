@@ -10,7 +10,7 @@ R=Path('/home/user');B=Path('/var/tmp/gr36/final/v35');O=Path('/var/tmp/gr39');W
 M=W/'addon/materials/models/gr/v35/cloth_trial';M.mkdir(parents=True,exist_ok=True)
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def vtf(path,a,normal=False):
- a=np.asarray(a,dtype=np.uint8);h,w=a.shape[:2];hd=bytearray(80);hd[:4]=b'VTF\0';struct.pack_into('<III',hd,4,7,2,80);struct.pack_into('<HHIHH',hd,16,w,h,0x2000|(0x80 if normal else 0),1,0);struct.pack_into('<f',hd,48,1);struct.pack_into('<I',hd,52,0);hd[56]=1;struct.pack_into('<I',hd,57,0xffffffff);struct.pack_into('<H',hd,63,1);path.write_bytes(hd+a.tobytes())
+ a=np.asarray(a,dtype=np.uint8);h,w=a.shape[:2];hd=bytearray(80);hd[:4]=b'VTF\0';struct.pack_into('<III',hd,4,7,2,80);struct.pack_into('<HHIHH',hd,16,w,h,0x2300|(0x80 if normal else 0),1,0);struct.pack_into('<f',hd,48,1);struct.pack_into('<I',hd,52,0);hd[56]=1;struct.pack_into('<I',hd,57,0xffffffff);struct.pack_into('<H',hd,63,1);path.write_bytes(hd+a.tobytes())
 # A small woven twill, with periodic fibers. No baked lighting/shadows in color.
 N=512;yy,xx=np.mgrid[:N,:N];rng=np.random.default_rng(39);warp=.5+.5*np.cos(2*np.pi*xx/4);weft=.5+.5*np.cos(2*np.pi*yy/4);over=((xx//4+yy//4)%3)<2;height=np.where(over,warp*.85+weft*.15,weft*.85+warp*.15);height+=.07*np.cos(2*np.pi*(xx+yy)/128);dy,dx=np.gradient(height);nx=-dx*.55;ny=-dy*.55;nz=np.ones_like(nx);norm=np.sqrt(nx*nx+ny*ny+nz*nz);nm=np.stack([(nx/norm*.5+.5)*255,(ny/norm*.5+.5)*255,(nz/norm*.5+.5)*255,np.ones_like(nx)*255],axis=-1).astype('uint8');vtf(M/'weave_n.vtf',nm,True);Image.fromarray(nm).save(O/'weave_normal.png')
 variation=(height-height.mean())*3.1+.65*np.cos(2*np.pi*xx/64)*np.sin(2*np.pi*yy/128)+rng.normal(0,.28,(N,N));variation-=variation.mean();material_cache={}

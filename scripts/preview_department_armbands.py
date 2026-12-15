@@ -11,7 +11,7 @@ raw=(B/'addon/materials/models/gr/v35/h/m04/fg/of/tex05.vtf').read_bytes();width
 cloth=np.array(Image.frombytes('RGBA',(width,height),raw[-width*height*4:]));# foreground-free weave from left half, repeated
 cloth[:,512:]=cloth[:,:512];sources={};result=[]
 def write_vtf(dest,image):
- a=np.asarray(image.convert('RGBA'));h,w=a.shape[:2];hdr=bytearray(80);hdr[:4]=b'VTF\0';struct.pack_into('<III',hdr,4,7,2,80);struct.pack_into('<HHIHH',hdr,16,w,h,0x2000,1,0);struct.pack_into('<f',hdr,48,1);struct.pack_into('<I',hdr,52,0);hdr[56]=1;struct.pack_into('<I',hdr,57,0xffffffff);struct.pack_into('<H',hdr,63,1);dest.write_bytes(hdr+a.tobytes())
+ a=np.asarray(image.convert('RGBA'));h,w=a.shape[:2];hdr=bytearray(80);hdr[:4]=b'VTF\0';struct.pack_into('<III',hdr,4,7,2,80);struct.pack_into('<HHIHH',hdr,16,w,h,0x2300,1,0);struct.pack_into('<f',hdr,48,1);struct.pack_into('<I',hdr,52,0);hdr[56]=1;struct.pack_into('<I',hdr,57,0xffffffff);struct.pack_into('<H',hdr,63,1);dest.write_bytes(hdr+a.tobytes())
 for key,file,dept in [('orpo','ORPO_LOGO.png','orpo'),('komitet','KOMITET_LOGO.png','sec'),('gestapo','GESTAPO_LOGO.png','sec')]:
  src=R/'uploads'/file;im=Image.open(src).convert('RGBA');a=np.array(im);dark=np.max(a[:,:,:3],axis=2)<35
  # Remove only exterior black connected to canvas edges, never black inside shield.

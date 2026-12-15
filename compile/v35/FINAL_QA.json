@@ -1,5 +1,5 @@
 {
-  "revision": "approved_officers_named_models",
+  "revision": "named_models_vtf_singlemip_flags_fix1",
   "status": "PASS_COMPLETE_SOURCE_ARCHIVE_QA_NOT_NATIVE_ACCEPTANCE",
   "source_qc_sets": 16,
   "max_materials": 39,
@@ -33,5 +33,10 @@
   "human_modelname_QC_changed": 15,
   "unique_human_model_basenames": 15,
   "modelname_changes": "MODELNAME_CHANGES.csv",
-  "all_original_SMD_materials_animations_byte_exact_vs_previous_release": true
+  "all_original_SMD_materials_animations_byte_exact_vs_previous_release": true,
+  "vtf_files_audited": 262,
+  "single_mip_VTF_header_flags_fixed": 8,
+  "remaining_single_mip_flag_errors": 0,
+  "all_texture_image_alpha_payload_bytes_preserved": true,
+  "vtf_regression_tests_passed": 9
 }

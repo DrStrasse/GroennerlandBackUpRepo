@@ -1,0 +1,42 @@
+{
+  "tests": [
+    {
+      "generator": "preview_department_armbands.py",
+      "function": "write_vtf",
+      "mip_levels": 1,
+      "NoMIP": true,
+      "NoLOD": true,
+      "flags": "0x2300",
+      "passed": true
+    },
+    {
+      "generator": "stage_approved_officer_glasses.py",
+      "function": "vtf",
+      "mip_levels": 1,
+      "NoMIP": true,
+      "NoLOD": true,
+      "flags": "0x2300",
+      "passed": true
+    },
+    {
+      "generator": "build_cloth_holster_trials.py",
+      "function": "vtf",
+      "mip_levels": 1,
+      "NoMIP": true,
+      "NoLOD": true,
+      "flags": "0x2300",
+      "passed": true
+    },
+    {
+      "generator": "refine_v35_humans.py",
+      "function": "plain_vtf",
+      "mip_levels": 1,
+      "NoMIP": true,
+      "NoLOD": true,
+      "flags": "0x300",
+      "passed": true
+    }
+  ],
+  "passed": 4,
+  "old_build_jobs_not_rerun": true
+}

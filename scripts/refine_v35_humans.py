@@ -53,7 +53,7 @@ def add_holster_qc(row):
 
 def plain_vtf():
  # The existing field coat and trousers both use this exact RGBA cloth swatch.
- w=h=16;head=bytearray(80);struct.pack_into('<4sIIIHHIHH',head,0,b'VTF\0',7,2,80,w,h,0,1,0);struct.pack_into('<3f',head,32,.2,.2,.2);struct.pack_into('<fIBI',head,48,1.,0,1,0xffffffff);struct.pack_into('<BBH',head,61,0,0,1);return bytes(head)+bytes([82,97,89,255])*w*h
+ w=h=16;head=bytearray(80);struct.pack_into('<4sIIIHHIHH',head,0,b'VTF\0',7,2,80,w,h,0x300,1,0);struct.pack_into('<3f',head,32,.2,.2,.2);struct.pack_into('<fIBI',head,48,1.,0,1,0xffffffff);struct.pack_into('<BBH',head,61,0,0,1);return bytes(head)+bytes([82,97,89,255])*w*h
 
 def camo_field(row):
  folder=row['folder'];records=[]

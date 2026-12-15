@@ -86,6 +86,18 @@ def vrd_source_errors(root,row,qctext):
     visited.add(n);n=dependencies[n]
  return errors,checks
 
+def vtf_mip_header_errors(head):
+ """Source VTF header/one-mip flag consistency; no payload mutation."""
+ if len(head)<80 or head[:4]!=b'VTF\0':return ['Invalid/truncated VTF header']
+ w,h=struct.unpack_from('<HH',head,16)
+ if not w or not h:return ['Invalid VTF dimensions']
+ flags=struct.unpack_from('<I',head,20)[0];mips=head[56];out=[]
+ if not mips:out.append('VTF has zero mip levels')
+ if mips==1:
+  if not flags&0x100:out.append('Single-mip VTF missing NoMIP flag')
+  if not flags&0x200:out.append('Single-mip VTF missing NoLOD flag')
+ return out
+
 p=argparse.ArgumentParser();p.add_argument('--hashes',action='store_true');p.add_argument('--report',type=Path);a=p.parse_args();root=Path(__file__).resolve().parent;index=json.loads((root/'index.json').read_text());rows=[];allerrors=[];smdcache={};texturekeys={'$basetexture','$bumpmap','$iris','$detail','$phongexponenttexture','$lightwarptexture','$ambientoccltexture','$envmap','$corneatexture','$envmapmask'}
 for r in index['variants']:
  D=root/r['folder'];text=(root/r['qc']).read_text();errors=[];materials=set();meshes=[];nameset=None
@@ -165,6 +177,16 @@ for r in index['variants']:
   for required in ['part_helmet.smd','part_goggles.smd']:
    if not any(m['file']==required and m['triangles']>0 for m in meshes):errors.append('Missing/empty parade input '+required)
  rows.append({'variant':r['variant'],'errors':errors,'mesh_tests':meshes,'materials':len(materials),'bodygroups':groups,'compiled':False});allerrors.extend((r['variant']+': '+e) for e in errors);print(('PASS ' if not errors else 'FAIL ')+r['variant'],flush=True)
+# Whole archive VTF scan, including unreferenced swatches and shared accessories.
+vtf_scan={'files_checked':0,'single_mip_files':0,'errors':[]}
+for vf in sorted((root/'addon/materials').rglob('*.vtf')):
+ with vf.open('rb') as f:vh=f.read(80)
+ vtf_scan['files_checked']+=1
+ if len(vh)>=80 and vh[56]==1:vtf_scan['single_mip_files']+=1
+ for ve in vtf_mip_header_errors(vh):
+  msg=str(vf.relative_to(root))+': '+ve;allerrors.append(msg);vtf_scan['errors'].append(msg)
+print('VTF_HEADER_AUDIT',vtf_scan['files_checked'],'files,',vtf_scan['single_mip_files'],'single-mip,',len(vtf_scan['errors']),'errors',flush=True)
+
 if a.hashes:
  manifest=json.loads((root/'manifest.json').read_text())
  for item in manifest['files']:
@@ -174,7 +196,7 @@ if a.hashes:
   with file.open('rb') as f:
    for block in iter(lambda:f.read(1024*1024),b''):h.update(block)
   if h.hexdigest()!=item['sha256']:allerrors.append('Hash mismatch '+item['path'])
-result={'version':'v35','sets':rows,'errors':allerrors,'hashes_checked':a.hashes,'compiled':False,'game_accepted':False}
+result={'version':'v35','sets':rows,'errors':allerrors,'hashes_checked':a.hashes,'vtf_header_audit':vtf_scan,'compiled':False,'game_accepted':False}
 if a.report:a.report.write_text(json.dumps(result,ensure_ascii=False,indent=2))
 print('LOCAL_INPUT_VALIDATION_PASSED' if not allerrors else 'LOCAL_INPUT_VALIDATION_FAILED',len(rows));
 if allerrors:print('\n'.join(allerrors))

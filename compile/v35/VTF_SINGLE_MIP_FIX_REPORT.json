@@ -1,0 +1,161 @@
+{
+  "status": "PASS_SINGLE_MIP_VTF_HEADER_FIX_AND_REGRESSION_TESTS",
+  "revision": "named_models_vtf_singlemip_flags_fix1",
+  "total_VTF_checked": 262,
+  "mip_level_histogram": {
+    "1": 8,
+    "10": 15,
+    "9": 43,
+    "11": 178,
+    "5": 1,
+    "8": 8,
+    "12": 8,
+    "7": 1
+  },
+  "fixed_VTF": [
+    {
+      "path": "addon/materials/models/gr/v35/accessories/gl_dark.vtf",
+      "mip_levels": 1,
+      "flags_before": "0x2000",
+      "flags_after": "0x2300",
+      "only_flags_field_changed": true,
+      "all_bytes_outside_20_23_identical": true,
+      "image_alpha_payload_sha256": "14fe1abf1e23eeac63b1ada69b8188dc1dd8d1f2e9cc80e0f49a38688ca18e41",
+      "full_old_sha256": "17f224d265a719e20a099ac586680d59cd5f3e99efb72cc1970dc46901fa0be0",
+      "full_new_sha256": "e93e9b0b4d8a1c66a3d51f1d5fda4a65a12384c644ada48fad1ef38d0b92e783"
+    },
+    {
+      "path": "addon/materials/models/gr/v35/accessories/gl_lens.vtf",
+      "mip_levels": 1,
+      "flags_before": "0x2000",
+      "flags_after": "0x2300",
+      "only_flags_field_changed": true,
+      "all_bytes_outside_20_23_identical": true,
+      "image_alpha_payload_sha256": "33788e30a1b923ccb2427ecec30e40cccb0663a5138a784eb16ed9c524e73fd7",
+      "full_old_sha256": "054490a906fc8da7ff50ae995d06682a6e5fe9116b5b651fc50fdc5f12584c0a",
+      "full_new_sha256": "4032ffbff4014cddc298b03f21cb38eaaede426c3609b384dd5629e7bbe2e24e"
+    },
+    {
+      "path": "addon/materials/models/gr/v35/accessories/gl_oval.vtf",
+      "mip_levels": 1,
+      "flags_before": "0x2000",
+      "flags_after": "0x2300",
+      "only_flags_field_changed": true,
+      "all_bytes_outside_20_23_identical": true,
+      "image_alpha_payload_sha256": "8e9059591db0ebc45a2e24745391e4f67fe414c57b6130c9cfe5df751b5d64ab",
+      "full_old_sha256": "44d9783cf5557c541da1010eea677f28334795e9abd02e9d62900b65aed88604",
+      "full_new_sha256": "4582fd06738e88ec4aaa9ca7f4aa887fb190d24c95867c3d9dc9eab8e503579e"
+    },
+    {
+      "path": "addon/materials/models/gr/v35/accessories/gl_round.vtf",
+      "mip_levels": 1,
+      "flags_before": "0x2000",
+      "flags_after": "0x2300",
+      "only_flags_field_changed": true,
+      "all_bytes_outside_20_23_identical": true,
+      "image_alpha_payload_sha256": "2fe740d0bec91458ec1b54b96f3dbc9124a50e7c6173909fbe54a7740c25d48d",
+      "full_old_sha256": "dd2f08e8be03f1130c6f7fbe0c7b5cdc0b3321faffafe45a0d537a1ff7607eb9",
+      "full_new_sha256": "38a2aca8d992e4f68bdc78e1d9b2db982fbff80679c59046fbddac4031755949"
+    },
+    {
+      "path": "addon/materials/models/gr/v35/accessories/officer_band_gestapo.vtf",
+      "mip_levels": 1,
+      "flags_before": "0x2000",
+      "flags_after": "0x2300",
+      "only_flags_field_changed": true,
+      "all_bytes_outside_20_23_identical": true,
+      "image_alpha_payload_sha256": "81276bd180e81a6e3acb09ba51bd345603ac366a5454d8c752f953b52d589658",
+      "full_old_sha256": "4aeb7ff7712be93618328149d80a2a764a97d54c50fa0c99f052671a071a609e",
+      "full_new_sha256": "8edafe6501c40e99dd1927305745119359f93de87d55a1549e14f9a73b68be42"
+    },
+    {
+      "path": "addon/materials/models/gr/v35/accessories/officer_band_komitet.vtf",
+      "mip_levels": 1,
+      "flags_before": "0x2000",
+      "flags_after": "0x2300",
+      "only_flags_field_changed": true,
+      "all_bytes_outside_20_23_identical": true,
+      "image_alpha_payload_sha256": "e38f9116a16fa84c0881c23d14eb6ff1a768dd87e51861744b5ace0d1d56e627",
+      "full_old_sha256": "138454af56c60a8bcc95e464e6ffc8dc70cdb4ef24b86276e26ea0fee83c201a",
+      "full_new_sha256": "ef979794a1fdf21d2f42d4fff7c5e23b8ec05f91643ca4df682fe254c358158e"
+    },
+    {
+      "path": "addon/materials/models/gr/v35/accessories/officer_band_orpo.vtf",
+      "mip_levels": 1,
+      "flags_before": "0x2000",
+      "flags_after": "0x2300",
+      "only_flags_field_changed": true,
+      "all_bytes_outside_20_23_identical": true,
+      "image_alpha_payload_sha256": "a8fefa99e1c5845adcd88f52c076bf4dc05fb522fd60b88073ff08a70730b974",
+      "full_old_sha256": "59eb3247aa042f5c82456f6ccca04e7ebd85811e9d8ee74c9024fcc44aa9d94e",
+      "full_new_sha256": "a6003dc0a766e47c09e555385530440f0d7b38769df0bf3149314ec4bec99c7c"
+    },
+    {
+      "path": "addon/materials/models/gr/v35/h/fld/plain.vtf",
+      "mip_levels": 1,
+      "flags_before": "0x0",
+      "flags_after": "0x300",
+      "only_flags_field_changed": true,
+      "all_bytes_outside_20_23_identical": true,
+      "image_alpha_payload_sha256": "3907f0b00b851d0167e1953dd41ef9d6a59db7de045b29cebf9f957359518ef3",
+      "full_old_sha256": "58466fe6ebaa5c7fefd1ac890cf6aca4ae8f9715bae14a1039e5a825b00b4a10",
+      "full_new_sha256": "cc8be13917c551d96ab8742c9d4865deb741ad81b9d9ad861640de27667bdf63"
+    }
+  ],
+  "fixed_count": 8,
+  "remaining_single_mip_flag_errors": 0,
+  "regression_tests": [
+    {
+      "test": "missing_both",
+      "passed": true,
+      "expected_errors": 2
+    },
+    {
+      "test": "missing_NoLOD",
+      "passed": true,
+      "expected_errors": 1
+    },
+    {
+      "test": "missing_NoMIP",
+      "passed": true,
+      "expected_errors": 1
+    },
+    {
+      "test": "both_correct",
+      "passed": true,
+      "expected_errors": 0
+    },
+    {
+      "test": "both_correct_with_alpha",
+      "passed": true,
+      "expected_errors": 0
+    },
+    {
+      "test": "normal_preserved",
+      "passed": true,
+      "expected_errors": 0
+    },
+    {
+      "test": "real_mip_chain",
+      "passed": true,
+      "expected_errors": 0
+    },
+    {
+      "test": "zero_levels",
+      "passed": true,
+      "expected_errors": 1
+    },
+    {
+      "test": "truncated_header",
+      "passed": true,
+      "expected_errors": 1
+    }
+  ],
+  "all_image_alpha_payload_bytes_unchanged": true,
+  "all_QC_modelnames_SMD_VMT_VRD_VTA_physics_animations_byte_exact": true,
+  "existing_multimip_VTF_byte_exact": true,
+  "not_specific_to_m07_m09_shared_accessories": true,
+  "native_compiler_executed": false,
+  "game_executed": false,
+  "warning_absence_in_native_log_not_claimed": true
+}
