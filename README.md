@@ -1,3 +1,37 @@
+# V35 — один полный архив, короткие имена и упорядоченные QC
+
+## [Скачать полный V35 — sources_v35.zip](compile/v35/sources_v35.zip)
+
+На странице архива нажмите **Download raw file**. Размер — 226 854 008 байт (~227 МБ).
+
+**Никакие предыдущие версии или патчи не нужны.** В ZIP обычные папки `v35/modelsrc/` и `v35/addon/materials/`, 16 QC и все исходные SMD/VTA/VRD/VMT/VTF. Нет вложенных патчей и обязательного установщика.
+
+1. Распаковать, желательно в короткий путь, например `D:\gr35`.
+2. Скопировать `v35/addon/materials/` в `GarrysMod/garrysmod/materials/`.
+3. В Crowbar открыть нужный `model.qc` из `v35/modelsrc/` и компилировать своим подходящим Garry’s Mod StudioMDL.
+
+Для SEC male_04 service: `v35/modelsrc/h/m04/sec/svc/model.qc`. Выходная модель — `models/gr/v35/h/m04/sec/svc.mdl`, материалы — `materials/models/gr/v35/`.
+
+### Что изменено
+
+- SMD/VMT/VTF, каталоги и связанные ссылки сокращены; [таблица старых и новых путей](compile/v35/names.csv). Имена ресурсов с расширением не длиннее 27 байт.
+- Однострочные bodygroup-записи V34, связанные с пользовательским `unknown command "studio"`, развёрнуты по [зафиксированному образцу](USER_QC_RULES.md): заголовок, скобки, каждая запись `studio`/`blank` на отдельных строках.
+- Во всех QC последовательность разделов: настройки → базовая геометрия/мимика → **все бодигруппы подряд** → скины → привязки/процедурные кости → анимации → физика. Сохранены номера бодигрупп, порядок состояний, регистр и параметры команд внутри остальных блоков.
+- Сокращённые VMT имеют уникальные смысловые метки, чтобы поиск по нескольким `$cdmaterials` не подменял материалы другой личности/формы.
+
+### Что проверено — и что не проверено
+
+Проверены хеши 1348 членов ZIP, зависимости 16/16 QC, порядок разделов и сохранность содержимого блоков, правильность разрешения материалов. Все 608 SMD сохранили геометрию, UV, веса и кости; 240 VTF и 15 VTA побайтно неизменны. [Отчёт](compile/v35/QA_REPORT.json) · [SHA256](compile/v35/SHA256SUMS.txt).
+
+**Настоящий StudioMDL и игра здесь не запускались.** Это исходники для проверки компиляцией, не подтверждённая готовая модель. Геометрические дефекты V34 не исправлены переименованием; [известные ограничения](compile/v35/KNOWN_ISSUES.md). Успешная компиляция V35 пока не подтверждена.
+
+[Инструкция](compile/v35/README.md) · [Список моделей](compile/v35/paths.csv).
+
+---
+
+<details>
+<summary>Предыдущие версии и история (старые утверждения не заменяют текущий статус; V34 завершился у пользователя ошибкой компиляции)</summary>
+
 # V34 — один полный архив для компиляции
 
 ## [Скачать полный V34 — compile_sources_v34.zip](compile/v34/compile_sources_v34.zip)
@@ -114,5 +148,7 @@ Start with [canonical memory](GROENNERLAND_MEMORY.md) and [current instructions]
 - [Earlier versions](design/v15/) remain preserved. Accepted cap-diamond front and V13/V14 constructions were not intentionally changed.
 
 No matching studiomdl/runtime test has run here. Base-game include models are external dependencies. New MDL/VVD/VTX/PHY are not fabricated. Full backup inventory: BACKUP_MANIFEST.json; sync verification: backup/V16_SYNC_VERIFICATION.json.
+
+</details>
 
 </details>
