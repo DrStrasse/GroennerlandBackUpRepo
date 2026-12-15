@@ -1,0 +1,35 @@
+{
+  "skeleton_exact": true,
+  "bad_normals": 0,
+  "bad_weights": 0,
+  "zero_area": 0,
+  "nonfinite": 0,
+  "new_closed_components": {
+    "antenna_with_end_caps": {
+      "triangles": 400,
+      "nonmanifold_or_boundary_edges": 0,
+      "signed_volume": 0.16362394120854656,
+      "normal_winding_disagreements": 0,
+      "pass": true
+    },
+    "fitted_saddle": {
+      "triangles": 320,
+      "nonmanifold_or_boundary_edges": 0,
+      "signed_volume": 0.5603964454494424,
+      "normal_winding_disagreements": 0,
+      "pass": true
+    },
+    "rerouted_cable": {
+      "triangles": 1944,
+      "nonmanifold_or_boundary_edges": 0,
+      "signed_volume": 0.1354665188894914,
+      "normal_winding_disagreements": 42,
+      "pass": false
+    }
+  },
+  "compiled": false,
+  "runtime_accepted": false,
+  "independent_bst_bidirectional_coordinate_error": 0.0,
+  "retained_vertex_uv_material_and_weights_exact": true,
+  "pass": false
+}

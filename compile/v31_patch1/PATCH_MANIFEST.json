@@ -1,0 +1,18 @@
+{
+  "patch": "v31_patch1_antenna",
+  "base_version": "v30_rc1",
+  "base_commit": "ca3f586b84a28765930fe17b5ef5ae01bf3f7a83",
+  "base_archive_sha256": "18430ed6b822b8f2661f3dbd18b486520093ad6ae751972f1d198343f8589f88",
+  "scope": "Parade-equipped helmet in the single unified cyborg QC only. Boots/pads/accessories/textures not changed. Existing V30 runtime namespace retained.",
+  "replacements": [
+    {
+      "path": "modelsrc/cyborgs/core/unified/parade_part_helmet.smd",
+      "base_sha256": "97d06a323f79f1266173986bcb493742b772d2c8b7c24f85415befe218946dfd",
+      "sha256": "eb3460d457b92aa50c6f7947fff1877debdbc3f1cadff65a2af31d02a7793b22",
+      "bytes": 2148887
+    }
+  ],
+  "source_validation": true,
+  "compiled": false,
+  "game_accepted": false
+}

@@ -1,0 +1,51 @@
+{
+  "file": "modelsrc/cyborgs/core/unified/parade_part_helmet.smd",
+  "base_sha256": "97d06a323f79f1266173986bcb493742b772d2c8b7c24f85415befe218946dfd",
+  "candidate_sha256": "eb3460d457b92aa50c6f7947fff1877debdbc3f1cadff65a2af31d02a7793b22",
+  "matched_component_triangles": {
+    "OTHER_PRESERVED": 840,
+    "V18_head_lead_collar": 60,
+    "V18_helmet_antenna": 384,
+    "V18_helmet_cable_clip_1": 60,
+    "V18_helmet_cable_clip_3": 60,
+    "V18_helmet_cable_clip_5": 60,
+    "V18_helmet_comms_base": 188,
+    "V18_helmet_comms_socket": 60,
+    "V18_helmet_front_dovetail": 188,
+    "V18_helmet_front_dovetail_pad": 188,
+    "V18_helmet_rail_-1": 576,
+    "V18_helmet_rail_1": 576,
+    "V18_helmet_rail_power_lead": 960,
+    "V18_helmet_sensor_bezel": 60,
+    "V18_helmet_sensor_glass": 60,
+    "V18_helmet_sensor_housing": 188,
+    "V18_helmet_sensor_mount": 188,
+    "V18_helmet_shell": 1020
+  },
+  "antenna_extension_cm": 5.5,
+  "extension_source_units": 2.1653543307086616,
+  "mount_support_grid_samples": 81,
+  "mount_inward_embed": 0.012,
+  "saddle_thickness_min": 0.19999371049925685,
+  "saddle_thickness_max": 0.39049097080715,
+  "housing_normal": [
+    0.3992169201374054,
+    0.9130122661590576,
+    0.08387243747711182
+  ],
+  "connector_axis_toward_rail": [
+    0.9168565273284912,
+    -0.3975430727005005,
+    -0.036519668996334076
+  ],
+  "rerouted_cable_center_samples": 57,
+  "cable_min_sampled_shell_gap": 0.09666196180391125,
+  "source_triangles": 5716,
+  "candidate_triangles": 6460,
+  "source_connector_axis": "Z_measured",
+  "antenna_open_ends_capped": true,
+  "all_hardware_head_bound": true,
+  "compiled": false,
+  "runtime_accepted": false,
+  "status": "CANDIDATE_REQUIRES_INDEPENDENT_TEST_AND_PREVIEW"
+}
