@@ -1,3 +1,18 @@
+## LATEST — HUMAN MODELNAME BASENAMES CORRECTED, FULL ARCHIVE PUBLISHED
+
+User explicitly requested descriptive human compiled filenames rather than generic svc.mdl/fld.mdl. NEW $modelname basenames: m4_army_svc.mdl,m4_fg_svc.mdl,m4_orpo_svc.mdl,m4_sec_svc.mdl,m4_army_fld.mdl; same m7/m9. All15humanQCupdated; foldersand$cdmaterialsUNCHANGED;cyborggr/v35/cyb.mdlUNCHANGED. Userinstructionoverridesearlierpreserve-output-basenameconstraint,ONLYnewbasename. ModelsrcQCfilenamesremainmodel.qc. Indexandpaths.csvupdated; compile_all/collectreadnewindex; existingLua/spawnlistsneednewmodelpaths. Mappingcompile/v35/MODELNAME_CHANGES.csv,proofMODELNAME_QA.json.
+
+FULL ordinary sourcearchive 240497665bytes, 1482members,SHA256 5e67870c2d36a7dd367cea407c2d2b36a01a1843cf7aa4004f86d77d64806915
+Archivecommit 1c9c30aacb315fcb0a15536200065d1fee8b7f95
+URL https://github.com/DrStrasse/GroennerlandBackUpRepo/blob/1c9c30aacb315fcb0a15536200065d1fee8b7f95/compile/v35/sources_v35.zip
+ActualremoteLFSarchivebytesstreamed/hashverified;receipt backup/V35_NAMED_MODELS_PUBLICATION.json. Tree /var/tmp/gr41/release/v35 revisionapproved_officers_named_models,archive /var/tmp/gr41/sources_v35.zip. Smallpersistentcompile/v35metadatarefreshed.
+
+Naming-onlysourcechange:15QC$modelline+index+paths. EveryotherQCbyte andALLSMD/VTF/VMT/VTA/VRD/physics/animationsbyteexactvspreviousfullca4002…archive; verifiedeverypreviousarchivemembergr40treeimmutable. Oldgroups/skins/rig,allapprovedglasses/bands/fabricB/holsterextra4mm/cybplateunchanged. Deliveredvalidator--hashes16/16PASS. NativeStudioMDL/gameNOTRUN. PriorposeQA2484inheritedunchangedassets,max39materialstargetGModStudioMDL64 stillrequired.
+
+Build/packone-shot rename_v35_human_modelnames.py andpublisher publish_v35_named_model_release.py FINISHED,DO NOTRERUNunchanged. Priorfullarchiveca4002…retainedgr40/history,previous916ae7…gr36alsoimmutable. Mainarchivecorrectnewnames;olderlinksstillpointolderbasenames. Metadata/handoffcommitmayfollowarchivecommit; inspect backup/V35_NAMED_MODELS_HANDOFF.json. No pendinguserapproval/workotherthannativecompile/gamefeedback.
+
+---
+
 ## LATEST TRUTH — FULL APPROVED OFFICER RELEASE PUBLISHED / REMOTE VERIFIED
 
 User approved cloth and inward holster position, authorized another2–5mmup. Selected4mm after careful24coatcasechecks; no additional approval gate needed for same accepted designs. All current requested additions now integrated in ONE COMPLETE ORDINARY source ZIP, NOTpatch.
