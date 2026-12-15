@@ -1,5 +1,5 @@
 {
-  "revision": "approved_officers_clothB_holster4mm",
+  "revision": "approved_officers_named_models",
   "status": "PASS_COMPLETE_SOURCE_ARCHIVE_QA_NOT_NATIVE_ACCEPTANCE",
   "source_qc_sets": 16,
   "max_materials": 39,
@@ -29,5 +29,9 @@
   "source_validation_16_sets_passed": true,
   "compiler_executed": false,
   "runtime_accepted": false,
-  "full_collision_acceptance": false
+  "full_collision_acceptance": false,
+  "human_modelname_QC_changed": 15,
+  "unique_human_model_basenames": 15,
+  "modelname_changes": "MODELNAME_CHANGES.csv",
+  "all_original_SMD_materials_animations_byte_exact_vs_previous_release": true
 }
