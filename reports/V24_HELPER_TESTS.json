@@ -1,0 +1,57 @@
+{
+  "tests": [
+    {
+      "arguments": [
+        "compile_all.py",
+        "--dry-run"
+      ],
+      "expected_returncode": 0,
+      "actual_returncode": 0
+    },
+    {
+      "arguments": [
+        "compile_all.py",
+        "--dry-run",
+        "--include-known-blocked"
+      ],
+      "expected_returncode": 0,
+      "actual_returncode": 0
+    },
+    {
+      "arguments": [
+        "compile_all.py",
+        "--dry-run",
+        "--variant",
+        "NO_SUCH_VARIANT"
+      ],
+      "expected_returncode": 2,
+      "actual_returncode": 2
+    },
+    {
+      "arguments": [
+        "compile_all.py",
+        "--dry-run",
+        "--variant",
+        "humans_male_04_army_field"
+      ],
+      "expected_returncode": 2,
+      "actual_returncode": 2
+    },
+    {
+      "arguments": [
+        "compile_all.py",
+        "--studiomdl",
+        "missing.exe",
+        "--game",
+        "missing"
+      ],
+      "expected_returncode": 2,
+      "actual_returncode": 2
+    },
+    {
+      "test": "material verify-only does not install anything and rejects absent files",
+      "pass": true
+    }
+  ],
+  "native_compiler_executed": false
+}
