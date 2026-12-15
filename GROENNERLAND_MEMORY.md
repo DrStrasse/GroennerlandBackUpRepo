@@ -1,3 +1,11 @@
+## TRAIN V02 — USER REJECTED V01 BODY/CAB; NEW ANGULAR HULL
+
+ACTIVE: userexplicitlydislikesV01cabandroundbody;likesfacetedfrontcloseupuploads/image-10.pngandwantsWHOLEbodybasedonthatmassivefront,giantANDlong. Repeatsuploads/alex-nice-001-train-ba-sm.jpgsnowreference. V01NOTAPPROVED. V02builtactualnewBlendergeometry /var/tmp/gr_train_v02,script scripts/blockout_cyberpunk_monorail_v02.py. Cylinders/ringsremoved,continuousfacetedarmourhull,tallslopedshoulders,flatcoolingroof,bodyheight8.13maboverail,length45.02mincludingcouplers. Cabintegratedrearnotraisedhut,actualentry/floor/simpleinteriorretained;windows/controlsneedplanningandarenotgame-ready. Width~6.88mincludinghandrail;lengthmodifiedin3Dworldcoordinatesnotimage. Sixindependentpropcollectionsremain,railNOTpartoflocomotive,assemblyinstancesonly. BVHsurfacecheckbeam5positionsnointersectionsNOTcollisionacceptance. FinalUV/LOD/VPhysics/QC/SMDnotdone. NoStudioMDL/game. V02appearanceawaitinguserfeedback.
+
+Persistentgallery projects/cyberpunk_monorail/preview_v02.html shownuser;3mainrealrenderviews. REVISION_V02.md and BLOCKOUT_QA_V02.json persistent. Fullblend/raw5renders/var/tmp/gr_train_v02andGitHubproject/v02. Worktreebranchprops/cyberpunk-monorail-v01,mainunchanged. Readbackup/CYBERPUNK_MONORAIL_V02_PUBLICATION.jsonforcommit. DonotrerunV01publisher. Oldcharacter/holster/emblemsunchanged. Homealmostfull(~0.45MB),largeoutputsuse/var/tmp.
+
+---
+
 ## ACTIVE NEW PROJECT — CYBERPUNK MONORAIL TRAIN V01 BLOCKOUT
 
 GitHub SSH access was temporarily denied; supplied EXISTING PUBLIC key only, userrestoreddeploykey. SSH read,pushdryrunthenactualNEWbranchpushpassed. RepoDrStrasse/GroennerlandBackUpRepo. Newbranch props/cyberpunk-monorail-v01 committed 8e11dcbcd7403f1beaf05eb430288eb714bc5c7b;remoteheadverified,mainunchangedat 59593dc2b9fb60aceea996e8dd1b974f4a2a4710. WorktreeNOWONNEWTRAINBRANCH. Do not forcepush/switch blindly. Receiptbackup/CYBERPUNK_MONORAIL_V01_PUBLICATION.json.
