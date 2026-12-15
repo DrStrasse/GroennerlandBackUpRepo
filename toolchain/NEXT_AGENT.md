@@ -1,3 +1,20 @@
+## LATEST — SINGLE-MIP VTF FLAGS FIX FULL ARCHIVE PUBLISHED/REMOTE VERIFIED
+
+User reported repeated StudioMDL warnings on m07/m09: one mip withoutNoLOD/NoMIP, compilerfixing. Whole262VTFauditfound8actualbadfiles:gl_oval/gl_round/gl_dark/gl_lens.vtf,officer_band_orpo/komitet/gestapo.vtf (sharedaccessories,flags0x2000->0x2300),h/fld/plain.vtf(flags0->0x300). SetNoMIP0x100+NoLOD0x200ONLYbytes20..23flagsfield. ALLpixels/alpha/allotherbytesexact. Other254VTFincludingwovenfullmipsbyteexact. AllQC,m4/m7/m9$modelnames,SMD,VMT,VRD,VTA,physics,animationsbyteexactpreviousnamedmodels.
+
+NewstandalonevalidatorauditEVERYVTF(includingunreferenced),failsmissingone-mipflags;9regressiontestscovermissingboth/each,correctflags,alpha,normal,multimip,zerolevels,truncated. FourrealwriterfunctionASTtestscheckcorrectgeneration;fixedscripts preview_department_armbands.py,stage_approved_officer_glasses.py,build_cloth_holster_trials.py,refine_v35_humans.py. DidNOTrerunhistoricalone-shotjobs;onlywritercoderegressionexercisedinisolatedgr42/generator_tests.
+
+CRITICAL USER NEXT STEP: Install NEWmaterialsintoactualGModgame/materials/models/gr/v35 BEFOREnativecompile. MerelynewQCunzippingnot enough;stalegameVTFcanstillwarn. Fromv35 use python install_materials.py --game PATH/GarrysMod/garrysmod then same --verify-only,orcopycontentsaddon/materialstogarrysmod/materialswithoverwrite. No nativewarningabsenceclaimuntiluserrecompile. NativeStudioMDL/gameNOTRUNhere.
+
+NewFULLordinaryZIP 240502954bytes,1483members,SHA256 36ae071ce4aea9131fe89f89ad4e06b97296e522b443bc68fcd8d27ea0ef968c
+Archivecommit 0ce0f4f852facd6634da9366fb098e1af34f0b11
+URL https://github.com/DrStrasse/GroennerlandBackUpRepo/blob/0ce0f4f852facd6634da9366fb098e1af34f0b11/compile/v35/sources_v35.zip
+ActualremoteLFS240MBstream/hashverified;receiptbackup/V35_SINGLEMIP_FIX_PUBLICATION.json. Rootfulltree/var/tmp/gr42/release/v35,archive/var/tmp/gr42/sources_v35.zip,revisionnamed_models_vtf_singlemip_flags_fix1. Persistentcurrentmetadata compile/v35 includesVTF_SINGLE_MIP_FIX_REPORT.json,GENERATOR_REGRESSION_TESTS.json. Passed16/16dependenciesandhashes,262VTFzeroerrors. EverynewZIPmemberhashsizechecked;previousgr41sourceindependentlyverifiedimmutableagainst5e67870c…fullZIP. NewfullarchiveNOTpatch,oldarchivesnotneeded.
+
+Scriptsfix_v35_singlemip_flags.py/buildpackageandpublish_v35_singlemip_fix.pyFINISHEDONE-SHOT,donotrerununchanged. PriorfullnamedZIP5e678…gr41/historykept;priorcloth/holsterfullca4002…gr40alsokept. Allapproveddesigns/clothB/holster4mm/cybplateunchanged. GModmodern64materialbudget(max39)stilltarget. Metadata/handoffcommitmayfollowarchivecommit;backup/V35_SINGLEMIP_FIX_HANDOFF.json. Awaitusernativecompilelogfeedback.
+
+---
+
 ## LATEST — HUMAN MODELNAME BASENAMES CORRECTED, FULL ARCHIVE PUBLISHED
 
 User explicitly requested descriptive human compiled filenames rather than generic svc.mdl/fld.mdl. NEW $modelname basenames: m4_army_svc.mdl,m4_fg_svc.mdl,m4_orpo_svc.mdl,m4_sec_svc.mdl,m4_army_fld.mdl; same m7/m9. All15humanQCupdated; foldersand$cdmaterialsUNCHANGED;cyborggr/v35/cyb.mdlUNCHANGED. Userinstructionoverridesearlierpreserve-output-basenameconstraint,ONLYnewbasename. ModelsrcQCfilenamesremainmodel.qc. Indexandpaths.csvupdated; compile_all/collectreadnewindex; existingLua/spawnlistsneednewmodelpaths. Mappingcompile/v35/MODELNAME_CHANGES.csv,proofMODELNAME_QA.json.
