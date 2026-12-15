@@ -1,0 +1,252 @@
+{
+  "preview_only": true,
+  "fabric": {
+    "style": "Subtle woven twill; matte, no recolor, no new geometry or physics",
+    "repeat_SU": 4,
+    "main_accepted_swatch_RGBA": [
+      69,
+      82,
+      74,
+      255
+    ],
+    "main_color_mean_RGB": [
+      69.0,
+      82.0,
+      74.0
+    ],
+    "shader_maps_are_actual_VTF_VMT": true,
+    "materials": [
+      "trial_cloth",
+      "trial_collar"
+    ],
+    "source_sets_in_visual_trial": "male_04 army service only; expand after visual approval preserving other department colors/skins",
+    "files": [
+      {
+        "file": "modelsrc/h/m04/army/svc/lo_sh_off.smd",
+        "cloth_triangles": 1277,
+        "untouched_noncloth_triangles": 814,
+        "source_sha256": "f997bbb9c68408fc12c7aaa8214b520184127f13e201f63391eab7b6d46bd809",
+        "positions_normals_weights_bind_exact": true,
+        "noncloth_records_exact": true
+      },
+      {
+        "file": "modelsrc/h/m04/army/svc/lo_jb_off.smd",
+        "cloth_triangles": 729,
+        "untouched_noncloth_triangles": 9646,
+        "source_sha256": "f3ae9fd7ca2c77b15f9e861198da0f06775c40ee3054e15b490b65222ef03c14",
+        "positions_normals_weights_bind_exact": true,
+        "noncloth_records_exact": true
+      },
+      {
+        "file": "modelsrc/h/m04/army/svc/lo_cb_off.smd",
+        "cloth_triangles": 860,
+        "untouched_noncloth_triangles": 9152,
+        "source_sha256": "9b3f3f53dc5b1d37ba85bd57a160b8595275c82dea9a3e8ba0a39f14f3c6d981",
+        "positions_normals_weights_bind_exact": true,
+        "noncloth_records_exact": true
+      },
+      {
+        "file": "modelsrc/h/m04/army/svc/body.smd",
+        "cloth_triangles": 1838,
+        "untouched_noncloth_triangles": 2724,
+        "source_sha256": "8b105d1403c5db7e2cf18cb5ba8a89aa349d6951c61c4c836a901609414854c6",
+        "positions_normals_weights_bind_exact": true,
+        "noncloth_records_exact": true
+      },
+      {
+        "file": "modelsrc/h/m04/army/svc/body_of.smd",
+        "cloth_triangles": 1030,
+        "untouched_noncloth_triangles": 1192,
+        "source_sha256": "6a1681ef5ea56455e5f890dc70184ba431541f131e0fb999314c8796993e5226",
+        "positions_normals_weights_bind_exact": true,
+        "noncloth_records_exact": true
+      }
+    ]
+  },
+  "holsters": [
+    {
+      "file": "modelsrc/h/m04/army/svc/holster.smd",
+      "translation_SU": [
+        0.4,
+        0.0,
+        0.45
+      ],
+      "translation_mm": [
+        10.16,
+        0.0,
+        11.43
+      ],
+      "rigid_shape_normals_uv_weights_bind_unchanged": true,
+      "source_sha256": "8eb9fed8b9db9420bde4e59835fd9f3c590008b9e8bb47a00208bb1d29095f96"
+    },
+    {
+      "file": "modelsrc/h/m07/army/svc/holster.smd",
+      "translation_SU": [
+        0.4,
+        0.0,
+        0.45
+      ],
+      "translation_mm": [
+        10.16,
+        0.0,
+        11.43
+      ],
+      "rigid_shape_normals_uv_weights_bind_unchanged": true,
+      "source_sha256": "a4aa001425f14f5647569fb8040b0a267534e5da523104fdaf0e80c4ac929028"
+    },
+    {
+      "file": "modelsrc/h/m09/army/svc/holster.smd",
+      "translation_SU": [
+        0.4,
+        0.0,
+        0.45
+      ],
+      "translation_mm": [
+        10.16,
+        0.0,
+        11.43
+      ],
+      "rigid_shape_normals_uv_weights_bind_unchanged": true,
+      "source_sha256": "4b0b4f8256290cd2b3e91fc46c1924cd043d46efd4ba43dbc902bf0ed4bb3d0a"
+    },
+    {
+      "file": "modelsrc/h/m04/fg/svc/holster.smd",
+      "translation_SU": [
+        0.4,
+        0.0,
+        0.45
+      ],
+      "translation_mm": [
+        10.16,
+        0.0,
+        11.43
+      ],
+      "rigid_shape_normals_uv_weights_bind_unchanged": true,
+      "source_sha256": "af30aa71aa6881c36cc9865303347b97e1881349e6b9a97bf9ad3861d9b83093"
+    },
+    {
+      "file": "modelsrc/h/m07/fg/svc/holster.smd",
+      "translation_SU": [
+        0.4,
+        0.0,
+        0.45
+      ],
+      "translation_mm": [
+        10.16,
+        0.0,
+        11.43
+      ],
+      "rigid_shape_normals_uv_weights_bind_unchanged": true,
+      "source_sha256": "ebc474d44cc47012e12e5d1fa28e3318202a87732b068c1aa57b5560d9e8f199"
+    },
+    {
+      "file": "modelsrc/h/m09/fg/svc/holster.smd",
+      "translation_SU": [
+        0.4,
+        0.0,
+        0.45
+      ],
+      "translation_mm": [
+        10.16,
+        0.0,
+        11.43
+      ],
+      "rigid_shape_normals_uv_weights_bind_unchanged": true,
+      "source_sha256": "18363e951c208fb84023cd43455002b613f2ad0304cfa2d2b0c74b42a6a4c585"
+    },
+    {
+      "file": "modelsrc/h/m04/orpo/svc/holster.smd",
+      "translation_SU": [
+        0.4,
+        0.0,
+        0.45
+      ],
+      "translation_mm": [
+        10.16,
+        0.0,
+        11.43
+      ],
+      "rigid_shape_normals_uv_weights_bind_unchanged": true,
+      "source_sha256": "0174e47e837f523a83ee900197dde25dd9cff30a7262e1feddcb3c3529cee8c9"
+    },
+    {
+      "file": "modelsrc/h/m07/orpo/svc/holster.smd",
+      "translation_SU": [
+        0.4,
+        0.0,
+        0.45
+      ],
+      "translation_mm": [
+        10.16,
+        0.0,
+        11.43
+      ],
+      "rigid_shape_normals_uv_weights_bind_unchanged": true,
+      "source_sha256": "5fe9adf28656f8d58debb080e375c53408182883ac65e89c373e1c6cb17d29e1"
+    },
+    {
+      "file": "modelsrc/h/m09/orpo/svc/holster.smd",
+      "translation_SU": [
+        0.4,
+        0.0,
+        0.45
+      ],
+      "translation_mm": [
+        10.16,
+        0.0,
+        11.43
+      ],
+      "rigid_shape_normals_uv_weights_bind_unchanged": true,
+      "source_sha256": "ac2d92a57db38ff352b22520f6d52af287fca58955c469a567cb7417babb5419"
+    },
+    {
+      "file": "modelsrc/h/m04/sec/svc/holster.smd",
+      "translation_SU": [
+        0.4,
+        0.0,
+        0.45
+      ],
+      "translation_mm": [
+        10.16,
+        0.0,
+        11.43
+      ],
+      "rigid_shape_normals_uv_weights_bind_unchanged": true,
+      "source_sha256": "7c9fbc7160606b7bca58e119b50fd139797650a22d5c608dbce0f180fa7d9eb9"
+    },
+    {
+      "file": "modelsrc/h/m07/sec/svc/holster.smd",
+      "translation_SU": [
+        0.4,
+        0.0,
+        0.45
+      ],
+      "translation_mm": [
+        10.16,
+        0.0,
+        11.43
+      ],
+      "rigid_shape_normals_uv_weights_bind_unchanged": true,
+      "source_sha256": "7edaf7f997fcc830bdf5a0926e396be71084421053d31b0000c7aa32d6964162"
+    },
+    {
+      "file": "modelsrc/h/m09/sec/svc/holster.smd",
+      "translation_SU": [
+        0.4,
+        0.0,
+        0.45
+      ],
+      "translation_mm": [
+        10.16,
+        0.0,
+        11.43
+      ],
+      "rigid_shape_normals_uv_weights_bind_unchanged": true,
+      "source_sha256": "256490fc28c00a0c8645f751d9b5b937958d36186ba8b895fef63935e4a264ee"
+    }
+  ],
+  "accepted_glasses_and_bands_design_not_changed": true,
+  "accepted_archive_modified": false,
+  "native_compile_executed": false,
+  "game_executed": false
+}

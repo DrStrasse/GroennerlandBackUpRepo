@@ -1,0 +1,186 @@
+{
+  "status": "APPROVED_ACCESSORIES_INTEGRATED_IN_ISOLATED_WORKING_TREE",
+  "user_approval_reference": "backup/OFFICER_FIT2_APPROVAL.json",
+  "approved_preview_commit": "b35f19a46b26b74fac4b8cf1fc22f597e96a682d",
+  "human_source_sets": 15,
+  "new_glasses_smd": 45,
+  "new_armband_smd": 9,
+  "armband_source_sets": 6,
+  "glasses_states": [
+    "off",
+    "oval",
+    "round",
+    "dark"
+  ],
+  "armband_QC": [
+    {
+      "QC": "modelsrc/h/m04/orpo/svc/model.qc",
+      "arm": "right",
+      "states": [
+        "off",
+        "orpo"
+      ],
+      "triangles_per_band": 1152,
+      "geometry_normals_uv_weights_exact_FG": true,
+      "skeleton_bind_header_exact": true
+    },
+    {
+      "QC": "modelsrc/h/m04/sec/svc/model.qc",
+      "arm": "right",
+      "states": [
+        "off",
+        "komitet",
+        "gestapo"
+      ],
+      "triangles_per_band": 1152,
+      "geometry_normals_uv_weights_exact_FG": true,
+      "skeleton_bind_header_exact": true
+    },
+    {
+      "QC": "modelsrc/h/m07/orpo/svc/model.qc",
+      "arm": "right",
+      "states": [
+        "off",
+        "orpo"
+      ],
+      "triangles_per_band": 1152,
+      "geometry_normals_uv_weights_exact_FG": true,
+      "skeleton_bind_header_exact": true
+    },
+    {
+      "QC": "modelsrc/h/m07/sec/svc/model.qc",
+      "arm": "right",
+      "states": [
+        "off",
+        "komitet",
+        "gestapo"
+      ],
+      "triangles_per_band": 1152,
+      "geometry_normals_uv_weights_exact_FG": true,
+      "skeleton_bind_header_exact": true
+    },
+    {
+      "QC": "modelsrc/h/m09/orpo/svc/model.qc",
+      "arm": "right",
+      "states": [
+        "off",
+        "orpo"
+      ],
+      "triangles_per_band": 1152,
+      "geometry_normals_uv_weights_exact_FG": true,
+      "skeleton_bind_header_exact": true
+    },
+    {
+      "QC": "modelsrc/h/m09/sec/svc/model.qc",
+      "arm": "right",
+      "states": [
+        "off",
+        "komitet",
+        "gestapo"
+      ],
+      "triangles_per_band": 1152,
+      "geometry_normals_uv_weights_exact_FG": true,
+      "skeleton_bind_header_exact": true
+    }
+  ],
+  "source_sets": [
+    {
+      "QC": "modelsrc/h/m04/army/fld/model.qc",
+      "old_directive_units_exact": true,
+      "old_bodypart_indices_preserved": true,
+      "old_skin_families_exact": true
+    },
+    {
+      "QC": "modelsrc/h/m04/army/svc/model.qc",
+      "old_directive_units_exact": true,
+      "old_bodypart_indices_preserved": true,
+      "old_skin_families_exact": true
+    },
+    {
+      "QC": "modelsrc/h/m04/fg/svc/model.qc",
+      "old_directive_units_exact": true,
+      "old_bodypart_indices_preserved": true,
+      "old_skin_families_exact": true
+    },
+    {
+      "QC": "modelsrc/h/m04/orpo/svc/model.qc",
+      "old_directive_units_exact": true,
+      "old_bodypart_indices_preserved": true,
+      "old_skin_families_exact": true
+    },
+    {
+      "QC": "modelsrc/h/m04/sec/svc/model.qc",
+      "old_directive_units_exact": true,
+      "old_bodypart_indices_preserved": true,
+      "old_skin_families_exact": true
+    },
+    {
+      "QC": "modelsrc/h/m07/army/fld/model.qc",
+      "old_directive_units_exact": true,
+      "old_bodypart_indices_preserved": true,
+      "old_skin_families_exact": true
+    },
+    {
+      "QC": "modelsrc/h/m07/army/svc/model.qc",
+      "old_directive_units_exact": true,
+      "old_bodypart_indices_preserved": true,
+      "old_skin_families_exact": true
+    },
+    {
+      "QC": "modelsrc/h/m07/fg/svc/model.qc",
+      "old_directive_units_exact": true,
+      "old_bodypart_indices_preserved": true,
+      "old_skin_families_exact": true
+    },
+    {
+      "QC": "modelsrc/h/m07/orpo/svc/model.qc",
+      "old_directive_units_exact": true,
+      "old_bodypart_indices_preserved": true,
+      "old_skin_families_exact": true
+    },
+    {
+      "QC": "modelsrc/h/m07/sec/svc/model.qc",
+      "old_directive_units_exact": true,
+      "old_bodypart_indices_preserved": true,
+      "old_skin_families_exact": true
+    },
+    {
+      "QC": "modelsrc/h/m09/army/fld/model.qc",
+      "old_directive_units_exact": true,
+      "old_bodypart_indices_preserved": true,
+      "old_skin_families_exact": true
+    },
+    {
+      "QC": "modelsrc/h/m09/army/svc/model.qc",
+      "old_directive_units_exact": true,
+      "old_bodypart_indices_preserved": true,
+      "old_skin_families_exact": true
+    },
+    {
+      "QC": "modelsrc/h/m09/fg/svc/model.qc",
+      "old_directive_units_exact": true,
+      "old_bodypart_indices_preserved": true,
+      "old_skin_families_exact": true
+    },
+    {
+      "QC": "modelsrc/h/m09/orpo/svc/model.qc",
+      "old_directive_units_exact": true,
+      "old_bodypart_indices_preserved": true,
+      "old_skin_families_exact": true
+    },
+    {
+      "QC": "modelsrc/h/m09/sec/svc/model.qc",
+      "old_directive_units_exact": true,
+      "old_bodypart_indices_preserved": true,
+      "old_skin_families_exact": true
+    }
+  ],
+  "original_FG_not_changed": true,
+  "cyborg_tree_not_present_or_modified": true,
+  "old_skin_bodypart_directives_preserved": true,
+  "no_unapproved_cloth_holster_trials_applied": true,
+  "not_a_distributable_patch": true,
+  "accepted_full_archive_not_replaced": true,
+  "native_compile_executed": false,
+  "game_executed": false
+}
