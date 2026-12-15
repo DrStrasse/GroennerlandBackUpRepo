@@ -1,0 +1,220 @@
+{
+  "id": "komitet",
+  "title": "Komitet",
+  "source_image": "KOMITET_LOGO.png",
+  "source_image_sha256": "6c985f21cf43ab2d0e17876e880601fa5f2ff24c06440cefb6ce890844943d29",
+  "alpha_crop_xyxy": [
+    41,
+    404,
+    875,
+    1362
+  ],
+  "artwork_redrawn": false,
+  "original_letters_preserved_not_retyped": true,
+  "black_fields": "Original alpha silhouette contains black artwork fields; retained as dark enamel, not an extra rectangle",
+  "physical_form": "One cast body follows exact original alpha outline, raised artwork and front bevels; solid back",
+  "geometry_LODs": [
+    {
+      "triangles": 14928,
+      "open_edges": 0,
+      "overfull_edges": 0,
+      "min_triangle_area_SU2": 8.86053721988146e-08,
+      "vertices_bounds_min": [
+        0.0,
+        -17.13357537199317,
+        0.000841826711501993
+      ],
+      "vertices_bounds_max": [
+        1.2598425196850394,
+        17.13357537199317,
+        39.36925595899259
+      ],
+      "lod": 0,
+      "layers": [
+        {
+          "layer": "original_silhouette_body",
+          "closed_components": 1,
+          "triangles": 998,
+          "back_SU": 0.0,
+          "front_SU": 0.7086614173228347,
+          "bevel_pixels": 1.15
+        },
+        {
+          "layer": "cast_raised_artwork",
+          "closed_components": 20,
+          "triangles": 9663,
+          "back_SU": 0.6968503937007874,
+          "front_SU": 0.9448818897637796,
+          "bevel_pixels": 0.35
+        },
+        {
+          "layer": "traced_globe_foundation",
+          "closed_components": 1,
+          "triangles": 266,
+          "back_SU": 0.6968503937007874,
+          "front_SU": 1.062992125984252,
+          "bevel_pixels": 0.35
+        },
+        {
+          "layer": "raised_enamel_symbols",
+          "closed_components": 9,
+          "triangles": 3995,
+          "back_SU": 0.9330708661417323,
+          "front_SU": 1.2598425196850394,
+          "bevel_pixels": 0.28
+        }
+      ]
+    },
+    {
+      "triangles": 8796,
+      "open_edges": 0,
+      "overfull_edges": 0,
+      "min_triangle_area_SU2": 6.145789993511136e-08,
+      "vertices_bounds_min": [
+        0.0,
+        -17.13356715741054,
+        0.0008530667958305153
+      ],
+      "vertices_bounds_max": [
+        1.2598425196850394,
+        17.13356715741054,
+        39.36925510292948
+      ],
+      "lod": 1,
+      "layers": [
+        {
+          "layer": "original_silhouette_body",
+          "closed_components": 1,
+          "triangles": 482,
+          "back_SU": 0.0,
+          "front_SU": 0.7086614173228347,
+          "bevel_pixels": 0.7474999999999999
+        },
+        {
+          "layer": "cast_raised_artwork",
+          "closed_components": 19,
+          "triangles": 5658,
+          "back_SU": 0.6968503937007874,
+          "front_SU": 0.9448818897637796,
+          "bevel_pixels": 0.22749999999999998
+        },
+        {
+          "layer": "traced_globe_foundation",
+          "closed_components": 1,
+          "triangles": 188,
+          "back_SU": 0.6968503937007874,
+          "front_SU": 1.062992125984252,
+          "bevel_pixels": 0.22749999999999998
+        },
+        {
+          "layer": "raised_enamel_symbols",
+          "closed_components": 9,
+          "triangles": 2440,
+          "back_SU": 0.9330708661417323,
+          "front_SU": 1.2598425196850394,
+          "bevel_pixels": 0.18200000000000002
+        }
+      ]
+    },
+    {
+      "triangles": 6880,
+      "open_edges": 0,
+      "overfull_edges": 0,
+      "min_triangle_area_SU2": 6.145789993511136e-08,
+      "vertices_bounds_min": [
+        0.0,
+        -17.13356715741054,
+        0.0008530667958305153
+      ],
+      "vertices_bounds_max": [
+        1.2598425196850394,
+        17.13356715741054,
+        39.36925469900928
+      ],
+      "lod": 2,
+      "layers": [
+        {
+          "layer": "original_silhouette_body",
+          "closed_components": 1,
+          "triangles": 356,
+          "back_SU": 0.0,
+          "front_SU": 0.7086614173228347,
+          "bevel_pixels": 0.7474999999999999
+        },
+        {
+          "layer": "cast_raised_artwork",
+          "closed_components": 19,
+          "triangles": 4478,
+          "back_SU": 0.6968503937007874,
+          "front_SU": 0.9448818897637796,
+          "bevel_pixels": 0.22749999999999998
+        },
+        {
+          "layer": "traced_globe_foundation",
+          "closed_components": 1,
+          "triangles": 140,
+          "back_SU": 0.6968503937007874,
+          "front_SU": 1.062992125984252,
+          "bevel_pixels": 0.22749999999999998
+        },
+        {
+          "layer": "raised_enamel_symbols",
+          "closed_components": 9,
+          "triangles": 1878,
+          "back_SU": 0.9330708661417323,
+          "front_SU": 1.2598425196850394,
+          "bevel_pixels": 0.18200000000000002
+        }
+      ]
+    }
+  ],
+  "physics": {
+    "triangles": 60,
+    "open_edges": 0,
+    "overfull_edges": 0,
+    "min_triangle_area_SU2": 0.20462163447411919,
+    "vertices_bounds_min": [
+      0.0,
+      -17.13357537199317,
+      0.000844253585962753
+    ],
+    "vertices_bounds_max": [
+      1.2598425196850394,
+      17.13357537199317,
+      39.36925595899259
+    ]
+  },
+  "collision": "Single convex silhouette-envelope hull; intentionally approximate, no per-letter hollows",
+  "sizes": [
+    {
+      "height_cm": 100,
+      "scale": 1,
+      "qc": "modelsrc/emblem_komitet_100cm.qc",
+      "model": "models/gr/emblems/komitet/emblem_komitet_100cm.mdl",
+      "source_files": [
+        "emblem_komitet_100cm_ref.smd",
+        "emblem_komitet_100cm_lod1.smd",
+        "emblem_komitet_100cm_lod2.smd",
+        "emblem_komitet_100cm_physics.smd"
+      ],
+      "mass_kg": 12,
+      "height_SU": 39.37007874015748,
+      "depth_mm": 31.999999999999996
+    },
+    {
+      "height_cm": 200,
+      "scale": 2,
+      "qc": "modelsrc/emblem_komitet_200cm.qc",
+      "model": "models/gr/emblems/komitet/emblem_komitet_200cm.mdl",
+      "source_files": [
+        "emblem_komitet_200cm_ref.smd",
+        "emblem_komitet_200cm_lod1.smd",
+        "emblem_komitet_200cm_lod2.smd",
+        "emblem_komitet_200cm_physics.smd"
+      ],
+      "mass_kg": 72,
+      "height_SU": 78.74015748031496,
+      "depth_mm": 63.99999999999999
+    }
+  ]
+}

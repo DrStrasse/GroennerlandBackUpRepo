@@ -1,0 +1,104 @@
+{
+  "status": "PASS_SOURCE_ONLY",
+  "department": "komitet",
+  "QC_count": 2,
+  "models_ready_for_user_compilation": 2,
+  "native_compiler_executed": false,
+  "game_executed": false,
+  "character_release_modified": false,
+  "source_geometry_checks": [
+    {
+      "SMD": "emblem_komitet_100cm_ref.smd",
+      "triangles": 14928,
+      "all_geometric_edges_incidence_2": true,
+      "positive_signed_volume_SU3": 947.85465828514,
+      "height_cm": 99.99577189019999,
+      "max_unique_vertices_per_material": 14352,
+      "single_root_rigid_weights": true
+    },
+    {
+      "SMD": "emblem_komitet_100cm_lod1.smd",
+      "triangles": 8796,
+      "all_geometric_edges_incidence_2": true,
+      "positive_signed_volume_SU3": 949.1632955771777,
+      "height_cm": 99.9957411562,
+      "max_unique_vertices_per_material": 8530,
+      "single_root_rigid_weights": true
+    },
+    {
+      "SMD": "emblem_komitet_100cm_lod2.smd",
+      "triangles": 6880,
+      "all_geometric_edges_incidence_2": true,
+      "positive_signed_volume_SU3": 948.8512015048384,
+      "height_cm": 99.9957401402,
+      "max_unique_vertices_per_material": 6730,
+      "single_root_rigid_weights": true
+    },
+    {
+      "SMD": "emblem_komitet_100cm_physics.smd",
+      "triangles": 60,
+      "all_geometric_edges_incidence_2": true,
+      "positive_signed_volume_SU3": 1528.014075404903,
+      "height_cm": 99.9957657434,
+      "max_unique_vertices_per_material": 95,
+      "single_root_rigid_weights": true
+    },
+    {
+      "SMD": "emblem_komitet_200cm_ref.smd",
+      "triangles": 14928,
+      "all_geometric_edges_incidence_2": true,
+      "positive_signed_volume_SU3": 7582.8372008361985,
+      "height_cm": 199.99154380579998,
+      "max_unique_vertices_per_material": 14352,
+      "single_root_rigid_weights": true
+    },
+    {
+      "SMD": "emblem_komitet_200cm_lod1.smd",
+      "triangles": 8796,
+      "all_geometric_edges_incidence_2": true,
+      "positive_signed_volume_SU3": 7593.306300179068,
+      "height_cm": 199.9914823632,
+      "max_unique_vertices_per_material": 8530,
+      "single_root_rigid_weights": true
+    },
+    {
+      "SMD": "emblem_komitet_200cm_lod2.smd",
+      "triangles": 6880,
+      "all_geometric_edges_incidence_2": true,
+      "positive_signed_volume_SU3": 7590.8095471120505,
+      "height_cm": 199.9914803058,
+      "max_unique_vertices_per_material": 6730,
+      "single_root_rigid_weights": true
+    },
+    {
+      "SMD": "emblem_komitet_200cm_physics.smd",
+      "triangles": 60,
+      "all_geometric_edges_incidence_2": true,
+      "positive_signed_volume_SU3": 12224.11260297594,
+      "height_cm": 199.9915314614,
+      "max_unique_vertices_per_material": 95,
+      "single_root_rigid_weights": true
+    }
+  ],
+  "VTF_checks": [
+    {
+      "path": "materials/models/gr/emblems/komitet/komitet_edge.vtf",
+      "width": 64,
+      "height": 64,
+      "mips": 7,
+      "complete_payload": true,
+      "mip_flags_consistent": true
+    },
+    {
+      "path": "materials/models/gr/emblems/komitet/komitet_enamel.vtf",
+      "width": 1024,
+      "height": 2048,
+      "mips": 12,
+      "complete_payload": true,
+      "mip_flags_consistent": true
+    }
+  ],
+  "original_logo_sha256": "6c985f21cf43ab2d0e17876e880601fa5f2ff24c06440cefb6ce890844943d29",
+  "original_logo_bytes_preserved": true,
+  "collision_envelope_only": true
+}

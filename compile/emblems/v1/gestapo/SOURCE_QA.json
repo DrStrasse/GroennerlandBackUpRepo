@@ -1,0 +1,104 @@
+{
+  "status": "PASS_SOURCE_ONLY",
+  "department": "gestapo",
+  "QC_count": 2,
+  "models_ready_for_user_compilation": 2,
+  "native_compiler_executed": false,
+  "game_executed": false,
+  "character_release_modified": false,
+  "source_geometry_checks": [
+    {
+      "SMD": "emblem_gestapo_100cm_ref.smd",
+      "triangles": 18174,
+      "all_geometric_edges_incidence_2": true,
+      "positive_signed_volume_SU3": 473.13605147968775,
+      "height_cm": 99.99678019399998,
+      "max_unique_vertices_per_material": 17483,
+      "single_root_rigid_weights": true
+    },
+    {
+      "SMD": "emblem_gestapo_100cm_lod1.smd",
+      "triangles": 9414,
+      "all_geometric_edges_incidence_2": true,
+      "positive_signed_volume_SU3": 473.87269579413936,
+      "height_cm": 99.99678019399998,
+      "max_unique_vertices_per_material": 9207,
+      "single_root_rigid_weights": true
+    },
+    {
+      "SMD": "emblem_gestapo_100cm_lod2.smd",
+      "triangles": 7120,
+      "all_geometric_edges_incidence_2": true,
+      "positive_signed_volume_SU3": 472.4611205710536,
+      "height_cm": 99.9958699088,
+      "max_unique_vertices_per_material": 6999,
+      "single_root_rigid_weights": true
+    },
+    {
+      "SMD": "emblem_gestapo_100cm_physics.smd",
+      "triangles": 48,
+      "all_geometric_edges_incidence_2": true,
+      "positive_signed_volume_SU3": 780.6747603833473,
+      "height_cm": 99.99678019399998,
+      "max_unique_vertices_per_material": 74,
+      "single_root_rigid_weights": true
+    },
+    {
+      "SMD": "emblem_gestapo_200cm_ref.smd",
+      "triangles": 18174,
+      "all_geometric_edges_incidence_2": true,
+      "positive_signed_volume_SU3": 3785.0883801578225,
+      "height_cm": 199.99356038799996,
+      "max_unique_vertices_per_material": 17483,
+      "single_root_rigid_weights": true
+    },
+    {
+      "SMD": "emblem_gestapo_200cm_lod1.smd",
+      "triangles": 9414,
+      "all_geometric_edges_incidence_2": true,
+      "positive_signed_volume_SU3": 3790.9815346401992,
+      "height_cm": 199.99356038799996,
+      "max_unique_vertices_per_material": 9207,
+      "single_root_rigid_weights": true
+    },
+    {
+      "SMD": "emblem_gestapo_200cm_lod2.smd",
+      "triangles": 7120,
+      "all_geometric_edges_incidence_2": true,
+      "positive_signed_volume_SU3": 3779.688933186855,
+      "height_cm": 199.99173986839997,
+      "max_unique_vertices_per_material": 6999,
+      "single_root_rigid_weights": true
+    },
+    {
+      "SMD": "emblem_gestapo_200cm_physics.smd",
+      "triangles": 48,
+      "all_geometric_edges_incidence_2": true,
+      "positive_signed_volume_SU3": 6245.398083623017,
+      "height_cm": 199.99356038799996,
+      "max_unique_vertices_per_material": 74,
+      "single_root_rigid_weights": true
+    }
+  ],
+  "VTF_checks": [
+    {
+      "path": "materials/models/gr/emblems/gestapo/gestapo_enamel.vtf",
+      "width": 1024,
+      "height": 2048,
+      "mips": 12,
+      "complete_payload": true,
+      "mip_flags_consistent": true
+    },
+    {
+      "path": "materials/models/gr/emblems/gestapo/gestapo_edge.vtf",
+      "width": 64,
+      "height": 64,
+      "mips": 7,
+      "complete_payload": true,
+      "mip_flags_consistent": true
+    }
+  ],
+  "original_logo_sha256": "28c7ba8e6e27868147772bbc3a2b9b56167716701e98166db0a45aee7c6bdff8",
+  "original_logo_bytes_preserved": true,
+  "collision_envelope_only": true
+}

@@ -1,0 +1,104 @@
+{
+  "status": "PASS_SOURCE_ONLY",
+  "department": "orpo",
+  "QC_count": 2,
+  "models_ready_for_user_compilation": 2,
+  "native_compiler_executed": false,
+  "game_executed": false,
+  "character_release_modified": false,
+  "source_geometry_checks": [
+    {
+      "SMD": "emblem_orpo_100cm_ref.smd",
+      "triangles": 17792,
+      "all_geometric_edges_incidence_2": true,
+      "positive_signed_volume_SU3": 648.3536660839254,
+      "height_cm": 99.9966216218,
+      "max_unique_vertices_per_material": 17075,
+      "single_root_rigid_weights": true
+    },
+    {
+      "SMD": "emblem_orpo_100cm_lod1.smd",
+      "triangles": 10868,
+      "all_geometric_edges_incidence_2": true,
+      "positive_signed_volume_SU3": 649.2701485767844,
+      "height_cm": 99.9966216218,
+      "max_unique_vertices_per_material": 10519,
+      "single_root_rigid_weights": true
+    },
+    {
+      "SMD": "emblem_orpo_100cm_lod2.smd",
+      "triangles": 8834,
+      "all_geometric_edges_incidence_2": true,
+      "positive_signed_volume_SU3": 647.9315942565511,
+      "height_cm": 99.9965953836,
+      "max_unique_vertices_per_material": 8556,
+      "single_root_rigid_weights": true
+    },
+    {
+      "SMD": "emblem_orpo_100cm_physics.smd",
+      "triangles": 56,
+      "all_geometric_edges_incidence_2": true,
+      "positive_signed_volume_SU3": 1107.7478172493072,
+      "height_cm": 99.9966216218,
+      "max_unique_vertices_per_material": 90,
+      "single_root_rigid_weights": true
+    },
+    {
+      "SMD": "emblem_orpo_200cm_ref.smd",
+      "triangles": 17792,
+      "all_geometric_edges_incidence_2": true,
+      "positive_signed_volume_SU3": 5186.829290664123,
+      "height_cm": 199.9932432436,
+      "max_unique_vertices_per_material": 17075,
+      "single_root_rigid_weights": true
+    },
+    {
+      "SMD": "emblem_orpo_200cm_lod1.smd",
+      "triangles": 10868,
+      "all_geometric_edges_incidence_2": true,
+      "positive_signed_volume_SU3": 5194.161151143717,
+      "height_cm": 199.9932432436,
+      "max_unique_vertices_per_material": 10519,
+      "single_root_rigid_weights": true
+    },
+    {
+      "SMD": "emblem_orpo_200cm_lod2.smd",
+      "triangles": 8834,
+      "all_geometric_edges_incidence_2": true,
+      "positive_signed_volume_SU3": 5183.452716166458,
+      "height_cm": 199.99319081800002,
+      "max_unique_vertices_per_material": 8556,
+      "single_root_rigid_weights": true
+    },
+    {
+      "SMD": "emblem_orpo_200cm_physics.smd",
+      "triangles": 56,
+      "all_geometric_edges_incidence_2": true,
+      "positive_signed_volume_SU3": 8861.98254023059,
+      "height_cm": 199.9932432436,
+      "max_unique_vertices_per_material": 90,
+      "single_root_rigid_weights": true
+    }
+  ],
+  "VTF_checks": [
+    {
+      "path": "materials/models/gr/emblems/orpo/orpo_edge.vtf",
+      "width": 64,
+      "height": 64,
+      "mips": 7,
+      "complete_payload": true,
+      "mip_flags_consistent": true
+    },
+    {
+      "path": "materials/models/gr/emblems/orpo/orpo_enamel.vtf",
+      "width": 1024,
+      "height": 2048,
+      "mips": 12,
+      "complete_payload": true,
+      "mip_flags_consistent": true
+    }
+  ],
+  "original_logo_sha256": "bca6b75efa1fdb1b47558ebb71da156d13875bb65ad782a00d72164e27334597",
+  "original_logo_bytes_preserved": true,
+  "collision_envelope_only": true
+}

@@ -1,0 +1,220 @@
+{
+  "id": "fg",
+  "title": "Feldgendarmerie",
+  "source_image": "FG_LOGO.png",
+  "source_image_sha256": "e002ebb3d13dc7ec8d2bd41d2561992fe66f540363f4efc26a763543cd5c6ada",
+  "alpha_crop_xyxy": [
+    24,
+    389,
+    891,
+    1418
+  ],
+  "artwork_redrawn": false,
+  "original_letters_preserved_not_retyped": true,
+  "black_fields": "Original alpha silhouette contains black artwork fields; retained as dark enamel, not an extra rectangle",
+  "physical_form": "One cast body follows exact original alpha outline, raised artwork and front bevels; solid back",
+  "geometry_LODs": [
+    {
+      "triangles": 22592,
+      "open_edges": 0,
+      "overfull_edges": 0,
+      "min_triangle_area_SU2": 6.210841341225404e-08,
+      "vertices_bounds_min": [
+        0.0,
+        -16.582144955931483,
+        0.0007659548393019782
+      ],
+      "vertices_bounds_max": [
+        1.1811023622047245,
+        16.582144955931483,
+        39.36931278531818
+      ],
+      "lod": 0,
+      "layers": [
+        {
+          "layer": "original_silhouette_body",
+          "closed_components": 1,
+          "triangles": 620,
+          "back_SU": 0.0,
+          "front_SU": 0.7086614173228347,
+          "bevel_pixels": 1.15
+        },
+        {
+          "layer": "cast_raised_artwork",
+          "closed_components": 34,
+          "triangles": 10628,
+          "back_SU": 0.6968503937007874,
+          "front_SU": 0.9448818897637796,
+          "bevel_pixels": 0.35
+        },
+        {
+          "layer": "raised_enamel_symbols",
+          "closed_components": 30,
+          "triangles": 10132,
+          "back_SU": 0.9330708661417323,
+          "front_SU": 1.141732283464567,
+          "bevel_pixels": 0.28
+        },
+        {
+          "layer": "raised_original_white_lettering",
+          "closed_components": 6,
+          "triangles": 1200,
+          "back_SU": 0.9330708661417323,
+          "front_SU": 1.1811023622047245,
+          "bevel_pixels": 0.2
+        }
+      ]
+    },
+    {
+      "triangles": 14188,
+      "open_edges": 0,
+      "overfull_edges": 0,
+      "min_triangle_area_SU2": 8.444658448335789e-09,
+      "vertices_bounds_min": [
+        0.0,
+        -16.582144955931483,
+        0.0007659548393019782
+      ],
+      "vertices_bounds_max": [
+        1.1811023622047245,
+        16.582144955931483,
+        39.36931204863549
+      ],
+      "lod": 1,
+      "layers": [
+        {
+          "layer": "original_silhouette_body",
+          "closed_components": 1,
+          "triangles": 338,
+          "back_SU": 0.0,
+          "front_SU": 0.7086614173228347,
+          "bevel_pixels": 0.7474999999999999
+        },
+        {
+          "layer": "cast_raised_artwork",
+          "closed_components": 34,
+          "triangles": 6700,
+          "back_SU": 0.6968503937007874,
+          "front_SU": 0.9448818897637796,
+          "bevel_pixels": 0.22749999999999998
+        },
+        {
+          "layer": "raised_enamel_symbols",
+          "closed_components": 30,
+          "triangles": 6430,
+          "back_SU": 0.9330708661417323,
+          "front_SU": 1.141732283464567,
+          "bevel_pixels": 0.18200000000000002
+        },
+        {
+          "layer": "raised_original_white_lettering",
+          "closed_components": 6,
+          "triangles": 720,
+          "back_SU": 0.9330708661417323,
+          "front_SU": 1.1811023622047245,
+          "bevel_pixels": 0.13
+        }
+      ]
+    },
+    {
+      "triangles": 11566,
+      "open_edges": 0,
+      "overfull_edges": 0,
+      "min_triangle_area_SU2": 8.444658446696279e-09,
+      "vertices_bounds_min": [
+        0.0,
+        -16.543828454649827,
+        0.0007659548393019782
+      ],
+      "vertices_bounds_max": [
+        1.1811023622047245,
+        16.543828454649827,
+        39.36931204863549
+      ],
+      "lod": 2,
+      "layers": [
+        {
+          "layer": "original_silhouette_body",
+          "closed_components": 1,
+          "triangles": 230,
+          "back_SU": 0.0,
+          "front_SU": 0.7086614173228347,
+          "bevel_pixels": 0.7474999999999999
+        },
+        {
+          "layer": "cast_raised_artwork",
+          "closed_components": 34,
+          "triangles": 5542,
+          "back_SU": 0.6968503937007874,
+          "front_SU": 0.9448818897637796,
+          "bevel_pixels": 0.22749999999999998
+        },
+        {
+          "layer": "raised_enamel_symbols",
+          "closed_components": 30,
+          "triangles": 5170,
+          "back_SU": 0.9330708661417323,
+          "front_SU": 1.141732283464567,
+          "bevel_pixels": 0.18200000000000002
+        },
+        {
+          "layer": "raised_original_white_lettering",
+          "closed_components": 6,
+          "triangles": 624,
+          "back_SU": 0.9330708661417323,
+          "front_SU": 1.1811023622047245,
+          "bevel_pixels": 0.13
+        }
+      ]
+    }
+  ],
+  "physics": {
+    "triangles": 40,
+    "open_edges": 0,
+    "overfull_edges": 0,
+    "min_triangle_area_SU2": 0.2662725288791138,
+    "vertices_bounds_min": [
+      0.0,
+      -16.582144955931483,
+      0.0007659548393019782
+    ],
+    "vertices_bounds_max": [
+      1.2598425196850394,
+      16.582144955931483,
+      39.36931278531818
+    ]
+  },
+  "collision": "Single convex silhouette-envelope hull; intentionally approximate, no per-letter hollows",
+  "sizes": [
+    {
+      "height_cm": 100,
+      "scale": 1,
+      "qc": "modelsrc/emblem_fg_100cm.qc",
+      "model": "models/gr/emblems/fg/emblem_fg_100cm.mdl",
+      "source_files": [
+        "emblem_fg_100cm_ref.smd",
+        "emblem_fg_100cm_lod1.smd",
+        "emblem_fg_100cm_lod2.smd",
+        "emblem_fg_100cm_physics.smd"
+      ],
+      "mass_kg": 12,
+      "height_SU": 39.37007874015748,
+      "depth_mm": 30.0
+    },
+    {
+      "height_cm": 200,
+      "scale": 2,
+      "qc": "modelsrc/emblem_fg_200cm.qc",
+      "model": "models/gr/emblems/fg/emblem_fg_200cm.mdl",
+      "source_files": [
+        "emblem_fg_200cm_ref.smd",
+        "emblem_fg_200cm_lod1.smd",
+        "emblem_fg_200cm_lod2.smd",
+        "emblem_fg_200cm_physics.smd"
+      ],
+      "mass_kg": 72,
+      "height_SU": 78.74015748031496,
+      "depth_mm": 60.0
+    }
+  ]
+}

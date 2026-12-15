@@ -1,0 +1,36 @@
+{
+  "department": "komitet",
+  "variants": [
+    {
+      "height_cm": 100,
+      "scale": 1,
+      "qc": "modelsrc/emblem_komitet_100cm.qc",
+      "model": "models/gr/emblems/komitet/emblem_komitet_100cm.mdl",
+      "source_files": [
+        "emblem_komitet_100cm_ref.smd",
+        "emblem_komitet_100cm_lod1.smd",
+        "emblem_komitet_100cm_lod2.smd",
+        "emblem_komitet_100cm_physics.smd"
+      ],
+      "mass_kg": 12,
+      "height_SU": 39.37007874015748,
+      "depth_mm": 31.999999999999996
+    },
+    {
+      "height_cm": 200,
+      "scale": 2,
+      "qc": "modelsrc/emblem_komitet_200cm.qc",
+      "model": "models/gr/emblems/komitet/emblem_komitet_200cm.mdl",
+      "source_files": [
+        "emblem_komitet_200cm_ref.smd",
+        "emblem_komitet_200cm_lod1.smd",
+        "emblem_komitet_200cm_lod2.smd",
+        "emblem_komitet_200cm_physics.smd"
+      ],
+      "mass_kg": 72,
+      "height_SU": 78.74015748031496,
+      "depth_mm": 63.99999999999999
+    }
+  ],
+  "native_compilation_completed": false
+}

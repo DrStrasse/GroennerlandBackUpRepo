@@ -1,0 +1,220 @@
+{
+  "id": "gestapo",
+  "title": "Geheime Staat Polizei",
+  "source_image": "GESTAPO_LOGO.png",
+  "source_image_sha256": "28c7ba8e6e27868147772bbc3a2b9b56167716701e98166db0a45aee7c6bdff8",
+  "alpha_crop_xyxy": [
+    41,
+    185,
+    875,
+    1536
+  ],
+  "artwork_redrawn": false,
+  "original_letters_preserved_not_retyped": true,
+  "black_fields": "Original alpha silhouette contains black artwork fields; retained as dark enamel, not an extra rectangle",
+  "physical_form": "One cast body follows exact original alpha outline, raised artwork and front bevels; solid back",
+  "geometry_LODs": [
+    {
+      "triangles": 18174,
+      "open_edges": 0,
+      "overfull_edges": 0,
+      "min_triangle_area_SU2": 4.452627794212961e-08,
+      "vertices_bounds_min": [
+        0.0,
+        -12.145799448257568,
+        0.0006843804467715266
+      ],
+      "vertices_bounds_max": [
+        1.2598425196850394,
+        12.14580120814627,
+        39.369495479731704
+      ],
+      "lod": 0,
+      "layers": [
+        {
+          "layer": "original_silhouette_body",
+          "closed_components": 1,
+          "triangles": 1124,
+          "back_SU": 0.0,
+          "front_SU": 0.7086614173228347,
+          "bevel_pixels": 1.15
+        },
+        {
+          "layer": "cast_raised_artwork",
+          "closed_components": 24,
+          "triangles": 12202,
+          "back_SU": 0.6968503937007874,
+          "front_SU": 0.9448818897637796,
+          "bevel_pixels": 0.35
+        },
+        {
+          "layer": "traced_globe_foundation",
+          "closed_components": 1,
+          "triangles": 266,
+          "back_SU": 0.6968503937007874,
+          "front_SU": 1.062992125984252,
+          "bevel_pixels": 0.35
+        },
+        {
+          "layer": "raised_enamel_symbols",
+          "closed_components": 13,
+          "triangles": 4579,
+          "back_SU": 0.9330708661417323,
+          "front_SU": 1.2598425196850394,
+          "bevel_pixels": 0.28
+        }
+      ]
+    },
+    {
+      "triangles": 9414,
+      "open_edges": 0,
+      "overfull_edges": 0,
+      "min_triangle_area_SU2": 3.0884036340645694e-08,
+      "vertices_bounds_min": [
+        0.0,
+        -12.145796570041801,
+        0.0006843804467715266
+      ],
+      "vertices_bounds_max": [
+        1.2598425196850394,
+        12.145795384919916,
+        39.369495479731704
+      ],
+      "lod": 1,
+      "layers": [
+        {
+          "layer": "original_silhouette_body",
+          "closed_components": 1,
+          "triangles": 452,
+          "back_SU": 0.0,
+          "front_SU": 0.7086614173228347,
+          "bevel_pixels": 0.7474999999999999
+        },
+        {
+          "layer": "cast_raised_artwork",
+          "closed_components": 23,
+          "triangles": 5966,
+          "back_SU": 0.6968503937007874,
+          "front_SU": 0.9448818897637796,
+          "bevel_pixels": 0.22749999999999998
+        },
+        {
+          "layer": "traced_globe_foundation",
+          "closed_components": 1,
+          "triangles": 188,
+          "back_SU": 0.6968503937007874,
+          "front_SU": 1.062992125984252,
+          "bevel_pixels": 0.22749999999999998
+        },
+        {
+          "layer": "raised_enamel_symbols",
+          "closed_components": 13,
+          "triangles": 2808,
+          "back_SU": 0.9330708661417323,
+          "front_SU": 1.2598425196850394,
+          "bevel_pixels": 0.18200000000000002
+        }
+      ]
+    },
+    {
+      "triangles": 7120,
+      "open_edges": 0,
+      "overfull_edges": 0,
+      "min_triangle_area_SU2": 3.0884036340645694e-08,
+      "vertices_bounds_min": [
+        0.0,
+        -12.14574012350392,
+        0.0010188265644581738
+      ],
+      "vertices_bounds_max": [
+        1.2598425196850394,
+        12.145795384919916,
+        39.36947155277088
+      ],
+      "lod": 2,
+      "layers": [
+        {
+          "layer": "original_silhouette_body",
+          "closed_components": 1,
+          "triangles": 278,
+          "back_SU": 0.0,
+          "front_SU": 0.7086614173228347,
+          "bevel_pixels": 0.7474999999999999
+        },
+        {
+          "layer": "cast_raised_artwork",
+          "closed_components": 23,
+          "triangles": 4546,
+          "back_SU": 0.6968503937007874,
+          "front_SU": 0.9448818897637796,
+          "bevel_pixels": 0.22749999999999998
+        },
+        {
+          "layer": "traced_globe_foundation",
+          "closed_components": 1,
+          "triangles": 140,
+          "back_SU": 0.6968503937007874,
+          "front_SU": 1.062992125984252,
+          "bevel_pixels": 0.22749999999999998
+        },
+        {
+          "layer": "raised_enamel_symbols",
+          "closed_components": 13,
+          "triangles": 2156,
+          "back_SU": 0.9330708661417323,
+          "front_SU": 1.2598425196850394,
+          "bevel_pixels": 0.18200000000000002
+        }
+      ]
+    }
+  ],
+  "physics": {
+    "triangles": 48,
+    "open_edges": 0,
+    "overfull_edges": 0,
+    "min_triangle_area_SU2": 0.08672614826193,
+    "vertices_bounds_min": [
+      0.0,
+      -12.145799448257568,
+      0.0006843804467715266
+    ],
+    "vertices_bounds_max": [
+      1.2598425196850394,
+      12.14580120814627,
+      39.369495479731704
+    ]
+  },
+  "collision": "Single convex silhouette-envelope hull; intentionally approximate, no per-letter hollows",
+  "sizes": [
+    {
+      "height_cm": 100,
+      "scale": 1,
+      "qc": "modelsrc/emblem_gestapo_100cm.qc",
+      "model": "models/gr/emblems/gestapo/emblem_gestapo_100cm.mdl",
+      "source_files": [
+        "emblem_gestapo_100cm_ref.smd",
+        "emblem_gestapo_100cm_lod1.smd",
+        "emblem_gestapo_100cm_lod2.smd",
+        "emblem_gestapo_100cm_physics.smd"
+      ],
+      "mass_kg": 12,
+      "height_SU": 39.37007874015748,
+      "depth_mm": 31.999999999999996
+    },
+    {
+      "height_cm": 200,
+      "scale": 2,
+      "qc": "modelsrc/emblem_gestapo_200cm.qc",
+      "model": "models/gr/emblems/gestapo/emblem_gestapo_200cm.mdl",
+      "source_files": [
+        "emblem_gestapo_200cm_ref.smd",
+        "emblem_gestapo_200cm_lod1.smd",
+        "emblem_gestapo_200cm_lod2.smd",
+        "emblem_gestapo_200cm_physics.smd"
+      ],
+      "mass_kg": 72,
+      "height_SU": 78.74015748031496,
+      "depth_mm": 63.99999999999999
+    }
+  ]
+}

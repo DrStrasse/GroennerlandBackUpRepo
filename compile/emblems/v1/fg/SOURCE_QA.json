@@ -1,0 +1,104 @@
+{
+  "status": "PASS_SOURCE_ONLY",
+  "department": "fg",
+  "QC_count": 2,
+  "models_ready_for_user_compilation": 2,
+  "native_compiler_executed": false,
+  "game_executed": false,
+  "character_release_modified": false,
+  "source_geometry_checks": [
+    {
+      "SMD": "emblem_fg_100cm_ref.smd",
+      "triangles": 22592,
+      "all_geometric_edges_incidence_2": true,
+      "positive_signed_volume_SU3": 866.6363184267099,
+      "height_cm": 99.9961089736,
+      "max_unique_vertices_per_material": 22074,
+      "single_root_rigid_weights": true
+    },
+    {
+      "SMD": "emblem_fg_100cm_lod1.smd",
+      "triangles": 14188,
+      "all_geometric_edges_incidence_2": true,
+      "positive_signed_volume_SU3": 867.6969377866695,
+      "height_cm": 99.996107094,
+      "max_unique_vertices_per_material": 14056,
+      "single_root_rigid_weights": true
+    },
+    {
+      "SMD": "emblem_fg_100cm_lod2.smd",
+      "triangles": 11566,
+      "all_geometric_edges_incidence_2": true,
+      "positive_signed_volume_SU3": 867.6107512630997,
+      "height_cm": 99.996107094,
+      "max_unique_vertices_per_material": 11590,
+      "single_root_rigid_weights": true
+    },
+    {
+      "SMD": "emblem_fg_100cm_physics.smd",
+      "triangles": 40,
+      "all_geometric_edges_incidence_2": true,
+      "positive_signed_volume_SU3": 1371.7068105306764,
+      "height_cm": 99.9961089736,
+      "max_unique_vertices_per_material": 66,
+      "single_root_rigid_weights": true
+    },
+    {
+      "SMD": "emblem_fg_200cm_ref.smd",
+      "triangles": 22592,
+      "all_geometric_edges_incidence_2": true,
+      "positive_signed_volume_SU3": 6933.090518930989,
+      "height_cm": 199.9922178964,
+      "max_unique_vertices_per_material": 22074,
+      "single_root_rigid_weights": true
+    },
+    {
+      "SMD": "emblem_fg_200cm_lod1.smd",
+      "triangles": 14188,
+      "all_geometric_edges_incidence_2": true,
+      "positive_signed_volume_SU3": 6941.575474819873,
+      "height_cm": 199.9922141626,
+      "max_unique_vertices_per_material": 14056,
+      "single_root_rigid_weights": true
+    },
+    {
+      "SMD": "emblem_fg_200cm_lod2.smd",
+      "triangles": 11566,
+      "all_geometric_edges_incidence_2": true,
+      "positive_signed_volume_SU3": 6940.8859833107535,
+      "height_cm": 199.9922141626,
+      "max_unique_vertices_per_material": 11590,
+      "single_root_rigid_weights": true
+    },
+    {
+      "SMD": "emblem_fg_200cm_physics.smd",
+      "triangles": 40,
+      "all_geometric_edges_incidence_2": true,
+      "positive_signed_volume_SU3": 10973.65448132739,
+      "height_cm": 199.9922178964,
+      "max_unique_vertices_per_material": 66,
+      "single_root_rigid_weights": true
+    }
+  ],
+  "VTF_checks": [
+    {
+      "path": "materials/models/gr/emblems/fg/fg_enamel.vtf",
+      "width": 1024,
+      "height": 2048,
+      "mips": 12,
+      "complete_payload": true,
+      "mip_flags_consistent": true
+    },
+    {
+      "path": "materials/models/gr/emblems/fg/fg_edge.vtf",
+      "width": 64,
+      "height": 64,
+      "mips": 7,
+      "complete_payload": true,
+      "mip_flags_consistent": true
+    }
+  ],
+  "original_logo_sha256": "e002ebb3d13dc7ec8d2bd41d2561992fe66f540363f4efc26a763543cd5c6ada",
+  "original_logo_bytes_preserved": true,
+  "collision_envelope_only": true
+}

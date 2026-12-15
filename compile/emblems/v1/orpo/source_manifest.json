@@ -1,0 +1,121 @@
+{
+  "addon": "gr_emblem_orpo",
+  "native_compiler_executed": false,
+  "files": [
+    {
+      "path": "EMBLEM_SOURCE_REPORT.json",
+      "bytes": 6159,
+      "sha256": "431092233cdfc0b2f36145a425320d7e110a01128a618ce219ca30f13dd0cbe0"
+    },
+    {
+      "path": "README_RU.md",
+      "bytes": 6505,
+      "sha256": "0d7ef4b4c3549ec0550b22b7f9801aec50471cf8acd42ed8aa91e4dae9724a59"
+    },
+    {
+      "path": "SOURCE_QA.json",
+      "bytes": 3305,
+      "sha256": "693bcbcf78f574a8efbec79ff3eb28946f1747c65ea116b2f2d862ace4db2d44"
+    },
+    {
+      "path": "addon.json",
+      "bytes": 219,
+      "sha256": "a43a35b68fb7ccb8a6f7b4a09b69f81f319a0a9d47b919ab064cf727f19e9065"
+    },
+    {
+      "path": "build.py",
+      "bytes": 4629,
+      "sha256": "1c55f7928f0b81c49fa47c0667ea1ff2c3dff0a7940508671a4e70e4b340d117"
+    },
+    {
+      "path": "build_index.json",
+      "bytes": 950,
+      "sha256": "0b78c7ce5deb81169adc3616f2a0a99aa80198daf22dc28bda6b66ed6b41970a"
+    },
+    {
+      "path": "materials/models/gr/emblems/orpo/orpo_edge.vmt",
+      "bytes": 215,
+      "sha256": "baca3e7ab4bc3efff13fe62b26e58e8f1aa91c28c26c02eb9b7c552c79c40f97"
+    },
+    {
+      "path": "materials/models/gr/emblems/orpo/orpo_edge.vtf",
+      "bytes": 21924,
+      "sha256": "ebda61c92c2fabe33afb54a2dbd1d27cbefca86c7358163135eecae9c3684a42"
+    },
+    {
+      "path": "materials/models/gr/emblems/orpo/orpo_enamel.vmt",
+      "bytes": 218,
+      "sha256": "939e60462eca36c29b54ce40df4bcfe78b194ec922bacdb145dd4352d892bc35"
+    },
+    {
+      "path": "materials/models/gr/emblems/orpo/orpo_enamel.vtf",
+      "bytes": 11184892,
+      "sha256": "c8913662fb48a0f13cc85deafedd0830c362457d43bf46c511bb05d1292e97b3"
+    },
+    {
+      "path": "modelsrc/emblem_orpo_100cm.qc",
+      "bytes": 605,
+      "sha256": "1c495e369d8d89f09f430ae68e98acee0d8890bd327477c2a2efb2f436a47e91"
+    },
+    {
+      "path": "modelsrc/emblem_orpo_100cm_lod1.smd",
+      "bytes": 3620956,
+      "sha256": "cba79bc5279e16994f90a069b03fec47f7d8b8ac163c51d923bec22ea8aeef4f"
+    },
+    {
+      "path": "modelsrc/emblem_orpo_100cm_lod2.smd",
+      "bytes": 2942845,
+      "sha256": "4d915b9d66863e3c34c8555f5be6e1233a027768d35b2bb3c7a9b98b9f96fb0a"
+    },
+    {
+      "path": "modelsrc/emblem_orpo_100cm_physics.smd",
+      "bytes": 18824,
+      "sha256": "708cbf028acb381e2f03d76c0e1908e48dd8e7f02fae6c1309d13fde33d7ed83"
+    },
+    {
+      "path": "modelsrc/emblem_orpo_100cm_ref.smd",
+      "bytes": 5928832,
+      "sha256": "f1253eb34a6e34e052d6895c3936bc0b87d6fd664cb1d744bc955fe3a4090c16"
+    },
+    {
+      "path": "modelsrc/emblem_orpo_200cm.qc",
+      "bytes": 605,
+      "sha256": "d5b2a0776432b914da3bd974c9375f7f8bd2b23dd0d488010b79da7a4a723512"
+    },
+    {
+      "path": "modelsrc/emblem_orpo_200cm_lod1.smd",
+      "bytes": 3634285,
+      "sha256": "c93ccf4d5ceecd3b2ef781810e0cf1cc2be8db7eb020b152449facb25758ca22"
+    },
+    {
+      "path": "modelsrc/emblem_orpo_200cm_lod2.smd",
+      "bytes": 2953463,
+      "sha256": "14180ea25501f4d17d5110f3ec1037d2900472c06ebc90f4346c12424c99fd24"
+    },
+    {
+      "path": "modelsrc/emblem_orpo_200cm_physics.smd",
+      "bytes": 18824,
+      "sha256": "2e33989828d5a9a5a2143528989a56e503cdcfe530a9ff867f4f4325babf5cbf"
+    },
+    {
+      "path": "modelsrc/emblem_orpo_200cm_ref.smd",
+      "bytes": 5950332,
+      "sha256": "998f28f306d004a095e3971b8b1f94c9bdf602206982b751593f06c43fbe79b4"
+    },
+    {
+      "path": "modelsrc/idle.smd",
+      "bytes": 73,
+      "sha256": "8c060309af9c9363db3e04ce841221843db34ada7c0483ed1d32b82c0f10164b"
+    },
+    {
+      "path": "reference/ORPO_LOGO.png",
+      "bytes": 152810,
+      "sha256": "bca6b75efa1fdb1b47558ebb71da156d13875bb65ad782a00d72164e27334597"
+    },
+    {
+      "path": "settings/spawnlist/gr_emblems_orpo.txt",
+      "bytes": 377,
+      "sha256": "3e625848ea7e878ea0d2494a22c66c4b9bad992691a7d454827bb89f4bba7af5"
+    }
+  ]
+}

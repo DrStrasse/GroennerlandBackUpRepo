@@ -1,0 +1,121 @@
+{
+  "addon": "gr_emblem_gestapo",
+  "native_compiler_executed": false,
+  "files": [
+    {
+      "path": "EMBLEM_SOURCE_REPORT.json",
+      "bytes": 6240,
+      "sha256": "4ecffe7976c2594f9182362888be14e807f7218b2c99b40083f53014e63ace34"
+    },
+    {
+      "path": "README_RU.md",
+      "bytes": 6535,
+      "sha256": "4615772c5b2d9d62319ea26b63d817f3036c5852959e231d47f70f3b95cd0c11"
+    },
+    {
+      "path": "SOURCE_QA.json",
+      "bytes": 3368,
+      "sha256": "5d5da91aa44d65f090dc43555bfe21337df76a050a97135e4c17342abbc5a9c5"
+    },
+    {
+      "path": "addon.json",
+      "bytes": 225,
+      "sha256": "332e4c329cc01b4625cfa1937773228fbcf1709f4355bf6d30ec3aa0b49945de"
+    },
+    {
+      "path": "build.py",
+      "bytes": 4629,
+      "sha256": "1c55f7928f0b81c49fa47c0667ea1ff2c3dff0a7940508671a4e70e4b340d117"
+    },
+    {
+      "path": "build_index.json",
+      "bytes": 1022,
+      "sha256": "211c8366b0967b03708c75012ae3622e11e69d82e2ae7a3382964aadcf74177e"
+    },
+    {
+      "path": "materials/models/gr/emblems/gestapo/gestapo_edge.vmt",
+      "bytes": 221,
+      "sha256": "66b1ac1c6cbcfb9f9f7a3f6420494e44771720ed408f1045ee63f7d4cc238064"
+    },
+    {
+      "path": "materials/models/gr/emblems/gestapo/gestapo_edge.vtf",
+      "bytes": 21924,
+      "sha256": "0679effb31c7a2e156bec19f529fc0fbb23f297c5db67ee9a8120b4e687c5085"
+    },
+    {
+      "path": "materials/models/gr/emblems/gestapo/gestapo_enamel.vmt",
+      "bytes": 224,
+      "sha256": "3fefb15a055f3436edca7539f27fec055e76fecc1584f8abc16f3ee8b1296a62"
+    },
+    {
+      "path": "materials/models/gr/emblems/gestapo/gestapo_enamel.vtf",
+      "bytes": 11184892,
+      "sha256": "3376b64cae3e1c52ba4889bc74c532c475e3742bafe8963f1d6bdcf1bb596961"
+    },
+    {
+      "path": "modelsrc/emblem_gestapo_100cm.qc",
+      "bytes": 632,
+      "sha256": "45bf5e1952099e1012d7e8bbb19893b63d67629173b667923e20e5408ca59dd4"
+    },
+    {
+      "path": "modelsrc/emblem_gestapo_100cm_lod1.smd",
+      "bytes": 3171259,
+      "sha256": "0c270d1acb536019568a207350507130f50e9b014011a6629b4719fe6e15f05c"
+    },
+    {
+      "path": "modelsrc/emblem_gestapo_100cm_lod2.smd",
+      "bytes": 2397836,
+      "sha256": "22085b653bb1a81123bb480cbb7236c9a49fbb1e7d6d78f3966c01817e9dfe4f"
+    },
+    {
+      "path": "modelsrc/emblem_gestapo_100cm_physics.smd",
+      "bytes": 16267,
+      "sha256": "ca51c0a6086d7d60f5ec5b218fd9e8c4abbba417387201aa70d169fe4e4d52be"
+    },
+    {
+      "path": "modelsrc/emblem_gestapo_100cm_ref.smd",
+      "bytes": 6121256,
+      "sha256": "f2dd95ee6af93c7efe43ca1818b54a13194090e763939de6aa4e1e8bb9751ea4"
+    },
+    {
+      "path": "modelsrc/emblem_gestapo_200cm.qc",
+      "bytes": 632,
+      "sha256": "8473ac142cc096239fe56b7af1e9e6b1ac950c502b68de3ec18a75dd0677c70a"
+    },
+    {
+      "path": "modelsrc/emblem_gestapo_200cm_lod1.smd",
+      "bytes": 3180516,
+      "sha256": "f1e2ecfee7d1391584d158297a6f62dbaf4f1c776ef2b568bd904a5df4567816"
+    },
+    {
+      "path": "modelsrc/emblem_gestapo_200cm_lod2.smd",
+      "bytes": 2405019,
+      "sha256": "e441b179c0ec8f521d51c949fccc796f125ca3d26055ba19e72d21022c8d92e9"
+    },
+    {
+      "path": "modelsrc/emblem_gestapo_200cm_physics.smd",
+      "bytes": 16327,
+      "sha256": "3a751d88cefeedd672b0991d201ed1c3cd279bfc7350916af9e6fce6230ae05a"
+    },
+    {
+      "path": "modelsrc/emblem_gestapo_200cm_ref.smd",
+      "bytes": 6137726,
+      "sha256": "0f2480ca8b44dbac204f6c195675bfddb5fd532a018595ee57c84b24293003cf"
+    },
+    {
+      "path": "modelsrc/idle.smd",
+      "bytes": 73,
+      "sha256": "8c060309af9c9363db3e04ce841221843db34ada7c0483ed1d32b82c0f10164b"
+    },
+    {
+      "path": "reference/GESTAPO_LOGO.png",
+      "bytes": 137026,
+      "sha256": "28c7ba8e6e27868147772bbc3a2b9b56167716701e98166db0a45aee7c6bdff8"
+    },
+    {
+      "path": "settings/spawnlist/gr_emblems_gestapo.txt",
+      "bytes": 395,
+      "sha256": "0f66959f9bafbbe9bd8eef939d823f2d7370c15a49a42253930a82d7eb9ee085"
+    }
+  ]
+}

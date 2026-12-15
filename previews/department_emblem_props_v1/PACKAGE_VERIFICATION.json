@@ -1,0 +1,57 @@
+{
+  "status": "PASS_FOUR_SOURCE_ADDONS",
+  "addons": [
+    {
+      "department": "fg",
+      "addon": "gr_emblem_fg",
+      "archive": "/var/tmp/gr_emblems_v1/archives/gr_emblem_fg_sources_v1.zip",
+      "bytes": 4046206,
+      "sha256": "5635a7c789afc6310aa1762b10b5462f70189109384898e0762f60bbf464fff0",
+      "members": 24,
+      "native_compiler_executed": false,
+      "game_executed": false,
+      "source_QA": "PASS",
+      "dry_run": "PASS"
+    },
+    {
+      "department": "orpo",
+      "addon": "gr_emblem_orpo",
+      "archive": "/var/tmp/gr_emblems_v1/archives/gr_emblem_orpo_sources_v1.zip",
+      "bytes": 3245782,
+      "sha256": "f12b0c9c3555b49c2ee38cbc2a9399a24236258d5f7b5f6070f620de71e2272e",
+      "members": 24,
+      "native_compiler_executed": false,
+      "game_executed": false,
+      "source_QA": "PASS",
+      "dry_run": "PASS"
+    },
+    {
+      "department": "gestapo",
+      "addon": "gr_emblem_gestapo",
+      "archive": "/var/tmp/gr_emblems_v1/archives/gr_emblem_gestapo_sources_v1.zip",
+      "bytes": 2909827,
+      "sha256": "614a4a582c85978117ec546fbbcd4331c2bce64f451d23a43ad689cc6b381859",
+      "members": 24,
+      "native_compiler_executed": false,
+      "game_executed": false,
+      "source_QA": "PASS",
+      "dry_run": "PASS"
+    },
+    {
+      "department": "komitet",
+      "addon": "gr_emblem_komitet",
+      "archive": "/var/tmp/gr_emblems_v1/archives/gr_emblem_komitet_sources_v1.zip",
+      "bytes": 2869932,
+      "sha256": "72cae5b56a0cd53fe039f4dab109dbe9a74508c7f9876c8d902808e43219e860",
+      "members": 24,
+      "native_compiler_executed": false,
+      "game_executed": false,
+      "source_QA": "PASS",
+      "dry_run": "PASS"
+    }
+  ],
+  "QC_total": 8,
+  "native_compiler_executed": false,
+  "game_executed": false,
+  "character_sources_modified": false
+}
