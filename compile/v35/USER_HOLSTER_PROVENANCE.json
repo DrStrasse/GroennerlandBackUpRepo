@@ -1,0 +1,187 @@
+{
+  "status": "APPLIED_AUTHORITATIVE_USER_GEOMETRY",
+  "revision": "user_corrected_holster_authoritative1",
+  "source_url": "https://drive.google.com/file/d/15OCSoGwGDvfjZ9JuUgSmiCcW4haZ2sWr/view",
+  "drive_file_id": "15OCSoGwGDvfjZ9JuUgSmiCcW4haZ2sWr",
+  "original_archive_name": "holster.7z",
+  "archive_bytes": 14385,
+  "archive_sha256": "ca275fdf5390f36a6c181cde867cf718ef890392496190ca889b7c7fd8955d2e",
+  "original_member": "holster.smd",
+  "original_SMD_bytes": 169716,
+  "original_SMD_sha256": "7db494838d05a92353e1707d845828ddb8ff3c99d5e2e83b98eea1ef010bf9c8",
+  "original_SMD_stored": "reference/user_holster/holster.smd",
+  "original_archive_stored": "reference/user_holster/holster.7z",
+  "persistent_workspace_original": "source_assets/user_holster/holster.smd",
+  "user_vertex_lines_sha256": "0681a24dce485e9d690ceef344ca03d11edd5ef42e70c5ba4049ef938f167602",
+  "triangles": 548,
+  "replacement_count": 12,
+  "all_user_vertex_tokens_exact_in_every_target": true,
+  "no_geometry_position_UV_normals_weights_edits": true,
+  "compatibility_only": [
+    "Preserved each target original nodes/skeleton header byte-for-byte",
+    "Remapped sole material m04_fg_s_pal to each existing target material name"
+  ],
+  "weighted_bone_and_ancestor_bind_match_verified": true,
+  "all_previous_assistant_holster_loop_edits_superseded": true,
+  "do_not_reapply_previous_holster_fits": true,
+  "native_compiler_executed": false,
+  "game_executed": false,
+  "files": [
+    {
+      "path": "modelsrc/h/m04/army/svc/holster.smd",
+      "old_sha256": "139a319cd1ba7fca57d7261b43e621d4a0d1fd902757badef35af107556230a1",
+      "new_sha256": "a468b38952862ea399abacf352fc797f6dc288028117dc7b9f618dc82dcbd1c6",
+      "material": "m04_army_s_pal",
+      "user_triangle_vertex_tokens_exact": true,
+      "target_skeleton_header_byte_exact": true,
+      "weighted_bone_ancestor_binds_exact_vs_user": [
+        0,
+        1
+      ],
+      "geometry_translation_rotation_scaling_applied": false
+    },
+    {
+      "path": "modelsrc/h/m04/fg/svc/holster.smd",
+      "old_sha256": "40e7bc4caac25bd3bda59a0766232d6544f6a72c878129594878e2a6d328ccb5",
+      "new_sha256": "420fc2c31c9ce3b85e28afa909470f7ed3e062a8926d2630808dc0415becba63",
+      "material": "m04_fg_s_pal",
+      "user_triangle_vertex_tokens_exact": true,
+      "target_skeleton_header_byte_exact": true,
+      "weighted_bone_ancestor_binds_exact_vs_user": [
+        0,
+        1
+      ],
+      "geometry_translation_rotation_scaling_applied": false
+    },
+    {
+      "path": "modelsrc/h/m04/orpo/svc/holster.smd",
+      "old_sha256": "3f21221ff3d608a1a5784ade3030186133600571b1e2b5f721d6e84493b6ca1c",
+      "new_sha256": "e0c382c26c980f57cb1ac6fac62af6543df97b97e63f806c609d6c0d66a116a9",
+      "material": "m04_orpo_s_pal",
+      "user_triangle_vertex_tokens_exact": true,
+      "target_skeleton_header_byte_exact": true,
+      "weighted_bone_ancestor_binds_exact_vs_user": [
+        0,
+        1
+      ],
+      "geometry_translation_rotation_scaling_applied": false
+    },
+    {
+      "path": "modelsrc/h/m04/sec/svc/holster.smd",
+      "old_sha256": "90cb43f5af21e46f42e1ca84834e16f0881387b815332d3162e1c8cbf196af5a",
+      "new_sha256": "a8009ddc825aef9f4bb0fe9f54345779ec22fb06b8b7078ddf8a2762a05c688b",
+      "material": "m04_sec_s_pal",
+      "user_triangle_vertex_tokens_exact": true,
+      "target_skeleton_header_byte_exact": true,
+      "weighted_bone_ancestor_binds_exact_vs_user": [
+        0,
+        1
+      ],
+      "geometry_translation_rotation_scaling_applied": false
+    },
+    {
+      "path": "modelsrc/h/m07/army/svc/holster.smd",
+      "old_sha256": "e70b3e24b7d25f93c2bdd418d5f07b00d61fb2f3366810d4a52aea620bf13ac7",
+      "new_sha256": "5f2877bd99c0e34e0c4b90be99cff9780327126b4958faaa95e7c3e46dfb260d",
+      "material": "m07_army_s_pal",
+      "user_triangle_vertex_tokens_exact": true,
+      "target_skeleton_header_byte_exact": true,
+      "weighted_bone_ancestor_binds_exact_vs_user": [
+        0,
+        1
+      ],
+      "geometry_translation_rotation_scaling_applied": false
+    },
+    {
+      "path": "modelsrc/h/m07/fg/svc/holster.smd",
+      "old_sha256": "93c04c6bb6fedbe453cc977b68be1b4fdc9ea379ae0d5cbcbf15abf3b31ee0d0",
+      "new_sha256": "3702ba2056d3b4c7da0a753c900bccb2fc540a0ea7a84521049b7e56df581256",
+      "material": "m07_fg_s_pal",
+      "user_triangle_vertex_tokens_exact": true,
+      "target_skeleton_header_byte_exact": true,
+      "weighted_bone_ancestor_binds_exact_vs_user": [
+        0,
+        1
+      ],
+      "geometry_translation_rotation_scaling_applied": false
+    },
+    {
+      "path": "modelsrc/h/m07/orpo/svc/holster.smd",
+      "old_sha256": "035c5846716f2e0db61a00424f74f07a9fc66eb8fbddc23750531cb9351b7aa9",
+      "new_sha256": "5e267e172face798411ccce41d02a08255671effbe7e5798d13101b4fa22dfcd",
+      "material": "m07_orpo_s_pal",
+      "user_triangle_vertex_tokens_exact": true,
+      "target_skeleton_header_byte_exact": true,
+      "weighted_bone_ancestor_binds_exact_vs_user": [
+        0,
+        1
+      ],
+      "geometry_translation_rotation_scaling_applied": false
+    },
+    {
+      "path": "modelsrc/h/m07/sec/svc/holster.smd",
+      "old_sha256": "7667988ca37a4ad1578d7ff69b4ef770d15afaf325adba923d50c0068e00cf85",
+      "new_sha256": "9a29a6eb62223b06a2621520259b3f9add0d09f96e6e7b538b81264a11eb3d4d",
+      "material": "m07_sec_s_pal",
+      "user_triangle_vertex_tokens_exact": true,
+      "target_skeleton_header_byte_exact": true,
+      "weighted_bone_ancestor_binds_exact_vs_user": [
+        0,
+        1
+      ],
+      "geometry_translation_rotation_scaling_applied": false
+    },
+    {
+      "path": "modelsrc/h/m09/army/svc/holster.smd",
+      "old_sha256": "9f71baa8411d1b9f23768447fa7bd9f9bf9ff1e95cf64985333da76cc20620fb",
+      "new_sha256": "dd1f23706a79377feaf890e1047858d7d238bf2c5cf2169fef644f4c3adcbd0d",
+      "material": "m09_army_s_pal",
+      "user_triangle_vertex_tokens_exact": true,
+      "target_skeleton_header_byte_exact": true,
+      "weighted_bone_ancestor_binds_exact_vs_user": [
+        0,
+        1
+      ],
+      "geometry_translation_rotation_scaling_applied": false
+    },
+    {
+      "path": "modelsrc/h/m09/fg/svc/holster.smd",
+      "old_sha256": "a372246c3f4498a86c5eada726ad44c7dc73a5511554f2044b3e7736b30fcc77",
+      "new_sha256": "80650c8e3a33e86d04221eed22b573f32b8f5027dd7ee7a37351e6951ad23b0d",
+      "material": "m09_fg_s_pal",
+      "user_triangle_vertex_tokens_exact": true,
+      "target_skeleton_header_byte_exact": true,
+      "weighted_bone_ancestor_binds_exact_vs_user": [
+        0,
+        1
+      ],
+      "geometry_translation_rotation_scaling_applied": false
+    },
+    {
+      "path": "modelsrc/h/m09/orpo/svc/holster.smd",
+      "old_sha256": "fdd2d935b3a0e12b00f93c1ad1b80bb80a1535fc81ec8851fb15d0d25fb8c858",
+      "new_sha256": "722ad71abd0a8ae73d7cb012d0f87c61f3f2f0e1244a8c927c82001755cda814",
+      "material": "m09_orpo_s_pal",
+      "user_triangle_vertex_tokens_exact": true,
+      "target_skeleton_header_byte_exact": true,
+      "weighted_bone_ancestor_binds_exact_vs_user": [
+        0,
+        1
+      ],
+      "geometry_translation_rotation_scaling_applied": false
+    },
+    {
+      "path": "modelsrc/h/m09/sec/svc/holster.smd",
+      "old_sha256": "219f57f077bcbb4e6d725e7d9e27bf957a4c7b5ee94d85203bec876b5f80b57c",
+      "new_sha256": "75641e34a0f00aaa1d0b817aeb20b20e078816a94118b8a2e80907e416700791",
+      "material": "m09_sec_s_pal",
+      "user_triangle_vertex_tokens_exact": true,
+      "target_skeleton_header_byte_exact": true,
+      "weighted_bone_ancestor_binds_exact_vs_user": [
+        0,
+        1
+      ],
+      "geometry_translation_rotation_scaling_applied": false
+    }
+  ]
+}

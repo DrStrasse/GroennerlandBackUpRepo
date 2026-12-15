@@ -1,5 +1,5 @@
 {
-  "revision": "individual_caps_named_qc_mounts_fit1",
+  "revision": "user_corrected_holster_authoritative1",
   "status": "PASS_COMPLETE_SOURCE_ARCHIVE_QA_NOT_NATIVE_ACCEPTANCE",
   "source_qc_sets": 16,
   "max_materials": 39,
@@ -41,5 +41,8 @@
   "vtf_regression_tests_passed": 9,
   "qc_filename_fit_qa": "QC_RENAME_AND_FIT_QA.json",
   "individual_cap_source_files": 16,
-  "rear_loop_contact_source_files": 12
+  "rear_loop_contact_source_files": 12,
+  "user_authoritative_holster_replacements": 12,
+  "user_holster_provenance": "USER_HOLSTER_PROVENANCE.json",
+  "previous_assistant_holster_loop_fits_superseded": true
 }

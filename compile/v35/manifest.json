@@ -1,6 +1,6 @@
 {
   "version": "v35",
-  "revision": "individual_caps_named_qc_mounts_fit1",
+  "revision": "user_corrected_holster_authoritative1",
   "qc_sets": 16,
   "compiler_executed_here": false,
   "runtime_accepted": false,
@@ -17,13 +17,13 @@
     },
     {
       "path": "CAPS_AND_MOUNTS_PREVIEW.html",
-      "bytes": 574201,
-      "sha256": "66c66f0f61cb1c614ed6154fb7adafb23692949612a50efffece2c2a2d45d4ff"
+      "bytes": 433914,
+      "sha256": "e432bf3ea68dbd35d06168ee4afd843ff73999043122cfbbf6cf807a8f3cb2b8"
     },
     {
       "path": "CAP_MOUNT_FIT_REPORT.json",
-      "bytes": 15074,
-      "sha256": "4e4de68d99acf21dd3910b52719ce14ccdc9fa26996f350b65985e222b019ed5"
+      "bytes": 15204,
+      "sha256": "1f26aace68e87a70b1bd92d91ad7faa8e3bed89953d27756a9b1955a3b3afe80"
     },
     {
       "path": "CLOTH_HOLSTER_APPROVAL.json",
@@ -37,8 +37,8 @@
     },
     {
       "path": "FINAL_CHANGES.md",
-      "bytes": 16696,
-      "sha256": "26f68418c72ab2eeb67d353b08f4610af17e5e57e4b201e53a692fcb5b955e38"
+      "bytes": 19340,
+      "sha256": "fc250bb429ac477f101fb754b40b297ef41045a4d8536a353e9756d457126f16"
     },
     {
       "path": "FINAL_PREVIEW.jpg",
@@ -47,8 +47,8 @@
     },
     {
       "path": "FINAL_QA.json",
-      "bytes": 1944,
-      "sha256": "0cab4e2025ad4b5d432abbcb3a6d225a0e566b6d8bfb0cbe3bc268be2194bbb8"
+      "bytes": 2114,
+      "sha256": "4cf152b74ded67eba46350badd46a427030095d7894b3ef78240691f8e63ec14"
     },
     {
       "path": "FITTING_FIXES.md",
@@ -117,13 +117,13 @@
     },
     {
       "path": "QC_RENAME_AND_FIT_QA.json",
-      "bytes": 812,
-      "sha256": "a820a38b27206a33d4f03636d88e375effcd5964748ceef5c79cd1d15a61853f"
+      "bytes": 942,
+      "sha256": "33a3bb26acc881a0676492aa6750a8b0eb29bc72cb10f96272aad801a4dd5f10"
     },
     {
       "path": "README.md",
-      "bytes": 24396,
-      "sha256": "b004ed2ddb2ca77d707a7c8fb16db56710602fde49c61f721311de5f13f8bb11"
+      "bytes": 27040,
+      "sha256": "9c7fdbd19c3112c113014089c4197d9c8b7923210c4e0c088904ccd840903804"
     },
     {
       "path": "SCOPE_AUDIT.json",
@@ -139,6 +139,11 @@
       "path": "SOURCE_VALIDATION.log",
       "bytes": 590,
       "sha256": "66b54fc44e07c08859e1a8391860ccb7a17d952df0da77205c9cf06c704e37d6"
+    },
+    {
+      "path": "USER_HOLSTER_PROVENANCE.json",
+      "bytes": 7704,
+      "sha256": "8cd1176dca8605848bba5e5c0c8b37030540bd3fb3cea7dd44339dbc9aed0af0"
     },
     {
       "path": "VTF_SINGLE_MIP_FIX_REPORT.json",
@@ -3882,8 +3887,8 @@
     },
     {
       "path": "index.json",
-      "bytes": 39214,
-      "sha256": "ff992b21ebb91274d46d8099fee4fdd0b7b7427d3d2a44f7d276603aca1392ac"
+      "bytes": 39279,
+      "sha256": "f6d312a67398fb252b7873d620a708d673a2e9cdbcd23c851fb0ea94b16295f7"
     },
     {
       "path": "install_materials.py",
@@ -4242,8 +4247,8 @@
     },
     {
       "path": "modelsrc/h/m04/army/svc/holster.smd",
-      "bytes": 199408,
-      "sha256": "139a319cd1ba7fca57d7261b43e621d4a0d1fd902757badef35af107556230a1"
+      "bytes": 171613,
+      "sha256": "a468b38952862ea399abacf352fc797f6dc288028117dc7b9f618dc82dcbd1c6"
     },
     {
       "path": "modelsrc/h/m04/army/svc/idle.smd",
@@ -4487,8 +4492,8 @@
     },
     {
       "path": "modelsrc/h/m04/fg/svc/holster.smd",
-      "bytes": 198312,
-      "sha256": "40e7bc4caac25bd3bda59a0766232d6544f6a72c878129594878e2a6d328ccb5"
+      "bytes": 170517,
+      "sha256": "420fc2c31c9ce3b85e28afa909470f7ed3e062a8926d2630808dc0415becba63"
     },
     {
       "path": "modelsrc/h/m04/fg/svc/idle.smd",
@@ -4737,8 +4742,8 @@
     },
     {
       "path": "modelsrc/h/m04/orpo/svc/holster.smd",
-      "bytes": 199408,
-      "sha256": "3f21221ff3d608a1a5784ade3030186133600571b1e2b5f721d6e84493b6ca1c"
+      "bytes": 171613,
+      "sha256": "e0c382c26c980f57cb1ac6fac62af6543df97b97e63f806c609d6c0d66a116a9"
     },
     {
       "path": "modelsrc/h/m04/orpo/svc/idle.smd",
@@ -4992,8 +4997,8 @@
     },
     {
       "path": "modelsrc/h/m04/sec/svc/holster.smd",
-      "bytes": 198860,
-      "sha256": "90cb43f5af21e46f42e1ca84834e16f0881387b815332d3162e1c8cbf196af5a"
+      "bytes": 171065,
+      "sha256": "a8009ddc825aef9f4bb0fe9f54345779ec22fb06b8b7078ddf8a2762a05c688b"
     },
     {
       "path": "modelsrc/h/m04/sec/svc/idle.smd",
@@ -5367,8 +5372,8 @@
     },
     {
       "path": "modelsrc/h/m07/army/svc/holster.smd",
-      "bytes": 199408,
-      "sha256": "e70b3e24b7d25f93c2bdd418d5f07b00d61fb2f3366810d4a52aea620bf13ac7"
+      "bytes": 171613,
+      "sha256": "5f2877bd99c0e34e0c4b90be99cff9780327126b4958faaa95e7c3e46dfb260d"
     },
     {
       "path": "modelsrc/h/m07/army/svc/idle.smd",
@@ -5612,8 +5617,8 @@
     },
     {
       "path": "modelsrc/h/m07/fg/svc/holster.smd",
-      "bytes": 198312,
-      "sha256": "93c04c6bb6fedbe453cc977b68be1b4fdc9ea379ae0d5cbcbf15abf3b31ee0d0"
+      "bytes": 170517,
+      "sha256": "3702ba2056d3b4c7da0a753c900bccb2fc540a0ea7a84521049b7e56df581256"
     },
     {
       "path": "modelsrc/h/m07/fg/svc/idle.smd",
@@ -5862,8 +5867,8 @@
     },
     {
       "path": "modelsrc/h/m07/orpo/svc/holster.smd",
-      "bytes": 199408,
-      "sha256": "035c5846716f2e0db61a00424f74f07a9fc66eb8fbddc23750531cb9351b7aa9"
+      "bytes": 171613,
+      "sha256": "5e267e172face798411ccce41d02a08255671effbe7e5798d13101b4fa22dfcd"
     },
     {
       "path": "modelsrc/h/m07/orpo/svc/idle.smd",
@@ -6117,8 +6122,8 @@
     },
     {
       "path": "modelsrc/h/m07/sec/svc/holster.smd",
-      "bytes": 198860,
-      "sha256": "7667988ca37a4ad1578d7ff69b4ef770d15afaf325adba923d50c0068e00cf85"
+      "bytes": 171065,
+      "sha256": "9a29a6eb62223b06a2621520259b3f9add0d09f96e6e7b538b81264a11eb3d4d"
     },
     {
       "path": "modelsrc/h/m07/sec/svc/idle.smd",
@@ -6492,8 +6497,8 @@
     },
     {
       "path": "modelsrc/h/m09/army/svc/holster.smd",
-      "bytes": 199408,
-      "sha256": "9f71baa8411d1b9f23768447fa7bd9f9bf9ff1e95cf64985333da76cc20620fb"
+      "bytes": 171613,
+      "sha256": "dd1f23706a79377feaf890e1047858d7d238bf2c5cf2169fef644f4c3adcbd0d"
     },
     {
       "path": "modelsrc/h/m09/army/svc/idle.smd",
@@ -6737,8 +6742,8 @@
     },
     {
       "path": "modelsrc/h/m09/fg/svc/holster.smd",
-      "bytes": 198312,
-      "sha256": "a372246c3f4498a86c5eada726ad44c7dc73a5511554f2044b3e7736b30fcc77"
+      "bytes": 170517,
+      "sha256": "80650c8e3a33e86d04221eed22b573f32b8f5027dd7ee7a37351e6951ad23b0d"
     },
     {
       "path": "modelsrc/h/m09/fg/svc/idle.smd",
@@ -6987,8 +6992,8 @@
     },
     {
       "path": "modelsrc/h/m09/orpo/svc/holster.smd",
-      "bytes": 199408,
-      "sha256": "fdd2d935b3a0e12b00f93c1ad1b80bb80a1535fc81ec8851fb15d0d25fb8c858"
+      "bytes": 171613,
+      "sha256": "722ad71abd0a8ae73d7cb012d0f87c61f3f2f0e1244a8c927c82001755cda814"
     },
     {
       "path": "modelsrc/h/m09/orpo/svc/idle.smd",
@@ -7242,8 +7247,8 @@
     },
     {
       "path": "modelsrc/h/m09/sec/svc/holster.smd",
-      "bytes": 198860,
-      "sha256": "219f57f077bcbb4e6d725e7d9e27bf957a4c7b5ee94d85203bec876b5f80b57c"
+      "bytes": 171065,
+      "sha256": "75641e34a0f00aaa1d0b817aeb20b20e078816a94118b8a2e80907e416700791"
     },
     {
       "path": "modelsrc/h/m09/sec/svc/idle.smd",
@@ -7429,6 +7434,16 @@
       "path": "paths.csv",
       "bytes": 1586,
       "sha256": "822282d55e986e68bd05cce76701367c2f191340fe91c6244ed94553eedc83bf"
+    },
+    {
+      "path": "reference/user_holster/holster.7z",
+      "bytes": 14385,
+      "sha256": "ca275fdf5390f36a6c181cde867cf718ef890392496190ca889b7c7fd8955d2e"
+    },
+    {
+      "path": "reference/user_holster/holster.smd",
+      "bytes": 169716,
+      "sha256": "7db494838d05a92353e1707d845828ddb8ff3c99d5e2e83b98eea1ef010bf9c8"
     },
     {
       "path": "validate_inputs.py",
