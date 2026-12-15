@@ -1,3 +1,11 @@
+## PUBLISHED AND REMOTELY VERIFIED — V35 final_fittings2
+
+Complete archive commit **07eb710c3f5693e653a31acc997cb9957062d14d**. `compile/v35/sources_v35.zip`: **230858725 bytes**, **1375 members**, SHA256 **916ae769ad695ce4ba60849686a31027f79f8e854a0d7c4b9f50dd65fbf9c47b**. Actual GitHub LFS bytes downloaded and size/hash matched. Publication receipt `backup/V35_FINAL_PUBLICATION.json`, phase complete, published/remote_archive_verified true. All expanded user requests implemented in the complete ordinary source archive; no patch layering. Source validator 16/16; 2162 authored mesh-pose checks. Native StudioMDL/game NOT RUN; remaining knee/elbow/physics/runtime limits documented.
+
+Local publish worktree `/var/tmp/gr36/publish_work` is on root disk to avoid full home; borrows immutable object store from `.cache/groennerland-github-v10-stage/.git/objects`. Old stage remains at previous commit, intentionally untouched. Latest truth is GitHub/receipt, not that old worktree HEAD. Failed scratch clone `/var/tmp/gr36/publish_repo` was stopped, never used. Source baseline and all historical accepted archives preserved. Do NOT rerun one-shot packager/publisher. Final ZIP `/var/tmp/gr36/sources_v35.zip`, final source tree `/var/tmp/gr36/final/v35`; ephemeral outside home, recover from GitHub. Small final reports/preview persist at `compile/v35`.
+
+---
+
 ## CURRENT: V35 final_fittings2 — latest user-authorized scope
 
 The previous “only three repairs/no QC changes” limit was expanded by the user: preserve those repairs and accepted VRD; improve cyborg whole-body soft weights and plate/equipment seating; lift only upper officer/general epaulette layers 3–5 mm; human field camouflage copied from cyborg with plain retained; existing field pistol holster as a **separate last officer bodygroup**, blank/on; test field human and cyborg poses without node/hierarchy/bind changes. No arbitrary redesign.
