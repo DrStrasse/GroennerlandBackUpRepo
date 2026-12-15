@@ -1,3 +1,25 @@
+## LATEST TRUTH — FULL APPROVED OFFICER RELEASE PUBLISHED / REMOTE VERIFIED
+
+User approved cloth and inward holster position, authorized another2–5mmup. Selected4mm after careful24coatcasechecks; no additional approval gate needed for same accepted designs. All current requested additions now integrated in ONE COMPLETE ORDINARY source ZIP, NOTpatch.
+
+Archivecommit c3712f2fd40992321c661cc66e39c25d97dc2d05
+ArchiveURL https://github.com/DrStrasse/GroennerlandBackUpRepo/blob/c3712f2fd40992321c661cc66e39c25d97dc2d05/compile/v35/sources_v35.zip
+PreviewURL https://github.com/DrStrasse/GroennerlandBackUpRepo/tree/c3712f2fd40992321c661cc66e39c25d97dc2d05/previews/approved_officers_final
+ZIP240494489bytes,1480members,SHA256 ca4002fe9b63fa90e5c7157a0624b2c4f5e4b23ee94b3e428b117d0e9a383332
+Localroot /var/tmp/gr40/sources_v35.zip;fulltree /var/tmp/gr40/release/v35 revision approved_officers_clothB_holster4mm. Persistentsmallmetadata compile/v35 updated. Receipt backup/V35_APPROVED_OFFICER_PUBLICATION.json truepublished, everyZIPmemberindependentlyhashed, actualremoteLFSfull240MB+6previewmedia streamedandhashverified. No finalnative/gameexecution.
+
+Contains45newglassesSMD/15humanQC;9rightbandSMD/6ORPOSECQC;allthreeapprovedstylesfittedmale04/07/09.144svcclothSMDonlyclothUV/materialschanged,8RGBoffice/paradepairs/13colorVTFs+normalwith10miplevels. FieldmeshUV+originalwoodlandVTFunchanged,scaledplainweave/bumpadded.12svcholstersrigidtotalshift[.4,0,.45+4/25.4]SU=[10.16,0,15.43]mm,extra4mmrelativepreviouspreview. Existinggroups/skins/rig/bind/boots/laces/fieldbelts/ranks/VRD/VTA/physics/animationspreserved. ALLCYBORGSOURCE/MATERIALSbyteexactincludingLOCKEDacceptedchestplate.
+
+QA16/16dependencies+manifestpassed;54newSMDx46authoredpose=2484combinations,minnondegfacearea .03354092088255469,zero<1%; notnativeclips/fullcollision. Holster24coatcases directed+Xsurfacegapmin .24265060789982318SU~6.16mm,notvolumeacceptance.
+
+IMPORTANT maxmaterials39, useMODERNGModStudioMDL64limit(notoldSFM32). VerifiedofficialJuly2025changelog https://gmod.facepunch.com/changelist/4019 explicitly32->64. Validatorenforces index.target_material_limit64,notdisabled. UserpreviouscompilerGModDec2026intendedcompatiblebutnativecompileNOTRUN. Do notmergeawaymaterials/oldskincolsjusttofitobsolete32limit.
+
+Mainpersistentusergallery design/approved_officers_final/preview.html; exactfinalholster2renders gr40/previews andarmy/SECsourceclothes gr40/final_previews; sourcepreviewsummary compile/v35/FINAL_PREVIEW.jpg. Previousfullarchive916ae7…retainedimmutable gr36final/rootarchive andGit history. Oldthreefixbasealsoimmutable.
+
+SCRIPTSFINISHEDone-shot: build_v35_approved_officer_release.py,audit_v35_approved_officer_release.py,package_v35_approved_officer_release.py,publish_v35_approved_officer_release.py; doNOTrepeatunchanged. Othernew helper refine_officer_holster_4mm.py,render_officer_holster_4mm.py,render_v35_approved_officer_release.py. Priorpending/stagingnotesbelowhistorical superseded bythissuccessfulpublication. No active backgroundwork. Metadata/handoffcommitmayfollowarchivecommit; inspect backup/V35_APPROVED_OFFICER_HANDOFF.json.
+
+---
+
 ## CURRENT — complete approved officer release PACKAGED; publication next
 
 User approved fabric and inward holster position, asked another2–5mmup. Selected+4mm, exactinwardpositionheld. All12svc holsters rigid totalshift[.4,0,.45+4/25.4]SU=[10.16,0,15.43]mm.24coatcases directed+XsurfaceQA minimumgap .24265060789982318SU~6.16mm. gr40/holster_overlay, previews.
