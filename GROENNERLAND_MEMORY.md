@@ -1,3 +1,77 @@
+## CURRENT — complete approved officer release PACKAGED; publication next
+
+User approved fabric and inward holster position, asked another2–5mmup. Selected+4mm, exactinwardpositionheld. All12svc holsters rigid totalshift[.4,0,.45+4/25.4]SU=[10.16,0,15.43]mm.24coatcases directed+XsurfaceQA minimumgap .24265060789982318SU~6.16mm. gr40/holster_overlay, previews.
+
+Full ordinary tree assembled /var/tmp/gr40/release/v35 revision approved_officers_clothB_holster4mm, NEWcopy-on-write from gr36final. Both independent audits and standalonevalidator16/16passed;54newSMD x46authoredposes=2484combinations,minnondegfacearea .03354092088255469,0below1%. Cloth144svcSMDonlymat/UV,originalpositions/normals/weights/bindexact;8RGBoffice/paradepairs,13colors,actualapprovedweavewith10miplevels. Service oldskinindices/oldcolumnprefixretained,4newwovenVMTcolsappended. Allcolorspreserved. Fieldcloth meshUVunchanged, plainnewwovenbaseuses6xtransform; woodlandoriginalVTFinheritedunchanged,bump6xonly. Cyborgallsource/materialspreservedbyteexactincludingplate.
+
+IMPORTANT compatibility: previousvalidator32materiallimit too oldforcurrentGModtarget. Actual fullrelease max39materials. Official GMod July2025 developer tools https://gmod.facepunch.com/changelist/4019 explicitly raises MAXSTUDIOSKINS32->64. Fetchedandread;actual2026GModusercompilerisintendedtarget. Newindex target_material_limit64,validatorenforces64(notdisabled);docsrequiresmodernGModStudioMDLJuly2025+ notoldSFM32. Do NOT needtoinventatlas/materialmergeorstripoldskincols. Compilernative/gameNOTRUN.
+
+FULLZIP /var/tmp/gr40/sources_v35.zip 240494489bytes, 1480members SHA256 ca4002fe9b63fa90e5c7157a0624b2c4f5e4b23ee94b3e428b117d0e9a383332; everyoriginalgr36acceptedmemberindependentlycomparedtoarchive916ae7…unchanged; everynewZIPmemberhash/sizeverified. Newmanifestregenerated and delivered--hashes16/16passed. Receiptgr40/PACKAGE_VERIFICATION.json. Persistentmetadata compile/v35 refreshed; publicationNOTYETclaimed. Full package scripts build_v35_approved_officer_release.py / audit_v35_approved_officer_release.py / package_v35_approved_officer_release.py are FINISHEDone-shot, doNOTrepeatunchanged. Publisher publish_v35_approved_officer_release.py ready(next),checksnoexistingreceipt andremotemain; fullarchivecurrentremoteSTILLprior916ae7…untilpublishdone.
+
+---
+
+## LATEST — cloth/holster trial rendered + published; awaiting ONLY this new visual gate
+
+User said «Дальше. За работу.» after approval of ALL3 glasses+corrected seating and rightarmORPO/Komitet/Gestapo bands. That accessory approval remains FINAL; do not reask. Current cyborgplate locked.
+
+DONE this turn: build_cloth_holster_trials.py creates isolated /var/tmp/gr39/trial_overlay, five male04armySvc cloth source trials(body,body_of,lo_sh_off,lo_jb_off,lo_cb_off), two generated 512² color VTFs+weave normal VTF+VMT actualmaps. Material names trial_cloth/trial_collar, folder addon/materials/models/gr/v35/cloth_trial. Constant mainmean exactlyRGB69,82,74, collar own oldRGB36,50,45, bothbasedacceptedpalette armycloth_of. Selection service lower UVcell(6,3), upperbody/body_of cells(0,0),(2,0). ReUV ONLYselectedcloth to repeat4SU, no positions/normals/weights/rig changes, noncloth exact. Pantscylindrical UV aroundcenterx±3.8, radius2.6; topplanarprojection basednormal. Weave smalltwill128threadgroups/512 with actualnormalmap. No geometry/physicalstiffness/wrinkle redesign; surfacefacture only. May need proper mipchain for final to prevent distant aliasing (trialVTFonelevel). Preview generated Source normal convertedG for Blender.
+
+Twelve isolated svc holster.smd rigid shift[+.40,0,+.45]SU =10.16mmcloser,+11.43mmup; normals/shape/pistol/UV/weights/bindexact. Independent audit24cases(12sets x2coats body_of/body_pa), densebary4 +Xsupport rays vsbody/coat/belt,105132successfulafterprobes,minimumhorizontalgap .27320888992408676SU~6.94mm. NOT fullcollision/gameclip/native claim. No fieldbelt/holster change in this turn; only separate svc holsters.
+
+Scripts render_cloth_holster_trials.py imports SAMEsupplied SMD normals for baseline+trial (originalpreview renderer wasflat, source normals nowcorrect),650²12samples/noDenoise.9initialshots then render_cloth_holster_detail.py adds4macroshots and overwrites2holsters withcompletebody context,64samples. All13JPG /var/tmp/gr39/previews. Macro8SUfield shows finefabric; overall changes intentionallysubtle. Screens visuallyreviewed; sourceQA passes /var/tmp/gr39/TRIAL_QA.json. Rendered cloth baseline/Aonlypants/Bpants+tunic; macroandwiderpairs; holsterbeforeafter. Mainpersistent selfcontained gallery design/cloth_holster_trials/preview.html (~1.1MB),3smallJSONreports samefolder.
+
+APPROVED ACCESSORIES NOW MERGED in isolated /var/tmp/gr39/approved_accessory_overlay (not fullpublished): copied gr38approved_glasses_overlay15QC45glassesSMD; appendednewlastarmbandgroupONLY6ORPO/SECQC,9bandSMD. Actual eachwhoFGbody_of material who_fg_s_tex05 exactly1152tri each, bindcheckedagainsttargetbody_of; copiedapprovedbandVTF/VMT. ORPO0off1orpo;SEC0off1komitet2gestapo. OldQCunits/directives, skins and oldbodypartindexorder checkedexact. Report /var/tmp/gr39/APPROVED_ACCESSORY_INTEGRATION.json. build script stage_approved_officer_accessories.py. Does NOT include unapprovedcloth/holster trials.
+
+PUBLISHED preview-only commit da5c482ccd0dc59ced751d65d7fcf09a5fdb6817
+URL https://github.com/DrStrasse/GroennerlandBackUpRepo/tree/da5c482ccd0dc59ced751d65d7fcf09a5fdb6817/previews/cloth_holster_trials
+RemoteLFSverified 19 distinctmediaobjects,receipt backup/CLOTH_HOLSTER_PREVIEW_PUBLICATION.json. rootpublishworkmainthiscommit,clean. Accepted fullarchivepointerunchanged. PublishedtrialsourcetexturesandSMDforreproducibility NOTinstallpatch; nofullarchiveupdate. publish_cloth_holster_trials.py one-shotFINISHEDdoNOTRERUNunchanged.
+
+CURRENT GATE: User to choose A onlytrouserfacture or B trousers+tunic and approve adjustedholster (recommendBsubtle). Do not claim finalfullintegration/clothallfamilies yet; visualtrialonlymale04armysvc. Afterchoice: expandselectedcloth preserving exactowncolors perdepartment and existingoffice/paradeskins, include fieldcloth+woodland if desired/standingrequest clothall; materialskinmapping appendnewcolumnswithout renumbering; preserveboots/laces/ranks/noncloth. Mergeapprovedaccessories andapprovedholster into newordinarycompletesource. Generateupdatedmanifest/index/localfiles/reports/sourcevalidator and fullZIP,retainskeletonQCconstraintsandacceptedchestplate. Native/game notrun; noengineacceptanceclaim.
+
+Allbackgroundworkfinished, noactivejobs. Largework/acceptedtrees root /var/tmp; home~16MBfree. Earlierhistory retainsacceptedarchive916ae7…+rootpaths.
+
+---
+
+## LATEST USER APPROVAL — fit2 accepted
+
+User: «Всё хорошо. Утверждаю.» This approves the shown fit2 preview commit b35f19a46b26b74fac4b8cf1fc22f597e96a682d: all3 officer glasses with corrected closer nose seating on all3 heads, and new right-arm ORPOgreen / Komitetred / Gestapored bands using supplied emblems. Do NOT request reapproval of these same designs. Preserve accepted forms/colors/placement. Cyborg chestplate remains locked from earlier approval. Receipt backup/OFFICER_FIT2_APPROVAL.json.
+
+NEXT WORK remains: integrate approved glasses+removable right-arm bands without renumbering old groups/skins; make and show trousers-first cloth/tunic comparison and officer holster higher/closer before-after (not yet implemented/approved). Prepare one complete ordinary source archive after remaining preview gate; full archive currently still original accepted final_fittings2, NOT replaced by this approval. No native compile/game execution claims.
+
+---
+
+## LATEST — all THREE glasses styles APPROVED; close nose fit + armbands preview published
+
+User approved ALL 3 eyeglass forms and asked to give them to officers, but reduce distance to nose (they floated). Exact artwork files NOW exist uploads/{FG_LOGO,GESTAPO_LOGO,KOMITET_LOGO,ORPO_LOGO}.png, plus banners/Reich_gosorgs.jpg. Do NOT ask for reattachment again.
+
+Completed: actual closer bridge/pad/temple fitting, all3styles x male04/07/09. Bridge front center clearance .055SU, pads preliminary front clearance .015SU; nearest distances unsigned are NOT signed collision test. male07 eye center requires offset[-.0905005,0,-.707001323],male09[.026344996,0,-.223183679]. QC eyeballs parsed to fit individual eye heights. Render-only Source face alpha ignored on m07/m09 (alpha0 caused black faces initially, corrected by preserving RGB+alpha255 only in decoded preview PNG; originals untouched). Render iris approximate. 19 new glasses JPG including nose closeup,9packed blends+9SMD /var/tmp/gr38/glasses_fit.
+
+Prepared ALL15 human QC/45SMD and4VMT/VTF in ISOLATED /var/tmp/gr38/approved_glasses_overlay: new LAST group glasses=0off1oval2round3dark; old directive units and bodypart order checked exact, skins unmodified. Field bind differs from svc: preserve target head header and transform only new geometry by targetHeadGlobal@inv(sourceHeadGlobal), delta<.01; do not replace original field bind. New group manually selected, no automatic officer-rank logic. This is staged work, not yet installed or delivered in full archive; material transparency/game/flex/caps remain untested.
+
+New right-arm ORPO/Komitet/Gestapo band preview real SMDs+VTF/VMT under /var/tmp/gr38/band_overlay; renders+reports /var/tmp/gr38/bands. Exact FG geometry1152tri from m04/fg/svc/body_of material m04_fg_s_tex05 (body_pa uses tex04), dominant R_UpperArm; original FG body_of also contains pal2222tri, do not indiscriminately remove whole uniform. Logo alpha: remove ONLY exterior connected black, preserve inside shield black. Existing FG texture 1024x1024 with logo bbox about(670,247)-(940,575); new art contained276x338 centered805,411 using same UV/weights. ORPOgreen; SECred both. Visible previews acceptable but user has NOT yet approved bands or corrected nose fit. ORPO0off1on;SEC0off1Komitet2Gestapo planned, not QC-installed.
+
+Published preview-only commit b35f19a46b26b74fac4b8cf1fc22f597e96a682d
+URL https://github.com/DrStrasse/GroennerlandBackUpRepo/tree/b35f19a46b26b74fac4b8cf1fc22f597e96a682d/previews/officer_accessories_fit2
+RemoteLFS media verified 41objects,receipt backup/OFFICER_FIT2_PUBLICATION.json; rootpublishwork currentHEAD thiscommit,clean. Full archive pointer preserved, accepted V35 tree untouched. Persistent main selfcontained gallery design/officer_accessories_fit2/preview.html,small reports samefolder. Original gallery design/officer_glasses/preview.html preserved.
+
+Scripts: fit_officer_glasses_v2.py (depends prefix of preview_officer_glasses.py, default allheads; -- refresh-other-heads rerenders07/09 and retains existing04 records), decode_glasses_fit_textures.py, stage_approved_officer_glasses.py (safe isolated overwrite), preview_department_armbands.py (host PIL), render_department_armbands.py (Blender), publish_officer_fit2_previews.py (one-shot completed DO NOT RERUN unchanged).
+
+STILL UNFINISHED: fabric trousers-first / tunic comparison; holster slightly higher/closer before-after; new armband removable QC/staging for other heads + fitposes; fit/flex/caps & actual Source glasses materials/game tests; final full ordinary archive ONLY after preview approval, never patch layering. Cyborg chestplate APPROVED/LOCKED do not touch. Home20MB available after moving ONLY expendable .cache/apt-lists to /var/tmp/gr38/apt-lists-cache; do not remove gitobjectstore. Large scratch root16GB.
+
+---
+
+## ACTIVE USER REVIEW — removable armbands, glasses options, cloth and holster
+
+User APPROVED current cyborg chest plate: LOCK it, do not touch. Wants officer holster slightly higher/closer, preview before final installation. Wants right-arm FG-style removable organization armbands: ORPO off/on, GREEN field; SEC off/Komitet/Gestapo, RED fields and their own supplied logos. Preserve old bodygroup/skin indices. Gestapo label requested “Geheime Staat Polizei”; do not silently substitute FG emblem. Need inspect existing FG actual armband geometry in body before reusing. User supplied banner_feldgendarmerie.jpg/banner_gestapo.jpg/banner_komitet.jpg/banner_ORPO.jpg and FG_LOGO.png/GESTAPO_LOGO.png/KOMITET_LOGO.png/ORPO_LOGO.png in conversation, but files were NOT found in current /home/user/uploads (51 historical files only). Visual references visible in chat; exact original emblems cannot be applied from nonexistent paths, request reattachment rather than inventing them.
+
+User wants more realistic cloth material, especially trousers; preview pants-only and pants+tunic, no recolor or premature final archive replacement. These armband/cloth/holster changes NOT implemented yet.
+
+Glasses: user explicitly requested MULTIPLE SEPARATE models and renders BEFORE installation, not choose one sight unseen. Created 3 actual geometry proposals: 01_oval thin metal, 02_round gunmetal, 03_dark rounded rectangle. Each front3quarter+side JPG and packed .blend plus geometry-only SMD, /var/tmp/gr37/glasses. Reference male04 head unchanged, no new QC or accepted archive modifications. Preliminary front-ray perimeter fit only; temples/nosepads/all heads/flexes require refinement after approval. Render uses exact decoded face/mouth VTF and render-only iris approximation because Source EyeRefract is not Blender. Original accepted sources untouched.
+
+Scripts preview_officer_glasses.py / publish_glasses_preview.py. Preview publishing process/receipt: backup/GLASSES_PREVIEW_PUBLICATION.json (inspect success/commit before claims); root publish_work, no source archive changes. Persistent self-contained separate-image gallery design/officer_glasses/preview.html. No final installation before user approval.
+
+---
+
 ## PUBLISHED AND REMOTELY VERIFIED — V35 final_fittings2
 
 Complete archive commit **07eb710c3f5693e653a31acc997cb9957062d14d**. `compile/v35/sources_v35.zip`: **230858725 bytes**, **1375 members**, SHA256 **916ae769ad695ce4ba60849686a31027f79f8e854a0d7c4b9f50dd65fbf9c47b**. Actual GitHub LFS bytes downloaded and size/hash matched. Publication receipt `backup/V35_FINAL_PUBLICATION.json`, phase complete, published/remote_archive_verified true. All expanded user requests implemented in the complete ordinary source archive; no patch layering. Source validator 16/16; 2162 authored mesh-pose checks. Native StudioMDL/game NOT RUN; remaining knee/elbow/physics/runtime limits documented.

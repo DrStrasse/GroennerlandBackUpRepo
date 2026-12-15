@@ -150,7 +150,8 @@ for r in index['variants']:
    if not tex.is_file():errors.append('Missing texture '+dep);continue
    with tex.open('rb') as f:head=f.read(80)
    if len(head)<80 or head[:4]!=b'VTF\0' or min(struct.unpack_from('<HH',head,16))==0:errors.append('Bad VTF header '+dep)
- if len(materials)>32:errors.append('More than32materials')
+ # GMod tool update July2025: https://gmod.facepunch.com/changelist/4019
+ if len(materials)>int(index.get('target_material_limit',32)):errors.append('Material count exceeds selected compiler budget')
  groups={m[1]:len(re.findall(r'\bstudio\b|\bblank\b',m[2])) for m in re.finditer(r'\$bodygroup\s+"([^"]+)"\s*\{([^}]+)\}',text)}
  for group,n in r.get('expected_bodygroups',{}).items():
   if groups.get(group)!=n:errors.append('Unexpected bodygroup '+group)
