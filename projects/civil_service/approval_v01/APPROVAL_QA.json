@@ -1,0 +1,94 @@
+{
+  "status": "PREVIEW_READY_AWAITING_USER_APPROVAL",
+  "canonical_holster_sha256": "7db494838d05a92353e1707d845828ddb8ff3c99d5e2e83b98eea1ef010bf9c8",
+  "canonical_holster_original_unchanged": true,
+  "holster_candidate_files": [
+    {
+      "style": "A",
+      "path": "draft/holster_A_material_only.smd",
+      "sha256": "bb4e5b530a2b54afb2e0ce9e7fdfa38664d503eee7fd2928242fcc57866aabb8",
+      "all_original_vertex_lines_exact": true,
+      "original_header_exact": true,
+      "changes": "material names only, per connected component"
+    },
+    {
+      "style": "B",
+      "path": "draft/holster_B_material_only.smd",
+      "sha256": "6740cf4b08d747edae5f764aa9286bd93be9e0c9b2fc30133049c29fbca53731",
+      "all_original_vertex_lines_exact": true,
+      "original_header_exact": true,
+      "changes": "material names only, per connected component"
+    },
+    {
+      "style": "C",
+      "path": "draft/holster_C_material_only.smd",
+      "sha256": "656f261890a44310fddf9728e3f8684e015e3a15771874f315d3d8f1bfd3c27b",
+      "all_original_vertex_lines_exact": true,
+      "original_header_exact": true,
+      "changes": "material names only, per connected component"
+    }
+  ],
+  "headwear_candidates": [
+    {
+      "file": "female_beret.smd",
+      "triangles": 552,
+      "weighted_bone": "ValveBiped.Bip01_Head1",
+      "status": "DRAFT_SOURCE_CHECKED_NOT_FIT_APPROVED"
+    },
+    {
+      "file": "female_peaked_cap.smd",
+      "triangles": 3758,
+      "weighted_bone": "ValveBiped.Bip01_Head1",
+      "status": "DRAFT_SOURCE_CHECKED_NOT_FIT_APPROVED"
+    },
+    {
+      "file": "female_service_cap.smd",
+      "triangles": 1536,
+      "weighted_bone": "ValveBiped.Bip01_Head1",
+      "status": "DRAFT_SOURCE_CHECKED_NOT_FIT_APPROVED"
+    },
+    {
+      "file": "female_side_cap.smd",
+      "triangles": 1116,
+      "weighted_bone": "ValveBiped.Bip01_Head1",
+      "status": "DRAFT_SOURCE_CHECKED_NOT_FIT_APPROVED"
+    },
+    {
+      "file": "male_beret.smd",
+      "triangles": 552,
+      "weighted_bone": "ValveBiped.Bip01_Head1",
+      "status": "DRAFT_SOURCE_CHECKED_NOT_FIT_APPROVED"
+    },
+    {
+      "file": "male_peaked_cap.smd",
+      "triangles": 3758,
+      "weighted_bone": "ValveBiped.Bip01_Head1",
+      "status": "DRAFT_SOURCE_CHECKED_NOT_FIT_APPROVED"
+    },
+    {
+      "file": "male_service_cap.smd",
+      "triangles": 1536,
+      "weighted_bone": "ValveBiped.Bip01_Head1",
+      "status": "DRAFT_SOURCE_CHECKED_NOT_FIT_APPROVED"
+    },
+    {
+      "file": "male_side_cap.smd",
+      "triangles": 1116,
+      "weighted_bone": "ValveBiped.Bip01_Head1",
+      "status": "DRAFT_SOURCE_CHECKED_NOT_FIT_APPROVED"
+    }
+  ],
+  "headwear_final_fit_approved": false,
+  "female_peaked_fit": "preliminary affine fit, not yet per-head certified",
+  "male_models_previewed": [
+    "male_04"
+  ],
+  "female_models_previewed": [
+    "female_01"
+  ],
+  "holster_on_belt_preview": "male_04 current uniform only; female belt fit not yet built",
+  "baseline_releases_modified": false,
+  "bulk_install_performed": false,
+  "native_compiler_executed": false,
+  "game_executed": false
+}
