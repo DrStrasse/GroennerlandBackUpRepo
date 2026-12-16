@@ -1,0 +1,86 @@
+{
+  "status": "PASS",
+  "source_rebuilds": [
+    {
+      "file": "male_A_us_patrol.smd",
+      "byte_identical_rebuild": false,
+      "max_position_error_su": 0.0,
+      "max_normal_error": 0.0,
+      "max_uv_error": 1.0000000000287557e-06,
+      "material_order_skeleton_weights_exact": true,
+      "tolerance_pass": true
+    },
+    {
+      "file": "male_B_us_eight_point.smd",
+      "byte_identical_rebuild": false,
+      "max_position_error_su": 0.0,
+      "max_normal_error": 0.0,
+      "max_uv_error": 1.0000000000287557e-06,
+      "material_order_skeleton_weights_exact": true,
+      "tolerance_pass": true
+    },
+    {
+      "file": "male_C_ru_field.smd",
+      "byte_identical_rebuild": false,
+      "max_position_error_su": 0.0,
+      "max_normal_error": 0.0,
+      "max_uv_error": 1.0000000000287557e-06,
+      "material_order_skeleton_weights_exact": true,
+      "tolerance_pass": true
+    },
+    {
+      "file": "female_A_us_patrol.smd",
+      "byte_identical_rebuild": false,
+      "max_position_error_su": 0.0,
+      "max_normal_error": 0.0,
+      "max_uv_error": 1.0000000000287557e-06,
+      "material_order_skeleton_weights_exact": true,
+      "tolerance_pass": true
+    },
+    {
+      "file": "female_B_us_eight_point.smd",
+      "byte_identical_rebuild": false,
+      "max_position_error_su": 0.0,
+      "max_normal_error": 0.0,
+      "max_uv_error": 1.0000000000287557e-06,
+      "material_order_skeleton_weights_exact": true,
+      "tolerance_pass": true
+    },
+    {
+      "file": "female_C_ru_field.smd",
+      "byte_identical_rebuild": false,
+      "max_position_error_su": 0.0,
+      "max_normal_error": 0.0,
+      "max_uv_error": 1.0000000000287557e-06,
+      "material_order_skeleton_weights_exact": true,
+      "tolerance_pass": true
+    }
+  ],
+  "packed_scenes": [
+    {
+      "scene": "male_B_us_eight_point.blend",
+      "all_images_packed": true
+    },
+    {
+      "scene": "female_C_ru_field.blend",
+      "all_images_packed": true
+    },
+    {
+      "scene": "female_B_us_eight_point.blend",
+      "all_images_packed": true
+    },
+    {
+      "scene": "male_A_us_patrol.blend",
+      "all_images_packed": true
+    },
+    {
+      "scene": "male_C_ru_field.blend",
+      "all_images_packed": true
+    },
+    {
+      "scene": "female_A_us_patrol.blend",
+      "all_images_packed": true
+    }
+  ],
+  "game_executed": false
+}
