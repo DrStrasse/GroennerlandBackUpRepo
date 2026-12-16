@@ -1,0 +1,58 @@
+{
+  "release": "v07.3",
+  "archive": "/home/user/projects/cyberpunk_monorail/v07_3/gr_railway_smd_qc_textures_v07_3.zip",
+  "bytes": 16890749,
+  "sha256": "184da5e15c1d18d9e099d70f69e52dccf44c183a8d3ff3c6246cc4ab97640967",
+  "zip_members": 504,
+  "qc_models": 44,
+  "smd_files_checked": 274,
+  "vtf_count": 39,
+  "catalog_lod0_triangles": 370152,
+  "front_crest_from_original_file": true,
+  "planar_mount_checks": 312,
+  "front_base_ray_checks": 1796,
+  "source_validation": "PASS",
+  "native_compiler_executed": false,
+  "game_executed": false,
+  "github_published": false,
+  "loco_models": [
+    {
+      "name": "gr_locomotive_r600_fit_static_v07",
+      "triangles_lod0": 131496,
+      "triangles_lod1": 80320,
+      "triangles_lod2": 28488,
+      "mesh_parts": [
+        "part_00",
+        "part_01",
+        "part_02",
+        "part_03",
+        "part_04",
+        "part_05",
+        "part_06",
+        "part_07",
+        "part_08",
+        "part_09"
+      ],
+      "collision_convex_islands": 96
+    },
+    {
+      "name": "gr_locomotive_straight_v07",
+      "triangles_lod0": 131520,
+      "triangles_lod1": 80320,
+      "triangles_lod2": 28488,
+      "mesh_parts": [
+        "part_00",
+        "part_01",
+        "part_02",
+        "part_03",
+        "part_04",
+        "part_05",
+        "part_06",
+        "part_07",
+        "part_08",
+        "part_09"
+      ],
+      "collision_convex_islands": 96
+    }
+  ]
+}

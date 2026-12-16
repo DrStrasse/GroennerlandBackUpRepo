@@ -1,0 +1,821 @@
+{
+  "steel": {
+    "source_name": "steel",
+    "color_linear": [
+      0.30000001192092896,
+      0.36000001430511475,
+      0.3700000047683716,
+      1.0
+    ],
+    "emission_color_linear": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0,
+    "roughness": 0.2800000011920929,
+    "metallic": 0.800000011920929,
+    "transparent": false,
+    "noise": true,
+    "image": null
+  },
+  "lettering": {
+    "source_name": "lettering",
+    "color_linear": [
+      0.699999988079071,
+      0.7699999809265137,
+      0.7400000095367432,
+      1.0
+    ],
+    "emission_color_linear": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0,
+    "roughness": 0.6000000238418579,
+    "metallic": 0.10000000149011612,
+    "transparent": false,
+    "noise": false,
+    "image": null
+  },
+  "upholstery": {
+    "source_name": "upholstery",
+    "color_linear": [
+      0.02500000037252903,
+      0.0430000014603138,
+      0.052000001072883606,
+      1.0
+    ],
+    "emission_color_linear": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0,
+    "roughness": 0.7300000190734863,
+    "metallic": 0.05000000074505806,
+    "transparent": false,
+    "noise": false,
+    "image": null
+  },
+  "armor": {
+    "source_name": "armor",
+    "color_linear": [
+      0.10499999672174454,
+      0.1550000011920929,
+      0.1899999976158142,
+      1.0
+    ],
+    "emission_color_linear": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0,
+    "roughness": 0.3799999952316284,
+    "metallic": 0.7200000286102295,
+    "transparent": false,
+    "noise": true,
+    "image": null
+  },
+  "black": {
+    "source_name": "black",
+    "color_linear": [
+      0.024000000208616257,
+      0.03500000014901161,
+      0.04500000178813934,
+      1.0
+    ],
+    "emission_color_linear": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0,
+    "roughness": 0.5,
+    "metallic": 0.30000001192092896,
+    "transparent": false,
+    "noise": false,
+    "image": null
+  },
+  "control_ivory": {
+    "source_name": "control_ivory",
+    "color_linear": [
+      0.6200000047683716,
+      0.699999988079071,
+      0.6700000166893005,
+      1.0
+    ],
+    "emission_color_linear": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0,
+    "roughness": 0.5,
+    "metallic": 0.10000000149011612,
+    "transparent": false,
+    "noise": false,
+    "image": null
+  },
+  "armor_light": {
+    "source_name": "armor_light",
+    "color_linear": [
+      0.17000000178813934,
+      0.23000000417232513,
+      0.25999999046325684,
+      1.0
+    ],
+    "emission_color_linear": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0,
+    "roughness": 0.4300000071525574,
+    "metallic": 0.6000000238418579,
+    "transparent": false,
+    "noise": true,
+    "image": null
+  },
+  "panel_dark": {
+    "source_name": "panel_dark",
+    "color_linear": [
+      0.07000000029802322,
+      0.10999999940395355,
+      0.12999999523162842,
+      1.0
+    ],
+    "emission_color_linear": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0,
+    "roughness": 0.4699999988079071,
+    "metallic": 0.6499999761581421,
+    "transparent": false,
+    "noise": true,
+    "image": null
+  },
+  "cab_graphite": {
+    "source_name": "cab_graphite",
+    "color_linear": [
+      0.03500000014901161,
+      0.05900000035762787,
+      0.07199999690055847,
+      1.0
+    ],
+    "emission_color_linear": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0,
+    "roughness": 0.36000001430511475,
+    "metallic": 0.6499999761581421,
+    "transparent": false,
+    "noise": false,
+    "image": null
+  },
+  "cab_frame": {
+    "source_name": "cab_frame",
+    "color_linear": [
+      0.11999999731779099,
+      0.18000000715255737,
+      0.20000000298023224,
+      1.0
+    ],
+    "emission_color_linear": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0,
+    "roughness": 0.3400000035762787,
+    "metallic": 0.75,
+    "transparent": false,
+    "noise": false,
+    "image": null
+  },
+  "access_safety": {
+    "source_name": "access_safety",
+    "color_linear": [
+      0.8500000238418579,
+      0.4000000059604645,
+      0.06499999761581421,
+      1.0
+    ],
+    "emission_color_linear": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0,
+    "roughness": 0.5,
+    "metallic": 0.30000001192092896,
+    "transparent": false,
+    "noise": false,
+    "image": null
+  },
+  "packed_preview_instrument_0": {
+    "source_name": "packed_preview_instrument_0",
+    "color_linear": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "emission_color_linear": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.6499999761581421,
+    "roughness": 0.30000001192092896,
+    "metallic": 0.0,
+    "transparent": false,
+    "noise": false,
+    "image": "texture_sources/packed_preview_instrument_0.png"
+  },
+  "packed_preview_instrument_1": {
+    "source_name": "packed_preview_instrument_1",
+    "color_linear": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "emission_color_linear": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.6499999761581421,
+    "roughness": 0.30000001192092896,
+    "metallic": 0.0,
+    "transparent": false,
+    "noise": false,
+    "image": "texture_sources/packed_preview_instrument_1.png"
+  },
+  "packed_preview_instrument_2": {
+    "source_name": "packed_preview_instrument_2",
+    "color_linear": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "emission_color_linear": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.6499999761581421,
+    "roughness": 0.30000001192092896,
+    "metallic": 0.0,
+    "transparent": false,
+    "noise": false,
+    "image": "texture_sources/packed_preview_instrument_2.png"
+  },
+  "glass": {
+    "source_name": "glass",
+    "color_linear": [
+      0.05000000074505806,
+      0.10999999940395355,
+      0.14000000059604645,
+      1.0
+    ],
+    "emission_color_linear": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0,
+    "roughness": 0.12999999523162842,
+    "metallic": 0.44999998807907104,
+    "transparent": true,
+    "noise": false,
+    "image": null
+  },
+  "access_graphite": {
+    "source_name": "access_graphite",
+    "color_linear": [
+      0.08500000089406967,
+      0.12999999523162842,
+      0.1550000011920929,
+      1.0
+    ],
+    "emission_color_linear": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0,
+    "roughness": 0.4000000059604645,
+    "metallic": 0.7200000286102295,
+    "transparent": false,
+    "noise": false,
+    "image": null
+  },
+  "warm_light": {
+    "source_name": "warm_light",
+    "color_linear": [
+      1.0,
+      0.699999988079071,
+      0.28999999165534973,
+      1.0
+    ],
+    "emission_color_linear": [
+      1.0,
+      0.699999988079071,
+      0.28999999165534973,
+      1.0
+    ],
+    "emission_strength": 4.0,
+    "roughness": 0.25,
+    "metallic": 0.0,
+    "transparent": false,
+    "noise": false,
+    "image": null
+  },
+  "display_green": {
+    "source_name": "display_green",
+    "color_linear": [
+      0.11999999731779099,
+      0.7200000286102295,
+      0.44999998807907104,
+      1.0
+    ],
+    "emission_color_linear": [
+      0.11999999731779099,
+      0.7200000286102295,
+      0.44999998807907104,
+      1.0
+    ],
+    "emission_strength": 1.2999999523162842,
+    "roughness": 0.3499999940395355,
+    "metallic": 0.05000000074505806,
+    "transparent": false,
+    "noise": false,
+    "image": null
+  },
+  "amber": {
+    "source_name": "amber",
+    "color_linear": [
+      0.949999988079071,
+      0.3700000047683716,
+      0.054999999701976776,
+      1.0
+    ],
+    "emission_color_linear": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0,
+    "roughness": 0.3700000047683716,
+    "metallic": 0.44999998807907104,
+    "transparent": false,
+    "noise": false,
+    "image": null
+  },
+  "access_steel": {
+    "source_name": "access_steel",
+    "color_linear": [
+      0.25999999046325684,
+      0.3199999928474426,
+      0.3400000035762787,
+      1.0
+    ],
+    "emission_color_linear": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0,
+    "roughness": 0.3499999940395355,
+    "metallic": 0.75,
+    "transparent": false,
+    "noise": false,
+    "image": null
+  },
+  "rubber_boot": {
+    "source_name": "rubber_boot",
+    "color_linear": [
+      0.012000000104308128,
+      0.017000000923871994,
+      0.01899999938905239,
+      1.0
+    ],
+    "emission_color_linear": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0,
+    "roughness": 0.8199999928474426,
+    "metallic": 0.0,
+    "transparent": false,
+    "noise": false,
+    "image": null
+  },
+  "tread_dark": {
+    "source_name": "tread_dark",
+    "color_linear": [
+      0.04500000178813934,
+      0.06400000303983688,
+      0.07100000232458115,
+      1.0
+    ],
+    "emission_color_linear": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0,
+    "roughness": 0.6499999761581421,
+    "metallic": 0.4000000059604645,
+    "transparent": false,
+    "noise": false,
+    "image": null
+  },
+  "rubber": {
+    "source_name": "rubber",
+    "color_linear": [
+      0.01600000075995922,
+      0.019999999552965164,
+      0.024000000208616257,
+      1.0
+    ],
+    "emission_color_linear": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0,
+    "roughness": 0.699999988079071,
+    "metallic": 0.0,
+    "transparent": false,
+    "noise": false,
+    "image": null
+  },
+  "fastener": {
+    "source_name": "fastener",
+    "color_linear": [
+      0.23999999463558197,
+      0.2800000011920929,
+      0.28999999165534973,
+      1.0
+    ],
+    "emission_color_linear": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0,
+    "roughness": 0.30000001192092896,
+    "metallic": 0.8500000238418579,
+    "transparent": false,
+    "noise": false,
+    "image": null
+  },
+  "packed_preview_console_0": {
+    "source_name": "packed_preview_console_0",
+    "color_linear": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "emission_color_linear": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.6499999761581421,
+    "roughness": 0.30000001192092896,
+    "metallic": 0.0,
+    "transparent": false,
+    "noise": false,
+    "image": "texture_sources/packed_preview_console_0.png"
+  },
+  "packed_preview_console_1": {
+    "source_name": "packed_preview_console_1",
+    "color_linear": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "emission_color_linear": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.6499999761581421,
+    "roughness": 0.30000001192092896,
+    "metallic": 0.0,
+    "transparent": false,
+    "noise": false,
+    "image": "texture_sources/packed_preview_console_1.png"
+  },
+  "cyan_screen": {
+    "source_name": "cyan_screen",
+    "color_linear": [
+      0.03999999910593033,
+      0.5,
+      0.6499999761581421,
+      1.0
+    ],
+    "emission_color_linear": [
+      0.03999999910593033,
+      0.5,
+      0.6499999761581421,
+      1.0
+    ],
+    "emission_strength": 2.0,
+    "roughness": 0.3499999940395355,
+    "metallic": 0.10000000149011612,
+    "transparent": false,
+    "noise": false,
+    "image": null
+  },
+  "seat_insert": {
+    "source_name": "seat_insert",
+    "color_linear": [
+      0.07500000298023224,
+      0.10499999672174454,
+      0.10999999940395355,
+      1.0
+    ],
+    "emission_color_linear": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0,
+    "roughness": 0.8199999928474426,
+    "metallic": 0.019999999552965164,
+    "transparent": false,
+    "noise": false,
+    "image": null
+  },
+  "control_red": {
+    "source_name": "control_red",
+    "color_linear": [
+      0.47999998927116394,
+      0.024000000208616257,
+      0.014000000432133675,
+      1.0
+    ],
+    "emission_color_linear": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0,
+    "roughness": 0.4000000059604645,
+    "metallic": 0.30000001192092896,
+    "transparent": false,
+    "noise": false,
+    "image": null
+  },
+  "freight_armor": {
+    "source_name": "freight_armor",
+    "color_linear": [
+      0.10499999672174454,
+      0.16500000655651093,
+      0.1899999976158142,
+      1.0
+    ],
+    "emission_color_linear": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0,
+    "roughness": 0.46000000834465027,
+    "metallic": 0.6499999761581421,
+    "transparent": false,
+    "noise": false,
+    "image": null
+  },
+  "cargo_dark": {
+    "source_name": "cargo_dark",
+    "color_linear": [
+      0.032999999821186066,
+      0.07999999821186066,
+      0.08500000089406967,
+      1.0
+    ],
+    "emission_color_linear": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0,
+    "roughness": 0.550000011920929,
+    "metallic": 0.44999998807907104,
+    "transparent": false,
+    "noise": false,
+    "image": null
+  },
+  "cargo_teal": {
+    "source_name": "cargo_teal",
+    "color_linear": [
+      0.07999999821186066,
+      0.25,
+      0.25999999046325684,
+      1.0
+    ],
+    "emission_color_linear": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0,
+    "roughness": 0.41999998688697815,
+    "metallic": 0.6000000238418579,
+    "transparent": false,
+    "noise": false,
+    "image": null
+  },
+  "edge_metal": {
+    "source_name": "edge_metal",
+    "color_linear": [
+      0.27000001072883606,
+      0.3400000035762787,
+      0.36000001430511475,
+      1.0
+    ],
+    "emission_color_linear": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0,
+    "roughness": 0.3199999928474426,
+    "metallic": 0.75,
+    "transparent": false,
+    "noise": false,
+    "image": null
+  },
+  "freight_inset": {
+    "source_name": "freight_inset",
+    "color_linear": [
+      0.054999999701976776,
+      0.0949999988079071,
+      0.10999999940395355,
+      1.0
+    ],
+    "emission_color_linear": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0,
+    "roughness": 0.550000011920929,
+    "metallic": 0.550000011920929,
+    "transparent": false,
+    "noise": false,
+    "image": null
+  },
+  "kit_amber": {
+    "source_name": "kit_amber",
+    "color_linear": [
+      0.949999988079071,
+      0.4300000071525574,
+      0.05000000074505806,
+      1.0
+    ],
+    "emission_color_linear": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0,
+    "roughness": 0.47999998927116394,
+    "metallic": 0.30000001192092896,
+    "transparent": false,
+    "noise": false,
+    "image": null
+  },
+  "red_light": {
+    "source_name": "red_light",
+    "color_linear": [
+      0.6000000238418579,
+      0.012000000104308128,
+      0.008999999612569809,
+      1.0
+    ],
+    "emission_color_linear": [
+      0.6000000238418579,
+      0.012000000104308128,
+      0.008999999612569809,
+      1.0
+    ],
+    "emission_strength": 0.4000000059604645,
+    "roughness": 0.4000000059604645,
+    "metallic": 0.10000000149011612,
+    "transparent": false,
+    "noise": false,
+    "image": null
+  },
+  "green_light": {
+    "source_name": "green_light",
+    "color_linear": [
+      0.019999999552965164,
+      0.6499999761581421,
+      0.2800000011920929,
+      1.0
+    ],
+    "emission_color_linear": [
+      0.019999999552965164,
+      0.6499999761581421,
+      0.2800000011920929,
+      1.0
+    ],
+    "emission_strength": 2.0,
+    "roughness": 0.4000000059604645,
+    "metallic": 0.10000000149011612,
+    "transparent": false,
+    "noise": false,
+    "image": null
+  },
+  "concrete": {
+    "source_name": "concrete",
+    "color_linear": [
+      0.23000000417232513,
+      0.25999999046325684,
+      0.27000001072883606,
+      1.0
+    ],
+    "emission_color_linear": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0,
+    "roughness": 0.800000011920929,
+    "metallic": 0.0,
+    "transparent": false,
+    "noise": false,
+    "image": null
+  },
+  "kit_concrete": {
+    "source_name": "kit_concrete",
+    "color_linear": [
+      0.25,
+      0.2800000011920929,
+      0.28999999165534973,
+      1.0
+    ],
+    "emission_color_linear": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0,
+    "roughness": 0.8299999833106995,
+    "metallic": 0.0,
+    "transparent": false,
+    "noise": false,
+    "image": null
+  }
+}
