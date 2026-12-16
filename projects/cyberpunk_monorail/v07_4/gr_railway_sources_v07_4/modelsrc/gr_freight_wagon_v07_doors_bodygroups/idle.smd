@@ -1,0 +1,18 @@
+version 1
+nodes
+0 "root" -1
+1 "chassis" 0
+2 "door_port_rear" 1
+3 "door_port_front" 1
+4 "door_starboard_rear" 1
+5 "door_starboard_front" 1
+end
+skeleton
+time 0
+0 0 0 0 0 0 0
+1 0 0 0 0 0 0
+2 -70.078740 -136.220472 89.370079 0 0 0
+3 70.078740 -136.220472 89.370079 0 0 0
+4 -70.078740 136.220472 89.370079 0 0 0
+5 70.078740 136.220472 89.370079 0 0 0
+end

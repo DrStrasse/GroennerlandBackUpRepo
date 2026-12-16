@@ -1,0 +1,129 @@
+{
+  "status": "PASS",
+  "unchanged_non_door_locomotive_mesh_objects": 5362,
+  "exact_emblem_and_controls_included_in_regression": true,
+  "rig_pose_tests": [
+    {
+      "asset": "wagon",
+      "bone": "door_port_rear",
+      "source_pose_translation_test_m": [
+        0.09999990463256836,
+        0.0,
+        0.0
+      ],
+      "status": "PASS"
+    },
+    {
+      "asset": "wagon",
+      "bone": "door_port_front",
+      "source_pose_translation_test_m": [
+        0.10000002384185791,
+        0.0,
+        0.0
+      ],
+      "status": "PASS"
+    },
+    {
+      "asset": "wagon",
+      "bone": "door_starboard_rear",
+      "source_pose_translation_test_m": [
+        0.09999990463256836,
+        0.0,
+        0.0
+      ],
+      "status": "PASS"
+    },
+    {
+      "asset": "wagon",
+      "bone": "door_starboard_front",
+      "source_pose_translation_test_m": [
+        0.10000002384185791,
+        0.0,
+        0.0
+      ],
+      "status": "PASS"
+    },
+    {
+      "asset": "container",
+      "bone": "door_rear_port",
+      "source_pose_translation_test_m": [
+        0.10000038146972656,
+        0.0,
+        0.0
+      ],
+      "status": "PASS"
+    },
+    {
+      "asset": "container",
+      "bone": "door_rear_starboard",
+      "source_pose_translation_test_m": [
+        0.10000038146972656,
+        0.0,
+        0.0
+      ],
+      "status": "PASS"
+    },
+    {
+      "asset": "container",
+      "bone": "door_front_port",
+      "source_pose_translation_test_m": [
+        0.10000038146972656,
+        0.0,
+        0.0
+      ],
+      "status": "PASS"
+    },
+    {
+      "asset": "container",
+      "bone": "door_front_starboard",
+      "source_pose_translation_test_m": [
+        0.10000038146972656,
+        0.0,
+        0.0
+      ],
+      "status": "PASS"
+    },
+    {
+      "asset": "locomotive",
+      "bone": "cab_entry_sliding",
+      "source_pose_translation_test_m": [
+        0.10000038146972656,
+        0.0,
+        0.0
+      ],
+      "status": "PASS"
+    },
+    {
+      "asset": "locomotive_r600",
+      "bone": "cab_entry_sliding",
+      "source_pose_translation_test_m": [
+        0.10000038146972656,
+        0.0,
+        0.0
+      ],
+      "status": "PASS"
+    },
+    {
+      "asset": "cabinet",
+      "bone": "door_port",
+      "source_pose_translation_test_m": [
+        0.1000000536441803,
+        0.0,
+        0.0
+      ],
+      "status": "PASS"
+    },
+    {
+      "asset": "cabinet",
+      "bone": "door_starboard",
+      "source_pose_translation_test_m": [
+        0.1000000536441803,
+        0.0,
+        0.0
+      ],
+      "status": "PASS"
+    }
+  ],
+  "native_studiomdl_executed": false,
+  "game_executed": false
+}

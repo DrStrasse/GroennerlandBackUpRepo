@@ -1,0 +1,266 @@
+{
+  "wagon_body_length_m": 29.3,
+  "wagon_coupling_ports_m": {
+    "front": [
+      16.15,
+      0,
+      1.13
+    ],
+    "rear": [
+      -16.15,
+      0,
+      1.13
+    ]
+  },
+  "platform_deck_m": [
+    27.6,
+    7.2
+  ],
+  "platform_coupling_ports_m": {
+    "front": [
+      14.9,
+      0,
+      1.13
+    ],
+    "rear": [
+      -14.9,
+      0,
+      1.13
+    ]
+  },
+  "platform_deck_top_m": 2.25,
+  "container_body_m": [
+    24,
+    5.2,
+    5.3
+  ],
+  "container_small_protrusions_included": false,
+  "container_placement_on_platform": [
+    0,
+    0,
+    2.25
+  ],
+  "container_twistlock_x_m": [
+    -11.8,
+    11.8
+  ],
+  "container_twistlock_y_m": [
+    -2.4,
+    2.4
+  ],
+  "container_is_custom_oversize_not_ISO": true,
+  "wagon_and_platform_have_two_named_pivot_bogies_each": true,
+  "vehicle_props_include_track": false,
+  "container_merged_with_platform": false,
+  "freight_wagon_interior_access_requested": false,
+  "original_loco_geometry_modified": false,
+  "source_inventory": {
+    "gr_freight_wagon_v06": {
+      "mesh_objects": 204,
+      "origin": "rail top / start port for guideway; centre rail top for vehicles; bottom-centre for container"
+    },
+    "gr_freight_platform_empty_v06": {
+      "mesh_objects": 175,
+      "origin": "rail top / start port for guideway; centre rail top for vehicles; bottom-centre for container"
+    },
+    "gr_cargo_container_24m_v06": {
+      "mesh_objects": 135,
+      "origin": "rail top / start port for guideway; centre rail top for vehicles; bottom-centre for container"
+    },
+    "gr_track_straight_12m_v06": {
+      "mesh_objects": 6,
+      "origin": "rail top / start port for guideway; centre rail top for vehicles; bottom-centre for container"
+    },
+    "gr_track_straight_24m_v06": {
+      "mesh_objects": 6,
+      "origin": "rail top / start port for guideway; centre rail top for vehicles; bottom-centre for container"
+    },
+    "gr_track_expansion_0p5m_v06": {
+      "mesh_objects": 6,
+      "origin": "rail top / start port for guideway; centre rail top for vehicles; bottom-centre for container"
+    },
+    "gr_track_arc_R600_L_1p5deg_v06": {
+      "mesh_objects": 6,
+      "origin": "rail top / start port for guideway; centre rail top for vehicles; bottom-centre for container"
+    },
+    "gr_track_arc_R600_L_3deg_v06": {
+      "mesh_objects": 6,
+      "origin": "rail top / start port for guideway; centre rail top for vehicles; bottom-centre for container"
+    },
+    "gr_track_transition_in_R600_L_24m_v06": {
+      "mesh_objects": 6,
+      "origin": "rail top / start port for guideway; centre rail top for vehicles; bottom-centre for container"
+    },
+    "gr_track_transition_out_R600_L_24m_v06": {
+      "mesh_objects": 6,
+      "origin": "rail top / start port for guideway; centre rail top for vehicles; bottom-centre for container"
+    },
+    "gr_track_arc_R600_R_1p5deg_v06": {
+      "mesh_objects": 6,
+      "origin": "rail top / start port for guideway; centre rail top for vehicles; bottom-centre for container"
+    },
+    "gr_track_arc_R600_R_3deg_v06": {
+      "mesh_objects": 6,
+      "origin": "rail top / start port for guideway; centre rail top for vehicles; bottom-centre for container"
+    },
+    "gr_track_transition_in_R600_R_24m_v06": {
+      "mesh_objects": 6,
+      "origin": "rail top / start port for guideway; centre rail top for vehicles; bottom-centre for container"
+    },
+    "gr_track_transition_out_R600_R_24m_v06": {
+      "mesh_objects": 6,
+      "origin": "rail top / start port for guideway; centre rail top for vehicles; bottom-centre for container"
+    },
+    "gr_track_arc_R1200_L_1p5deg_v06": {
+      "mesh_objects": 6,
+      "origin": "rail top / start port for guideway; centre rail top for vehicles; bottom-centre for container"
+    },
+    "gr_track_arc_R1200_L_3deg_v06": {
+      "mesh_objects": 6,
+      "origin": "rail top / start port for guideway; centre rail top for vehicles; bottom-centre for container"
+    },
+    "gr_track_transition_in_R1200_L_24m_v06": {
+      "mesh_objects": 6,
+      "origin": "rail top / start port for guideway; centre rail top for vehicles; bottom-centre for container"
+    },
+    "gr_track_transition_out_R1200_L_24m_v06": {
+      "mesh_objects": 6,
+      "origin": "rail top / start port for guideway; centre rail top for vehicles; bottom-centre for container"
+    },
+    "gr_track_arc_R1200_R_1p5deg_v06": {
+      "mesh_objects": 6,
+      "origin": "rail top / start port for guideway; centre rail top for vehicles; bottom-centre for container"
+    },
+    "gr_track_arc_R1200_R_3deg_v06": {
+      "mesh_objects": 6,
+      "origin": "rail top / start port for guideway; centre rail top for vehicles; bottom-centre for container"
+    },
+    "gr_track_transition_in_R1200_R_24m_v06": {
+      "mesh_objects": 6,
+      "origin": "rail top / start port for guideway; centre rail top for vehicles; bottom-centre for container"
+    },
+    "gr_track_transition_out_R1200_R_24m_v06": {
+      "mesh_objects": 6,
+      "origin": "rail top / start port for guideway; centre rail top for vehicles; bottom-centre for container"
+    },
+    "gr_track_grade_entry_2pct_up_v06": {
+      "mesh_objects": 6,
+      "origin": "rail top / start port for guideway; centre rail top for vehicles; bottom-centre for container"
+    },
+    "gr_track_grade_constant_2pct_up_v06": {
+      "mesh_objects": 6,
+      "origin": "rail top / start port for guideway; centre rail top for vehicles; bottom-centre for container"
+    },
+    "gr_track_grade_exit_2pct_up_v06": {
+      "mesh_objects": 6,
+      "origin": "rail top / start port for guideway; centre rail top for vehicles; bottom-centre for container"
+    },
+    "gr_track_grade_entry_2pct_down_v06": {
+      "mesh_objects": 6,
+      "origin": "rail top / start port for guideway; centre rail top for vehicles; bottom-centre for container"
+    },
+    "gr_track_grade_constant_2pct_down_v06": {
+      "mesh_objects": 6,
+      "origin": "rail top / start port for guideway; centre rail top for vehicles; bottom-centre for container"
+    },
+    "gr_track_grade_exit_2pct_down_v06": {
+      "mesh_objects": 6,
+      "origin": "rail top / start port for guideway; centre rail top for vehicles; bottom-centre for container"
+    },
+    "gr_track_crest_2pct_48m_v06": {
+      "mesh_objects": 6,
+      "origin": "rail top / start port for guideway; centre rail top for vehicles; bottom-centre for container"
+    },
+    "gr_track_sag_2pct_48m_v06": {
+      "mesh_objects": 6,
+      "origin": "rail top / start port for guideway; centre rail top for vehicles; bottom-centre for container"
+    },
+    "gr_track_pier_8m_v06": {
+      "mesh_objects": 5,
+      "origin": "rail top / start port for guideway; centre rail top for vehicles; bottom-centre for container"
+    },
+    "gr_transfer_switch_L_straight_v06": {
+      "mesh_objects": 110,
+      "origin": "rail top / start port for guideway; centre rail top for vehicles; bottom-centre for container"
+    },
+    "gr_transfer_switch_L_diverge_v06": {
+      "mesh_objects": 110,
+      "origin": "rail top / start port for guideway; centre rail top for vehicles; bottom-centre for container"
+    },
+    "gr_transfer_switch_R_straight_v06": {
+      "mesh_objects": 110,
+      "origin": "rail top / start port for guideway; centre rail top for vehicles; bottom-centre for container"
+    },
+    "gr_transfer_switch_R_diverge_v06": {
+      "mesh_objects": 110,
+      "origin": "rail top / start port for guideway; centre rail top for vehicles; bottom-centre for container"
+    },
+    "gr_transfer_switch_Y_left_v06": {
+      "mesh_objects": 110,
+      "origin": "rail top / start port for guideway; centre rail top for vehicles; bottom-centre for container"
+    },
+    "gr_transfer_switch_Y_right_v06": {
+      "mesh_objects": 110,
+      "origin": "rail top / start port for guideway; centre rail top for vehicles; bottom-centre for container"
+    }
+  },
+  "native_compiler_executed": false,
+  "game_executed": false,
+  "measured_mesh_bounds_including_protrusions": {
+    "gr_freight_wagon_v06": {
+      "min_m": [
+        -16.19999885559082,
+        -3.3550000190734863,
+        -0.7099999785423279
+      ],
+      "max_m": [
+        16.19999885559082,
+        3.3550000190734863,
+        7.910000324249268
+      ],
+      "size_m": [
+        32.39999771118164,
+        6.710000038146973,
+        8.620000302791595
+      ]
+    },
+    "gr_freight_platform_empty_v06": {
+      "min_m": [
+        -14.949999809265137,
+        -3.5999999046325684,
+        -0.7099999785423279
+      ],
+      "max_m": [
+        14.949999809265137,
+        3.5999999046325684,
+        3.3480002880096436
+      ],
+      "size_m": [
+        29.899999618530273,
+        7.199999809265137,
+        4.058000266551971
+      ]
+    },
+    "gr_cargo_container_24m_v06": {
+      "min_m": [
+        -12.244999885559082,
+        -2.885000228881836,
+        0.0
+      ],
+      "max_m": [
+        12.244999885559082,
+        2.885000228881836,
+        5.375
+      ],
+      "size_m": [
+        24.489999771118164,
+        5.770000457763672,
+        5.375
+      ]
+    }
+  },
+  "platform_has_connected_bolted_end_guards": true,
+  "wagon_end_roof_and_door_jambs_closed": true,
+  "all_source_collections_reloaded_and_persistent": true,
+  "platform_nominal_side_clearance_to_container_protrusions_m": 0.7149997711181642
+}

@@ -1,0 +1,5460 @@
+[
+  {
+    "name": "gr_freight_platform_empty_v07",
+    "source_collection": "gr_freight_platform_empty_v06",
+    "qc": "modelsrc/gr_freight_platform_empty_v07/gr_freight_platform_empty_v07.qc",
+    "model": "models/groennerland/railway_v07/gr_freight_platform_empty_v07.mdl",
+    "mesh_parts": [
+      "part_00"
+    ],
+    "triangles_lod0": 10476,
+    "collision_convex_islands": 25,
+    "collision_parts": [
+      "platform_central_frame",
+      "platform_deck",
+      "bogie_crossmember.002",
+      "bogie_armoured_cheek.004",
+      "bogie_removable_panel.004",
+      "bogie_armoured_cheek.005",
+      "bogie_removable_panel.005",
+      "bogie_crossmember.003",
+      "bogie_armoured_cheek.006",
+      "bogie_removable_panel.006",
+      "bogie_armoured_cheek.007",
+      "bogie_removable_panel.007",
+      "platform_side_girder",
+      "platform_cross_tie",
+      "platform_cross_tie.001",
+      "platform_cross_tie.002",
+      "platform_cross_tie.003",
+      "platform_cross_tie.004",
+      "platform_cross_tie.005",
+      "platform_cross_tie.006",
+      "platform_side_girder.001",
+      "draft_gear.002",
+      "coupling_head.002",
+      "draft_gear.003",
+      "coupling_head.003"
+    ],
+    "bounds_m": [
+      [
+        -14.949999809265137,
+        -3.5999999046325684,
+        -0.7099999785423279
+      ],
+      [
+        14.949999809265137,
+        3.5999999046325684,
+        3.3480002880096436
+      ]
+    ],
+    "ports_m_radians": null,
+    "rig": "single root, static bind pose",
+    "staticprop": false,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "triangles_lod1": 5164,
+    "triangles_lod2": 4364,
+    "material_count": 6,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 27340,
+    "triangles_lod0_previous_v07_1": 27340
+  },
+  {
+    "name": "gr_monorail_signal_v07",
+    "source_collection": "gr_monorail_signal_blockout",
+    "qc": "modelsrc/gr_monorail_signal_v07/gr_monorail_signal_v07.qc",
+    "model": "models/groennerland/railway_v07/gr_monorail_signal_v07.mdl",
+    "mesh_parts": [
+      "part_00"
+    ],
+    "triangles_lod0": 1104,
+    "collision_convex_islands": 3,
+    "collision_parts": [
+      "signal_side_mount",
+      "signal_mast",
+      "signal_head"
+    ],
+    "bounds_m": [
+      [
+        -0.6000000238418579,
+        -0.4000000059604645,
+        0.0
+      ],
+      [
+        0.6000000238418579,
+        0.4000000059604645,
+        4.03000020980835
+      ]
+    ],
+    "ports_m_radians": null,
+    "rig": "single root, static bind pose",
+    "staticprop": true,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "triangles_lod1": 568,
+    "triangles_lod2": 340,
+    "material_count": 6,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 1856,
+    "triangles_lod0_previous_v07_1": 1856
+  },
+  {
+    "name": "gr_monorail_straight_12m_v07",
+    "source_collection": "gr_monorail_straight_12m_blockout",
+    "qc": "modelsrc/gr_monorail_straight_12m_v07/gr_monorail_straight_12m_v07.qc",
+    "model": "models/groennerland/railway_v07/gr_monorail_straight_12m_v07.mdl",
+    "mesh_parts": [
+      "part_00"
+    ],
+    "triangles_lod0": 572,
+    "collision_convex_islands": 1,
+    "collision_parts": [
+      "beam_lower_flange"
+    ],
+    "bounds_m": [
+      [
+        -6.0,
+        -1.2000000476837158,
+        -1.7999999523162842
+      ],
+      [
+        6.0,
+        1.2000000476837158,
+        0.0
+      ]
+    ],
+    "ports_m_radians": null,
+    "rig": "single root, static bind pose",
+    "staticprop": true,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "triangles_lod1": 156,
+    "triangles_lod2": 84,
+    "material_count": 4,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 1404,
+    "triangles_lod0_previous_v07_1": 1404
+  },
+  {
+    "name": "gr_monorail_straight_12m_pier_v07",
+    "source_collection": "gr_monorail_straight_12m_pier_blockout",
+    "qc": "modelsrc/gr_monorail_straight_12m_pier_v07/gr_monorail_straight_12m_pier_v07.qc",
+    "model": "models/groennerland/railway_v07/gr_monorail_straight_12m_pier_v07.mdl",
+    "mesh_parts": [
+      "part_00"
+    ],
+    "triangles_lod0": 888,
+    "collision_convex_islands": 6,
+    "collision_parts": [
+      "beam_lower_flange.001",
+      "pier_footing",
+      "pier_shaft",
+      "pier_crosshead",
+      "pier_diagonal_brace",
+      "pier_diagonal_brace.001"
+    ],
+    "bounds_m": [
+      [
+        -6.0,
+        -1.7000000476837158,
+        -8.0
+      ],
+      [
+        6.0,
+        1.7000000476837158,
+        0.0
+      ]
+    ],
+    "ports_m_radians": null,
+    "rig": "single root, static bind pose",
+    "staticprop": true,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "triangles_lod1": 280,
+    "triangles_lod2": 208,
+    "material_count": 4,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 2008,
+    "triangles_lod0_previous_v07_1": 2008
+  },
+  {
+    "name": "gr_track_arc_r1200_l_1p5deg_v07",
+    "source_collection": "gr_track_arc_R1200_L_1p5deg_v06",
+    "qc": "modelsrc/gr_track_arc_r1200_l_1p5deg_v07/gr_track_arc_r1200_l_1p5deg_v07.qc",
+    "model": "models/groennerland/railway_v07/gr_track_arc_r1200_l_1p5deg_v07.mdl",
+    "mesh_parts": [
+      "part_00"
+    ],
+    "triangles_lod0": 1040,
+    "collision_convex_islands": 12,
+    "collision_parts": [
+      "load_bearing_monorail_beam.011:web:0",
+      "load_bearing_monorail_beam.011:flange:0",
+      "load_bearing_monorail_beam.011:web:12",
+      "load_bearing_monorail_beam.011:flange:12",
+      "load_bearing_monorail_beam.011:web:24",
+      "load_bearing_monorail_beam.011:flange:24",
+      "load_bearing_monorail_beam.011:web:36",
+      "load_bearing_monorail_beam.011:flange:36",
+      "load_bearing_monorail_beam.011:web:48",
+      "load_bearing_monorail_beam.011:flange:48",
+      "load_bearing_monorail_beam.011:web:60",
+      "load_bearing_monorail_beam.011:flange:60"
+    ],
+    "bounds_m": [
+      [
+        0.0,
+        -1.2000000476837158,
+        -1.7999999523162842
+      ],
+      [
+        31.443750381469727,
+        1.610798954963684,
+        0.003999991808086634
+      ]
+    ],
+    "ports_m_radians": {
+      "in": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "yaw": 0,
+        "pitch": 0.0,
+        "curvature": 0.0008333333333333334
+      },
+      "out": {
+        "position": [
+          31.412338195466905,
+          0.4112100322900165,
+          0.0
+        ],
+        "yaw": 0.026179938779914955,
+        "pitch": 0.0,
+        "curvature": 0.0008333333333333334
+      }
+    },
+    "rig": "single root, static bind pose",
+    "staticprop": true,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "triangles_lod1": 592,
+    "triangles_lod2": 368,
+    "material_count": 3,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 3560,
+    "triangles_lod0_previous_v07_1": 3560
+  },
+  {
+    "name": "gr_track_arc_r1200_l_3deg_v07",
+    "source_collection": "gr_track_arc_R1200_L_3deg_v06",
+    "qc": "modelsrc/gr_track_arc_r1200_l_3deg_v07/gr_track_arc_r1200_l_3deg_v07.qc",
+    "model": "models/groennerland/railway_v07/gr_track_arc_r1200_l_3deg_v07.mdl",
+    "mesh_parts": [
+      "part_00"
+    ],
+    "triangles_lod0": 1936,
+    "collision_convex_islands": 22,
+    "collision_parts": [
+      "load_bearing_monorail_beam.012:web:0",
+      "load_bearing_monorail_beam.012:flange:0",
+      "load_bearing_monorail_beam.012:web:12",
+      "load_bearing_monorail_beam.012:flange:12",
+      "load_bearing_monorail_beam.012:web:24",
+      "load_bearing_monorail_beam.012:flange:24",
+      "load_bearing_monorail_beam.012:web:36",
+      "load_bearing_monorail_beam.012:flange:36",
+      "load_bearing_monorail_beam.012:web:48",
+      "load_bearing_monorail_beam.012:flange:48",
+      "load_bearing_monorail_beam.012:web:60",
+      "load_bearing_monorail_beam.012:flange:60",
+      "load_bearing_monorail_beam.012:web:72",
+      "load_bearing_monorail_beam.012:flange:72",
+      "load_bearing_monorail_beam.012:web:84",
+      "load_bearing_monorail_beam.012:flange:84",
+      "load_bearing_monorail_beam.012:web:96",
+      "load_bearing_monorail_beam.012:flange:96",
+      "load_bearing_monorail_beam.012:web:108",
+      "load_bearing_monorail_beam.012:flange:108",
+      "load_bearing_monorail_beam.012:web:120",
+      "load_bearing_monorail_beam.012:flange:120"
+    ],
+    "bounds_m": [
+      [
+        0.0,
+        -1.2000000476837158,
+        -1.7999999523162842
+      ],
+      [
+        62.86594772338867,
+        2.8429136276245117,
+        0.003999991808086634
+      ]
+    ],
+    "ports_m_radians": {
+      "in": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "yaw": 0,
+        "pitch": 0.0,
+        "curvature": 0.0008333333333333334
+      },
+      "out": {
+        "position": [
+          62.80314794341594,
+          1.6445583063443332,
+          0.0
+        ],
+        "yaw": 0.05235987755982991,
+        "pitch": 0.0,
+        "curvature": 0.0008333333333333334
+      }
+    },
+    "rig": "single root, static bind pose",
+    "staticprop": true,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "triangles_lod1": 1040,
+    "triangles_lod2": 592,
+    "material_count": 3,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 7088,
+    "triangles_lod0_previous_v07_1": 7088
+  },
+  {
+    "name": "gr_track_arc_r1200_r_1p5deg_v07",
+    "source_collection": "gr_track_arc_R1200_R_1p5deg_v06",
+    "qc": "modelsrc/gr_track_arc_r1200_r_1p5deg_v07/gr_track_arc_r1200_r_1p5deg_v07.qc",
+    "model": "models/groennerland/railway_v07/gr_track_arc_r1200_r_1p5deg_v07.mdl",
+    "mesh_parts": [
+      "part_00"
+    ],
+    "triangles_lod0": 1040,
+    "collision_convex_islands": 12,
+    "collision_parts": [
+      "load_bearing_monorail_beam.015:web:0",
+      "load_bearing_monorail_beam.015:flange:0",
+      "load_bearing_monorail_beam.015:web:12",
+      "load_bearing_monorail_beam.015:flange:12",
+      "load_bearing_monorail_beam.015:web:24",
+      "load_bearing_monorail_beam.015:flange:24",
+      "load_bearing_monorail_beam.015:web:36",
+      "load_bearing_monorail_beam.015:flange:36",
+      "load_bearing_monorail_beam.015:web:48",
+      "load_bearing_monorail_beam.015:flange:48",
+      "load_bearing_monorail_beam.015:web:60",
+      "load_bearing_monorail_beam.015:flange:60"
+    ],
+    "bounds_m": [
+      [
+        0.0,
+        -1.610798954963684,
+        -1.7999999523162842
+      ],
+      [
+        31.443750381469727,
+        1.2000000476837158,
+        0.003999991808086634
+      ]
+    ],
+    "ports_m_radians": {
+      "in": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "yaw": 0,
+        "pitch": 0.0,
+        "curvature": -0.0008333333333333334
+      },
+      "out": {
+        "position": [
+          31.412338195466905,
+          -0.4112100322900165,
+          0.0
+        ],
+        "yaw": -0.026179938779914955,
+        "pitch": 0.0,
+        "curvature": -0.0008333333333333334
+      }
+    },
+    "rig": "single root, static bind pose",
+    "staticprop": true,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "triangles_lod1": 592,
+    "triangles_lod2": 368,
+    "material_count": 3,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 3560,
+    "triangles_lod0_previous_v07_1": 3560
+  },
+  {
+    "name": "gr_track_arc_r1200_r_3deg_v07",
+    "source_collection": "gr_track_arc_R1200_R_3deg_v06",
+    "qc": "modelsrc/gr_track_arc_r1200_r_3deg_v07/gr_track_arc_r1200_r_3deg_v07.qc",
+    "model": "models/groennerland/railway_v07/gr_track_arc_r1200_r_3deg_v07.mdl",
+    "mesh_parts": [
+      "part_00"
+    ],
+    "triangles_lod0": 1936,
+    "collision_convex_islands": 22,
+    "collision_parts": [
+      "load_bearing_monorail_beam.016:web:0",
+      "load_bearing_monorail_beam.016:flange:0",
+      "load_bearing_monorail_beam.016:web:12",
+      "load_bearing_monorail_beam.016:flange:12",
+      "load_bearing_monorail_beam.016:web:24",
+      "load_bearing_monorail_beam.016:flange:24",
+      "load_bearing_monorail_beam.016:web:36",
+      "load_bearing_monorail_beam.016:flange:36",
+      "load_bearing_monorail_beam.016:web:48",
+      "load_bearing_monorail_beam.016:flange:48",
+      "load_bearing_monorail_beam.016:web:60",
+      "load_bearing_monorail_beam.016:flange:60",
+      "load_bearing_monorail_beam.016:web:72",
+      "load_bearing_monorail_beam.016:flange:72",
+      "load_bearing_monorail_beam.016:web:84",
+      "load_bearing_monorail_beam.016:flange:84",
+      "load_bearing_monorail_beam.016:web:96",
+      "load_bearing_monorail_beam.016:flange:96",
+      "load_bearing_monorail_beam.016:web:108",
+      "load_bearing_monorail_beam.016:flange:108",
+      "load_bearing_monorail_beam.016:web:120",
+      "load_bearing_monorail_beam.016:flange:120"
+    ],
+    "bounds_m": [
+      [
+        0.0,
+        -2.8429136276245117,
+        -1.7999999523162842
+      ],
+      [
+        62.86594772338867,
+        1.2000000476837158,
+        0.003999991808086634
+      ]
+    ],
+    "ports_m_radians": {
+      "in": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "yaw": 0,
+        "pitch": 0.0,
+        "curvature": -0.0008333333333333334
+      },
+      "out": {
+        "position": [
+          62.80314794341594,
+          -1.6445583063443332,
+          0.0
+        ],
+        "yaw": -0.05235987755982991,
+        "pitch": 0.0,
+        "curvature": -0.0008333333333333334
+      }
+    },
+    "rig": "single root, static bind pose",
+    "staticprop": true,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "triangles_lod1": 1040,
+    "triangles_lod2": 592,
+    "material_count": 3,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 7088,
+    "triangles_lod0_previous_v07_1": 7088
+  },
+  {
+    "name": "gr_track_arc_r600_l_1p5deg_v07",
+    "source_collection": "gr_track_arc_R600_L_1p5deg_v06",
+    "qc": "modelsrc/gr_track_arc_r600_l_1p5deg_v07/gr_track_arc_r600_l_1p5deg_v07.qc",
+    "model": "models/groennerland/railway_v07/gr_track_arc_r600_l_1p5deg_v07.mdl",
+    "mesh_parts": [
+      "part_00"
+    ],
+    "triangles_lod0": 592,
+    "collision_convex_islands": 6,
+    "collision_parts": [
+      "load_bearing_monorail_beam.003:web:0",
+      "load_bearing_monorail_beam.003:flange:0",
+      "load_bearing_monorail_beam.003:web:12",
+      "load_bearing_monorail_beam.003:flange:12",
+      "load_bearing_monorail_beam.003:web:24",
+      "load_bearing_monorail_beam.003:flange:24"
+    ],
+    "bounds_m": [
+      [
+        0.0,
+        -1.2000000476837158,
+        -1.7999999523162842
+      ],
+      [
+        15.737581253051758,
+        1.4051939249038696,
+        0.003999991808086634
+      ]
+    ],
+    "ports_m_radians": {
+      "in": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "yaw": 0,
+        "pitch": 0.0,
+        "curvature": 0.0016666666666666668
+      },
+      "out": {
+        "position": [
+          15.706169422746303,
+          0.20560502039965944,
+          0.0
+        ],
+        "yaw": 0.026179938779914952,
+        "pitch": 0.0,
+        "curvature": 0.0016666666666666668
+      }
+    },
+    "rig": "single root, static bind pose",
+    "staticprop": true,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "triangles_lod1": 368,
+    "triangles_lod2": 256,
+    "material_count": 3,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 1824,
+    "triangles_lod0_previous_v07_1": 1824
+  },
+  {
+    "name": "gr_track_arc_r600_l_3deg_v07",
+    "source_collection": "gr_track_arc_R600_L_3deg_v06",
+    "qc": "modelsrc/gr_track_arc_r600_l_3deg_v07/gr_track_arc_r600_l_3deg_v07.qc",
+    "model": "models/groennerland/railway_v07/gr_track_arc_r600_l_3deg_v07.mdl",
+    "mesh_parts": [
+      "part_00"
+    ],
+    "triangles_lod0": 1040,
+    "collision_convex_islands": 12,
+    "collision_parts": [
+      "load_bearing_monorail_beam.004:web:0",
+      "load_bearing_monorail_beam.004:flange:0",
+      "load_bearing_monorail_beam.004:web:12",
+      "load_bearing_monorail_beam.004:flange:12",
+      "load_bearing_monorail_beam.004:web:24",
+      "load_bearing_monorail_beam.004:flange:24",
+      "load_bearing_monorail_beam.004:web:36",
+      "load_bearing_monorail_beam.004:flange:36",
+      "load_bearing_monorail_beam.004:web:48",
+      "load_bearing_monorail_beam.004:flange:48",
+      "load_bearing_monorail_beam.004:web:60",
+      "load_bearing_monorail_beam.004:flange:60"
+    ],
+    "bounds_m": [
+      [
+        0.0,
+        -1.2000000476837158,
+        -1.7999999523162842
+      ],
+      [
+        31.464378356933594,
+        2.020634651184082,
+        0.003999991808086634
+      ]
+    ],
+    "ports_m_radians": {
+      "in": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "yaw": 0,
+        "pitch": 0.0,
+        "curvature": 0.0016666666666666668
+      },
+      "out": {
+        "position": [
+          31.40157464953299,
+          0.8222791709216396,
+          0.0
+        ],
+        "yaw": 0.05235987755982991,
+        "pitch": 0.0,
+        "curvature": 0.0016666666666666668
+      }
+    },
+    "rig": "single root, static bind pose",
+    "staticprop": true,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "triangles_lod1": 592,
+    "triangles_lod2": 368,
+    "material_count": 3,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 3560,
+    "triangles_lod0_previous_v07_1": 3560
+  },
+  {
+    "name": "gr_track_arc_r600_r_1p5deg_v07",
+    "source_collection": "gr_track_arc_R600_R_1p5deg_v06",
+    "qc": "modelsrc/gr_track_arc_r600_r_1p5deg_v07/gr_track_arc_r600_r_1p5deg_v07.qc",
+    "model": "models/groennerland/railway_v07/gr_track_arc_r600_r_1p5deg_v07.mdl",
+    "mesh_parts": [
+      "part_00"
+    ],
+    "triangles_lod0": 592,
+    "collision_convex_islands": 6,
+    "collision_parts": [
+      "load_bearing_monorail_beam.007:web:0",
+      "load_bearing_monorail_beam.007:flange:0",
+      "load_bearing_monorail_beam.007:web:12",
+      "load_bearing_monorail_beam.007:flange:12",
+      "load_bearing_monorail_beam.007:web:24",
+      "load_bearing_monorail_beam.007:flange:24"
+    ],
+    "bounds_m": [
+      [
+        0.0,
+        -1.4051939249038696,
+        -1.7999999523162842
+      ],
+      [
+        15.737581253051758,
+        1.2000000476837158,
+        0.003999991808086634
+      ]
+    ],
+    "ports_m_radians": {
+      "in": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "yaw": 0,
+        "pitch": 0.0,
+        "curvature": -0.0016666666666666668
+      },
+      "out": {
+        "position": [
+          15.706169422746303,
+          -0.20560502039965944,
+          0.0
+        ],
+        "yaw": -0.026179938779914952,
+        "pitch": 0.0,
+        "curvature": -0.0016666666666666668
+      }
+    },
+    "rig": "single root, static bind pose",
+    "staticprop": true,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "triangles_lod1": 368,
+    "triangles_lod2": 256,
+    "material_count": 3,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 1824,
+    "triangles_lod0_previous_v07_1": 1824
+  },
+  {
+    "name": "gr_track_arc_r600_r_3deg_v07",
+    "source_collection": "gr_track_arc_R600_R_3deg_v06",
+    "qc": "modelsrc/gr_track_arc_r600_r_3deg_v07/gr_track_arc_r600_r_3deg_v07.qc",
+    "model": "models/groennerland/railway_v07/gr_track_arc_r600_r_3deg_v07.mdl",
+    "mesh_parts": [
+      "part_00"
+    ],
+    "triangles_lod0": 1040,
+    "collision_convex_islands": 12,
+    "collision_parts": [
+      "load_bearing_monorail_beam.008:web:0",
+      "load_bearing_monorail_beam.008:flange:0",
+      "load_bearing_monorail_beam.008:web:12",
+      "load_bearing_monorail_beam.008:flange:12",
+      "load_bearing_monorail_beam.008:web:24",
+      "load_bearing_monorail_beam.008:flange:24",
+      "load_bearing_monorail_beam.008:web:36",
+      "load_bearing_monorail_beam.008:flange:36",
+      "load_bearing_monorail_beam.008:web:48",
+      "load_bearing_monorail_beam.008:flange:48",
+      "load_bearing_monorail_beam.008:web:60",
+      "load_bearing_monorail_beam.008:flange:60"
+    ],
+    "bounds_m": [
+      [
+        0.0,
+        -2.020634651184082,
+        -1.7999999523162842
+      ],
+      [
+        31.464378356933594,
+        1.2000000476837158,
+        0.003999991808086634
+      ]
+    ],
+    "ports_m_radians": {
+      "in": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "yaw": 0,
+        "pitch": 0.0,
+        "curvature": -0.0016666666666666668
+      },
+      "out": {
+        "position": [
+          31.40157464953299,
+          -0.8222791709216396,
+          0.0
+        ],
+        "yaw": -0.05235987755982991,
+        "pitch": 0.0,
+        "curvature": -0.0016666666666666668
+      }
+    },
+    "rig": "single root, static bind pose",
+    "staticprop": true,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "triangles_lod1": 592,
+    "triangles_lod2": 368,
+    "material_count": 3,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 3560,
+    "triangles_lod0_previous_v07_1": 3560
+  },
+  {
+    "name": "gr_track_crest_2pct_48m_v07",
+    "source_collection": "gr_track_crest_2pct_48m_v06",
+    "qc": "modelsrc/gr_track_crest_2pct_48m_v07/gr_track_crest_2pct_48m_v07.qc",
+    "model": "models/groennerland/railway_v07/gr_track_crest_2pct_48m_v07.mdl",
+    "mesh_parts": [
+      "part_00"
+    ],
+    "triangles_lod0": 1488,
+    "collision_convex_islands": 16,
+    "collision_parts": [
+      "load_bearing_monorail_beam.025:web:0",
+      "load_bearing_monorail_beam.025:flange:0",
+      "load_bearing_monorail_beam.025:web:12",
+      "load_bearing_monorail_beam.025:flange:12",
+      "load_bearing_monorail_beam.025:web:24",
+      "load_bearing_monorail_beam.025:flange:24",
+      "load_bearing_monorail_beam.025:web:36",
+      "load_bearing_monorail_beam.025:flange:36",
+      "load_bearing_monorail_beam.025:web:48",
+      "load_bearing_monorail_beam.025:flange:48",
+      "load_bearing_monorail_beam.025:web:60",
+      "load_bearing_monorail_beam.025:flange:60",
+      "load_bearing_monorail_beam.025:web:72",
+      "load_bearing_monorail_beam.025:flange:72",
+      "load_bearing_monorail_beam.025:web:84",
+      "load_bearing_monorail_beam.025:flange:84"
+    ],
+    "bounds_m": [
+      [
+        -7.99846020527184e-05,
+        -1.2000000476837158,
+        -1.7996400594711304
+      ],
+      [
+        47.99463653564453,
+        1.2000000476837158,
+        0.3339563310146332
+      ]
+    ],
+    "ports_m_radians": {
+      "in": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "yaw": 0,
+        "pitch": 0.019997333973150535,
+        "curvature": 0.0
+      },
+      "out": {
+        "position": [
+          47.99455744055569,
+          0.0,
+          1.5612511283791264e-17
+        ],
+        "yaw": 0.0,
+        "pitch": -0.019997333973150535,
+        "curvature": 0.0
+      }
+    },
+    "rig": "single root, static bind pose",
+    "staticprop": true,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "triangles_lod1": 816,
+    "triangles_lod2": 480,
+    "material_count": 3,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 5408,
+    "triangles_lod0_previous_v07_1": 5408
+  },
+  {
+    "name": "gr_track_expansion_0p5m_v07",
+    "source_collection": "gr_track_expansion_0p5m_v06",
+    "qc": "modelsrc/gr_track_expansion_0p5m_v07/gr_track_expansion_0p5m_v07.qc",
+    "model": "models/groennerland/railway_v07/gr_track_expansion_0p5m_v07.mdl",
+    "mesh_parts": [
+      "part_00"
+    ],
+    "triangles_lod0": 88,
+    "collision_convex_islands": 2,
+    "collision_parts": [
+      "load_bearing_monorail_beam.002:web:0",
+      "load_bearing_monorail_beam.002:flange:0"
+    ],
+    "bounds_m": [
+      [
+        0.0,
+        -1.2000000476837158,
+        -1.7999999523162842
+      ],
+      [
+        0.5,
+        1.2000000476837158,
+        0.003999991808086634
+      ]
+    ],
+    "ports_m_radians": {
+      "in": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "yaw": 0,
+        "pitch": 0.0,
+        "curvature": 0.0
+      },
+      "out": {
+        "position": [
+          0.5,
+          0.0,
+          0.0
+        ],
+        "yaw": 0.0,
+        "pitch": 0.0,
+        "curvature": 0.0
+      }
+    },
+    "rig": "single root, static bind pose",
+    "staticprop": true,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "triangles_lod1": 88,
+    "triangles_lod2": 88,
+    "material_count": 3,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 256,
+    "triangles_lod0_previous_v07_1": 256
+  },
+  {
+    "name": "gr_track_grade_constant_2pct_down_v07",
+    "source_collection": "gr_track_grade_constant_2pct_down_v06",
+    "qc": "modelsrc/gr_track_grade_constant_2pct_down_v07/gr_track_grade_constant_2pct_down_v07.qc",
+    "model": "models/groennerland/railway_v07/gr_track_grade_constant_2pct_down_v07.mdl",
+    "mesh_parts": [
+      "part_00"
+    ],
+    "triangles_lod0": 88,
+    "collision_convex_islands": 8,
+    "collision_parts": [
+      "load_bearing_monorail_beam.023:web:0",
+      "load_bearing_monorail_beam.023:flange:0",
+      "load_bearing_monorail_beam.023:web:12",
+      "load_bearing_monorail_beam.023:flange:12",
+      "load_bearing_monorail_beam.023:web:24",
+      "load_bearing_monorail_beam.023:flange:24",
+      "load_bearing_monorail_beam.023:web:36",
+      "load_bearing_monorail_beam.023:flange:36"
+    ],
+    "bounds_m": [
+      [
+        -0.03599279001355171,
+        -1.2000000476837158,
+        -2.2795441150665283
+      ],
+      [
+        23.995281219482422,
+        1.2000000476837158,
+        0.003999204374849796
+      ]
+    ],
+    "ports_m_radians": {
+      "in": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "yaw": 0,
+        "pitch": -0.019997333973150535,
+        "curvature": 0.0
+      },
+      "out": {
+        "position": [
+          23.995201439520145,
+          0.0,
+          -0.47990402879040306
+        ],
+        "yaw": 0.0,
+        "pitch": -0.019997333973150535,
+        "curvature": 0.0
+      }
+    },
+    "rig": "single root, static bind pose",
+    "staticprop": true,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "triangles_lod1": 88,
+    "triangles_lod2": 88,
+    "material_count": 3,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 2720,
+    "triangles_lod0_previous_v07_1": 2720
+  },
+  {
+    "name": "gr_track_grade_constant_2pct_up_v07",
+    "source_collection": "gr_track_grade_constant_2pct_up_v06",
+    "qc": "modelsrc/gr_track_grade_constant_2pct_up_v07/gr_track_grade_constant_2pct_up_v07.qc",
+    "model": "models/groennerland/railway_v07/gr_track_grade_constant_2pct_up_v07.mdl",
+    "mesh_parts": [
+      "part_00"
+    ],
+    "triangles_lod0": 88,
+    "collision_convex_islands": 8,
+    "collision_parts": [
+      "load_bearing_monorail_beam.020:web:0",
+      "load_bearing_monorail_beam.020:flange:0",
+      "load_bearing_monorail_beam.020:web:12",
+      "load_bearing_monorail_beam.020:flange:12",
+      "load_bearing_monorail_beam.020:web:24",
+      "load_bearing_monorail_beam.020:flange:24",
+      "load_bearing_monorail_beam.020:web:36",
+      "load_bearing_monorail_beam.020:flange:36"
+    ],
+    "bounds_m": [
+      [
+        -7.99846020527184e-05,
+        -1.2000000476837158,
+        -1.7996400594711304
+      ],
+      [
+        24.03119468688965,
+        1.2000000476837158,
+        0.4839032292366028
+      ]
+    ],
+    "ports_m_radians": {
+      "in": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "yaw": 0,
+        "pitch": 0.019997333973150535,
+        "curvature": 0.0
+      },
+      "out": {
+        "position": [
+          23.995201439520145,
+          0.0,
+          0.47990402879040306
+        ],
+        "yaw": 0.0,
+        "pitch": 0.019997333973150535,
+        "curvature": 0.0
+      }
+    },
+    "rig": "single root, static bind pose",
+    "staticprop": true,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "triangles_lod1": 88,
+    "triangles_lod2": 88,
+    "material_count": 3,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 2720,
+    "triangles_lod0_previous_v07_1": 2720
+  },
+  {
+    "name": "gr_track_grade_entry_2pct_down_v07",
+    "source_collection": "gr_track_grade_entry_2pct_down_v06",
+    "qc": "modelsrc/gr_track_grade_entry_2pct_down_v07/gr_track_grade_entry_2pct_down_v07.qc",
+    "model": "models/groennerland/railway_v07/gr_track_grade_entry_2pct_down_v07.mdl",
+    "mesh_parts": [
+      "part_00"
+    ],
+    "triangles_lod0": 816,
+    "collision_convex_islands": 8,
+    "collision_parts": [
+      "load_bearing_monorail_beam.022:web:0",
+      "load_bearing_monorail_beam.022:flange:0",
+      "load_bearing_monorail_beam.022:web:12",
+      "load_bearing_monorail_beam.022:flange:12",
+      "load_bearing_monorail_beam.022:web:24",
+      "load_bearing_monorail_beam.022:flange:24",
+      "load_bearing_monorail_beam.022:web:36",
+      "load_bearing_monorail_beam.022:flange:36"
+    ],
+    "bounds_m": [
+      [
+        0.0,
+        -1.2000000476837158,
+        -2.039597272872925
+      ],
+      [
+        23.998199462890625,
+        1.2000000476837158,
+        0.003999991808086634
+      ]
+    ],
+    "ports_m_radians": {
+      "in": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "yaw": 0,
+        "pitch": 0.0,
+        "curvature": 0.0
+      },
+      "out": {
+        "position": [
+          23.9981200302433,
+          0.0,
+          -0.23995720698082723
+        ],
+        "yaw": 0.0,
+        "pitch": -0.019997333973150535,
+        "curvature": 0.0
+      }
+    },
+    "rig": "single root, static bind pose",
+    "staticprop": true,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "triangles_lod1": 480,
+    "triangles_lod2": 312,
+    "material_count": 3,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 2720,
+    "triangles_lod0_previous_v07_1": 2720
+  },
+  {
+    "name": "gr_track_grade_entry_2pct_up_v07",
+    "source_collection": "gr_track_grade_entry_2pct_up_v06",
+    "qc": "modelsrc/gr_track_grade_entry_2pct_up_v07/gr_track_grade_entry_2pct_up_v07.qc",
+    "model": "models/groennerland/railway_v07/gr_track_grade_entry_2pct_up_v07.mdl",
+    "mesh_parts": [
+      "part_00"
+    ],
+    "triangles_lod0": 816,
+    "collision_convex_islands": 8,
+    "collision_parts": [
+      "load_bearing_monorail_beam.019:web:0",
+      "load_bearing_monorail_beam.019:flange:0",
+      "load_bearing_monorail_beam.019:web:12",
+      "load_bearing_monorail_beam.019:flange:12",
+      "load_bearing_monorail_beam.019:web:24",
+      "load_bearing_monorail_beam.019:flange:24",
+      "load_bearing_monorail_beam.019:web:36",
+      "load_bearing_monorail_beam.019:flange:36"
+    ],
+    "bounds_m": [
+      [
+        0.0,
+        -1.2000000476837158,
+        -1.7999999523162842
+      ],
+      [
+        24.03411293029785,
+        1.2000000476837158,
+        0.24395640194416046
+      ]
+    ],
+    "ports_m_radians": {
+      "in": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "yaw": 0,
+        "pitch": 0.0,
+        "curvature": 0.0
+      },
+      "out": {
+        "position": [
+          23.9981200302433,
+          0.0,
+          0.23995720698082723
+        ],
+        "yaw": 0.0,
+        "pitch": 0.019997333973150535,
+        "curvature": 0.0
+      }
+    },
+    "rig": "single root, static bind pose",
+    "staticprop": true,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "triangles_lod1": 480,
+    "triangles_lod2": 312,
+    "material_count": 3,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 2720,
+    "triangles_lod0_previous_v07_1": 2720
+  },
+  {
+    "name": "gr_track_grade_exit_2pct_down_v07",
+    "source_collection": "gr_track_grade_exit_2pct_down_v06",
+    "qc": "modelsrc/gr_track_grade_exit_2pct_down_v07/gr_track_grade_exit_2pct_down_v07.qc",
+    "model": "models/groennerland/railway_v07/gr_track_grade_exit_2pct_down_v07.mdl",
+    "mesh_parts": [
+      "part_00"
+    ],
+    "triangles_lod0": 816,
+    "collision_convex_islands": 8,
+    "collision_parts": [
+      "load_bearing_monorail_beam.024:web:0",
+      "load_bearing_monorail_beam.024:flange:0",
+      "load_bearing_monorail_beam.024:web:12",
+      "load_bearing_monorail_beam.024:flange:12",
+      "load_bearing_monorail_beam.024:web:24",
+      "load_bearing_monorail_beam.024:flange:24",
+      "load_bearing_monorail_beam.024:web:36",
+      "load_bearing_monorail_beam.024:flange:36"
+    ],
+    "bounds_m": [
+      [
+        -0.03599279001355171,
+        -1.2000000476837158,
+        -2.039957046508789
+      ],
+      [
+        23.998119354248047,
+        1.2000000476837158,
+        0.003999204374849796
+      ]
+    ],
+    "ports_m_radians": {
+      "in": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "yaw": 0,
+        "pitch": -0.019997333973150535,
+        "curvature": 0.0
+      },
+      "out": {
+        "position": [
+          23.998120030243303,
+          0.0,
+          -0.2399572069808272
+        ],
+        "yaw": 0.0,
+        "pitch": 0.0,
+        "curvature": 0.0
+      }
+    },
+    "rig": "single root, static bind pose",
+    "staticprop": true,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "triangles_lod1": 480,
+    "triangles_lod2": 312,
+    "material_count": 3,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 2720,
+    "triangles_lod0_previous_v07_1": 2720
+  },
+  {
+    "name": "gr_track_grade_exit_2pct_up_v07",
+    "source_collection": "gr_track_grade_exit_2pct_up_v06",
+    "qc": "modelsrc/gr_track_grade_exit_2pct_up_v07/gr_track_grade_exit_2pct_up_v07.qc",
+    "model": "models/groennerland/railway_v07/gr_track_grade_exit_2pct_up_v07.mdl",
+    "mesh_parts": [
+      "part_00"
+    ],
+    "triangles_lod0": 816,
+    "collision_convex_islands": 8,
+    "collision_parts": [
+      "load_bearing_monorail_beam.021:web:0",
+      "load_bearing_monorail_beam.021:flange:0",
+      "load_bearing_monorail_beam.021:web:12",
+      "load_bearing_monorail_beam.021:flange:12",
+      "load_bearing_monorail_beam.021:web:24",
+      "load_bearing_monorail_beam.021:flange:24",
+      "load_bearing_monorail_beam.021:web:36",
+      "load_bearing_monorail_beam.021:flange:36"
+    ],
+    "bounds_m": [
+      [
+        -7.99846020527184e-05,
+        -1.2000000476837158,
+        -1.7996400594711304
+      ],
+      [
+        23.998119354248047,
+        1.2000000476837158,
+        0.24395719170570374
+      ]
+    ],
+    "ports_m_radians": {
+      "in": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "yaw": 0,
+        "pitch": 0.019997333973150535,
+        "curvature": 0.0
+      },
+      "out": {
+        "position": [
+          23.998120030243303,
+          0.0,
+          0.2399572069808272
+        ],
+        "yaw": 0.0,
+        "pitch": 0.0,
+        "curvature": 0.0
+      }
+    },
+    "rig": "single root, static bind pose",
+    "staticprop": true,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "triangles_lod1": 480,
+    "triangles_lod2": 312,
+    "material_count": 3,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 2720,
+    "triangles_lod0_previous_v07_1": 2720
+  },
+  {
+    "name": "gr_track_junction_box_v07",
+    "source_collection": "gr_track_junction_box_blockout",
+    "qc": "modelsrc/gr_track_junction_box_v07/gr_track_junction_box_v07.qc",
+    "model": "models/groennerland/railway_v07/gr_track_junction_box_v07.mdl",
+    "mesh_parts": [
+      "part_00"
+    ],
+    "triangles_lod0": 272,
+    "collision_convex_islands": 1,
+    "collision_parts": [
+      "junction_box"
+    ],
+    "bounds_m": [
+      [
+        -0.36000001430511475,
+        -0.3700000047683716,
+        0.0
+      ],
+      [
+        0.36000001430511475,
+        0.3700000047683716,
+        0.5299999713897705
+      ]
+    ],
+    "ports_m_radians": null,
+    "rig": "single root, static bind pose",
+    "staticprop": true,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "triangles_lod1": 112,
+    "triangles_lod2": 24,
+    "material_count": 3,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 496,
+    "triangles_lod0_previous_v07_1": 496
+  },
+  {
+    "name": "gr_track_pier_8m_v07",
+    "source_collection": "gr_track_pier_8m_v06",
+    "qc": "modelsrc/gr_track_pier_8m_v07/gr_track_pier_8m_v07.qc",
+    "model": "models/groennerland/railway_v07/gr_track_pier_8m_v07.mdl",
+    "mesh_parts": [
+      "part_00"
+    ],
+    "triangles_lod0": 444,
+    "collision_convex_islands": 3,
+    "collision_parts": [
+      "pier_base",
+      "pier_shaft.001",
+      "pier_head"
+    ],
+    "bounds_m": [
+      [
+        -1.9500000476837158,
+        -1.7999999523162842,
+        -8.0
+      ],
+      [
+        1.9500000476837158,
+        1.7999999523162842,
+        -1.6699999570846558
+      ]
+    ],
+    "ports_m_radians": null,
+    "rig": "single root, static bind pose",
+    "staticprop": true,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "triangles_lod1": 188,
+    "triangles_lod2": 188,
+    "material_count": 2,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 796,
+    "triangles_lod0_previous_v07_1": 796
+  },
+  {
+    "name": "gr_track_sag_2pct_48m_v07",
+    "source_collection": "gr_track_sag_2pct_48m_v06",
+    "qc": "modelsrc/gr_track_sag_2pct_48m_v07/gr_track_sag_2pct_48m_v07.qc",
+    "model": "models/groennerland/railway_v07/gr_track_sag_2pct_48m_v07.mdl",
+    "mesh_parts": [
+      "part_00"
+    ],
+    "triangles_lod0": 1488,
+    "collision_convex_islands": 16,
+    "collision_parts": [
+      "load_bearing_monorail_beam.026:web:0",
+      "load_bearing_monorail_beam.026:flange:0",
+      "load_bearing_monorail_beam.026:web:12",
+      "load_bearing_monorail_beam.026:flange:12",
+      "load_bearing_monorail_beam.026:web:24",
+      "load_bearing_monorail_beam.026:flange:24",
+      "load_bearing_monorail_beam.026:web:36",
+      "load_bearing_monorail_beam.026:flange:36",
+      "load_bearing_monorail_beam.026:web:48",
+      "load_bearing_monorail_beam.026:flange:48",
+      "load_bearing_monorail_beam.026:web:60",
+      "load_bearing_monorail_beam.026:flange:60",
+      "load_bearing_monorail_beam.026:web:72",
+      "load_bearing_monorail_beam.026:flange:72",
+      "load_bearing_monorail_beam.026:web:84",
+      "load_bearing_monorail_beam.026:flange:84"
+    ],
+    "bounds_m": [
+      [
+        -0.03599279001355171,
+        -1.2000000476837158,
+        -2.1299562454223633
+      ],
+      [
+        48.030548095703125,
+        1.2000000476837158,
+        0.003999204374849796
+      ]
+    ],
+    "ports_m_radians": {
+      "in": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "yaw": 0,
+        "pitch": -0.019997333973150535,
+        "curvature": 0.0
+      },
+      "out": {
+        "position": [
+          47.99455744055569,
+          0.0,
+          -1.5612511283791264e-17
+        ],
+        "yaw": 0.0,
+        "pitch": 0.019997333973150535,
+        "curvature": 0.0
+      }
+    },
+    "rig": "single root, static bind pose",
+    "staticprop": true,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "triangles_lod1": 816,
+    "triangles_lod2": 480,
+    "material_count": 3,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 5408,
+    "triangles_lod0_previous_v07_1": 5408
+  },
+  {
+    "name": "gr_track_straight_12m_v07",
+    "source_collection": "gr_track_straight_12m_v06",
+    "qc": "modelsrc/gr_track_straight_12m_v07/gr_track_straight_12m_v07.qc",
+    "model": "models/groennerland/railway_v07/gr_track_straight_12m_v07.mdl",
+    "mesh_parts": [
+      "part_00"
+    ],
+    "triangles_lod0": 88,
+    "collision_convex_islands": 4,
+    "collision_parts": [
+      "load_bearing_monorail_beam:web:0",
+      "load_bearing_monorail_beam:flange:0",
+      "load_bearing_monorail_beam:web:12",
+      "load_bearing_monorail_beam:flange:12"
+    ],
+    "bounds_m": [
+      [
+        0.0,
+        -1.2000000476837158,
+        -1.7999999523162842
+      ],
+      [
+        12.0,
+        1.2000000476837158,
+        0.003999991808086634
+      ]
+    ],
+    "ports_m_radians": {
+      "in": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "yaw": 0,
+        "pitch": 0.0,
+        "curvature": 0.0
+      },
+      "out": {
+        "position": [
+          12.0,
+          0.0,
+          0.0
+        ],
+        "yaw": 0.0,
+        "pitch": 0.0,
+        "curvature": 0.0
+      }
+    },
+    "rig": "single root, static bind pose",
+    "staticprop": true,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "triangles_lod1": 88,
+    "triangles_lod2": 88,
+    "material_count": 3,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 1376,
+    "triangles_lod0_previous_v07_1": 1376
+  },
+  {
+    "name": "gr_track_straight_24m_v07",
+    "source_collection": "gr_track_straight_24m_v06",
+    "qc": "modelsrc/gr_track_straight_24m_v07/gr_track_straight_24m_v07.qc",
+    "model": "models/groennerland/railway_v07/gr_track_straight_24m_v07.mdl",
+    "mesh_parts": [
+      "part_00"
+    ],
+    "triangles_lod0": 88,
+    "collision_convex_islands": 8,
+    "collision_parts": [
+      "load_bearing_monorail_beam.001:web:0",
+      "load_bearing_monorail_beam.001:flange:0",
+      "load_bearing_monorail_beam.001:web:12",
+      "load_bearing_monorail_beam.001:flange:12",
+      "load_bearing_monorail_beam.001:web:24",
+      "load_bearing_monorail_beam.001:flange:24",
+      "load_bearing_monorail_beam.001:web:36",
+      "load_bearing_monorail_beam.001:flange:36"
+    ],
+    "bounds_m": [
+      [
+        0.0,
+        -1.2000000476837158,
+        -1.7999999523162842
+      ],
+      [
+        24.0,
+        1.2000000476837158,
+        0.003999991808086634
+      ]
+    ],
+    "ports_m_radians": {
+      "in": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "yaw": 0,
+        "pitch": 0.0,
+        "curvature": 0.0
+      },
+      "out": {
+        "position": [
+          24.0,
+          0.0,
+          0.0
+        ],
+        "yaw": 0.0,
+        "pitch": 0.0,
+        "curvature": 0.0
+      }
+    },
+    "rig": "single root, static bind pose",
+    "staticprop": true,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "triangles_lod1": 88,
+    "triangles_lod2": 88,
+    "material_count": 3,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 2720,
+    "triangles_lod0_previous_v07_1": 2720
+  },
+  {
+    "name": "gr_track_transition_in_r1200_l_24m_v07",
+    "source_collection": "gr_track_transition_in_R1200_L_24m_v06",
+    "qc": "modelsrc/gr_track_transition_in_r1200_l_24m_v07/gr_track_transition_in_r1200_l_24m_v07.qc",
+    "model": "models/groennerland/railway_v07/gr_track_transition_in_r1200_l_24m_v07.mdl",
+    "mesh_parts": [
+      "part_00"
+    ],
+    "triangles_lod0": 816,
+    "collision_convex_islands": 8,
+    "collision_parts": [
+      "load_bearing_monorail_beam.013:web:0",
+      "load_bearing_monorail_beam.013:flange:0",
+      "load_bearing_monorail_beam.013:web:12",
+      "load_bearing_monorail_beam.013:flange:12",
+      "load_bearing_monorail_beam.013:web:24",
+      "load_bearing_monorail_beam.013:flange:24",
+      "load_bearing_monorail_beam.013:web:36",
+      "load_bearing_monorail_beam.013:flange:36"
+    ],
+    "bounds_m": [
+      [
+        0.0,
+        -1.2000000476837158,
+        -1.7999999523162842
+      ],
+      [
+        24.01175880432129,
+        1.2799568176269531,
+        0.003999991808086634
+      ]
+    ],
+    "ports_m_radians": {
+      "in": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "yaw": 0,
+        "pitch": 0.0,
+        "curvature": 0.0
+      },
+      "out": {
+        "position": [
+          23.999760001098966,
+          0.08001678985790375,
+          0.0
+        ],
+        "yaw": 0.01,
+        "pitch": 0.0,
+        "curvature": 0.0008333333333333334
+      }
+    },
+    "rig": "single root, static bind pose",
+    "staticprop": true,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "triangles_lod1": 480,
+    "triangles_lod2": 312,
+    "material_count": 3,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 2720,
+    "triangles_lod0_previous_v07_1": 2720
+  },
+  {
+    "name": "gr_track_transition_in_r1200_r_24m_v07",
+    "source_collection": "gr_track_transition_in_R1200_R_24m_v06",
+    "qc": "modelsrc/gr_track_transition_in_r1200_r_24m_v07/gr_track_transition_in_r1200_r_24m_v07.qc",
+    "model": "models/groennerland/railway_v07/gr_track_transition_in_r1200_r_24m_v07.mdl",
+    "mesh_parts": [
+      "part_00"
+    ],
+    "triangles_lod0": 816,
+    "collision_convex_islands": 8,
+    "collision_parts": [
+      "load_bearing_monorail_beam.017:web:0",
+      "load_bearing_monorail_beam.017:flange:0",
+      "load_bearing_monorail_beam.017:web:12",
+      "load_bearing_monorail_beam.017:flange:12",
+      "load_bearing_monorail_beam.017:web:24",
+      "load_bearing_monorail_beam.017:flange:24",
+      "load_bearing_monorail_beam.017:web:36",
+      "load_bearing_monorail_beam.017:flange:36"
+    ],
+    "bounds_m": [
+      [
+        0.0,
+        -1.2799568176269531,
+        -1.7999999523162842
+      ],
+      [
+        24.01175880432129,
+        1.2000000476837158,
+        0.003999991808086634
+      ]
+    ],
+    "ports_m_radians": {
+      "in": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "yaw": 0,
+        "pitch": 0.0,
+        "curvature": 0.0
+      },
+      "out": {
+        "position": [
+          23.999760001098966,
+          -0.08001678985790375,
+          0.0
+        ],
+        "yaw": -0.01,
+        "pitch": 0.0,
+        "curvature": -0.0008333333333333334
+      }
+    },
+    "rig": "single root, static bind pose",
+    "staticprop": true,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "triangles_lod1": 480,
+    "triangles_lod2": 312,
+    "material_count": 3,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 2720,
+    "triangles_lod0_previous_v07_1": 2720
+  },
+  {
+    "name": "gr_track_transition_in_r600_l_24m_v07",
+    "source_collection": "gr_track_transition_in_R600_L_24m_v06",
+    "qc": "modelsrc/gr_track_transition_in_r600_l_24m_v07/gr_track_transition_in_r600_l_24m_v07.qc",
+    "model": "models/groennerland/railway_v07/gr_track_transition_in_r600_l_24m_v07.mdl",
+    "mesh_parts": [
+      "part_00"
+    ],
+    "triangles_lod0": 816,
+    "collision_convex_islands": 8,
+    "collision_parts": [
+      "load_bearing_monorail_beam.005:web:0",
+      "load_bearing_monorail_beam.005:flange:0",
+      "load_bearing_monorail_beam.005:web:12",
+      "load_bearing_monorail_beam.005:flange:12",
+      "load_bearing_monorail_beam.005:web:24",
+      "load_bearing_monorail_beam.005:flange:24",
+      "load_bearing_monorail_beam.005:web:36",
+      "load_bearing_monorail_beam.005:flange:36"
+    ],
+    "bounds_m": [
+      [
+        0.0,
+        -1.2000000476837158,
+        -1.7999999523162842
+      ],
+      [
+        24.023038864135742,
+        1.3597902059555054,
+        0.003999991808086634
+      ]
+    ],
+    "ports_m_radians": {
+      "in": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "yaw": 0,
+        "pitch": 0.0,
+        "curvature": 0.0
+      },
+      "out": {
+        "position": [
+          23.99904001771918,
+          0.16003015224014164,
+          0.0
+        ],
+        "yaw": 0.02,
+        "pitch": 0.0,
+        "curvature": 0.0016666666666666668
+      }
+    },
+    "rig": "single root, static bind pose",
+    "staticprop": true,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "triangles_lod1": 480,
+    "triangles_lod2": 312,
+    "material_count": 3,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 2720,
+    "triangles_lod0_previous_v07_1": 2720
+  },
+  {
+    "name": "gr_track_transition_in_r600_r_24m_v07",
+    "source_collection": "gr_track_transition_in_R600_R_24m_v06",
+    "qc": "modelsrc/gr_track_transition_in_r600_r_24m_v07/gr_track_transition_in_r600_r_24m_v07.qc",
+    "model": "models/groennerland/railway_v07/gr_track_transition_in_r600_r_24m_v07.mdl",
+    "mesh_parts": [
+      "part_00"
+    ],
+    "triangles_lod0": 816,
+    "collision_convex_islands": 8,
+    "collision_parts": [
+      "load_bearing_monorail_beam.009:web:0",
+      "load_bearing_monorail_beam.009:flange:0",
+      "load_bearing_monorail_beam.009:web:12",
+      "load_bearing_monorail_beam.009:flange:12",
+      "load_bearing_monorail_beam.009:web:24",
+      "load_bearing_monorail_beam.009:flange:24",
+      "load_bearing_monorail_beam.009:web:36",
+      "load_bearing_monorail_beam.009:flange:36"
+    ],
+    "bounds_m": [
+      [
+        0.0,
+        -1.3597902059555054,
+        -1.7999999523162842
+      ],
+      [
+        24.023038864135742,
+        1.2000000476837158,
+        0.003999991808086634
+      ]
+    ],
+    "ports_m_radians": {
+      "in": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "yaw": 0,
+        "pitch": 0.0,
+        "curvature": 0.0
+      },
+      "out": {
+        "position": [
+          23.99904001771918,
+          -0.16003015224014164,
+          0.0
+        ],
+        "yaw": -0.02,
+        "pitch": 0.0,
+        "curvature": -0.0016666666666666668
+      }
+    },
+    "rig": "single root, static bind pose",
+    "staticprop": true,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "triangles_lod1": 480,
+    "triangles_lod2": 312,
+    "material_count": 3,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 2720,
+    "triangles_lod0_previous_v07_1": 2720
+  },
+  {
+    "name": "gr_track_transition_out_r1200_l_24m_v07",
+    "source_collection": "gr_track_transition_out_R1200_L_24m_v06",
+    "qc": "modelsrc/gr_track_transition_out_r1200_l_24m_v07/gr_track_transition_out_r1200_l_24m_v07.qc",
+    "model": "models/groennerland/railway_v07/gr_track_transition_out_r1200_l_24m_v07.mdl",
+    "mesh_parts": [
+      "part_00"
+    ],
+    "triangles_lod0": 816,
+    "collision_convex_islands": 8,
+    "collision_parts": [
+      "load_bearing_monorail_beam.014:web:0",
+      "load_bearing_monorail_beam.014:flange:0",
+      "load_bearing_monorail_beam.014:web:12",
+      "load_bearing_monorail_beam.014:flange:12",
+      "load_bearing_monorail_beam.014:web:24",
+      "load_bearing_monorail_beam.014:flange:24",
+      "load_bearing_monorail_beam.014:web:36",
+      "load_bearing_monorail_beam.014:flange:36"
+    ],
+    "bounds_m": [
+      [
+        0.0,
+        -1.2000000476837158,
+        -1.7999999523162842
+      ],
+      [
+        24.01136016845703,
+        1.359920859336853,
+        0.003999991808086634
+      ]
+    ],
+    "ports_m_radians": {
+      "in": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "yaw": 0,
+        "pitch": 0.0,
+        "curvature": 0.0008333333333333334
+      },
+      "out": {
+        "position": [
+          23.9993601776613,
+          0.15998081101923833,
+          0.0
+        ],
+        "yaw": 0.01,
+        "pitch": 0.0,
+        "curvature": 0.0
+      }
+    },
+    "rig": "single root, static bind pose",
+    "staticprop": true,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "triangles_lod1": 480,
+    "triangles_lod2": 312,
+    "material_count": 3,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 2720,
+    "triangles_lod0_previous_v07_1": 2720
+  },
+  {
+    "name": "gr_track_transition_out_r1200_r_24m_v07",
+    "source_collection": "gr_track_transition_out_R1200_R_24m_v06",
+    "qc": "modelsrc/gr_track_transition_out_r1200_r_24m_v07/gr_track_transition_out_r1200_r_24m_v07.qc",
+    "model": "models/groennerland/railway_v07/gr_track_transition_out_r1200_r_24m_v07.mdl",
+    "mesh_parts": [
+      "part_00"
+    ],
+    "triangles_lod0": 816,
+    "collision_convex_islands": 8,
+    "collision_parts": [
+      "load_bearing_monorail_beam.018:web:0",
+      "load_bearing_monorail_beam.018:flange:0",
+      "load_bearing_monorail_beam.018:web:12",
+      "load_bearing_monorail_beam.018:flange:12",
+      "load_bearing_monorail_beam.018:web:24",
+      "load_bearing_monorail_beam.018:flange:24",
+      "load_bearing_monorail_beam.018:web:36",
+      "load_bearing_monorail_beam.018:flange:36"
+    ],
+    "bounds_m": [
+      [
+        0.0,
+        -1.359920859336853,
+        -1.7999999523162842
+      ],
+      [
+        24.01136016845703,
+        1.2000000476837158,
+        0.003999991808086634
+      ]
+    ],
+    "ports_m_radians": {
+      "in": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "yaw": 0,
+        "pitch": 0.0,
+        "curvature": -0.0008333333333333334
+      },
+      "out": {
+        "position": [
+          23.9993601776613,
+          -0.15998081101923833,
+          0.0
+        ],
+        "yaw": -0.01,
+        "pitch": 0.0,
+        "curvature": 0.0
+      }
+    },
+    "rig": "single root, static bind pose",
+    "staticprop": true,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "triangles_lod1": 480,
+    "triangles_lod2": 312,
+    "material_count": 3,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 2720,
+    "triangles_lod0_previous_v07_1": 2720
+  },
+  {
+    "name": "gr_track_transition_out_r600_l_24m_v07",
+    "source_collection": "gr_track_transition_out_R600_L_24m_v06",
+    "qc": "modelsrc/gr_track_transition_out_r600_l_24m_v07/gr_track_transition_out_r600_l_24m_v07.qc",
+    "model": "models/groennerland/railway_v07/gr_track_transition_out_r600_l_24m_v07.mdl",
+    "mesh_parts": [
+      "part_00"
+    ],
+    "triangles_lod0": 816,
+    "collision_convex_islands": 8,
+    "collision_parts": [
+      "load_bearing_monorail_beam.006:web:0",
+      "load_bearing_monorail_beam.006:flange:0",
+      "load_bearing_monorail_beam.006:web:12",
+      "load_bearing_monorail_beam.006:flange:12",
+      "load_bearing_monorail_beam.006:web:24",
+      "load_bearing_monorail_beam.006:flange:24",
+      "load_bearing_monorail_beam.006:web:36",
+      "load_bearing_monorail_beam.006:flange:36"
+    ],
+    "bounds_m": [
+      [
+        0.0,
+        -1.2000000476837158,
+        -1.7999999523162842
+      ],
+      [
+        24.021438598632812,
+        1.5197107791900635,
+        0.003999991808086634
+      ]
+    ],
+    "ports_m_radians": {
+      "in": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "yaw": 0,
+        "pitch": 0.0,
+        "curvature": 0.0016666666666666668
+      },
+      "out": {
+        "position": [
+          23.997440759382645,
+          0.3199506549977813,
+          0.0
+        ],
+        "yaw": 0.02,
+        "pitch": 0.0,
+        "curvature": 0.0
+      }
+    },
+    "rig": "single root, static bind pose",
+    "staticprop": true,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "triangles_lod1": 480,
+    "triangles_lod2": 312,
+    "material_count": 3,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 2720,
+    "triangles_lod0_previous_v07_1": 2720
+  },
+  {
+    "name": "gr_track_transition_out_r600_r_24m_v07",
+    "source_collection": "gr_track_transition_out_R600_R_24m_v06",
+    "qc": "modelsrc/gr_track_transition_out_r600_r_24m_v07/gr_track_transition_out_r600_r_24m_v07.qc",
+    "model": "models/groennerland/railway_v07/gr_track_transition_out_r600_r_24m_v07.mdl",
+    "mesh_parts": [
+      "part_00"
+    ],
+    "triangles_lod0": 816,
+    "collision_convex_islands": 8,
+    "collision_parts": [
+      "load_bearing_monorail_beam.010:web:0",
+      "load_bearing_monorail_beam.010:flange:0",
+      "load_bearing_monorail_beam.010:web:12",
+      "load_bearing_monorail_beam.010:flange:12",
+      "load_bearing_monorail_beam.010:web:24",
+      "load_bearing_monorail_beam.010:flange:24",
+      "load_bearing_monorail_beam.010:web:36",
+      "load_bearing_monorail_beam.010:flange:36"
+    ],
+    "bounds_m": [
+      [
+        0.0,
+        -1.5197107791900635,
+        -1.7999999523162842
+      ],
+      [
+        24.021438598632812,
+        1.2000000476837158,
+        0.003999991808086634
+      ]
+    ],
+    "ports_m_radians": {
+      "in": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "yaw": 0,
+        "pitch": 0.0,
+        "curvature": -0.0016666666666666668
+      },
+      "out": {
+        "position": [
+          23.997440759382645,
+          -0.3199506549977813,
+          0.0
+        ],
+        "yaw": -0.02,
+        "pitch": 0.0,
+        "curvature": 0.0
+      }
+    },
+    "rig": "single root, static bind pose",
+    "staticprop": true,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "triangles_lod1": 480,
+    "triangles_lod2": 312,
+    "material_count": 3,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 2720,
+    "triangles_lod0_previous_v07_1": 2720
+  },
+  {
+    "name": "gr_transfer_switch_l_diverge_v07",
+    "source_collection": "gr_transfer_switch_L_diverge_v06",
+    "qc": "modelsrc/gr_transfer_switch_l_diverge_v07/gr_transfer_switch_l_diverge_v07.qc",
+    "model": "models/groennerland/railway_v07/gr_transfer_switch_l_diverge_v07.mdl",
+    "mesh_parts": [
+      "part_00"
+    ],
+    "triangles_lod0": 10504,
+    "collision_convex_islands": 84,
+    "collision_parts": [
+      "load_bearing_monorail_beam.033:web:0",
+      "load_bearing_monorail_beam.033:flange:0",
+      "load_bearing_monorail_beam.033:web:12",
+      "load_bearing_monorail_beam.033:flange:12",
+      "load_bearing_monorail_beam.033:web:24",
+      "load_bearing_monorail_beam.033:flange:24",
+      "load_bearing_monorail_beam.033:web:36",
+      "load_bearing_monorail_beam.033:flange:36",
+      "load_bearing_monorail_beam.033:web:48",
+      "load_bearing_monorail_beam.033:flange:48",
+      "load_bearing_monorail_beam.034:web:0",
+      "load_bearing_monorail_beam.034:flange:0",
+      "load_bearing_monorail_beam.034:web:12",
+      "load_bearing_monorail_beam.034:flange:12",
+      "load_bearing_monorail_beam.034:web:24",
+      "load_bearing_monorail_beam.034:flange:24",
+      "load_bearing_monorail_beam.034:web:36",
+      "load_bearing_monorail_beam.034:flange:36",
+      "load_bearing_monorail_beam.034:web:48",
+      "load_bearing_monorail_beam.034:flange:48",
+      "load_bearing_monorail_beam.035:web:0",
+      "load_bearing_monorail_beam.035:flange:0",
+      "load_bearing_monorail_beam.035:web:12",
+      "load_bearing_monorail_beam.035:flange:12",
+      "load_bearing_monorail_beam.035:web:24",
+      "load_bearing_monorail_beam.035:flange:24",
+      "load_bearing_monorail_beam.035:web:36",
+      "load_bearing_monorail_beam.035:flange:36",
+      "load_bearing_monorail_beam.035:web:48",
+      "load_bearing_monorail_beam.035:flange:48",
+      "load_bearing_monorail_beam.036:web:0",
+      "load_bearing_monorail_beam.036:flange:0",
+      "load_bearing_monorail_beam.036:web:12",
+      "load_bearing_monorail_beam.036:flange:12",
+      "load_bearing_monorail_beam.036:web:24",
+      "load_bearing_monorail_beam.036:flange:24",
+      "load_bearing_monorail_beam.036:web:36",
+      "load_bearing_monorail_beam.036:flange:36",
+      "load_bearing_monorail_beam.036:web:48",
+      "load_bearing_monorail_beam.036:flange:48",
+      "load_bearing_monorail_beam.037:web:0",
+      "load_bearing_monorail_beam.037:flange:0",
+      "load_bearing_monorail_beam.037:web:12",
+      "load_bearing_monorail_beam.037:flange:12",
+      "load_bearing_monorail_beam.037:web:24",
+      "load_bearing_monorail_beam.037:flange:24",
+      "load_bearing_monorail_beam.037:web:36",
+      "load_bearing_monorail_beam.037:flange:36",
+      "load_bearing_monorail_beam.037:web:48",
+      "load_bearing_monorail_beam.037:flange:48",
+      "load_bearing_monorail_beam.038:web:0",
+      "load_bearing_monorail_beam.038:flange:0",
+      "load_bearing_monorail_beam.038:web:12",
+      "load_bearing_monorail_beam.038:flange:12",
+      "load_bearing_monorail_beam.038:web:24",
+      "load_bearing_monorail_beam.038:flange:24",
+      "load_bearing_monorail_beam.038:web:36",
+      "load_bearing_monorail_beam.038:flange:36",
+      "load_bearing_monorail_beam.038:web:48",
+      "load_bearing_monorail_beam.038:flange:48",
+      "switch_fixed_torsion_frame.012",
+      "switch_support_column.006",
+      "switch_support_foot.006",
+      "switch_fixed_torsion_frame.013",
+      "switch_fixed_torsion_frame.014",
+      "switch_support_column.007",
+      "switch_support_foot.007",
+      "switch_fixed_torsion_frame.015",
+      "switch_fixed_torsion_frame.016",
+      "switch_support_column.008",
+      "switch_support_foot.008",
+      "switch_fixed_torsion_frame.017",
+      "switch_fixed_torsion_frame.018",
+      "switch_support_column.009",
+      "switch_support_foot.009",
+      "switch_fixed_torsion_frame.019",
+      "switch_fixed_torsion_frame.020",
+      "switch_support_column.010",
+      "switch_support_foot.010",
+      "switch_fixed_torsion_frame.021",
+      "switch_fixed_torsion_frame.022",
+      "switch_support_column.011",
+      "switch_support_foot.011",
+      "switch_fixed_torsion_frame.023"
+    ],
+    "bounds_m": [
+      [
+        0.0,
+        -3.3999996185302734,
+        -8.0
+      ],
+      [
+        180.22500610351562,
+        14.399999618530273,
+        1.1100000143051147
+      ]
+    ],
+    "ports_m_radians": {
+      "in": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "yaw": 0,
+        "pitch": 0,
+        "curvature": 0,
+        "active": true
+      },
+      "out_straight": {
+        "position": [
+          180,
+          0,
+          0
+        ],
+        "yaw": 0,
+        "pitch": 0,
+        "curvature": 0,
+        "active": false
+      },
+      "out_diverge": {
+        "position": [
+          179.57501134963024,
+          10.387005888922884,
+          0
+        ],
+        "yaw": 0.11555555555555515,
+        "pitch": 0,
+        "curvature": 0.0,
+        "active": true
+      }
+    },
+    "rig": "single root, static bind pose",
+    "staticprop": true,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "mutually_exclusive_group": "switch_L",
+    "active_route": "diverge",
+    "triangles_lod1": 5208,
+    "triangles_lod2": 3864,
+    "material_count": 5,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 29880,
+    "triangles_lod0_previous_v07_1": 29880
+  },
+  {
+    "name": "gr_transfer_switch_l_straight_v07",
+    "source_collection": "gr_transfer_switch_L_straight_v06",
+    "qc": "modelsrc/gr_transfer_switch_l_straight_v07/gr_transfer_switch_l_straight_v07.qc",
+    "model": "models/groennerland/railway_v07/gr_transfer_switch_l_straight_v07.mdl",
+    "mesh_parts": [
+      "part_00"
+    ],
+    "triangles_lod0": 5128,
+    "collision_convex_islands": 84,
+    "collision_parts": [
+      "load_bearing_monorail_beam.027:web:0",
+      "load_bearing_monorail_beam.027:flange:0",
+      "load_bearing_monorail_beam.027:web:12",
+      "load_bearing_monorail_beam.027:flange:12",
+      "load_bearing_monorail_beam.027:web:24",
+      "load_bearing_monorail_beam.027:flange:24",
+      "load_bearing_monorail_beam.027:web:36",
+      "load_bearing_monorail_beam.027:flange:36",
+      "load_bearing_monorail_beam.027:web:48",
+      "load_bearing_monorail_beam.027:flange:48",
+      "load_bearing_monorail_beam.028:web:0",
+      "load_bearing_monorail_beam.028:flange:0",
+      "load_bearing_monorail_beam.028:web:12",
+      "load_bearing_monorail_beam.028:flange:12",
+      "load_bearing_monorail_beam.028:web:24",
+      "load_bearing_monorail_beam.028:flange:24",
+      "load_bearing_monorail_beam.028:web:36",
+      "load_bearing_monorail_beam.028:flange:36",
+      "load_bearing_monorail_beam.028:web:48",
+      "load_bearing_monorail_beam.028:flange:48",
+      "load_bearing_monorail_beam.029:web:0",
+      "load_bearing_monorail_beam.029:flange:0",
+      "load_bearing_monorail_beam.029:web:12",
+      "load_bearing_monorail_beam.029:flange:12",
+      "load_bearing_monorail_beam.029:web:24",
+      "load_bearing_monorail_beam.029:flange:24",
+      "load_bearing_monorail_beam.029:web:36",
+      "load_bearing_monorail_beam.029:flange:36",
+      "load_bearing_monorail_beam.029:web:48",
+      "load_bearing_monorail_beam.029:flange:48",
+      "load_bearing_monorail_beam.030:web:0",
+      "load_bearing_monorail_beam.030:flange:0",
+      "load_bearing_monorail_beam.030:web:12",
+      "load_bearing_monorail_beam.030:flange:12",
+      "load_bearing_monorail_beam.030:web:24",
+      "load_bearing_monorail_beam.030:flange:24",
+      "load_bearing_monorail_beam.030:web:36",
+      "load_bearing_monorail_beam.030:flange:36",
+      "load_bearing_monorail_beam.030:web:48",
+      "load_bearing_monorail_beam.030:flange:48",
+      "load_bearing_monorail_beam.031:web:0",
+      "load_bearing_monorail_beam.031:flange:0",
+      "load_bearing_monorail_beam.031:web:12",
+      "load_bearing_monorail_beam.031:flange:12",
+      "load_bearing_monorail_beam.031:web:24",
+      "load_bearing_monorail_beam.031:flange:24",
+      "load_bearing_monorail_beam.031:web:36",
+      "load_bearing_monorail_beam.031:flange:36",
+      "load_bearing_monorail_beam.031:web:48",
+      "load_bearing_monorail_beam.031:flange:48",
+      "load_bearing_monorail_beam.032:web:0",
+      "load_bearing_monorail_beam.032:flange:0",
+      "load_bearing_monorail_beam.032:web:12",
+      "load_bearing_monorail_beam.032:flange:12",
+      "load_bearing_monorail_beam.032:web:24",
+      "load_bearing_monorail_beam.032:flange:24",
+      "load_bearing_monorail_beam.032:web:36",
+      "load_bearing_monorail_beam.032:flange:36",
+      "load_bearing_monorail_beam.032:web:48",
+      "load_bearing_monorail_beam.032:flange:48",
+      "switch_fixed_torsion_frame",
+      "switch_support_column",
+      "switch_support_foot",
+      "switch_fixed_torsion_frame.001",
+      "switch_fixed_torsion_frame.002",
+      "switch_support_column.001",
+      "switch_support_foot.001",
+      "switch_fixed_torsion_frame.003",
+      "switch_fixed_torsion_frame.004",
+      "switch_support_column.002",
+      "switch_support_foot.002",
+      "switch_fixed_torsion_frame.005",
+      "switch_fixed_torsion_frame.006",
+      "switch_support_column.003",
+      "switch_support_foot.003",
+      "switch_fixed_torsion_frame.007",
+      "switch_fixed_torsion_frame.008",
+      "switch_support_column.004",
+      "switch_support_foot.004",
+      "switch_fixed_torsion_frame.009",
+      "switch_fixed_torsion_frame.010",
+      "switch_support_column.005",
+      "switch_support_foot.005",
+      "switch_fixed_torsion_frame.011"
+    ],
+    "bounds_m": [
+      [
+        0.0,
+        -3.3999996185302734,
+        -8.0
+      ],
+      [
+        180.22500610351562,
+        14.399999618530273,
+        1.1100000143051147
+      ]
+    ],
+    "ports_m_radians": {
+      "in": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "yaw": 0,
+        "pitch": 0,
+        "curvature": 0,
+        "active": true
+      },
+      "out_straight": {
+        "position": [
+          180,
+          0,
+          0
+        ],
+        "yaw": 0,
+        "pitch": 0,
+        "curvature": 0,
+        "active": true
+      },
+      "out_diverge": {
+        "position": [
+          179.57501134963024,
+          10.387005888922884,
+          0
+        ],
+        "yaw": 0.11555555555555515,
+        "pitch": 0,
+        "curvature": 0.0,
+        "active": false
+      }
+    },
+    "rig": "single root, static bind pose",
+    "staticprop": true,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "mutually_exclusive_group": "switch_L",
+    "active_route": "straight",
+    "triangles_lod1": 2184,
+    "triangles_lod2": 2184,
+    "material_count": 5,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 29880,
+    "triangles_lod0_previous_v07_1": 29880
+  },
+  {
+    "name": "gr_transfer_switch_r_diverge_v07",
+    "source_collection": "gr_transfer_switch_R_diverge_v06",
+    "qc": "modelsrc/gr_transfer_switch_r_diverge_v07/gr_transfer_switch_r_diverge_v07.qc",
+    "model": "models/groennerland/railway_v07/gr_transfer_switch_r_diverge_v07.mdl",
+    "mesh_parts": [
+      "part_00"
+    ],
+    "triangles_lod0": 10504,
+    "collision_convex_islands": 84,
+    "collision_parts": [
+      "load_bearing_monorail_beam.045:web:0",
+      "load_bearing_monorail_beam.045:flange:0",
+      "load_bearing_monorail_beam.045:web:12",
+      "load_bearing_monorail_beam.045:flange:12",
+      "load_bearing_monorail_beam.045:web:24",
+      "load_bearing_monorail_beam.045:flange:24",
+      "load_bearing_monorail_beam.045:web:36",
+      "load_bearing_monorail_beam.045:flange:36",
+      "load_bearing_monorail_beam.045:web:48",
+      "load_bearing_monorail_beam.045:flange:48",
+      "load_bearing_monorail_beam.046:web:0",
+      "load_bearing_monorail_beam.046:flange:0",
+      "load_bearing_monorail_beam.046:web:12",
+      "load_bearing_monorail_beam.046:flange:12",
+      "load_bearing_monorail_beam.046:web:24",
+      "load_bearing_monorail_beam.046:flange:24",
+      "load_bearing_monorail_beam.046:web:36",
+      "load_bearing_monorail_beam.046:flange:36",
+      "load_bearing_monorail_beam.046:web:48",
+      "load_bearing_monorail_beam.046:flange:48",
+      "load_bearing_monorail_beam.047:web:0",
+      "load_bearing_monorail_beam.047:flange:0",
+      "load_bearing_monorail_beam.047:web:12",
+      "load_bearing_monorail_beam.047:flange:12",
+      "load_bearing_monorail_beam.047:web:24",
+      "load_bearing_monorail_beam.047:flange:24",
+      "load_bearing_monorail_beam.047:web:36",
+      "load_bearing_monorail_beam.047:flange:36",
+      "load_bearing_monorail_beam.047:web:48",
+      "load_bearing_monorail_beam.047:flange:48",
+      "load_bearing_monorail_beam.048:web:0",
+      "load_bearing_monorail_beam.048:flange:0",
+      "load_bearing_monorail_beam.048:web:12",
+      "load_bearing_monorail_beam.048:flange:12",
+      "load_bearing_monorail_beam.048:web:24",
+      "load_bearing_monorail_beam.048:flange:24",
+      "load_bearing_monorail_beam.048:web:36",
+      "load_bearing_monorail_beam.048:flange:36",
+      "load_bearing_monorail_beam.048:web:48",
+      "load_bearing_monorail_beam.048:flange:48",
+      "load_bearing_monorail_beam.049:web:0",
+      "load_bearing_monorail_beam.049:flange:0",
+      "load_bearing_monorail_beam.049:web:12",
+      "load_bearing_monorail_beam.049:flange:12",
+      "load_bearing_monorail_beam.049:web:24",
+      "load_bearing_monorail_beam.049:flange:24",
+      "load_bearing_monorail_beam.049:web:36",
+      "load_bearing_monorail_beam.049:flange:36",
+      "load_bearing_monorail_beam.049:web:48",
+      "load_bearing_monorail_beam.049:flange:48",
+      "load_bearing_monorail_beam.050:web:0",
+      "load_bearing_monorail_beam.050:flange:0",
+      "load_bearing_monorail_beam.050:web:12",
+      "load_bearing_monorail_beam.050:flange:12",
+      "load_bearing_monorail_beam.050:web:24",
+      "load_bearing_monorail_beam.050:flange:24",
+      "load_bearing_monorail_beam.050:web:36",
+      "load_bearing_monorail_beam.050:flange:36",
+      "load_bearing_monorail_beam.050:web:48",
+      "load_bearing_monorail_beam.050:flange:48",
+      "switch_fixed_torsion_frame.036",
+      "switch_support_column.018",
+      "switch_support_foot.018",
+      "switch_fixed_torsion_frame.037",
+      "switch_fixed_torsion_frame.038",
+      "switch_support_column.019",
+      "switch_support_foot.019",
+      "switch_fixed_torsion_frame.039",
+      "switch_fixed_torsion_frame.040",
+      "switch_support_column.020",
+      "switch_support_foot.020",
+      "switch_fixed_torsion_frame.041",
+      "switch_fixed_torsion_frame.042",
+      "switch_support_column.021",
+      "switch_support_foot.021",
+      "switch_fixed_torsion_frame.043",
+      "switch_fixed_torsion_frame.044",
+      "switch_support_column.022",
+      "switch_support_foot.022",
+      "switch_fixed_torsion_frame.045",
+      "switch_fixed_torsion_frame.046",
+      "switch_support_column.023",
+      "switch_support_foot.023",
+      "switch_fixed_torsion_frame.047"
+    ],
+    "bounds_m": [
+      [
+        0.0,
+        -14.399999618530273,
+        -8.0
+      ],
+      [
+        180.22500610351562,
+        3.3999996185302734,
+        1.1100000143051147
+      ]
+    ],
+    "ports_m_radians": {
+      "in": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "yaw": 0,
+        "pitch": 0,
+        "curvature": 0,
+        "active": true
+      },
+      "out_straight": {
+        "position": [
+          180,
+          0,
+          0
+        ],
+        "yaw": 0,
+        "pitch": 0,
+        "curvature": 0,
+        "active": false
+      },
+      "out_diverge": {
+        "position": [
+          179.57501134963024,
+          -10.387005888922884,
+          0
+        ],
+        "yaw": -0.11555555555555515,
+        "pitch": 0,
+        "curvature": -0.0,
+        "active": true
+      }
+    },
+    "rig": "single root, static bind pose",
+    "staticprop": true,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "mutually_exclusive_group": "switch_R",
+    "active_route": "diverge",
+    "triangles_lod1": 5208,
+    "triangles_lod2": 3864,
+    "material_count": 5,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 29880,
+    "triangles_lod0_previous_v07_1": 29880
+  },
+  {
+    "name": "gr_transfer_switch_r_straight_v07",
+    "source_collection": "gr_transfer_switch_R_straight_v06",
+    "qc": "modelsrc/gr_transfer_switch_r_straight_v07/gr_transfer_switch_r_straight_v07.qc",
+    "model": "models/groennerland/railway_v07/gr_transfer_switch_r_straight_v07.mdl",
+    "mesh_parts": [
+      "part_00"
+    ],
+    "triangles_lod0": 5128,
+    "collision_convex_islands": 84,
+    "collision_parts": [
+      "load_bearing_monorail_beam.039:web:0",
+      "load_bearing_monorail_beam.039:flange:0",
+      "load_bearing_monorail_beam.039:web:12",
+      "load_bearing_monorail_beam.039:flange:12",
+      "load_bearing_monorail_beam.039:web:24",
+      "load_bearing_monorail_beam.039:flange:24",
+      "load_bearing_monorail_beam.039:web:36",
+      "load_bearing_monorail_beam.039:flange:36",
+      "load_bearing_monorail_beam.039:web:48",
+      "load_bearing_monorail_beam.039:flange:48",
+      "load_bearing_monorail_beam.040:web:0",
+      "load_bearing_monorail_beam.040:flange:0",
+      "load_bearing_monorail_beam.040:web:12",
+      "load_bearing_monorail_beam.040:flange:12",
+      "load_bearing_monorail_beam.040:web:24",
+      "load_bearing_monorail_beam.040:flange:24",
+      "load_bearing_monorail_beam.040:web:36",
+      "load_bearing_monorail_beam.040:flange:36",
+      "load_bearing_monorail_beam.040:web:48",
+      "load_bearing_monorail_beam.040:flange:48",
+      "load_bearing_monorail_beam.041:web:0",
+      "load_bearing_monorail_beam.041:flange:0",
+      "load_bearing_monorail_beam.041:web:12",
+      "load_bearing_monorail_beam.041:flange:12",
+      "load_bearing_monorail_beam.041:web:24",
+      "load_bearing_monorail_beam.041:flange:24",
+      "load_bearing_monorail_beam.041:web:36",
+      "load_bearing_monorail_beam.041:flange:36",
+      "load_bearing_monorail_beam.041:web:48",
+      "load_bearing_monorail_beam.041:flange:48",
+      "load_bearing_monorail_beam.042:web:0",
+      "load_bearing_monorail_beam.042:flange:0",
+      "load_bearing_monorail_beam.042:web:12",
+      "load_bearing_monorail_beam.042:flange:12",
+      "load_bearing_monorail_beam.042:web:24",
+      "load_bearing_monorail_beam.042:flange:24",
+      "load_bearing_monorail_beam.042:web:36",
+      "load_bearing_monorail_beam.042:flange:36",
+      "load_bearing_monorail_beam.042:web:48",
+      "load_bearing_monorail_beam.042:flange:48",
+      "load_bearing_monorail_beam.043:web:0",
+      "load_bearing_monorail_beam.043:flange:0",
+      "load_bearing_monorail_beam.043:web:12",
+      "load_bearing_monorail_beam.043:flange:12",
+      "load_bearing_monorail_beam.043:web:24",
+      "load_bearing_monorail_beam.043:flange:24",
+      "load_bearing_monorail_beam.043:web:36",
+      "load_bearing_monorail_beam.043:flange:36",
+      "load_bearing_monorail_beam.043:web:48",
+      "load_bearing_monorail_beam.043:flange:48",
+      "load_bearing_monorail_beam.044:web:0",
+      "load_bearing_monorail_beam.044:flange:0",
+      "load_bearing_monorail_beam.044:web:12",
+      "load_bearing_monorail_beam.044:flange:12",
+      "load_bearing_monorail_beam.044:web:24",
+      "load_bearing_monorail_beam.044:flange:24",
+      "load_bearing_monorail_beam.044:web:36",
+      "load_bearing_monorail_beam.044:flange:36",
+      "load_bearing_monorail_beam.044:web:48",
+      "load_bearing_monorail_beam.044:flange:48",
+      "switch_fixed_torsion_frame.024",
+      "switch_support_column.012",
+      "switch_support_foot.012",
+      "switch_fixed_torsion_frame.025",
+      "switch_fixed_torsion_frame.026",
+      "switch_support_column.013",
+      "switch_support_foot.013",
+      "switch_fixed_torsion_frame.027",
+      "switch_fixed_torsion_frame.028",
+      "switch_support_column.014",
+      "switch_support_foot.014",
+      "switch_fixed_torsion_frame.029",
+      "switch_fixed_torsion_frame.030",
+      "switch_support_column.015",
+      "switch_support_foot.015",
+      "switch_fixed_torsion_frame.031",
+      "switch_fixed_torsion_frame.032",
+      "switch_support_column.016",
+      "switch_support_foot.016",
+      "switch_fixed_torsion_frame.033",
+      "switch_fixed_torsion_frame.034",
+      "switch_support_column.017",
+      "switch_support_foot.017",
+      "switch_fixed_torsion_frame.035"
+    ],
+    "bounds_m": [
+      [
+        0.0,
+        -14.399999618530273,
+        -8.0
+      ],
+      [
+        180.22500610351562,
+        3.3999996185302734,
+        1.1100000143051147
+      ]
+    ],
+    "ports_m_radians": {
+      "in": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "yaw": 0,
+        "pitch": 0,
+        "curvature": 0,
+        "active": true
+      },
+      "out_straight": {
+        "position": [
+          180,
+          0,
+          0
+        ],
+        "yaw": 0,
+        "pitch": 0,
+        "curvature": 0,
+        "active": true
+      },
+      "out_diverge": {
+        "position": [
+          179.57501134963024,
+          -10.387005888922884,
+          0
+        ],
+        "yaw": -0.11555555555555515,
+        "pitch": 0,
+        "curvature": -0.0,
+        "active": false
+      }
+    },
+    "rig": "single root, static bind pose",
+    "staticprop": true,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "mutually_exclusive_group": "switch_R",
+    "active_route": "straight",
+    "triangles_lod1": 2184,
+    "triangles_lod2": 2184,
+    "material_count": 5,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 29880,
+    "triangles_lod0_previous_v07_1": 29880
+  },
+  {
+    "name": "gr_transfer_switch_y_left_v07",
+    "source_collection": "gr_transfer_switch_Y_left_v06",
+    "qc": "modelsrc/gr_transfer_switch_y_left_v07/gr_transfer_switch_y_left_v07.qc",
+    "model": "models/groennerland/railway_v07/gr_transfer_switch_y_left_v07.mdl",
+    "mesh_parts": [
+      "part_00"
+    ],
+    "triangles_lod0": 10504,
+    "collision_convex_islands": 84,
+    "collision_parts": [
+      "load_bearing_monorail_beam.051:web:0",
+      "load_bearing_monorail_beam.051:flange:0",
+      "load_bearing_monorail_beam.051:web:12",
+      "load_bearing_monorail_beam.051:flange:12",
+      "load_bearing_monorail_beam.051:web:24",
+      "load_bearing_monorail_beam.051:flange:24",
+      "load_bearing_monorail_beam.051:web:36",
+      "load_bearing_monorail_beam.051:flange:36",
+      "load_bearing_monorail_beam.051:web:48",
+      "load_bearing_monorail_beam.051:flange:48",
+      "load_bearing_monorail_beam.052:web:0",
+      "load_bearing_monorail_beam.052:flange:0",
+      "load_bearing_monorail_beam.052:web:12",
+      "load_bearing_monorail_beam.052:flange:12",
+      "load_bearing_monorail_beam.052:web:24",
+      "load_bearing_monorail_beam.052:flange:24",
+      "load_bearing_monorail_beam.052:web:36",
+      "load_bearing_monorail_beam.052:flange:36",
+      "load_bearing_monorail_beam.052:web:48",
+      "load_bearing_monorail_beam.052:flange:48",
+      "load_bearing_monorail_beam.053:web:0",
+      "load_bearing_monorail_beam.053:flange:0",
+      "load_bearing_monorail_beam.053:web:12",
+      "load_bearing_monorail_beam.053:flange:12",
+      "load_bearing_monorail_beam.053:web:24",
+      "load_bearing_monorail_beam.053:flange:24",
+      "load_bearing_monorail_beam.053:web:36",
+      "load_bearing_monorail_beam.053:flange:36",
+      "load_bearing_monorail_beam.053:web:48",
+      "load_bearing_monorail_beam.053:flange:48",
+      "load_bearing_monorail_beam.054:web:0",
+      "load_bearing_monorail_beam.054:flange:0",
+      "load_bearing_monorail_beam.054:web:12",
+      "load_bearing_monorail_beam.054:flange:12",
+      "load_bearing_monorail_beam.054:web:24",
+      "load_bearing_monorail_beam.054:flange:24",
+      "load_bearing_monorail_beam.054:web:36",
+      "load_bearing_monorail_beam.054:flange:36",
+      "load_bearing_monorail_beam.054:web:48",
+      "load_bearing_monorail_beam.054:flange:48",
+      "load_bearing_monorail_beam.055:web:0",
+      "load_bearing_monorail_beam.055:flange:0",
+      "load_bearing_monorail_beam.055:web:12",
+      "load_bearing_monorail_beam.055:flange:12",
+      "load_bearing_monorail_beam.055:web:24",
+      "load_bearing_monorail_beam.055:flange:24",
+      "load_bearing_monorail_beam.055:web:36",
+      "load_bearing_monorail_beam.055:flange:36",
+      "load_bearing_monorail_beam.055:web:48",
+      "load_bearing_monorail_beam.055:flange:48",
+      "load_bearing_monorail_beam.056:web:0",
+      "load_bearing_monorail_beam.056:flange:0",
+      "load_bearing_monorail_beam.056:web:12",
+      "load_bearing_monorail_beam.056:flange:12",
+      "load_bearing_monorail_beam.056:web:24",
+      "load_bearing_monorail_beam.056:flange:24",
+      "load_bearing_monorail_beam.056:web:36",
+      "load_bearing_monorail_beam.056:flange:36",
+      "load_bearing_monorail_beam.056:web:48",
+      "load_bearing_monorail_beam.056:flange:48",
+      "switch_fixed_torsion_frame.048",
+      "switch_support_column.024",
+      "switch_support_foot.024",
+      "switch_fixed_torsion_frame.049",
+      "switch_fixed_torsion_frame.050",
+      "switch_support_column.025",
+      "switch_support_foot.025",
+      "switch_fixed_torsion_frame.051",
+      "switch_fixed_torsion_frame.052",
+      "switch_support_column.026",
+      "switch_support_foot.026",
+      "switch_fixed_torsion_frame.053",
+      "switch_fixed_torsion_frame.054",
+      "switch_support_column.027",
+      "switch_support_foot.027",
+      "switch_fixed_torsion_frame.055",
+      "switch_fixed_torsion_frame.056",
+      "switch_support_column.028",
+      "switch_support_foot.028",
+      "switch_fixed_torsion_frame.057",
+      "switch_fixed_torsion_frame.058",
+      "switch_support_column.029",
+      "switch_support_foot.029",
+      "switch_fixed_torsion_frame.059"
+    ],
+    "bounds_m": [
+      [
+        0.0,
+        -14.399999618530273,
+        -8.0
+      ],
+      [
+        180.0,
+        14.399999618530273,
+        1.1100000143051147
+      ]
+    ],
+    "ports_m_radians": {
+      "in": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "yaw": 0,
+        "pitch": 0,
+        "curvature": 0,
+        "active": true
+      },
+      "out_left": {
+        "position": [
+          179.57501134963024,
+          10.387005888922884,
+          0
+        ],
+        "yaw": 0.11555555555555515,
+        "pitch": 0,
+        "curvature": 0.0,
+        "active": true
+      },
+      "out_right": {
+        "position": [
+          179.57501134963024,
+          -10.387005888922884,
+          0
+        ],
+        "yaw": -0.11555555555555515,
+        "pitch": 0,
+        "curvature": -0.0,
+        "active": false
+      }
+    },
+    "rig": "single root, static bind pose",
+    "staticprop": true,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "mutually_exclusive_group": "switch_Y",
+    "active_route": "left",
+    "triangles_lod1": 5208,
+    "triangles_lod2": 3864,
+    "material_count": 5,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 29880,
+    "triangles_lod0_previous_v07_1": 29880
+  },
+  {
+    "name": "gr_transfer_switch_y_right_v07",
+    "source_collection": "gr_transfer_switch_Y_right_v06",
+    "qc": "modelsrc/gr_transfer_switch_y_right_v07/gr_transfer_switch_y_right_v07.qc",
+    "model": "models/groennerland/railway_v07/gr_transfer_switch_y_right_v07.mdl",
+    "mesh_parts": [
+      "part_00"
+    ],
+    "triangles_lod0": 10504,
+    "collision_convex_islands": 84,
+    "collision_parts": [
+      "load_bearing_monorail_beam.057:web:0",
+      "load_bearing_monorail_beam.057:flange:0",
+      "load_bearing_monorail_beam.057:web:12",
+      "load_bearing_monorail_beam.057:flange:12",
+      "load_bearing_monorail_beam.057:web:24",
+      "load_bearing_monorail_beam.057:flange:24",
+      "load_bearing_monorail_beam.057:web:36",
+      "load_bearing_monorail_beam.057:flange:36",
+      "load_bearing_monorail_beam.057:web:48",
+      "load_bearing_monorail_beam.057:flange:48",
+      "load_bearing_monorail_beam.058:web:0",
+      "load_bearing_monorail_beam.058:flange:0",
+      "load_bearing_monorail_beam.058:web:12",
+      "load_bearing_monorail_beam.058:flange:12",
+      "load_bearing_monorail_beam.058:web:24",
+      "load_bearing_monorail_beam.058:flange:24",
+      "load_bearing_monorail_beam.058:web:36",
+      "load_bearing_monorail_beam.058:flange:36",
+      "load_bearing_monorail_beam.058:web:48",
+      "load_bearing_monorail_beam.058:flange:48",
+      "load_bearing_monorail_beam.059:web:0",
+      "load_bearing_monorail_beam.059:flange:0",
+      "load_bearing_monorail_beam.059:web:12",
+      "load_bearing_monorail_beam.059:flange:12",
+      "load_bearing_monorail_beam.059:web:24",
+      "load_bearing_monorail_beam.059:flange:24",
+      "load_bearing_monorail_beam.059:web:36",
+      "load_bearing_monorail_beam.059:flange:36",
+      "load_bearing_monorail_beam.059:web:48",
+      "load_bearing_monorail_beam.059:flange:48",
+      "load_bearing_monorail_beam.060:web:0",
+      "load_bearing_monorail_beam.060:flange:0",
+      "load_bearing_monorail_beam.060:web:12",
+      "load_bearing_monorail_beam.060:flange:12",
+      "load_bearing_monorail_beam.060:web:24",
+      "load_bearing_monorail_beam.060:flange:24",
+      "load_bearing_monorail_beam.060:web:36",
+      "load_bearing_monorail_beam.060:flange:36",
+      "load_bearing_monorail_beam.060:web:48",
+      "load_bearing_monorail_beam.060:flange:48",
+      "load_bearing_monorail_beam.061:web:0",
+      "load_bearing_monorail_beam.061:flange:0",
+      "load_bearing_monorail_beam.061:web:12",
+      "load_bearing_monorail_beam.061:flange:12",
+      "load_bearing_monorail_beam.061:web:24",
+      "load_bearing_monorail_beam.061:flange:24",
+      "load_bearing_monorail_beam.061:web:36",
+      "load_bearing_monorail_beam.061:flange:36",
+      "load_bearing_monorail_beam.061:web:48",
+      "load_bearing_monorail_beam.061:flange:48",
+      "load_bearing_monorail_beam.062:web:0",
+      "load_bearing_monorail_beam.062:flange:0",
+      "load_bearing_monorail_beam.062:web:12",
+      "load_bearing_monorail_beam.062:flange:12",
+      "load_bearing_monorail_beam.062:web:24",
+      "load_bearing_monorail_beam.062:flange:24",
+      "load_bearing_monorail_beam.062:web:36",
+      "load_bearing_monorail_beam.062:flange:36",
+      "load_bearing_monorail_beam.062:web:48",
+      "load_bearing_monorail_beam.062:flange:48",
+      "switch_fixed_torsion_frame.060",
+      "switch_support_column.030",
+      "switch_support_foot.030",
+      "switch_fixed_torsion_frame.061",
+      "switch_fixed_torsion_frame.062",
+      "switch_support_column.031",
+      "switch_support_foot.031",
+      "switch_fixed_torsion_frame.063",
+      "switch_fixed_torsion_frame.064",
+      "switch_support_column.032",
+      "switch_support_foot.032",
+      "switch_fixed_torsion_frame.065",
+      "switch_fixed_torsion_frame.066",
+      "switch_support_column.033",
+      "switch_support_foot.033",
+      "switch_fixed_torsion_frame.067",
+      "switch_fixed_torsion_frame.068",
+      "switch_support_column.034",
+      "switch_support_foot.034",
+      "switch_fixed_torsion_frame.069",
+      "switch_fixed_torsion_frame.070",
+      "switch_support_column.035",
+      "switch_support_foot.035",
+      "switch_fixed_torsion_frame.071"
+    ],
+    "bounds_m": [
+      [
+        0.0,
+        -14.399999618530273,
+        -8.0
+      ],
+      [
+        180.0,
+        14.399999618530273,
+        1.1100000143051147
+      ]
+    ],
+    "ports_m_radians": {
+      "in": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "yaw": 0,
+        "pitch": 0,
+        "curvature": 0,
+        "active": true
+      },
+      "out_left": {
+        "position": [
+          179.57501134963024,
+          10.387005888922884,
+          0
+        ],
+        "yaw": 0.11555555555555515,
+        "pitch": 0,
+        "curvature": 0.0,
+        "active": false
+      },
+      "out_right": {
+        "position": [
+          179.57501134963024,
+          -10.387005888922884,
+          0
+        ],
+        "yaw": -0.11555555555555515,
+        "pitch": 0,
+        "curvature": -0.0,
+        "active": true
+      }
+    },
+    "rig": "single root, static bind pose",
+    "staticprop": true,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "mutually_exclusive_group": "switch_Y",
+    "active_route": "right",
+    "triangles_lod1": 5208,
+    "triangles_lod2": 3864,
+    "material_count": 5,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 29880,
+    "triangles_lod0_previous_v07_1": 29880
+  },
+  {
+    "name": "gr_freight_wagon_v07",
+    "source_collection": "gr_freight_wagon_v06",
+    "qc": "modelsrc/gr_freight_wagon_v07/gr_freight_wagon_v07.qc",
+    "model": "models/groennerland/railway_v07/gr_freight_wagon_v07.mdl",
+    "mesh_parts": [
+      "body_00",
+      "door_port_rear_closed",
+      "door_port_front_closed",
+      "door_starboard_rear_closed",
+      "door_starboard_front_closed"
+    ],
+    "triangles_lod0": 11792,
+    "collision_convex_islands": 47,
+    "collision_parts": [
+      "wagon_spine",
+      "wagon_floor",
+      "bogie_crossmember",
+      "bogie_armoured_cheek",
+      "bogie_removable_panel",
+      "bogie_armoured_cheek.001",
+      "bogie_removable_panel.001",
+      "bogie_crossmember.001",
+      "bogie_armoured_cheek.002",
+      "bogie_removable_panel.002",
+      "bogie_armoured_cheek.003",
+      "bogie_removable_panel.003",
+      "wagon_side_wall",
+      "wagon_side_wall.001",
+      "sliding_door_top_rail",
+      "wagon_sloped_roof_shoulder",
+      "wagon_side_wall.002",
+      "wagon_side_wall.003",
+      "sliding_door_top_rail.001",
+      "wagon_sloped_roof_shoulder.001",
+      "wagon_roof_plate",
+      "wagon_end_wall",
+      "wagon_end_wall.001",
+      "draft_gear",
+      "coupling_head",
+      "draft_gear.001",
+      "coupling_head.001",
+      "sealed_wagon_roof_end",
+      "cargo_door_jamb",
+      "wagon_sealed_end_corner",
+      "cargo_door_jamb.001",
+      "wagon_sealed_end_corner.001",
+      "sealed_wagon_roof_end.001",
+      "cargo_door_jamb.002",
+      "wagon_sealed_end_corner.002",
+      "cargo_door_jamb.003",
+      "wagon_sealed_end_corner.003",
+      "v074_door_pocket_reveal",
+      "v074_door_pocket_reveal.001",
+      "v074_door_header",
+      "v074_door_pocket_reveal.002",
+      "v074_door_pocket_reveal.003",
+      "v074_door_header.001",
+      "door_port_rear:closed",
+      "door_port_front:closed",
+      "door_starboard_rear:closed",
+      "door_starboard_front:closed"
+    ],
+    "bounds_m": [
+      [
+        -16.199998867399998,
+        -3.7450001299999993,
+        -0.709999977
+      ],
+      [
+        16.199998867399998,
+        3.7450001299999993,
+        7.910000334399999
+      ]
+    ],
+    "ports_m_radians": null,
+    "rig": "root -> chassis -> named door bones",
+    "staticprop": false,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 37584,
+    "triangles_lod0_previous_v07_1": 37584,
+    "triangles_lod1": 5280,
+    "triangles_lod2": 3824,
+    "material_count": 7,
+    "door_state": "closed",
+    "door_bodygroup_indices": null,
+    "physics_mode": "fixed_closed"
+  },
+  {
+    "name": "gr_freight_wagon_v07_doors_open",
+    "source_collection": "gr_freight_wagon_v06",
+    "qc": "modelsrc/gr_freight_wagon_v07_doors_open/gr_freight_wagon_v07_doors_open.qc",
+    "model": "models/groennerland/railway_v07/gr_freight_wagon_v07_doors_open.mdl",
+    "mesh_parts": [
+      "body_00",
+      "door_port_rear_open",
+      "door_port_front_open",
+      "door_starboard_rear_open",
+      "door_starboard_front_open"
+    ],
+    "triangles_lod0": 11792,
+    "collision_convex_islands": 47,
+    "collision_parts": [
+      "wagon_spine",
+      "wagon_floor",
+      "bogie_crossmember",
+      "bogie_armoured_cheek",
+      "bogie_removable_panel",
+      "bogie_armoured_cheek.001",
+      "bogie_removable_panel.001",
+      "bogie_crossmember.001",
+      "bogie_armoured_cheek.002",
+      "bogie_removable_panel.002",
+      "bogie_armoured_cheek.003",
+      "bogie_removable_panel.003",
+      "wagon_side_wall",
+      "wagon_side_wall.001",
+      "sliding_door_top_rail",
+      "wagon_sloped_roof_shoulder",
+      "wagon_side_wall.002",
+      "wagon_side_wall.003",
+      "sliding_door_top_rail.001",
+      "wagon_sloped_roof_shoulder.001",
+      "wagon_roof_plate",
+      "wagon_end_wall",
+      "wagon_end_wall.001",
+      "draft_gear",
+      "coupling_head",
+      "draft_gear.001",
+      "coupling_head.001",
+      "sealed_wagon_roof_end",
+      "cargo_door_jamb",
+      "wagon_sealed_end_corner",
+      "cargo_door_jamb.001",
+      "wagon_sealed_end_corner.001",
+      "sealed_wagon_roof_end.001",
+      "cargo_door_jamb.002",
+      "wagon_sealed_end_corner.002",
+      "cargo_door_jamb.003",
+      "wagon_sealed_end_corner.003",
+      "v074_door_pocket_reveal",
+      "v074_door_pocket_reveal.001",
+      "v074_door_header",
+      "v074_door_pocket_reveal.002",
+      "v074_door_pocket_reveal.003",
+      "v074_door_header.001",
+      "door_port_rear:open",
+      "door_port_front:open",
+      "door_starboard_rear:open",
+      "door_starboard_front:open"
+    ],
+    "bounds_m": [
+      [
+        -16.199998867399998,
+        -3.7450001299999993,
+        -0.709999977
+      ],
+      [
+        16.199998867399998,
+        3.7450001299999993,
+        7.910000334399999
+      ]
+    ],
+    "ports_m_radians": null,
+    "rig": "root -> chassis -> named door bones",
+    "staticprop": false,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 37584,
+    "triangles_lod0_previous_v07_1": 37584,
+    "triangles_lod1": 5280,
+    "triangles_lod2": 3824,
+    "material_count": 7,
+    "door_state": "open",
+    "door_bodygroup_indices": null,
+    "physics_mode": "fixed_open"
+  },
+  {
+    "name": "gr_freight_wagon_v07_doors_removed",
+    "source_collection": "gr_freight_wagon_v06",
+    "qc": "modelsrc/gr_freight_wagon_v07_doors_removed/gr_freight_wagon_v07_doors_removed.qc",
+    "model": "models/groennerland/railway_v07/gr_freight_wagon_v07_doors_removed.mdl",
+    "mesh_parts": [
+      "body_00"
+    ],
+    "triangles_lod0": 10280,
+    "collision_convex_islands": 43,
+    "collision_parts": [
+      "wagon_spine",
+      "wagon_floor",
+      "bogie_crossmember",
+      "bogie_armoured_cheek",
+      "bogie_removable_panel",
+      "bogie_armoured_cheek.001",
+      "bogie_removable_panel.001",
+      "bogie_crossmember.001",
+      "bogie_armoured_cheek.002",
+      "bogie_removable_panel.002",
+      "bogie_armoured_cheek.003",
+      "bogie_removable_panel.003",
+      "wagon_side_wall",
+      "wagon_side_wall.001",
+      "sliding_door_top_rail",
+      "wagon_sloped_roof_shoulder",
+      "wagon_side_wall.002",
+      "wagon_side_wall.003",
+      "sliding_door_top_rail.001",
+      "wagon_sloped_roof_shoulder.001",
+      "wagon_roof_plate",
+      "wagon_end_wall",
+      "wagon_end_wall.001",
+      "draft_gear",
+      "coupling_head",
+      "draft_gear.001",
+      "coupling_head.001",
+      "sealed_wagon_roof_end",
+      "cargo_door_jamb",
+      "wagon_sealed_end_corner",
+      "cargo_door_jamb.001",
+      "wagon_sealed_end_corner.001",
+      "sealed_wagon_roof_end.001",
+      "cargo_door_jamb.002",
+      "wagon_sealed_end_corner.002",
+      "cargo_door_jamb.003",
+      "wagon_sealed_end_corner.003",
+      "v074_door_pocket_reveal",
+      "v074_door_pocket_reveal.001",
+      "v074_door_header",
+      "v074_door_pocket_reveal.002",
+      "v074_door_pocket_reveal.003",
+      "v074_door_header.001"
+    ],
+    "bounds_m": [
+      [
+        -16.199998867399998,
+        -3.6400001114,
+        -0.709999977
+      ],
+      [
+        16.199998867399998,
+        3.6400001114,
+        7.910000334399999
+      ]
+    ],
+    "ports_m_radians": null,
+    "rig": "root -> chassis -> named door bones",
+    "staticprop": false,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 37584,
+    "triangles_lod0_previous_v07_1": 37584,
+    "triangles_lod1": 5280,
+    "triangles_lod2": 3824,
+    "material_count": 7,
+    "door_state": "removed",
+    "door_bodygroup_indices": null,
+    "physics_mode": "fixed_removed"
+  },
+  {
+    "name": "gr_freight_wagon_v07_doors_bodygroups",
+    "source_collection": "gr_freight_wagon_v06",
+    "qc": "modelsrc/gr_freight_wagon_v07_doors_bodygroups/gr_freight_wagon_v07_doors_bodygroups.qc",
+    "model": "models/groennerland/railway_v07/gr_freight_wagon_v07_doors_bodygroups.mdl",
+    "mesh_parts": [
+      "body_00",
+      "door_port_rear_closed",
+      "door_port_rear_open",
+      "door_port_front_closed",
+      "door_port_front_open",
+      "door_starboard_rear_closed",
+      "door_starboard_rear_open",
+      "door_starboard_front_closed",
+      "door_starboard_front_open"
+    ],
+    "triangles_lod0": 10280,
+    "collision_convex_islands": 43,
+    "collision_parts": [
+      "wagon_spine",
+      "wagon_floor",
+      "bogie_crossmember",
+      "bogie_armoured_cheek",
+      "bogie_removable_panel",
+      "bogie_armoured_cheek.001",
+      "bogie_removable_panel.001",
+      "bogie_crossmember.001",
+      "bogie_armoured_cheek.002",
+      "bogie_removable_panel.002",
+      "bogie_armoured_cheek.003",
+      "bogie_removable_panel.003",
+      "wagon_side_wall",
+      "wagon_side_wall.001",
+      "sliding_door_top_rail",
+      "wagon_sloped_roof_shoulder",
+      "wagon_side_wall.002",
+      "wagon_side_wall.003",
+      "sliding_door_top_rail.001",
+      "wagon_sloped_roof_shoulder.001",
+      "wagon_roof_plate",
+      "wagon_end_wall",
+      "wagon_end_wall.001",
+      "draft_gear",
+      "coupling_head",
+      "draft_gear.001",
+      "coupling_head.001",
+      "sealed_wagon_roof_end",
+      "cargo_door_jamb",
+      "wagon_sealed_end_corner",
+      "cargo_door_jamb.001",
+      "wagon_sealed_end_corner.001",
+      "sealed_wagon_roof_end.001",
+      "cargo_door_jamb.002",
+      "wagon_sealed_end_corner.002",
+      "cargo_door_jamb.003",
+      "wagon_sealed_end_corner.003",
+      "v074_door_pocket_reveal",
+      "v074_door_pocket_reveal.001",
+      "v074_door_header",
+      "v074_door_pocket_reveal.002",
+      "v074_door_pocket_reveal.003",
+      "v074_door_header.001"
+    ],
+    "bounds_m": [
+      [
+        -16.199998867399998,
+        -3.7450001299999993,
+        -0.709999977
+      ],
+      [
+        16.199998867399998,
+        3.7450001299999993,
+        7.910000334399999
+      ]
+    ],
+    "ports_m_radians": null,
+    "rig": "root -> chassis -> named door bones",
+    "staticprop": false,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 37584,
+    "triangles_lod0_previous_v07_1": 37584,
+    "triangles_lod1": 5280,
+    "triangles_lod2": 3824,
+    "material_count": 7,
+    "door_state": "bodygroups",
+    "door_bodygroup_indices": {
+      "0": "removed",
+      "1": "closed",
+      "2": "open"
+    },
+    "physics_mode": "shell_only_visual_doors",
+    "triangles_lod0_closed_visual": 11792
+  },
+  {
+    "name": "gr_freight_wagon_v07_door_port_rear_separate",
+    "source_collection": "gr_freight_wagon_v06",
+    "qc": "modelsrc/gr_freight_wagon_v07_door_port_rear_separate/gr_freight_wagon_v07_door_port_rear_separate.qc",
+    "model": "models/groennerland/railway_v07/gr_freight_wagon_v07_door_port_rear_separate.mdl",
+    "mesh_parts": [
+      "door"
+    ],
+    "triangles_lod0": 400,
+    "collision_convex_islands": 1,
+    "collision_parts": [
+      "door_port_rear"
+    ],
+    "bounds_m": [
+      [
+        -1.7399999997999998,
+        -0.28500009039999996,
+        2.286e-07
+      ],
+      [
+        1.8299999214,
+        0.109999907,
+        4.7199997802
+      ]
+    ],
+    "ports_m_radians": null,
+    "rig": "root -> chassis -> door_port_rear",
+    "staticprop": false,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 37584,
+    "triangles_lod0_previous_v07_1": 37584,
+    "triangles_lod1": 5280,
+    "triangles_lod2": 3824,
+    "material_count": 7,
+    "door_state": "separate",
+    "physics_mode": "independent_leaf"
+  },
+  {
+    "name": "gr_freight_wagon_v07_door_port_front_separate",
+    "source_collection": "gr_freight_wagon_v06",
+    "qc": "modelsrc/gr_freight_wagon_v07_door_port_front_separate/gr_freight_wagon_v07_door_port_front_separate.qc",
+    "model": "models/groennerland/railway_v07/gr_freight_wagon_v07_door_port_front_separate.mdl",
+    "mesh_parts": [
+      "door"
+    ],
+    "triangles_lod0": 356,
+    "collision_convex_islands": 1,
+    "collision_parts": [
+      "door_port_front"
+    ],
+    "bounds_m": [
+      [
+        -1.7399999997999998,
+        -0.28500009039999996,
+        2.286e-07
+      ],
+      [
+        1.7399999997999998,
+        0.08999992159999999,
+        4.7199997802
+      ]
+    ],
+    "ports_m_radians": null,
+    "rig": "root -> chassis -> door_port_front",
+    "staticprop": false,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 37584,
+    "triangles_lod0_previous_v07_1": 37584,
+    "triangles_lod1": 5280,
+    "triangles_lod2": 3824,
+    "material_count": 7,
+    "door_state": "separate",
+    "physics_mode": "independent_leaf"
+  },
+  {
+    "name": "gr_freight_wagon_v07_door_starboard_rear_separate",
+    "source_collection": "gr_freight_wagon_v06",
+    "qc": "modelsrc/gr_freight_wagon_v07_door_starboard_rear_separate/gr_freight_wagon_v07_door_starboard_rear_separate.qc",
+    "model": "models/groennerland/railway_v07/gr_freight_wagon_v07_door_starboard_rear_separate.mdl",
+    "mesh_parts": [
+      "door"
+    ],
+    "triangles_lod0": 400,
+    "collision_convex_islands": 1,
+    "collision_parts": [
+      "door_starboard_rear"
+    ],
+    "bounds_m": [
+      [
+        -1.7399999997999998,
+        -0.109999907,
+        2.286e-07
+      ],
+      [
+        1.8299999214,
+        0.28500009039999996,
+        4.7199997802
+      ]
+    ],
+    "ports_m_radians": null,
+    "rig": "root -> chassis -> door_starboard_rear",
+    "staticprop": false,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 37584,
+    "triangles_lod0_previous_v07_1": 37584,
+    "triangles_lod1": 5280,
+    "triangles_lod2": 3824,
+    "material_count": 7,
+    "door_state": "separate",
+    "physics_mode": "independent_leaf"
+  },
+  {
+    "name": "gr_freight_wagon_v07_door_starboard_front_separate",
+    "source_collection": "gr_freight_wagon_v06",
+    "qc": "modelsrc/gr_freight_wagon_v07_door_starboard_front_separate/gr_freight_wagon_v07_door_starboard_front_separate.qc",
+    "model": "models/groennerland/railway_v07/gr_freight_wagon_v07_door_starboard_front_separate.mdl",
+    "mesh_parts": [
+      "door"
+    ],
+    "triangles_lod0": 356,
+    "collision_convex_islands": 1,
+    "collision_parts": [
+      "door_starboard_front"
+    ],
+    "bounds_m": [
+      [
+        -1.7399999997999998,
+        -0.08999992159999999,
+        2.286e-07
+      ],
+      [
+        1.7399999997999998,
+        0.28500009039999996,
+        4.7199997802
+      ]
+    ],
+    "ports_m_radians": null,
+    "rig": "root -> chassis -> door_starboard_front",
+    "staticprop": false,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 37584,
+    "triangles_lod0_previous_v07_1": 37584,
+    "triangles_lod1": 5280,
+    "triangles_lod2": 3824,
+    "material_count": 7,
+    "door_state": "separate",
+    "physics_mode": "independent_leaf"
+  },
+  {
+    "name": "gr_cargo_container_24m_v07",
+    "source_collection": "gr_cargo_container_24m_v06",
+    "qc": "modelsrc/gr_cargo_container_24m_v07/gr_cargo_container_24m_v07.qc",
+    "model": "models/groennerland/railway_v07/gr_cargo_container_24m_v07.mdl",
+    "mesh_parts": [
+      "body_00",
+      "door_rear_port_closed",
+      "door_rear_starboard_closed",
+      "door_front_port_closed",
+      "door_front_starboard_closed"
+    ],
+    "triangles_lod0": 6848,
+    "collision_convex_islands": 15,
+    "collision_parts": [
+      "container_base_frame",
+      "container_side_wall",
+      "container_upper_edge",
+      "container_corner_column",
+      "container_corner_column.001",
+      "container_side_wall.001",
+      "container_upper_edge.001",
+      "container_corner_column.002",
+      "container_corner_column.003",
+      "container_roof",
+      "v074_container_floor",
+      "door_rear_port:closed",
+      "door_rear_starboard:closed",
+      "door_front_port:closed",
+      "door_front_starboard:closed"
+    ],
+    "bounds_m": [
+      [
+        -12.244999894,
+        -2.8850002243999997,
+        0.0
+      ],
+      [
+        12.244999894,
+        2.8850002243999997,
+        5.3749999941999995
+      ]
+    ],
+    "ports_m_radians": null,
+    "rig": "root -> chassis -> named door bones",
+    "staticprop": false,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 22132,
+    "triangles_lod0_previous_v07_1": 22132,
+    "triangles_lod1": 3284,
+    "triangles_lod2": 1540,
+    "material_count": 5,
+    "door_state": "closed",
+    "door_bodygroup_indices": null,
+    "physics_mode": "fixed_closed"
+  },
+  {
+    "name": "gr_cargo_container_24m_v07_doors_open",
+    "source_collection": "gr_cargo_container_24m_v06",
+    "qc": "modelsrc/gr_cargo_container_24m_v07_doors_open/gr_cargo_container_24m_v07_doors_open.qc",
+    "model": "models/groennerland/railway_v07/gr_cargo_container_24m_v07_doors_open.mdl",
+    "mesh_parts": [
+      "body_00",
+      "door_rear_port_open",
+      "door_rear_starboard_open",
+      "door_front_port_open",
+      "door_front_starboard_open"
+    ],
+    "triangles_lod0": 6848,
+    "collision_convex_islands": 15,
+    "collision_parts": [
+      "container_base_frame",
+      "container_side_wall",
+      "container_upper_edge",
+      "container_corner_column",
+      "container_corner_column.001",
+      "container_side_wall.001",
+      "container_upper_edge.001",
+      "container_corner_column.002",
+      "container_corner_column.003",
+      "container_roof",
+      "v074_container_floor",
+      "door_rear_port:open",
+      "door_rear_starboard:open",
+      "door_front_port:open",
+      "door_front_starboard:open"
+    ],
+    "bounds_m": [
+      [
+        -14.502153393399999,
+        -3.0650630088,
+        0.0
+      ],
+      [
+        14.502153393399999,
+        3.0650630088,
+        5.3749999941999995
+      ]
+    ],
+    "ports_m_radians": null,
+    "rig": "root -> chassis -> named door bones",
+    "staticprop": false,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 22132,
+    "triangles_lod0_previous_v07_1": 22132,
+    "triangles_lod1": 3284,
+    "triangles_lod2": 1540,
+    "material_count": 5,
+    "door_state": "open",
+    "door_bodygroup_indices": null,
+    "physics_mode": "fixed_open"
+  },
+  {
+    "name": "gr_cargo_container_24m_v07_doors_removed",
+    "source_collection": "gr_cargo_container_24m_v06",
+    "qc": "modelsrc/gr_cargo_container_24m_v07_doors_removed/gr_cargo_container_24m_v07_doors_removed.qc",
+    "model": "models/groennerland/railway_v07/gr_cargo_container_24m_v07_doors_removed.mdl",
+    "mesh_parts": [
+      "body_00"
+    ],
+    "triangles_lod0": 4112,
+    "collision_convex_islands": 11,
+    "collision_parts": [
+      "container_base_frame",
+      "container_side_wall",
+      "container_upper_edge",
+      "container_corner_column",
+      "container_corner_column.001",
+      "container_side_wall.001",
+      "container_upper_edge.001",
+      "container_corner_column.002",
+      "container_corner_column.003",
+      "container_roof",
+      "v074_container_floor"
+    ],
+    "bounds_m": [
+      [
+        -12.000000003,
+        -2.8850002243999997,
+        0.0
+      ],
+      [
+        12.000000003,
+        2.8850002243999997,
+        5.3749999941999995
+      ]
+    ],
+    "ports_m_radians": null,
+    "rig": "root -> chassis -> named door bones",
+    "staticprop": false,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 22132,
+    "triangles_lod0_previous_v07_1": 22132,
+    "triangles_lod1": 3284,
+    "triangles_lod2": 1540,
+    "material_count": 5,
+    "door_state": "removed",
+    "door_bodygroup_indices": null,
+    "physics_mode": "fixed_removed"
+  },
+  {
+    "name": "gr_cargo_container_24m_v07_doors_bodygroups",
+    "source_collection": "gr_cargo_container_24m_v06",
+    "qc": "modelsrc/gr_cargo_container_24m_v07_doors_bodygroups/gr_cargo_container_24m_v07_doors_bodygroups.qc",
+    "model": "models/groennerland/railway_v07/gr_cargo_container_24m_v07_doors_bodygroups.mdl",
+    "mesh_parts": [
+      "body_00",
+      "door_rear_port_closed",
+      "door_rear_port_open",
+      "door_rear_starboard_closed",
+      "door_rear_starboard_open",
+      "door_front_port_closed",
+      "door_front_port_open",
+      "door_front_starboard_closed",
+      "door_front_starboard_open"
+    ],
+    "triangles_lod0": 4112,
+    "collision_convex_islands": 11,
+    "collision_parts": [
+      "container_base_frame",
+      "container_side_wall",
+      "container_upper_edge",
+      "container_corner_column",
+      "container_corner_column.001",
+      "container_side_wall.001",
+      "container_upper_edge.001",
+      "container_corner_column.002",
+      "container_corner_column.003",
+      "container_roof",
+      "v074_container_floor"
+    ],
+    "bounds_m": [
+      [
+        -14.502153393399999,
+        -3.0650630088,
+        0.0
+      ],
+      [
+        14.502153393399999,
+        3.0650630088,
+        5.3749999941999995
+      ]
+    ],
+    "ports_m_radians": null,
+    "rig": "root -> chassis -> named door bones",
+    "staticprop": false,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 22132,
+    "triangles_lod0_previous_v07_1": 22132,
+    "triangles_lod1": 3284,
+    "triangles_lod2": 1540,
+    "material_count": 5,
+    "door_state": "bodygroups",
+    "door_bodygroup_indices": {
+      "0": "removed",
+      "1": "closed",
+      "2": "open"
+    },
+    "physics_mode": "shell_only_visual_doors",
+    "triangles_lod0_closed_visual": 6848
+  },
+  {
+    "name": "gr_cargo_container_24m_v07_door_rear_port_separate",
+    "source_collection": "gr_cargo_container_24m_v06",
+    "qc": "modelsrc/gr_cargo_container_24m_v07_door_rear_port_separate/gr_cargo_container_24m_v07_door_rear_port_separate.qc",
+    "model": "models/groennerland/railway_v07/gr_cargo_container_24m_v07_door_rear_port_separate.mdl",
+    "mesh_parts": [
+      "door"
+    ],
+    "triangles_lod0": 684,
+    "collision_convex_islands": 1,
+    "collision_parts": [
+      "door_rear_port"
+    ],
+    "bounds_m": [
+      [
+        -0.1449995068,
+        0.0,
+        -0.114999897
+      ],
+      [
+        0.2200002712,
+        2.4400000476,
+        4.8350000328
+      ]
+    ],
+    "ports_m_radians": null,
+    "rig": "root -> chassis -> door_rear_port",
+    "staticprop": false,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 22132,
+    "triangles_lod0_previous_v07_1": 22132,
+    "triangles_lod1": 3284,
+    "triangles_lod2": 1540,
+    "material_count": 5,
+    "door_state": "separate",
+    "physics_mode": "independent_leaf"
+  },
+  {
+    "name": "gr_cargo_container_24m_v07_door_rear_starboard_separate",
+    "source_collection": "gr_cargo_container_24m_v06",
+    "qc": "modelsrc/gr_cargo_container_24m_v07_door_rear_starboard_separate/gr_cargo_container_24m_v07_door_rear_starboard_separate.qc",
+    "model": "models/groennerland/railway_v07/gr_cargo_container_24m_v07_door_rear_starboard_separate.mdl",
+    "mesh_parts": [
+      "door"
+    ],
+    "triangles_lod0": 684,
+    "collision_convex_islands": 1,
+    "collision_parts": [
+      "door_rear_starboard"
+    ],
+    "bounds_m": [
+      [
+        -0.1449995068,
+        -2.4400000476,
+        -0.114999897
+      ],
+      [
+        0.2200002712,
+        0.0,
+        4.8350000328
+      ]
+    ],
+    "ports_m_radians": null,
+    "rig": "root -> chassis -> door_rear_starboard",
+    "staticprop": false,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 22132,
+    "triangles_lod0_previous_v07_1": 22132,
+    "triangles_lod1": 3284,
+    "triangles_lod2": 1540,
+    "material_count": 5,
+    "door_state": "separate",
+    "physics_mode": "independent_leaf"
+  },
+  {
+    "name": "gr_cargo_container_24m_v07_door_front_port_separate",
+    "source_collection": "gr_cargo_container_24m_v06",
+    "qc": "modelsrc/gr_cargo_container_24m_v07_door_front_port_separate/gr_cargo_container_24m_v07_door_front_port_separate.qc",
+    "model": "models/groennerland/railway_v07/gr_cargo_container_24m_v07_door_front_port_separate.mdl",
+    "mesh_parts": [
+      "door"
+    ],
+    "triangles_lod0": 684,
+    "collision_convex_islands": 1,
+    "collision_parts": [
+      "door_front_port"
+    ],
+    "bounds_m": [
+      [
+        -0.2200002712,
+        0.0,
+        -0.114999897
+      ],
+      [
+        0.1449995068,
+        2.4400000476,
+        4.8350000328
+      ]
+    ],
+    "ports_m_radians": null,
+    "rig": "root -> chassis -> door_front_port",
+    "staticprop": false,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 22132,
+    "triangles_lod0_previous_v07_1": 22132,
+    "triangles_lod1": 3284,
+    "triangles_lod2": 1540,
+    "material_count": 5,
+    "door_state": "separate",
+    "physics_mode": "independent_leaf"
+  },
+  {
+    "name": "gr_cargo_container_24m_v07_door_front_starboard_separate",
+    "source_collection": "gr_cargo_container_24m_v06",
+    "qc": "modelsrc/gr_cargo_container_24m_v07_door_front_starboard_separate/gr_cargo_container_24m_v07_door_front_starboard_separate.qc",
+    "model": "models/groennerland/railway_v07/gr_cargo_container_24m_v07_door_front_starboard_separate.mdl",
+    "mesh_parts": [
+      "door"
+    ],
+    "triangles_lod0": 684,
+    "collision_convex_islands": 1,
+    "collision_parts": [
+      "door_front_starboard"
+    ],
+    "bounds_m": [
+      [
+        -0.2200002712,
+        -2.4400000476,
+        -0.114999897
+      ],
+      [
+        0.1449995068,
+        0.0,
+        4.8350000328
+      ]
+    ],
+    "ports_m_radians": null,
+    "rig": "root -> chassis -> door_front_starboard",
+    "staticprop": false,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 22132,
+    "triangles_lod0_previous_v07_1": 22132,
+    "triangles_lod1": 3284,
+    "triangles_lod2": 1540,
+    "material_count": 5,
+    "door_state": "separate",
+    "physics_mode": "independent_leaf"
+  },
+  {
+    "name": "gr_locomotive_straight_v07_doors_closed",
+    "source_collection": "gr_m1_locomotive_blockout",
+    "qc": "modelsrc/gr_locomotive_straight_v07_doors_closed/gr_locomotive_straight_v07_doors_closed.qc",
+    "model": "models/groennerland/railway_v07/gr_locomotive_straight_v07_doors_closed.mdl",
+    "mesh_parts": [
+      "body_00",
+      "body_01",
+      "body_02",
+      "body_03",
+      "body_04",
+      "body_05",
+      "body_06",
+      "body_07",
+      "body_08",
+      "body_09",
+      "cab_entry_sliding_closed"
+    ],
+    "triangles_lod0": 131520,
+    "collision_convex_islands": 96,
+    "collision_parts": [
+      "load_frame_upper",
+      "bogie_power_cassette",
+      "bogie_power_cassette.001",
+      "bogie_power_cassette.002",
+      "bogie_power_cassette.003",
+      "bogie_power_cassette.004",
+      "bogie_power_cassette.005",
+      "bogie_power_cassette.006",
+      "bogie_power_cassette.007",
+      "continuous_faceted_power_hull",
+      "armoured_front_power_mask",
+      "front_crash_cheek",
+      "beam_clear_plow_jaw",
+      "front_crash_cheek.001",
+      "beam_clear_plow_jaw.001",
+      "cab_floor",
+      "cab_door_flanking_front",
+      "cab_door_flanking_rear",
+      "door_upper_lintel",
+      "cab_side_inset_glazing",
+      "cab_side_inset_glazing.001",
+      "cab_sloped_shoulder_-1",
+      "cab_lower_armour",
+      "cab_side_inset_glazing.002",
+      "cab_side_inset_glazing.003",
+      "cab_sloped_shoulder_1",
+      "cab_flat_integrated_roof",
+      "cab_back_lower_armour",
+      "cab_back_glazing",
+      "cab_back_glazing.001",
+      "cab_end_upper_armour",
+      "cab_forward_bulkhead",
+      "long_skirt_-1_0",
+      "long_skirt_-1_1",
+      "long_skirt_1_0",
+      "long_skirt_1_1",
+      "bridge_console_front_spine",
+      "bridge_console_top",
+      "seat_pan_frame",
+      "seat_back_shell",
+      "seat_pan_frame.001",
+      "seat_back_shell.001",
+      "cab_loadbearing_lower_box",
+      "walkway_structural_deck",
+      "walkway_structural_deck.001",
+      "rear_cross_platform",
+      "continuous_guardrail",
+      "continuous_guardrail.001",
+      "continuous_guardrail.002",
+      "continuous_guardrail.003",
+      "continuous_guardrail.004",
+      "continuous_guardrail.005",
+      "continuous_guardrail.006",
+      "continuous_guardrail.007",
+      "continuous_guardrail.008",
+      "continuous_guardrail.009",
+      "continuous_guardrail.010",
+      "continuous_guardrail.011",
+      "cab_exterior_entry_landing",
+      "continuous_guardrail.012",
+      "continuous_guardrail.013",
+      "continuous_guardrail.014",
+      "continuous_guardrail.015",
+      "continuous_guardrail.016",
+      "continuous_guardrail.017",
+      "continuous_guardrail.018",
+      "continuous_guardrail.019",
+      "continuous_guardrail.020",
+      "continuous_guardrail.021",
+      "continuous_guardrail.022",
+      "continuous_guardrail.023",
+      "cab_entry_threshold",
+      "cab_entry_front_jamb_closure",
+      "door_reinforced_jamb",
+      "door_reinforced_jamb.001",
+      "operator_bridge_front_floor",
+      "bridge_left_notch_wing",
+      "bridge_right_notch_wing",
+      "internal_turn_landing",
+      "continuous_guardrail.024",
+      "continuous_guardrail.025",
+      "continuous_guardrail.026",
+      "continuous_guardrail.027",
+      "continuous_guardrail.028",
+      "continuous_guardrail.029",
+      "continuous_guardrail.030",
+      "continuous_guardrail.031",
+      "continuous_guardrail.032",
+      "continuous_guardrail.033",
+      "v073_s0_bolted_console_wedge",
+      "v073_s1_bolted_console_wedge",
+      "stair_ramp_rear",
+      "stair_ramp_forward",
+      "stair_ramp_internal_lower",
+      "stair_ramp_internal_upper",
+      "cab_entry_sliding:closed"
+    ],
+    "bounds_m": [
+      [
+        -22.444999687,
+        -3.8649997629999997,
+        -0.7719062032
+      ],
+      [
+        22.5722999658,
+        3.8350002801999996,
+        8.6499996164
+      ]
+    ],
+    "ports_m_radians": null,
+    "rig": "root -> chassis -> named door bones",
+    "staticprop": false,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 352980,
+    "triangles_lod0_reduction_percent": 63.233,
+    "triangles_lod0_previous_v07_1": 129780,
+    "triangles_lod1": 80320,
+    "triangles_lod2": 28488,
+    "material_count": 29,
+    "door_state": "closed",
+    "door_bodygroup_indices": null,
+    "physics_mode": "fixed_closed"
+  },
+  {
+    "name": "gr_locomotive_straight_v07",
+    "source_collection": "gr_m1_locomotive_blockout",
+    "qc": "modelsrc/gr_locomotive_straight_v07/gr_locomotive_straight_v07.qc",
+    "model": "models/groennerland/railway_v07/gr_locomotive_straight_v07.mdl",
+    "mesh_parts": [
+      "body_00",
+      "body_01",
+      "body_02",
+      "body_03",
+      "body_04",
+      "body_05",
+      "body_06",
+      "body_07",
+      "body_08",
+      "body_09",
+      "cab_entry_sliding_open"
+    ],
+    "triangles_lod0": 131520,
+    "collision_convex_islands": 96,
+    "collision_parts": [
+      "load_frame_upper",
+      "bogie_power_cassette",
+      "bogie_power_cassette.001",
+      "bogie_power_cassette.002",
+      "bogie_power_cassette.003",
+      "bogie_power_cassette.004",
+      "bogie_power_cassette.005",
+      "bogie_power_cassette.006",
+      "bogie_power_cassette.007",
+      "continuous_faceted_power_hull",
+      "armoured_front_power_mask",
+      "front_crash_cheek",
+      "beam_clear_plow_jaw",
+      "front_crash_cheek.001",
+      "beam_clear_plow_jaw.001",
+      "cab_floor",
+      "cab_door_flanking_front",
+      "cab_door_flanking_rear",
+      "door_upper_lintel",
+      "cab_side_inset_glazing",
+      "cab_side_inset_glazing.001",
+      "cab_sloped_shoulder_-1",
+      "cab_lower_armour",
+      "cab_side_inset_glazing.002",
+      "cab_side_inset_glazing.003",
+      "cab_sloped_shoulder_1",
+      "cab_flat_integrated_roof",
+      "cab_back_lower_armour",
+      "cab_back_glazing",
+      "cab_back_glazing.001",
+      "cab_end_upper_armour",
+      "cab_forward_bulkhead",
+      "long_skirt_-1_0",
+      "long_skirt_-1_1",
+      "long_skirt_1_0",
+      "long_skirt_1_1",
+      "bridge_console_front_spine",
+      "bridge_console_top",
+      "seat_pan_frame",
+      "seat_back_shell",
+      "seat_pan_frame.001",
+      "seat_back_shell.001",
+      "cab_loadbearing_lower_box",
+      "walkway_structural_deck",
+      "walkway_structural_deck.001",
+      "rear_cross_platform",
+      "continuous_guardrail",
+      "continuous_guardrail.001",
+      "continuous_guardrail.002",
+      "continuous_guardrail.003",
+      "continuous_guardrail.004",
+      "continuous_guardrail.005",
+      "continuous_guardrail.006",
+      "continuous_guardrail.007",
+      "continuous_guardrail.008",
+      "continuous_guardrail.009",
+      "continuous_guardrail.010",
+      "continuous_guardrail.011",
+      "cab_exterior_entry_landing",
+      "continuous_guardrail.012",
+      "continuous_guardrail.013",
+      "continuous_guardrail.014",
+      "continuous_guardrail.015",
+      "continuous_guardrail.016",
+      "continuous_guardrail.017",
+      "continuous_guardrail.018",
+      "continuous_guardrail.019",
+      "continuous_guardrail.020",
+      "continuous_guardrail.021",
+      "continuous_guardrail.022",
+      "continuous_guardrail.023",
+      "cab_entry_threshold",
+      "cab_entry_front_jamb_closure",
+      "door_reinforced_jamb",
+      "door_reinforced_jamb.001",
+      "operator_bridge_front_floor",
+      "bridge_left_notch_wing",
+      "bridge_right_notch_wing",
+      "internal_turn_landing",
+      "continuous_guardrail.024",
+      "continuous_guardrail.025",
+      "continuous_guardrail.026",
+      "continuous_guardrail.027",
+      "continuous_guardrail.028",
+      "continuous_guardrail.029",
+      "continuous_guardrail.030",
+      "continuous_guardrail.031",
+      "continuous_guardrail.032",
+      "continuous_guardrail.033",
+      "v073_s0_bolted_console_wedge",
+      "v073_s1_bolted_console_wedge",
+      "stair_ramp_rear",
+      "stair_ramp_forward",
+      "stair_ramp_internal_lower",
+      "stair_ramp_internal_upper",
+      "cab_entry_sliding:open"
+    ],
+    "bounds_m": [
+      [
+        -22.444999687,
+        -3.8649997629999997,
+        -0.7719062032
+      ],
+      [
+        22.5722999658,
+        3.8350002801999996,
+        8.6499996164
+      ]
+    ],
+    "ports_m_radians": null,
+    "rig": "root -> chassis -> named door bones",
+    "staticprop": false,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 352980,
+    "triangles_lod0_reduction_percent": 63.233,
+    "triangles_lod0_previous_v07_1": 129780,
+    "triangles_lod1": 80320,
+    "triangles_lod2": 28488,
+    "material_count": 29,
+    "door_state": "open",
+    "door_bodygroup_indices": null,
+    "physics_mode": "fixed_open"
+  },
+  {
+    "name": "gr_locomotive_straight_v07_doors_removed",
+    "source_collection": "gr_m1_locomotive_blockout",
+    "qc": "modelsrc/gr_locomotive_straight_v07_doors_removed/gr_locomotive_straight_v07_doors_removed.qc",
+    "model": "models/groennerland/railway_v07/gr_locomotive_straight_v07_doors_removed.mdl",
+    "mesh_parts": [
+      "body_00",
+      "body_01",
+      "body_02",
+      "body_03",
+      "body_04",
+      "body_05",
+      "body_06",
+      "body_07",
+      "body_08",
+      "body_09"
+    ],
+    "triangles_lod0": 131144,
+    "collision_convex_islands": 95,
+    "collision_parts": [
+      "load_frame_upper",
+      "bogie_power_cassette",
+      "bogie_power_cassette.001",
+      "bogie_power_cassette.002",
+      "bogie_power_cassette.003",
+      "bogie_power_cassette.004",
+      "bogie_power_cassette.005",
+      "bogie_power_cassette.006",
+      "bogie_power_cassette.007",
+      "continuous_faceted_power_hull",
+      "armoured_front_power_mask",
+      "front_crash_cheek",
+      "beam_clear_plow_jaw",
+      "front_crash_cheek.001",
+      "beam_clear_plow_jaw.001",
+      "cab_floor",
+      "cab_door_flanking_front",
+      "cab_door_flanking_rear",
+      "door_upper_lintel",
+      "cab_side_inset_glazing",
+      "cab_side_inset_glazing.001",
+      "cab_sloped_shoulder_-1",
+      "cab_lower_armour",
+      "cab_side_inset_glazing.002",
+      "cab_side_inset_glazing.003",
+      "cab_sloped_shoulder_1",
+      "cab_flat_integrated_roof",
+      "cab_back_lower_armour",
+      "cab_back_glazing",
+      "cab_back_glazing.001",
+      "cab_end_upper_armour",
+      "cab_forward_bulkhead",
+      "long_skirt_-1_0",
+      "long_skirt_-1_1",
+      "long_skirt_1_0",
+      "long_skirt_1_1",
+      "bridge_console_front_spine",
+      "bridge_console_top",
+      "seat_pan_frame",
+      "seat_back_shell",
+      "seat_pan_frame.001",
+      "seat_back_shell.001",
+      "cab_loadbearing_lower_box",
+      "walkway_structural_deck",
+      "walkway_structural_deck.001",
+      "rear_cross_platform",
+      "continuous_guardrail",
+      "continuous_guardrail.001",
+      "continuous_guardrail.002",
+      "continuous_guardrail.003",
+      "continuous_guardrail.004",
+      "continuous_guardrail.005",
+      "continuous_guardrail.006",
+      "continuous_guardrail.007",
+      "continuous_guardrail.008",
+      "continuous_guardrail.009",
+      "continuous_guardrail.010",
+      "continuous_guardrail.011",
+      "cab_exterior_entry_landing",
+      "continuous_guardrail.012",
+      "continuous_guardrail.013",
+      "continuous_guardrail.014",
+      "continuous_guardrail.015",
+      "continuous_guardrail.016",
+      "continuous_guardrail.017",
+      "continuous_guardrail.018",
+      "continuous_guardrail.019",
+      "continuous_guardrail.020",
+      "continuous_guardrail.021",
+      "continuous_guardrail.022",
+      "continuous_guardrail.023",
+      "cab_entry_threshold",
+      "cab_entry_front_jamb_closure",
+      "door_reinforced_jamb",
+      "door_reinforced_jamb.001",
+      "operator_bridge_front_floor",
+      "bridge_left_notch_wing",
+      "bridge_right_notch_wing",
+      "internal_turn_landing",
+      "continuous_guardrail.024",
+      "continuous_guardrail.025",
+      "continuous_guardrail.026",
+      "continuous_guardrail.027",
+      "continuous_guardrail.028",
+      "continuous_guardrail.029",
+      "continuous_guardrail.030",
+      "continuous_guardrail.031",
+      "continuous_guardrail.032",
+      "continuous_guardrail.033",
+      "v073_s0_bolted_console_wedge",
+      "v073_s1_bolted_console_wedge",
+      "stair_ramp_rear",
+      "stair_ramp_forward",
+      "stair_ramp_internal_lower",
+      "stair_ramp_internal_upper"
+    ],
+    "bounds_m": [
+      [
+        -22.444999687,
+        -3.8649997629999997,
+        -0.7719062032
+      ],
+      [
+        22.5722999658,
+        3.8350002801999996,
+        8.6499996164
+      ]
+    ],
+    "ports_m_radians": null,
+    "rig": "root -> chassis -> named door bones",
+    "staticprop": false,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 352980,
+    "triangles_lod0_reduction_percent": 63.233,
+    "triangles_lod0_previous_v07_1": 129780,
+    "triangles_lod1": 80320,
+    "triangles_lod2": 28488,
+    "material_count": 29,
+    "door_state": "removed",
+    "door_bodygroup_indices": null,
+    "physics_mode": "fixed_removed"
+  },
+  {
+    "name": "gr_locomotive_straight_v07_doors_bodygroups",
+    "source_collection": "gr_m1_locomotive_blockout",
+    "qc": "modelsrc/gr_locomotive_straight_v07_doors_bodygroups/gr_locomotive_straight_v07_doors_bodygroups.qc",
+    "model": "models/groennerland/railway_v07/gr_locomotive_straight_v07_doors_bodygroups.mdl",
+    "mesh_parts": [
+      "body_00",
+      "body_01",
+      "body_02",
+      "body_03",
+      "body_04",
+      "body_05",
+      "body_06",
+      "body_07",
+      "body_08",
+      "body_09",
+      "cab_entry_sliding_closed",
+      "cab_entry_sliding_open"
+    ],
+    "triangles_lod0": 131144,
+    "collision_convex_islands": 95,
+    "collision_parts": [
+      "load_frame_upper",
+      "bogie_power_cassette",
+      "bogie_power_cassette.001",
+      "bogie_power_cassette.002",
+      "bogie_power_cassette.003",
+      "bogie_power_cassette.004",
+      "bogie_power_cassette.005",
+      "bogie_power_cassette.006",
+      "bogie_power_cassette.007",
+      "continuous_faceted_power_hull",
+      "armoured_front_power_mask",
+      "front_crash_cheek",
+      "beam_clear_plow_jaw",
+      "front_crash_cheek.001",
+      "beam_clear_plow_jaw.001",
+      "cab_floor",
+      "cab_door_flanking_front",
+      "cab_door_flanking_rear",
+      "door_upper_lintel",
+      "cab_side_inset_glazing",
+      "cab_side_inset_glazing.001",
+      "cab_sloped_shoulder_-1",
+      "cab_lower_armour",
+      "cab_side_inset_glazing.002",
+      "cab_side_inset_glazing.003",
+      "cab_sloped_shoulder_1",
+      "cab_flat_integrated_roof",
+      "cab_back_lower_armour",
+      "cab_back_glazing",
+      "cab_back_glazing.001",
+      "cab_end_upper_armour",
+      "cab_forward_bulkhead",
+      "long_skirt_-1_0",
+      "long_skirt_-1_1",
+      "long_skirt_1_0",
+      "long_skirt_1_1",
+      "bridge_console_front_spine",
+      "bridge_console_top",
+      "seat_pan_frame",
+      "seat_back_shell",
+      "seat_pan_frame.001",
+      "seat_back_shell.001",
+      "cab_loadbearing_lower_box",
+      "walkway_structural_deck",
+      "walkway_structural_deck.001",
+      "rear_cross_platform",
+      "continuous_guardrail",
+      "continuous_guardrail.001",
+      "continuous_guardrail.002",
+      "continuous_guardrail.003",
+      "continuous_guardrail.004",
+      "continuous_guardrail.005",
+      "continuous_guardrail.006",
+      "continuous_guardrail.007",
+      "continuous_guardrail.008",
+      "continuous_guardrail.009",
+      "continuous_guardrail.010",
+      "continuous_guardrail.011",
+      "cab_exterior_entry_landing",
+      "continuous_guardrail.012",
+      "continuous_guardrail.013",
+      "continuous_guardrail.014",
+      "continuous_guardrail.015",
+      "continuous_guardrail.016",
+      "continuous_guardrail.017",
+      "continuous_guardrail.018",
+      "continuous_guardrail.019",
+      "continuous_guardrail.020",
+      "continuous_guardrail.021",
+      "continuous_guardrail.022",
+      "continuous_guardrail.023",
+      "cab_entry_threshold",
+      "cab_entry_front_jamb_closure",
+      "door_reinforced_jamb",
+      "door_reinforced_jamb.001",
+      "operator_bridge_front_floor",
+      "bridge_left_notch_wing",
+      "bridge_right_notch_wing",
+      "internal_turn_landing",
+      "continuous_guardrail.024",
+      "continuous_guardrail.025",
+      "continuous_guardrail.026",
+      "continuous_guardrail.027",
+      "continuous_guardrail.028",
+      "continuous_guardrail.029",
+      "continuous_guardrail.030",
+      "continuous_guardrail.031",
+      "continuous_guardrail.032",
+      "continuous_guardrail.033",
+      "v073_s0_bolted_console_wedge",
+      "v073_s1_bolted_console_wedge",
+      "stair_ramp_rear",
+      "stair_ramp_forward",
+      "stair_ramp_internal_lower",
+      "stair_ramp_internal_upper"
+    ],
+    "bounds_m": [
+      [
+        -22.444999687,
+        -3.8649997629999997,
+        -0.7719062032
+      ],
+      [
+        22.5722999658,
+        3.8350002801999996,
+        8.6499996164
+      ]
+    ],
+    "ports_m_radians": null,
+    "rig": "root -> chassis -> named door bones",
+    "staticprop": false,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 352980,
+    "triangles_lod0_reduction_percent": 63.233,
+    "triangles_lod0_previous_v07_1": 129780,
+    "triangles_lod1": 80320,
+    "triangles_lod2": 28488,
+    "material_count": 29,
+    "door_state": "bodygroups",
+    "door_bodygroup_indices": {
+      "0": "removed",
+      "1": "closed",
+      "2": "open"
+    },
+    "physics_mode": "shell_only_visual_doors",
+    "triangles_lod0_closed_visual": 131520
+  },
+  {
+    "name": "gr_locomotive_straight_v07_cab_entry_sliding_separate",
+    "source_collection": "gr_m1_locomotive_blockout",
+    "qc": "modelsrc/gr_locomotive_straight_v07_cab_entry_sliding_separate/gr_locomotive_straight_v07_cab_entry_sliding_separate.qc",
+    "model": "models/groennerland/railway_v07/gr_locomotive_straight_v07_cab_entry_sliding_separate.mdl",
+    "mesh_parts": [
+      "door"
+    ],
+    "triangles_lod0": 376,
+    "collision_convex_islands": 1,
+    "collision_parts": [
+      "cab_entry_sliding"
+    ],
+    "bounds_m": [
+      [
+        -0.7000007589999999,
+        -0.14300012039999999,
+        4.826e-07
+      ],
+      [
+        0.7000007589999999,
+        0.052500022,
+        2.4900002524
+      ]
+    ],
+    "ports_m_radians": null,
+    "rig": "root -> chassis -> cab_entry_sliding",
+    "staticprop": false,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 352980,
+    "triangles_lod0_reduction_percent": 63.233,
+    "triangles_lod0_previous_v07_1": 129780,
+    "triangles_lod1": 80320,
+    "triangles_lod2": 28488,
+    "material_count": 29,
+    "door_state": "separate",
+    "physics_mode": "independent_leaf"
+  },
+  {
+    "name": "gr_locomotive_r600_fit_static_v07_doors_closed",
+    "source_collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+    "qc": "modelsrc/gr_locomotive_r600_fit_static_v07_doors_closed/gr_locomotive_r600_fit_static_v07_doors_closed.qc",
+    "model": "models/groennerland/railway_v07/gr_locomotive_r600_fit_static_v07_doors_closed.mdl",
+    "mesh_parts": [
+      "body_00",
+      "body_01",
+      "body_02",
+      "body_03",
+      "body_04",
+      "body_05",
+      "body_06",
+      "body_07",
+      "body_08",
+      "body_09",
+      "cab_entry_sliding_closed"
+    ],
+    "triangles_lod0": 131496,
+    "collision_convex_islands": 96,
+    "collision_parts": [
+      "load_frame_upper.001",
+      "bogie_power_cassette.008",
+      "bogie_power_cassette.009",
+      "bogie_power_cassette.010",
+      "bogie_power_cassette.011",
+      "bogie_power_cassette.012",
+      "bogie_power_cassette.013",
+      "bogie_power_cassette.014",
+      "bogie_power_cassette.015",
+      "continuous_faceted_power_hull.001",
+      "armoured_front_power_mask.001",
+      "front_crash_cheek.002",
+      "beam_clear_plow_jaw.002",
+      "front_crash_cheek.003",
+      "beam_clear_plow_jaw.003",
+      "cab_floor.001",
+      "cab_door_flanking_front.001",
+      "cab_door_flanking_rear.001",
+      "door_upper_lintel.001",
+      "cab_side_inset_glazing.004",
+      "cab_side_inset_glazing.005",
+      "cab_sloped_shoulder_-1.001",
+      "cab_lower_armour.001",
+      "cab_side_inset_glazing.006",
+      "cab_side_inset_glazing.007",
+      "cab_sloped_shoulder_1.001",
+      "cab_flat_integrated_roof.001",
+      "cab_back_lower_armour.001",
+      "cab_back_glazing.002",
+      "cab_back_glazing.003",
+      "cab_end_upper_armour.001",
+      "cab_forward_bulkhead.001",
+      "long_skirt_-1_0.001",
+      "long_skirt_-1_1.001",
+      "long_skirt_1_0.001",
+      "long_skirt_1_1.001",
+      "bridge_console_front_spine.001",
+      "bridge_console_top.001",
+      "seat_pan_frame.002",
+      "seat_back_shell.002",
+      "seat_pan_frame.003",
+      "seat_back_shell.003",
+      "cab_loadbearing_lower_box.001",
+      "walkway_structural_deck.002",
+      "walkway_structural_deck.003",
+      "rear_cross_platform.001",
+      "continuous_guardrail.034",
+      "continuous_guardrail.035",
+      "continuous_guardrail.036",
+      "continuous_guardrail.037",
+      "continuous_guardrail.038",
+      "continuous_guardrail.039",
+      "continuous_guardrail.040",
+      "continuous_guardrail.041",
+      "continuous_guardrail.042",
+      "continuous_guardrail.043",
+      "continuous_guardrail.044",
+      "continuous_guardrail.045",
+      "cab_exterior_entry_landing.001",
+      "continuous_guardrail.046",
+      "continuous_guardrail.047",
+      "continuous_guardrail.048",
+      "continuous_guardrail.049",
+      "continuous_guardrail.050",
+      "continuous_guardrail.051",
+      "continuous_guardrail.052",
+      "continuous_guardrail.053",
+      "continuous_guardrail.054",
+      "continuous_guardrail.055",
+      "continuous_guardrail.056",
+      "continuous_guardrail.057",
+      "cab_entry_threshold.001",
+      "cab_entry_front_jamb_closure.001",
+      "door_reinforced_jamb.002",
+      "door_reinforced_jamb.003",
+      "operator_bridge_front_floor.001",
+      "bridge_left_notch_wing.001",
+      "bridge_right_notch_wing.001",
+      "internal_turn_landing.001",
+      "continuous_guardrail.058",
+      "continuous_guardrail.059",
+      "continuous_guardrail.060",
+      "continuous_guardrail.061",
+      "continuous_guardrail.062",
+      "continuous_guardrail.063",
+      "continuous_guardrail.064",
+      "continuous_guardrail.065",
+      "continuous_guardrail.066",
+      "continuous_guardrail.067",
+      "v073_s0_bolted_console_wedge.001",
+      "v073_s1_bolted_console_wedge.001",
+      "stair_ramp_rear",
+      "stair_ramp_forward",
+      "stair_ramp_internal_lower",
+      "stair_ramp_internal_upper",
+      "cab_entry_sliding:closed"
+    ],
+    "bounds_m": [
+      [
+        -22.444999687,
+        -3.8649997629999997,
+        -0.7700756252000001
+      ],
+      [
+        22.5722999658,
+        3.8350002801999996,
+        8.6499996164
+      ]
+    ],
+    "ports_m_radians": null,
+    "rig": "root -> chassis -> named door bones",
+    "staticprop": false,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "curve_fit": {
+      "direction": "left",
+      "radius_m": 600,
+      "required_body_offset_local_y_m": 0.08497912350372872,
+      "static_pose_only": true,
+      "right_curve_tested": false
+    },
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 352956,
+    "triangles_lod0_reduction_percent": 63.237,
+    "triangles_lod0_previous_v07_1": 129756,
+    "triangles_lod1": 80320,
+    "triangles_lod2": 28488,
+    "material_count": 29,
+    "door_state": "closed",
+    "door_bodygroup_indices": null,
+    "physics_mode": "fixed_closed"
+  },
+  {
+    "name": "gr_locomotive_r600_fit_static_v07",
+    "source_collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+    "qc": "modelsrc/gr_locomotive_r600_fit_static_v07/gr_locomotive_r600_fit_static_v07.qc",
+    "model": "models/groennerland/railway_v07/gr_locomotive_r600_fit_static_v07.mdl",
+    "mesh_parts": [
+      "body_00",
+      "body_01",
+      "body_02",
+      "body_03",
+      "body_04",
+      "body_05",
+      "body_06",
+      "body_07",
+      "body_08",
+      "body_09",
+      "cab_entry_sliding_open"
+    ],
+    "triangles_lod0": 131496,
+    "collision_convex_islands": 96,
+    "collision_parts": [
+      "load_frame_upper.001",
+      "bogie_power_cassette.008",
+      "bogie_power_cassette.009",
+      "bogie_power_cassette.010",
+      "bogie_power_cassette.011",
+      "bogie_power_cassette.012",
+      "bogie_power_cassette.013",
+      "bogie_power_cassette.014",
+      "bogie_power_cassette.015",
+      "continuous_faceted_power_hull.001",
+      "armoured_front_power_mask.001",
+      "front_crash_cheek.002",
+      "beam_clear_plow_jaw.002",
+      "front_crash_cheek.003",
+      "beam_clear_plow_jaw.003",
+      "cab_floor.001",
+      "cab_door_flanking_front.001",
+      "cab_door_flanking_rear.001",
+      "door_upper_lintel.001",
+      "cab_side_inset_glazing.004",
+      "cab_side_inset_glazing.005",
+      "cab_sloped_shoulder_-1.001",
+      "cab_lower_armour.001",
+      "cab_side_inset_glazing.006",
+      "cab_side_inset_glazing.007",
+      "cab_sloped_shoulder_1.001",
+      "cab_flat_integrated_roof.001",
+      "cab_back_lower_armour.001",
+      "cab_back_glazing.002",
+      "cab_back_glazing.003",
+      "cab_end_upper_armour.001",
+      "cab_forward_bulkhead.001",
+      "long_skirt_-1_0.001",
+      "long_skirt_-1_1.001",
+      "long_skirt_1_0.001",
+      "long_skirt_1_1.001",
+      "bridge_console_front_spine.001",
+      "bridge_console_top.001",
+      "seat_pan_frame.002",
+      "seat_back_shell.002",
+      "seat_pan_frame.003",
+      "seat_back_shell.003",
+      "cab_loadbearing_lower_box.001",
+      "walkway_structural_deck.002",
+      "walkway_structural_deck.003",
+      "rear_cross_platform.001",
+      "continuous_guardrail.034",
+      "continuous_guardrail.035",
+      "continuous_guardrail.036",
+      "continuous_guardrail.037",
+      "continuous_guardrail.038",
+      "continuous_guardrail.039",
+      "continuous_guardrail.040",
+      "continuous_guardrail.041",
+      "continuous_guardrail.042",
+      "continuous_guardrail.043",
+      "continuous_guardrail.044",
+      "continuous_guardrail.045",
+      "cab_exterior_entry_landing.001",
+      "continuous_guardrail.046",
+      "continuous_guardrail.047",
+      "continuous_guardrail.048",
+      "continuous_guardrail.049",
+      "continuous_guardrail.050",
+      "continuous_guardrail.051",
+      "continuous_guardrail.052",
+      "continuous_guardrail.053",
+      "continuous_guardrail.054",
+      "continuous_guardrail.055",
+      "continuous_guardrail.056",
+      "continuous_guardrail.057",
+      "cab_entry_threshold.001",
+      "cab_entry_front_jamb_closure.001",
+      "door_reinforced_jamb.002",
+      "door_reinforced_jamb.003",
+      "operator_bridge_front_floor.001",
+      "bridge_left_notch_wing.001",
+      "bridge_right_notch_wing.001",
+      "internal_turn_landing.001",
+      "continuous_guardrail.058",
+      "continuous_guardrail.059",
+      "continuous_guardrail.060",
+      "continuous_guardrail.061",
+      "continuous_guardrail.062",
+      "continuous_guardrail.063",
+      "continuous_guardrail.064",
+      "continuous_guardrail.065",
+      "continuous_guardrail.066",
+      "continuous_guardrail.067",
+      "v073_s0_bolted_console_wedge.001",
+      "v073_s1_bolted_console_wedge.001",
+      "stair_ramp_rear",
+      "stair_ramp_forward",
+      "stair_ramp_internal_lower",
+      "stair_ramp_internal_upper",
+      "cab_entry_sliding:open"
+    ],
+    "bounds_m": [
+      [
+        -22.444999687,
+        -3.8649997629999997,
+        -0.7700756252000001
+      ],
+      [
+        22.5722999658,
+        3.8350002801999996,
+        8.6499996164
+      ]
+    ],
+    "ports_m_radians": null,
+    "rig": "root -> chassis -> named door bones",
+    "staticprop": false,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "curve_fit": {
+      "direction": "left",
+      "radius_m": 600,
+      "required_body_offset_local_y_m": 0.08497912350372872,
+      "static_pose_only": true,
+      "right_curve_tested": false
+    },
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 352956,
+    "triangles_lod0_reduction_percent": 63.237,
+    "triangles_lod0_previous_v07_1": 129756,
+    "triangles_lod1": 80320,
+    "triangles_lod2": 28488,
+    "material_count": 29,
+    "door_state": "open",
+    "door_bodygroup_indices": null,
+    "physics_mode": "fixed_open"
+  },
+  {
+    "name": "gr_locomotive_r600_fit_static_v07_doors_removed",
+    "source_collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+    "qc": "modelsrc/gr_locomotive_r600_fit_static_v07_doors_removed/gr_locomotive_r600_fit_static_v07_doors_removed.qc",
+    "model": "models/groennerland/railway_v07/gr_locomotive_r600_fit_static_v07_doors_removed.mdl",
+    "mesh_parts": [
+      "body_00",
+      "body_01",
+      "body_02",
+      "body_03",
+      "body_04",
+      "body_05",
+      "body_06",
+      "body_07",
+      "body_08",
+      "body_09"
+    ],
+    "triangles_lod0": 131120,
+    "collision_convex_islands": 95,
+    "collision_parts": [
+      "load_frame_upper.001",
+      "bogie_power_cassette.008",
+      "bogie_power_cassette.009",
+      "bogie_power_cassette.010",
+      "bogie_power_cassette.011",
+      "bogie_power_cassette.012",
+      "bogie_power_cassette.013",
+      "bogie_power_cassette.014",
+      "bogie_power_cassette.015",
+      "continuous_faceted_power_hull.001",
+      "armoured_front_power_mask.001",
+      "front_crash_cheek.002",
+      "beam_clear_plow_jaw.002",
+      "front_crash_cheek.003",
+      "beam_clear_plow_jaw.003",
+      "cab_floor.001",
+      "cab_door_flanking_front.001",
+      "cab_door_flanking_rear.001",
+      "door_upper_lintel.001",
+      "cab_side_inset_glazing.004",
+      "cab_side_inset_glazing.005",
+      "cab_sloped_shoulder_-1.001",
+      "cab_lower_armour.001",
+      "cab_side_inset_glazing.006",
+      "cab_side_inset_glazing.007",
+      "cab_sloped_shoulder_1.001",
+      "cab_flat_integrated_roof.001",
+      "cab_back_lower_armour.001",
+      "cab_back_glazing.002",
+      "cab_back_glazing.003",
+      "cab_end_upper_armour.001",
+      "cab_forward_bulkhead.001",
+      "long_skirt_-1_0.001",
+      "long_skirt_-1_1.001",
+      "long_skirt_1_0.001",
+      "long_skirt_1_1.001",
+      "bridge_console_front_spine.001",
+      "bridge_console_top.001",
+      "seat_pan_frame.002",
+      "seat_back_shell.002",
+      "seat_pan_frame.003",
+      "seat_back_shell.003",
+      "cab_loadbearing_lower_box.001",
+      "walkway_structural_deck.002",
+      "walkway_structural_deck.003",
+      "rear_cross_platform.001",
+      "continuous_guardrail.034",
+      "continuous_guardrail.035",
+      "continuous_guardrail.036",
+      "continuous_guardrail.037",
+      "continuous_guardrail.038",
+      "continuous_guardrail.039",
+      "continuous_guardrail.040",
+      "continuous_guardrail.041",
+      "continuous_guardrail.042",
+      "continuous_guardrail.043",
+      "continuous_guardrail.044",
+      "continuous_guardrail.045",
+      "cab_exterior_entry_landing.001",
+      "continuous_guardrail.046",
+      "continuous_guardrail.047",
+      "continuous_guardrail.048",
+      "continuous_guardrail.049",
+      "continuous_guardrail.050",
+      "continuous_guardrail.051",
+      "continuous_guardrail.052",
+      "continuous_guardrail.053",
+      "continuous_guardrail.054",
+      "continuous_guardrail.055",
+      "continuous_guardrail.056",
+      "continuous_guardrail.057",
+      "cab_entry_threshold.001",
+      "cab_entry_front_jamb_closure.001",
+      "door_reinforced_jamb.002",
+      "door_reinforced_jamb.003",
+      "operator_bridge_front_floor.001",
+      "bridge_left_notch_wing.001",
+      "bridge_right_notch_wing.001",
+      "internal_turn_landing.001",
+      "continuous_guardrail.058",
+      "continuous_guardrail.059",
+      "continuous_guardrail.060",
+      "continuous_guardrail.061",
+      "continuous_guardrail.062",
+      "continuous_guardrail.063",
+      "continuous_guardrail.064",
+      "continuous_guardrail.065",
+      "continuous_guardrail.066",
+      "continuous_guardrail.067",
+      "v073_s0_bolted_console_wedge.001",
+      "v073_s1_bolted_console_wedge.001",
+      "stair_ramp_rear",
+      "stair_ramp_forward",
+      "stair_ramp_internal_lower",
+      "stair_ramp_internal_upper"
+    ],
+    "bounds_m": [
+      [
+        -22.444999687,
+        -3.8649997629999997,
+        -0.7700756252000001
+      ],
+      [
+        22.5722999658,
+        3.8350002801999996,
+        8.6499996164
+      ]
+    ],
+    "ports_m_radians": null,
+    "rig": "root -> chassis -> named door bones",
+    "staticprop": false,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "curve_fit": {
+      "direction": "left",
+      "radius_m": 600,
+      "required_body_offset_local_y_m": 0.08497912350372872,
+      "static_pose_only": true,
+      "right_curve_tested": false
+    },
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 352956,
+    "triangles_lod0_reduction_percent": 63.237,
+    "triangles_lod0_previous_v07_1": 129756,
+    "triangles_lod1": 80320,
+    "triangles_lod2": 28488,
+    "material_count": 29,
+    "door_state": "removed",
+    "door_bodygroup_indices": null,
+    "physics_mode": "fixed_removed"
+  },
+  {
+    "name": "gr_locomotive_r600_fit_static_v07_doors_bodygroups",
+    "source_collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+    "qc": "modelsrc/gr_locomotive_r600_fit_static_v07_doors_bodygroups/gr_locomotive_r600_fit_static_v07_doors_bodygroups.qc",
+    "model": "models/groennerland/railway_v07/gr_locomotive_r600_fit_static_v07_doors_bodygroups.mdl",
+    "mesh_parts": [
+      "body_00",
+      "body_01",
+      "body_02",
+      "body_03",
+      "body_04",
+      "body_05",
+      "body_06",
+      "body_07",
+      "body_08",
+      "body_09",
+      "cab_entry_sliding_closed",
+      "cab_entry_sliding_open"
+    ],
+    "triangles_lod0": 131120,
+    "collision_convex_islands": 95,
+    "collision_parts": [
+      "load_frame_upper.001",
+      "bogie_power_cassette.008",
+      "bogie_power_cassette.009",
+      "bogie_power_cassette.010",
+      "bogie_power_cassette.011",
+      "bogie_power_cassette.012",
+      "bogie_power_cassette.013",
+      "bogie_power_cassette.014",
+      "bogie_power_cassette.015",
+      "continuous_faceted_power_hull.001",
+      "armoured_front_power_mask.001",
+      "front_crash_cheek.002",
+      "beam_clear_plow_jaw.002",
+      "front_crash_cheek.003",
+      "beam_clear_plow_jaw.003",
+      "cab_floor.001",
+      "cab_door_flanking_front.001",
+      "cab_door_flanking_rear.001",
+      "door_upper_lintel.001",
+      "cab_side_inset_glazing.004",
+      "cab_side_inset_glazing.005",
+      "cab_sloped_shoulder_-1.001",
+      "cab_lower_armour.001",
+      "cab_side_inset_glazing.006",
+      "cab_side_inset_glazing.007",
+      "cab_sloped_shoulder_1.001",
+      "cab_flat_integrated_roof.001",
+      "cab_back_lower_armour.001",
+      "cab_back_glazing.002",
+      "cab_back_glazing.003",
+      "cab_end_upper_armour.001",
+      "cab_forward_bulkhead.001",
+      "long_skirt_-1_0.001",
+      "long_skirt_-1_1.001",
+      "long_skirt_1_0.001",
+      "long_skirt_1_1.001",
+      "bridge_console_front_spine.001",
+      "bridge_console_top.001",
+      "seat_pan_frame.002",
+      "seat_back_shell.002",
+      "seat_pan_frame.003",
+      "seat_back_shell.003",
+      "cab_loadbearing_lower_box.001",
+      "walkway_structural_deck.002",
+      "walkway_structural_deck.003",
+      "rear_cross_platform.001",
+      "continuous_guardrail.034",
+      "continuous_guardrail.035",
+      "continuous_guardrail.036",
+      "continuous_guardrail.037",
+      "continuous_guardrail.038",
+      "continuous_guardrail.039",
+      "continuous_guardrail.040",
+      "continuous_guardrail.041",
+      "continuous_guardrail.042",
+      "continuous_guardrail.043",
+      "continuous_guardrail.044",
+      "continuous_guardrail.045",
+      "cab_exterior_entry_landing.001",
+      "continuous_guardrail.046",
+      "continuous_guardrail.047",
+      "continuous_guardrail.048",
+      "continuous_guardrail.049",
+      "continuous_guardrail.050",
+      "continuous_guardrail.051",
+      "continuous_guardrail.052",
+      "continuous_guardrail.053",
+      "continuous_guardrail.054",
+      "continuous_guardrail.055",
+      "continuous_guardrail.056",
+      "continuous_guardrail.057",
+      "cab_entry_threshold.001",
+      "cab_entry_front_jamb_closure.001",
+      "door_reinforced_jamb.002",
+      "door_reinforced_jamb.003",
+      "operator_bridge_front_floor.001",
+      "bridge_left_notch_wing.001",
+      "bridge_right_notch_wing.001",
+      "internal_turn_landing.001",
+      "continuous_guardrail.058",
+      "continuous_guardrail.059",
+      "continuous_guardrail.060",
+      "continuous_guardrail.061",
+      "continuous_guardrail.062",
+      "continuous_guardrail.063",
+      "continuous_guardrail.064",
+      "continuous_guardrail.065",
+      "continuous_guardrail.066",
+      "continuous_guardrail.067",
+      "v073_s0_bolted_console_wedge.001",
+      "v073_s1_bolted_console_wedge.001",
+      "stair_ramp_rear",
+      "stair_ramp_forward",
+      "stair_ramp_internal_lower",
+      "stair_ramp_internal_upper"
+    ],
+    "bounds_m": [
+      [
+        -22.444999687,
+        -3.8649997629999997,
+        -0.7700756252000001
+      ],
+      [
+        22.5722999658,
+        3.8350002801999996,
+        8.6499996164
+      ]
+    ],
+    "ports_m_radians": null,
+    "rig": "root -> chassis -> named door bones",
+    "staticprop": false,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "curve_fit": {
+      "direction": "left",
+      "radius_m": 600,
+      "required_body_offset_local_y_m": 0.08497912350372872,
+      "static_pose_only": true,
+      "right_curve_tested": false
+    },
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 352956,
+    "triangles_lod0_reduction_percent": 63.237,
+    "triangles_lod0_previous_v07_1": 129756,
+    "triangles_lod1": 80320,
+    "triangles_lod2": 28488,
+    "material_count": 29,
+    "door_state": "bodygroups",
+    "door_bodygroup_indices": {
+      "0": "removed",
+      "1": "closed",
+      "2": "open"
+    },
+    "physics_mode": "shell_only_visual_doors",
+    "triangles_lod0_closed_visual": 131496
+  },
+  {
+    "name": "gr_locomotive_r600_fit_static_v07_cab_entry_sliding_separate",
+    "source_collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+    "qc": "modelsrc/gr_locomotive_r600_fit_static_v07_cab_entry_sliding_separate/gr_locomotive_r600_fit_static_v07_cab_entry_sliding_separate.qc",
+    "model": "models/groennerland/railway_v07/gr_locomotive_r600_fit_static_v07_cab_entry_sliding_separate.mdl",
+    "mesh_parts": [
+      "door"
+    ],
+    "triangles_lod0": 376,
+    "collision_convex_islands": 1,
+    "collision_parts": [
+      "cab_entry_sliding"
+    ],
+    "bounds_m": [
+      [
+        -0.7000007589999999,
+        -0.14300012039999999,
+        4.826e-07
+      ],
+      [
+        0.7000007589999999,
+        0.052500022,
+        2.4900002524
+      ]
+    ],
+    "ports_m_radians": null,
+    "rig": "root -> chassis -> cab_entry_sliding",
+    "staticprop": false,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "curve_fit": {
+      "direction": "left",
+      "radius_m": 600,
+      "required_body_offset_local_y_m": 0.08497912350372872,
+      "static_pose_only": true,
+      "right_curve_tested": false
+    },
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 352956,
+    "triangles_lod0_reduction_percent": 63.237,
+    "triangles_lod0_previous_v07_1": 129756,
+    "triangles_lod1": 80320,
+    "triangles_lod2": 28488,
+    "material_count": 29,
+    "door_state": "separate",
+    "physics_mode": "independent_leaf"
+  },
+  {
+    "name": "gr_relay_cabinet_v07",
+    "source_collection": "gr_relay_cabinet_blockout",
+    "qc": "modelsrc/gr_relay_cabinet_v07/gr_relay_cabinet_v07.qc",
+    "model": "models/groennerland/railway_v07/gr_relay_cabinet_v07.mdl",
+    "mesh_parts": [
+      "body_00",
+      "door_port_closed",
+      "door_starboard_closed"
+    ],
+    "triangles_lod0": 1100,
+    "collision_convex_islands": 9,
+    "collision_parts": [
+      "cabinet_plinth",
+      "cabinet_roof",
+      "v074_cabinet_back",
+      "v074_cabinet_side_port",
+      "v074_cabinet_side_starboard",
+      "v074_cabinet_floor",
+      "v074_cabinet_top",
+      "door_port:closed",
+      "door_starboard:closed"
+    ],
+    "bounds_m": [
+      [
+        -0.5599999976,
+        -0.4300000036,
+        0.0
+      ],
+      [
+        0.5599999976,
+        0.4300000036,
+        2.2750000982
+      ]
+    ],
+    "ports_m_radians": null,
+    "rig": "root -> chassis -> named door bones",
+    "staticprop": false,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "triangles_lod1": 168,
+    "triangles_lod2": 132,
+    "material_count": 6,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 1512,
+    "triangles_lod0_previous_v07_1": 1512,
+    "door_state": "closed",
+    "door_bodygroup_indices": null,
+    "physics_mode": "fixed_closed"
+  },
+  {
+    "name": "gr_relay_cabinet_v07_doors_open",
+    "source_collection": "gr_relay_cabinet_blockout",
+    "qc": "modelsrc/gr_relay_cabinet_v07_doors_open/gr_relay_cabinet_v07_doors_open.qc",
+    "model": "models/groennerland/railway_v07/gr_relay_cabinet_v07_doors_open.mdl",
+    "mesh_parts": [
+      "body_00",
+      "door_port_open",
+      "door_starboard_open"
+    ],
+    "triangles_lod0": 1100,
+    "collision_convex_islands": 9,
+    "collision_parts": [
+      "cabinet_plinth",
+      "cabinet_roof",
+      "v074_cabinet_back",
+      "v074_cabinet_side_port",
+      "v074_cabinet_side_starboard",
+      "v074_cabinet_floor",
+      "v074_cabinet_top",
+      "door_port:open",
+      "door_starboard:open"
+    ],
+    "bounds_m": [
+      [
+        -0.5599999976,
+        -0.46977830859999997,
+        0.0
+      ],
+      [
+        0.7992256812,
+        0.4697782578,
+        2.2750000982
+      ]
+    ],
+    "ports_m_radians": null,
+    "rig": "root -> chassis -> named door bones",
+    "staticprop": false,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "triangles_lod1": 168,
+    "triangles_lod2": 132,
+    "material_count": 6,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 1512,
+    "triangles_lod0_previous_v07_1": 1512,
+    "door_state": "open",
+    "door_bodygroup_indices": null,
+    "physics_mode": "fixed_open"
+  },
+  {
+    "name": "gr_relay_cabinet_v07_doors_removed",
+    "source_collection": "gr_relay_cabinet_blockout",
+    "qc": "modelsrc/gr_relay_cabinet_v07_doors_removed/gr_relay_cabinet_v07_doors_removed.qc",
+    "model": "models/groennerland/railway_v07/gr_relay_cabinet_v07_doors_removed.mdl",
+    "mesh_parts": [
+      "body_00"
+    ],
+    "triangles_lod0": 308,
+    "collision_convex_islands": 7,
+    "collision_parts": [
+      "cabinet_plinth",
+      "cabinet_roof",
+      "v074_cabinet_back",
+      "v074_cabinet_side_port",
+      "v074_cabinet_side_starboard",
+      "v074_cabinet_floor",
+      "v074_cabinet_top"
+    ],
+    "bounds_m": [
+      [
+        -0.5599999976,
+        -0.4300000036,
+        0.0
+      ],
+      [
+        0.5599999976,
+        0.4300000036,
+        2.2750000982
+      ]
+    ],
+    "ports_m_radians": null,
+    "rig": "root -> chassis -> named door bones",
+    "staticprop": false,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "triangles_lod1": 168,
+    "triangles_lod2": 132,
+    "material_count": 6,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 1512,
+    "triangles_lod0_previous_v07_1": 1512,
+    "door_state": "removed",
+    "door_bodygroup_indices": null,
+    "physics_mode": "fixed_removed"
+  },
+  {
+    "name": "gr_relay_cabinet_v07_doors_bodygroups",
+    "source_collection": "gr_relay_cabinet_blockout",
+    "qc": "modelsrc/gr_relay_cabinet_v07_doors_bodygroups/gr_relay_cabinet_v07_doors_bodygroups.qc",
+    "model": "models/groennerland/railway_v07/gr_relay_cabinet_v07_doors_bodygroups.mdl",
+    "mesh_parts": [
+      "body_00",
+      "door_port_closed",
+      "door_port_open",
+      "door_starboard_closed",
+      "door_starboard_open"
+    ],
+    "triangles_lod0": 308,
+    "collision_convex_islands": 7,
+    "collision_parts": [
+      "cabinet_plinth",
+      "cabinet_roof",
+      "v074_cabinet_back",
+      "v074_cabinet_side_port",
+      "v074_cabinet_side_starboard",
+      "v074_cabinet_floor",
+      "v074_cabinet_top"
+    ],
+    "bounds_m": [
+      [
+        -0.5599999976,
+        -0.46977830859999997,
+        0.0
+      ],
+      [
+        0.7992256812,
+        0.4697782578,
+        2.2750000982
+      ]
+    ],
+    "ports_m_radians": null,
+    "rig": "root -> chassis -> named door bones",
+    "staticprop": false,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "triangles_lod1": 168,
+    "triangles_lod2": 132,
+    "material_count": 6,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 1512,
+    "triangles_lod0_previous_v07_1": 1512,
+    "door_state": "bodygroups",
+    "door_bodygroup_indices": {
+      "0": "removed",
+      "1": "closed",
+      "2": "open"
+    },
+    "physics_mode": "shell_only_visual_doors",
+    "triangles_lod0_closed_visual": 1100
+  },
+  {
+    "name": "gr_relay_cabinet_v07_door_port_separate",
+    "source_collection": "gr_relay_cabinet_blockout",
+    "qc": "modelsrc/gr_relay_cabinet_v07_door_port_separate/gr_relay_cabinet_v07_door_port_separate.qc",
+    "model": "models/groennerland/railway_v07/gr_relay_cabinet_v07_door_port_separate.mdl",
+    "mesh_parts": [
+      "door"
+    ],
+    "triangles_lod0": 396,
+    "collision_convex_islands": 1,
+    "collision_parts": [
+      "door_port"
+    ],
+    "bounds_m": [
+      [
+        -0.012500000399999999,
+        2.54e-08,
+        -2.54e-08
+      ],
+      [
+        0.0699999362,
+        0.3200000204,
+        1.6999999274
+      ]
+    ],
+    "ports_m_radians": null,
+    "rig": "root -> chassis -> door_port",
+    "staticprop": false,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "triangles_lod1": 168,
+    "triangles_lod2": 132,
+    "material_count": 6,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 1512,
+    "triangles_lod0_previous_v07_1": 1512,
+    "door_state": "separate",
+    "physics_mode": "independent_leaf"
+  },
+  {
+    "name": "gr_relay_cabinet_v07_door_starboard_separate",
+    "source_collection": "gr_relay_cabinet_blockout",
+    "qc": "modelsrc/gr_relay_cabinet_v07_door_starboard_separate/gr_relay_cabinet_v07_door_starboard_separate.qc",
+    "model": "models/groennerland/railway_v07/gr_relay_cabinet_v07_door_starboard_separate.mdl",
+    "mesh_parts": [
+      "door"
+    ],
+    "triangles_lod0": 396,
+    "collision_convex_islands": 1,
+    "collision_parts": [
+      "door_starboard"
+    ],
+    "bounds_m": [
+      [
+        -0.012500000399999999,
+        -0.3200000204,
+        -2.54e-08
+      ],
+      [
+        0.0699999362,
+        -2.54e-08,
+        1.6999999274
+      ]
+    ],
+    "ports_m_radians": null,
+    "rig": "root -> chassis -> door_starboard",
+    "staticprop": false,
+    "origin": "rail-top centre for vehicles; bottom-centre for container; start port for V06 track; centred origin for legacy 12m beams",
+    "native_tested": false,
+    "triangles_lod1": 168,
+    "triangles_lod2": 132,
+    "material_count": 6,
+    "optimization_revision": "v07.3",
+    "triangles_lod0_previous_v07": 1512,
+    "triangles_lod0_previous_v07_1": 1512,
+    "door_state": "separate",
+    "physics_mode": "independent_leaf"
+  }
+]

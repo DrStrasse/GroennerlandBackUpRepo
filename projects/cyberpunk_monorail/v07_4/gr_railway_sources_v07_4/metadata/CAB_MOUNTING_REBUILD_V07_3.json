@@ -1,0 +1,5017 @@
+{
+  "revision": "v07.3",
+  "controls_rebuilt_in_shared_panel_local_coordinates": true,
+  "designed_mounting_contacts": [
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_inclined_control_deck",
+      "parent": "v073_s0_bolted_console_wedge",
+      "designed_overlap_m": 0.001,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_panel_countersunk_fixing",
+      "parent": "v073_s0_inclined_control_deck",
+      "designed_overlap_m": 0.002,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_panel_countersunk_fixing.001",
+      "parent": "v073_s0_inclined_control_deck",
+      "designed_overlap_m": 0.002,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_panel_countersunk_fixing.002",
+      "parent": "v073_s0_inclined_control_deck",
+      "designed_overlap_m": 0.002,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_panel_countersunk_fixing.003",
+      "parent": "v073_s0_inclined_control_deck",
+      "designed_overlap_m": 0.002,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_keyboard_cartridge",
+      "parent": "v073_s0_inclined_control_deck",
+      "designed_overlap_m": 0.002,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_keyboard_keybed",
+      "parent": "v073_s0_keyboard_cartridge",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_seated_keycap",
+      "parent": "v073_s0_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_seated_keycap.001",
+      "parent": "v073_s0_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_seated_keycap.002",
+      "parent": "v073_s0_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_seated_keycap.003",
+      "parent": "v073_s0_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_seated_keycap.004",
+      "parent": "v073_s0_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_seated_keycap.005",
+      "parent": "v073_s0_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_seated_keycap.006",
+      "parent": "v073_s0_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_seated_keycap.007",
+      "parent": "v073_s0_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_seated_keycap.008",
+      "parent": "v073_s0_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_seated_keycap.009",
+      "parent": "v073_s0_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_seated_keycap.010",
+      "parent": "v073_s0_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_seated_keycap.011",
+      "parent": "v073_s0_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_seated_keycap.012",
+      "parent": "v073_s0_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_seated_keycap.013",
+      "parent": "v073_s0_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_seated_keycap.014",
+      "parent": "v073_s0_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_seated_keycap.015",
+      "parent": "v073_s0_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_seated_keycap.016",
+      "parent": "v073_s0_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_seated_keycap.017",
+      "parent": "v073_s0_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_seated_keycap.018",
+      "parent": "v073_s0_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_seated_keycap.019",
+      "parent": "v073_s0_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_seated_keycap.020",
+      "parent": "v073_s0_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_seated_keycap.021",
+      "parent": "v073_s0_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_seated_keycap.022",
+      "parent": "v073_s0_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_seated_keycap.023",
+      "parent": "v073_s0_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_seated_keycap.024",
+      "parent": "v073_s0_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_seated_keycap.025",
+      "parent": "v073_s0_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_seated_keycap.026",
+      "parent": "v073_s0_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_seated_keycap.027",
+      "parent": "v073_s0_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_seated_keycap.028",
+      "parent": "v073_s0_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_seated_keycap.029",
+      "parent": "v073_s0_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_seated_keycap.030",
+      "parent": "v073_s0_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_seated_keycap.031",
+      "parent": "v073_s0_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_seated_keycap.032",
+      "parent": "v073_s0_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_seated_keycap.033",
+      "parent": "v073_s0_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_seated_keycap.034",
+      "parent": "v073_s0_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_seated_keycap.035",
+      "parent": "v073_s0_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_seated_keycap.036",
+      "parent": "v073_s0_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_seated_keycap.037",
+      "parent": "v073_s0_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_seated_keycap.038",
+      "parent": "v073_s0_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_seated_keycap.039",
+      "parent": "v073_s0_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_keyboard_cartridge_screw",
+      "parent": "v073_s0_keyboard_cartridge",
+      "designed_overlap_m": 0.001,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_keyboard_cartridge_screw.001",
+      "parent": "v073_s0_keyboard_cartridge",
+      "designed_overlap_m": 0.001,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_toggle_carrier",
+      "parent": "v073_s0_inclined_control_deck",
+      "designed_overlap_m": 0.002,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_toggle_carrier_fixing",
+      "parent": "v073_s0_toggle_carrier",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_toggle_carrier_fixing.001",
+      "parent": "v073_s0_toggle_carrier",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_toggle_carrier_fixing.002",
+      "parent": "v073_s0_toggle_carrier",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_toggle_carrier_fixing.003",
+      "parent": "v073_s0_toggle_carrier",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_toggle_insulator",
+      "parent": "v073_s0_toggle_carrier",
+      "designed_overlap_m": 0.002,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_toggle_hex_locknut",
+      "parent": "v073_s0_toggle_insulator",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_toggle_pivot_boot",
+      "parent": "v073_s0_toggle_hex_locknut",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_toggle_hinged_stem",
+      "parent": "v073_s0_toggle_pivot_boot",
+      "designed_overlap_m": 0.006,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_toggle_sleeve",
+      "parent": "v073_s0_toggle_hinged_stem",
+      "designed_overlap_m": 0.016,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_toggle_insulator.001",
+      "parent": "v073_s0_toggle_carrier",
+      "designed_overlap_m": 0.002,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_toggle_hex_locknut.001",
+      "parent": "v073_s0_toggle_insulator.001",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_toggle_pivot_boot.001",
+      "parent": "v073_s0_toggle_hex_locknut.001",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_toggle_hinged_stem.001",
+      "parent": "v073_s0_toggle_pivot_boot.001",
+      "designed_overlap_m": 0.006,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_toggle_sleeve.001",
+      "parent": "v073_s0_toggle_hinged_stem.001",
+      "designed_overlap_m": 0.016,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_toggle_insulator.002",
+      "parent": "v073_s0_toggle_carrier",
+      "designed_overlap_m": 0.002,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_toggle_hex_locknut.002",
+      "parent": "v073_s0_toggle_insulator.002",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_toggle_pivot_boot.002",
+      "parent": "v073_s0_toggle_hex_locknut.002",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_toggle_hinged_stem.002",
+      "parent": "v073_s0_toggle_pivot_boot.002",
+      "designed_overlap_m": 0.006,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_toggle_sleeve.002",
+      "parent": "v073_s0_toggle_hinged_stem.002",
+      "designed_overlap_m": 0.016,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_toggle_insulator.003",
+      "parent": "v073_s0_toggle_carrier",
+      "designed_overlap_m": 0.002,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_toggle_hex_locknut.003",
+      "parent": "v073_s0_toggle_insulator.003",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_toggle_pivot_boot.003",
+      "parent": "v073_s0_toggle_hex_locknut.003",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_toggle_hinged_stem.003",
+      "parent": "v073_s0_toggle_pivot_boot.003",
+      "designed_overlap_m": 0.006,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_toggle_sleeve.003",
+      "parent": "v073_s0_toggle_hinged_stem.003",
+      "designed_overlap_m": 0.016,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_stop_socket",
+      "parent": "v073_s0_inclined_control_deck",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_stop_yellow_collar",
+      "parent": "v073_s0_stop_socket",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_stop_button_shank",
+      "parent": "v073_s0_stop_yellow_collar",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_stop_mushroom",
+      "parent": "v073_s0_stop_button_shank",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_traction_quadrant_housing",
+      "parent": "v073_s0_inclined_control_deck",
+      "designed_overlap_m": 0.002,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_traction_gate_insert",
+      "parent": "v073_s0_traction_quadrant_housing",
+      "designed_overlap_m": 0.006,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_traction_pivot_gland",
+      "parent": "v073_s0_traction_gate_insert",
+      "designed_overlap_m": 0.007,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_traction_flexible_boot",
+      "parent": "v073_s0_traction_pivot_gland",
+      "designed_overlap_m": 0.005,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_traction_lever",
+      "parent": "v073_s0_traction_flexible_boot",
+      "designed_overlap_m": 0.009,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_traction_grip",
+      "parent": "v073_s0_traction_lever",
+      "designed_overlap_m": 0.017,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_traction_mount_bolt",
+      "parent": "v073_s0_traction_quadrant_housing",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_traction_mount_bolt.001",
+      "parent": "v073_s0_traction_quadrant_housing",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_traction_mount_bolt.002",
+      "parent": "v073_s0_traction_quadrant_housing",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_traction_mount_bolt.003",
+      "parent": "v073_s0_traction_quadrant_housing",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_gauge_gasket",
+      "parent": "v073_s0_inclined_control_deck",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_gauge_bezel",
+      "parent": "v073_s0_gauge_gasket",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_gauge_face",
+      "parent": "v073_s0_gauge_bezel",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_gauge_needle_hub",
+      "parent": "v073_s0_gauge_face",
+      "designed_overlap_m": 0.001,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_gauge_needle",
+      "parent": "v073_s0_gauge_needle_hub",
+      "designed_overlap_m": 0.005,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_gauge_gasket.001",
+      "parent": "v073_s0_inclined_control_deck",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_gauge_bezel.001",
+      "parent": "v073_s0_gauge_gasket.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_gauge_face.001",
+      "parent": "v073_s0_gauge_bezel.001",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_gauge_needle_hub.001",
+      "parent": "v073_s0_gauge_face.001",
+      "designed_overlap_m": 0.001,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_gauge_needle.001",
+      "parent": "v073_s0_gauge_needle_hub.001",
+      "designed_overlap_m": 0.005,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "main_terminal_screen",
+      "parent": "main_terminal_bezel",
+      "designed_overlap_m": 0.0025,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_monitor_bolted_foot",
+      "parent": "bridge_console_top",
+      "designed_overlap_m": 0.002,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_monitor_fork_arm",
+      "parent": "v073_s0_monitor_bolted_foot",
+      "designed_overlap_m": 0.005,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_monitor_tilt_pivot",
+      "parent": "v073_s0_monitor_fork_arm",
+      "designed_overlap_m": 0.023,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_monitor_rear_bracket",
+      "parent": "main_terminal_bezel",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_monitor_fork_arm.001",
+      "parent": "v073_s0_monitor_bolted_foot",
+      "designed_overlap_m": 0.005,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_monitor_tilt_pivot.001",
+      "parent": "v073_s0_monitor_fork_arm.001",
+      "designed_overlap_m": 0.023,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_monitor_rear_bracket.001",
+      "parent": "main_terminal_bezel",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_monitor_foot_fixing",
+      "parent": "v073_s0_monitor_bolted_foot",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_monitor_foot_fixing.001",
+      "parent": "v073_s0_monitor_bolted_foot",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_monitor_foot_fixing.002",
+      "parent": "v073_s0_monitor_bolted_foot",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_monitor_foot_fixing.003",
+      "parent": "v073_s0_monitor_bolted_foot",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_pedal_hinge_axle",
+      "parent": "v073_s0_pedal_floor_bracket",
+      "designed_overlap_m": 0.008,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_pedal_cast_body",
+      "parent": "v073_s0_pedal_hinge_axle",
+      "designed_overlap_m": 0.002,
+      "note": "hinge axle via solid web"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_pedal_nonslip_rib",
+      "parent": "v073_s0_pedal_cast_body",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_pedal_nonslip_rib.001",
+      "parent": "v073_s0_pedal_cast_body",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_pedal_nonslip_rib.002",
+      "parent": "v073_s0_pedal_cast_body",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_pedal_nonslip_rib.003",
+      "parent": "v073_s0_pedal_cast_body",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_pedal_nonslip_rib.004",
+      "parent": "v073_s0_pedal_cast_body",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_pedal_hinge_axle.001",
+      "parent": "v073_s0_pedal_floor_bracket.001",
+      "designed_overlap_m": 0.008,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_pedal_cast_body.001",
+      "parent": "v073_s0_pedal_hinge_axle.001",
+      "designed_overlap_m": 0.002,
+      "note": "hinge axle via solid web"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_pedal_nonslip_rib.005",
+      "parent": "v073_s0_pedal_cast_body.001",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_pedal_nonslip_rib.006",
+      "parent": "v073_s0_pedal_cast_body.001",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_pedal_nonslip_rib.007",
+      "parent": "v073_s0_pedal_cast_body.001",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_pedal_nonslip_rib.008",
+      "parent": "v073_s0_pedal_cast_body.001",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s0_pedal_nonslip_rib.009",
+      "parent": "v073_s0_pedal_cast_body.001",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_inclined_control_deck",
+      "parent": "v073_s1_bolted_console_wedge",
+      "designed_overlap_m": 0.001,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_panel_countersunk_fixing",
+      "parent": "v073_s1_inclined_control_deck",
+      "designed_overlap_m": 0.002,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_panel_countersunk_fixing.001",
+      "parent": "v073_s1_inclined_control_deck",
+      "designed_overlap_m": 0.002,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_panel_countersunk_fixing.002",
+      "parent": "v073_s1_inclined_control_deck",
+      "designed_overlap_m": 0.002,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_panel_countersunk_fixing.003",
+      "parent": "v073_s1_inclined_control_deck",
+      "designed_overlap_m": 0.002,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_keyboard_cartridge",
+      "parent": "v073_s1_inclined_control_deck",
+      "designed_overlap_m": 0.002,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_keyboard_keybed",
+      "parent": "v073_s1_keyboard_cartridge",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_seated_keycap",
+      "parent": "v073_s1_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_seated_keycap.001",
+      "parent": "v073_s1_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_seated_keycap.002",
+      "parent": "v073_s1_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_seated_keycap.003",
+      "parent": "v073_s1_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_seated_keycap.004",
+      "parent": "v073_s1_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_seated_keycap.005",
+      "parent": "v073_s1_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_seated_keycap.006",
+      "parent": "v073_s1_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_seated_keycap.007",
+      "parent": "v073_s1_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_seated_keycap.008",
+      "parent": "v073_s1_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_seated_keycap.009",
+      "parent": "v073_s1_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_seated_keycap.010",
+      "parent": "v073_s1_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_seated_keycap.011",
+      "parent": "v073_s1_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_seated_keycap.012",
+      "parent": "v073_s1_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_seated_keycap.013",
+      "parent": "v073_s1_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_seated_keycap.014",
+      "parent": "v073_s1_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_seated_keycap.015",
+      "parent": "v073_s1_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_seated_keycap.016",
+      "parent": "v073_s1_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_seated_keycap.017",
+      "parent": "v073_s1_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_seated_keycap.018",
+      "parent": "v073_s1_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_seated_keycap.019",
+      "parent": "v073_s1_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_seated_keycap.020",
+      "parent": "v073_s1_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_seated_keycap.021",
+      "parent": "v073_s1_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_seated_keycap.022",
+      "parent": "v073_s1_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_seated_keycap.023",
+      "parent": "v073_s1_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_seated_keycap.024",
+      "parent": "v073_s1_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_seated_keycap.025",
+      "parent": "v073_s1_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_seated_keycap.026",
+      "parent": "v073_s1_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_seated_keycap.027",
+      "parent": "v073_s1_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_seated_keycap.028",
+      "parent": "v073_s1_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_seated_keycap.029",
+      "parent": "v073_s1_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_seated_keycap.030",
+      "parent": "v073_s1_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_seated_keycap.031",
+      "parent": "v073_s1_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_seated_keycap.032",
+      "parent": "v073_s1_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_seated_keycap.033",
+      "parent": "v073_s1_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_seated_keycap.034",
+      "parent": "v073_s1_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_seated_keycap.035",
+      "parent": "v073_s1_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_seated_keycap.036",
+      "parent": "v073_s1_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_seated_keycap.037",
+      "parent": "v073_s1_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_seated_keycap.038",
+      "parent": "v073_s1_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_seated_keycap.039",
+      "parent": "v073_s1_keyboard_keybed",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_keyboard_cartridge_screw",
+      "parent": "v073_s1_keyboard_cartridge",
+      "designed_overlap_m": 0.001,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_keyboard_cartridge_screw.001",
+      "parent": "v073_s1_keyboard_cartridge",
+      "designed_overlap_m": 0.001,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_toggle_carrier",
+      "parent": "v073_s1_inclined_control_deck",
+      "designed_overlap_m": 0.002,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_toggle_carrier_fixing",
+      "parent": "v073_s1_toggle_carrier",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_toggle_carrier_fixing.001",
+      "parent": "v073_s1_toggle_carrier",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_toggle_carrier_fixing.002",
+      "parent": "v073_s1_toggle_carrier",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_toggle_carrier_fixing.003",
+      "parent": "v073_s1_toggle_carrier",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_toggle_insulator",
+      "parent": "v073_s1_toggle_carrier",
+      "designed_overlap_m": 0.002,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_toggle_hex_locknut",
+      "parent": "v073_s1_toggle_insulator",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_toggle_pivot_boot",
+      "parent": "v073_s1_toggle_hex_locknut",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_toggle_hinged_stem",
+      "parent": "v073_s1_toggle_pivot_boot",
+      "designed_overlap_m": 0.006,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_toggle_sleeve",
+      "parent": "v073_s1_toggle_hinged_stem",
+      "designed_overlap_m": 0.016,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_toggle_insulator.001",
+      "parent": "v073_s1_toggle_carrier",
+      "designed_overlap_m": 0.002,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_toggle_hex_locknut.001",
+      "parent": "v073_s1_toggle_insulator.001",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_toggle_pivot_boot.001",
+      "parent": "v073_s1_toggle_hex_locknut.001",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_toggle_hinged_stem.001",
+      "parent": "v073_s1_toggle_pivot_boot.001",
+      "designed_overlap_m": 0.006,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_toggle_sleeve.001",
+      "parent": "v073_s1_toggle_hinged_stem.001",
+      "designed_overlap_m": 0.016,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_toggle_insulator.002",
+      "parent": "v073_s1_toggle_carrier",
+      "designed_overlap_m": 0.002,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_toggle_hex_locknut.002",
+      "parent": "v073_s1_toggle_insulator.002",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_toggle_pivot_boot.002",
+      "parent": "v073_s1_toggle_hex_locknut.002",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_toggle_hinged_stem.002",
+      "parent": "v073_s1_toggle_pivot_boot.002",
+      "designed_overlap_m": 0.006,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_toggle_sleeve.002",
+      "parent": "v073_s1_toggle_hinged_stem.002",
+      "designed_overlap_m": 0.016,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_toggle_insulator.003",
+      "parent": "v073_s1_toggle_carrier",
+      "designed_overlap_m": 0.002,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_toggle_hex_locknut.003",
+      "parent": "v073_s1_toggle_insulator.003",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_toggle_pivot_boot.003",
+      "parent": "v073_s1_toggle_hex_locknut.003",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_toggle_hinged_stem.003",
+      "parent": "v073_s1_toggle_pivot_boot.003",
+      "designed_overlap_m": 0.006,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_toggle_sleeve.003",
+      "parent": "v073_s1_toggle_hinged_stem.003",
+      "designed_overlap_m": 0.016,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_stop_socket",
+      "parent": "v073_s1_inclined_control_deck",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_stop_yellow_collar",
+      "parent": "v073_s1_stop_socket",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_stop_button_shank",
+      "parent": "v073_s1_stop_yellow_collar",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_stop_mushroom",
+      "parent": "v073_s1_stop_button_shank",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_traction_quadrant_housing",
+      "parent": "v073_s1_inclined_control_deck",
+      "designed_overlap_m": 0.002,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_traction_gate_insert",
+      "parent": "v073_s1_traction_quadrant_housing",
+      "designed_overlap_m": 0.006,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_traction_pivot_gland",
+      "parent": "v073_s1_traction_gate_insert",
+      "designed_overlap_m": 0.007,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_traction_flexible_boot",
+      "parent": "v073_s1_traction_pivot_gland",
+      "designed_overlap_m": 0.005,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_traction_lever",
+      "parent": "v073_s1_traction_flexible_boot",
+      "designed_overlap_m": 0.009,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_traction_grip",
+      "parent": "v073_s1_traction_lever",
+      "designed_overlap_m": 0.017,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_traction_mount_bolt",
+      "parent": "v073_s1_traction_quadrant_housing",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_traction_mount_bolt.001",
+      "parent": "v073_s1_traction_quadrant_housing",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_traction_mount_bolt.002",
+      "parent": "v073_s1_traction_quadrant_housing",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_traction_mount_bolt.003",
+      "parent": "v073_s1_traction_quadrant_housing",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_gauge_gasket",
+      "parent": "v073_s1_inclined_control_deck",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_gauge_bezel",
+      "parent": "v073_s1_gauge_gasket",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_gauge_face",
+      "parent": "v073_s1_gauge_bezel",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_gauge_needle_hub",
+      "parent": "v073_s1_gauge_face",
+      "designed_overlap_m": 0.001,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_gauge_needle",
+      "parent": "v073_s1_gauge_needle_hub",
+      "designed_overlap_m": 0.005,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_gauge_gasket.001",
+      "parent": "v073_s1_inclined_control_deck",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_gauge_bezel.001",
+      "parent": "v073_s1_gauge_gasket.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_gauge_face.001",
+      "parent": "v073_s1_gauge_bezel.001",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_gauge_needle_hub.001",
+      "parent": "v073_s1_gauge_face.001",
+      "designed_overlap_m": 0.001,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_gauge_needle.001",
+      "parent": "v073_s1_gauge_needle_hub.001",
+      "designed_overlap_m": 0.005,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "main_terminal_screen.001",
+      "parent": "main_terminal_bezel.001",
+      "designed_overlap_m": 0.0025,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_monitor_bolted_foot",
+      "parent": "bridge_console_top",
+      "designed_overlap_m": 0.002,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_monitor_fork_arm",
+      "parent": "v073_s1_monitor_bolted_foot",
+      "designed_overlap_m": 0.005,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_monitor_tilt_pivot",
+      "parent": "v073_s1_monitor_fork_arm",
+      "designed_overlap_m": 0.023,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_monitor_rear_bracket",
+      "parent": "main_terminal_bezel.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_monitor_fork_arm.001",
+      "parent": "v073_s1_monitor_bolted_foot",
+      "designed_overlap_m": 0.005,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_monitor_tilt_pivot.001",
+      "parent": "v073_s1_monitor_fork_arm.001",
+      "designed_overlap_m": 0.023,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_monitor_rear_bracket.001",
+      "parent": "main_terminal_bezel.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_monitor_foot_fixing",
+      "parent": "v073_s1_monitor_bolted_foot",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_monitor_foot_fixing.001",
+      "parent": "v073_s1_monitor_bolted_foot",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_monitor_foot_fixing.002",
+      "parent": "v073_s1_monitor_bolted_foot",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_monitor_foot_fixing.003",
+      "parent": "v073_s1_monitor_bolted_foot",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_pedal_hinge_axle",
+      "parent": "v073_s1_pedal_floor_bracket",
+      "designed_overlap_m": 0.008,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_pedal_cast_body",
+      "parent": "v073_s1_pedal_hinge_axle",
+      "designed_overlap_m": 0.002,
+      "note": "hinge axle via solid web"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_pedal_nonslip_rib",
+      "parent": "v073_s1_pedal_cast_body",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_pedal_nonslip_rib.001",
+      "parent": "v073_s1_pedal_cast_body",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_pedal_nonslip_rib.002",
+      "parent": "v073_s1_pedal_cast_body",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_pedal_nonslip_rib.003",
+      "parent": "v073_s1_pedal_cast_body",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_pedal_nonslip_rib.004",
+      "parent": "v073_s1_pedal_cast_body",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_pedal_hinge_axle.001",
+      "parent": "v073_s1_pedal_floor_bracket.001",
+      "designed_overlap_m": 0.008,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_pedal_cast_body.001",
+      "parent": "v073_s1_pedal_hinge_axle.001",
+      "designed_overlap_m": 0.002,
+      "note": "hinge axle via solid web"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_pedal_nonslip_rib.005",
+      "parent": "v073_s1_pedal_cast_body.001",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_pedal_nonslip_rib.006",
+      "parent": "v073_s1_pedal_cast_body.001",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_pedal_nonslip_rib.007",
+      "parent": "v073_s1_pedal_cast_body.001",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_pedal_nonslip_rib.008",
+      "parent": "v073_s1_pedal_cast_body.001",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "v073_s1_pedal_nonslip_rib.009",
+      "parent": "v073_s1_pedal_cast_body.001",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "brow_monitor_screen",
+      "parent": "brow_monitor_bezel",
+      "designed_overlap_m": 0.002,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "brow_monitor_screen.001",
+      "parent": "brow_monitor_bezel.001",
+      "designed_overlap_m": 0.002,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "child": "brow_monitor_screen.002",
+      "parent": "brow_monitor_bezel.002",
+      "designed_overlap_m": 0.002,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_inclined_control_deck.001",
+      "parent": "v073_s0_bolted_console_wedge.001",
+      "designed_overlap_m": 0.001,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_panel_countersunk_fixing.004",
+      "parent": "v073_s0_inclined_control_deck.001",
+      "designed_overlap_m": 0.002,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_panel_countersunk_fixing.005",
+      "parent": "v073_s0_inclined_control_deck.001",
+      "designed_overlap_m": 0.002,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_panel_countersunk_fixing.006",
+      "parent": "v073_s0_inclined_control_deck.001",
+      "designed_overlap_m": 0.002,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_panel_countersunk_fixing.007",
+      "parent": "v073_s0_inclined_control_deck.001",
+      "designed_overlap_m": 0.002,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_keyboard_cartridge.001",
+      "parent": "v073_s0_inclined_control_deck.001",
+      "designed_overlap_m": 0.002,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_keyboard_keybed.001",
+      "parent": "v073_s0_keyboard_cartridge.001",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_seated_keycap.040",
+      "parent": "v073_s0_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_seated_keycap.041",
+      "parent": "v073_s0_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_seated_keycap.042",
+      "parent": "v073_s0_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_seated_keycap.043",
+      "parent": "v073_s0_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_seated_keycap.044",
+      "parent": "v073_s0_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_seated_keycap.045",
+      "parent": "v073_s0_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_seated_keycap.046",
+      "parent": "v073_s0_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_seated_keycap.047",
+      "parent": "v073_s0_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_seated_keycap.048",
+      "parent": "v073_s0_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_seated_keycap.049",
+      "parent": "v073_s0_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_seated_keycap.050",
+      "parent": "v073_s0_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_seated_keycap.051",
+      "parent": "v073_s0_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_seated_keycap.052",
+      "parent": "v073_s0_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_seated_keycap.053",
+      "parent": "v073_s0_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_seated_keycap.054",
+      "parent": "v073_s0_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_seated_keycap.055",
+      "parent": "v073_s0_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_seated_keycap.056",
+      "parent": "v073_s0_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_seated_keycap.057",
+      "parent": "v073_s0_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_seated_keycap.058",
+      "parent": "v073_s0_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_seated_keycap.059",
+      "parent": "v073_s0_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_seated_keycap.060",
+      "parent": "v073_s0_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_seated_keycap.061",
+      "parent": "v073_s0_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_seated_keycap.062",
+      "parent": "v073_s0_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_seated_keycap.063",
+      "parent": "v073_s0_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_seated_keycap.064",
+      "parent": "v073_s0_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_seated_keycap.065",
+      "parent": "v073_s0_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_seated_keycap.066",
+      "parent": "v073_s0_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_seated_keycap.067",
+      "parent": "v073_s0_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_seated_keycap.068",
+      "parent": "v073_s0_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_seated_keycap.069",
+      "parent": "v073_s0_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_seated_keycap.070",
+      "parent": "v073_s0_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_seated_keycap.071",
+      "parent": "v073_s0_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_seated_keycap.072",
+      "parent": "v073_s0_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_seated_keycap.073",
+      "parent": "v073_s0_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_seated_keycap.074",
+      "parent": "v073_s0_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_seated_keycap.075",
+      "parent": "v073_s0_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_seated_keycap.076",
+      "parent": "v073_s0_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_seated_keycap.077",
+      "parent": "v073_s0_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_seated_keycap.078",
+      "parent": "v073_s0_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_seated_keycap.079",
+      "parent": "v073_s0_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_keyboard_cartridge_screw.002",
+      "parent": "v073_s0_keyboard_cartridge.001",
+      "designed_overlap_m": 0.001,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_keyboard_cartridge_screw.003",
+      "parent": "v073_s0_keyboard_cartridge.001",
+      "designed_overlap_m": 0.001,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_toggle_carrier.001",
+      "parent": "v073_s0_inclined_control_deck.001",
+      "designed_overlap_m": 0.002,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_toggle_carrier_fixing.004",
+      "parent": "v073_s0_toggle_carrier.001",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_toggle_carrier_fixing.005",
+      "parent": "v073_s0_toggle_carrier.001",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_toggle_carrier_fixing.006",
+      "parent": "v073_s0_toggle_carrier.001",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_toggle_carrier_fixing.007",
+      "parent": "v073_s0_toggle_carrier.001",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_toggle_insulator.004",
+      "parent": "v073_s0_toggle_carrier.001",
+      "designed_overlap_m": 0.002,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_toggle_hex_locknut.004",
+      "parent": "v073_s0_toggle_insulator.004",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_toggle_pivot_boot.004",
+      "parent": "v073_s0_toggle_hex_locknut.004",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_toggle_hinged_stem.004",
+      "parent": "v073_s0_toggle_pivot_boot.004",
+      "designed_overlap_m": 0.006,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_toggle_sleeve.004",
+      "parent": "v073_s0_toggle_hinged_stem.004",
+      "designed_overlap_m": 0.016,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_toggle_insulator.005",
+      "parent": "v073_s0_toggle_carrier.001",
+      "designed_overlap_m": 0.002,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_toggle_hex_locknut.005",
+      "parent": "v073_s0_toggle_insulator.005",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_toggle_pivot_boot.005",
+      "parent": "v073_s0_toggle_hex_locknut.005",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_toggle_hinged_stem.005",
+      "parent": "v073_s0_toggle_pivot_boot.005",
+      "designed_overlap_m": 0.006,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_toggle_sleeve.005",
+      "parent": "v073_s0_toggle_hinged_stem.005",
+      "designed_overlap_m": 0.016,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_toggle_insulator.006",
+      "parent": "v073_s0_toggle_carrier.001",
+      "designed_overlap_m": 0.002,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_toggle_hex_locknut.006",
+      "parent": "v073_s0_toggle_insulator.006",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_toggle_pivot_boot.006",
+      "parent": "v073_s0_toggle_hex_locknut.006",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_toggle_hinged_stem.006",
+      "parent": "v073_s0_toggle_pivot_boot.006",
+      "designed_overlap_m": 0.006,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_toggle_sleeve.006",
+      "parent": "v073_s0_toggle_hinged_stem.006",
+      "designed_overlap_m": 0.016,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_toggle_insulator.007",
+      "parent": "v073_s0_toggle_carrier.001",
+      "designed_overlap_m": 0.002,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_toggle_hex_locknut.007",
+      "parent": "v073_s0_toggle_insulator.007",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_toggle_pivot_boot.007",
+      "parent": "v073_s0_toggle_hex_locknut.007",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_toggle_hinged_stem.007",
+      "parent": "v073_s0_toggle_pivot_boot.007",
+      "designed_overlap_m": 0.006,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_toggle_sleeve.007",
+      "parent": "v073_s0_toggle_hinged_stem.007",
+      "designed_overlap_m": 0.016,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_stop_socket.001",
+      "parent": "v073_s0_inclined_control_deck.001",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_stop_yellow_collar.001",
+      "parent": "v073_s0_stop_socket.001",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_stop_button_shank.001",
+      "parent": "v073_s0_stop_yellow_collar.001",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_stop_mushroom.001",
+      "parent": "v073_s0_stop_button_shank.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_traction_quadrant_housing.001",
+      "parent": "v073_s0_inclined_control_deck.001",
+      "designed_overlap_m": 0.002,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_traction_gate_insert.001",
+      "parent": "v073_s0_traction_quadrant_housing.001",
+      "designed_overlap_m": 0.006,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_traction_pivot_gland.001",
+      "parent": "v073_s0_traction_gate_insert.001",
+      "designed_overlap_m": 0.007,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_traction_flexible_boot.001",
+      "parent": "v073_s0_traction_pivot_gland.001",
+      "designed_overlap_m": 0.005,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_traction_lever.001",
+      "parent": "v073_s0_traction_flexible_boot.001",
+      "designed_overlap_m": 0.009,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_traction_grip.001",
+      "parent": "v073_s0_traction_lever.001",
+      "designed_overlap_m": 0.017,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_traction_mount_bolt.004",
+      "parent": "v073_s0_traction_quadrant_housing.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_traction_mount_bolt.005",
+      "parent": "v073_s0_traction_quadrant_housing.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_traction_mount_bolt.006",
+      "parent": "v073_s0_traction_quadrant_housing.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_traction_mount_bolt.007",
+      "parent": "v073_s0_traction_quadrant_housing.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_gauge_gasket.002",
+      "parent": "v073_s0_inclined_control_deck.001",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_gauge_bezel.002",
+      "parent": "v073_s0_gauge_gasket.002",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_gauge_face.002",
+      "parent": "v073_s0_gauge_bezel.002",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_gauge_needle_hub.002",
+      "parent": "v073_s0_gauge_face.002",
+      "designed_overlap_m": 0.001,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_gauge_needle.002",
+      "parent": "v073_s0_gauge_needle_hub.002",
+      "designed_overlap_m": 0.005,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_gauge_gasket.003",
+      "parent": "v073_s0_inclined_control_deck.001",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_gauge_bezel.003",
+      "parent": "v073_s0_gauge_gasket.003",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_gauge_face.003",
+      "parent": "v073_s0_gauge_bezel.003",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_gauge_needle_hub.003",
+      "parent": "v073_s0_gauge_face.003",
+      "designed_overlap_m": 0.001,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_gauge_needle.003",
+      "parent": "v073_s0_gauge_needle_hub.003",
+      "designed_overlap_m": 0.005,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "main_terminal_screen.002",
+      "parent": "main_terminal_bezel.002",
+      "designed_overlap_m": 0.0025,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_monitor_bolted_foot.001",
+      "parent": "bridge_console_top.001",
+      "designed_overlap_m": 0.002,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_monitor_fork_arm.002",
+      "parent": "v073_s0_monitor_bolted_foot.001",
+      "designed_overlap_m": 0.005,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_monitor_tilt_pivot.002",
+      "parent": "v073_s0_monitor_fork_arm.002",
+      "designed_overlap_m": 0.023,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_monitor_rear_bracket.002",
+      "parent": "main_terminal_bezel.002",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_monitor_fork_arm.003",
+      "parent": "v073_s0_monitor_bolted_foot.001",
+      "designed_overlap_m": 0.005,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_monitor_tilt_pivot.003",
+      "parent": "v073_s0_monitor_fork_arm.003",
+      "designed_overlap_m": 0.023,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_monitor_rear_bracket.003",
+      "parent": "main_terminal_bezel.002",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_monitor_foot_fixing.004",
+      "parent": "v073_s0_monitor_bolted_foot.001",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_monitor_foot_fixing.005",
+      "parent": "v073_s0_monitor_bolted_foot.001",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_monitor_foot_fixing.006",
+      "parent": "v073_s0_monitor_bolted_foot.001",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_monitor_foot_fixing.007",
+      "parent": "v073_s0_monitor_bolted_foot.001",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_pedal_hinge_axle.002",
+      "parent": "v073_s0_pedal_floor_bracket.002",
+      "designed_overlap_m": 0.008,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_pedal_cast_body.002",
+      "parent": "v073_s0_pedal_hinge_axle.002",
+      "designed_overlap_m": 0.002,
+      "note": "hinge axle via solid web"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_pedal_nonslip_rib.010",
+      "parent": "v073_s0_pedal_cast_body.002",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_pedal_nonslip_rib.011",
+      "parent": "v073_s0_pedal_cast_body.002",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_pedal_nonslip_rib.012",
+      "parent": "v073_s0_pedal_cast_body.002",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_pedal_nonslip_rib.013",
+      "parent": "v073_s0_pedal_cast_body.002",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_pedal_nonslip_rib.014",
+      "parent": "v073_s0_pedal_cast_body.002",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_pedal_hinge_axle.003",
+      "parent": "v073_s0_pedal_floor_bracket.003",
+      "designed_overlap_m": 0.008,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_pedal_cast_body.003",
+      "parent": "v073_s0_pedal_hinge_axle.003",
+      "designed_overlap_m": 0.002,
+      "note": "hinge axle via solid web"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_pedal_nonslip_rib.015",
+      "parent": "v073_s0_pedal_cast_body.003",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_pedal_nonslip_rib.016",
+      "parent": "v073_s0_pedal_cast_body.003",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_pedal_nonslip_rib.017",
+      "parent": "v073_s0_pedal_cast_body.003",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_pedal_nonslip_rib.018",
+      "parent": "v073_s0_pedal_cast_body.003",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s0_pedal_nonslip_rib.019",
+      "parent": "v073_s0_pedal_cast_body.003",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_inclined_control_deck.001",
+      "parent": "v073_s1_bolted_console_wedge.001",
+      "designed_overlap_m": 0.001,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_panel_countersunk_fixing.004",
+      "parent": "v073_s1_inclined_control_deck.001",
+      "designed_overlap_m": 0.002,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_panel_countersunk_fixing.005",
+      "parent": "v073_s1_inclined_control_deck.001",
+      "designed_overlap_m": 0.002,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_panel_countersunk_fixing.006",
+      "parent": "v073_s1_inclined_control_deck.001",
+      "designed_overlap_m": 0.002,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_panel_countersunk_fixing.007",
+      "parent": "v073_s1_inclined_control_deck.001",
+      "designed_overlap_m": 0.002,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_keyboard_cartridge.001",
+      "parent": "v073_s1_inclined_control_deck.001",
+      "designed_overlap_m": 0.002,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_keyboard_keybed.001",
+      "parent": "v073_s1_keyboard_cartridge.001",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_seated_keycap.040",
+      "parent": "v073_s1_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_seated_keycap.041",
+      "parent": "v073_s1_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_seated_keycap.042",
+      "parent": "v073_s1_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_seated_keycap.043",
+      "parent": "v073_s1_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_seated_keycap.044",
+      "parent": "v073_s1_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_seated_keycap.045",
+      "parent": "v073_s1_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_seated_keycap.046",
+      "parent": "v073_s1_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_seated_keycap.047",
+      "parent": "v073_s1_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_seated_keycap.048",
+      "parent": "v073_s1_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_seated_keycap.049",
+      "parent": "v073_s1_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_seated_keycap.050",
+      "parent": "v073_s1_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_seated_keycap.051",
+      "parent": "v073_s1_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_seated_keycap.052",
+      "parent": "v073_s1_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_seated_keycap.053",
+      "parent": "v073_s1_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_seated_keycap.054",
+      "parent": "v073_s1_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_seated_keycap.055",
+      "parent": "v073_s1_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_seated_keycap.056",
+      "parent": "v073_s1_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_seated_keycap.057",
+      "parent": "v073_s1_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_seated_keycap.058",
+      "parent": "v073_s1_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_seated_keycap.059",
+      "parent": "v073_s1_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_seated_keycap.060",
+      "parent": "v073_s1_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_seated_keycap.061",
+      "parent": "v073_s1_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_seated_keycap.062",
+      "parent": "v073_s1_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_seated_keycap.063",
+      "parent": "v073_s1_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_seated_keycap.064",
+      "parent": "v073_s1_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_seated_keycap.065",
+      "parent": "v073_s1_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_seated_keycap.066",
+      "parent": "v073_s1_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_seated_keycap.067",
+      "parent": "v073_s1_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_seated_keycap.068",
+      "parent": "v073_s1_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_seated_keycap.069",
+      "parent": "v073_s1_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_seated_keycap.070",
+      "parent": "v073_s1_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_seated_keycap.071",
+      "parent": "v073_s1_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_seated_keycap.072",
+      "parent": "v073_s1_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_seated_keycap.073",
+      "parent": "v073_s1_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_seated_keycap.074",
+      "parent": "v073_s1_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_seated_keycap.075",
+      "parent": "v073_s1_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_seated_keycap.076",
+      "parent": "v073_s1_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_seated_keycap.077",
+      "parent": "v073_s1_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_seated_keycap.078",
+      "parent": "v073_s1_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_seated_keycap.079",
+      "parent": "v073_s1_keyboard_keybed.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_keyboard_cartridge_screw.002",
+      "parent": "v073_s1_keyboard_cartridge.001",
+      "designed_overlap_m": 0.001,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_keyboard_cartridge_screw.003",
+      "parent": "v073_s1_keyboard_cartridge.001",
+      "designed_overlap_m": 0.001,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_toggle_carrier.001",
+      "parent": "v073_s1_inclined_control_deck.001",
+      "designed_overlap_m": 0.002,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_toggle_carrier_fixing.004",
+      "parent": "v073_s1_toggle_carrier.001",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_toggle_carrier_fixing.005",
+      "parent": "v073_s1_toggle_carrier.001",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_toggle_carrier_fixing.006",
+      "parent": "v073_s1_toggle_carrier.001",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_toggle_carrier_fixing.007",
+      "parent": "v073_s1_toggle_carrier.001",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_toggle_insulator.004",
+      "parent": "v073_s1_toggle_carrier.001",
+      "designed_overlap_m": 0.002,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_toggle_hex_locknut.004",
+      "parent": "v073_s1_toggle_insulator.004",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_toggle_pivot_boot.004",
+      "parent": "v073_s1_toggle_hex_locknut.004",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_toggle_hinged_stem.004",
+      "parent": "v073_s1_toggle_pivot_boot.004",
+      "designed_overlap_m": 0.006,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_toggle_sleeve.004",
+      "parent": "v073_s1_toggle_hinged_stem.004",
+      "designed_overlap_m": 0.016,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_toggle_insulator.005",
+      "parent": "v073_s1_toggle_carrier.001",
+      "designed_overlap_m": 0.002,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_toggle_hex_locknut.005",
+      "parent": "v073_s1_toggle_insulator.005",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_toggle_pivot_boot.005",
+      "parent": "v073_s1_toggle_hex_locknut.005",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_toggle_hinged_stem.005",
+      "parent": "v073_s1_toggle_pivot_boot.005",
+      "designed_overlap_m": 0.006,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_toggle_sleeve.005",
+      "parent": "v073_s1_toggle_hinged_stem.005",
+      "designed_overlap_m": 0.016,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_toggle_insulator.006",
+      "parent": "v073_s1_toggle_carrier.001",
+      "designed_overlap_m": 0.002,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_toggle_hex_locknut.006",
+      "parent": "v073_s1_toggle_insulator.006",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_toggle_pivot_boot.006",
+      "parent": "v073_s1_toggle_hex_locknut.006",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_toggle_hinged_stem.006",
+      "parent": "v073_s1_toggle_pivot_boot.006",
+      "designed_overlap_m": 0.006,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_toggle_sleeve.006",
+      "parent": "v073_s1_toggle_hinged_stem.006",
+      "designed_overlap_m": 0.016,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_toggle_insulator.007",
+      "parent": "v073_s1_toggle_carrier.001",
+      "designed_overlap_m": 0.002,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_toggle_hex_locknut.007",
+      "parent": "v073_s1_toggle_insulator.007",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_toggle_pivot_boot.007",
+      "parent": "v073_s1_toggle_hex_locknut.007",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_toggle_hinged_stem.007",
+      "parent": "v073_s1_toggle_pivot_boot.007",
+      "designed_overlap_m": 0.006,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_toggle_sleeve.007",
+      "parent": "v073_s1_toggle_hinged_stem.007",
+      "designed_overlap_m": 0.016,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_stop_socket.001",
+      "parent": "v073_s1_inclined_control_deck.001",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_stop_yellow_collar.001",
+      "parent": "v073_s1_stop_socket.001",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_stop_button_shank.001",
+      "parent": "v073_s1_stop_yellow_collar.001",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_stop_mushroom.001",
+      "parent": "v073_s1_stop_button_shank.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_traction_quadrant_housing.001",
+      "parent": "v073_s1_inclined_control_deck.001",
+      "designed_overlap_m": 0.002,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_traction_gate_insert.001",
+      "parent": "v073_s1_traction_quadrant_housing.001",
+      "designed_overlap_m": 0.006,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_traction_pivot_gland.001",
+      "parent": "v073_s1_traction_gate_insert.001",
+      "designed_overlap_m": 0.007,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_traction_flexible_boot.001",
+      "parent": "v073_s1_traction_pivot_gland.001",
+      "designed_overlap_m": 0.005,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_traction_lever.001",
+      "parent": "v073_s1_traction_flexible_boot.001",
+      "designed_overlap_m": 0.009,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_traction_grip.001",
+      "parent": "v073_s1_traction_lever.001",
+      "designed_overlap_m": 0.017,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_traction_mount_bolt.004",
+      "parent": "v073_s1_traction_quadrant_housing.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_traction_mount_bolt.005",
+      "parent": "v073_s1_traction_quadrant_housing.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_traction_mount_bolt.006",
+      "parent": "v073_s1_traction_quadrant_housing.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_traction_mount_bolt.007",
+      "parent": "v073_s1_traction_quadrant_housing.001",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_gauge_gasket.002",
+      "parent": "v073_s1_inclined_control_deck.001",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_gauge_bezel.002",
+      "parent": "v073_s1_gauge_gasket.002",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_gauge_face.002",
+      "parent": "v073_s1_gauge_bezel.002",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_gauge_needle_hub.002",
+      "parent": "v073_s1_gauge_face.002",
+      "designed_overlap_m": 0.001,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_gauge_needle.002",
+      "parent": "v073_s1_gauge_needle_hub.002",
+      "designed_overlap_m": 0.005,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_gauge_gasket.003",
+      "parent": "v073_s1_inclined_control_deck.001",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_gauge_bezel.003",
+      "parent": "v073_s1_gauge_gasket.003",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_gauge_face.003",
+      "parent": "v073_s1_gauge_bezel.003",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_gauge_needle_hub.003",
+      "parent": "v073_s1_gauge_face.003",
+      "designed_overlap_m": 0.001,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_gauge_needle.003",
+      "parent": "v073_s1_gauge_needle_hub.003",
+      "designed_overlap_m": 0.005,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "main_terminal_screen.003",
+      "parent": "main_terminal_bezel.003",
+      "designed_overlap_m": 0.0025,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_monitor_bolted_foot.001",
+      "parent": "bridge_console_top.001",
+      "designed_overlap_m": 0.002,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_monitor_fork_arm.002",
+      "parent": "v073_s1_monitor_bolted_foot.001",
+      "designed_overlap_m": 0.005,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_monitor_tilt_pivot.002",
+      "parent": "v073_s1_monitor_fork_arm.002",
+      "designed_overlap_m": 0.023,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_monitor_rear_bracket.002",
+      "parent": "main_terminal_bezel.003",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_monitor_fork_arm.003",
+      "parent": "v073_s1_monitor_bolted_foot.001",
+      "designed_overlap_m": 0.005,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_monitor_tilt_pivot.003",
+      "parent": "v073_s1_monitor_fork_arm.003",
+      "designed_overlap_m": 0.023,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_monitor_rear_bracket.003",
+      "parent": "main_terminal_bezel.003",
+      "designed_overlap_m": 0.004,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_monitor_foot_fixing.004",
+      "parent": "v073_s1_monitor_bolted_foot.001",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_monitor_foot_fixing.005",
+      "parent": "v073_s1_monitor_bolted_foot.001",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_monitor_foot_fixing.006",
+      "parent": "v073_s1_monitor_bolted_foot.001",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_monitor_foot_fixing.007",
+      "parent": "v073_s1_monitor_bolted_foot.001",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_pedal_hinge_axle.002",
+      "parent": "v073_s1_pedal_floor_bracket.002",
+      "designed_overlap_m": 0.008,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_pedal_cast_body.002",
+      "parent": "v073_s1_pedal_hinge_axle.002",
+      "designed_overlap_m": 0.002,
+      "note": "hinge axle via solid web"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_pedal_nonslip_rib.010",
+      "parent": "v073_s1_pedal_cast_body.002",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_pedal_nonslip_rib.011",
+      "parent": "v073_s1_pedal_cast_body.002",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_pedal_nonslip_rib.012",
+      "parent": "v073_s1_pedal_cast_body.002",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_pedal_nonslip_rib.013",
+      "parent": "v073_s1_pedal_cast_body.002",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_pedal_nonslip_rib.014",
+      "parent": "v073_s1_pedal_cast_body.002",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_pedal_hinge_axle.003",
+      "parent": "v073_s1_pedal_floor_bracket.003",
+      "designed_overlap_m": 0.008,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_pedal_cast_body.003",
+      "parent": "v073_s1_pedal_hinge_axle.003",
+      "designed_overlap_m": 0.002,
+      "note": "hinge axle via solid web"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_pedal_nonslip_rib.015",
+      "parent": "v073_s1_pedal_cast_body.003",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_pedal_nonslip_rib.016",
+      "parent": "v073_s1_pedal_cast_body.003",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_pedal_nonslip_rib.017",
+      "parent": "v073_s1_pedal_cast_body.003",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_pedal_nonslip_rib.018",
+      "parent": "v073_s1_pedal_cast_body.003",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "v073_s1_pedal_nonslip_rib.019",
+      "parent": "v073_s1_pedal_cast_body.003",
+      "designed_overlap_m": 0.003,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "brow_monitor_screen.003",
+      "parent": "brow_monitor_bezel.003",
+      "designed_overlap_m": 0.002,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "brow_monitor_screen.004",
+      "parent": "brow_monitor_bezel.004",
+      "designed_overlap_m": 0.002,
+      "note": "mounted surface overlap, metres"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "child": "brow_monitor_screen.005",
+      "parent": "brow_monitor_bezel.005",
+      "designed_overlap_m": 0.002,
+      "note": "mounted surface overlap, metres"
+    }
+  ],
+  "changes": [
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "removed": [
+        {
+          "name": "skirt_bank_id",
+          "text": "DRIVE BANK A"
+        },
+        {
+          "name": "skirt_bank_id.001",
+          "text": "DRIVE BANK B"
+        },
+        {
+          "name": "skirt_bank_id.002",
+          "text": "DRIVE BANK A"
+        },
+        {
+          "name": "skirt_bank_id.003",
+          "text": "DRIVE BANK B"
+        },
+        {
+          "name": "access_panel_number",
+          "text": "P-01"
+        },
+        {
+          "name": "access_panel_number.001",
+          "text": "P-02"
+        },
+        {
+          "name": "access_panel_number.002",
+          "text": "P-03"
+        },
+        {
+          "name": "access_panel_number.003",
+          "text": "P-04"
+        },
+        {
+          "name": "access_panel_number.004",
+          "text": "P-05"
+        },
+        {
+          "name": "access_panel_number.005",
+          "text": "P-06"
+        },
+        {
+          "name": "access_panel_number.006",
+          "text": "P-07"
+        },
+        {
+          "name": "access_panel_number.007",
+          "text": "P-01"
+        },
+        {
+          "name": "access_panel_number.008",
+          "text": "P-02"
+        },
+        {
+          "name": "access_panel_number.009",
+          "text": "P-03"
+        },
+        {
+          "name": "access_panel_number.010",
+          "text": "P-04"
+        },
+        {
+          "name": "access_panel_number.011",
+          "text": "P-05"
+        },
+        {
+          "name": "access_panel_number.012",
+          "text": "P-06"
+        },
+        {
+          "name": "access_panel_number.013",
+          "text": "P-07"
+        },
+        {
+          "name": "front_unit_badge",
+          "text": null
+        },
+        {
+          "name": "cab_identity",
+          "text": "GR-M1  /  01"
+        },
+        {
+          "name": "cab_identity.001",
+          "text": "GR-M1  /  01"
+        },
+        {
+          "name": "station_sloped_control_deck",
+          "text": null
+        },
+        {
+          "name": "main_display_support",
+          "text": null
+        },
+        {
+          "name": "keyboard_recess",
+          "text": null
+        },
+        {
+          "name": "keycap",
+          "text": null
+        },
+        {
+          "name": "keycap.001",
+          "text": null
+        },
+        {
+          "name": "keycap.002",
+          "text": null
+        },
+        {
+          "name": "keycap.003",
+          "text": null
+        },
+        {
+          "name": "keycap.004",
+          "text": null
+        },
+        {
+          "name": "keycap.005",
+          "text": null
+        },
+        {
+          "name": "keycap.006",
+          "text": null
+        },
+        {
+          "name": "keycap.007",
+          "text": null
+        },
+        {
+          "name": "keycap.008",
+          "text": null
+        },
+        {
+          "name": "keycap.009",
+          "text": null
+        },
+        {
+          "name": "keycap.010",
+          "text": null
+        },
+        {
+          "name": "keycap.011",
+          "text": null
+        },
+        {
+          "name": "keycap.012",
+          "text": null
+        },
+        {
+          "name": "keycap.013",
+          "text": null
+        },
+        {
+          "name": "keycap.014",
+          "text": null
+        },
+        {
+          "name": "keycap.015",
+          "text": null
+        },
+        {
+          "name": "keycap.016",
+          "text": null
+        },
+        {
+          "name": "keycap.017",
+          "text": null
+        },
+        {
+          "name": "keycap.018",
+          "text": null
+        },
+        {
+          "name": "keycap.019",
+          "text": null
+        },
+        {
+          "name": "keycap.020",
+          "text": null
+        },
+        {
+          "name": "keycap.021",
+          "text": null
+        },
+        {
+          "name": "keycap.022",
+          "text": null
+        },
+        {
+          "name": "keycap.023",
+          "text": null
+        },
+        {
+          "name": "keycap.024",
+          "text": null
+        },
+        {
+          "name": "keycap.025",
+          "text": null
+        },
+        {
+          "name": "keycap.026",
+          "text": null
+        },
+        {
+          "name": "keycap.027",
+          "text": null
+        },
+        {
+          "name": "keycap.028",
+          "text": null
+        },
+        {
+          "name": "keycap.029",
+          "text": null
+        },
+        {
+          "name": "keycap.030",
+          "text": null
+        },
+        {
+          "name": "keycap.031",
+          "text": null
+        },
+        {
+          "name": "keycap.032",
+          "text": null
+        },
+        {
+          "name": "keycap.033",
+          "text": null
+        },
+        {
+          "name": "keycap.034",
+          "text": null
+        },
+        {
+          "name": "keycap.035",
+          "text": null
+        },
+        {
+          "name": "keycap.036",
+          "text": null
+        },
+        {
+          "name": "keycap.037",
+          "text": null
+        },
+        {
+          "name": "keycap.038",
+          "text": null
+        },
+        {
+          "name": "keycap.039",
+          "text": null
+        },
+        {
+          "name": "traction_quadrant",
+          "text": null
+        },
+        {
+          "name": "traction_gate",
+          "text": null
+        },
+        {
+          "name": "traction_lever",
+          "text": null
+        },
+        {
+          "name": "traction_grip",
+          "text": null
+        },
+        {
+          "name": "lever_detent",
+          "text": null
+        },
+        {
+          "name": "lever_detent.001",
+          "text": null
+        },
+        {
+          "name": "lever_detent.002",
+          "text": null
+        },
+        {
+          "name": "lever_detent.003",
+          "text": null
+        },
+        {
+          "name": "lever_detent.004",
+          "text": null
+        },
+        {
+          "name": "switch_cluster",
+          "text": null
+        },
+        {
+          "name": "toggle_base",
+          "text": null
+        },
+        {
+          "name": "toggle_switch",
+          "text": null
+        },
+        {
+          "name": "toggle_base.001",
+          "text": null
+        },
+        {
+          "name": "toggle_switch.001",
+          "text": null
+        },
+        {
+          "name": "toggle_base.002",
+          "text": null
+        },
+        {
+          "name": "toggle_switch.002",
+          "text": null
+        },
+        {
+          "name": "toggle_base.003",
+          "text": null
+        },
+        {
+          "name": "toggle_switch.003",
+          "text": null
+        },
+        {
+          "name": "stop_button_base",
+          "text": null
+        },
+        {
+          "name": "stop_button",
+          "text": null
+        },
+        {
+          "name": "backup_gauge_body",
+          "text": null
+        },
+        {
+          "name": "backup_gauge_face",
+          "text": null
+        },
+        {
+          "name": "backup_gauge_needle",
+          "text": null
+        },
+        {
+          "name": "backup_gauge_body.001",
+          "text": null
+        },
+        {
+          "name": "backup_gauge_face.001",
+          "text": null
+        },
+        {
+          "name": "backup_gauge_needle.001",
+          "text": null
+        },
+        {
+          "name": "pedal_pivot",
+          "text": null
+        },
+        {
+          "name": "driver_foot_pedal",
+          "text": null
+        },
+        {
+          "name": "pedal_grip",
+          "text": null
+        },
+        {
+          "name": "pedal_grip.001",
+          "text": null
+        },
+        {
+          "name": "pedal_grip.002",
+          "text": null
+        },
+        {
+          "name": "pedal_grip.003",
+          "text": null
+        },
+        {
+          "name": "pedal_pivot.001",
+          "text": null
+        },
+        {
+          "name": "driver_foot_pedal.001",
+          "text": null
+        },
+        {
+          "name": "pedal_grip.004",
+          "text": null
+        },
+        {
+          "name": "pedal_grip.005",
+          "text": null
+        },
+        {
+          "name": "pedal_grip.006",
+          "text": null
+        },
+        {
+          "name": "pedal_grip.007",
+          "text": null
+        },
+        {
+          "name": "station_identity",
+          "text": "DRIVER"
+        },
+        {
+          "name": "station_sloped_control_deck.001",
+          "text": null
+        },
+        {
+          "name": "main_display_support.001",
+          "text": null
+        },
+        {
+          "name": "keyboard_recess.001",
+          "text": null
+        },
+        {
+          "name": "keycap.040",
+          "text": null
+        },
+        {
+          "name": "keycap.041",
+          "text": null
+        },
+        {
+          "name": "keycap.042",
+          "text": null
+        },
+        {
+          "name": "keycap.043",
+          "text": null
+        },
+        {
+          "name": "keycap.044",
+          "text": null
+        },
+        {
+          "name": "keycap.045",
+          "text": null
+        },
+        {
+          "name": "keycap.046",
+          "text": null
+        },
+        {
+          "name": "keycap.047",
+          "text": null
+        },
+        {
+          "name": "keycap.048",
+          "text": null
+        },
+        {
+          "name": "keycap.049",
+          "text": null
+        },
+        {
+          "name": "keycap.050",
+          "text": null
+        },
+        {
+          "name": "keycap.051",
+          "text": null
+        },
+        {
+          "name": "keycap.052",
+          "text": null
+        },
+        {
+          "name": "keycap.053",
+          "text": null
+        },
+        {
+          "name": "keycap.054",
+          "text": null
+        },
+        {
+          "name": "keycap.055",
+          "text": null
+        },
+        {
+          "name": "keycap.056",
+          "text": null
+        },
+        {
+          "name": "keycap.057",
+          "text": null
+        },
+        {
+          "name": "keycap.058",
+          "text": null
+        },
+        {
+          "name": "keycap.059",
+          "text": null
+        },
+        {
+          "name": "keycap.060",
+          "text": null
+        },
+        {
+          "name": "keycap.061",
+          "text": null
+        },
+        {
+          "name": "keycap.062",
+          "text": null
+        },
+        {
+          "name": "keycap.063",
+          "text": null
+        },
+        {
+          "name": "keycap.064",
+          "text": null
+        },
+        {
+          "name": "keycap.065",
+          "text": null
+        },
+        {
+          "name": "keycap.066",
+          "text": null
+        },
+        {
+          "name": "keycap.067",
+          "text": null
+        },
+        {
+          "name": "keycap.068",
+          "text": null
+        },
+        {
+          "name": "keycap.069",
+          "text": null
+        },
+        {
+          "name": "keycap.070",
+          "text": null
+        },
+        {
+          "name": "keycap.071",
+          "text": null
+        },
+        {
+          "name": "keycap.072",
+          "text": null
+        },
+        {
+          "name": "keycap.073",
+          "text": null
+        },
+        {
+          "name": "keycap.074",
+          "text": null
+        },
+        {
+          "name": "keycap.075",
+          "text": null
+        },
+        {
+          "name": "keycap.076",
+          "text": null
+        },
+        {
+          "name": "keycap.077",
+          "text": null
+        },
+        {
+          "name": "keycap.078",
+          "text": null
+        },
+        {
+          "name": "keycap.079",
+          "text": null
+        },
+        {
+          "name": "traction_quadrant.001",
+          "text": null
+        },
+        {
+          "name": "traction_gate.001",
+          "text": null
+        },
+        {
+          "name": "traction_lever.001",
+          "text": null
+        },
+        {
+          "name": "traction_grip.001",
+          "text": null
+        },
+        {
+          "name": "lever_detent.005",
+          "text": null
+        },
+        {
+          "name": "lever_detent.006",
+          "text": null
+        },
+        {
+          "name": "lever_detent.007",
+          "text": null
+        },
+        {
+          "name": "lever_detent.008",
+          "text": null
+        },
+        {
+          "name": "lever_detent.009",
+          "text": null
+        },
+        {
+          "name": "switch_cluster.001",
+          "text": null
+        },
+        {
+          "name": "toggle_base.004",
+          "text": null
+        },
+        {
+          "name": "toggle_switch.004",
+          "text": null
+        },
+        {
+          "name": "toggle_base.005",
+          "text": null
+        },
+        {
+          "name": "toggle_switch.005",
+          "text": null
+        },
+        {
+          "name": "toggle_base.006",
+          "text": null
+        },
+        {
+          "name": "toggle_switch.006",
+          "text": null
+        },
+        {
+          "name": "toggle_base.007",
+          "text": null
+        },
+        {
+          "name": "toggle_switch.007",
+          "text": null
+        },
+        {
+          "name": "stop_button_base.001",
+          "text": null
+        },
+        {
+          "name": "stop_button.001",
+          "text": null
+        },
+        {
+          "name": "backup_gauge_body.002",
+          "text": null
+        },
+        {
+          "name": "backup_gauge_face.002",
+          "text": null
+        },
+        {
+          "name": "backup_gauge_needle.002",
+          "text": null
+        },
+        {
+          "name": "backup_gauge_body.003",
+          "text": null
+        },
+        {
+          "name": "backup_gauge_face.003",
+          "text": null
+        },
+        {
+          "name": "backup_gauge_needle.003",
+          "text": null
+        },
+        {
+          "name": "pedal_pivot.002",
+          "text": null
+        },
+        {
+          "name": "driver_foot_pedal.002",
+          "text": null
+        },
+        {
+          "name": "pedal_grip.008",
+          "text": null
+        },
+        {
+          "name": "pedal_grip.009",
+          "text": null
+        },
+        {
+          "name": "pedal_grip.010",
+          "text": null
+        },
+        {
+          "name": "pedal_grip.011",
+          "text": null
+        },
+        {
+          "name": "pedal_pivot.003",
+          "text": null
+        },
+        {
+          "name": "driver_foot_pedal.003",
+          "text": null
+        },
+        {
+          "name": "pedal_grip.012",
+          "text": null
+        },
+        {
+          "name": "pedal_grip.013",
+          "text": null
+        },
+        {
+          "name": "pedal_grip.014",
+          "text": null
+        },
+        {
+          "name": "pedal_grip.015",
+          "text": null
+        },
+        {
+          "name": "station_identity.001",
+          "text": "SYSTEMS"
+        }
+      ]
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "removed": [
+        {
+          "name": "skirt_bank_id.004",
+          "text": "DRIVE BANK A"
+        },
+        {
+          "name": "skirt_bank_id.005",
+          "text": "DRIVE BANK B"
+        },
+        {
+          "name": "skirt_bank_id.006",
+          "text": "DRIVE BANK A"
+        },
+        {
+          "name": "skirt_bank_id.007",
+          "text": "DRIVE BANK B"
+        },
+        {
+          "name": "access_panel_number.014",
+          "text": "P-01"
+        },
+        {
+          "name": "access_panel_number.015",
+          "text": "P-02"
+        },
+        {
+          "name": "access_panel_number.016",
+          "text": "P-03"
+        },
+        {
+          "name": "access_panel_number.017",
+          "text": "P-04"
+        },
+        {
+          "name": "access_panel_number.018",
+          "text": "P-05"
+        },
+        {
+          "name": "access_panel_number.019",
+          "text": "P-06"
+        },
+        {
+          "name": "access_panel_number.020",
+          "text": "P-07"
+        },
+        {
+          "name": "access_panel_number.021",
+          "text": "P-01"
+        },
+        {
+          "name": "access_panel_number.022",
+          "text": "P-02"
+        },
+        {
+          "name": "access_panel_number.023",
+          "text": "P-03"
+        },
+        {
+          "name": "access_panel_number.024",
+          "text": "P-04"
+        },
+        {
+          "name": "access_panel_number.025",
+          "text": "P-05"
+        },
+        {
+          "name": "access_panel_number.026",
+          "text": "P-06"
+        },
+        {
+          "name": "access_panel_number.027",
+          "text": "P-07"
+        },
+        {
+          "name": "front_unit_badge.001",
+          "text": null
+        },
+        {
+          "name": "cab_identity.002",
+          "text": "GR-M1  /  01"
+        },
+        {
+          "name": "cab_identity.003",
+          "text": "GR-M1  /  01"
+        },
+        {
+          "name": "station_sloped_control_deck.002",
+          "text": null
+        },
+        {
+          "name": "main_display_support.002",
+          "text": null
+        },
+        {
+          "name": "keyboard_recess.002",
+          "text": null
+        },
+        {
+          "name": "keycap.080",
+          "text": null
+        },
+        {
+          "name": "keycap.081",
+          "text": null
+        },
+        {
+          "name": "keycap.082",
+          "text": null
+        },
+        {
+          "name": "keycap.083",
+          "text": null
+        },
+        {
+          "name": "keycap.084",
+          "text": null
+        },
+        {
+          "name": "keycap.085",
+          "text": null
+        },
+        {
+          "name": "keycap.086",
+          "text": null
+        },
+        {
+          "name": "keycap.087",
+          "text": null
+        },
+        {
+          "name": "keycap.088",
+          "text": null
+        },
+        {
+          "name": "keycap.089",
+          "text": null
+        },
+        {
+          "name": "keycap.090",
+          "text": null
+        },
+        {
+          "name": "keycap.091",
+          "text": null
+        },
+        {
+          "name": "keycap.092",
+          "text": null
+        },
+        {
+          "name": "keycap.093",
+          "text": null
+        },
+        {
+          "name": "keycap.094",
+          "text": null
+        },
+        {
+          "name": "keycap.095",
+          "text": null
+        },
+        {
+          "name": "keycap.096",
+          "text": null
+        },
+        {
+          "name": "keycap.097",
+          "text": null
+        },
+        {
+          "name": "keycap.098",
+          "text": null
+        },
+        {
+          "name": "keycap.099",
+          "text": null
+        },
+        {
+          "name": "keycap.100",
+          "text": null
+        },
+        {
+          "name": "keycap.101",
+          "text": null
+        },
+        {
+          "name": "keycap.102",
+          "text": null
+        },
+        {
+          "name": "keycap.103",
+          "text": null
+        },
+        {
+          "name": "keycap.104",
+          "text": null
+        },
+        {
+          "name": "keycap.105",
+          "text": null
+        },
+        {
+          "name": "keycap.106",
+          "text": null
+        },
+        {
+          "name": "keycap.107",
+          "text": null
+        },
+        {
+          "name": "keycap.108",
+          "text": null
+        },
+        {
+          "name": "keycap.109",
+          "text": null
+        },
+        {
+          "name": "keycap.110",
+          "text": null
+        },
+        {
+          "name": "keycap.111",
+          "text": null
+        },
+        {
+          "name": "keycap.112",
+          "text": null
+        },
+        {
+          "name": "keycap.113",
+          "text": null
+        },
+        {
+          "name": "keycap.114",
+          "text": null
+        },
+        {
+          "name": "keycap.115",
+          "text": null
+        },
+        {
+          "name": "keycap.116",
+          "text": null
+        },
+        {
+          "name": "keycap.117",
+          "text": null
+        },
+        {
+          "name": "keycap.118",
+          "text": null
+        },
+        {
+          "name": "keycap.119",
+          "text": null
+        },
+        {
+          "name": "traction_quadrant.002",
+          "text": null
+        },
+        {
+          "name": "traction_gate.002",
+          "text": null
+        },
+        {
+          "name": "traction_lever.002",
+          "text": null
+        },
+        {
+          "name": "traction_grip.002",
+          "text": null
+        },
+        {
+          "name": "lever_detent.010",
+          "text": null
+        },
+        {
+          "name": "lever_detent.011",
+          "text": null
+        },
+        {
+          "name": "lever_detent.012",
+          "text": null
+        },
+        {
+          "name": "lever_detent.013",
+          "text": null
+        },
+        {
+          "name": "lever_detent.014",
+          "text": null
+        },
+        {
+          "name": "switch_cluster.002",
+          "text": null
+        },
+        {
+          "name": "toggle_base.008",
+          "text": null
+        },
+        {
+          "name": "toggle_switch.008",
+          "text": null
+        },
+        {
+          "name": "toggle_base.009",
+          "text": null
+        },
+        {
+          "name": "toggle_switch.009",
+          "text": null
+        },
+        {
+          "name": "toggle_base.010",
+          "text": null
+        },
+        {
+          "name": "toggle_switch.010",
+          "text": null
+        },
+        {
+          "name": "toggle_base.011",
+          "text": null
+        },
+        {
+          "name": "toggle_switch.011",
+          "text": null
+        },
+        {
+          "name": "stop_button_base.002",
+          "text": null
+        },
+        {
+          "name": "stop_button.002",
+          "text": null
+        },
+        {
+          "name": "backup_gauge_body.004",
+          "text": null
+        },
+        {
+          "name": "backup_gauge_face.004",
+          "text": null
+        },
+        {
+          "name": "backup_gauge_needle.004",
+          "text": null
+        },
+        {
+          "name": "backup_gauge_body.005",
+          "text": null
+        },
+        {
+          "name": "backup_gauge_face.005",
+          "text": null
+        },
+        {
+          "name": "backup_gauge_needle.005",
+          "text": null
+        },
+        {
+          "name": "pedal_pivot.004",
+          "text": null
+        },
+        {
+          "name": "driver_foot_pedal.004",
+          "text": null
+        },
+        {
+          "name": "pedal_grip.016",
+          "text": null
+        },
+        {
+          "name": "pedal_grip.017",
+          "text": null
+        },
+        {
+          "name": "pedal_grip.018",
+          "text": null
+        },
+        {
+          "name": "pedal_grip.019",
+          "text": null
+        },
+        {
+          "name": "pedal_pivot.005",
+          "text": null
+        },
+        {
+          "name": "driver_foot_pedal.005",
+          "text": null
+        },
+        {
+          "name": "pedal_grip.020",
+          "text": null
+        },
+        {
+          "name": "pedal_grip.021",
+          "text": null
+        },
+        {
+          "name": "pedal_grip.022",
+          "text": null
+        },
+        {
+          "name": "pedal_grip.023",
+          "text": null
+        },
+        {
+          "name": "station_identity.002",
+          "text": "DRIVER"
+        },
+        {
+          "name": "station_sloped_control_deck.003",
+          "text": null
+        },
+        {
+          "name": "main_display_support.003",
+          "text": null
+        },
+        {
+          "name": "keyboard_recess.003",
+          "text": null
+        },
+        {
+          "name": "keycap.120",
+          "text": null
+        },
+        {
+          "name": "keycap.121",
+          "text": null
+        },
+        {
+          "name": "keycap.122",
+          "text": null
+        },
+        {
+          "name": "keycap.123",
+          "text": null
+        },
+        {
+          "name": "keycap.124",
+          "text": null
+        },
+        {
+          "name": "keycap.125",
+          "text": null
+        },
+        {
+          "name": "keycap.126",
+          "text": null
+        },
+        {
+          "name": "keycap.127",
+          "text": null
+        },
+        {
+          "name": "keycap.128",
+          "text": null
+        },
+        {
+          "name": "keycap.129",
+          "text": null
+        },
+        {
+          "name": "keycap.130",
+          "text": null
+        },
+        {
+          "name": "keycap.131",
+          "text": null
+        },
+        {
+          "name": "keycap.132",
+          "text": null
+        },
+        {
+          "name": "keycap.133",
+          "text": null
+        },
+        {
+          "name": "keycap.134",
+          "text": null
+        },
+        {
+          "name": "keycap.135",
+          "text": null
+        },
+        {
+          "name": "keycap.136",
+          "text": null
+        },
+        {
+          "name": "keycap.137",
+          "text": null
+        },
+        {
+          "name": "keycap.138",
+          "text": null
+        },
+        {
+          "name": "keycap.139",
+          "text": null
+        },
+        {
+          "name": "keycap.140",
+          "text": null
+        },
+        {
+          "name": "keycap.141",
+          "text": null
+        },
+        {
+          "name": "keycap.142",
+          "text": null
+        },
+        {
+          "name": "keycap.143",
+          "text": null
+        },
+        {
+          "name": "keycap.144",
+          "text": null
+        },
+        {
+          "name": "keycap.145",
+          "text": null
+        },
+        {
+          "name": "keycap.146",
+          "text": null
+        },
+        {
+          "name": "keycap.147",
+          "text": null
+        },
+        {
+          "name": "keycap.148",
+          "text": null
+        },
+        {
+          "name": "keycap.149",
+          "text": null
+        },
+        {
+          "name": "keycap.150",
+          "text": null
+        },
+        {
+          "name": "keycap.151",
+          "text": null
+        },
+        {
+          "name": "keycap.152",
+          "text": null
+        },
+        {
+          "name": "keycap.153",
+          "text": null
+        },
+        {
+          "name": "keycap.154",
+          "text": null
+        },
+        {
+          "name": "keycap.155",
+          "text": null
+        },
+        {
+          "name": "keycap.156",
+          "text": null
+        },
+        {
+          "name": "keycap.157",
+          "text": null
+        },
+        {
+          "name": "keycap.158",
+          "text": null
+        },
+        {
+          "name": "keycap.159",
+          "text": null
+        },
+        {
+          "name": "traction_quadrant.003",
+          "text": null
+        },
+        {
+          "name": "traction_gate.003",
+          "text": null
+        },
+        {
+          "name": "traction_lever.003",
+          "text": null
+        },
+        {
+          "name": "traction_grip.003",
+          "text": null
+        },
+        {
+          "name": "lever_detent.015",
+          "text": null
+        },
+        {
+          "name": "lever_detent.016",
+          "text": null
+        },
+        {
+          "name": "lever_detent.017",
+          "text": null
+        },
+        {
+          "name": "lever_detent.018",
+          "text": null
+        },
+        {
+          "name": "lever_detent.019",
+          "text": null
+        },
+        {
+          "name": "switch_cluster.003",
+          "text": null
+        },
+        {
+          "name": "toggle_base.012",
+          "text": null
+        },
+        {
+          "name": "toggle_switch.012",
+          "text": null
+        },
+        {
+          "name": "toggle_base.013",
+          "text": null
+        },
+        {
+          "name": "toggle_switch.013",
+          "text": null
+        },
+        {
+          "name": "toggle_base.014",
+          "text": null
+        },
+        {
+          "name": "toggle_switch.014",
+          "text": null
+        },
+        {
+          "name": "toggle_base.015",
+          "text": null
+        },
+        {
+          "name": "toggle_switch.015",
+          "text": null
+        },
+        {
+          "name": "stop_button_base.003",
+          "text": null
+        },
+        {
+          "name": "stop_button.003",
+          "text": null
+        },
+        {
+          "name": "backup_gauge_body.006",
+          "text": null
+        },
+        {
+          "name": "backup_gauge_face.006",
+          "text": null
+        },
+        {
+          "name": "backup_gauge_needle.006",
+          "text": null
+        },
+        {
+          "name": "backup_gauge_body.007",
+          "text": null
+        },
+        {
+          "name": "backup_gauge_face.007",
+          "text": null
+        },
+        {
+          "name": "backup_gauge_needle.007",
+          "text": null
+        },
+        {
+          "name": "pedal_pivot.006",
+          "text": null
+        },
+        {
+          "name": "driver_foot_pedal.006",
+          "text": null
+        },
+        {
+          "name": "pedal_grip.024",
+          "text": null
+        },
+        {
+          "name": "pedal_grip.025",
+          "text": null
+        },
+        {
+          "name": "pedal_grip.026",
+          "text": null
+        },
+        {
+          "name": "pedal_grip.027",
+          "text": null
+        },
+        {
+          "name": "pedal_pivot.007",
+          "text": null
+        },
+        {
+          "name": "driver_foot_pedal.007",
+          "text": null
+        },
+        {
+          "name": "pedal_grip.028",
+          "text": null
+        },
+        {
+          "name": "pedal_grip.029",
+          "text": null
+        },
+        {
+          "name": "pedal_grip.030",
+          "text": null
+        },
+        {
+          "name": "pedal_grip.031",
+          "text": null
+        },
+        {
+          "name": "station_identity.003",
+          "text": "SYSTEMS"
+        }
+      ]
+    }
+  ],
+  "all_original_locomotive_text_removed": true,
+  "emblem_status": "INSTALLED_FROM_ACTUAL_ORIGINAL_ATTACHMENT",
+  "native_compiler_executed": false,
+  "game_executed": false,
+  "only_front_GR_and_crest_relief_meshes_retained": true
+}

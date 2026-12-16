@@ -1,0 +1,212 @@
+{
+  "status": "PASS",
+  "bodygroups_change_physics": false,
+  "lua_included": false,
+  "models": 71,
+  "source_portal_checks": 204,
+  "source_empty_interior_samples": 324,
+  "door_models": [
+    {
+      "model": "gr_freight_wagon_v07",
+      "state": "closed",
+      "interior_empty_samples": 45,
+      "portal_segments": 9,
+      "portal_blocked": 9,
+      "expected_portal_blocked": 9,
+      "status": "PASS",
+      "scope": "convex-source geometry, not native VPhysics"
+    },
+    {
+      "model": "gr_freight_wagon_v07_doors_open",
+      "state": "open",
+      "interior_empty_samples": 45,
+      "portal_segments": 9,
+      "portal_blocked": 0,
+      "expected_portal_blocked": 0,
+      "status": "PASS",
+      "scope": "convex-source geometry, not native VPhysics"
+    },
+    {
+      "model": "gr_freight_wagon_v07_doors_removed",
+      "state": "removed",
+      "interior_empty_samples": 45,
+      "portal_segments": 9,
+      "portal_blocked": 0,
+      "expected_portal_blocked": 0,
+      "status": "PASS",
+      "scope": "convex-source geometry, not native VPhysics"
+    },
+    {
+      "model": "gr_freight_wagon_v07_doors_bodygroups",
+      "state": "bodygroups",
+      "interior_empty_samples": 45,
+      "portal_segments": 9,
+      "portal_blocked": 0,
+      "expected_portal_blocked": 0,
+      "status": "PASS",
+      "scope": "convex-source geometry, not native VPhysics"
+    },
+    {
+      "model": "gr_cargo_container_24m_v07",
+      "state": "closed",
+      "interior_empty_samples": 27,
+      "portal_segments": 12,
+      "portal_blocked": 12,
+      "expected_portal_blocked": 12,
+      "status": "PASS",
+      "scope": "convex-source geometry, not native VPhysics"
+    },
+    {
+      "model": "gr_cargo_container_24m_v07_doors_open",
+      "state": "open",
+      "interior_empty_samples": 27,
+      "portal_segments": 12,
+      "portal_blocked": 0,
+      "expected_portal_blocked": 0,
+      "status": "PASS",
+      "scope": "convex-source geometry, not native VPhysics"
+    },
+    {
+      "model": "gr_cargo_container_24m_v07_doors_removed",
+      "state": "removed",
+      "interior_empty_samples": 27,
+      "portal_segments": 12,
+      "portal_blocked": 0,
+      "expected_portal_blocked": 0,
+      "status": "PASS",
+      "scope": "convex-source geometry, not native VPhysics"
+    },
+    {
+      "model": "gr_cargo_container_24m_v07_doors_bodygroups",
+      "state": "bodygroups",
+      "interior_empty_samples": 27,
+      "portal_segments": 12,
+      "portal_blocked": 0,
+      "expected_portal_blocked": 0,
+      "status": "PASS",
+      "scope": "convex-source geometry, not native VPhysics"
+    },
+    {
+      "model": "gr_locomotive_straight_v07_doors_closed",
+      "state": "closed",
+      "interior_empty_samples": 0,
+      "portal_segments": 9,
+      "portal_blocked": 9,
+      "expected_portal_blocked": 9,
+      "status": "PASS",
+      "scope": "convex-source geometry, not native VPhysics"
+    },
+    {
+      "model": "gr_locomotive_straight_v07",
+      "state": "open",
+      "interior_empty_samples": 0,
+      "portal_segments": 9,
+      "portal_blocked": 0,
+      "expected_portal_blocked": 0,
+      "status": "PASS",
+      "scope": "convex-source geometry, not native VPhysics"
+    },
+    {
+      "model": "gr_locomotive_straight_v07_doors_removed",
+      "state": "removed",
+      "interior_empty_samples": 0,
+      "portal_segments": 9,
+      "portal_blocked": 0,
+      "expected_portal_blocked": 0,
+      "status": "PASS",
+      "scope": "convex-source geometry, not native VPhysics"
+    },
+    {
+      "model": "gr_locomotive_straight_v07_doors_bodygroups",
+      "state": "bodygroups",
+      "interior_empty_samples": 0,
+      "portal_segments": 9,
+      "portal_blocked": 0,
+      "expected_portal_blocked": 0,
+      "status": "PASS",
+      "scope": "convex-source geometry, not native VPhysics"
+    },
+    {
+      "model": "gr_locomotive_r600_fit_static_v07_doors_closed",
+      "state": "closed",
+      "interior_empty_samples": 0,
+      "portal_segments": 9,
+      "portal_blocked": 9,
+      "expected_portal_blocked": 9,
+      "status": "PASS",
+      "scope": "convex-source geometry, not native VPhysics"
+    },
+    {
+      "model": "gr_locomotive_r600_fit_static_v07",
+      "state": "open",
+      "interior_empty_samples": 0,
+      "portal_segments": 9,
+      "portal_blocked": 0,
+      "expected_portal_blocked": 0,
+      "status": "PASS",
+      "scope": "convex-source geometry, not native VPhysics"
+    },
+    {
+      "model": "gr_locomotive_r600_fit_static_v07_doors_removed",
+      "state": "removed",
+      "interior_empty_samples": 0,
+      "portal_segments": 9,
+      "portal_blocked": 0,
+      "expected_portal_blocked": 0,
+      "status": "PASS",
+      "scope": "convex-source geometry, not native VPhysics"
+    },
+    {
+      "model": "gr_locomotive_r600_fit_static_v07_doors_bodygroups",
+      "state": "bodygroups",
+      "interior_empty_samples": 0,
+      "portal_segments": 9,
+      "portal_blocked": 0,
+      "expected_portal_blocked": 0,
+      "status": "PASS",
+      "scope": "convex-source geometry, not native VPhysics"
+    },
+    {
+      "model": "gr_relay_cabinet_v07",
+      "state": "closed",
+      "interior_empty_samples": 9,
+      "portal_segments": 12,
+      "portal_blocked": 12,
+      "expected_portal_blocked": 12,
+      "status": "PASS",
+      "scope": "convex-source geometry, not native VPhysics"
+    },
+    {
+      "model": "gr_relay_cabinet_v07_doors_open",
+      "state": "open",
+      "interior_empty_samples": 9,
+      "portal_segments": 12,
+      "portal_blocked": 0,
+      "expected_portal_blocked": 0,
+      "status": "PASS",
+      "scope": "convex-source geometry, not native VPhysics"
+    },
+    {
+      "model": "gr_relay_cabinet_v07_doors_removed",
+      "state": "removed",
+      "interior_empty_samples": 9,
+      "portal_segments": 12,
+      "portal_blocked": 0,
+      "expected_portal_blocked": 0,
+      "status": "PASS",
+      "scope": "convex-source geometry, not native VPhysics"
+    },
+    {
+      "model": "gr_relay_cabinet_v07_doors_bodygroups",
+      "state": "bodygroups",
+      "interior_empty_samples": 9,
+      "portal_segments": 12,
+      "portal_blocked": 0,
+      "expected_portal_blocked": 0,
+      "status": "PASS",
+      "scope": "convex-source geometry, not native VPhysics"
+    }
+  ],
+  "native_compiler_executed": false,
+  "game_executed": false
+}

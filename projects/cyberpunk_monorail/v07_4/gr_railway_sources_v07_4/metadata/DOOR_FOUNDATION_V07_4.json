@@ -1,0 +1,392 @@
+{
+  "status": "AUTHORING_FOUNDATION",
+  "units": "metres",
+  "lua": false,
+  "fixed_collision_per_model": true,
+  "bodygroups_do_not_change_collision": true,
+  "assets": [
+    {
+      "collection": "gr_freight_wagon_v06",
+      "kind": "wagon",
+      "default_state": "closed",
+      "leaves": [
+        {
+          "key": "door_port_rear",
+          "objects": [
+            "cargo_sliding_door",
+            "cargo_door_stiffener",
+            "cargo_door_stiffener.001",
+            "cargo_door_horizontal_rib",
+            "cargo_door_horizontal_rib.001",
+            "cargo_door_horizontal_rib.002",
+            "cargo_door_grab",
+            "v074_moving_center_seal"
+          ],
+          "pivot_m": [
+            -1.78,
+            -3.46,
+            2.27
+          ],
+          "open_translation_m": [
+            -3.7,
+            0,
+            0
+          ],
+          "open_rotation_z_deg": 0,
+          "collision_panel": "cargo_sliding_door"
+        },
+        {
+          "key": "door_port_front",
+          "objects": [
+            "cargo_sliding_door.001",
+            "cargo_door_stiffener.002",
+            "cargo_door_stiffener.003",
+            "cargo_door_horizontal_rib.003",
+            "cargo_door_horizontal_rib.004",
+            "cargo_door_horizontal_rib.005",
+            "cargo_door_grab.001"
+          ],
+          "pivot_m": [
+            1.78,
+            -3.46,
+            2.27
+          ],
+          "open_translation_m": [
+            3.7,
+            0,
+            0
+          ],
+          "open_rotation_z_deg": 0,
+          "collision_panel": "cargo_sliding_door.001"
+        },
+        {
+          "key": "door_starboard_rear",
+          "objects": [
+            "cargo_sliding_door.002",
+            "cargo_door_stiffener.004",
+            "cargo_door_stiffener.005",
+            "cargo_door_horizontal_rib.006",
+            "cargo_door_horizontal_rib.007",
+            "cargo_door_horizontal_rib.008",
+            "cargo_door_grab.002",
+            "v074_moving_center_seal.001"
+          ],
+          "pivot_m": [
+            -1.78,
+            3.46,
+            2.27
+          ],
+          "open_translation_m": [
+            -3.7,
+            0,
+            0
+          ],
+          "open_rotation_z_deg": 0,
+          "collision_panel": "cargo_sliding_door.002"
+        },
+        {
+          "key": "door_starboard_front",
+          "objects": [
+            "cargo_sliding_door.003",
+            "cargo_door_stiffener.006",
+            "cargo_door_stiffener.007",
+            "cargo_door_horizontal_rib.009",
+            "cargo_door_horizontal_rib.010",
+            "cargo_door_horizontal_rib.011",
+            "cargo_door_grab.003"
+          ],
+          "pivot_m": [
+            1.78,
+            3.46,
+            2.27
+          ],
+          "open_translation_m": [
+            3.7,
+            0,
+            0
+          ],
+          "open_rotation_z_deg": 0,
+          "collision_panel": "cargo_sliding_door.003"
+        }
+      ],
+      "opening_m": {
+        "x_min": -3.49,
+        "x_max": 3.49,
+        "floor_z": 2.315,
+        "header_z": 6.94,
+        "wall_y": 2.94
+      },
+      "empty_interior": true,
+      "sliding_stroke_m": 3.7,
+      "door_track_extended": true
+    },
+    {
+      "collection": "gr_cargo_container_24m_v06",
+      "kind": "container",
+      "default_state": "closed",
+      "leaves": [
+        {
+          "key": "door_rear_port",
+          "objects": [
+            "container_end_door",
+            "container_end_door_inset",
+            "door_vertical_lockbar",
+            "door_lock_handle",
+            "door_vertical_lockbar.001",
+            "door_lock_handle.001",
+            "door_end_hinge",
+            "door_end_hinge.001",
+            "door_end_hinge.002"
+          ],
+          "pivot_m": [
+            -12.1,
+            -2.47,
+            0.37
+          ],
+          "open_translation_m": [
+            0,
+            0,
+            0
+          ],
+          "open_rotation_z_deg": 105,
+          "collision_panel": "container_end_door"
+        },
+        {
+          "key": "door_rear_starboard",
+          "objects": [
+            "container_end_door.001",
+            "container_end_door_inset.001",
+            "door_vertical_lockbar.002",
+            "door_lock_handle.002",
+            "door_vertical_lockbar.003",
+            "door_lock_handle.003",
+            "door_end_hinge.003",
+            "door_end_hinge.004",
+            "door_end_hinge.005"
+          ],
+          "pivot_m": [
+            -12.1,
+            2.47,
+            0.37
+          ],
+          "open_translation_m": [
+            0,
+            0,
+            0
+          ],
+          "open_rotation_z_deg": -105,
+          "collision_panel": "container_end_door.001"
+        },
+        {
+          "key": "door_front_port",
+          "objects": [
+            "container_end_door.002",
+            "container_end_door_inset.002",
+            "door_vertical_lockbar.004",
+            "door_lock_handle.004",
+            "door_vertical_lockbar.005",
+            "door_lock_handle.005",
+            "door_end_hinge.006",
+            "door_end_hinge.007",
+            "door_end_hinge.008"
+          ],
+          "pivot_m": [
+            12.1,
+            -2.47,
+            0.37
+          ],
+          "open_translation_m": [
+            0,
+            0,
+            0
+          ],
+          "open_rotation_z_deg": -105,
+          "collision_panel": "container_end_door.002"
+        },
+        {
+          "key": "door_front_starboard",
+          "objects": [
+            "container_end_door.003",
+            "container_end_door_inset.003",
+            "door_vertical_lockbar.006",
+            "door_lock_handle.006",
+            "door_vertical_lockbar.007",
+            "door_lock_handle.007",
+            "door_end_hinge.009",
+            "door_end_hinge.010",
+            "door_end_hinge.011"
+          ],
+          "pivot_m": [
+            12.1,
+            2.47,
+            0.37
+          ],
+          "open_translation_m": [
+            0,
+            0,
+            0
+          ],
+          "open_rotation_z_deg": 105,
+          "collision_panel": "container_end_door.003"
+        }
+      ],
+      "opening_m": {
+        "y_min": -2.34,
+        "y_max": 2.34,
+        "floor_z": 0.42,
+        "header_z": 5.1,
+        "end_x": 12
+      },
+      "empty_interior": true,
+      "door_open_angle_deg": 105
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "kind": "locomotive",
+      "default_state": "open",
+      "leaves": [
+        {
+          "key": "cab_entry_sliding",
+          "objects": [
+            "sliding_door_parked_open",
+            "door_recessed_lower_panel",
+            "door_inspection_window",
+            "sliding_door_grab",
+            "door_track_roller",
+            "door_track_roller.001"
+          ],
+          "pivot_m": [
+            -17.75,
+            -2.76,
+            3.37
+          ],
+          "open_translation_m": [
+            1.48,
+            0,
+            0
+          ],
+          "open_rotation_z_deg": 0,
+          "collision_panel": "sliding_door_parked_open"
+        }
+      ],
+      "opening_m": {
+        "x_min": -18.51,
+        "x_max": -17.06,
+        "floor_z": 3.335,
+        "header_z": 5.73,
+        "wall_y": -2.7
+      },
+      "sliding_stroke_m": 1.48,
+      "cab_controls_unchanged": true,
+      "front_emblem_unchanged": true
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "kind": "locomotive_r600",
+      "default_state": "open",
+      "leaves": [
+        {
+          "key": "cab_entry_sliding",
+          "objects": [
+            "sliding_door_parked_open.001",
+            "door_recessed_lower_panel.001",
+            "door_inspection_window.001",
+            "sliding_door_grab.001",
+            "door_track_roller.002",
+            "door_track_roller.003"
+          ],
+          "pivot_m": [
+            -17.75,
+            -2.76,
+            3.37
+          ],
+          "open_translation_m": [
+            1.48,
+            0,
+            0
+          ],
+          "open_rotation_z_deg": 0,
+          "collision_panel": "sliding_door_parked_open.001"
+        }
+      ],
+      "opening_m": {
+        "x_min": -18.51,
+        "x_max": -17.06,
+        "floor_z": 3.335,
+        "header_z": 5.73,
+        "wall_y": -2.7
+      },
+      "sliding_stroke_m": 1.48,
+      "cab_controls_unchanged": true,
+      "front_emblem_unchanged": true
+    },
+    {
+      "collection": "gr_relay_cabinet_blockout",
+      "kind": "cabinet",
+      "default_state": "closed",
+      "leaves": [
+        {
+          "key": "door_port",
+          "objects": [
+            "cabinet_front_door",
+            "cabinet_handle",
+            "v074_cabinet_door_decoration",
+            "v074_cabinet_door_decoration.002",
+            "v074_cabinet_door_decoration.004",
+            "v074_cabinet_door_decoration.006",
+            "v074_cabinet_door_decoration.008",
+            "v074_cabinet_door_decoration.010",
+            "v074_cabinet_door_decoration.012"
+          ],
+          "pivot_m": [
+            0.49,
+            -0.335,
+            0.4
+          ],
+          "open_translation_m": [
+            0,
+            0,
+            0
+          ],
+          "open_rotation_z_deg": -105,
+          "collision_panel": "cabinet_front_door"
+        },
+        {
+          "key": "door_starboard",
+          "objects": [
+            "cabinet_front_door.001",
+            "cabinet_handle.001",
+            "v074_cabinet_door_decoration.001",
+            "v074_cabinet_door_decoration.003",
+            "v074_cabinet_door_decoration.005",
+            "v074_cabinet_door_decoration.007",
+            "v074_cabinet_door_decoration.009",
+            "v074_cabinet_door_decoration.011",
+            "v074_cabinet_door_decoration.013"
+          ],
+          "pivot_m": [
+            0.49,
+            0.335,
+            0.4
+          ],
+          "open_translation_m": [
+            0,
+            0,
+            0
+          ],
+          "open_rotation_z_deg": 105,
+          "collision_panel": "cabinet_front_door.001"
+        }
+      ],
+      "opening_m": {
+        "y_min": -0.315,
+        "y_max": 0.315,
+        "floor_z": 0.4,
+        "header_z": 2.1,
+        "front_x": 0.49
+      },
+      "door_open_angle_deg": 105,
+      "hollow_shell": true
+    }
+  ]
+}

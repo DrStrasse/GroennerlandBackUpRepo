@@ -1,0 +1,30 @@
+{
+  "user_error": "int24 conversion out of range 8749062 while generating gr_locomotive_straight_v07.dx80.vtx",
+  "signed_int24_max": 8388607,
+  "fix_type": "substantial render topology reduction, not increased maxverts, not disabling legacy output by default",
+  "models": [
+    {
+      "model": "gr_locomotive_r600_fit_static_v07",
+      "old_lod0_tris": 352956,
+      "new_lod0_tris": 129756,
+      "reduction_percent": 63.237,
+      "old_render_parts": 25,
+      "new_render_parts": 10,
+      "bounds_unchanged_within_m": 1e-05,
+      "native_compiler_executed": false
+    },
+    {
+      "model": "gr_locomotive_straight_v07",
+      "old_lod0_tris": 352980,
+      "new_lod0_tris": 129780,
+      "reduction_percent": 63.233,
+      "old_render_parts": 25,
+      "new_render_parts": 10,
+      "bounds_unchanged_within_m": 1e-05,
+      "native_compiler_executed": false
+    }
+  ],
+  "runtime_namespace_unchanged": true,
+  "native_compiler_executed": false,
+  "game_executed": false
+}

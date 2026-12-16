@@ -1,0 +1,89 @@
+{
+  "metric_units": true,
+  "guideway_top_z": 0,
+  "beam_running_width_m": 2,
+  "beam_max_flange_width_m": 2.4,
+  "beam_depth_m": 1.8,
+  "horizontal_standard_radius_m": 600,
+  "horizontal_gentle_radius_m": 1200,
+  "horizontal_transition_length_m": 24,
+  "grade_max_percent": 2,
+  "vertical_transition_length_m": 24,
+  "vertical_crest_sag_length_m": 48,
+  "vertical_minimum_equivalent_radius_m_approx": 640.0853242330177,
+  "normal_track_centers_m": 12,
+  "switch_span_m": 180,
+  "switch_diverge_port": {
+    "position": [
+      179.57501134963024,
+      10.387005888922884,
+      0
+    ],
+    "yaw": 0.11555555555555515,
+    "pitch": 0,
+    "curvature": 0
+  },
+  "switch_span_reason": "No compact Y intersection: full-span segmented selectable guideway, one active route only. Large switch must be placed as an assembly.",
+  "switch_has_working_game_logic": false,
+  "switch_states_mutually_exclusive": true,
+  "all_example_joins_match_position_yaw_pitch_curvature": true,
+  "module_count_excluding_switches_and_piers": 27,
+  "loco_existing_rigid_prop_curve_compatible": false,
+  "loco_articulation_required": {
+    "body_datum_lateral_offset_at_R600_m": 0.08497912350372872,
+    "cassette_adjustments": [
+      {
+        "cassette_x_m": -13.534,
+        "yaw_deg": -1.2925114213486757,
+        "required_transverse_m": 0.06768126082369008
+      },
+      {
+        "cassette_x_m": -4.556,
+        "yaw_deg": -0.43507013343483225,
+        "required_transverse_m": -0.06768126082369008
+      },
+      {
+        "cassette_x_m": 4.556,
+        "yaw_deg": 0.43507013343483225,
+        "required_transverse_m": -0.06768126082369008
+      },
+      {
+        "cassette_x_m": 13.534,
+        "yaw_deg": 1.2925114213486757,
+        "required_transverse_m": 0.06768126082369008
+      }
+    ],
+    "design_transverse_secondary_travel_each_side_m": 0.12,
+    "yaw_pivot_design_deg": 3,
+    "pitch_pivot_design_deg": 3,
+    "design_vertical_suspension_travel_each_side_m": 0.15,
+    "implemented_in_original_v05": false,
+    "note": "R600 routes require a yaw/pitch pivot and transverse secondary compliance on the four drive cassettes; existing static V05 is NOT certified for curved paths. Articulated preview only, not Lua/physics."
+  },
+  "envelopes": {
+    "loco": {
+      "radius_m": 600,
+      "body_center_inward_offset_m": 0.1526603843274188,
+      "end_relative_to_center_m": 0.2697383829380442,
+      "conservative_lateral_half_envelope_m": 4.069738382938044,
+      "bogie_yaw_deg": 1.2925114213486757
+    },
+    "wagon": {
+      "radius_m": 600,
+      "body_center_inward_offset_m": 0.09364064047463216,
+      "end_relative_to_center_m": 0.12375082539995219,
+      "conservative_lateral_half_envelope_m": 3.4737508253999523,
+      "bogie_yaw_deg": 1.0122780999288437
+    },
+    "platform": {
+      "radius_m": 600,
+      "body_center_inward_offset_m": 0.07680491582925697,
+      "end_relative_to_center_m": 0.10823194970544137,
+      "conservative_lateral_half_envelope_m": 3.5582319497054415,
+      "bogie_yaw_deg": 0.9167715906347416
+    }
+  },
+  "source_compiled": false,
+  "game_collision_tested": false,
+  "two_track_conservative_clear_gap_at_12m_m": 3.860523234123912
+}

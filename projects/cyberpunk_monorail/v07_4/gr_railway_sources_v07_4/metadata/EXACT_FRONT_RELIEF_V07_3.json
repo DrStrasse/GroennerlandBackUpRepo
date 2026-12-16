@@ -1,0 +1,471 @@
+{
+  "revision": "v07.3",
+  "source_attachment": "Groennerland Reich.jpg",
+  "source_attachment_sha256": "41911696a2ac43f9ade65bd0e2a3b0702aae53511168c144001c2e8820a45751",
+  "source_px": [
+    700,
+    1700
+  ],
+  "contour_tolerance_px": 0.55,
+  "mask_iou": {
+    "crest": 0.999383567769218,
+    "letters": 0.9979236359441689
+  },
+  "not_generated_or_substituted_art": true,
+  "front_face_normal": [
+    1,
+    0,
+    0
+  ],
+  "front_face_x_m": 19.9927997589,
+  "crest_height_m": 2.6,
+  "crest_center_m": [
+    19.9927997589,
+    0,
+    6.25
+  ],
+  "letters_height_m": 0.68,
+  "letters_center_m": [
+    19.9927997589,
+    0,
+    4.53
+  ],
+  "silver_base_embed_in_armour_m": 0.001,
+  "dark_layer_embed_in_silver_m": 0.002,
+  "red_background_removed": true,
+  "all_train_FONT_objects_removed_GR_is_reference_mesh": true,
+  "extra_train_text_removed": [
+    {
+      "collection": "gr_cargo_container_24m_v06",
+      "object": "container_id",
+      "body": "GR  /  C-240"
+    },
+    {
+      "collection": "gr_cargo_container_24m_v06",
+      "object": "container_id.001",
+      "body": "GR  /  C-240"
+    },
+    {
+      "collection": "gr_freight_wagon_v06",
+      "object": "wagon_identifier",
+      "body": "GR / F-301"
+    },
+    {
+      "collection": "gr_freight_wagon_v06",
+      "object": "wagon_identifier.001",
+      "body": "GR / F-301"
+    },
+    {
+      "collection": "gr_freight_wagon_v06",
+      "object": "wagon_identifier.002",
+      "body": "GR / F-301"
+    },
+    {
+      "collection": "gr_freight_wagon_v06",
+      "object": "wagon_identifier.003",
+      "body": "GR / F-301"
+    }
+  ],
+  "created": [
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "name": "v073_front_crest_silver_contour_0",
+      "vertices": 1314,
+      "base_x_m": 19.991799758899997,
+      "front_x_m": 20.0227997589,
+      "source_crop_px": [
+        26,
+        300,
+        650,
+        876
+      ],
+      "outline_source": "actual provided JPG; 0.55px contour simplification"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "name": "v073_front_crest_black_relief_0",
+      "vertices": 180,
+      "base_x_m": 20.020799758899997,
+      "front_x_m": 20.0347997589,
+      "source_crop_px": [
+        26,
+        300,
+        650,
+        876
+      ],
+      "outline_source": "actual provided JPG; 0.55px contour simplification"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "name": "v073_front_crest_black_relief_1",
+      "vertices": 484,
+      "base_x_m": 20.020799758899997,
+      "front_x_m": 20.0347997589,
+      "source_crop_px": [
+        26,
+        300,
+        650,
+        876
+      ],
+      "outline_source": "actual provided JPG; 0.55px contour simplification"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "name": "v073_front_crest_black_relief_2",
+      "vertices": 106,
+      "base_x_m": 20.020799758899997,
+      "front_x_m": 20.0347997589,
+      "source_crop_px": [
+        26,
+        300,
+        650,
+        876
+      ],
+      "outline_source": "actual provided JPG; 0.55px contour simplification"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "name": "v073_front_crest_black_relief_3",
+      "vertices": 520,
+      "base_x_m": 20.020799758899997,
+      "front_x_m": 20.0347997589,
+      "source_crop_px": [
+        26,
+        300,
+        650,
+        876
+      ],
+      "outline_source": "actual provided JPG; 0.55px contour simplification"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "name": "v073_front_crest_black_relief_4",
+      "vertices": 1652,
+      "base_x_m": 20.020799758899997,
+      "front_x_m": 20.0347997589,
+      "source_crop_px": [
+        26,
+        300,
+        650,
+        876
+      ],
+      "outline_source": "actual provided JPG; 0.55px contour simplification"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "name": "v073_front_letters_silver_contour_0",
+      "vertices": 230,
+      "base_x_m": 19.991799758899997,
+      "front_x_m": 20.0227997589,
+      "source_crop_px": [
+        167,
+        1338,
+        368,
+        166
+      ],
+      "outline_source": "actual provided JPG; 0.55px contour simplification"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "name": "v073_front_letters_silver_contour_1",
+      "vertices": 252,
+      "base_x_m": 19.991799758899997,
+      "front_x_m": 20.0227997589,
+      "source_crop_px": [
+        167,
+        1338,
+        368,
+        166
+      ],
+      "outline_source": "actual provided JPG; 0.55px contour simplification"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "name": "v073_front_letters_black_relief_0",
+      "vertices": 64,
+      "base_x_m": 20.020799758899997,
+      "front_x_m": 20.0347997589,
+      "source_crop_px": [
+        167,
+        1338,
+        368,
+        166
+      ],
+      "outline_source": "actual provided JPG; 0.55px contour simplification"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "name": "v073_front_letters_black_relief_1",
+      "vertices": 168,
+      "base_x_m": 20.020799758899997,
+      "front_x_m": 20.0347997589,
+      "source_crop_px": [
+        167,
+        1338,
+        368,
+        166
+      ],
+      "outline_source": "actual provided JPG; 0.55px contour simplification"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "name": "v073_front_letters_black_relief_2",
+      "vertices": 48,
+      "base_x_m": 20.020799758899997,
+      "front_x_m": 20.0347997589,
+      "source_crop_px": [
+        167,
+        1338,
+        368,
+        166
+      ],
+      "outline_source": "actual provided JPG; 0.55px contour simplification"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "name": "v073_front_letters_black_relief_3",
+      "vertices": 64,
+      "base_x_m": 20.020799758899997,
+      "front_x_m": 20.0347997589,
+      "source_crop_px": [
+        167,
+        1338,
+        368,
+        166
+      ],
+      "outline_source": "actual provided JPG; 0.55px contour simplification"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "name": "v073_front_letters_black_relief_4",
+      "vertices": 104,
+      "base_x_m": 20.020799758899997,
+      "front_x_m": 20.0347997589,
+      "source_crop_px": [
+        167,
+        1338,
+        368,
+        166
+      ],
+      "outline_source": "actual provided JPG; 0.55px contour simplification"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "name": "v073_front_crest_silver_contour_0.001",
+      "vertices": 1314,
+      "base_x_m": 19.991799758899997,
+      "front_x_m": 20.0227997589,
+      "source_crop_px": [
+        26,
+        300,
+        650,
+        876
+      ],
+      "outline_source": "actual provided JPG; 0.55px contour simplification"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "name": "v073_front_crest_black_relief_0.001",
+      "vertices": 180,
+      "base_x_m": 20.020799758899997,
+      "front_x_m": 20.0347997589,
+      "source_crop_px": [
+        26,
+        300,
+        650,
+        876
+      ],
+      "outline_source": "actual provided JPG; 0.55px contour simplification"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "name": "v073_front_crest_black_relief_1.001",
+      "vertices": 484,
+      "base_x_m": 20.020799758899997,
+      "front_x_m": 20.0347997589,
+      "source_crop_px": [
+        26,
+        300,
+        650,
+        876
+      ],
+      "outline_source": "actual provided JPG; 0.55px contour simplification"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "name": "v073_front_crest_black_relief_2.001",
+      "vertices": 106,
+      "base_x_m": 20.020799758899997,
+      "front_x_m": 20.0347997589,
+      "source_crop_px": [
+        26,
+        300,
+        650,
+        876
+      ],
+      "outline_source": "actual provided JPG; 0.55px contour simplification"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "name": "v073_front_crest_black_relief_3.001",
+      "vertices": 520,
+      "base_x_m": 20.020799758899997,
+      "front_x_m": 20.0347997589,
+      "source_crop_px": [
+        26,
+        300,
+        650,
+        876
+      ],
+      "outline_source": "actual provided JPG; 0.55px contour simplification"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "name": "v073_front_crest_black_relief_4.001",
+      "vertices": 1652,
+      "base_x_m": 20.020799758899997,
+      "front_x_m": 20.0347997589,
+      "source_crop_px": [
+        26,
+        300,
+        650,
+        876
+      ],
+      "outline_source": "actual provided JPG; 0.55px contour simplification"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "name": "v073_front_letters_silver_contour_0.001",
+      "vertices": 230,
+      "base_x_m": 19.991799758899997,
+      "front_x_m": 20.0227997589,
+      "source_crop_px": [
+        167,
+        1338,
+        368,
+        166
+      ],
+      "outline_source": "actual provided JPG; 0.55px contour simplification"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "name": "v073_front_letters_silver_contour_1.001",
+      "vertices": 252,
+      "base_x_m": 19.991799758899997,
+      "front_x_m": 20.0227997589,
+      "source_crop_px": [
+        167,
+        1338,
+        368,
+        166
+      ],
+      "outline_source": "actual provided JPG; 0.55px contour simplification"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "name": "v073_front_letters_black_relief_0.001",
+      "vertices": 64,
+      "base_x_m": 20.020799758899997,
+      "front_x_m": 20.0347997589,
+      "source_crop_px": [
+        167,
+        1338,
+        368,
+        166
+      ],
+      "outline_source": "actual provided JPG; 0.55px contour simplification"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "name": "v073_front_letters_black_relief_1.001",
+      "vertices": 168,
+      "base_x_m": 20.020799758899997,
+      "front_x_m": 20.0347997589,
+      "source_crop_px": [
+        167,
+        1338,
+        368,
+        166
+      ],
+      "outline_source": "actual provided JPG; 0.55px contour simplification"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "name": "v073_front_letters_black_relief_2.001",
+      "vertices": 48,
+      "base_x_m": 20.020799758899997,
+      "front_x_m": 20.0347997589,
+      "source_crop_px": [
+        167,
+        1338,
+        368,
+        166
+      ],
+      "outline_source": "actual provided JPG; 0.55px contour simplification"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "name": "v073_front_letters_black_relief_3.001",
+      "vertices": 64,
+      "base_x_m": 20.020799758899997,
+      "front_x_m": 20.0347997589,
+      "source_crop_px": [
+        167,
+        1338,
+        368,
+        166
+      ],
+      "outline_source": "actual provided JPG; 0.55px contour simplification"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "name": "v073_front_letters_black_relief_4.001",
+      "vertices": 104,
+      "base_x_m": 20.020799758899997,
+      "front_x_m": 20.0347997589,
+      "source_crop_px": [
+        167,
+        1338,
+        368,
+        166
+      ],
+      "outline_source": "actual provided JPG; 0.55px contour simplification"
+    }
+  ],
+  "removed": [
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "name": "front_central_blade"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "name": "front_blade_inset"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "name": "v073_front_letter_G"
+    },
+    {
+      "collection": "gr_m1_locomotive_blockout",
+      "name": "v073_front_letter_R"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "name": "front_central_blade.001"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "name": "front_blade_inset.001"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "name": "v073_front_letter_G.001"
+    },
+    {
+      "collection": "FIT_ONLY_LOCO_ARTICULATED_R600_PREVIEW",
+      "name": "v073_front_letter_R.001"
+    }
+  ],
+  "native_compiler_executed": false,
+  "game_executed": false
+}
