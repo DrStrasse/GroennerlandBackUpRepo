@@ -1,0 +1,26 @@
+{
+  "test": "bundled portable Blender exporter: canonical locomotive",
+  "status": "PASS_WITH_FLOAT_ROUNDING_TOLERANCE",
+  "compared_files": 78,
+  "byte_different_files": [
+    "part_05.smd",
+    "part_17.smd",
+    "part_14.smd",
+    "part_21.smd",
+    "part_04.smd",
+    "part_08.smd",
+    "part_09.smd",
+    "part_20.smd",
+    "part_07.smd",
+    "part_06.smd",
+    "part_13.smd",
+    "part_16.smd",
+    "part_19.smd"
+  ],
+  "max_position_delta_su": 0.0,
+  "max_normal_component_delta": 0.0,
+  "max_uv_delta": 1.0000000000287557e-06,
+  "tolerance": 1e-05,
+  "compiler_executed": false,
+  "game_executed": false
+}

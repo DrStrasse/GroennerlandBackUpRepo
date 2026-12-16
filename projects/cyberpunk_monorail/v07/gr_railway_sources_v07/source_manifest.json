@@ -1,0 +1,3038 @@
+{
+  "release": "Groennerland railway sources V07",
+  "status": "source_only_native_compile_pending",
+  "compiler_executed": false,
+  "game_executed": false,
+  "files": [
+    {
+      "path": "BUILD_GUIDE_RU.md",
+      "bytes": 11380,
+      "sha256": "e9f093f5e54cb96b4ffe0859ef86761b75b57c7a1e73791276ba09d2a6403100"
+    },
+    {
+      "path": "GAME_TEST_CHECKLIST_RU.md",
+      "bytes": 3472,
+      "sha256": "3bd3ceb766ea76d5818ec2032a59bc7f92ced28e1c78c925b11c762ab0bfb305"
+    },
+    {
+      "path": "README_RU.md",
+      "bytes": 7998,
+      "sha256": "35f96784c048de017c737abfcd12df102f19871721bdfe3a70d30c9bcd7d0522"
+    },
+    {
+      "path": "RELEASE_OVERVIEW.html",
+      "bytes": 230422,
+      "sha256": "c762cb870cfbed771445a86e69e71c321e5a2018c56ab6afd14d3c49d50cdca4"
+    },
+    {
+      "path": "addon/addon.json",
+      "bytes": 134,
+      "sha256": "3deef5846510f366f4f46b79c0d5b467cc80faf000dd662f822925353ecc83a2"
+    },
+    {
+      "path": "build_railway.py",
+      "bytes": 7102,
+      "sha256": "ef813e6516e20d203ca71ac7ec188299f6354a8a5bcbafdf9d4406f831d2a63f"
+    },
+    {
+      "path": "build_textures.py",
+      "bytes": 2538,
+      "sha256": "bd16a3ed4d3c09c5d18b30aab779587e91349556a98333a78ebe1104f217fe50"
+    },
+    {
+      "path": "compile_all.cmd",
+      "bytes": 319,
+      "sha256": "b407de57ce10e052087af68f2d6441d80d6d189bf1b6198d24aef71a1313726f"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/access_graphite.vmt",
+      "bytes": 216,
+      "sha256": "8482bd689ec61c196592d54bb74207f6a9f436d23cf2042e43b9bb8ac6939823"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/access_graphite.vtf",
+      "bytes": 5540,
+      "sha256": "42562d4f6148e3b0f59f1dab62b807e5d3107fee48041dd366013edea00005e7"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/access_safety.vmt",
+      "bytes": 214,
+      "sha256": "b3e5d7bb33732cf4c4daa681e1321ec8cf8acba09578b0c8023ca1a72545f691"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/access_safety.vtf",
+      "bytes": 5540,
+      "sha256": "856cd576e58fed9227cb1a787c5dd9b9eb2e361f99e4c7760f6c839440ac2a97"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/access_steel.vmt",
+      "bytes": 213,
+      "sha256": "864102c808d96c993e3ece2800fe56b0d47211029adb0019b0faf278bb657468"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/access_steel.vtf",
+      "bytes": 5540,
+      "sha256": "b8f536a8686709bef4dd3c5001532e6a10ad93c5145720fb95a1ce7d1f824824"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/amber.vmt",
+      "bytes": 206,
+      "sha256": "88692fd49126beb4fe068a0aa0387b7df5129dc5c94954307f68eb115c3bac93"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/amber.vtf",
+      "bytes": 5540,
+      "sha256": "f0c1809c4a54d08a435d3c3387ddb60ae96c40474d3f7f188b8a06bb27d55f4f"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/armor.vmt",
+      "bytes": 206,
+      "sha256": "7947eac7f2a57e2dd9ce95d64ec6e2c2efd020fc9eea4222dc56de9b5397cf0f"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/armor.vtf",
+      "bytes": 349604,
+      "sha256": "b6db78633d12e48a8f4a1479f6653c055eda6a7cce31c21421feca250530470e"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/armor_light.vmt",
+      "bytes": 212,
+      "sha256": "6a0af95b18ecaa3e6c3c6579178223213cacfeb3e4909b09f87dcc5ae38a3ef9"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/armor_light.vtf",
+      "bytes": 349604,
+      "sha256": "e13bcfb0111eca5bb508b014e379e89433a424f9aa6abc01d808e309f28551b5"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/black.vmt",
+      "bytes": 206,
+      "sha256": "6ca1101057a949416c43ba04d0cc3d125b9cb414ada05e703e3c20e9cba531aa"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/black.vtf",
+      "bytes": 5540,
+      "sha256": "4bbc6847e5e86b52c69aeeb44e1230e382f380a676cafc7e4d1fbfff9e0a5fbf"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/cab_frame.vmt",
+      "bytes": 210,
+      "sha256": "6de8e2641383ff4ebde73799a1d4d493c8b850f80ff48f64ee16154b1697ebe6"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/cab_frame.vtf",
+      "bytes": 5540,
+      "sha256": "14a4708ddf4df1d34f89e728e70bad359ce73aae5f8aebd3fc3b4ae533a61143"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/cab_graphite.vmt",
+      "bytes": 213,
+      "sha256": "11f5e4ec749a98a515a5a33f686ecc706fccb74a850156f93e763e76d2e1fcfd"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/cab_graphite.vtf",
+      "bytes": 5540,
+      "sha256": "b02369763203d45b7660c3771dca43065317e94a0c95aa2eb71bc8a466a93a1e"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/cargo_dark.vmt",
+      "bytes": 211,
+      "sha256": "f31a7dc50ca9d8a78bcd9feefeaf0c0dacf81f984ad2076056308140e116b317"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/cargo_dark.vtf",
+      "bytes": 5540,
+      "sha256": "386d49e32dfa4eb5991efac56be3263f5603894a5183794c83cf77f03bfc7c29"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/cargo_teal.vmt",
+      "bytes": 211,
+      "sha256": "eaeb54f45a634baff1eebce21f62e7af3af43bfce5bd33b0a228f60cedd439f1"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/cargo_teal.vtf",
+      "bytes": 5540,
+      "sha256": "5b840b3852329d41f4255e54deeafbf3e41c7c4f89181b4d7b5a5095d81fcf23"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/concrete.vmt",
+      "bytes": 102,
+      "sha256": "a94d5e681702bffa59f188cb69d364166e4062c6e394c4f109c09be57e7cb20b"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/concrete.vtf",
+      "bytes": 5540,
+      "sha256": "53ebdf78460b225cab42df1f0d0c13652e58598388e2f963c6c653e57f2111ef"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/control_ivory.vmt",
+      "bytes": 214,
+      "sha256": "713977f23050408312b0a8b618fab50aa7b46e02a9cdc6f7647725a0e8422162"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/control_ivory.vtf",
+      "bytes": 5540,
+      "sha256": "9f7accce4324d1d95e05d7589ef6b2c6354f77cead3d2e0a63fa95489333b9e1"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/control_red.vmt",
+      "bytes": 212,
+      "sha256": "eb15299c05c10bfe053f10501aaacf486c0c3946ffc23dd9bf4f12247c1d4775"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/control_red.vtf",
+      "bytes": 5540,
+      "sha256": "fa1926556042b110798e23d986f9d38e1a8a17216bd29e2c06df5c7ef35a31a4"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/cyan_screen.vmt",
+      "bytes": 126,
+      "sha256": "b82a374b31b76ff4ce523c32818c9460475dce1606e7a8829c42652525555bf7"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/cyan_screen.vtf",
+      "bytes": 5540,
+      "sha256": "35dd3972120c2af723d59414afd850bf6e46acef0ab98f4c89d2e50e441edc87"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/display_green.vmt",
+      "bytes": 128,
+      "sha256": "e18d22539e61df8f30fcb41e8c8d8c45b9d9ffa32aafa137cf4154213f4be90a"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/display_green.vtf",
+      "bytes": 5540,
+      "sha256": "c8346fef4063ed3257048d984e9b290ea72adeb1ef00ec6249752b37d6032392"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/edge_metal.vmt",
+      "bytes": 211,
+      "sha256": "f8d0333d93dc3486ea87683d2d784514853f4c7531881fc51de0d578b6c95465"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/edge_metal.vtf",
+      "bytes": 5540,
+      "sha256": "174a54a47e41d300398f3a4b9b806c4c66f205fc9b4f74c161eb4470f1deee37"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/fastener.vmt",
+      "bytes": 209,
+      "sha256": "8ca4c54de0fb12de96d1fb188fa7648141f5718443e7aa734404f8d6c787ad8e"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/fastener.vtf",
+      "bytes": 5540,
+      "sha256": "a606d80aff9316ac41b099d6494cd3cb3345d2c9b59445a3e9ee2d604223e1da"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/freight_armor.vmt",
+      "bytes": 214,
+      "sha256": "9dac876717ef154daac47eabbca1a16a26e4b532ec9ad833108636ce39839745"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/freight_armor.vtf",
+      "bytes": 5540,
+      "sha256": "ce106a45da61b1b886c0e8ec904e8731657aa71b62abb12dfa11a2541bed433f"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/freight_inset.vmt",
+      "bytes": 214,
+      "sha256": "dc3744c2055a65ec63cce6a56eae42d72828cced9cacc5d695b24a8dc7b543aa"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/freight_inset.vtf",
+      "bytes": 5540,
+      "sha256": "eca334e922c68cf04d52579c1d1f4c063e64b5accbb9cb5478a34719cc95a3ec"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/glass.vmt",
+      "bytes": 167,
+      "sha256": "d1c3fc75ce342233d492fcab25a9f3e2ccae45867c7ad367abfa7ceffe80ca78"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/glass.vtf",
+      "bytes": 5540,
+      "sha256": "99f694058876f470da16a4a331459ea807bb6bc980dc42468283f6af36a75fd6"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/green_light.vmt",
+      "bytes": 126,
+      "sha256": "5e3b442967c6ea5242a0f2e2780fbe005673c1846b97189e85957c5f14998d5c"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/green_light.vtf",
+      "bytes": 5540,
+      "sha256": "fb3d778f1cc9a73195dc7f64e17c5d7c6cef39d4b6b1cc99882c792bb7946031"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/kit_amber.vmt",
+      "bytes": 210,
+      "sha256": "f299ee7bbb7bcdf452436d1435d0730c0cff36a3346a31f29d19e0dc1821631e"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/kit_amber.vtf",
+      "bytes": 5540,
+      "sha256": "001354073983da8735253561ab7746dc68d820701aebe39d997e24586468399d"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/kit_concrete.vmt",
+      "bytes": 106,
+      "sha256": "80f083cc17dfa4b5d783739b260d28de6ccc4de384fc4d866f6c05bd53cbab1f"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/kit_concrete.vtf",
+      "bytes": 5540,
+      "sha256": "dfa1c2fcdc2c37ee81c52a57daf5381729b67b4a3603c2d8da9d3ee0956acf24"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/lettering.vmt",
+      "bytes": 210,
+      "sha256": "a78b4659552d6ed427981b9054a2a64e050efb2773d6ac260de883db84e6208f"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/lettering.vtf",
+      "bytes": 5540,
+      "sha256": "5e82956aecab218ef2c61b362271d779b1e37fa573176c78184054a32f5449f0"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/packed_preview_console_0.vmt",
+      "bytes": 139,
+      "sha256": "737d043a98ef14d0307ebfae2983763040c96a3dc51216b94f1caa12afefe451"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/packed_preview_console_0.vtf",
+      "bytes": 5592484,
+      "sha256": "506f55b214d981804eb7c8f84693391119da6603487116ce761cbc6cafa2127a"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/packed_preview_console_1.vmt",
+      "bytes": 139,
+      "sha256": "f629f6caac4ec8ead78254430f541aeb66c0aa77cc08ab9d8e0619425b6f9051"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/packed_preview_console_1.vtf",
+      "bytes": 5592484,
+      "sha256": "0d6aa24a5e34c774ff03cacb4ef82479cfe14705b17bcf3195c8fd7f3384bad2"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/packed_preview_instrument_0.vmt",
+      "bytes": 142,
+      "sha256": "d5e15bff3dd7a32f6ee2b227333623d75c8d83a7c17efdd4fca732b802c3a12a"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/packed_preview_instrument_0.vtf",
+      "bytes": 5592484,
+      "sha256": "506f55b214d981804eb7c8f84693391119da6603487116ce761cbc6cafa2127a"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/packed_preview_instrument_1.vmt",
+      "bytes": 142,
+      "sha256": "6078ae16524ab70445ca208206978dd876eb5e43f151dddd68d7083d852d5aa0"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/packed_preview_instrument_1.vtf",
+      "bytes": 5592484,
+      "sha256": "0d6aa24a5e34c774ff03cacb4ef82479cfe14705b17bcf3195c8fd7f3384bad2"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/packed_preview_instrument_2.vmt",
+      "bytes": 142,
+      "sha256": "f149fefad3abaa366661b5091104ac49ab12fa8e9b949c33b7acc2bf0e8ad1ae"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/packed_preview_instrument_2.vtf",
+      "bytes": 5592484,
+      "sha256": "818282cac0c31df533313f4ab4e5120466a7ca2382151baa30db32e6676bcb8a"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/panel_dark.vmt",
+      "bytes": 211,
+      "sha256": "1edf97c925fea4f34f6e73c1a250876e76e8294ef66754e4bde8191fd80e1144"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/panel_dark.vtf",
+      "bytes": 349604,
+      "sha256": "be5e86808dc28868d8cef93f44a73ebf71980fc8e2842b33f2434c84ec7a8614"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/red_light.vmt",
+      "bytes": 124,
+      "sha256": "3db25b136e032803a4a724927858ed5af72a91ac7829dfd550dcb256d3d31866"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/red_light.vtf",
+      "bytes": 5540,
+      "sha256": "6737af3773f2b492fd04307e8d93952f0b760aeda67596a1eb5b8cce0f4bafd7"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/rubber.vmt",
+      "bytes": 100,
+      "sha256": "6e9cd1b2463b02b10117eaaf531071d96d5e070045811a10cb36d1878333ce30"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/rubber.vtf",
+      "bytes": 5540,
+      "sha256": "e23a219c5141389f2cd577a9f54cc849947756449b47e42f32ed65ef355452de"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/rubber_boot.vmt",
+      "bytes": 105,
+      "sha256": "daa7aa128ca404f8f44a335a933ad06f989a80b5f91265b912e1497c4aed466b"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/rubber_boot.vtf",
+      "bytes": 5540,
+      "sha256": "60a759820fb89fa2773fbee93b0ec83bb1777c763b25708cbb5b8597b47b9528"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/seat_insert.vmt",
+      "bytes": 105,
+      "sha256": "2aa044bcda3c9feb27d968b3cc1e936381ebc3cab54c01649d42c51e2247f588"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/seat_insert.vtf",
+      "bytes": 5540,
+      "sha256": "a7354f8217115d0f9006cf2f8dddbee65d8e52edc97254dc96295935458b82b2"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/steel.vmt",
+      "bytes": 206,
+      "sha256": "7007593cd01a8918c8d553a290439b0eabb967fb514a193a709a1cda966b2bbe"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/steel.vtf",
+      "bytes": 349604,
+      "sha256": "a8aee0edf0f00a72721c8d67de2eb78f67e2bdd7e8cbcbd97a0c90b4aa9b4efa"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/tread_dark.vmt",
+      "bytes": 211,
+      "sha256": "cb7e1df3f7ef3e393c7af3d42a1ff0d64b301a55dc68a8bef410552d18827a8c"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/tread_dark.vtf",
+      "bytes": 5540,
+      "sha256": "dd2eee69510fc8509ec03ddad031446c1024e500674cc9412173e3dd9cf9e46d"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/upholstery.vmt",
+      "bytes": 104,
+      "sha256": "450cb8c12d05ed131e077641d41afe0d3a5973b1880ec98ad7dda4cd79afb54c"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/upholstery.vtf",
+      "bytes": 5540,
+      "sha256": "666110c791912d7aef9ddd69a12266c948695e1e791ada361667fc8f57dff3ce"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/warm_light.vmt",
+      "bytes": 125,
+      "sha256": "e5f0b210fbb621209284a67d2bd9227d1b552230bb1169041a7d4c7ce8868493"
+    },
+    {
+      "path": "materials/models/groennerland/railway_v07/warm_light.vtf",
+      "bytes": 5540,
+      "sha256": "7c89b16c6207760f7cdff514f484499912de0e204c7fcdaf207a91d63f718d5e"
+    },
+    {
+      "path": "metadata/COLLISION_SOURCE_QA.json",
+      "bytes": 31347,
+      "sha256": "29bf5fd600439fa242c5455622b9a44c2f911eee0962095b28adede8179da75e"
+    },
+    {
+      "path": "metadata/EXPORTED_SMD_PREVIEW.jpg",
+      "bytes": 163527,
+      "sha256": "49d8783feda5d22c60a7e7da59cf72b516d710b5c445923430c4b92fc5bd661b"
+    },
+    {
+      "path": "metadata/PORTABLE_REEXPORT_QA.json",
+      "bytes": 613,
+      "sha256": "6ac086b482afc30de4c1112dd9cff736fa594e631439ef78b2d7a84ade927987"
+    },
+    {
+      "path": "metadata/SOURCE_VALIDATION.json",
+      "bytes": 170459,
+      "sha256": "47b9d61cd8df2866081a74343ffffe6e6ae215776c60f240a700c7f1959ea8f3"
+    },
+    {
+      "path": "metadata/connectors_source_units.csv",
+      "bytes": 6466,
+      "sha256": "93a864de42832fa1b7c6435b308331db3383d8035e5b2d090af85aaeac75049a"
+    },
+    {
+      "path": "metadata/design_v06/CURRENT_CURVE_FIT_QA.json",
+      "bytes": 615,
+      "sha256": "08dbbfc54c94311a5fed6b7a1aa2c79acecee45cd6c9b12557a9b96b712b7313"
+    },
+    {
+      "path": "metadata/design_v06/CURRENT_SAVED_LIBRARY_QA.json",
+      "bytes": 193,
+      "sha256": "697422501752a8e2beed5c86cc89087ec68539f8a19c775ed02597b2d5db59b6"
+    },
+    {
+      "path": "metadata/design_v06/EXAMPLE_ROUTES.json",
+      "bytes": 108612,
+      "sha256": "c08ee5c5126ffc17174df9dc2fcb2a5229a38b05f6570d85e348b3d53a9445c9"
+    },
+    {
+      "path": "metadata/design_v06/FREIGHT_QA.json",
+      "bytes": 9291,
+      "sha256": "921e329fe0ae79e6ca0bf447c19aa4146a40b53d86997480737091f891a9fdfb"
+    },
+    {
+      "path": "metadata/design_v06/NETWORK_QA.json",
+      "bytes": 3174,
+      "sha256": "a434691bb5b47b774276f04c5353fe29a4c1c7e8baa16dec524f3f83406f7b13"
+    },
+    {
+      "path": "metadata/design_v06/SWITCH_ROUTES.json",
+      "bytes": 63246,
+      "sha256": "c08e0a90e0519d101ac77a5ee906841ac5a766863358588e61705ad731f19a2b"
+    },
+    {
+      "path": "metadata/design_v06/TRACK_MODULES.json",
+      "bytes": 134765,
+      "sha256": "df9bfef452aca741cfef2ea98f70dbae10d177635120414d8bf188b7ac72f973"
+    },
+    {
+      "path": "metadata/example_assemblies_source_units.json",
+      "bytes": 7685,
+      "sha256": "56e40a793fa4e0f23707b3e35961bb105445ad35eb3eff6f8e1b0dcbbd664282"
+    },
+    {
+      "path": "metadata/materials.json",
+      "bytes": 16866,
+      "sha256": "c44d44c78c4dd812339a377946d941533f196ea0fef05aeb92ae625ceb1cdf84"
+    },
+    {
+      "path": "metadata/models.json",
+      "bytes": 103230,
+      "sha256": "42c52b66b7929690a81fd694985f1d34cf84c3f29f5b747608bc30bc8da93292"
+    },
+    {
+      "path": "metadata/switch_states.json",
+      "bytes": 5218,
+      "sha256": "59a09681c727ba4f9e898bd94cb8407df49389d3523006187fd0432450d0975c"
+    },
+    {
+      "path": "modelsrc/gr_cargo_container_24m_v07/collision.smd",
+      "bytes": 3302,
+      "sha256": "8cec3cb006ce7ca5f13084389ac757283586a5c117414266a287a8f5f2ad4b56"
+    },
+    {
+      "path": "modelsrc/gr_cargo_container_24m_v07/gr_cargo_container_24m_v07.qc",
+      "bytes": 915,
+      "sha256": "fc344d7da8aa1e7da20e575969b4adff02282db9ce6120e5f1782738a7bec46a"
+    },
+    {
+      "path": "modelsrc/gr_cargo_container_24m_v07/idle.smd",
+      "bytes": 66,
+      "sha256": "6361d1ead38c3b72b0b6b5f3fb63f4b788a6156f5549c45b41ad82385bd549f3"
+    },
+    {
+      "path": "modelsrc/gr_cargo_container_24m_v07/part_00.smd",
+      "bytes": 3602675,
+      "sha256": "f29e178e83234abf0aac73483f5a7a996ae8a6dd9c8cf286057d25abec977b9e"
+    },
+    {
+      "path": "modelsrc/gr_cargo_container_24m_v07/part_00_lod1.smd",
+      "bytes": 1411393,
+      "sha256": "c3fce6cdc660110d46d6ddd80ad67c5d469ca888b2e8689ea790d98ff895e3a8"
+    },
+    {
+      "path": "modelsrc/gr_cargo_container_24m_v07/part_00_lod2.smd",
+      "bytes": 325040,
+      "sha256": "bde5cd95930a0df6b696c67331349de92e007f0e6b1199f3047921dda78a6a76"
+    },
+    {
+      "path": "modelsrc/gr_cargo_container_24m_v07/part_01.smd",
+      "bytes": 2479896,
+      "sha256": "f73df6ff36f33cc457f8df56682f20f50f6dae96316dff4ddea6efaa30254be7"
+    },
+    {
+      "path": "modelsrc/gr_cargo_container_24m_v07/part_01_lod1.smd",
+      "bytes": 573456,
+      "sha256": "e17f6cf0b51df4e2bc339394f920f686d3d0ba7c974de7ec559ba4032ad215a3"
+    },
+    {
+      "path": "modelsrc/gr_cargo_container_24m_v07/part_01_lod2.smd",
+      "bytes": 96304,
+      "sha256": "fa8efaa88173c2b5a954c26844fe3e8c14e66d4aaebf7ce7112d63bbe6edb240"
+    },
+    {
+      "path": "modelsrc/gr_freight_platform_empty_v07/collision.smd",
+      "bytes": 80270,
+      "sha256": "4199849d471d8d441be81613f73afdf9dc721d4f404583f2548bc7f42d7f0f44"
+    },
+    {
+      "path": "modelsrc/gr_freight_platform_empty_v07/gr_freight_platform_empty_v07.qc",
+      "bytes": 843,
+      "sha256": "e68cdd3d0810f0e772478577d19dce87c27d13317f1173e552e5550c8ada964b"
+    },
+    {
+      "path": "modelsrc/gr_freight_platform_empty_v07/idle.smd",
+      "bytes": 66,
+      "sha256": "6361d1ead38c3b72b0b6b5f3fb63f4b788a6156f5549c45b41ad82385bd549f3"
+    },
+    {
+      "path": "modelsrc/gr_freight_platform_empty_v07/part_00.smd",
+      "bytes": 3696676,
+      "sha256": "4ecd70ccde9ac9c65606170dd356bc58fc42fb3035239fc7e7026457b0f4a329"
+    },
+    {
+      "path": "modelsrc/gr_freight_platform_empty_v07/part_00_lod1.smd",
+      "bytes": 648530,
+      "sha256": "01818bed7108ecd1a1727dc77760fa12ac263bdbc7b0d6bceee0487eae87b8f4"
+    },
+    {
+      "path": "modelsrc/gr_freight_platform_empty_v07/part_00_lod2.smd",
+      "bytes": 560754,
+      "sha256": "ccd0217d9fa093bb96f1521c96df6ae4cf8bd356e92fb127e660aacc91cb5c95"
+    },
+    {
+      "path": "modelsrc/gr_freight_platform_empty_v07/part_01.smd",
+      "bytes": 3761584,
+      "sha256": "41793a1f2bc82a4fefe605a95b4b319b934e5b78c139a93535f1e79047049ad6"
+    },
+    {
+      "path": "modelsrc/gr_freight_platform_empty_v07/part_01_lod1.smd",
+      "bytes": 755484,
+      "sha256": "69e578f8e9864412669166258b5f84b1df1ce7a7fc37646a38b86674dbd10a0a"
+    },
+    {
+      "path": "modelsrc/gr_freight_platform_empty_v07/part_01_lod2.smd",
+      "bytes": 624588,
+      "sha256": "f7b4ad166a6216b958e400b3bd0d81d05c9d637dce40262b69ead516e143900f"
+    },
+    {
+      "path": "modelsrc/gr_freight_wagon_v07/collision.smd",
+      "bytes": 138554,
+      "sha256": "b9e994d7dd8ae1551b64f29dfaeba58307d2e2f749da031a0fabb5fe4ee9c9d5"
+    },
+    {
+      "path": "modelsrc/gr_freight_wagon_v07/gr_freight_wagon_v07.qc",
+      "bytes": 964,
+      "sha256": "10421e2116c9df95e88dad044bea884653b0080654fbe1fd147381f589b6e3ae"
+    },
+    {
+      "path": "modelsrc/gr_freight_wagon_v07/idle.smd",
+      "bytes": 66,
+      "sha256": "6361d1ead38c3b72b0b6b5f3fb63f4b788a6156f5549c45b41ad82385bd549f3"
+    },
+    {
+      "path": "modelsrc/gr_freight_wagon_v07/part_00.smd",
+      "bytes": 4046024,
+      "sha256": "bdc1bd7568991976e285a6af3a2c5be0de0bd824807839080bb9ebd5b687c20d"
+    },
+    {
+      "path": "modelsrc/gr_freight_wagon_v07/part_00_lod1.smd",
+      "bytes": 716290,
+      "sha256": "2837a9618a5bebc4b73e54735b74d0990fe559342996130bed110203622b7214"
+    },
+    {
+      "path": "modelsrc/gr_freight_wagon_v07/part_00_lod2.smd",
+      "bytes": 540034,
+      "sha256": "7360796b2a71a53b270b0bdc29c1de361d4ffd8431e4f2537ddc17589275af9b"
+    },
+    {
+      "path": "modelsrc/gr_freight_wagon_v07/part_01.smd",
+      "bytes": 4881876,
+      "sha256": "a2163aaf13924223f664eaed1b06e9e483c85f512ff3dd18a09efe1576501c83"
+    },
+    {
+      "path": "modelsrc/gr_freight_wagon_v07/part_01_lod1.smd",
+      "bytes": 2569718,
+      "sha256": "6f8e23c243731e12aa04085dae36a90c1fc167c4671b6af3c534e495a5d071d8"
+    },
+    {
+      "path": "modelsrc/gr_freight_wagon_v07/part_01_lod2.smd",
+      "bytes": 372056,
+      "sha256": "f1e001b34ccf48608c71a2f448e645bf32e145669b6e325416aad5ca1d7e2913"
+    },
+    {
+      "path": "modelsrc/gr_freight_wagon_v07/part_02.smd",
+      "bytes": 1404128,
+      "sha256": "e62825c3fef399c51dc781d37c7d3b1d9f66751224b95f20652ebb0f2f1b8bee"
+    },
+    {
+      "path": "modelsrc/gr_freight_wagon_v07/part_02_lod1.smd",
+      "bytes": 160910,
+      "sha256": "03830638e68c852bd34871ff6472792b3e1191ce23665a12a715f5971e445f43"
+    },
+    {
+      "path": "modelsrc/gr_freight_wagon_v07/part_02_lod2.smd",
+      "bytes": 128090,
+      "sha256": "cc7eed5fcbcce19802c7430ccc73981e7046f5a8aad669d25cc1d87d4f686045"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/collision.smd",
+      "bytes": 614801,
+      "sha256": "488546554f2a70fec025c63acbb5bf6453fc5b5be1234509bef38d675a94b27c"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/gr_locomotive_r600_fit_static_v07.qc",
+      "bytes": 3694,
+      "sha256": "e8599d2898e15035a9b7fb81a45850d290722ae9874a3271655e8742eef85b19"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/idle.smd",
+      "bytes": 66,
+      "sha256": "6361d1ead38c3b72b0b6b5f3fb63f4b788a6156f5549c45b41ad82385bd549f3"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_00.smd",
+      "bytes": 4886631,
+      "sha256": "6baacb91e58df67b109ce8e668bc813d21540b5a89f7aaf277b798d8e08ab591"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_00_lod1.smd",
+      "bytes": 714164,
+      "sha256": "20d4868492bc57cb1abaac814a1ddd337511a347ddc0472b0230040a3d67e345"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_00_lod2.smd",
+      "bytes": 12122,
+      "sha256": "4b14c3f56296971144c99580afb629f5ea410638f177117951af450d8cdff57b"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_01.smd",
+      "bytes": 4991028,
+      "sha256": "0e37bce9aebdbcc20eb6d1f0473052a487e6c1da6d71b7530bb4078e71a6e7d2"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_01_lod1.smd",
+      "bytes": 604676,
+      "sha256": "2670868466da0f05ac911148f040201117232d02e6707d3236f9822aac722d07"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_01_lod2.smd",
+      "bytes": 5348,
+      "sha256": "3819d95fad0a2099ba88ec1ab67528d7e05ec70eddb76bdcad596b67bd7e3b93"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_02.smd",
+      "bytes": 5206028,
+      "sha256": "1ef6862cf8c6cf4369a6c8731da45148ed61112563832ec31a55c71ceeb04797"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_02_lod1.smd",
+      "bytes": 630888,
+      "sha256": "977890bc837971b0f1810c776d72670cf0e1a41223e25550943857cd347900e0"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_02_lod2.smd",
+      "bytes": 5456,
+      "sha256": "b5c80258832cf34e7590de17d4976325e198c66ef68dcd05e911119a51eb7550"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_03.smd",
+      "bytes": 5769817,
+      "sha256": "aafcda5121e1540db77d2a289c38a65f841d5253e15477b32c38964bddd136f1"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_03_lod1.smd",
+      "bytes": 1771260,
+      "sha256": "db679e8f5a0f58776546634e4237aaa5f3ff3dfcfe1c8a28eb34fcc0b4acfc66"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_03_lod2.smd",
+      "bytes": 5552,
+      "sha256": "01e44532ea293044e6db25f42b9950875ad1894d806c7641ba8ba93f968c8695"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_04.smd",
+      "bytes": 4687093,
+      "sha256": "06879ce7f58f95f9fdd344754575a85b007a99032761147db19263fc7636284d"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_04_lod1.smd",
+      "bytes": 2880963,
+      "sha256": "c8c2a2129e5acd77b19527a5f7270fa7f0e5e4d078173221fb8bcc377aab3c9c"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_04_lod2.smd",
+      "bytes": 403591,
+      "sha256": "b2ce14d5956e18be15dd8689d99352052b06f3f79c26a4fe840ab5725990b257"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_05.smd",
+      "bytes": 3879260,
+      "sha256": "2d92988bf9f1a9ac7e09394b35dcf95f37463025b4ba3b5c3e793eb0ecefa5d7"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_05_lod1.smd",
+      "bytes": 1197960,
+      "sha256": "2766dc4d87cb1f490adf1448be9a88aa73f9f876d44a65af875359604f7fb3e2"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_05_lod2.smd",
+      "bytes": 215882,
+      "sha256": "ae19482e00503357eba921b5bdb24314382efa68592abbcb2fda124cbeda69e7"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_06.smd",
+      "bytes": 3875058,
+      "sha256": "193a0dcfe9c36cbcae1377c64434c51be4d7fa5359502ed6ace7880d3ed6ebc7"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_06_lod1.smd",
+      "bytes": 897384,
+      "sha256": "e9be33cdc29141821add7c7c958b518b5b000ca681682c79370af431db08e12f"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_06_lod2.smd",
+      "bytes": 611498,
+      "sha256": "b761a594fad72fd4f818a55fdab15fdceef7cb9eac0311ad7542ca95fae59110"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_07.smd",
+      "bytes": 3190530,
+      "sha256": "30c8c01b677b500755efa0e9451033f406e1cd74497676cfb5a65afe92849205"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_07_lod1.smd",
+      "bytes": 486933,
+      "sha256": "40706b53912b4de515ccf727a44739145036b87d8a3bbf1f0667fb511e69df55"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_07_lod2.smd",
+      "bytes": 100862,
+      "sha256": "19f323929b4c68a355840e47c5aa018c9a9ee332bb3a91a7a996ca83d8fbe8b2"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_08.smd",
+      "bytes": 3048620,
+      "sha256": "d981540b1ab89642c0cfda8e15ba52f0b829ddd2dbea20309fb57db7c3947fe2"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_08_lod1.smd",
+      "bytes": 337072,
+      "sha256": "3d47eb23afb79fba89a2eb91638cefe44e90e3eb699496df1618b80b3d2914a5"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_08_lod2.smd",
+      "bytes": 56384,
+      "sha256": "e045cab9d45d9cda14fdd86aca21830d9a610b9e562054b0adc758e263c62595"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_09.smd",
+      "bytes": 4476620,
+      "sha256": "1443444297655eafa8fa6780cf8e8b9d58603538bc5ad9f35446adb5d82ce000"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_09_lod1.smd",
+      "bytes": 1355310,
+      "sha256": "e37bb234e576cccb33a3598bb2d395045307f87b5ea7d48e100724e97c5df818"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_09_lod2.smd",
+      "bytes": 79062,
+      "sha256": "d0871018a98e9f86abbac3e511dcb3979aa54f365b2f0bd03aa400b292c351ad"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_10.smd",
+      "bytes": 5088100,
+      "sha256": "2f81f477cdaf90f15dcdcdeec1b4d7b0e0f9948f86c77a67d243fd1617667848"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_10_lod1.smd",
+      "bytes": 1644760,
+      "sha256": "f58d1c32b831e112d7550768bea8b7bc619e35adea0a6b8bb595bc64ede66cb1"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_10_lod2.smd",
+      "bytes": 22014,
+      "sha256": "0581aec3c42ac11f529baa55b79dd6c6ed4b3ab5a62abf3b6cf0f58c1b043489"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_11.smd",
+      "bytes": 4906344,
+      "sha256": "e2699d16cd60e6bc37c49f305019ea7edbfb15d5de326a9a1d38d5c3ca65d867"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_11_lod1.smd",
+      "bytes": 1344808,
+      "sha256": "dc38b70199a89d6f5b061e754f612d177f59413d59b01c316f77c46edb9b7029"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_11_lod2.smd",
+      "bytes": 21066,
+      "sha256": "4d48d42fa98eb062a5503f91114ebb2e7bb2324edea5df14991894126c3cb24c"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_12.smd",
+      "bytes": 3980770,
+      "sha256": "55f5c5d56b94e72e27c6ed6f17cee6eb61767444e237c653701f6e1f5cc91df6"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_12_lod1.smd",
+      "bytes": 906752,
+      "sha256": "1050d0326a0a62a286ca54ac48bb973d8baead649c81b31b758ac3b9e12ec1c8"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_12_lod2.smd",
+      "bytes": 721814,
+      "sha256": "d3a8c77558a9a128ece7b0cc02844e0a4ce1a8e4501f4cb4f61ffdea978ab60d"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_13.smd",
+      "bytes": 4884592,
+      "sha256": "4361fb1a55237e20d19df90a4fec891a9621d36d81590303d091391a46382d0d"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_13_lod1.smd",
+      "bytes": 2078963,
+      "sha256": "92a4f1d96fb5e7c03480ca86758ab0995e0a5272315f4a5d4dc983481ea86fc6"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_13_lod2.smd",
+      "bytes": 954766,
+      "sha256": "afd1cb963ebad612770d0dea9f4bed16305009421aa6c0f9c4e0f43c4802a106"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_14.smd",
+      "bytes": 3298461,
+      "sha256": "7c62f21223e741407f77930174e3b37843ed68fe51dc0728cd3e752ae4acda0f"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_14_lod1.smd",
+      "bytes": 954245,
+      "sha256": "8426d297015519e4da17d93c3ef0bcecfbce67b5bc653bcad5e1527bd2dc1dd7"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_14_lod2.smd",
+      "bytes": 98180,
+      "sha256": "2ff7cff32dbe0880fc53ead550759690fc18af0b1530a324bc0c0cbb9ae30752"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_15.smd",
+      "bytes": 3055370,
+      "sha256": "d8ca4e88e4fcf5bf9a969bf225b57193705b7e91343fe67108b4046e42283003"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_15_lod1.smd",
+      "bytes": 337874,
+      "sha256": "046dcbb595e6254366795d90f85a4e4673af5324dd6931d009a2259688703cb4"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_15_lod2.smd",
+      "bytes": 29810,
+      "sha256": "a07f47e2860752480e42ebf6c8d7ce7b59e2eb9a1444e672660f26a4d965e339"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_16.smd",
+      "bytes": 3421645,
+      "sha256": "03b31f0415b71695a030f3df9ca8106dd0e035f51e3b88bf9e2b472e0156d7ce"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_16_lod1.smd",
+      "bytes": 605136,
+      "sha256": "88a4ad52fa2cf3898f3bff8cbeffec56995a9c30c1f252021bc5eb87ebc0e564"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_16_lod2.smd",
+      "bytes": 377328,
+      "sha256": "bf071c2f8693d0c34351ca5d4c9b967455e93067207024f71bcd8a2be7487790"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_17.smd",
+      "bytes": 3133906,
+      "sha256": "a1f1824ccfc983c103ab4f8db94e83dbd9ab11e9a5fe869f70c7e5768b9f5266"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_17_lod1.smd",
+      "bytes": 425042,
+      "sha256": "3c3c2b0a9f21d5531716938f19b782dace0d0423c829020ea4b7ed897c845a94"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_17_lod2.smd",
+      "bytes": 176000,
+      "sha256": "e4025dadd12194d09c201b25741aa29b0de84a4b15722870aa9bacc000f0ed69"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_18.smd",
+      "bytes": 3066226,
+      "sha256": "868faa086409ffbcf0b8aed83840cbae64b5179d0c156a9409dbef3f193e5b9d"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_18_lod1.smd",
+      "bytes": 338042,
+      "sha256": "f8cd3a257005b7c452132645ab4c2bce36f5979effb0d5b0ad732191a6b881e4"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_18_lod2.smd",
+      "bytes": 66218,
+      "sha256": "36b595d448a44fb6ed1765c75d3300bfe956d1a572e2d46cf1aecf8a0d7e0557"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_19.smd",
+      "bytes": 3284564,
+      "sha256": "b532c91397e91a330dffa88709091889fd89b7410a1c45beff8d4d3a812209ad"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_19_lod1.smd",
+      "bytes": 645098,
+      "sha256": "b045380fc0dd2aafb9cafb5d652eb9c5b088d3ee41314f49f3aba320c7bbbcc6"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_19_lod2.smd",
+      "bytes": 369488,
+      "sha256": "b2cb0425e5fb6bc892dd9b1e985c3109dcb0fbbf5f34124415c05f132415a143"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_20.smd",
+      "bytes": 4368908,
+      "sha256": "6e122907f03bfd9e5108c47693bd2e5ea2876081b91210ff9ae2f53039bf13f4"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_20_lod1.smd",
+      "bytes": 2722817,
+      "sha256": "4d7bd0ebb6e7f7834516df84b9cf2eabbd727d3a93078a8186ad3b4d5a4fc14a"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_20_lod2.smd",
+      "bytes": 266295,
+      "sha256": "c772959bfb07487a9b6892e942c53c1175ef6505da7376d81fb6286bcb4e490c"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_21.smd",
+      "bytes": 3630418,
+      "sha256": "41b5b9b635a3659b1d0b6ba1f2086c3850e5db0bb709dbb359871c1bc93c363b"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_21_lod1.smd",
+      "bytes": 837476,
+      "sha256": "ed9b778a3dce8884e5e298bb4b119dbd75eb024e47b99851ee84a4807aa4c4e4"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_21_lod2.smd",
+      "bytes": 501732,
+      "sha256": "9a433f6aef846aee73112dfc0d654a33d616c6f93c06ca865cf13827d1773eca"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_22.smd",
+      "bytes": 3018320,
+      "sha256": "7f4cb34b901661d2bd3fd041590cf37ac01521df768edd71ff9e1c6cafc8cbb6"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_22_lod1.smd",
+      "bytes": 332612,
+      "sha256": "430101d80053feb6dd634130215eab3be8086c0932645f329a0a6f0ac512cd84"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_22_lod2.smd",
+      "bytes": 3410,
+      "sha256": "32a25de1bc94a152f1abafb67e62b438b5b7f23425868022723526b68859d9cb"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_23.smd",
+      "bytes": 2975948,
+      "sha256": "44366c7c25a82fd81498e98c044ade1d01fc1c8679847d7eefa14be827822fd1"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_23_lod1.smd",
+      "bytes": 327956,
+      "sha256": "5f801f00c697c007a90957d55296247b689361b2031e99746e9659a84f2107ee"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_23_lod2.smd",
+      "bytes": 43502,
+      "sha256": "171d1fa6dc226ecd187b5fb9fe69d31fc40d32704354bbc334e6f1514bb171b8"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_24.smd",
+      "bytes": 920810,
+      "sha256": "c519a002c3583b8e39cda44d020afb5278bdb0266eff1b30a6dae9ed0497a053"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_24_lod1.smd",
+      "bytes": 95792,
+      "sha256": "a01817c44909af35c5dee475694d93dee442d2c3b18fc96b2d3cd090372e27ae"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_r600_fit_static_v07/part_24_lod2.smd",
+      "bytes": 95792,
+      "sha256": "a01817c44909af35c5dee475694d93dee442d2c3b18fc96b2d3cd090372e27ae"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/collision.smd",
+      "bytes": 614814,
+      "sha256": "910ad5034409bd2d9a4b9e3d0561286205b8cc06c266f9e69793184aa463804c"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/gr_locomotive_straight_v07.qc",
+      "bytes": 3687,
+      "sha256": "507b546e23becd4674a49dda6dfcd3920dc85f8278a45722936cc7ab3ff439b5"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/idle.smd",
+      "bytes": 66,
+      "sha256": "6361d1ead38c3b72b0b6b5f3fb63f4b788a6156f5549c45b41ad82385bd549f3"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_00.smd",
+      "bytes": 4886631,
+      "sha256": "6baacb91e58df67b109ce8e668bc813d21540b5a89f7aaf277b798d8e08ab591"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_00_lod1.smd",
+      "bytes": 714164,
+      "sha256": "20d4868492bc57cb1abaac814a1ddd337511a347ddc0472b0230040a3d67e345"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_00_lod2.smd",
+      "bytes": 12122,
+      "sha256": "4b14c3f56296971144c99580afb629f5ea410638f177117951af450d8cdff57b"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_01.smd",
+      "bytes": 4991028,
+      "sha256": "0e37bce9aebdbcc20eb6d1f0473052a487e6c1da6d71b7530bb4078e71a6e7d2"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_01_lod1.smd",
+      "bytes": 604676,
+      "sha256": "2670868466da0f05ac911148f040201117232d02e6707d3236f9822aac722d07"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_01_lod2.smd",
+      "bytes": 5348,
+      "sha256": "3819d95fad0a2099ba88ec1ab67528d7e05ec70eddb76bdcad596b67bd7e3b93"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_02.smd",
+      "bytes": 5206028,
+      "sha256": "1ef6862cf8c6cf4369a6c8731da45148ed61112563832ec31a55c71ceeb04797"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_02_lod1.smd",
+      "bytes": 630888,
+      "sha256": "977890bc837971b0f1810c776d72670cf0e1a41223e25550943857cd347900e0"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_02_lod2.smd",
+      "bytes": 5456,
+      "sha256": "b5c80258832cf34e7590de17d4976325e198c66ef68dcd05e911119a51eb7550"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_03.smd",
+      "bytes": 5769805,
+      "sha256": "ea202915bfaac4eda402a1f6b4876b793643d565bc8369610baff3714d3919ec"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_03_lod1.smd",
+      "bytes": 1771248,
+      "sha256": "6e73c4e5aa1f01a95e6ea0d0fe83209f46019f692281f6b5b811eb0729775a0d"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_03_lod2.smd",
+      "bytes": 5552,
+      "sha256": "01e44532ea293044e6db25f42b9950875ad1894d806c7641ba8ba93f968c8695"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_04.smd",
+      "bytes": 4686731,
+      "sha256": "79bd829123d1acc7e55a62127b4259da12c2e290e8eee9eea16f19bbb422638c"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_04_lod1.smd",
+      "bytes": 2880849,
+      "sha256": "7e525b5078bb3f736811d4fd82fcd8ac30e5247a1aff042805db42673f69652c"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_04_lod2.smd",
+      "bytes": 403561,
+      "sha256": "947430a4531d3cc4d56c11001b5c5085c5bbe261643463bbb305b7ca645b0122"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_05.smd",
+      "bytes": 3879206,
+      "sha256": "8842429b8f51e07acc7b072fc4e5fd91c4b100b1f99363e32a889c52b589de2e"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_05_lod1.smd",
+      "bytes": 1197966,
+      "sha256": "c3aa32e189c68c248f80e13c70ce82c0994091dd39182f4b252328c8b569d25c"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_05_lod2.smd",
+      "bytes": 215882,
+      "sha256": "ae19482e00503357eba921b5bdb24314382efa68592abbcb2fda124cbeda69e7"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_06.smd",
+      "bytes": 3874968,
+      "sha256": "041bb3b3655acdca803334e213bb9cf53d0ea24142e9dd905d8b12704a3128ed"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_06_lod1.smd",
+      "bytes": 897384,
+      "sha256": "0ba452e87ad810fab58bddc8c0f26b2e44cf6d44705522545ffc4a611eb73eaa"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_06_lod2.smd",
+      "bytes": 611408,
+      "sha256": "5d2a516b7faa8b1ed1cfbf417e23241216b1d751ee8024f50017ac97133dccd9"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_07.smd",
+      "bytes": 3190530,
+      "sha256": "9c44c9a87e02cdf0a32dfb828466dab8950c8a761bf21285592768a5541180d3"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_07_lod1.smd",
+      "bytes": 486933,
+      "sha256": "d6d647f1e88eee440a907f3da7d92b123efba55aa839bfc5eab0471ccdf17d54"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_07_lod2.smd",
+      "bytes": 100862,
+      "sha256": "19f323929b4c68a355840e47c5aa018c9a9ee332bb3a91a7a996ca83d8fbe8b2"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_08.smd",
+      "bytes": 3048608,
+      "sha256": "f566cdc0474335e2f2a59c7eb885718352918f58f8a44ea38b00eb9a67b75061"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_08_lod1.smd",
+      "bytes": 337060,
+      "sha256": "bc4a6b257d1ca403fc32288e96e9a958db10161bc80e54cd9be9ec02b384e1f7"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_08_lod2.smd",
+      "bytes": 56372,
+      "sha256": "27e8deabeb2fa73ee1e40580e6ff9368a4c45b068cc292d73f657626df38e5ff"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_09.smd",
+      "bytes": 4476620,
+      "sha256": "7e0b11a7ca013a981cb211b5ed7384ccd6da588194f50d0922526b7c78a0d56d"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_09_lod1.smd",
+      "bytes": 1355310,
+      "sha256": "e37bb234e576cccb33a3598bb2d395045307f87b5ea7d48e100724e97c5df818"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_09_lod2.smd",
+      "bytes": 79062,
+      "sha256": "d0871018a98e9f86abbac3e511dcb3979aa54f365b2f0bd03aa400b292c351ad"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_10.smd",
+      "bytes": 5088100,
+      "sha256": "2f81f477cdaf90f15dcdcdeec1b4d7b0e0f9948f86c77a67d243fd1617667848"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_10_lod1.smd",
+      "bytes": 1644760,
+      "sha256": "f58d1c32b831e112d7550768bea8b7bc619e35adea0a6b8bb595bc64ede66cb1"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_10_lod2.smd",
+      "bytes": 22014,
+      "sha256": "0581aec3c42ac11f529baa55b79dd6c6ed4b3ab5a62abf3b6cf0f58c1b043489"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_11.smd",
+      "bytes": 4906344,
+      "sha256": "e2699d16cd60e6bc37c49f305019ea7edbfb15d5de326a9a1d38d5c3ca65d867"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_11_lod1.smd",
+      "bytes": 1344808,
+      "sha256": "dc38b70199a89d6f5b061e754f612d177f59413d59b01c316f77c46edb9b7029"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_11_lod2.smd",
+      "bytes": 21066,
+      "sha256": "4d48d42fa98eb062a5503f91114ebb2e7bb2324edea5df14991894126c3cb24c"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_12.smd",
+      "bytes": 3980770,
+      "sha256": "55f5c5d56b94e72e27c6ed6f17cee6eb61767444e237c653701f6e1f5cc91df6"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_12_lod1.smd",
+      "bytes": 906752,
+      "sha256": "1050d0326a0a62a286ca54ac48bb973d8baead649c81b31b758ac3b9e12ec1c8"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_12_lod2.smd",
+      "bytes": 721814,
+      "sha256": "d3a8c77558a9a128ece7b0cc02844e0a4ce1a8e4501f4cb4f61ffdea978ab60d"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_13.smd",
+      "bytes": 4882498,
+      "sha256": "a3d20ab9df1b7d10e42f3afa3c7a1aebd144e00a89d4efff2d948443d5b3430a"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_13_lod1.smd",
+      "bytes": 2067563,
+      "sha256": "4256115e828e35e98f3264fcb688ba23f2095cacb2ae6d243925f19fa09d7c2d"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_13_lod2.smd",
+      "bytes": 954334,
+      "sha256": "5179d3c386740a32c024900958dbc5037007dea030f80e7510291e29b997ad42"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_14.smd",
+      "bytes": 3308913,
+      "sha256": "0d5701b3b0258a52e811310cc970078f460687e96ef3e066e16fd25d1b40aa02"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_14_lod1.smd",
+      "bytes": 964697,
+      "sha256": "7d275fc1ccdbd9878d97b0db207e271154f402984098a318ead878433eabdeb8"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_14_lod2.smd",
+      "bytes": 98192,
+      "sha256": "1a090e21a04813c563370eb769d540f32416e7ea7625095d22a2ed7ed43160f8"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_15.smd",
+      "bytes": 3055370,
+      "sha256": "d8ca4e88e4fcf5bf9a969bf225b57193705b7e91343fe67108b4046e42283003"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_15_lod1.smd",
+      "bytes": 337874,
+      "sha256": "046dcbb595e6254366795d90f85a4e4673af5324dd6931d009a2259688703cb4"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_15_lod2.smd",
+      "bytes": 29810,
+      "sha256": "a07f47e2860752480e42ebf6c8d7ce7b59e2eb9a1444e672660f26a4d965e339"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_16.smd",
+      "bytes": 3421768,
+      "sha256": "7e3fbb326b6db7e5c021a5818ad2bf907b6ffc5e29e8f3fb5be9bbe15b1e7eed"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_16_lod1.smd",
+      "bytes": 605160,
+      "sha256": "14177e08a4012e85b0682e6aef24cf40ef723b5b8d17887e99c65b7c187e3b2b"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_16_lod2.smd",
+      "bytes": 377352,
+      "sha256": "d7ddd9652b0e3eedb960ea72ff42b7d3115adc2348aae9181a71ea1e4f60ae5d"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_17.smd",
+      "bytes": 3131606,
+      "sha256": "785954e069ebb7774372d653c7922a6c59a4e1f9b0ba6d5a76ab33e91c1fe9dc"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_17_lod1.smd",
+      "bytes": 425042,
+      "sha256": "c44715de976f6376efd2eb02b85c0c92a18ed31039650475e7390b96e512133b"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_17_lod2.smd",
+      "bytes": 176000,
+      "sha256": "e4025dadd12194d09c201b25741aa29b0de84a4b15722870aa9bacc000f0ed69"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_18.smd",
+      "bytes": 3066226,
+      "sha256": "b4a126f02ff364b6db697b43aa2ca5d92c77fed00b879dc747f667864c885541"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_18_lod1.smd",
+      "bytes": 338042,
+      "sha256": "ddb5bd24446b8ff4029bac02e85ff7a2a5602c918ece89bd8fb3850bc3c4e8b5"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_18_lod2.smd",
+      "bytes": 66218,
+      "sha256": "de62f62e796e40faa9a855dd1d059e3769b4fcd68a840084e57036c868cd2aec"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_19.smd",
+      "bytes": 3284564,
+      "sha256": "52dd03628fa164cc0723c8d7fa86e99d6bb74674ca4f064a76a0f302653d152d"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_19_lod1.smd",
+      "bytes": 645098,
+      "sha256": "7ba7dc32914c888a6fd6cd4affdb374e3509157ea652e7a36f3dcaf62128ac11"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_19_lod2.smd",
+      "bytes": 369488,
+      "sha256": "581fbce26c42f46bc75a0ffa542eec387208ffd55c25a89825f6f21d2564e8d2"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_20.smd",
+      "bytes": 4368686,
+      "sha256": "568fa220140f8390946af6f9330be54ef8aa9211470066396cab0b0133f296cb"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_20_lod1.smd",
+      "bytes": 2722595,
+      "sha256": "dada8878edfc556c0746891466e80049d8185bcefec3dd10dc4729adb341d598"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_20_lod2.smd",
+      "bytes": 266295,
+      "sha256": "c772959bfb07487a9b6892e942c53c1175ef6505da7376d81fb6286bcb4e490c"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_21.smd",
+      "bytes": 3630364,
+      "sha256": "7ec502cdf7ed047e82a70031b79d4184cb6aee945af9f2a3cbb31f4021274c28"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_21_lod1.smd",
+      "bytes": 837428,
+      "sha256": "cd12bb50150dcde37c18b74f8b8d366b25bc675b096ae58ddd0193cb164f974b"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_21_lod2.smd",
+      "bytes": 501624,
+      "sha256": "2034675c5288fcced1f59785a597ad2068a2afb56c3e26b2c1d1eadbf551d83a"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_22.smd",
+      "bytes": 3018320,
+      "sha256": "7f4cb34b901661d2bd3fd041590cf37ac01521df768edd71ff9e1c6cafc8cbb6"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_22_lod1.smd",
+      "bytes": 332612,
+      "sha256": "430101d80053feb6dd634130215eab3be8086c0932645f329a0a6f0ac512cd84"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_22_lod2.smd",
+      "bytes": 3410,
+      "sha256": "32a25de1bc94a152f1abafb67e62b438b5b7f23425868022723526b68859d9cb"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_23.smd",
+      "bytes": 2975948,
+      "sha256": "44366c7c25a82fd81498e98c044ade1d01fc1c8679847d7eefa14be827822fd1"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_23_lod1.smd",
+      "bytes": 327956,
+      "sha256": "5f801f00c697c007a90957d55296247b689361b2031e99746e9659a84f2107ee"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_23_lod2.smd",
+      "bytes": 43502,
+      "sha256": "171d1fa6dc226ecd187b5fb9fe69d31fc40d32704354bbc334e6f1514bb171b8"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_24.smd",
+      "bytes": 920810,
+      "sha256": "c519a002c3583b8e39cda44d020afb5278bdb0266eff1b30a6dae9ed0497a053"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_24_lod1.smd",
+      "bytes": 95792,
+      "sha256": "a01817c44909af35c5dee475694d93dee442d2c3b18fc96b2d3cd090372e27ae"
+    },
+    {
+      "path": "modelsrc/gr_locomotive_straight_v07/part_24_lod2.smd",
+      "bytes": 95792,
+      "sha256": "a01817c44909af35c5dee475694d93dee442d2c3b18fc96b2d3cd090372e27ae"
+    },
+    {
+      "path": "modelsrc/gr_monorail_signal_v07/collision.smd",
+      "bytes": 25794,
+      "sha256": "861dad18057ed838decaccba1608793276f64d611a33b39ad3fb6eca9cebbb57"
+    },
+    {
+      "path": "modelsrc/gr_monorail_signal_v07/gr_monorail_signal_v07.qc",
+      "bytes": 573,
+      "sha256": "7d7f8f21e3e681fe7aab69331f581606344b29b83601b53083e0b6031b0617fd"
+    },
+    {
+      "path": "modelsrc/gr_monorail_signal_v07/idle.smd",
+      "bytes": 66,
+      "sha256": "6361d1ead38c3b72b0b6b5f3fb63f4b788a6156f5549c45b41ad82385bd549f3"
+    },
+    {
+      "path": "modelsrc/gr_monorail_signal_v07/part_00.smd",
+      "bytes": 484083,
+      "sha256": "55ff0f2a0629fc7e701cb94803530c13931e0a459b52d83dba184f488f566915"
+    },
+    {
+      "path": "modelsrc/gr_monorail_signal_v07/part_00_lod1.smd",
+      "bytes": 148243,
+      "sha256": "ff8a1be468ef930a00ba93ab0f829af0b1beeb9fc9018677183e566794e01e53"
+    },
+    {
+      "path": "modelsrc/gr_monorail_signal_v07/part_00_lod2.smd",
+      "bytes": 87972,
+      "sha256": "91732d54ad5743d49c7d1b00c45ec2b8e7d8317a8a8d101c2e7be89f421fd6bc"
+    },
+    {
+      "path": "modelsrc/gr_monorail_straight_12m_pier_v07/collision.smd",
+      "bytes": 36174,
+      "sha256": "8b4d35e56b46c83c6652a0d0181174635bfd98aeb964b3070d380d3c3131d64b"
+    },
+    {
+      "path": "modelsrc/gr_monorail_straight_12m_pier_v07/gr_monorail_straight_12m_pier_v07.qc",
+      "bytes": 584,
+      "sha256": "c7c0b4ba105ca441749371cc494b74fdf141d3f3551dfa6538ccfdd5d741dbe7"
+    },
+    {
+      "path": "modelsrc/gr_monorail_straight_12m_pier_v07/idle.smd",
+      "bytes": 66,
+      "sha256": "6361d1ead38c3b72b0b6b5f3fb63f4b788a6156f5549c45b41ad82385bd549f3"
+    },
+    {
+      "path": "modelsrc/gr_monorail_straight_12m_pier_v07/part_00.smd",
+      "bytes": 535690,
+      "sha256": "ac4d260bbf631f78afa578d4d207d17f9f6fc167fd98cfc9736a88376e6dd87b"
+    },
+    {
+      "path": "modelsrc/gr_monorail_straight_12m_pier_v07/part_00_lod1.smd",
+      "bytes": 74134,
+      "sha256": "c5c3b13430a56c333f9250db673e996ab9ade2bd0d74b3187d8473fd16d103a8"
+    },
+    {
+      "path": "modelsrc/gr_monorail_straight_12m_pier_v07/part_00_lod2.smd",
+      "bytes": 55162,
+      "sha256": "c297d44ae69cff9624a9e56662b2b4e7361b617a0d89a0f754cce30ac5b4c930"
+    },
+    {
+      "path": "modelsrc/gr_monorail_straight_12m_v07/collision.smd",
+      "bytes": 3302,
+      "sha256": "cc9d7c6229282e566dc209eb816b1e6f3b2fb1bb34099990153cb8da7a31bd6d"
+    },
+    {
+      "path": "modelsrc/gr_monorail_straight_12m_v07/gr_monorail_straight_12m_v07.qc",
+      "bytes": 579,
+      "sha256": "53b0845594241b5dad034f1c2a740cf7c654bef0a7faffb6b56de4698bca9fca"
+    },
+    {
+      "path": "modelsrc/gr_monorail_straight_12m_v07/idle.smd",
+      "bytes": 66,
+      "sha256": "6361d1ead38c3b72b0b6b5f3fb63f4b788a6156f5549c45b41ad82385bd549f3"
+    },
+    {
+      "path": "modelsrc/gr_monorail_straight_12m_v07/part_00.smd",
+      "bytes": 374622,
+      "sha256": "cb89054c2a91edcccdcc496eb2da9055e8b72a002a39b072ae21f5cdcd04abdc"
+    },
+    {
+      "path": "modelsrc/gr_monorail_straight_12m_v07/part_00_lod1.smd",
+      "bytes": 41318,
+      "sha256": "1e1c34d546c93c3d72254110417dc1cda7c0612819a88b319f7f40c1e89d03cf"
+    },
+    {
+      "path": "modelsrc/gr_monorail_straight_12m_v07/part_00_lod2.smd",
+      "bytes": 22346,
+      "sha256": "d619e77b1d9176ad7acb2dd629c61ea8339cd6e38dc8d1fcb5e821dd310a6bf3"
+    },
+    {
+      "path": "modelsrc/gr_relay_cabinet_v07/collision.smd",
+      "bytes": 9494,
+      "sha256": "fab56bfe70ff4f85663c0ec843ae336570c1e1a4077b8b9f53e14429812f1363"
+    },
+    {
+      "path": "modelsrc/gr_relay_cabinet_v07/gr_relay_cabinet_v07.qc",
+      "bytes": 571,
+      "sha256": "e6bd573945e3f9bc2d4f3da47520f756e422f49124d605631fe617ea0842db30"
+    },
+    {
+      "path": "modelsrc/gr_relay_cabinet_v07/idle.smd",
+      "bytes": 66,
+      "sha256": "6361d1ead38c3b72b0b6b5f3fb63f4b788a6156f5549c45b41ad82385bd549f3"
+    },
+    {
+      "path": "modelsrc/gr_relay_cabinet_v07/part_00.smd",
+      "bytes": 393230,
+      "sha256": "5bd24b0a97ff70d25ec2ce3856e727f94cc0cfc8eadd2f87fc3be84fd1327ff7"
+    },
+    {
+      "path": "modelsrc/gr_relay_cabinet_v07/part_00_lod1.smd",
+      "bytes": 43406,
+      "sha256": "aedb0043b572af04406014dbfe60f3ce7774e411d7099617db347dd6b0c8823a"
+    },
+    {
+      "path": "modelsrc/gr_relay_cabinet_v07/part_00_lod2.smd",
+      "bytes": 34226,
+      "sha256": "4314d75498d96b0bdc5ebceaf02aa85c8b6067fe5ce007f58f9bb69eee754960"
+    },
+    {
+      "path": "modelsrc/gr_track_arc_r1200_l_1p5deg_v07/collision.smd",
+      "bytes": 38492,
+      "sha256": "dc32ae52717e77bc4bccfb7ec0a0c97762d04b47a49496c85db174deb4232275"
+    },
+    {
+      "path": "modelsrc/gr_track_arc_r1200_l_1p5deg_v07/gr_track_arc_r1200_l_1p5deg_v07.qc",
+      "bytes": 748,
+      "sha256": "798bedf16319d18efe79620206ceb51759a3415a986ddd3bf936bde6f1a27b8a"
+    },
+    {
+      "path": "modelsrc/gr_track_arc_r1200_l_1p5deg_v07/idle.smd",
+      "bytes": 66,
+      "sha256": "6361d1ead38c3b72b0b6b5f3fb63f4b788a6156f5549c45b41ad82385bd549f3"
+    },
+    {
+      "path": "modelsrc/gr_track_arc_r1200_l_1p5deg_v07/part_00.smd",
+      "bytes": 966868,
+      "sha256": "e14a73bb03eaf54ae25d1b957c8a4deba73213acb859bb7fe94b45be8126a4f7"
+    },
+    {
+      "path": "modelsrc/gr_track_arc_r1200_l_1p5deg_v07/part_00_lod1.smd",
+      "bytes": 966868,
+      "sha256": "e14a73bb03eaf54ae25d1b957c8a4deba73213acb859bb7fe94b45be8126a4f7"
+    },
+    {
+      "path": "modelsrc/gr_track_arc_r1200_l_1p5deg_v07/part_00_lod2.smd",
+      "bytes": 966868,
+      "sha256": "e14a73bb03eaf54ae25d1b957c8a4deba73213acb859bb7fe94b45be8126a4f7"
+    },
+    {
+      "path": "modelsrc/gr_track_arc_r1200_l_3deg_v07/collision.smd",
+      "bytes": 70672,
+      "sha256": "35baeb14ccf82f03e75d55a44ee45489a29bdae5af65fc3bc957d397c62543ad"
+    },
+    {
+      "path": "modelsrc/gr_track_arc_r1200_l_3deg_v07/gr_track_arc_r1200_l_3deg_v07.qc",
+      "bytes": 746,
+      "sha256": "6ae387dc6a619e889c7c6fe79d69a53774a7f9c5847a950adf569f974a3db499"
+    },
+    {
+      "path": "modelsrc/gr_track_arc_r1200_l_3deg_v07/idle.smd",
+      "bytes": 66,
+      "sha256": "6361d1ead38c3b72b0b6b5f3fb63f4b788a6156f5549c45b41ad82385bd549f3"
+    },
+    {
+      "path": "modelsrc/gr_track_arc_r1200_l_3deg_v07/part_00.smd",
+      "bytes": 1936519,
+      "sha256": "e7879ae8f64bb5e8b3f67d822f9fa79c0e95b7947acb54d521bec4cdb76b13ab"
+    },
+    {
+      "path": "modelsrc/gr_track_arc_r1200_l_3deg_v07/part_00_lod1.smd",
+      "bytes": 1936519,
+      "sha256": "e7879ae8f64bb5e8b3f67d822f9fa79c0e95b7947acb54d521bec4cdb76b13ab"
+    },
+    {
+      "path": "modelsrc/gr_track_arc_r1200_l_3deg_v07/part_00_lod2.smd",
+      "bytes": 1936519,
+      "sha256": "e7879ae8f64bb5e8b3f67d822f9fa79c0e95b7947acb54d521bec4cdb76b13ab"
+    },
+    {
+      "path": "modelsrc/gr_track_arc_r1200_r_1p5deg_v07/collision.smd",
+      "bytes": 38492,
+      "sha256": "dcd1faac1fe9a2403123611330669c8178ff6797388bae4e02805fa98472c9b0"
+    },
+    {
+      "path": "modelsrc/gr_track_arc_r1200_r_1p5deg_v07/gr_track_arc_r1200_r_1p5deg_v07.qc",
+      "bytes": 750,
+      "sha256": "c649eac8c24a583f9539fa26977c9e01e36412dcd65c7ed298639ed9ea638ee0"
+    },
+    {
+      "path": "modelsrc/gr_track_arc_r1200_r_1p5deg_v07/idle.smd",
+      "bytes": 66,
+      "sha256": "6361d1ead38c3b72b0b6b5f3fb63f4b788a6156f5549c45b41ad82385bd549f3"
+    },
+    {
+      "path": "modelsrc/gr_track_arc_r1200_r_1p5deg_v07/part_00.smd",
+      "bytes": 966844,
+      "sha256": "36cb503b08167cb8e637a9154ca0d3c32efcdebffea1a8ee34a02bb343b40836"
+    },
+    {
+      "path": "modelsrc/gr_track_arc_r1200_r_1p5deg_v07/part_00_lod1.smd",
+      "bytes": 966844,
+      "sha256": "36cb503b08167cb8e637a9154ca0d3c32efcdebffea1a8ee34a02bb343b40836"
+    },
+    {
+      "path": "modelsrc/gr_track_arc_r1200_r_1p5deg_v07/part_00_lod2.smd",
+      "bytes": 966844,
+      "sha256": "36cb503b08167cb8e637a9154ca0d3c32efcdebffea1a8ee34a02bb343b40836"
+    },
+    {
+      "path": "modelsrc/gr_track_arc_r1200_r_3deg_v07/collision.smd",
+      "bytes": 70856,
+      "sha256": "ca504e4e67dec441a8e92258cea1c791a748b5adb9a749e1b0fa141c11d2f9e8"
+    },
+    {
+      "path": "modelsrc/gr_track_arc_r1200_r_3deg_v07/gr_track_arc_r1200_r_3deg_v07.qc",
+      "bytes": 748,
+      "sha256": "b3c78219b728d2eebc6757916ad1576ffb4f3dcdd74a5aa200eace26f7c587a7"
+    },
+    {
+      "path": "modelsrc/gr_track_arc_r1200_r_3deg_v07/idle.smd",
+      "bytes": 66,
+      "sha256": "6361d1ead38c3b72b0b6b5f3fb63f4b788a6156f5549c45b41ad82385bd549f3"
+    },
+    {
+      "path": "modelsrc/gr_track_arc_r1200_r_3deg_v07/part_00.smd",
+      "bytes": 1942903,
+      "sha256": "3426a79d626b991aa0ffcd08b77d77b912fbf774fdf54b3c6b747faf6f06726f"
+    },
+    {
+      "path": "modelsrc/gr_track_arc_r1200_r_3deg_v07/part_00_lod1.smd",
+      "bytes": 1942903,
+      "sha256": "3426a79d626b991aa0ffcd08b77d77b912fbf774fdf54b3c6b747faf6f06726f"
+    },
+    {
+      "path": "modelsrc/gr_track_arc_r1200_r_3deg_v07/part_00_lod2.smd",
+      "bytes": 1942903,
+      "sha256": "3426a79d626b991aa0ffcd08b77d77b912fbf774fdf54b3c6b747faf6f06726f"
+    },
+    {
+      "path": "modelsrc/gr_track_arc_r600_l_1p5deg_v07/collision.smd",
+      "bytes": 19214,
+      "sha256": "533c0c5f76f49fffaefb2887b9ed26369667ef2799e135210329f12c73a0c568"
+    },
+    {
+      "path": "modelsrc/gr_track_arc_r600_l_1p5deg_v07/gr_track_arc_r600_l_1p5deg_v07.qc",
+      "bytes": 745,
+      "sha256": "446314fe6e37b833093d85ad89674923c4d77dbd53c4b14fdfc5263e7cac589a"
+    },
+    {
+      "path": "modelsrc/gr_track_arc_r600_l_1p5deg_v07/idle.smd",
+      "bytes": 66,
+      "sha256": "6361d1ead38c3b72b0b6b5f3fb63f4b788a6156f5549c45b41ad82385bd549f3"
+    },
+    {
+      "path": "modelsrc/gr_track_arc_r600_l_1p5deg_v07/part_00.smd",
+      "bytes": 491880,
+      "sha256": "7573043118fc3a65ae4f142e087096469a57ab60889c84389973fa19a8a4f414"
+    },
+    {
+      "path": "modelsrc/gr_track_arc_r600_l_1p5deg_v07/part_00_lod1.smd",
+      "bytes": 491880,
+      "sha256": "7573043118fc3a65ae4f142e087096469a57ab60889c84389973fa19a8a4f414"
+    },
+    {
+      "path": "modelsrc/gr_track_arc_r600_l_1p5deg_v07/part_00_lod2.smd",
+      "bytes": 491880,
+      "sha256": "7573043118fc3a65ae4f142e087096469a57ab60889c84389973fa19a8a4f414"
+    },
+    {
+      "path": "modelsrc/gr_track_arc_r600_l_3deg_v07/collision.smd",
+      "bytes": 38464,
+      "sha256": "becc6097e028d765762fe88cf75ec5e1c719a8609eec2b93cb708ea991f77e0b"
+    },
+    {
+      "path": "modelsrc/gr_track_arc_r600_l_3deg_v07/gr_track_arc_r600_l_3deg_v07.qc",
+      "bytes": 745,
+      "sha256": "f0e577eca4d7189c4d1001184f9415449b19e8118199f7dbb5cab6da946c9c50"
+    },
+    {
+      "path": "modelsrc/gr_track_arc_r600_l_3deg_v07/idle.smd",
+      "bytes": 66,
+      "sha256": "6361d1ead38c3b72b0b6b5f3fb63f4b788a6156f5549c45b41ad82385bd549f3"
+    },
+    {
+      "path": "modelsrc/gr_track_arc_r600_l_3deg_v07/part_00.smd",
+      "bytes": 966491,
+      "sha256": "86f22aa94af87d6923caeaa31673721cd01ddfca3859dbdaa90b9738474280dc"
+    },
+    {
+      "path": "modelsrc/gr_track_arc_r600_l_3deg_v07/part_00_lod1.smd",
+      "bytes": 966491,
+      "sha256": "86f22aa94af87d6923caeaa31673721cd01ddfca3859dbdaa90b9738474280dc"
+    },
+    {
+      "path": "modelsrc/gr_track_arc_r600_l_3deg_v07/part_00_lod2.smd",
+      "bytes": 966491,
+      "sha256": "86f22aa94af87d6923caeaa31673721cd01ddfca3859dbdaa90b9738474280dc"
+    },
+    {
+      "path": "modelsrc/gr_track_arc_r600_r_1p5deg_v07/collision.smd",
+      "bytes": 19214,
+      "sha256": "493bcc2320993f9484a93e7e43292d7e38c068c3cc883b7c8e67ba76cd0247ee"
+    },
+    {
+      "path": "modelsrc/gr_track_arc_r600_r_1p5deg_v07/gr_track_arc_r600_r_1p5deg_v07.qc",
+      "bytes": 747,
+      "sha256": "dc6f7557b47976d4603d4855e315564d7e7b0d421bf608a517982ee26a378071"
+    },
+    {
+      "path": "modelsrc/gr_track_arc_r600_r_1p5deg_v07/idle.smd",
+      "bytes": 66,
+      "sha256": "6361d1ead38c3b72b0b6b5f3fb63f4b788a6156f5549c45b41ad82385bd549f3"
+    },
+    {
+      "path": "modelsrc/gr_track_arc_r600_r_1p5deg_v07/part_00.smd",
+      "bytes": 491838,
+      "sha256": "77b837c9b486c203aa82001088fcc0d2df817e4e935c22291c0cb2f2f9238d16"
+    },
+    {
+      "path": "modelsrc/gr_track_arc_r600_r_1p5deg_v07/part_00_lod1.smd",
+      "bytes": 491838,
+      "sha256": "77b837c9b486c203aa82001088fcc0d2df817e4e935c22291c0cb2f2f9238d16"
+    },
+    {
+      "path": "modelsrc/gr_track_arc_r600_r_1p5deg_v07/part_00_lod2.smd",
+      "bytes": 491838,
+      "sha256": "77b837c9b486c203aa82001088fcc0d2df817e4e935c22291c0cb2f2f9238d16"
+    },
+    {
+      "path": "modelsrc/gr_track_arc_r600_r_3deg_v07/collision.smd",
+      "bytes": 38464,
+      "sha256": "4d493fad1c7f7e648f5af1045848a75dc568b54e49c19d7c7229d4a901d108cd"
+    },
+    {
+      "path": "modelsrc/gr_track_arc_r600_r_3deg_v07/gr_track_arc_r600_r_3deg_v07.qc",
+      "bytes": 747,
+      "sha256": "af6f0054247aeab2268022d6725fc8c0f5ce8b3256af44e877ad18b73c59bce3"
+    },
+    {
+      "path": "modelsrc/gr_track_arc_r600_r_3deg_v07/idle.smd",
+      "bytes": 66,
+      "sha256": "6361d1ead38c3b72b0b6b5f3fb63f4b788a6156f5549c45b41ad82385bd549f3"
+    },
+    {
+      "path": "modelsrc/gr_track_arc_r600_r_3deg_v07/part_00.smd",
+      "bytes": 966532,
+      "sha256": "f4e21cbdbea5c8aad08041bb49b7a85d829c6cac89d4b86a81a0a32c5ba869f3"
+    },
+    {
+      "path": "modelsrc/gr_track_arc_r600_r_3deg_v07/part_00_lod1.smd",
+      "bytes": 966532,
+      "sha256": "f4e21cbdbea5c8aad08041bb49b7a85d829c6cac89d4b86a81a0a32c5ba869f3"
+    },
+    {
+      "path": "modelsrc/gr_track_arc_r600_r_3deg_v07/part_00_lod2.smd",
+      "bytes": 966532,
+      "sha256": "f4e21cbdbea5c8aad08041bb49b7a85d829c6cac89d4b86a81a0a32c5ba869f3"
+    },
+    {
+      "path": "modelsrc/gr_track_crest_2pct_48m_v07/collision.smd",
+      "bytes": 51316,
+      "sha256": "24fedab048a88dc55e4978bbb24c13ac7c268dbbbb88c996227d6bc895f75406"
+    },
+    {
+      "path": "modelsrc/gr_track_crest_2pct_48m_v07/gr_track_crest_2pct_48m_v07.qc",
+      "bytes": 742,
+      "sha256": "7bf1b6f778e6bb4110ec17a300768e13531a6f4ff78b793aacb93e991d5f87a0"
+    },
+    {
+      "path": "modelsrc/gr_track_crest_2pct_48m_v07/idle.smd",
+      "bytes": 66,
+      "sha256": "6361d1ead38c3b72b0b6b5f3fb63f4b788a6156f5549c45b41ad82385bd549f3"
+    },
+    {
+      "path": "modelsrc/gr_track_crest_2pct_48m_v07/part_00.smd",
+      "bytes": 1475689,
+      "sha256": "2e1f0b2fda28c65f5f0ba411a748868c5e5bf5c14921cd12d33393a70673b25a"
+    },
+    {
+      "path": "modelsrc/gr_track_crest_2pct_48m_v07/part_00_lod1.smd",
+      "bytes": 1475689,
+      "sha256": "2e1f0b2fda28c65f5f0ba411a748868c5e5bf5c14921cd12d33393a70673b25a"
+    },
+    {
+      "path": "modelsrc/gr_track_crest_2pct_48m_v07/part_00_lod2.smd",
+      "bytes": 1475689,
+      "sha256": "2e1f0b2fda28c65f5f0ba411a748868c5e5bf5c14921cd12d33393a70673b25a"
+    },
+    {
+      "path": "modelsrc/gr_track_expansion_0p5m_v07/collision.smd",
+      "bytes": 6398,
+      "sha256": "890b8e3ab7cc82950d02654d9d29bc8f66c00ffc93976881f380ac8961b77581"
+    },
+    {
+      "path": "modelsrc/gr_track_expansion_0p5m_v07/gr_track_expansion_0p5m_v07.qc",
+      "bytes": 741,
+      "sha256": "7ed7f8f96a618ac18394650cb6c77b5cc512e99f5abea7fc039c9d568b5c4805"
+    },
+    {
+      "path": "modelsrc/gr_track_expansion_0p5m_v07/idle.smd",
+      "bytes": 66,
+      "sha256": "6361d1ead38c3b72b0b6b5f3fb63f4b788a6156f5549c45b41ad82385bd549f3"
+    },
+    {
+      "path": "modelsrc/gr_track_expansion_0p5m_v07/part_00.smd",
+      "bytes": 67844,
+      "sha256": "d1943ca37e968d5051b537a4359b83fa7f61a84c242308f0a6d117cd85a027e4"
+    },
+    {
+      "path": "modelsrc/gr_track_expansion_0p5m_v07/part_00_lod1.smd",
+      "bytes": 67844,
+      "sha256": "d1943ca37e968d5051b537a4359b83fa7f61a84c242308f0a6d117cd85a027e4"
+    },
+    {
+      "path": "modelsrc/gr_track_expansion_0p5m_v07/part_00_lod2.smd",
+      "bytes": 67844,
+      "sha256": "d1943ca37e968d5051b537a4359b83fa7f61a84c242308f0a6d117cd85a027e4"
+    },
+    {
+      "path": "modelsrc/gr_track_grade_constant_2pct_down_v07/collision.smd",
+      "bytes": 25620,
+      "sha256": "8d4d333d9672a83ae203a191e0b67ef1dba8488dc2d9f83a9b6352bad6ed09f6"
+    },
+    {
+      "path": "modelsrc/gr_track_grade_constant_2pct_down_v07/gr_track_grade_constant_2pct_down_v07.qc",
+      "bytes": 752,
+      "sha256": "e9fa4e247790f72caa617f8586720b533f4b537407caf7e5e5784f74880b340a"
+    },
+    {
+      "path": "modelsrc/gr_track_grade_constant_2pct_down_v07/idle.smd",
+      "bytes": 66,
+      "sha256": "6361d1ead38c3b72b0b6b5f3fb63f4b788a6156f5549c45b41ad82385bd549f3"
+    },
+    {
+      "path": "modelsrc/gr_track_grade_constant_2pct_down_v07/part_00.smd",
+      "bytes": 739423,
+      "sha256": "846e9a76e225f31579da5e48960738ef1ed6b9945fc84fbe040c1af3ad53d159"
+    },
+    {
+      "path": "modelsrc/gr_track_grade_constant_2pct_down_v07/part_00_lod1.smd",
+      "bytes": 739423,
+      "sha256": "846e9a76e225f31579da5e48960738ef1ed6b9945fc84fbe040c1af3ad53d159"
+    },
+    {
+      "path": "modelsrc/gr_track_grade_constant_2pct_down_v07/part_00_lod2.smd",
+      "bytes": 739423,
+      "sha256": "846e9a76e225f31579da5e48960738ef1ed6b9945fc84fbe040c1af3ad53d159"
+    },
+    {
+      "path": "modelsrc/gr_track_grade_constant_2pct_up_v07/collision.smd",
+      "bytes": 25540,
+      "sha256": "dfe2b95685376ae5c26c9c6f4bd38b7317497bebec70df7732fd5eb578eca282"
+    },
+    {
+      "path": "modelsrc/gr_track_grade_constant_2pct_up_v07/gr_track_grade_constant_2pct_up_v07.qc",
+      "bytes": 751,
+      "sha256": "34ff1b078bb23bfd50cbf7bab3e30ef61db94434e7abdf3cab25241838884316"
+    },
+    {
+      "path": "modelsrc/gr_track_grade_constant_2pct_up_v07/idle.smd",
+      "bytes": 66,
+      "sha256": "6361d1ead38c3b72b0b6b5f3fb63f4b788a6156f5549c45b41ad82385bd549f3"
+    },
+    {
+      "path": "modelsrc/gr_track_grade_constant_2pct_up_v07/part_00.smd",
+      "bytes": 733771,
+      "sha256": "1f0f0c040324c744560687725ca481dffb7bf76559de307253feefb2c7a4aa82"
+    },
+    {
+      "path": "modelsrc/gr_track_grade_constant_2pct_up_v07/part_00_lod1.smd",
+      "bytes": 733771,
+      "sha256": "1f0f0c040324c744560687725ca481dffb7bf76559de307253feefb2c7a4aa82"
+    },
+    {
+      "path": "modelsrc/gr_track_grade_constant_2pct_up_v07/part_00_lod2.smd",
+      "bytes": 733771,
+      "sha256": "1f0f0c040324c744560687725ca481dffb7bf76559de307253feefb2c7a4aa82"
+    },
+    {
+      "path": "modelsrc/gr_track_grade_entry_2pct_down_v07/collision.smd",
+      "bytes": 25604,
+      "sha256": "17a653d2746f2ab71826f6d0e85c736c3acd43a9c3e2b26c6eaa0468e78119e1"
+    },
+    {
+      "path": "modelsrc/gr_track_grade_entry_2pct_down_v07/gr_track_grade_entry_2pct_down_v07.qc",
+      "bytes": 749,
+      "sha256": "be778fc0f1a98f5afa61860ff992282581bb1375ea03bbf46b97d5f6345fd59f"
+    },
+    {
+      "path": "modelsrc/gr_track_grade_entry_2pct_down_v07/idle.smd",
+      "bytes": 66,
+      "sha256": "6361d1ead38c3b72b0b6b5f3fb63f4b788a6156f5549c45b41ad82385bd549f3"
+    },
+    {
+      "path": "modelsrc/gr_track_grade_entry_2pct_down_v07/part_00.smd",
+      "bytes": 737905,
+      "sha256": "ed215b770e2171658ac55cad6abc7454db91bce024e5fa14629fd7a5656a3730"
+    },
+    {
+      "path": "modelsrc/gr_track_grade_entry_2pct_down_v07/part_00_lod1.smd",
+      "bytes": 737905,
+      "sha256": "ed215b770e2171658ac55cad6abc7454db91bce024e5fa14629fd7a5656a3730"
+    },
+    {
+      "path": "modelsrc/gr_track_grade_entry_2pct_down_v07/part_00_lod2.smd",
+      "bytes": 737905,
+      "sha256": "ed215b770e2171658ac55cad6abc7454db91bce024e5fa14629fd7a5656a3730"
+    },
+    {
+      "path": "modelsrc/gr_track_grade_entry_2pct_up_v07/collision.smd",
+      "bytes": 25540,
+      "sha256": "d34e2f1a6d8af6759ac0528d51d45e8af3201592471bfdfbc33c5d2a83aeeb88"
+    },
+    {
+      "path": "modelsrc/gr_track_grade_entry_2pct_up_v07/gr_track_grade_entry_2pct_up_v07.qc",
+      "bytes": 747,
+      "sha256": "5cacfa01abb3c3d8cfabcea152e3f16f58b985b8ed6d30da217cd5163e79e236"
+    },
+    {
+      "path": "modelsrc/gr_track_grade_entry_2pct_up_v07/idle.smd",
+      "bytes": 66,
+      "sha256": "6361d1ead38c3b72b0b6b5f3fb63f4b788a6156f5549c45b41ad82385bd549f3"
+    },
+    {
+      "path": "modelsrc/gr_track_grade_entry_2pct_up_v07/part_00.smd",
+      "bytes": 735025,
+      "sha256": "97c9cb06a959bae6375bafcf30b87323e3127a273e1c6e9448896432b99f99cb"
+    },
+    {
+      "path": "modelsrc/gr_track_grade_entry_2pct_up_v07/part_00_lod1.smd",
+      "bytes": 735025,
+      "sha256": "97c9cb06a959bae6375bafcf30b87323e3127a273e1c6e9448896432b99f99cb"
+    },
+    {
+      "path": "modelsrc/gr_track_grade_entry_2pct_up_v07/part_00_lod2.smd",
+      "bytes": 735025,
+      "sha256": "97c9cb06a959bae6375bafcf30b87323e3127a273e1c6e9448896432b99f99cb"
+    },
+    {
+      "path": "modelsrc/gr_track_grade_exit_2pct_down_v07/collision.smd",
+      "bytes": 25594,
+      "sha256": "9572c1024dce879982d11c981b3e6d3ac34eebb2c9888d34e9409b96a7fab1a3"
+    },
+    {
+      "path": "modelsrc/gr_track_grade_exit_2pct_down_v07/gr_track_grade_exit_2pct_down_v07.qc",
+      "bytes": 748,
+      "sha256": "31b18f10b26ac275580dba7ea74489d534774e7cc4c8e7c4f8b1dd68d14c49f2"
+    },
+    {
+      "path": "modelsrc/gr_track_grade_exit_2pct_down_v07/idle.smd",
+      "bytes": 66,
+      "sha256": "6361d1ead38c3b72b0b6b5f3fb63f4b788a6156f5549c45b41ad82385bd549f3"
+    },
+    {
+      "path": "modelsrc/gr_track_grade_exit_2pct_down_v07/part_00.smd",
+      "bytes": 738547,
+      "sha256": "d4116ad2a1c6cdef6e10097ca889d5eba5cc70945f56c3c27af7971adb636774"
+    },
+    {
+      "path": "modelsrc/gr_track_grade_exit_2pct_down_v07/part_00_lod1.smd",
+      "bytes": 738547,
+      "sha256": "d4116ad2a1c6cdef6e10097ca889d5eba5cc70945f56c3c27af7971adb636774"
+    },
+    {
+      "path": "modelsrc/gr_track_grade_exit_2pct_down_v07/part_00_lod2.smd",
+      "bytes": 738547,
+      "sha256": "d4116ad2a1c6cdef6e10097ca889d5eba5cc70945f56c3c27af7971adb636774"
+    },
+    {
+      "path": "modelsrc/gr_track_grade_exit_2pct_up_v07/collision.smd",
+      "bytes": 25512,
+      "sha256": "9b37c6073313a6062024d3f8140332d4ee64cedbf72e349ace97aaa176bc1121"
+    },
+    {
+      "path": "modelsrc/gr_track_grade_exit_2pct_up_v07/gr_track_grade_exit_2pct_up_v07.qc",
+      "bytes": 746,
+      "sha256": "2caf0164768aed48105afba52bc0a2f2fc30496a0aa5b33d529b8c21e6a370ff"
+    },
+    {
+      "path": "modelsrc/gr_track_grade_exit_2pct_up_v07/idle.smd",
+      "bytes": 66,
+      "sha256": "6361d1ead38c3b72b0b6b5f3fb63f4b788a6156f5549c45b41ad82385bd549f3"
+    },
+    {
+      "path": "modelsrc/gr_track_grade_exit_2pct_up_v07/part_00.smd",
+      "bytes": 734050,
+      "sha256": "30b2ab5b7ac5c3faa31ea1564caacdb93d77e4ef8ddf6412e75c9284c51ac221"
+    },
+    {
+      "path": "modelsrc/gr_track_grade_exit_2pct_up_v07/part_00_lod1.smd",
+      "bytes": 734050,
+      "sha256": "30b2ab5b7ac5c3faa31ea1564caacdb93d77e4ef8ddf6412e75c9284c51ac221"
+    },
+    {
+      "path": "modelsrc/gr_track_grade_exit_2pct_up_v07/part_00_lod2.smd",
+      "bytes": 734050,
+      "sha256": "30b2ab5b7ac5c3faa31ea1564caacdb93d77e4ef8ddf6412e75c9284c51ac221"
+    },
+    {
+      "path": "modelsrc/gr_track_junction_box_v07/collision.smd",
+      "bytes": 3212,
+      "sha256": "e2d0d67303c4a92cdc7ea900a13be610683287cc64c4d6e5480b7ae139ca300a"
+    },
+    {
+      "path": "modelsrc/gr_track_junction_box_v07/gr_track_junction_box_v07.qc",
+      "bytes": 579,
+      "sha256": "34ef8f26640563cb6cd2be7032b537e7c2152987eb26c4d2b44d4aaa737ef0d3"
+    },
+    {
+      "path": "modelsrc/gr_track_junction_box_v07/idle.smd",
+      "bytes": 66,
+      "sha256": "6361d1ead38c3b72b0b6b5f3fb63f4b788a6156f5549c45b41ad82385bd549f3"
+    },
+    {
+      "path": "modelsrc/gr_track_junction_box_v07/part_00.smd",
+      "bytes": 128832,
+      "sha256": "a8837aa2b68a8ababa729bb5cadd89455877fdebfb6061e370fe18d52dcd3dc4"
+    },
+    {
+      "path": "modelsrc/gr_track_junction_box_v07/part_00_lod1.smd",
+      "bytes": 28914,
+      "sha256": "00add5edd2389ec32a94e3762662be044f65bc0bbb63f94fc541169525dd6ed6"
+    },
+    {
+      "path": "modelsrc/gr_track_junction_box_v07/part_00_lod2.smd",
+      "bytes": 6362,
+      "sha256": "09ad3b9954fc70a89be91ae533494613600d74c0bba1aa44cb5641abc93f5e47"
+    },
+    {
+      "path": "modelsrc/gr_track_pier_8m_v07/collision.smd",
+      "bytes": 9692,
+      "sha256": "d57729eacf32677fabbb3387a00dcea1028fee5b2e362b89909bd654d85f2621"
+    },
+    {
+      "path": "modelsrc/gr_track_pier_8m_v07/gr_track_pier_8m_v07.qc",
+      "bytes": 574,
+      "sha256": "1ff2a8a5c06c23d8d9aa1849416493d12dd47ce58900fbb5c6de53135c57a454"
+    },
+    {
+      "path": "modelsrc/gr_track_pier_8m_v07/idle.smd",
+      "bytes": 66,
+      "sha256": "6361d1ead38c3b72b0b6b5f3fb63f4b788a6156f5549c45b41ad82385bd549f3"
+    },
+    {
+      "path": "modelsrc/gr_track_pier_8m_v07/part_00.smd",
+      "bytes": 215720,
+      "sha256": "0c9b654e76699c938953d6aa10038ae25fb31424cb50921f20b2c4884404aafa"
+    },
+    {
+      "path": "modelsrc/gr_track_pier_8m_v07/part_00_lod1.smd",
+      "bytes": 50264,
+      "sha256": "929ac5eef2fcf295b9c7b0f90a544d826d255d37cf9403d8c1e777ca9144d96f"
+    },
+    {
+      "path": "modelsrc/gr_track_pier_8m_v07/part_00_lod2.smd",
+      "bytes": 50264,
+      "sha256": "929ac5eef2fcf295b9c7b0f90a544d826d255d37cf9403d8c1e777ca9144d96f"
+    },
+    {
+      "path": "modelsrc/gr_track_sag_2pct_48m_v07/collision.smd",
+      "bytes": 51448,
+      "sha256": "379f9f6ef75e4159a87c2cec209b947b3822a52db73ac765fa40198725bc294b"
+    },
+    {
+      "path": "modelsrc/gr_track_sag_2pct_48m_v07/gr_track_sag_2pct_48m_v07.qc",
+      "bytes": 741,
+      "sha256": "1a5333e2c9b897f557cff6b6a32e0f12f21259542f5c89bc7cfb055011cd9da9"
+    },
+    {
+      "path": "modelsrc/gr_track_sag_2pct_48m_v07/idle.smd",
+      "bytes": 66,
+      "sha256": "6361d1ead38c3b72b0b6b5f3fb63f4b788a6156f5549c45b41ad82385bd549f3"
+    },
+    {
+      "path": "modelsrc/gr_track_sag_2pct_48m_v07/part_00.smd",
+      "bytes": 1484623,
+      "sha256": "add8ee20e9c1091968fa2d1fd5ba7d6400a00da5334d68aaf82af4ef7d0dc427"
+    },
+    {
+      "path": "modelsrc/gr_track_sag_2pct_48m_v07/part_00_lod1.smd",
+      "bytes": 1484623,
+      "sha256": "add8ee20e9c1091968fa2d1fd5ba7d6400a00da5334d68aaf82af4ef7d0dc427"
+    },
+    {
+      "path": "modelsrc/gr_track_sag_2pct_48m_v07/part_00_lod2.smd",
+      "bytes": 1484623,
+      "sha256": "add8ee20e9c1091968fa2d1fd5ba7d6400a00da5334d68aaf82af4ef7d0dc427"
+    },
+    {
+      "path": "modelsrc/gr_track_straight_12m_v07/collision.smd",
+      "bytes": 12824,
+      "sha256": "7c10a0ddefe765d5414ee8a9e683689869b461e51d08856b5dcb037b8f45d820"
+    },
+    {
+      "path": "modelsrc/gr_track_straight_12m_v07/gr_track_straight_12m_v07.qc",
+      "bytes": 740,
+      "sha256": "a058b24669ad83ec118e2c586ce1f49f48028ae8d7d57c43de914b4cde97009e"
+    },
+    {
+      "path": "modelsrc/gr_track_straight_12m_v07/idle.smd",
+      "bytes": 66,
+      "sha256": "6361d1ead38c3b72b0b6b5f3fb63f4b788a6156f5549c45b41ad82385bd549f3"
+    },
+    {
+      "path": "modelsrc/gr_track_straight_12m_v07/part_00.smd",
+      "bytes": 369496,
+      "sha256": "e23f030be9e1d5b39f0dd5feed573e603e878d8b8c1d72e6e942276cae409c66"
+    },
+    {
+      "path": "modelsrc/gr_track_straight_12m_v07/part_00_lod1.smd",
+      "bytes": 369496,
+      "sha256": "e23f030be9e1d5b39f0dd5feed573e603e878d8b8c1d72e6e942276cae409c66"
+    },
+    {
+      "path": "modelsrc/gr_track_straight_12m_v07/part_00_lod2.smd",
+      "bytes": 369496,
+      "sha256": "e23f030be9e1d5b39f0dd5feed573e603e878d8b8c1d72e6e942276cae409c66"
+    },
+    {
+      "path": "modelsrc/gr_track_straight_24m_v07/collision.smd",
+      "bytes": 25604,
+      "sha256": "2542765c0f46adf316296e1846bf89897546c9f621c224f2c20be02e6d77159c"
+    },
+    {
+      "path": "modelsrc/gr_track_straight_24m_v07/gr_track_straight_24m_v07.qc",
+      "bytes": 740,
+      "sha256": "89fcc3a5d7fcd5f7852222c0c0a9875e5783622a6ab1e7273c054698170b20d4"
+    },
+    {
+      "path": "modelsrc/gr_track_straight_24m_v07/idle.smd",
+      "bytes": 66,
+      "sha256": "6361d1ead38c3b72b0b6b5f3fb63f4b788a6156f5549c45b41ad82385bd549f3"
+    },
+    {
+      "path": "modelsrc/gr_track_straight_24m_v07/part_00.smd",
+      "bytes": 732748,
+      "sha256": "d584cd91290aa4ca840447f31bc60bf93fb54817ad660378188d1967bbaa6ac3"
+    },
+    {
+      "path": "modelsrc/gr_track_straight_24m_v07/part_00_lod1.smd",
+      "bytes": 732748,
+      "sha256": "d584cd91290aa4ca840447f31bc60bf93fb54817ad660378188d1967bbaa6ac3"
+    },
+    {
+      "path": "modelsrc/gr_track_straight_24m_v07/part_00_lod2.smd",
+      "bytes": 732748,
+      "sha256": "d584cd91290aa4ca840447f31bc60bf93fb54817ad660378188d1967bbaa6ac3"
+    },
+    {
+      "path": "modelsrc/gr_track_transition_in_r1200_l_24m_v07/collision.smd",
+      "bytes": 25604,
+      "sha256": "016e4d62e6aa798f62bfff17d8d0b47c59f5e7312b3f38141d2415792ea80202"
+    },
+    {
+      "path": "modelsrc/gr_track_transition_in_r1200_l_24m_v07/gr_track_transition_in_r1200_l_24m_v07.qc",
+      "bytes": 753,
+      "sha256": "db35fbf336c6456d4e2754c1a4d9dec0b7eae9322b40528548de2804d5424f44"
+    },
+    {
+      "path": "modelsrc/gr_track_transition_in_r1200_l_24m_v07/idle.smd",
+      "bytes": 66,
+      "sha256": "6361d1ead38c3b72b0b6b5f3fb63f4b788a6156f5549c45b41ad82385bd549f3"
+    },
+    {
+      "path": "modelsrc/gr_track_transition_in_r1200_l_24m_v07/part_00.smd",
+      "bytes": 735094,
+      "sha256": "a5e0031ef50d06962881a2cbe1fb5790721ee06904d7ceb5ae3404b1783eb86e"
+    },
+    {
+      "path": "modelsrc/gr_track_transition_in_r1200_l_24m_v07/part_00_lod1.smd",
+      "bytes": 735094,
+      "sha256": "a5e0031ef50d06962881a2cbe1fb5790721ee06904d7ceb5ae3404b1783eb86e"
+    },
+    {
+      "path": "modelsrc/gr_track_transition_in_r1200_l_24m_v07/part_00_lod2.smd",
+      "bytes": 735094,
+      "sha256": "a5e0031ef50d06962881a2cbe1fb5790721ee06904d7ceb5ae3404b1783eb86e"
+    },
+    {
+      "path": "modelsrc/gr_track_transition_in_r1200_r_24m_v07/collision.smd",
+      "bytes": 25604,
+      "sha256": "ec207a59e9ea14281b104d9dafcbb5414d466bb5b306cfaeba63b190b9f0819b"
+    },
+    {
+      "path": "modelsrc/gr_track_transition_in_r1200_r_24m_v07/gr_track_transition_in_r1200_r_24m_v07.qc",
+      "bytes": 755,
+      "sha256": "5f17b0d847907ad3076b75a833d4d1d2ce0373d35a730d8df1caad5f4a602dee"
+    },
+    {
+      "path": "modelsrc/gr_track_transition_in_r1200_r_24m_v07/idle.smd",
+      "bytes": 66,
+      "sha256": "6361d1ead38c3b72b0b6b5f3fb63f4b788a6156f5549c45b41ad82385bd549f3"
+    },
+    {
+      "path": "modelsrc/gr_track_transition_in_r1200_r_24m_v07/part_00.smd",
+      "bytes": 735010,
+      "sha256": "9a5137df87e37254ccf4d92767d578260b22f471508270702888f961e8e4fb36"
+    },
+    {
+      "path": "modelsrc/gr_track_transition_in_r1200_r_24m_v07/part_00_lod1.smd",
+      "bytes": 735010,
+      "sha256": "9a5137df87e37254ccf4d92767d578260b22f471508270702888f961e8e4fb36"
+    },
+    {
+      "path": "modelsrc/gr_track_transition_in_r1200_r_24m_v07/part_00_lod2.smd",
+      "bytes": 735010,
+      "sha256": "9a5137df87e37254ccf4d92767d578260b22f471508270702888f961e8e4fb36"
+    },
+    {
+      "path": "modelsrc/gr_track_transition_in_r600_l_24m_v07/collision.smd",
+      "bytes": 25604,
+      "sha256": "dbcb28a7412ed01ddd3d9065e950b82d679b48952c522888c6199e4a1e5e1480"
+    },
+    {
+      "path": "modelsrc/gr_track_transition_in_r600_l_24m_v07/gr_track_transition_in_r600_l_24m_v07.qc",
+      "bytes": 752,
+      "sha256": "c75db9efa1313b6c5a8b57d5ee5f22ed8a325b5a61411c60d9e94bb44328c43d"
+    },
+    {
+      "path": "modelsrc/gr_track_transition_in_r600_l_24m_v07/idle.smd",
+      "bytes": 66,
+      "sha256": "6361d1ead38c3b72b0b6b5f3fb63f4b788a6156f5549c45b41ad82385bd549f3"
+    },
+    {
+      "path": "modelsrc/gr_track_transition_in_r600_l_24m_v07/part_00.smd",
+      "bytes": 735130,
+      "sha256": "ab0945f64e6d4e59ed192e61b7483605c5013233df0dbd05c6e67962d1b79b97"
+    },
+    {
+      "path": "modelsrc/gr_track_transition_in_r600_l_24m_v07/part_00_lod1.smd",
+      "bytes": 735130,
+      "sha256": "ab0945f64e6d4e59ed192e61b7483605c5013233df0dbd05c6e67962d1b79b97"
+    },
+    {
+      "path": "modelsrc/gr_track_transition_in_r600_l_24m_v07/part_00_lod2.smd",
+      "bytes": 735130,
+      "sha256": "ab0945f64e6d4e59ed192e61b7483605c5013233df0dbd05c6e67962d1b79b97"
+    },
+    {
+      "path": "modelsrc/gr_track_transition_in_r600_r_24m_v07/collision.smd",
+      "bytes": 25604,
+      "sha256": "c493eeebc1e1ab37c1868395987b4ce5f74e9039f25f35789acc9722835b00fb"
+    },
+    {
+      "path": "modelsrc/gr_track_transition_in_r600_r_24m_v07/gr_track_transition_in_r600_r_24m_v07.qc",
+      "bytes": 754,
+      "sha256": "117a0b9864a0fccdff994d406af444a0c4b963e542a74705734ffd058464b515"
+    },
+    {
+      "path": "modelsrc/gr_track_transition_in_r600_r_24m_v07/idle.smd",
+      "bytes": 66,
+      "sha256": "6361d1ead38c3b72b0b6b5f3fb63f4b788a6156f5549c45b41ad82385bd549f3"
+    },
+    {
+      "path": "modelsrc/gr_track_transition_in_r600_r_24m_v07/part_00.smd",
+      "bytes": 735112,
+      "sha256": "5ad5dccc835ce3b19eeb6c80bbadfcb3266e54a19077930dffe5393243b8e3f4"
+    },
+    {
+      "path": "modelsrc/gr_track_transition_in_r600_r_24m_v07/part_00_lod1.smd",
+      "bytes": 735112,
+      "sha256": "5ad5dccc835ce3b19eeb6c80bbadfcb3266e54a19077930dffe5393243b8e3f4"
+    },
+    {
+      "path": "modelsrc/gr_track_transition_in_r600_r_24m_v07/part_00_lod2.smd",
+      "bytes": 735112,
+      "sha256": "5ad5dccc835ce3b19eeb6c80bbadfcb3266e54a19077930dffe5393243b8e3f4"
+    },
+    {
+      "path": "modelsrc/gr_track_transition_out_r1200_l_24m_v07/collision.smd",
+      "bytes": 25604,
+      "sha256": "dd51b583e7a2168ea94df34ee0413165d5cd1f958950efc82b490924f6f921b4"
+    },
+    {
+      "path": "modelsrc/gr_track_transition_out_r1200_l_24m_v07/gr_track_transition_out_r1200_l_24m_v07.qc",
+      "bytes": 754,
+      "sha256": "62291414a3a2e0a791dd9b42a93a53beae4ef78547842c6b1bfdc9b0bb768128"
+    },
+    {
+      "path": "modelsrc/gr_track_transition_out_r1200_l_24m_v07/idle.smd",
+      "bytes": 66,
+      "sha256": "6361d1ead38c3b72b0b6b5f3fb63f4b788a6156f5549c45b41ad82385bd549f3"
+    },
+    {
+      "path": "modelsrc/gr_track_transition_out_r1200_l_24m_v07/part_00.smd",
+      "bytes": 735184,
+      "sha256": "529ab6340d516d0aa2603a2d226612e6b2e03e6aa2f7098204cdc82f9fc61bdd"
+    },
+    {
+      "path": "modelsrc/gr_track_transition_out_r1200_l_24m_v07/part_00_lod1.smd",
+      "bytes": 735184,
+      "sha256": "529ab6340d516d0aa2603a2d226612e6b2e03e6aa2f7098204cdc82f9fc61bdd"
+    },
+    {
+      "path": "modelsrc/gr_track_transition_out_r1200_l_24m_v07/part_00_lod2.smd",
+      "bytes": 735184,
+      "sha256": "529ab6340d516d0aa2603a2d226612e6b2e03e6aa2f7098204cdc82f9fc61bdd"
+    },
+    {
+      "path": "modelsrc/gr_track_transition_out_r1200_r_24m_v07/collision.smd",
+      "bytes": 25604,
+      "sha256": "07e52d186e0e30306dba6ce9c736d7c34d0b88be9709427948a1b6a34538594f"
+    },
+    {
+      "path": "modelsrc/gr_track_transition_out_r1200_r_24m_v07/gr_track_transition_out_r1200_r_24m_v07.qc",
+      "bytes": 756,
+      "sha256": "377a8182d583c7160d904f06c8bb213cbd17ee16f4dbc3347e4345a854a229b2"
+    },
+    {
+      "path": "modelsrc/gr_track_transition_out_r1200_r_24m_v07/idle.smd",
+      "bytes": 66,
+      "sha256": "6361d1ead38c3b72b0b6b5f3fb63f4b788a6156f5549c45b41ad82385bd549f3"
+    },
+    {
+      "path": "modelsrc/gr_track_transition_out_r1200_r_24m_v07/part_00.smd",
+      "bytes": 735214,
+      "sha256": "f341a230309a9599ed29eba013cb4e1a1baf334398b7835d3f4b23c7f0b3e9d3"
+    },
+    {
+      "path": "modelsrc/gr_track_transition_out_r1200_r_24m_v07/part_00_lod1.smd",
+      "bytes": 735214,
+      "sha256": "f341a230309a9599ed29eba013cb4e1a1baf334398b7835d3f4b23c7f0b3e9d3"
+    },
+    {
+      "path": "modelsrc/gr_track_transition_out_r1200_r_24m_v07/part_00_lod2.smd",
+      "bytes": 735214,
+      "sha256": "f341a230309a9599ed29eba013cb4e1a1baf334398b7835d3f4b23c7f0b3e9d3"
+    },
+    {
+      "path": "modelsrc/gr_track_transition_out_r600_l_24m_v07/collision.smd",
+      "bytes": 25604,
+      "sha256": "5839743a449232d053e9a2dcf1d5e25c8cbc357eb55abba68a0427e709b78431"
+    },
+    {
+      "path": "modelsrc/gr_track_transition_out_r600_l_24m_v07/gr_track_transition_out_r600_l_24m_v07.qc",
+      "bytes": 754,
+      "sha256": "cb930b8704151c712f08e2816e502523fe8622b5466b347b2710755a895d690e"
+    },
+    {
+      "path": "modelsrc/gr_track_transition_out_r600_l_24m_v07/idle.smd",
+      "bytes": 66,
+      "sha256": "6361d1ead38c3b72b0b6b5f3fb63f4b788a6156f5549c45b41ad82385bd549f3"
+    },
+    {
+      "path": "modelsrc/gr_track_transition_out_r600_l_24m_v07/part_00.smd",
+      "bytes": 735274,
+      "sha256": "2e36259ce2f12b90122f5e750c3dd2c6e6417f8ceecead3f9c89cfb786055d99"
+    },
+    {
+      "path": "modelsrc/gr_track_transition_out_r600_l_24m_v07/part_00_lod1.smd",
+      "bytes": 735274,
+      "sha256": "2e36259ce2f12b90122f5e750c3dd2c6e6417f8ceecead3f9c89cfb786055d99"
+    },
+    {
+      "path": "modelsrc/gr_track_transition_out_r600_l_24m_v07/part_00_lod2.smd",
+      "bytes": 735274,
+      "sha256": "2e36259ce2f12b90122f5e750c3dd2c6e6417f8ceecead3f9c89cfb786055d99"
+    },
+    {
+      "path": "modelsrc/gr_track_transition_out_r600_r_24m_v07/collision.smd",
+      "bytes": 25604,
+      "sha256": "95dc251ceb09b64f55559d53086b96374993001c8a73cd187ec9a6db42209248"
+    },
+    {
+      "path": "modelsrc/gr_track_transition_out_r600_r_24m_v07/gr_track_transition_out_r600_r_24m_v07.qc",
+      "bytes": 756,
+      "sha256": "e7b9f6fb16914684caad000d9210a950e63336328200660de5e283a4152ae7a4"
+    },
+    {
+      "path": "modelsrc/gr_track_transition_out_r600_r_24m_v07/idle.smd",
+      "bytes": 66,
+      "sha256": "6361d1ead38c3b72b0b6b5f3fb63f4b788a6156f5549c45b41ad82385bd549f3"
+    },
+    {
+      "path": "modelsrc/gr_track_transition_out_r600_r_24m_v07/part_00.smd",
+      "bytes": 735274,
+      "sha256": "b00b2f04f13c6f26e28e1022b6ef554b85d26e422e31ee5621b93a42d65b2e15"
+    },
+    {
+      "path": "modelsrc/gr_track_transition_out_r600_r_24m_v07/part_00_lod1.smd",
+      "bytes": 735274,
+      "sha256": "b00b2f04f13c6f26e28e1022b6ef554b85d26e422e31ee5621b93a42d65b2e15"
+    },
+    {
+      "path": "modelsrc/gr_track_transition_out_r600_r_24m_v07/part_00_lod2.smd",
+      "bytes": 735274,
+      "sha256": "b00b2f04f13c6f26e28e1022b6ef554b85d26e422e31ee5621b93a42d65b2e15"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_l_diverge_v07/collision.smd",
+      "bytes": 272562,
+      "sha256": "fa5206d22d05d26a1d41385c6c8cbd455adc7122be8ce56fd2ec9f95d8eec06b"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_l_diverge_v07/gr_transfer_switch_l_diverge_v07.qc",
+      "bytes": 1108,
+      "sha256": "c4f60aa96841afeba5558082fc2479c0c99fa35e4e5db75cd53017a143231daa"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_l_diverge_v07/idle.smd",
+      "bytes": 66,
+      "sha256": "6361d1ead38c3b72b0b6b5f3fb63f4b788a6156f5549c45b41ad82385bd549f3"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_l_diverge_v07/part_00.smd",
+      "bytes": 4018431,
+      "sha256": "33bb700ea1ab85870af65ddb24f8996ecf2a45b33a54e4bb8a492e45a47abaf8"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_l_diverge_v07/part_00_lod1.smd",
+      "bytes": 4018431,
+      "sha256": "33bb700ea1ab85870af65ddb24f8996ecf2a45b33a54e4bb8a492e45a47abaf8"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_l_diverge_v07/part_00_lod2.smd",
+      "bytes": 4018431,
+      "sha256": "33bb700ea1ab85870af65ddb24f8996ecf2a45b33a54e4bb8a492e45a47abaf8"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_l_diverge_v07/part_01.smd",
+      "bytes": 3452125,
+      "sha256": "5d1754c2b1d0469b16e1b2b8dafd0f55a353522faf357af279781345d0c4ade4"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_l_diverge_v07/part_01_lod1.smd",
+      "bytes": 1249283,
+      "sha256": "77672516fdbe3c5e40df164e406444fca47f55757d8f2cee4bd0c32e5a45e35a"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_l_diverge_v07/part_01_lod2.smd",
+      "bytes": 1249283,
+      "sha256": "77672516fdbe3c5e40df164e406444fca47f55757d8f2cee4bd0c32e5a45e35a"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_l_diverge_v07/part_02.smd",
+      "bytes": 790133,
+      "sha256": "3185415a6c40fee440acdd0d84d83be996aecfe5f8678a09d5d9625786ba40b7"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_l_diverge_v07/part_02_lod1.smd",
+      "bytes": 790133,
+      "sha256": "3185415a6c40fee440acdd0d84d83be996aecfe5f8678a09d5d9625786ba40b7"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_l_diverge_v07/part_02_lod2.smd",
+      "bytes": 790133,
+      "sha256": "3185415a6c40fee440acdd0d84d83be996aecfe5f8678a09d5d9625786ba40b7"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_l_straight_v07/collision.smd",
+      "bytes": 272258,
+      "sha256": "fb1940fdf464a12193ef670f165efab8b0148a2674a4306e769904da7a453dd5"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_l_straight_v07/gr_transfer_switch_l_straight_v07.qc",
+      "bytes": 979,
+      "sha256": "3f7ce7cb8f66801532b1c9f5e80e2976ce02b48d5678ec026869ae5dc1887b6c"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_l_straight_v07/idle.smd",
+      "bytes": 66,
+      "sha256": "6361d1ead38c3b72b0b6b5f3fb63f4b788a6156f5549c45b41ad82385bd549f3"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_l_straight_v07/part_00.smd",
+      "bytes": 5404256,
+      "sha256": "92417b7d9cea995733ec85d95860a3ecf6a1201ee9e3e590a2bb9e4e82e105f8"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_l_straight_v07/part_00_lod1.smd",
+      "bytes": 4864304,
+      "sha256": "7403a1b095c7c509c0ce0e2f3be3f4cf6e0c2982c042edd9d14ad2c89535ab43"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_l_straight_v07/part_00_lod2.smd",
+      "bytes": 4864304,
+      "sha256": "7403a1b095c7c509c0ce0e2f3be3f4cf6e0c2982c042edd9d14ad2c89535ab43"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_l_straight_v07/part_01.smd",
+      "bytes": 2833922,
+      "sha256": "9b9487d10a380080707a924e798991042c45c2da8225ef12fcc2b7f6a294ae39"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_l_straight_v07/part_01_lod1.smd",
+      "bytes": 1174058,
+      "sha256": "3ef9226fb62f27db5d425b580f171935c45cb02d129dc0cf2450bf085714392e"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_l_straight_v07/part_01_lod2.smd",
+      "bytes": 1174058,
+      "sha256": "3ef9226fb62f27db5d425b580f171935c45cb02d129dc0cf2450bf085714392e"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_r_diverge_v07/collision.smd",
+      "bytes": 274150,
+      "sha256": "840936f62376c2ffe5f49e193c68d8d5af196aa8c5f865348722feceef5e3f27"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_r_diverge_v07/gr_transfer_switch_r_diverge_v07.qc",
+      "bytes": 1110,
+      "sha256": "a4806efd269b104efb3a6e5e1e94e51bd1fb1929894df844e5125037f881a1ba"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_r_diverge_v07/idle.smd",
+      "bytes": 66,
+      "sha256": "6361d1ead38c3b72b0b6b5f3fb63f4b788a6156f5549c45b41ad82385bd549f3"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_r_diverge_v07/part_00.smd",
+      "bytes": 4055458,
+      "sha256": "6e5232a098b806eb32e032c54cffccc362a1923e19cb6032c9bd0da490819b4a"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_r_diverge_v07/part_00_lod1.smd",
+      "bytes": 4055458,
+      "sha256": "6e5232a098b806eb32e032c54cffccc362a1923e19cb6032c9bd0da490819b4a"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_r_diverge_v07/part_00_lod2.smd",
+      "bytes": 4055458,
+      "sha256": "6e5232a098b806eb32e032c54cffccc362a1923e19cb6032c9bd0da490819b4a"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_r_diverge_v07/part_01.smd",
+      "bytes": 3481934,
+      "sha256": "3223de692365ba3ca9d850ed7ad2f713d3b262c38127ee60061339b2a0f389bc"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_r_diverge_v07/part_01_lod1.smd",
+      "bytes": 1266906,
+      "sha256": "995f2ca16a25ea8336fe50a1e26cb4774481d5eca6a8c317a6b98b11465bf521"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_r_diverge_v07/part_01_lod2.smd",
+      "bytes": 1266906,
+      "sha256": "995f2ca16a25ea8336fe50a1e26cb4774481d5eca6a8c317a6b98b11465bf521"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_r_diverge_v07/part_02.smd",
+      "bytes": 798689,
+      "sha256": "86cd78f5cc2b698d414727db493fd477360f67d87a205599ab98388308e0036c"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_r_diverge_v07/part_02_lod1.smd",
+      "bytes": 798689,
+      "sha256": "86cd78f5cc2b698d414727db493fd477360f67d87a205599ab98388308e0036c"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_r_diverge_v07/part_02_lod2.smd",
+      "bytes": 798689,
+      "sha256": "86cd78f5cc2b698d414727db493fd477360f67d87a205599ab98388308e0036c"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_r_straight_v07/collision.smd",
+      "bytes": 272474,
+      "sha256": "958f730fff0ab53e7696e669ad8f1dcbce1dcbe29af336e8c795e108a30fb0d6"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_r_straight_v07/gr_transfer_switch_r_straight_v07.qc",
+      "bytes": 981,
+      "sha256": "d065e0085e6bf41dedf390d9d621866b26186b967bd0fa4871909834841e2c56"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_r_straight_v07/idle.smd",
+      "bytes": 66,
+      "sha256": "6361d1ead38c3b72b0b6b5f3fb63f4b788a6156f5549c45b41ad82385bd549f3"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_r_straight_v07/part_00.smd",
+      "bytes": 5404796,
+      "sha256": "42dfa4bc83040b3e843932b42cb150872f87a163ed29e0ae544e9b082eb73e2c"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_r_straight_v07/part_00_lod1.smd",
+      "bytes": 4864364,
+      "sha256": "300323eea4aaccdd00122ba7b7d04c429f2756929e3770f57264127e8ed47f36"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_r_straight_v07/part_00_lod2.smd",
+      "bytes": 4864364,
+      "sha256": "300323eea4aaccdd00122ba7b7d04c429f2756929e3770f57264127e8ed47f36"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_r_straight_v07/part_01.smd",
+      "bytes": 2837162,
+      "sha256": "15b76d49d147ca93b10660e9d3dd11422d26eb3888ded0ca89d41c91ed41eb6e"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_r_straight_v07/part_01_lod1.smd",
+      "bytes": 1174418,
+      "sha256": "6b170f20a8796436ab7d66513cffb80961ac51c9bfb8dd92d815e488b0488934"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_r_straight_v07/part_01_lod2.smd",
+      "bytes": 1174418,
+      "sha256": "6b170f20a8796436ab7d66513cffb80961ac51c9bfb8dd92d815e488b0488934"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_y_left_v07/collision.smd",
+      "bytes": 272454,
+      "sha256": "2f6d09f2848d83f71530693b26b4e6df10679523f355ca76335a8cd2238e9a33"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_y_left_v07/gr_transfer_switch_y_left_v07.qc",
+      "bytes": 1103,
+      "sha256": "326aac340783a44f5cc519fd912cd8ba9b0a9c1db46bf4714865a6eca2ce917f"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_y_left_v07/idle.smd",
+      "bytes": 66,
+      "sha256": "6361d1ead38c3b72b0b6b5f3fb63f4b788a6156f5549c45b41ad82385bd549f3"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_y_left_v07/part_00.smd",
+      "bytes": 4018431,
+      "sha256": "33bb700ea1ab85870af65ddb24f8996ecf2a45b33a54e4bb8a492e45a47abaf8"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_y_left_v07/part_00_lod1.smd",
+      "bytes": 4018431,
+      "sha256": "33bb700ea1ab85870af65ddb24f8996ecf2a45b33a54e4bb8a492e45a47abaf8"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_y_left_v07/part_00_lod2.smd",
+      "bytes": 4018431,
+      "sha256": "33bb700ea1ab85870af65ddb24f8996ecf2a45b33a54e4bb8a492e45a47abaf8"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_y_left_v07/part_01.smd",
+      "bytes": 3454609,
+      "sha256": "6d358b93613aec0eaf4e9d1004fa642b96ab218c037e16551d7a4c6fc43e54aa"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_y_left_v07/part_01_lod1.smd",
+      "bytes": 1249559,
+      "sha256": "0a9b7c134491e80f3f8c7aed4eea17bb5c701fcc73daed3b6f897fd10209bdf3"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_y_left_v07/part_01_lod2.smd",
+      "bytes": 1249559,
+      "sha256": "0a9b7c134491e80f3f8c7aed4eea17bb5c701fcc73daed3b6f897fd10209bdf3"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_y_left_v07/part_02.smd",
+      "bytes": 790133,
+      "sha256": "3185415a6c40fee440acdd0d84d83be996aecfe5f8678a09d5d9625786ba40b7"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_y_left_v07/part_02_lod1.smd",
+      "bytes": 790133,
+      "sha256": "3185415a6c40fee440acdd0d84d83be996aecfe5f8678a09d5d9625786ba40b7"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_y_left_v07/part_02_lod2.smd",
+      "bytes": 790133,
+      "sha256": "3185415a6c40fee440acdd0d84d83be996aecfe5f8678a09d5d9625786ba40b7"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_y_right_v07/collision.smd",
+      "bytes": 273826,
+      "sha256": "df7ad0e463fa8f396289e732e89b1f055946e013cf2cf6cce63666da83c3c03b"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_y_right_v07/gr_transfer_switch_y_right_v07.qc",
+      "bytes": 1104,
+      "sha256": "bb998d247b558c7f792b0c3d0b1c917d0e09e3b96d73323923847b35df500524"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_y_right_v07/idle.smd",
+      "bytes": 66,
+      "sha256": "6361d1ead38c3b72b0b6b5f3fb63f4b788a6156f5549c45b41ad82385bd549f3"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_y_right_v07/part_00.smd",
+      "bytes": 4055458,
+      "sha256": "6e5232a098b806eb32e032c54cffccc362a1923e19cb6032c9bd0da490819b4a"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_y_right_v07/part_00_lod1.smd",
+      "bytes": 4055458,
+      "sha256": "6e5232a098b806eb32e032c54cffccc362a1923e19cb6032c9bd0da490819b4a"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_y_right_v07/part_00_lod2.smd",
+      "bytes": 4055458,
+      "sha256": "6e5232a098b806eb32e032c54cffccc362a1923e19cb6032c9bd0da490819b4a"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_y_right_v07/part_01.smd",
+      "bytes": 3480638,
+      "sha256": "1003eacc6f1027c63e0d482230c33821af9d7f00bec8d3987803a1cd8b55695b"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_y_right_v07/part_01_lod1.smd",
+      "bytes": 1266762,
+      "sha256": "572419c273d3237fe4a7ff5d79cff52bf524670861c056bf5056a36f9651abaf"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_y_right_v07/part_01_lod2.smd",
+      "bytes": 1266762,
+      "sha256": "572419c273d3237fe4a7ff5d79cff52bf524670861c056bf5056a36f9651abaf"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_y_right_v07/part_02.smd",
+      "bytes": 798689,
+      "sha256": "86cd78f5cc2b698d414727db493fd477360f67d87a205599ab98388308e0036c"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_y_right_v07/part_02_lod1.smd",
+      "bytes": 798689,
+      "sha256": "86cd78f5cc2b698d414727db493fd477360f67d87a205599ab98388308e0036c"
+    },
+    {
+      "path": "modelsrc/gr_transfer_switch_y_right_v07/part_02_lod2.smd",
+      "bytes": 798689,
+      "sha256": "86cd78f5cc2b698d414727db493fd477360f67d87a205599ab98388308e0036c"
+    },
+    {
+      "path": "native_scene/approved_v06_reconstructed_no_characters.blend",
+      "bytes": 1495672,
+      "sha256": "48062857faae6c52ae530d964d4a0c879665fe0bc2d9b794bbf230e2a10c276c"
+    },
+    {
+      "path": "provenance/PROVENANCE.json",
+      "bytes": 1246,
+      "sha256": "97d396e339d8875426354e27f3c3918ae34bdd1265eed30779df06f9e7a227ff"
+    },
+    {
+      "path": "provenance/scripts/audit_freight_track_v06.py",
+      "bytes": 5514,
+      "sha256": "61298c44b47f1fc3d608b4d08a6633a8b1557f033a9cfb077907ce96ef6d1d19"
+    },
+    {
+      "path": "provenance/scripts/blockout_cyberpunk_monorail_v02.py",
+      "bytes": 20340,
+      "sha256": "3f5a1dcd7bcb90155812077f82184ecb5778e6c35f9cf5fd601f77cf3471cb3d"
+    },
+    {
+      "path": "provenance/scripts/build_freight_and_track_v06.py",
+      "bytes": 19344,
+      "sha256": "87982c0a422b6641e1fbb542188af0e8869c3a89716399e16d4879e60d6cda51"
+    },
+    {
+      "path": "provenance/scripts/create_monorail_display_art_v03.py",
+      "bytes": 1779,
+      "sha256": "7df4deec528bf44e303ce3647eaa15becf331a49c6c70062fff6fbaede227323"
+    },
+    {
+      "path": "provenance/scripts/curve_fit_monorail_v06.py",
+      "bytes": 3441,
+      "sha256": "3efb17962dbb3498ee50e2ca17f4672c9fe7a8485fc13124d7cc2b6fce69c717"
+    },
+    {
+      "path": "provenance/scripts/design_monorail_network_v06.py",
+      "bytes": 7491,
+      "sha256": "f08a256089c2868160d9e72ad02820336874073e55cf2e24c6698318379f1875"
+    },
+    {
+      "path": "provenance/scripts/detail_cyberpunk_monorail_v03.py",
+      "bytes": 13347,
+      "sha256": "4776cbe2d7a760c11e4fee8a7ede6cf043d5c94ef0b43766c7e2cfb3d9636c5a"
+    },
+    {
+      "path": "provenance/scripts/finish_monorail_cab_v03.py",
+      "bytes": 2334,
+      "sha256": "2eca64fe8f65e65e9a3c1cf778ced8bd8b7ee4d689f9d90088ea563e4d0baffd"
+    },
+    {
+      "path": "provenance/scripts/refine_monorail_cab_v04.py",
+      "bytes": 15560,
+      "sha256": "a07ca2cf8736dc625dac46d4014b985c553be8e9f1587a5e4b2909747f5540a1"
+    },
+    {
+      "path": "provenance/scripts/structure_and_access_monorail_v05.py",
+      "bytes": 16541,
+      "sha256": "e4eb58febda97687258cff4e4c17a242379fa04785c0aea871d6c04174711241"
+    },
+    {
+      "path": "texture_sources/access_graphite.png",
+      "bytes": 109,
+      "sha256": "254368604840c7890aba1cb9821d3562fdee0fcda0225345ca88ecfec921ac2e"
+    },
+    {
+      "path": "texture_sources/access_safety.png",
+      "bytes": 108,
+      "sha256": "9fefa385c1c3a8cfd36cd65bc3c2c1ece001204a83d210b93f7e88764f4ca549"
+    },
+    {
+      "path": "texture_sources/access_steel.png",
+      "bytes": 108,
+      "sha256": "e0ff90958ad1294000d382f53d0f2ad10910b08e5010ccea001dcd3b03942435"
+    },
+    {
+      "path": "texture_sources/amber.png",
+      "bytes": 108,
+      "sha256": "feb9f58c929a8e420e9c6a9ee5f7cea9007d8f9d9e94ef1829516e2cb4a5b6de"
+    },
+    {
+      "path": "texture_sources/armor.png",
+      "bytes": 38599,
+      "sha256": "38a94e7acb0d4eb56b5dc61af00ca93eaab12db257c3af979a06639ac8d8bf34"
+    },
+    {
+      "path": "texture_sources/armor_light.png",
+      "bytes": 38547,
+      "sha256": "2f17680cd36b41062bc7a923a3cb2cbd76cab559caf6023e09120e53174a25a0"
+    },
+    {
+      "path": "texture_sources/black.png",
+      "bytes": 109,
+      "sha256": "2ff63d8947305cee383f45881610652a0f9850f23c200c4af4ee12f5758ca022"
+    },
+    {
+      "path": "texture_sources/cab_frame.png",
+      "bytes": 108,
+      "sha256": "af034dea3a26cd090472ad215a68fac166c1a3740c7d3ec5514b5134fb0a5b09"
+    },
+    {
+      "path": "texture_sources/cab_graphite.png",
+      "bytes": 109,
+      "sha256": "50ed82f4658cf7630766c32793db4d89505f9bacc83faa5b45bff6f557ba2a3f"
+    },
+    {
+      "path": "texture_sources/cargo_dark.png",
+      "bytes": 109,
+      "sha256": "367622240867ba0f3058b1c79b9f51713be6882a6d6981bc4552039297fc7f08"
+    },
+    {
+      "path": "texture_sources/cargo_teal.png",
+      "bytes": 108,
+      "sha256": "91c25cd593412595652963b74ab0f1ea99d786e6f0c9045a2e8ceaacfef251c0"
+    },
+    {
+      "path": "texture_sources/concrete.png",
+      "bytes": 108,
+      "sha256": "a8c8517bb1978213842efd56b675d597f455fb59a68e8dff0bba2400b770a560"
+    },
+    {
+      "path": "texture_sources/control_ivory.png",
+      "bytes": 109,
+      "sha256": "3cd75d03bf4128249e7585e29433a1634aad42a5cf99715f4c2fa531a83f4f39"
+    },
+    {
+      "path": "texture_sources/control_red.png",
+      "bytes": 110,
+      "sha256": "fdce188c7fe4451b3f8aacb5c0ae9df7a66efa501e332ddcb2ef2c5ab12d0086"
+    },
+    {
+      "path": "texture_sources/cyan_screen.png",
+      "bytes": 108,
+      "sha256": "9a32eb5439bbd62ed0d0daaa3cf7a5aa206e164bdedda413ac8b6bc643520fca"
+    },
+    {
+      "path": "texture_sources/display_green.png",
+      "bytes": 108,
+      "sha256": "b68ec78f3faced7100358227b018b0343c40e2163e3b65a425a243bda3e7fe17"
+    },
+    {
+      "path": "texture_sources/edge_metal.png",
+      "bytes": 109,
+      "sha256": "ba767f52b203d87a7e6f9c7ba5e991fbf03c2474b33ce1b8d420f551fbf93271"
+    },
+    {
+      "path": "texture_sources/fastener.png",
+      "bytes": 108,
+      "sha256": "dea50339d020b7850ec8edcc2b7d370ac139c21eda686f89390ff236b10ba399"
+    },
+    {
+      "path": "texture_sources/freight_armor.png",
+      "bytes": 108,
+      "sha256": "2a4aa719c65f9aecc3c4f86b24fd08e05a1ea0d11e377c21aeceadddc1bce92f"
+    },
+    {
+      "path": "texture_sources/freight_inset.png",
+      "bytes": 109,
+      "sha256": "fde34bea1d8d0d3288403c7e9a20e3616168fb27b2b463a868082d6a10de16cd"
+    },
+    {
+      "path": "texture_sources/glass.png",
+      "bytes": 110,
+      "sha256": "116221824b8a8796bacd696330b2ebace2e281daa57f0642f4cab991101aecf8"
+    },
+    {
+      "path": "texture_sources/green_light.png",
+      "bytes": 108,
+      "sha256": "5ce60794e10cc40d0bee5d1fc54cf512ffee9a33d4d9abbcb8005a1ea6a84988"
+    },
+    {
+      "path": "texture_sources/kit_amber.png",
+      "bytes": 108,
+      "sha256": "2bc969e778761fe5f2eb02771ea810c6a8c58cf7f237cb8af5b1596147039350"
+    },
+    {
+      "path": "texture_sources/kit_concrete.png",
+      "bytes": 108,
+      "sha256": "e5a66601d6567525200d4636392ea9929a1d93e299d1024191d55d76dd3d0c54"
+    },
+    {
+      "path": "texture_sources/lettering.png",
+      "bytes": 109,
+      "sha256": "eb67891d1bf2921fdbf8cc2d75fe503f932bedbba09a02999e8e3645660d38e4"
+    },
+    {
+      "path": "texture_sources/packed_preview_console_0.png",
+      "bytes": 30556,
+      "sha256": "798ba0db4904fade85ca361599ff423e4559ba1f67dde09d10d7b5033b752491"
+    },
+    {
+      "path": "texture_sources/packed_preview_console_1.png",
+      "bytes": 33014,
+      "sha256": "d9ecff56c4dbfec33a7488f0677607d293e6facf4b14a7d520b4871d14a2bc4e"
+    },
+    {
+      "path": "texture_sources/packed_preview_instrument_0.png",
+      "bytes": 30556,
+      "sha256": "798ba0db4904fade85ca361599ff423e4559ba1f67dde09d10d7b5033b752491"
+    },
+    {
+      "path": "texture_sources/packed_preview_instrument_1.png",
+      "bytes": 33014,
+      "sha256": "d9ecff56c4dbfec33a7488f0677607d293e6facf4b14a7d520b4871d14a2bc4e"
+    },
+    {
+      "path": "texture_sources/packed_preview_instrument_2.png",
+      "bytes": 21699,
+      "sha256": "2aa038419aae9d2541b103b459d077c0fa3d76c4d850ea1f0232cbf62fbe24e9"
+    },
+    {
+      "path": "texture_sources/panel_dark.png",
+      "bytes": 38530,
+      "sha256": "b764381da4b5042dc1dc0698bd95b0762c13285f3d043180ed9a595f18c16981"
+    },
+    {
+      "path": "texture_sources/red_light.png",
+      "bytes": 109,
+      "sha256": "fba2f8d22715b01be7b33360707e22ec90d442520463c849ab3e33ef51745aeb"
+    },
+    {
+      "path": "texture_sources/rubber.png",
+      "bytes": 109,
+      "sha256": "300a22b360745a872d07c1f3f176cc50b69335b2572348434a18ae08c30affb2"
+    },
+    {
+      "path": "texture_sources/rubber_boot.png",
+      "bytes": 109,
+      "sha256": "377d9bf1e1ab5a2dc046ece5a89ae6fc7b2048ee0f0ba31fbc3c0b541005df26"
+    },
+    {
+      "path": "texture_sources/seat_insert.png",
+      "bytes": 109,
+      "sha256": "4c93dc2ea00aefd40d300b8f1d3207eb2d527603a0dc22668b3a12a3133dc3d9"
+    },
+    {
+      "path": "texture_sources/steel.png",
+      "bytes": 38531,
+      "sha256": "09d3eb90af9316b4d80c7e7388ee547f7d859756c033ff09713ac910fdd199db"
+    },
+    {
+      "path": "texture_sources/tread_dark.png",
+      "bytes": 110,
+      "sha256": "bbad4ceaeeffb1c8026e09c43fd0f3f0376848609590cca0d1a9fe93f2ccba4f"
+    },
+    {
+      "path": "texture_sources/upholstery.png",
+      "bytes": 109,
+      "sha256": "8a4715fe245dc7eeb4be9a1398dc9ce660d894866f4411a77ba9ee4805e73f87"
+    },
+    {
+      "path": "texture_sources/warm_light.png",
+      "bytes": 107,
+      "sha256": "437e5183e3cdb60c03c531a85cf53b9df929589ab4701bd1f401a1f9d9fbcc4a"
+    },
+    {
+      "path": "tools/collision_audit.py",
+      "bytes": 2042,
+      "sha256": "ae3823d49fba8115e21c1b1fa5347052c0976c891d1e4f36dfa5dccbbe2f36c2"
+    },
+    {
+      "path": "tools/export_source.py",
+      "bytes": 15045,
+      "sha256": "eeee414538740a40367b2e344b2cc70c818f942df03206a895900b92e64437e0"
+    },
+    {
+      "path": "validate_sources.cmd",
+      "bytes": 67,
+      "sha256": "83009928cb266c79e3c3e97a9245ddce1a62fcb41498a3daba88b2b2aacbc5dc"
+    }
+  ]
+}

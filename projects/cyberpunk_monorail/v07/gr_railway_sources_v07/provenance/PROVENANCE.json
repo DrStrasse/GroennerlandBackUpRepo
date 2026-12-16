@@ -1,0 +1,22 @@
+{
+  "approved_design_commit": "37c25c439dbf4a811811587bc8165a0c94b06728",
+  "production_basis": "deterministic reconstruction from persisted V02-V06 scripts; renders suppressed; character fitting sections excluded",
+  "approved_binary_blend_recovered": false,
+  "bit_exact_comparison_to_published_v06_blend": false,
+  "character_geometry_included": false,
+  "character_releases_modified": false,
+  "compiler_executed": false,
+  "game_executed": false,
+  "unit_conversion_su_per_m": 39.37007874015748,
+  "source_scene_sha256": "48062857faae6c52ae530d964d4a0c879665fe0bc2d9b794bbf230e2a10c276c",
+  "export_adjustments": [
+    "meter to Source-unit conversion baked in vertices",
+    "mesh partitioning <=22000 unique split vertices / bodypart",
+    "two modifier-free simplified LODs; micro-detail omitted in LOD2",
+    "linear shader colors converted to sRGB PNG/VTF; Source phong approximation, not identical Blender PBR",
+    "per-material metric projection UVs; explicit instrument display UV mapping",
+    "separate convex collision shells; stairs represented by thin ramps",
+    "collision duplicates removed; 0.01% shell inset prevents coincident-vertex welding; rail segments overlap",
+    "all runtime model/material paths lowercase"
+  ]
+}

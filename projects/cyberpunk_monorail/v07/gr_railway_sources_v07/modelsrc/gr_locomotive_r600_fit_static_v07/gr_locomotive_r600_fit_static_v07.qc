@@ -1,0 +1,97 @@
+// Source-only release. StudioMDL / in-game acceptance is pending.
+$modelname "groennerland/railway_v07/gr_locomotive_r600_fit_static_v07.mdl"
+$upaxis Z
+$surfaceprop "metal"
+$cdmaterials "models/groennerland/railway_v07"
+$maxverts 60000 30000
+$body "part_00" "part_00.smd"
+$body "part_01" "part_01.smd"
+$body "part_02" "part_02.smd"
+$body "part_03" "part_03.smd"
+$body "part_04" "part_04.smd"
+$body "part_05" "part_05.smd"
+$body "part_06" "part_06.smd"
+$body "part_07" "part_07.smd"
+$body "part_08" "part_08.smd"
+$body "part_09" "part_09.smd"
+$body "part_10" "part_10.smd"
+$body "part_11" "part_11.smd"
+$body "part_12" "part_12.smd"
+$body "part_13" "part_13.smd"
+$body "part_14" "part_14.smd"
+$body "part_15" "part_15.smd"
+$body "part_16" "part_16.smd"
+$body "part_17" "part_17.smd"
+$body "part_18" "part_18.smd"
+$body "part_19" "part_19.smd"
+$body "part_20" "part_20.smd"
+$body "part_21" "part_21.smd"
+$body "part_22" "part_22.smd"
+$body "part_23" "part_23.smd"
+$body "part_24" "part_24.smd"
+$sequence "idle" "idle.smd" fps 1
+$lod 2400
+{
+    replacemodel "part_00.smd" "part_00_lod1.smd"
+    replacemodel "part_01.smd" "part_01_lod1.smd"
+    replacemodel "part_02.smd" "part_02_lod1.smd"
+    replacemodel "part_03.smd" "part_03_lod1.smd"
+    replacemodel "part_04.smd" "part_04_lod1.smd"
+    replacemodel "part_05.smd" "part_05_lod1.smd"
+    replacemodel "part_06.smd" "part_06_lod1.smd"
+    replacemodel "part_07.smd" "part_07_lod1.smd"
+    replacemodel "part_08.smd" "part_08_lod1.smd"
+    replacemodel "part_09.smd" "part_09_lod1.smd"
+    replacemodel "part_10.smd" "part_10_lod1.smd"
+    replacemodel "part_11.smd" "part_11_lod1.smd"
+    replacemodel "part_12.smd" "part_12_lod1.smd"
+    replacemodel "part_13.smd" "part_13_lod1.smd"
+    replacemodel "part_14.smd" "part_14_lod1.smd"
+    replacemodel "part_15.smd" "part_15_lod1.smd"
+    replacemodel "part_16.smd" "part_16_lod1.smd"
+    replacemodel "part_17.smd" "part_17_lod1.smd"
+    replacemodel "part_18.smd" "part_18_lod1.smd"
+    replacemodel "part_19.smd" "part_19_lod1.smd"
+    replacemodel "part_20.smd" "part_20_lod1.smd"
+    replacemodel "part_21.smd" "part_21_lod1.smd"
+    replacemodel "part_22.smd" "part_22_lod1.smd"
+    replacemodel "part_23.smd" "part_23_lod1.smd"
+    replacemodel "part_24.smd" "part_24_lod1.smd"
+}
+$lod 6000
+{
+    replacemodel "part_00.smd" "part_00_lod2.smd"
+    replacemodel "part_01.smd" "part_01_lod2.smd"
+    replacemodel "part_02.smd" "part_02_lod2.smd"
+    replacemodel "part_03.smd" "part_03_lod2.smd"
+    replacemodel "part_04.smd" "part_04_lod2.smd"
+    replacemodel "part_05.smd" "part_05_lod2.smd"
+    replacemodel "part_06.smd" "part_06_lod2.smd"
+    replacemodel "part_07.smd" "part_07_lod2.smd"
+    replacemodel "part_08.smd" "part_08_lod2.smd"
+    replacemodel "part_09.smd" "part_09_lod2.smd"
+    replacemodel "part_10.smd" "part_10_lod2.smd"
+    replacemodel "part_11.smd" "part_11_lod2.smd"
+    replacemodel "part_12.smd" "part_12_lod2.smd"
+    replacemodel "part_13.smd" "part_13_lod2.smd"
+    replacemodel "part_14.smd" "part_14_lod2.smd"
+    replacemodel "part_15.smd" "part_15_lod2.smd"
+    replacemodel "part_16.smd" "part_16_lod2.smd"
+    replacemodel "part_17.smd" "part_17_lod2.smd"
+    replacemodel "part_18.smd" "part_18_lod2.smd"
+    replacemodel "part_19.smd" "part_19_lod2.smd"
+    replacemodel "part_20.smd" "part_20_lod2.smd"
+    replacemodel "part_21.smd" "part_21_lod2.smd"
+    replacemodel "part_22.smd" "part_22_lod2.smd"
+    replacemodel "part_23.smd" "part_23_lod2.smd"
+    replacemodel "part_24.smd" "part_24_lod2.smd"
+}
+$collisionmodel "collision.smd"
+{
+    $mass 400000
+    $inertia 1
+    $damping 0
+    $rotdamping 0
+    $concave
+    $maxconvexpieces 128
+}
