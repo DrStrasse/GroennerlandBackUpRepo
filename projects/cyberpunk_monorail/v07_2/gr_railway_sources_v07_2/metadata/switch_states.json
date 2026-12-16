@@ -1,0 +1,254 @@
+[
+  {
+    "model": "models/groennerland/railway_v07/gr_transfer_switch_l_diverge_v07.mdl",
+    "group": "L",
+    "state": "diverge",
+    "ports": {
+      "in": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "yaw": 0,
+        "pitch": 0,
+        "curvature": 0,
+        "active": true
+      },
+      "out_straight": {
+        "position": [
+          180,
+          0,
+          0
+        ],
+        "yaw": 0,
+        "pitch": 0,
+        "curvature": 0,
+        "active": false
+      },
+      "out_diverge": {
+        "position": [
+          179.57501134963024,
+          10.387005888922884,
+          0
+        ],
+        "yaw": 0.11555555555555515,
+        "pitch": 0,
+        "curvature": 0.0,
+        "active": true
+      }
+    },
+    "static_only": true,
+    "simultaneous_states_for_same_switch_forbidden": true
+  },
+  {
+    "model": "models/groennerland/railway_v07/gr_transfer_switch_l_straight_v07.mdl",
+    "group": "L",
+    "state": "straight",
+    "ports": {
+      "in": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "yaw": 0,
+        "pitch": 0,
+        "curvature": 0,
+        "active": true
+      },
+      "out_straight": {
+        "position": [
+          180,
+          0,
+          0
+        ],
+        "yaw": 0,
+        "pitch": 0,
+        "curvature": 0,
+        "active": true
+      },
+      "out_diverge": {
+        "position": [
+          179.57501134963024,
+          10.387005888922884,
+          0
+        ],
+        "yaw": 0.11555555555555515,
+        "pitch": 0,
+        "curvature": 0.0,
+        "active": false
+      }
+    },
+    "static_only": true,
+    "simultaneous_states_for_same_switch_forbidden": true
+  },
+  {
+    "model": "models/groennerland/railway_v07/gr_transfer_switch_r_diverge_v07.mdl",
+    "group": "R",
+    "state": "diverge",
+    "ports": {
+      "in": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "yaw": 0,
+        "pitch": 0,
+        "curvature": 0,
+        "active": true
+      },
+      "out_straight": {
+        "position": [
+          180,
+          0,
+          0
+        ],
+        "yaw": 0,
+        "pitch": 0,
+        "curvature": 0,
+        "active": false
+      },
+      "out_diverge": {
+        "position": [
+          179.57501134963024,
+          -10.387005888922884,
+          0
+        ],
+        "yaw": -0.11555555555555515,
+        "pitch": 0,
+        "curvature": -0.0,
+        "active": true
+      }
+    },
+    "static_only": true,
+    "simultaneous_states_for_same_switch_forbidden": true
+  },
+  {
+    "model": "models/groennerland/railway_v07/gr_transfer_switch_r_straight_v07.mdl",
+    "group": "R",
+    "state": "straight",
+    "ports": {
+      "in": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "yaw": 0,
+        "pitch": 0,
+        "curvature": 0,
+        "active": true
+      },
+      "out_straight": {
+        "position": [
+          180,
+          0,
+          0
+        ],
+        "yaw": 0,
+        "pitch": 0,
+        "curvature": 0,
+        "active": true
+      },
+      "out_diverge": {
+        "position": [
+          179.57501134963024,
+          -10.387005888922884,
+          0
+        ],
+        "yaw": -0.11555555555555515,
+        "pitch": 0,
+        "curvature": -0.0,
+        "active": false
+      }
+    },
+    "static_only": true,
+    "simultaneous_states_for_same_switch_forbidden": true
+  },
+  {
+    "model": "models/groennerland/railway_v07/gr_transfer_switch_y_left_v07.mdl",
+    "group": "Y",
+    "state": "left",
+    "ports": {
+      "in": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "yaw": 0,
+        "pitch": 0,
+        "curvature": 0,
+        "active": true
+      },
+      "out_left": {
+        "position": [
+          179.57501134963024,
+          10.387005888922884,
+          0
+        ],
+        "yaw": 0.11555555555555515,
+        "pitch": 0,
+        "curvature": 0.0,
+        "active": true
+      },
+      "out_right": {
+        "position": [
+          179.57501134963024,
+          -10.387005888922884,
+          0
+        ],
+        "yaw": -0.11555555555555515,
+        "pitch": 0,
+        "curvature": -0.0,
+        "active": false
+      }
+    },
+    "static_only": true,
+    "simultaneous_states_for_same_switch_forbidden": true
+  },
+  {
+    "model": "models/groennerland/railway_v07/gr_transfer_switch_y_right_v07.mdl",
+    "group": "Y",
+    "state": "right",
+    "ports": {
+      "in": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "yaw": 0,
+        "pitch": 0,
+        "curvature": 0,
+        "active": true
+      },
+      "out_left": {
+        "position": [
+          179.57501134963024,
+          10.387005888922884,
+          0
+        ],
+        "yaw": 0.11555555555555515,
+        "pitch": 0,
+        "curvature": 0.0,
+        "active": false
+      },
+      "out_right": {
+        "position": [
+          179.57501134963024,
+          -10.387005888922884,
+          0
+        ],
+        "yaw": -0.11555555555555515,
+        "pitch": 0,
+        "curvature": -0.0,
+        "active": true
+      }
+    },
+    "static_only": true,
+    "simultaneous_states_for_same_switch_forbidden": true
+  }
+]
