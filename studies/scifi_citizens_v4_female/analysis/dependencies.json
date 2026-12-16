@@ -1,0 +1,1382 @@
+{
+  "female_source_files": 136,
+  "female_compiled_files": 72,
+  "female_material_targets": [
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/citizens/chau_facemap.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/citizens/chau_facemap.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/citizens/chau_facemap_n.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/citizens/joey_facemap.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/citizens/joey_facemap.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/citizens/joey_facemap_n.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/citizens/kanisha_cylmap.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/citizens/kanisha_cylmap.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/citizens/kanisha_cylmap_n.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/citizens/kim_facemap.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/citizens/kim_facemap.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/citizens/kim_facemap_n.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/citizens/lakeetra_facemap.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/citizens/lakeetra_facemap.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/citizens/lakeetra_facemap_n.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/citizens/naomi_facemap.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/citizens/naomi_facemap.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/citizens/naomi_facemap_n.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/fang/fang_eyeball_l.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/fang/fang_eyeball_r.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/fang/fang_eyelashes.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/fang/fang_hair.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/fang/fang_hair_alpha.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/fang/fang_hair_normal.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/fang/fang_hair_trans.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/fang/fang_hands.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/fang/fang_hands.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/fang/fang_skin.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/fang/fang_skin.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/fang/fang_skin_normal.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/eve_boots.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/eve_boots.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/eve_boots_n.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/eve_skirt.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/eve_skirt.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/eve_skirt_2.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/eve_skirt_2.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/eve_skirt_3.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/eve_skirt_3.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/eve_skirt_n.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/female_gloves.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/female_gloves.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/female_gloves_n.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/female_gloves_white.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/female_gloves_white.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/female_hands.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/female_hands.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/female_hands_black.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/female_hands_black.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/female_hands_n.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/female_tunic.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/female_tunic.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/female_tunic_2.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/female_tunic_2.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/female_tunic_3.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/female_tunic_3.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/female_tunic_3_n.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/female_tunic_exp.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/female_tunic_n.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/hair.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/hair.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/hair_black.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/hair_black.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/hair_long_n.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/hair_trans.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/pants.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/pants.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/pants_2.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/pants_2.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/pants_3.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/pants_3.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/pants_3_n.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/pants_exp.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/pants_n.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/shoes.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/shoes.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/shoes_n.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/skirt.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/skirt.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/skirt_black.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/skirt_black.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/skirt_n.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/hawke/hawke_eyeball_l.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/hawke/hawke_eyeball_r.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/hawke/hawke_eyelashes.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/hawke/hawke_eyelashes.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/hawke/hawke_face.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/hawke/hawke_face.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/hawke/hawke_face_n.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/hawke/hawke_hair.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/hawke/hawke_hair_alpha.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/hawke/hawke_hair_n.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/hawke/hawke_hair_trans.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/l4d/producer_eyeball_l.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/l4d/producer_eyeball_r.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/l4d/producer_hair.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/l4d/producer_hair_color.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/l4d/producer_head.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/l4d/producer_head_color.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/l4d/producer_head_exp.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/l4d/producer_head_normal.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/l4d/teenangst_eyeball_l.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/l4d/teenangst_eyeball_r.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/l4d/zoey_hair.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/l4d/zoey_hair_blonde.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/l4d/zoey_head.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/l4d/zoey_head_blonde.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/l4d/zoey_head_normal.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/beret.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/beret.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/beret_3.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/beret_3.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/beret_n.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/detail_skin.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/epaulette.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/epaulette.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/epaulette_1.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/epaulette_1.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/epaulette_2.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/epaulette_2.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/epaulette_3.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/epaulette_3.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/epaulette_4.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/epaulette_4.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/epaulette_5.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/epaulette_5.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/epaulette_6.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/epaulette_6.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/epaulette_n.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/eyeball_l.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/eyeball_l_black.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/eyeball_l_blue.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/eyeball_r.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/eyeball_r_black.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/eyeball_r_blue.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/fmouth.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/fmouth.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/headset.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/headset.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/headset_hologram.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/headset_hologram.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/headset_hologram_blr.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/headset_hologram_blr.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/headset_illum.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/headset_n.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/mouth.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/mouth.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/ribbons.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/ribbons.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/ribbons_2.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/ribbons_2.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/ribbons_exp.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/ribbons_n.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/scanlines.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/wraith/eyeball_l.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/wraith/eyeball_r.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/wraith/fmouth.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/wraith/fmouth.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/wraith/hair_bits.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/wraith/hair_bits_3.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/wraith/hair_bits_3_exp.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/wraith/hair_bits_3_normal.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/wraith/kit_facemap_diff.vmt",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/wraith/kit_facemap_diff.vtf",
+    "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/wraith/kit_facemap_n.vtf"
+  ],
+  "material_resolution": [
+    {
+      "material": "beret",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/beret.vmt"
+      ]
+    },
+    {
+      "material": "beret_3",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/beret_3.vmt"
+      ]
+    },
+    {
+      "material": "chau_facemap",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/citizens/chau_facemap.vmt"
+      ]
+    },
+    {
+      "material": "epaulette",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/epaulette.vmt"
+      ]
+    },
+    {
+      "material": "epaulette_1",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/epaulette_1.vmt"
+      ]
+    },
+    {
+      "material": "epaulette_2",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/epaulette_2.vmt"
+      ]
+    },
+    {
+      "material": "epaulette_3",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/epaulette_3.vmt"
+      ]
+    },
+    {
+      "material": "epaulette_4",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/epaulette_4.vmt"
+      ]
+    },
+    {
+      "material": "epaulette_5",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/epaulette_5.vmt"
+      ]
+    },
+    {
+      "material": "epaulette_6",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/epaulette_6.vmt"
+      ]
+    },
+    {
+      "material": "eve_boots",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/eve_boots.vmt"
+      ]
+    },
+    {
+      "material": "eve_skirt",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/eve_skirt.vmt"
+      ]
+    },
+    {
+      "material": "eve_skirt_2",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/eve_skirt_2.vmt"
+      ]
+    },
+    {
+      "material": "eve_skirt_3",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/eve_skirt_3.vmt"
+      ]
+    },
+    {
+      "material": "eyeball_l",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/eyeball_l.vmt",
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/wraith/eyeball_l.vmt"
+      ]
+    },
+    {
+      "material": "eyeball_l_black",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/eyeball_l_black.vmt"
+      ]
+    },
+    {
+      "material": "eyeball_l_blue",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/eyeball_l_blue.vmt"
+      ]
+    },
+    {
+      "material": "eyeball_r",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/eyeball_r.vmt",
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/wraith/eyeball_r.vmt"
+      ]
+    },
+    {
+      "material": "eyeball_r_black",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/eyeball_r_black.vmt"
+      ]
+    },
+    {
+      "material": "eyeball_r_blue",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/eyeball_r_blue.vmt"
+      ]
+    },
+    {
+      "material": "fang_eyeball_l",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/fang/fang_eyeball_l.vmt"
+      ]
+    },
+    {
+      "material": "fang_eyeball_r",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/fang/fang_eyeball_r.vmt"
+      ]
+    },
+    {
+      "material": "fang_eyelashes",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/fang/fang_eyelashes.vmt"
+      ]
+    },
+    {
+      "material": "fang_hair_alpha",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/fang/fang_hair_alpha.vmt"
+      ]
+    },
+    {
+      "material": "fang_hair_trans",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/fang/fang_hair_trans.vmt"
+      ]
+    },
+    {
+      "material": "fang_hands",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/fang/fang_hands.vmt"
+      ]
+    },
+    {
+      "material": "fang_skin",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/fang/fang_skin.vmt"
+      ]
+    },
+    {
+      "material": "female_gloves",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/female_gloves.vmt"
+      ]
+    },
+    {
+      "material": "female_gloves_white",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/female_gloves_white.vmt"
+      ]
+    },
+    {
+      "material": "female_hands",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/female_hands.vmt"
+      ]
+    },
+    {
+      "material": "female_hands_black",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/female_hands_black.vmt"
+      ]
+    },
+    {
+      "material": "female_tunic",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/female_tunic.vmt"
+      ]
+    },
+    {
+      "material": "female_tunic_2",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/female_tunic_2.vmt"
+      ]
+    },
+    {
+      "material": "female_tunic_3",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/female_tunic_3.vmt"
+      ]
+    },
+    {
+      "material": "fmouth",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/fmouth.vmt",
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/wraith/fmouth.vmt"
+      ]
+    },
+    {
+      "material": "hair",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/hair.vmt"
+      ]
+    },
+    {
+      "material": "hair_bits",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/wraith/hair_bits.vmt"
+      ]
+    },
+    {
+      "material": "hair_black",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/hair_black.vmt"
+      ]
+    },
+    {
+      "material": "hair_trans",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/hair_trans.vmt"
+      ]
+    },
+    {
+      "material": "hawke_eyeball_l",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/hawke/hawke_eyeball_l.vmt"
+      ]
+    },
+    {
+      "material": "hawke_eyeball_r",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/hawke/hawke_eyeball_r.vmt"
+      ]
+    },
+    {
+      "material": "hawke_eyelashes",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/hawke/hawke_eyelashes.vmt"
+      ]
+    },
+    {
+      "material": "hawke_face",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/hawke/hawke_face.vmt"
+      ]
+    },
+    {
+      "material": "hawke_hair_alpha",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/hawke/hawke_hair_alpha.vmt"
+      ]
+    },
+    {
+      "material": "hawke_hair_trans",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/hawke/hawke_hair_trans.vmt"
+      ]
+    },
+    {
+      "material": "headset",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/headset.vmt"
+      ]
+    },
+    {
+      "material": "headset_hologram",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/headset_hologram.vmt"
+      ]
+    },
+    {
+      "material": "headset_hologram_blr",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/headset_hologram_blr.vmt"
+      ]
+    },
+    {
+      "material": "joey_facemap",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/citizens/joey_facemap.vmt"
+      ]
+    },
+    {
+      "material": "kanisha_cylmap",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/citizens/kanisha_cylmap.vmt"
+      ]
+    },
+    {
+      "material": "kim_facemap",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/citizens/kim_facemap.vmt"
+      ]
+    },
+    {
+      "material": "kit_facemap_diff",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/wraith/kit_facemap_diff.vmt"
+      ]
+    },
+    {
+      "material": "lakeetra_facemap",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/citizens/lakeetra_facemap.vmt"
+      ]
+    },
+    {
+      "material": "mouth",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/mouth.vmt"
+      ]
+    },
+    {
+      "material": "naomi_facemap",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/citizens/naomi_facemap.vmt"
+      ]
+    },
+    {
+      "material": "pants",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/pants.vmt"
+      ]
+    },
+    {
+      "material": "pants_2",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/pants_2.vmt"
+      ]
+    },
+    {
+      "material": "pants_3",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/pants_3.vmt"
+      ]
+    },
+    {
+      "material": "producer_eyeball_l",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/l4d/producer_eyeball_l.vmt"
+      ]
+    },
+    {
+      "material": "producer_eyeball_r",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/l4d/producer_eyeball_r.vmt"
+      ]
+    },
+    {
+      "material": "producer_hair",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/l4d/producer_hair.vmt"
+      ]
+    },
+    {
+      "material": "producer_head",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/l4d/producer_head.vmt"
+      ]
+    },
+    {
+      "material": "ribbons",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/ribbons.vmt"
+      ]
+    },
+    {
+      "material": "ribbons_2",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/ribbons_2.vmt"
+      ]
+    },
+    {
+      "material": "shoes",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/shoes.vmt"
+      ]
+    },
+    {
+      "material": "skirt",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/skirt.vmt"
+      ]
+    },
+    {
+      "material": "skirt_black",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/skirt_black.vmt"
+      ]
+    },
+    {
+      "material": "teenangst_eyeball_l",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/l4d/teenangst_eyeball_l.vmt"
+      ]
+    },
+    {
+      "material": "teenangst_eyeball_r",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/l4d/teenangst_eyeball_r.vmt"
+      ]
+    },
+    {
+      "material": "zoey_hair",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/l4d/zoey_hair.vmt"
+      ]
+    },
+    {
+      "material": "zoey_head",
+      "vmt_candidates_in_female_cdmaterials": [
+        "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/l4d/zoey_head.vmt"
+      ]
+    }
+  ],
+  "unresolved_material_names": [],
+  "external_texture_refs": [
+    "materials/models/characters/security_suit_fem/shared/eyeball_base.vtf",
+    "materials/models/humans/male/eyeball_r.vtf"
+  ],
+  "texture_refs": [
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/citizens/chau_facemap.vmt",
+      "key": "$basetexture",
+      "target": "materials/models/lt_c/sci_fi/humans/citizens/chau_facemap.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/citizens/chau_facemap.vmt",
+      "key": "$bumpmap",
+      "target": "materials/models/lt_c/sci_fi/humans/citizens/chau_facemap_n.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/fang/fang_hands.vmt",
+      "key": "$basetexture",
+      "target": "materials/models/lt_c/sci_fi/humans/fang/fang_hands.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/fang/fang_hands.vmt",
+      "key": "$bumpmap",
+      "target": "materials/models/lt_c/sci_fi/humans/female/female_hands_n.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/fang/fang_hands.vmt",
+      "key": "$detail",
+      "target": "materials/models/lt_c/sci_fi/humans/shared/detail_skin.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/female_tunic_3.vmt",
+      "key": "$basetexture",
+      "target": "materials/models/lt_c/sci_fi/humans/female/female_tunic_3.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/female_tunic_3.vmt",
+      "key": "$bumpmap",
+      "target": "materials/models/lt_c/sci_fi/humans/female/female_tunic_3_n.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/ribbons.vmt",
+      "key": "$basetexture",
+      "target": "materials/models/lt_c/sci_fi/humans/shared/ribbons.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/ribbons.vmt",
+      "key": "$bumpmap",
+      "target": "materials/models/lt_c/sci_fi/humans/shared/ribbons_n.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/ribbons.vmt",
+      "key": "$phongexponenttexture",
+      "target": "materials/models/lt_c/sci_fi/humans/shared/ribbons_exp.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/hawke/hawke_face.vmt",
+      "key": "$basetexture",
+      "target": "materials/models/lt_c/sci_fi/humans/hawke/hawke_face.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/hawke/hawke_face.vmt",
+      "key": "$bumpmap",
+      "target": "materials/models/lt_c/sci_fi/humans/hawke/hawke_face_n.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/hawke/hawke_face.vmt",
+      "key": "$detail",
+      "target": "materials/models/lt_c/sci_fi/humans/shared/detail_skin.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/citizens/kim_facemap.vmt",
+      "key": "$basetexture",
+      "target": "materials/models/lt_c/sci_fi/humans/citizens/kim_facemap.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/citizens/kim_facemap.vmt",
+      "key": "$bumpmap",
+      "target": "materials/models/lt_c/sci_fi/humans/citizens/kim_facemap_n.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/hawke/hawke_eyeball_r.vmt",
+      "key": "$basetexture",
+      "target": "materials/models/characters/security_suit_fem/shared/eyeball_base.vtf",
+      "in_archive": false
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/epaulette_2.vmt",
+      "key": "$basetexture",
+      "target": "materials/models/lt_c/sci_fi/humans/shared/epaulette_2.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/epaulette_2.vmt",
+      "key": "$bumpmap",
+      "target": "materials/models/lt_c/sci_fi/humans/shared/epaulette_n.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/headset_hologram.vmt",
+      "key": "$basetexture",
+      "target": "materials/models/lt_c/sci_fi/humans/shared/headset_hologram.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/headset_hologram.vmt",
+      "key": "$detail",
+      "target": "materials/models/lt_c/sci_fi/humans/shared/scanlines.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/female_tunic.vmt",
+      "key": "$basetexture",
+      "target": "materials/models/lt_c/sci_fi/humans/female/female_tunic.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/female_tunic.vmt",
+      "key": "$bumpmap",
+      "target": "materials/models/lt_c/sci_fi/humans/female/female_tunic_n.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/female_tunic.vmt",
+      "key": "$phongexponenttexture",
+      "target": "materials/models/lt_c/sci_fi/humans/female/female_tunic_exp.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/mouth.vmt",
+      "key": "$basetexture",
+      "target": "materials/models/lt_c/sci_fi/humans/shared/mouth.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/female_gloves.vmt",
+      "key": "$basetexture",
+      "target": "materials/models/lt_c/sci_fi/humans/female/female_gloves.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/female_gloves.vmt",
+      "key": "$bumpmap",
+      "target": "materials/models/lt_c/sci_fi/humans/female/female_gloves_n.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/hawke/hawke_hair_alpha.vmt",
+      "key": "$basetexture",
+      "target": "materials/models/lt_c/sci_fi/humans/hawke/hawke_hair.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/hawke/hawke_hair_alpha.vmt",
+      "key": "$bumpmap",
+      "target": "materials/models/lt_c/sci_fi/humans/hawke/hawke_hair_n.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/wraith/hair_bits.vmt",
+      "key": "$basetexture",
+      "target": "materials/models/lt_c/sci_fi/humans/wraith/hair_bits_3.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/wraith/hair_bits.vmt",
+      "key": "$bumpmap",
+      "target": "materials/models/lt_c/sci_fi/humans/wraith/hair_bits_3_normal.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/wraith/hair_bits.vmt",
+      "key": "$phongexponenttexture",
+      "target": "materials/models/lt_c/sci_fi/humans/wraith/hair_bits_3_exp.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/epaulette_5.vmt",
+      "key": "$basetexture",
+      "target": "materials/models/lt_c/sci_fi/humans/shared/epaulette_5.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/epaulette_5.vmt",
+      "key": "$bumpmap",
+      "target": "materials/models/lt_c/sci_fi/humans/shared/epaulette_n.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/skirt.vmt",
+      "key": "$basetexture",
+      "target": "materials/models/lt_c/sci_fi/humans/female/skirt.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/skirt.vmt",
+      "key": "$bumpmap",
+      "target": "materials/models/lt_c/sci_fi/humans/female/skirt_n.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/headset_hologram_blr.vmt",
+      "key": "$basetexture",
+      "target": "materials/models/lt_c/sci_fi/humans/shared/headset_hologram_blr.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/epaulette_3.vmt",
+      "key": "$basetexture",
+      "target": "materials/models/lt_c/sci_fi/humans/shared/epaulette_3.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/epaulette_3.vmt",
+      "key": "$bumpmap",
+      "target": "materials/models/lt_c/sci_fi/humans/shared/epaulette_n.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/pants_2.vmt",
+      "key": "$basetexture",
+      "target": "materials/models/lt_c/sci_fi/humans/female/pants_2.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/pants_2.vmt",
+      "key": "$bumpmap",
+      "target": "materials/models/lt_c/sci_fi/humans/female/pants_n.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/pants_2.vmt",
+      "key": "$phongexponenttexture",
+      "target": "materials/models/lt_c/sci_fi/humans/female/pants_exp.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/wraith/kit_facemap_diff.vmt",
+      "key": "$basetexture",
+      "target": "materials/models/lt_c/sci_fi/humans/wraith/kit_facemap_diff.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/wraith/kit_facemap_diff.vmt",
+      "key": "$bumpmap",
+      "target": "materials/models/lt_c/sci_fi/humans/wraith/kit_facemap_n.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/l4d/zoey_hair.vmt",
+      "key": "$basetexture",
+      "target": "materials/models/lt_c/sci_fi/humans/l4d/zoey_hair_blonde.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/hawke/hawke_eyelashes.vmt",
+      "key": "$basetexture",
+      "target": "materials/models/lt_c/sci_fi/humans/hawke/hawke_eyelashes.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/fang/fang_skin.vmt",
+      "key": "$basetexture",
+      "target": "materials/models/lt_c/sci_fi/humans/fang/fang_skin.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/fang/fang_skin.vmt",
+      "key": "$bumpmap",
+      "target": "materials/models/lt_c/sci_fi/humans/fang/fang_skin_normal.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/fang/fang_skin.vmt",
+      "key": "$detail",
+      "target": "materials/models/lt_c/sci_fi/humans/shared/detail_skin.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/ribbons_2.vmt",
+      "key": "$basetexture",
+      "target": "materials/models/lt_c/sci_fi/humans/shared/ribbons_2.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/ribbons_2.vmt",
+      "key": "$bumpmap",
+      "target": "materials/models/lt_c/sci_fi/humans/shared/ribbons_n.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/ribbons_2.vmt",
+      "key": "$phongexponenttexture",
+      "target": "materials/models/lt_c/sci_fi/humans/shared/ribbons_exp.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/pants_3.vmt",
+      "key": "$basetexture",
+      "target": "materials/models/lt_c/sci_fi/humans/female/pants_3.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/pants_3.vmt",
+      "key": "$bumpmap",
+      "target": "materials/models/lt_c/sci_fi/humans/female/pants_3_n.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/l4d/producer_head.vmt",
+      "key": "$basetexture",
+      "target": "materials/models/lt_c/sci_fi/humans/l4d/producer_head_color.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/l4d/producer_head.vmt",
+      "key": "$phongexponenttexture",
+      "target": "materials/models/lt_c/sci_fi/humans/l4d/producer_head_exp.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/l4d/producer_head.vmt",
+      "key": "$bumpmap",
+      "target": "materials/models/lt_c/sci_fi/humans/l4d/producer_head_normal.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/l4d/teenangst_eyeball_r.vmt",
+      "key": "$basetexture",
+      "target": "materials/models/humans/male/eyeball_r.vtf",
+      "in_archive": false
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/hair.vmt",
+      "key": "$basetexture",
+      "target": "materials/models/lt_c/sci_fi/humans/female/hair.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/hair.vmt",
+      "key": "$bumpmap",
+      "target": "materials/models/lt_c/sci_fi/humans/female/hair_long_n.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/beret.vmt",
+      "key": "$basetexture",
+      "target": "materials/models/lt_c/sci_fi/humans/shared/beret.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/beret.vmt",
+      "key": "$bumpmap",
+      "target": "materials/models/lt_c/sci_fi/humans/shared/beret_n.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/skirt_black.vmt",
+      "key": "$basetexture",
+      "target": "materials/models/lt_c/sci_fi/humans/female/skirt_black.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/skirt_black.vmt",
+      "key": "$bumpmap",
+      "target": "materials/models/lt_c/sci_fi/humans/female/skirt_n.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/citizens/kanisha_cylmap.vmt",
+      "key": "$basetexture",
+      "target": "materials/models/lt_c/sci_fi/humans/citizens/kanisha_cylmap.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/citizens/kanisha_cylmap.vmt",
+      "key": "$bumpmap",
+      "target": "materials/models/lt_c/sci_fi/humans/citizens/kanisha_cylmap_n.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/eve_skirt_2.vmt",
+      "key": "$basetexture",
+      "target": "materials/models/lt_c/sci_fi/humans/female/eve_skirt_2.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/eve_skirt_2.vmt",
+      "key": "$bumpmap",
+      "target": "materials/models/lt_c/sci_fi/humans/female/eve_skirt_n.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/hawke/hawke_hair_trans.vmt",
+      "key": "$basetexture",
+      "target": "materials/models/lt_c/sci_fi/humans/hawke/hawke_hair.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/hawke/hawke_hair_trans.vmt",
+      "key": "$bumpmap",
+      "target": "materials/models/lt_c/sci_fi/humans/hawke/hawke_hair_n.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/hair_black.vmt",
+      "key": "$basetexture",
+      "target": "materials/models/lt_c/sci_fi/humans/female/hair_black.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/hair_black.vmt",
+      "key": "$bumpmap",
+      "target": "materials/models/lt_c/sci_fi/humans/female/hair_long_n.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/wraith/fmouth.vmt",
+      "key": "$basetexture",
+      "target": "materials/models/lt_c/sci_fi/humans/wraith/fmouth.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/fang/fang_hair_alpha.vmt",
+      "key": "$basetexture",
+      "target": "materials/models/lt_c/sci_fi/humans/fang/fang_hair.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/fang/fang_hair_alpha.vmt",
+      "key": "$bumpmap",
+      "target": "materials/models/lt_c/sci_fi/humans/fang/fang_hair_normal.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/epaulette_6.vmt",
+      "key": "$basetexture",
+      "target": "materials/models/lt_c/sci_fi/humans/shared/epaulette_6.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/epaulette_6.vmt",
+      "key": "$bumpmap",
+      "target": "materials/models/lt_c/sci_fi/humans/shared/epaulette_n.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/female_tunic_2.vmt",
+      "key": "$basetexture",
+      "target": "materials/models/lt_c/sci_fi/humans/female/female_tunic_2.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/female_tunic_2.vmt",
+      "key": "$bumpmap",
+      "target": "materials/models/lt_c/sci_fi/humans/female/female_tunic_n.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/female_tunic_2.vmt",
+      "key": "$phongexponenttexture",
+      "target": "materials/models/lt_c/sci_fi/humans/female/female_tunic_exp.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/female_hands.vmt",
+      "key": "$basetexture",
+      "target": "materials/models/lt_c/sci_fi/humans/female/female_hands.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/female_hands.vmt",
+      "key": "$bumpmap",
+      "target": "materials/models/lt_c/sci_fi/humans/female/female_hands_n.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/female_hands.vmt",
+      "key": "$detail",
+      "target": "materials/models/lt_c/sci_fi/humans/shared/detail_skin.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/l4d/zoey_head.vmt",
+      "key": "$basetexture",
+      "target": "materials/models/lt_c/sci_fi/humans/l4d/zoey_head_blonde.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/l4d/zoey_head.vmt",
+      "key": "$bumpmap",
+      "target": "materials/models/lt_c/sci_fi/humans/l4d/zoey_head_normal.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/l4d/producer_hair.vmt",
+      "key": "$basetexture",
+      "target": "materials/models/lt_c/sci_fi/humans/l4d/producer_hair_color.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/eve_skirt.vmt",
+      "key": "$basetexture",
+      "target": "materials/models/lt_c/sci_fi/humans/female/eve_skirt.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/eve_skirt.vmt",
+      "key": "$bumpmap",
+      "target": "materials/models/lt_c/sci_fi/humans/female/eve_skirt_n.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/epaulette_4.vmt",
+      "key": "$basetexture",
+      "target": "materials/models/lt_c/sci_fi/humans/shared/epaulette_4.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/epaulette_4.vmt",
+      "key": "$bumpmap",
+      "target": "materials/models/lt_c/sci_fi/humans/shared/epaulette_n.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/eve_boots.vmt",
+      "key": "$basetexture",
+      "target": "materials/models/lt_c/sci_fi/humans/female/eve_boots.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/eve_boots.vmt",
+      "key": "$bumpmap",
+      "target": "materials/models/lt_c/sci_fi/humans/female/eve_boots_n.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/fang/fang_hair_trans.vmt",
+      "key": "$basetexture",
+      "target": "materials/models/lt_c/sci_fi/humans/fang/fang_hair.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/fang/fang_hair_trans.vmt",
+      "key": "$bumpmap",
+      "target": "materials/models/lt_c/sci_fi/humans/fang/fang_hair_normal.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/l4d/teenangst_eyeball_l.vmt",
+      "key": "$basetexture",
+      "target": "materials/models/humans/male/eyeball_r.vtf",
+      "in_archive": false
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/citizens/joey_facemap.vmt",
+      "key": "$basetexture",
+      "target": "materials/models/lt_c/sci_fi/humans/citizens/joey_facemap.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/citizens/joey_facemap.vmt",
+      "key": "$bumpmap",
+      "target": "materials/models/lt_c/sci_fi/humans/citizens/joey_facemap_n.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/female_gloves_white.vmt",
+      "key": "$basetexture",
+      "target": "materials/models/lt_c/sci_fi/humans/female/female_gloves_white.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/female_gloves_white.vmt",
+      "key": "$bumpmap",
+      "target": "materials/models/lt_c/sci_fi/humans/female/female_gloves_n.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/pants.vmt",
+      "key": "$basetexture",
+      "target": "materials/models/lt_c/sci_fi/humans/female/pants.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/pants.vmt",
+      "key": "$bumpmap",
+      "target": "materials/models/lt_c/sci_fi/humans/female/pants_n.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/pants.vmt",
+      "key": "$phongexponenttexture",
+      "target": "materials/models/lt_c/sci_fi/humans/female/pants_exp.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/beret_3.vmt",
+      "key": "$basetexture",
+      "target": "materials/models/lt_c/sci_fi/humans/shared/beret_3.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/beret_3.vmt",
+      "key": "$bumpmap",
+      "target": "materials/models/lt_c/sci_fi/humans/shared/beret_n.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/female_hands_black.vmt",
+      "key": "$basetexture",
+      "target": "materials/models/lt_c/sci_fi/humans/female/female_hands_black.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/female_hands_black.vmt",
+      "key": "$bumpmap",
+      "target": "materials/models/lt_c/sci_fi/humans/female/female_hands_n.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/female_hands_black.vmt",
+      "key": "$detail",
+      "target": "materials/models/lt_c/sci_fi/humans/shared/detail_skin.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/citizens/naomi_facemap.vmt",
+      "key": "$basetexture",
+      "target": "materials/models/lt_c/sci_fi/humans/citizens/naomi_facemap.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/citizens/naomi_facemap.vmt",
+      "key": "$bumpmap",
+      "target": "materials/models/lt_c/sci_fi/humans/citizens/naomi_facemap_n.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/hawke/hawke_eyeball_l.vmt",
+      "key": "$basetexture",
+      "target": "materials/models/characters/security_suit_fem/shared/eyeball_base.vtf",
+      "in_archive": false
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/hair_trans.vmt",
+      "key": "$basetexture",
+      "target": "materials/models/lt_c/sci_fi/humans/female/hair.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/hair_trans.vmt",
+      "key": "$bumpmap",
+      "target": "materials/models/lt_c/sci_fi/humans/female/hair_long_n.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/shoes.vmt",
+      "key": "$basetexture",
+      "target": "materials/models/lt_c/sci_fi/humans/female/shoes.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/shoes.vmt",
+      "key": "$bumpmap",
+      "target": "materials/models/lt_c/sci_fi/humans/female/shoes_n.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/fang/fang_eyelashes.vmt",
+      "key": "$basetexture",
+      "target": "materials/models/lt_c/sci_fi/humans/fang/fang_hair.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/fang/fang_eyelashes.vmt",
+      "key": "$bumpmap",
+      "target": "materials/models/lt_c/sci_fi/humans/fang/fang_hair_normal.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/epaulette_1.vmt",
+      "key": "$basetexture",
+      "target": "materials/models/lt_c/sci_fi/humans/shared/epaulette_1.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/epaulette_1.vmt",
+      "key": "$bumpmap",
+      "target": "materials/models/lt_c/sci_fi/humans/shared/epaulette_n.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/citizens/lakeetra_facemap.vmt",
+      "key": "$basetexture",
+      "target": "materials/models/lt_c/sci_fi/humans/citizens/lakeetra_facemap.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/citizens/lakeetra_facemap.vmt",
+      "key": "$bumpmap",
+      "target": "materials/models/lt_c/sci_fi/humans/citizens/lakeetra_facemap_n.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/fmouth.vmt",
+      "key": "$basetexture",
+      "target": "materials/models/lt_c/sci_fi/humans/shared/fmouth.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/eve_skirt_3.vmt",
+      "key": "$basetexture",
+      "target": "materials/models/lt_c/sci_fi/humans/female/eve_skirt_3.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/female/eve_skirt_3.vmt",
+      "key": "$bumpmap",
+      "target": "materials/models/lt_c/sci_fi/humans/female/eve_skirt_n.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/headset.vmt",
+      "key": "$basetexture",
+      "target": "materials/models/lt_c/sci_fi/humans/shared/headset.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/headset.vmt",
+      "key": "$bumpmap",
+      "target": "materials/models/lt_c/sci_fi/humans/shared/headset_n.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/headset.vmt",
+      "key": "$detail",
+      "target": "materials/models/lt_c/sci_fi/humans/shared/headset_illum.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/epaulette.vmt",
+      "key": "$basetexture",
+      "target": "materials/models/lt_c/sci_fi/humans/shared/epaulette.vtf",
+      "in_archive": true
+    },
+    {
+      "vmt": "Sci-Fi Citizens v4/materials/models/lt_c/sci_fi/humans/shared/epaulette.vmt",
+      "key": "$bumpmap",
+      "target": "materials/models/lt_c/sci_fi/humans/shared/epaulette_n.vtf",
+      "in_archive": true
+    }
+  ],
+  "local_qc_missing": [],
+  "external_animation_models": [
+    "f_anm.mdl",
+    "f_gst.mdl",
+    "f_pst.mdl",
+    "f_shd.mdl",
+    "humans/female_gestures.mdl",
+    "humans/female_postures.mdl",
+    "humans/female_shared.mdl",
+    "humans/female_ss.mdl"
+  ]
+}

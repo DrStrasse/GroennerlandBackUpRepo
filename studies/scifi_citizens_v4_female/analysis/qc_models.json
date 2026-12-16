@@ -1,0 +1,3456 @@
+[
+  {
+    "qc": "female_00.qc",
+    "sha256": "5bccb950b717951b1c20ea252f7badb3413c814130c572270529f26c0fa07c6f",
+    "modelname": "lt_c\\sci_fi\\humans/Female_00.mdl",
+    "heads": [],
+    "bodygroups": [
+      {
+        "name": "headless",
+        "choices": [
+          "blank.smd"
+        ]
+      },
+      {
+        "name": "Pants",
+        "choices": [
+          "f_skirt_pumps.smd",
+          "f_skirt_boots.smd",
+          "f_pants_in_boots.smd",
+          "f_pants.smd"
+        ]
+      },
+      {
+        "name": "Epaulettes",
+        "choices": [
+          "f_epaulette_0.smd",
+          "f_epaulette_1.smd",
+          "f_epaulette_2.smd",
+          "f_epaulette_3.smd",
+          "f_epaulette_4.smd",
+          "f_epaulette_5.smd",
+          "f_epaulette_6.smd",
+          "blank_2.smd"
+        ]
+      },
+      {
+        "name": "Ribbons",
+        "choices": [
+          "f_ribbons_big.smd",
+          "f_ribbons.smd",
+          "f_ribbons_big_2.smd",
+          "f_ribbons_2.smd",
+          "blank_3.smd"
+        ]
+      },
+      {
+        "name": "Collar",
+        "choices": [
+          "f_collar_badges.smd",
+          "blank_4.smd"
+        ]
+      },
+      {
+        "name": "hands",
+        "choices": [
+          "f_hands.smd",
+          "f_hands_black.smd",
+          "f_hands_gloves.smd",
+          "blank_5.smd"
+        ]
+      },
+      {
+        "name": "Tunic",
+        "choices": [
+          "f_tunic.smd"
+        ]
+      }
+    ],
+    "bodygroup_cartesian_state_count": 1280,
+    "skin_families": [
+      [
+        "skirt",
+        "eve_skirt",
+        "pants",
+        "female_gloves",
+        "female_tunic"
+      ],
+      [
+        "skirt",
+        "eve_skirt_2",
+        "pants_2",
+        "female_gloves",
+        "female_tunic_2"
+      ],
+      [
+        "female_gloves_white",
+        "eve_skirt_3",
+        "pants_3",
+        "beret_3",
+        "female_tunic_3"
+      ]
+    ],
+    "cdmaterials": [
+      "models\\lt_c\\sci_fi\\humans\\shared\\",
+      "models\\lt_c\\sci_fi\\humans\\female\\"
+    ],
+    "dependencies": [
+      {
+        "path": "blank.smd",
+        "present": true
+      },
+      {
+        "path": "blank_2.smd",
+        "present": true
+      },
+      {
+        "path": "blank_3.smd",
+        "present": true
+      },
+      {
+        "path": "blank_4.smd",
+        "present": true
+      },
+      {
+        "path": "blank_5.smd",
+        "present": true
+      },
+      {
+        "path": "f_collar_badges.smd",
+        "present": true
+      },
+      {
+        "path": "f_epaulette_0.smd",
+        "present": true
+      },
+      {
+        "path": "f_epaulette_1.smd",
+        "present": true
+      },
+      {
+        "path": "f_epaulette_2.smd",
+        "present": true
+      },
+      {
+        "path": "f_epaulette_3.smd",
+        "present": true
+      },
+      {
+        "path": "f_epaulette_4.smd",
+        "present": true
+      },
+      {
+        "path": "f_epaulette_5.smd",
+        "present": true
+      },
+      {
+        "path": "f_epaulette_6.smd",
+        "present": true
+      },
+      {
+        "path": "f_hands.smd",
+        "present": true
+      },
+      {
+        "path": "f_hands_black.smd",
+        "present": true
+      },
+      {
+        "path": "f_hands_gloves.smd",
+        "present": true
+      },
+      {
+        "path": "f_pants.smd",
+        "present": true
+      },
+      {
+        "path": "f_pants_in_boots.smd",
+        "present": true
+      },
+      {
+        "path": "f_ribbons.smd",
+        "present": true
+      },
+      {
+        "path": "f_ribbons_2.smd",
+        "present": true
+      },
+      {
+        "path": "f_ribbons_big.smd",
+        "present": true
+      },
+      {
+        "path": "f_ribbons_big_2.smd",
+        "present": true
+      },
+      {
+        "path": "f_skirt_boots.smd",
+        "present": true
+      },
+      {
+        "path": "f_skirt_pumps.smd",
+        "present": true
+      },
+      {
+        "path": "f_tunic.smd",
+        "present": true
+      },
+      {
+        "path": "female_00_anims/ragdoll.smd",
+        "present": true
+      },
+      {
+        "path": "female_00_physics.smd",
+        "present": true
+      }
+    ],
+    "external_animation_models": [
+      "humans/female_shared.mdl",
+      "humans/female_ss.mdl",
+      "humans/female_gestures.mdl",
+      "humans/female_postures.mdl",
+      "f_anm.mdl",
+      "f_shd.mdl",
+      "f_gst.mdl",
+      "f_pst.mdl"
+    ],
+    "eyeballs": [],
+    "attachments_raw": [
+      "eyes\" \"ValveBiped.Bip01_Head1\" 2.66 -4.29 0.04 rotate 0 -80.1 -90",
+      "mouth\" \"ValveBiped.Bip01_Head1\" 0.1 -5.7 0 rotate 0 -80 -90",
+      "chest\" \"ValveBiped.Bip01_Spine2\" 4 4 0 rotate 0 95 90",
+      "forward\" \"ValveBiped.forward\" 0 0 0 rotate 0 0 0",
+      "anim_attachment_RH\" \"ValveBiped.Anim_Attachment_RH\" 0 0 0 rotate -90 -90 0",
+      "anim_attachment_LH\" \"ValveBiped.Anim_Attachment_LH\" 0 0 0 rotate -90 -90 0"
+    ],
+    "definebone_count": 70,
+    "procedural_bones_files": [],
+    "joint_constraints": 54,
+    "default_smds": [
+      "blank.smd",
+      "f_skirt_pumps.smd",
+      "f_epaulette_0.smd",
+      "f_ribbons_big.smd",
+      "f_collar_badges.smd",
+      "f_hands.smd",
+      "f_tunic.smd"
+    ],
+    "default_assembly_bounds_su": [
+      [
+        -21.533859,
+        -6.261673,
+        -0.225619
+      ],
+      [
+        21.50231,
+        5.2631,
+        61.833
+      ]
+    ],
+    "default_assembly_height_m": 1.5762889225999999,
+    "default_assembly_triangle_count": 5324,
+    "default_has_head": false
+  },
+  {
+    "qc": "female_01.qc",
+    "sha256": "f7018717a372de20646dbe81a8c6e21223ebe6cee6beffc48c837a3160bd6a10",
+    "modelname": "lt_c\\sci_fi\\humans/Female_01.mdl",
+    "heads": [
+      {
+        "name": "female_01",
+        "smd": "female_01.smd"
+      }
+    ],
+    "bodygroups": [
+      {
+        "name": "Hair",
+        "choices": [
+          "f01_hair.smd",
+          "f01_beret.smd",
+          "f01_beret_badge.smd",
+          "blank.smd"
+        ]
+      },
+      {
+        "name": "Headset",
+        "choices": [
+          "blank_2.smd",
+          "f01_headset_in.smd",
+          "f01_headset_out.smd",
+          "f01_headset_holo.smd"
+        ]
+      },
+      {
+        "name": "Pants",
+        "choices": [
+          "f_skirt_pumps.smd",
+          "f_skirt_boots.smd",
+          "f_pants_in_boots.smd",
+          "f_pants.smd"
+        ]
+      },
+      {
+        "name": "Epaulettes",
+        "choices": [
+          "f_epaulette_1.smd",
+          "f_epaulette_2.smd",
+          "f_epaulette_0.smd",
+          "blank_3.smd"
+        ]
+      },
+      {
+        "name": "Ribbons",
+        "choices": [
+          "f_ribbons_big_2.smd",
+          "f_ribbons_2.smd",
+          "blank_4.smd"
+        ]
+      },
+      {
+        "name": "Collar",
+        "choices": [
+          "f_collar_badges.smd",
+          "blank_5.smd"
+        ]
+      },
+      {
+        "name": "hands",
+        "choices": [
+          "f_hands.smd",
+          "f_hands_gloves.smd"
+        ]
+      },
+      {
+        "name": "Tunic",
+        "choices": [
+          "f_tunic.smd"
+        ]
+      }
+    ],
+    "bodygroup_cartesian_state_count": 3072,
+    "skin_families": [
+      [
+        "beret",
+        "headset_hologram",
+        "eve_skirt",
+        "pants",
+        "female_gloves",
+        "female_tunic"
+      ],
+      [
+        "beret",
+        "headset_hologram_blr",
+        "eve_skirt_2",
+        "pants_2",
+        "female_gloves",
+        "female_tunic_2"
+      ],
+      [
+        "beret_3",
+        "headset_hologram",
+        "eve_skirt_3",
+        "pants_3",
+        "female_gloves_white",
+        "female_tunic_3"
+      ]
+    ],
+    "cdmaterials": [
+      "models\\lt_c\\sci_fi\\humans\\shared\\",
+      "models\\lt_c\\sci_fi\\humans\\citizens\\",
+      "models\\lt_c\\sci_fi\\humans\\female\\"
+    ],
+    "dependencies": [
+      {
+        "path": "blank.smd",
+        "present": true
+      },
+      {
+        "path": "blank_2.smd",
+        "present": true
+      },
+      {
+        "path": "blank_3.smd",
+        "present": true
+      },
+      {
+        "path": "blank_4.smd",
+        "present": true
+      },
+      {
+        "path": "blank_5.smd",
+        "present": true
+      },
+      {
+        "path": "f01_beret.smd",
+        "present": true
+      },
+      {
+        "path": "f01_beret_badge.smd",
+        "present": true
+      },
+      {
+        "path": "f01_hair.smd",
+        "present": true
+      },
+      {
+        "path": "f01_headset_holo.smd",
+        "present": true
+      },
+      {
+        "path": "f01_headset_in.smd",
+        "present": true
+      },
+      {
+        "path": "f01_headset_out.smd",
+        "present": true
+      },
+      {
+        "path": "f_collar_badges.smd",
+        "present": true
+      },
+      {
+        "path": "f_epaulette_0.smd",
+        "present": true
+      },
+      {
+        "path": "f_epaulette_1.smd",
+        "present": true
+      },
+      {
+        "path": "f_epaulette_2.smd",
+        "present": true
+      },
+      {
+        "path": "f_hands.smd",
+        "present": true
+      },
+      {
+        "path": "f_hands_gloves.smd",
+        "present": true
+      },
+      {
+        "path": "f_pants.smd",
+        "present": true
+      },
+      {
+        "path": "f_pants_in_boots.smd",
+        "present": true
+      },
+      {
+        "path": "f_ribbons_2.smd",
+        "present": true
+      },
+      {
+        "path": "f_ribbons_big_2.smd",
+        "present": true
+      },
+      {
+        "path": "f_skirt_boots.smd",
+        "present": true
+      },
+      {
+        "path": "f_skirt_pumps.smd",
+        "present": true
+      },
+      {
+        "path": "f_tunic.smd",
+        "present": true
+      },
+      {
+        "path": "female_01.smd",
+        "present": true
+      },
+      {
+        "path": "female_01_01.vta",
+        "present": true
+      },
+      {
+        "path": "female_01_anims/ragdoll.smd",
+        "present": true
+      },
+      {
+        "path": "female_01_physics.smd",
+        "present": true
+      }
+    ],
+    "external_animation_models": [
+      "humans/female_shared.mdl",
+      "humans/female_ss.mdl",
+      "humans/female_gestures.mdl",
+      "humans/female_postures.mdl",
+      "f_anm.mdl",
+      "f_shd.mdl",
+      "f_gst.mdl",
+      "f_pst.mdl"
+    ],
+    "eyeballs": [
+      {
+        "name": "eye_right",
+        "bone": "ValveBiped.Bip01_Head1",
+        "position_su": [
+          -1.261,
+          -3.702,
+          64.974013
+        ],
+        "material": "eyeball_r_blue"
+      },
+      {
+        "name": "eye_left",
+        "bone": "ValveBiped.Bip01_Head1",
+        "position_su": [
+          1.189,
+          -3.701999,
+          64.972014
+        ],
+        "material": "eyeball_l_blue"
+      }
+    ],
+    "attachments_raw": [
+      "eyes\" \"ValveBiped.Bip01_Head1\" 2.66 -4.29 0.04 rotate 0 -80.1 -90",
+      "mouth\" \"ValveBiped.Bip01_Head1\" 0.1 -5.7 0 rotate 0 -80 -90",
+      "chest\" \"ValveBiped.Bip01_Spine2\" 4 4 0 rotate 0 95 90",
+      "forward\" \"ValveBiped.forward\" 0 0 0 rotate 0 0 0",
+      "anim_attachment_RH\" \"ValveBiped.Anim_Attachment_RH\" 0 0 0 rotate -90 -90 0",
+      "anim_attachment_LH\" \"ValveBiped.Anim_Attachment_LH\" 0 0 0 rotate -90 -90 0"
+    ],
+    "definebone_count": 70,
+    "procedural_bones_files": [],
+    "joint_constraints": 54,
+    "default_smds": [
+      "female_01.smd",
+      "f01_hair.smd",
+      "blank_2.smd",
+      "f_skirt_pumps.smd",
+      "f_epaulette_1.smd",
+      "f_ribbons_big_2.smd",
+      "f_collar_badges.smd",
+      "f_hands.smd",
+      "f_tunic.smd"
+    ],
+    "default_assembly_bounds_su": [
+      [
+        -21.533859,
+        -6.261673,
+        -0.225619
+      ],
+      [
+        21.50231,
+        5.2631,
+        70.358116
+      ]
+    ],
+    "default_assembly_height_m": 1.7928268689999998,
+    "default_assembly_triangle_count": 13072,
+    "default_has_head": true
+  },
+  {
+    "qc": "female_02.qc",
+    "sha256": "a955bcbe789e1c2e0d142f3982afd43b498cf437881e5363ead0a03fef669ffa",
+    "modelname": "lt_c\\sci_fi\\humans/Female_02.mdl",
+    "heads": [
+      {
+        "name": "female_02",
+        "smd": "female_02.smd"
+      }
+    ],
+    "bodygroups": [
+      {
+        "name": "Hair",
+        "choices": [
+          "f02_hair.smd",
+          "f02_beret.smd",
+          "f02_beret_badge.smd",
+          "blank.smd"
+        ]
+      },
+      {
+        "name": "Headset",
+        "choices": [
+          "blank_2.smd",
+          "f01_headset_in.smd",
+          "f01_headset_out.smd",
+          "f01_headset_holo.smd"
+        ]
+      },
+      {
+        "name": "Pants",
+        "choices": [
+          "f_skirt_pumps.smd",
+          "f_skirt_boots.smd",
+          "f_pants_in_boots.smd",
+          "f_pants.smd"
+        ]
+      },
+      {
+        "name": "Epaulettes",
+        "choices": [
+          "f_epaulette_5.smd",
+          "f_epaulette_6.smd",
+          "f_epaulette_0.smd",
+          "blank_3.smd"
+        ]
+      },
+      {
+        "name": "Ribbons",
+        "choices": [
+          "f_ribbons_big.smd",
+          "f_ribbons.smd",
+          "blank_4.smd"
+        ]
+      },
+      {
+        "name": "Collar",
+        "choices": [
+          "f_collar_badges.smd",
+          "blank_5.smd"
+        ]
+      },
+      {
+        "name": "hands",
+        "choices": [
+          "f_hands.smd",
+          "f_hands_gloves.smd"
+        ]
+      },
+      {
+        "name": "Tunic",
+        "choices": [
+          "f_tunic.smd"
+        ]
+      }
+    ],
+    "bodygroup_cartesian_state_count": 3072,
+    "skin_families": [
+      [
+        "beret",
+        "headset_hologram",
+        "eve_skirt",
+        "pants",
+        "female_gloves",
+        "female_tunic"
+      ],
+      [
+        "beret",
+        "headset_hologram_blr",
+        "eve_skirt_2",
+        "pants_2",
+        "female_gloves",
+        "female_tunic_2"
+      ],
+      [
+        "beret_3",
+        "headset_hologram",
+        "eve_skirt_3",
+        "pants_3",
+        "female_gloves_white",
+        "female_tunic_3"
+      ]
+    ],
+    "cdmaterials": [
+      "models\\lt_c\\sci_fi\\humans\\shared\\",
+      "models\\lt_c\\sci_fi\\humans\\citizens\\",
+      "models\\lt_c\\sci_fi\\humans\\female\\"
+    ],
+    "dependencies": [
+      {
+        "path": "blank.smd",
+        "present": true
+      },
+      {
+        "path": "blank_2.smd",
+        "present": true
+      },
+      {
+        "path": "blank_3.smd",
+        "present": true
+      },
+      {
+        "path": "blank_4.smd",
+        "present": true
+      },
+      {
+        "path": "blank_5.smd",
+        "present": true
+      },
+      {
+        "path": "f01_headset_holo.smd",
+        "present": true
+      },
+      {
+        "path": "f01_headset_in.smd",
+        "present": true
+      },
+      {
+        "path": "f01_headset_out.smd",
+        "present": true
+      },
+      {
+        "path": "f02_beret.smd",
+        "present": true
+      },
+      {
+        "path": "f02_beret_badge.smd",
+        "present": true
+      },
+      {
+        "path": "f02_hair.smd",
+        "present": true
+      },
+      {
+        "path": "f_collar_badges.smd",
+        "present": true
+      },
+      {
+        "path": "f_epaulette_0.smd",
+        "present": true
+      },
+      {
+        "path": "f_epaulette_5.smd",
+        "present": true
+      },
+      {
+        "path": "f_epaulette_6.smd",
+        "present": true
+      },
+      {
+        "path": "f_hands.smd",
+        "present": true
+      },
+      {
+        "path": "f_hands_gloves.smd",
+        "present": true
+      },
+      {
+        "path": "f_pants.smd",
+        "present": true
+      },
+      {
+        "path": "f_pants_in_boots.smd",
+        "present": true
+      },
+      {
+        "path": "f_ribbons.smd",
+        "present": true
+      },
+      {
+        "path": "f_ribbons_big.smd",
+        "present": true
+      },
+      {
+        "path": "f_skirt_boots.smd",
+        "present": true
+      },
+      {
+        "path": "f_skirt_pumps.smd",
+        "present": true
+      },
+      {
+        "path": "f_tunic.smd",
+        "present": true
+      },
+      {
+        "path": "female_02.smd",
+        "present": true
+      },
+      {
+        "path": "female_02_01.vta",
+        "present": true
+      },
+      {
+        "path": "female_02_anims/ragdoll.smd",
+        "present": true
+      },
+      {
+        "path": "female_02_physics.smd",
+        "present": true
+      }
+    ],
+    "external_animation_models": [
+      "humans/female_shared.mdl",
+      "humans/female_ss.mdl",
+      "humans/female_gestures.mdl",
+      "humans/female_postures.mdl",
+      "f_anm.mdl",
+      "f_shd.mdl",
+      "f_gst.mdl",
+      "f_pst.mdl"
+    ],
+    "eyeballs": [
+      {
+        "name": "eye_right",
+        "bone": "ValveBiped.Bip01_Head1",
+        "position_su": [
+          -1.197,
+          -3.862002,
+          64.992016
+        ],
+        "material": "eyeball_r"
+      },
+      {
+        "name": "eye_left",
+        "bone": "ValveBiped.Bip01_Head1",
+        "position_su": [
+          1.124,
+          -3.862001,
+          64.975018
+        ],
+        "material": "eyeball_l"
+      }
+    ],
+    "attachments_raw": [
+      "eyes\" \"ValveBiped.Bip01_Head1\" 2.66 -4.29 0.04 rotate 0 -80.1 -90",
+      "mouth\" \"ValveBiped.Bip01_Head1\" 0.1 -5.7 0 rotate 0 -80 -90",
+      "chest\" \"ValveBiped.Bip01_Spine2\" 4 4 0 rotate 0 95 90",
+      "forward\" \"ValveBiped.forward\" 0 0 0 rotate 0 0 0",
+      "anim_attachment_RH\" \"ValveBiped.Anim_Attachment_RH\" 0 0 0 rotate -90 -90 0",
+      "anim_attachment_LH\" \"ValveBiped.Anim_Attachment_LH\" 0 0 0 rotate -90 -90 0"
+    ],
+    "definebone_count": 70,
+    "procedural_bones_files": [],
+    "joint_constraints": 54,
+    "default_smds": [
+      "female_02.smd",
+      "f02_hair.smd",
+      "blank_2.smd",
+      "f_skirt_pumps.smd",
+      "f_epaulette_5.smd",
+      "f_ribbons_big.smd",
+      "f_collar_badges.smd",
+      "f_hands.smd",
+      "f_tunic.smd"
+    ],
+    "default_assembly_bounds_su": [
+      [
+        -21.533859,
+        -6.261673,
+        -0.225619
+      ],
+      [
+        21.50231,
+        5.2631,
+        70.2883
+      ]
+    ],
+    "default_assembly_height_m": 1.7910535426,
+    "default_assembly_triangle_count": 13034,
+    "default_has_head": true
+  },
+  {
+    "qc": "female_03.qc",
+    "sha256": "e18f4a31b5d90203f9f1cdd7a208b1c47b44c77d234b91df7af21962cf8a2dca",
+    "modelname": "lt_c\\sci_fi\\humans/Female_03.mdl",
+    "heads": [
+      {
+        "name": "female_03",
+        "smd": "female_03.smd"
+      }
+    ],
+    "bodygroups": [
+      {
+        "name": "Hair",
+        "choices": [
+          "f03_hair.smd",
+          "f03_beret.smd",
+          "f03_beret_badge.smd",
+          "blank.smd"
+        ]
+      },
+      {
+        "name": "Headset",
+        "choices": [
+          "blank_2.smd",
+          "f01_headset_in.smd",
+          "f01_headset_out.smd",
+          "f01_headset_holo.smd"
+        ]
+      },
+      {
+        "name": "Pants",
+        "choices": [
+          "f_skirt_pumps_black.smd",
+          "f_skirt_boots_black.smd",
+          "f_pants_in_boots.smd",
+          "f_pants.smd"
+        ]
+      },
+      {
+        "name": "Epaulettes",
+        "choices": [
+          "f_epaulette_2.smd",
+          "f_epaulette_3.smd",
+          "f_epaulette_0.smd",
+          "blank_3.smd"
+        ]
+      },
+      {
+        "name": "Ribbons",
+        "choices": [
+          "f_ribbons_big.smd",
+          "f_ribbons.smd",
+          "blank_4.smd"
+        ]
+      },
+      {
+        "name": "Collar",
+        "choices": [
+          "f_collar_badges.smd",
+          "blank_5.smd"
+        ]
+      },
+      {
+        "name": "hands",
+        "choices": [
+          "f_hands_black.smd",
+          "f_hands_gloves.smd"
+        ]
+      },
+      {
+        "name": "Tunic",
+        "choices": [
+          "f_tunic.smd"
+        ]
+      }
+    ],
+    "bodygroup_cartesian_state_count": 3072,
+    "skin_families": [
+      [
+        "beret",
+        "headset_hologram",
+        "eve_skirt",
+        "pants",
+        "female_gloves",
+        "female_tunic"
+      ],
+      [
+        "beret",
+        "headset_hologram_blr",
+        "eve_skirt_2",
+        "pants_2",
+        "female_gloves",
+        "female_tunic_2"
+      ],
+      [
+        "beret_3",
+        "headset_hologram",
+        "eve_skirt_3",
+        "pants_3",
+        "female_gloves_white",
+        "female_tunic_3"
+      ]
+    ],
+    "cdmaterials": [
+      "models\\lt_c\\sci_fi\\humans\\shared\\",
+      "models\\lt_c\\sci_fi\\humans\\citizens\\",
+      "models\\lt_c\\sci_fi\\humans\\female\\"
+    ],
+    "dependencies": [
+      {
+        "path": "blank.smd",
+        "present": true
+      },
+      {
+        "path": "blank_2.smd",
+        "present": true
+      },
+      {
+        "path": "blank_3.smd",
+        "present": true
+      },
+      {
+        "path": "blank_4.smd",
+        "present": true
+      },
+      {
+        "path": "blank_5.smd",
+        "present": true
+      },
+      {
+        "path": "f01_headset_holo.smd",
+        "present": true
+      },
+      {
+        "path": "f01_headset_in.smd",
+        "present": true
+      },
+      {
+        "path": "f01_headset_out.smd",
+        "present": true
+      },
+      {
+        "path": "f03_beret.smd",
+        "present": true
+      },
+      {
+        "path": "f03_beret_badge.smd",
+        "present": true
+      },
+      {
+        "path": "f03_hair.smd",
+        "present": true
+      },
+      {
+        "path": "f_collar_badges.smd",
+        "present": true
+      },
+      {
+        "path": "f_epaulette_0.smd",
+        "present": true
+      },
+      {
+        "path": "f_epaulette_2.smd",
+        "present": true
+      },
+      {
+        "path": "f_epaulette_3.smd",
+        "present": true
+      },
+      {
+        "path": "f_hands_black.smd",
+        "present": true
+      },
+      {
+        "path": "f_hands_gloves.smd",
+        "present": true
+      },
+      {
+        "path": "f_pants.smd",
+        "present": true
+      },
+      {
+        "path": "f_pants_in_boots.smd",
+        "present": true
+      },
+      {
+        "path": "f_ribbons.smd",
+        "present": true
+      },
+      {
+        "path": "f_ribbons_big.smd",
+        "present": true
+      },
+      {
+        "path": "f_skirt_boots_black.smd",
+        "present": true
+      },
+      {
+        "path": "f_skirt_pumps_black.smd",
+        "present": true
+      },
+      {
+        "path": "f_tunic.smd",
+        "present": true
+      },
+      {
+        "path": "female_03.smd",
+        "present": true
+      },
+      {
+        "path": "female_03_01.vta",
+        "present": true
+      },
+      {
+        "path": "female_03_anims/ragdoll.smd",
+        "present": true
+      },
+      {
+        "path": "female_03_physics.smd",
+        "present": true
+      }
+    ],
+    "external_animation_models": [
+      "humans/female_shared.mdl",
+      "humans/female_ss.mdl",
+      "humans/female_gestures.mdl",
+      "humans/female_postures.mdl",
+      "f_anm.mdl",
+      "f_shd.mdl",
+      "f_gst.mdl",
+      "f_pst.mdl"
+    ],
+    "eyeballs": [
+      {
+        "name": "eye_right",
+        "bone": "ValveBiped.Bip01_Head1",
+        "position_su": [
+          -1.289,
+          -3.667001,
+          64.872021
+        ],
+        "material": "eyeball_r_black"
+      },
+      {
+        "name": "eye_left",
+        "bone": "ValveBiped.Bip01_Head1",
+        "position_su": [
+          1.212,
+          -3.667002,
+          64.940022
+        ],
+        "material": "eyeball_l_black"
+      }
+    ],
+    "attachments_raw": [
+      "eyes\" \"ValveBiped.Bip01_Head1\" 2.66 -4.29 0.04 rotate 0 -80.1 -90",
+      "mouth\" \"ValveBiped.Bip01_Head1\" 0.1 -5.7 0 rotate 0 -80 -90",
+      "chest\" \"ValveBiped.Bip01_Spine2\" 4 4 0 rotate 0 95 90",
+      "forward\" \"ValveBiped.forward\" 0 0 0 rotate 0 0 0",
+      "anim_attachment_RH\" \"ValveBiped.Anim_Attachment_RH\" 0 0 0 rotate -90 -90 0",
+      "anim_attachment_LH\" \"ValveBiped.Anim_Attachment_LH\" 0 0 0 rotate -90 -90 0"
+    ],
+    "definebone_count": 70,
+    "procedural_bones_files": [],
+    "joint_constraints": 54,
+    "default_smds": [
+      "female_03.smd",
+      "f03_hair.smd",
+      "blank_2.smd",
+      "f_skirt_pumps_black.smd",
+      "f_epaulette_2.smd",
+      "f_ribbons_big.smd",
+      "f_collar_badges.smd",
+      "f_hands_black.smd",
+      "f_tunic.smd"
+    ],
+    "default_assembly_bounds_su": [
+      [
+        -21.533863,
+        -6.261672,
+        -0.225616
+      ],
+      [
+        21.502314,
+        5.2631,
+        69.624496
+      ]
+    ],
+    "default_assembly_height_m": 1.7741928447999997,
+    "default_assembly_triangle_count": 10578,
+    "default_has_head": true
+  },
+  {
+    "qc": "female_04.qc",
+    "sha256": "92a7efd9641518a5822f0720b90d3b572b1104e7b090b7b13ec7a0d08acd90f1",
+    "modelname": "lt_c\\sci_fi\\humans/Female_04.mdl",
+    "heads": [
+      {
+        "name": "female_04",
+        "smd": "female_04.smd"
+      }
+    ],
+    "bodygroups": [
+      {
+        "name": "Hair",
+        "choices": [
+          "f04_hair.smd",
+          "f04_beret.smd",
+          "f04_beret_badge.smd",
+          "blank.smd"
+        ]
+      },
+      {
+        "name": "Headset",
+        "choices": [
+          "blank_2.smd",
+          "f04_headset_in.smd",
+          "f04_headset_out.smd",
+          "f04_headset_holo.smd"
+        ]
+      },
+      {
+        "name": "Pants",
+        "choices": [
+          "f_skirt_pumps.smd",
+          "f_skirt_boots.smd",
+          "f_pants_in_boots.smd",
+          "f_pants.smd"
+        ]
+      },
+      {
+        "name": "Epaulettes",
+        "choices": [
+          "f_epaulette_1.smd",
+          "f_epaulette_2.smd",
+          "f_epaulette_0.smd",
+          "blank_3.smd"
+        ]
+      },
+      {
+        "name": "Ribbons",
+        "choices": [
+          "f_ribbons_2.smd",
+          "f_ribbons_big_2.smd",
+          "blank_4.smd"
+        ]
+      },
+      {
+        "name": "Collar",
+        "choices": [
+          "f_collar_badges.smd",
+          "blank_5.smd"
+        ]
+      },
+      {
+        "name": "hands",
+        "choices": [
+          "f_hands.smd",
+          "f_hands_gloves.smd"
+        ]
+      },
+      {
+        "name": "Tunic",
+        "choices": [
+          "f_tunic.smd"
+        ]
+      }
+    ],
+    "bodygroup_cartesian_state_count": 3072,
+    "skin_families": [
+      [
+        "beret",
+        "headset_hologram",
+        "eve_skirt",
+        "pants",
+        "female_gloves",
+        "female_tunic"
+      ],
+      [
+        "beret",
+        "headset_hologram_blr",
+        "eve_skirt_2",
+        "pants_2",
+        "female_gloves",
+        "female_tunic_2"
+      ],
+      [
+        "beret_3",
+        "headset_hologram",
+        "eve_skirt_3",
+        "pants_3",
+        "female_gloves_white",
+        "female_tunic_3"
+      ]
+    ],
+    "cdmaterials": [
+      "models\\lt_c\\sci_fi\\humans\\shared\\",
+      "models\\lt_c\\sci_fi\\humans\\citizens\\",
+      "models\\lt_c\\sci_fi\\humans\\female\\"
+    ],
+    "dependencies": [
+      {
+        "path": "blank.smd",
+        "present": true
+      },
+      {
+        "path": "blank_2.smd",
+        "present": true
+      },
+      {
+        "path": "blank_3.smd",
+        "present": true
+      },
+      {
+        "path": "blank_4.smd",
+        "present": true
+      },
+      {
+        "path": "blank_5.smd",
+        "present": true
+      },
+      {
+        "path": "f04_beret.smd",
+        "present": true
+      },
+      {
+        "path": "f04_beret_badge.smd",
+        "present": true
+      },
+      {
+        "path": "f04_hair.smd",
+        "present": true
+      },
+      {
+        "path": "f04_headset_holo.smd",
+        "present": true
+      },
+      {
+        "path": "f04_headset_in.smd",
+        "present": true
+      },
+      {
+        "path": "f04_headset_out.smd",
+        "present": true
+      },
+      {
+        "path": "f_collar_badges.smd",
+        "present": true
+      },
+      {
+        "path": "f_epaulette_0.smd",
+        "present": true
+      },
+      {
+        "path": "f_epaulette_1.smd",
+        "present": true
+      },
+      {
+        "path": "f_epaulette_2.smd",
+        "present": true
+      },
+      {
+        "path": "f_hands.smd",
+        "present": true
+      },
+      {
+        "path": "f_hands_gloves.smd",
+        "present": true
+      },
+      {
+        "path": "f_pants.smd",
+        "present": true
+      },
+      {
+        "path": "f_pants_in_boots.smd",
+        "present": true
+      },
+      {
+        "path": "f_ribbons_2.smd",
+        "present": true
+      },
+      {
+        "path": "f_ribbons_big_2.smd",
+        "present": true
+      },
+      {
+        "path": "f_skirt_boots.smd",
+        "present": true
+      },
+      {
+        "path": "f_skirt_pumps.smd",
+        "present": true
+      },
+      {
+        "path": "f_tunic.smd",
+        "present": true
+      },
+      {
+        "path": "female_04.smd",
+        "present": true
+      },
+      {
+        "path": "female_04_01.vta",
+        "present": true
+      },
+      {
+        "path": "female_04_anims/ragdoll.smd",
+        "present": true
+      },
+      {
+        "path": "female_04_physics.smd",
+        "present": true
+      }
+    ],
+    "external_animation_models": [
+      "humans/female_shared.mdl",
+      "humans/female_ss.mdl",
+      "humans/female_gestures.mdl",
+      "humans/female_postures.mdl",
+      "f_anm.mdl",
+      "f_shd.mdl",
+      "f_gst.mdl",
+      "f_pst.mdl"
+    ],
+    "eyeballs": [
+      {
+        "name": "eye_right",
+        "bone": "ValveBiped.Bip01_Head1",
+        "position_su": [
+          -1.319,
+          -3.617999,
+          65.070014
+        ],
+        "material": "eyeball_r"
+      },
+      {
+        "name": "eye_left",
+        "bone": "ValveBiped.Bip01_Head1",
+        "position_su": [
+          1.242,
+          -3.617999,
+          65.099013
+        ],
+        "material": "eyeball_l"
+      }
+    ],
+    "attachments_raw": [
+      "eyes\" \"ValveBiped.Bip01_Head1\" 2.66 -4.29 0.04 rotate 0 -80.1 -90",
+      "mouth\" \"ValveBiped.Bip01_Head1\" 0.1 -5.7 0 rotate 0 -80 -90",
+      "chest\" \"ValveBiped.Bip01_Spine2\" 4 4 0 rotate 0 95 90",
+      "forward\" \"ValveBiped.forward\" 0 0 0 rotate 0 0 0",
+      "anim_attachment_RH\" \"ValveBiped.Anim_Attachment_RH\" 0 0 0 rotate -90 -90 0",
+      "anim_attachment_LH\" \"ValveBiped.Anim_Attachment_LH\" 0 0 0 rotate -90 -90 0"
+    ],
+    "definebone_count": 70,
+    "procedural_bones_files": [],
+    "joint_constraints": 54,
+    "default_smds": [
+      "female_04.smd",
+      "f04_hair.smd",
+      "blank_2.smd",
+      "f_skirt_pumps.smd",
+      "f_epaulette_1.smd",
+      "f_ribbons_2.smd",
+      "f_collar_badges.smd",
+      "f_hands.smd",
+      "f_tunic.smd"
+    ],
+    "default_assembly_bounds_su": [
+      [
+        -21.533859,
+        -6.261673,
+        -0.225619
+      ],
+      [
+        21.50231,
+        5.2631,
+        70.610703
+      ]
+    ],
+    "default_assembly_height_m": 1.7992425787999997,
+    "default_assembly_triangle_count": 10819,
+    "default_has_head": true
+  },
+  {
+    "qc": "female_06.qc",
+    "sha256": "bd3fd34768c5afaa6d1758a0f0c17e821a3db85b5eb4c30b6551199dd26e3d1a",
+    "modelname": "lt_c\\sci_fi\\humans/Female_06.mdl",
+    "heads": [
+      {
+        "name": "female_06",
+        "smd": "female_06.smd"
+      }
+    ],
+    "bodygroups": [
+      {
+        "name": "Beret",
+        "choices": [
+          "blank.smd",
+          "f06_beret.smd",
+          "f06_beret_badge.smd"
+        ]
+      },
+      {
+        "name": "Headset",
+        "choices": [
+          "blank_2.smd",
+          "f06_headset_in.smd",
+          "f06_headset_out.smd",
+          "f06_headset_holo.smd"
+        ]
+      },
+      {
+        "name": "Pants",
+        "choices": [
+          "f_skirt_pumps.smd",
+          "f_skirt_boots.smd",
+          "f_pants_in_boots.smd",
+          "f_pants.smd"
+        ]
+      },
+      {
+        "name": "Epaulettes",
+        "choices": [
+          "f_epaulette_1.smd",
+          "f_epaulette_2.smd",
+          "f_epaulette_3.smd",
+          "f_epaulette_0.smd",
+          "blank_3.smd"
+        ]
+      },
+      {
+        "name": "Ribbons",
+        "choices": [
+          "f_ribbons_2.smd",
+          "f_ribbons_big_2.smd",
+          "blank_4.smd"
+        ]
+      },
+      {
+        "name": "Collar",
+        "choices": [
+          "f_collar_badges.smd",
+          "blank_5.smd"
+        ]
+      },
+      {
+        "name": "hands",
+        "choices": [
+          "f_hands.smd",
+          "f_hands_gloves.smd"
+        ]
+      },
+      {
+        "name": "Tunic",
+        "choices": [
+          "f_tunic.smd"
+        ]
+      }
+    ],
+    "bodygroup_cartesian_state_count": 2880,
+    "skin_families": [
+      [
+        "beret",
+        "headset_hologram",
+        "eve_skirt",
+        "pants",
+        "female_gloves",
+        "female_tunic"
+      ],
+      [
+        "beret",
+        "headset_hologram_blr",
+        "eve_skirt_2",
+        "pants_2",
+        "female_gloves",
+        "female_tunic_2"
+      ],
+      [
+        "beret_3",
+        "headset_hologram",
+        "eve_skirt_3",
+        "pants_3",
+        "female_gloves_white",
+        "female_tunic_3"
+      ]
+    ],
+    "cdmaterials": [
+      "models\\lt_c\\sci_fi\\humans\\shared\\",
+      "models\\lt_c\\sci_fi\\humans\\citizens\\",
+      "models\\lt_c\\sci_fi\\humans\\female\\"
+    ],
+    "dependencies": [
+      {
+        "path": "blank.smd",
+        "present": true
+      },
+      {
+        "path": "blank_2.smd",
+        "present": true
+      },
+      {
+        "path": "blank_3.smd",
+        "present": true
+      },
+      {
+        "path": "blank_4.smd",
+        "present": true
+      },
+      {
+        "path": "blank_5.smd",
+        "present": true
+      },
+      {
+        "path": "f06_beret.smd",
+        "present": true
+      },
+      {
+        "path": "f06_beret_badge.smd",
+        "present": true
+      },
+      {
+        "path": "f06_headset_holo.smd",
+        "present": true
+      },
+      {
+        "path": "f06_headset_in.smd",
+        "present": true
+      },
+      {
+        "path": "f06_headset_out.smd",
+        "present": true
+      },
+      {
+        "path": "f_collar_badges.smd",
+        "present": true
+      },
+      {
+        "path": "f_epaulette_0.smd",
+        "present": true
+      },
+      {
+        "path": "f_epaulette_1.smd",
+        "present": true
+      },
+      {
+        "path": "f_epaulette_2.smd",
+        "present": true
+      },
+      {
+        "path": "f_epaulette_3.smd",
+        "present": true
+      },
+      {
+        "path": "f_hands.smd",
+        "present": true
+      },
+      {
+        "path": "f_hands_gloves.smd",
+        "present": true
+      },
+      {
+        "path": "f_pants.smd",
+        "present": true
+      },
+      {
+        "path": "f_pants_in_boots.smd",
+        "present": true
+      },
+      {
+        "path": "f_ribbons_2.smd",
+        "present": true
+      },
+      {
+        "path": "f_ribbons_big_2.smd",
+        "present": true
+      },
+      {
+        "path": "f_skirt_boots.smd",
+        "present": true
+      },
+      {
+        "path": "f_skirt_pumps.smd",
+        "present": true
+      },
+      {
+        "path": "f_tunic.smd",
+        "present": true
+      },
+      {
+        "path": "female_06.smd",
+        "present": true
+      },
+      {
+        "path": "female_06_01.vta",
+        "present": true
+      },
+      {
+        "path": "female_06_anims/ragdoll.smd",
+        "present": true
+      },
+      {
+        "path": "female_06_physics.smd",
+        "present": true
+      }
+    ],
+    "external_animation_models": [
+      "humans/female_shared.mdl",
+      "humans/female_ss.mdl",
+      "humans/female_gestures.mdl",
+      "humans/female_postures.mdl",
+      "f_anm.mdl",
+      "f_shd.mdl",
+      "f_gst.mdl",
+      "f_pst.mdl"
+    ],
+    "eyeballs": [
+      {
+        "name": "eye_right",
+        "bone": "ValveBiped.Bip01_Head1",
+        "position_su": [
+          -1.278,
+          -3.616,
+          65.066015
+        ],
+        "material": "eyeball_r"
+      },
+      {
+        "name": "eye_left",
+        "bone": "ValveBiped.Bip01_Head1",
+        "position_su": [
+          1.282,
+          -3.616,
+          65.064016
+        ],
+        "material": "eyeball_l"
+      }
+    ],
+    "attachments_raw": [
+      "eyes\" \"ValveBiped.Bip01_Head1\" 2.66 -4.29 0.04 rotate 0 -80.1 -90",
+      "mouth\" \"ValveBiped.Bip01_Head1\" 0.1 -5.7 0 rotate 0 -80 -90",
+      "chest\" \"ValveBiped.Bip01_Spine2\" 4 4 0 rotate 0 95 90",
+      "forward\" \"ValveBiped.forward\" 0 0 0 rotate 0 0 0",
+      "anim_attachment_RH\" \"ValveBiped.Anim_Attachment_RH\" 0 0 0 rotate -90 -90 0",
+      "anim_attachment_LH\" \"ValveBiped.Anim_Attachment_LH\" 0 0 0 rotate -90 -90 0"
+    ],
+    "definebone_count": 70,
+    "procedural_bones_files": [],
+    "joint_constraints": 54,
+    "default_smds": [
+      "female_06.smd",
+      "blank.smd",
+      "blank_2.smd",
+      "f_skirt_pumps.smd",
+      "f_epaulette_1.smd",
+      "f_ribbons_2.smd",
+      "f_collar_badges.smd",
+      "f_hands.smd",
+      "f_tunic.smd"
+    ],
+    "default_assembly_bounds_su": [
+      [
+        -21.533859,
+        -6.261673,
+        -0.225619
+      ],
+      [
+        21.50231,
+        5.2631,
+        69.599495
+      ]
+    ],
+    "default_assembly_height_m": 1.7735578956,
+    "default_assembly_triangle_count": 6800,
+    "default_has_head": true
+  },
+  {
+    "qc": "female_07.qc",
+    "sha256": "63c3bd0f078cb8c363c1a8c2422a4c56786755d96d5e81656dcb99a95508df12",
+    "modelname": "lt_c\\sci_fi\\humans/Female_07.mdl",
+    "heads": [
+      {
+        "name": "female_07",
+        "smd": "female_07.smd"
+      }
+    ],
+    "bodygroups": [
+      {
+        "name": "Hair",
+        "choices": [
+          "blank.smd"
+        ]
+      },
+      {
+        "name": "Headset",
+        "choices": [
+          "blank_2.smd",
+          "f01_headset_in.smd",
+          "f01_headset_out.smd",
+          "f01_headset_holo.smd"
+        ]
+      },
+      {
+        "name": "Pants",
+        "choices": [
+          "f_skirt_pumps_black.smd",
+          "f_skirt_boots_black.smd",
+          "f_pants_in_boots.smd",
+          "f_pants.smd"
+        ]
+      },
+      {
+        "name": "Epaulettes",
+        "choices": [
+          "f_epaulette_3.smd",
+          "f_epaulette_2.smd",
+          "f_epaulette_4.smd",
+          "f_epaulette_6.smd",
+          "f_epaulette_0.smd",
+          "blank_3.smd"
+        ]
+      },
+      {
+        "name": "Ribbons",
+        "choices": [
+          "f_ribbons_big.smd",
+          "f_ribbons.smd",
+          "blank_4.smd"
+        ]
+      },
+      {
+        "name": "Collar",
+        "choices": [
+          "f_collar_badges.smd",
+          "blank_5.smd"
+        ]
+      },
+      {
+        "name": "hands",
+        "choices": [
+          "f_hands_black.smd",
+          "f_hands_gloves.smd"
+        ]
+      },
+      {
+        "name": "Tunic",
+        "choices": [
+          "f_tunic.smd"
+        ]
+      }
+    ],
+    "bodygroup_cartesian_state_count": 1152,
+    "skin_families": [
+      [
+        "headset_hologram",
+        "eve_skirt",
+        "pants",
+        "female_gloves",
+        "female_tunic",
+        "beret"
+      ],
+      [
+        "headset_hologram_blr",
+        "eve_skirt_2",
+        "pants_2",
+        "female_gloves",
+        "female_tunic_2",
+        "beret"
+      ],
+      [
+        "headset_hologram",
+        "eve_skirt_3",
+        "pants_3",
+        "female_gloves_white",
+        "female_tunic_3",
+        "beret_3"
+      ]
+    ],
+    "cdmaterials": [
+      "models\\lt_c\\sci_fi\\humans\\shared\\",
+      "models\\lt_c\\sci_fi\\humans\\citizens\\",
+      "models\\lt_c\\sci_fi\\humans\\female\\"
+    ],
+    "dependencies": [
+      {
+        "path": "blank.smd",
+        "present": true
+      },
+      {
+        "path": "blank_2.smd",
+        "present": true
+      },
+      {
+        "path": "blank_3.smd",
+        "present": true
+      },
+      {
+        "path": "blank_4.smd",
+        "present": true
+      },
+      {
+        "path": "blank_5.smd",
+        "present": true
+      },
+      {
+        "path": "f01_headset_holo.smd",
+        "present": true
+      },
+      {
+        "path": "f01_headset_in.smd",
+        "present": true
+      },
+      {
+        "path": "f01_headset_out.smd",
+        "present": true
+      },
+      {
+        "path": "f_collar_badges.smd",
+        "present": true
+      },
+      {
+        "path": "f_epaulette_0.smd",
+        "present": true
+      },
+      {
+        "path": "f_epaulette_2.smd",
+        "present": true
+      },
+      {
+        "path": "f_epaulette_3.smd",
+        "present": true
+      },
+      {
+        "path": "f_epaulette_4.smd",
+        "present": true
+      },
+      {
+        "path": "f_epaulette_6.smd",
+        "present": true
+      },
+      {
+        "path": "f_hands_black.smd",
+        "present": true
+      },
+      {
+        "path": "f_hands_gloves.smd",
+        "present": true
+      },
+      {
+        "path": "f_pants.smd",
+        "present": true
+      },
+      {
+        "path": "f_pants_in_boots.smd",
+        "present": true
+      },
+      {
+        "path": "f_ribbons.smd",
+        "present": true
+      },
+      {
+        "path": "f_ribbons_big.smd",
+        "present": true
+      },
+      {
+        "path": "f_skirt_boots_black.smd",
+        "present": true
+      },
+      {
+        "path": "f_skirt_pumps_black.smd",
+        "present": true
+      },
+      {
+        "path": "f_tunic.smd",
+        "present": true
+      },
+      {
+        "path": "female_07.smd",
+        "present": true
+      },
+      {
+        "path": "female_07_01.vta",
+        "present": true
+      },
+      {
+        "path": "female_07_anims/ragdoll.smd",
+        "present": true
+      },
+      {
+        "path": "female_07_physics.smd",
+        "present": true
+      }
+    ],
+    "external_animation_models": [
+      "humans/female_shared.mdl",
+      "humans/female_ss.mdl",
+      "humans/female_gestures.mdl",
+      "humans/female_postures.mdl",
+      "f_anm.mdl",
+      "f_shd.mdl",
+      "f_gst.mdl",
+      "f_pst.mdl"
+    ],
+    "eyeballs": [
+      {
+        "name": "eye_right",
+        "bone": "ValveBiped.Bip01_Head1",
+        "position_su": [
+          -1.184,
+          -3.901,
+          64.938017
+        ],
+        "material": "eyeball_r_black"
+      },
+      {
+        "name": "eye_left",
+        "bone": "ValveBiped.Bip01_Head1",
+        "position_su": [
+          1.177,
+          -3.901,
+          64.980016
+        ],
+        "material": "eyeball_l_black"
+      }
+    ],
+    "attachments_raw": [
+      "eyes\" \"ValveBiped.Bip01_Head1\" 2.66 -4.29 0.04 rotate 0 -80.1 -90",
+      "mouth\" \"ValveBiped.Bip01_Head1\" 0.1 -5.7 0 rotate 0 -80 -90",
+      "chest\" \"ValveBiped.Bip01_Spine2\" 4 4 0 rotate 0 95 90",
+      "forward\" \"ValveBiped.forward\" 0 0 0 rotate 0 0 0",
+      "anim_attachment_RH\" \"ValveBiped.Anim_Attachment_RH\" 0 0 0 rotate -90 -90 0",
+      "anim_attachment_LH\" \"ValveBiped.Anim_Attachment_LH\" 0 0 0 rotate -90 -90 0"
+    ],
+    "definebone_count": 70,
+    "procedural_bones_files": [],
+    "joint_constraints": 54,
+    "default_smds": [
+      "female_07.smd",
+      "blank.smd",
+      "blank_2.smd",
+      "f_skirt_pumps_black.smd",
+      "f_epaulette_3.smd",
+      "f_ribbons_big.smd",
+      "f_collar_badges.smd",
+      "f_hands_black.smd",
+      "f_tunic.smd"
+    ],
+    "default_assembly_bounds_su": [
+      [
+        -21.533863,
+        -6.261672,
+        -0.225616
+      ],
+      [
+        21.502314,
+        5.2631,
+        69.361595
+      ]
+    ],
+    "default_assembly_height_m": 1.7675151593999998,
+    "default_assembly_triangle_count": 6843,
+    "default_has_head": true
+  },
+  {
+    "qc": "female_fang.qc",
+    "sha256": "0d5d60f933a50fc23b7db64de573b1223702b42accdbc28674d139cd058aad5a",
+    "modelname": "lt_c\\sci_fi\\humans\\female_Fang.mdl",
+    "heads": [
+      {
+        "name": "fang_scifi",
+        "smd": "fang_head.smd"
+      }
+    ],
+    "bodygroups": [
+      {
+        "name": "Hair",
+        "choices": [
+          "fang_hair.smd",
+          "fang_beret.smd",
+          "fang_beret_badge.smd"
+        ]
+      },
+      {
+        "name": "Headset",
+        "choices": [
+          "blank.smd",
+          "fang_headset_in.smd",
+          "fang_headset_out.smd",
+          "fang_headset_on.smd",
+          "fang_headset_holo.smd"
+        ]
+      },
+      {
+        "name": "Pants",
+        "choices": [
+          "f_skirt_pumps.smd",
+          "f_skirt_boots.smd",
+          "f_pants_in_boots.smd",
+          "f_pants.smd"
+        ]
+      },
+      {
+        "name": "Epaulettes",
+        "choices": [
+          "f_epaulette_1.smd",
+          "f_epaulette_2.smd",
+          "f_epaulette_0.smd",
+          "blank_2.smd"
+        ]
+      },
+      {
+        "name": "Ribbons",
+        "choices": [
+          "f_ribbons.smd",
+          "f_ribbons_big.smd",
+          "blank_3.smd"
+        ]
+      },
+      {
+        "name": "Collar",
+        "choices": [
+          "f_collar_badges.smd",
+          "blank_4.smd"
+        ]
+      },
+      {
+        "name": "hands",
+        "choices": [
+          "f_hands_fang.smd",
+          "f_hands_gloves.smd"
+        ]
+      },
+      {
+        "name": "Tunic",
+        "choices": [
+          "f_tunic.smd"
+        ]
+      }
+    ],
+    "bodygroup_cartesian_state_count": 2880,
+    "skin_families": [
+      [
+        "beret",
+        "headset_hologram",
+        "eve_skirt",
+        "pants",
+        "female_gloves",
+        "female_tunic"
+      ],
+      [
+        "beret",
+        "headset_hologram_blr",
+        "eve_skirt_2",
+        "pants_2",
+        "female_gloves",
+        "female_tunic_2"
+      ],
+      [
+        "beret_3",
+        "headset_hologram",
+        "eve_skirt_3",
+        "pants_3",
+        "female_gloves_white",
+        "female_tunic_3"
+      ]
+    ],
+    "cdmaterials": [
+      "models\\lt_c\\sci_fi\\humans\\female\\",
+      "models\\lt_c\\sci_fi\\humans\\fang\\",
+      "models\\lt_c\\sci_fi\\humans\\shared\\"
+    ],
+    "dependencies": [
+      {
+        "path": "blank.smd",
+        "present": true
+      },
+      {
+        "path": "blank_2.smd",
+        "present": true
+      },
+      {
+        "path": "blank_3.smd",
+        "present": true
+      },
+      {
+        "path": "blank_4.smd",
+        "present": true
+      },
+      {
+        "path": "f_collar_badges.smd",
+        "present": true
+      },
+      {
+        "path": "f_epaulette_0.smd",
+        "present": true
+      },
+      {
+        "path": "f_epaulette_1.smd",
+        "present": true
+      },
+      {
+        "path": "f_epaulette_2.smd",
+        "present": true
+      },
+      {
+        "path": "f_hands_fang.smd",
+        "present": true
+      },
+      {
+        "path": "f_hands_gloves.smd",
+        "present": true
+      },
+      {
+        "path": "f_pants.smd",
+        "present": true
+      },
+      {
+        "path": "f_pants_in_boots.smd",
+        "present": true
+      },
+      {
+        "path": "f_ribbons.smd",
+        "present": true
+      },
+      {
+        "path": "f_ribbons_big.smd",
+        "present": true
+      },
+      {
+        "path": "f_skirt_boots.smd",
+        "present": true
+      },
+      {
+        "path": "f_skirt_pumps.smd",
+        "present": true
+      },
+      {
+        "path": "f_tunic.smd",
+        "present": true
+      },
+      {
+        "path": "fang_beret.smd",
+        "present": true
+      },
+      {
+        "path": "fang_beret_badge.smd",
+        "present": true
+      },
+      {
+        "path": "fang_hair.smd",
+        "present": true
+      },
+      {
+        "path": "fang_head.smd",
+        "present": true
+      },
+      {
+        "path": "fang_headset_holo.smd",
+        "present": true
+      },
+      {
+        "path": "fang_headset_in.smd",
+        "present": true
+      },
+      {
+        "path": "fang_headset_on.smd",
+        "present": true
+      },
+      {
+        "path": "fang_headset_out.smd",
+        "present": true
+      },
+      {
+        "path": "female_fang_01.vta",
+        "present": true
+      },
+      {
+        "path": "female_fang_anims/ragdoll.smd",
+        "present": true
+      },
+      {
+        "path": "female_fang_physics.smd",
+        "present": true
+      }
+    ],
+    "external_animation_models": [
+      "humans/female_shared.mdl",
+      "humans/female_ss.mdl",
+      "humans/female_gestures.mdl",
+      "humans/female_postures.mdl",
+      "f_anm.mdl",
+      "f_shd.mdl",
+      "f_gst.mdl",
+      "f_pst.mdl"
+    ],
+    "eyeballs": [
+      {
+        "name": "eye_right",
+        "bone": "ValveBiped.Bip01_Head1",
+        "position_su": [
+          -1.23,
+          -3.126,
+          64.411016
+        ],
+        "material": "fang_eyeball_r"
+      },
+      {
+        "name": "eye_left",
+        "bone": "ValveBiped.Bip01_Head1",
+        "position_su": [
+          1.23,
+          -3.126,
+          64.411016
+        ],
+        "material": "fang_eyeball_l"
+      }
+    ],
+    "attachments_raw": [
+      "eyes\" \"ValveBiped.Bip01_Head1\" 5 -3 0 rotate 0 -90 0",
+      "forward\" \"ValveBiped.Bip01_Head1\" 1.5 5 0 rotate 0 110 -180",
+      "eyes\" \"ValveBiped.Bip01_Head1\" 2.66 -4.29 0.04 rotate 0 -80.1 -90",
+      "mouth\" \"ValveBiped.Bip01_Head1\" 0.1 -5.7 0 rotate 0 -80 -90",
+      "chest\" \"ValveBiped.Bip01_Spine2\" 4 4 0 rotate 0 95 90",
+      "forward\" \"ValveBiped.forward\" 0 0 0 rotate 0 0 0",
+      "anim_attachment_RH\" \"ValveBiped.Anim_Attachment_RH\" 0 0 0 rotate -90 -90 0",
+      "anim_attachment_LH\" \"ValveBiped.Anim_Attachment_LH\" 0 0 0 rotate -90 -90 0"
+    ],
+    "definebone_count": 70,
+    "procedural_bones_files": [],
+    "joint_constraints": 54,
+    "default_smds": [
+      "fang_head.smd",
+      "fang_hair.smd",
+      "blank.smd",
+      "f_skirt_pumps.smd",
+      "f_epaulette_1.smd",
+      "f_ribbons.smd",
+      "f_collar_badges.smd",
+      "f_hands_fang.smd",
+      "f_tunic.smd"
+    ],
+    "default_assembly_bounds_su": [
+      [
+        -21.533863,
+        -6.261673,
+        -0.225619
+      ],
+      [
+        21.502314,
+        5.2631,
+        69.649918
+      ]
+    ],
+    "default_assembly_height_m": 1.7748386397999998,
+    "default_assembly_triangle_count": 17973,
+    "default_has_head": true
+  },
+  {
+    "qc": "female_hawke.qc",
+    "sha256": "1467267e01fd478898a0cc549af30d3118f429d19962ddc385049314523f7277",
+    "modelname": "lt_c\\sci_fi\\humans\\female_hawke.mdl",
+    "heads": [
+      {
+        "name": "hawke_scifi",
+        "smd": "hawke_head.smd"
+      }
+    ],
+    "bodygroups": [
+      {
+        "name": "Hair",
+        "choices": [
+          "hawke_hair.smd",
+          "hawke_beret.smd",
+          "hawke_beret_badge.smd"
+        ]
+      },
+      {
+        "name": "Headset",
+        "choices": [
+          "blank.smd",
+          "fang_headset_in.smd",
+          "fang_headset_out.smd",
+          "fang_headset_on.smd",
+          "fang_headset_holo.smd"
+        ]
+      },
+      {
+        "name": "Pants",
+        "choices": [
+          "f_skirt_pumps.smd",
+          "f_skirt_boots.smd",
+          "f_pants_in_boots.smd",
+          "f_pants.smd"
+        ]
+      },
+      {
+        "name": "Epaulettes",
+        "choices": [
+          "f_epaulette_3.smd",
+          "f_epaulette_5.smd",
+          "f_epaulette_0.smd",
+          "blank_2.smd"
+        ]
+      },
+      {
+        "name": "Ribbons",
+        "choices": [
+          "f_ribbons_big.smd",
+          "f_ribbons.smd",
+          "blank_3.smd"
+        ]
+      },
+      {
+        "name": "Collar",
+        "choices": [
+          "f_collar_badges.smd",
+          "blank_4.smd"
+        ]
+      },
+      {
+        "name": "hands",
+        "choices": [
+          "f_hands.smd",
+          "f_hands_gloves.smd"
+        ]
+      },
+      {
+        "name": "Tunic",
+        "choices": [
+          "f_tunic.smd"
+        ]
+      }
+    ],
+    "bodygroup_cartesian_state_count": 2880,
+    "skin_families": [
+      [
+        "beret",
+        "eve_skirt",
+        "pants",
+        "female_gloves",
+        "female_tunic"
+      ],
+      [
+        "beret",
+        "eve_skirt_2",
+        "pants_2",
+        "female_gloves",
+        "female_tunic_2"
+      ],
+      [
+        "beret_3",
+        "eve_skirt_3",
+        "pants_3",
+        "female_gloves_white",
+        "female_tunic_3"
+      ]
+    ],
+    "cdmaterials": [
+      "models\\lt_c\\sci_fi\\humans\\female\\",
+      "models\\lt_c\\sci_fi\\humans\\hawke\\",
+      "models\\lt_c\\sci_fi\\humans\\shared\\"
+    ],
+    "dependencies": [
+      {
+        "path": "blank.smd",
+        "present": true
+      },
+      {
+        "path": "blank_2.smd",
+        "present": true
+      },
+      {
+        "path": "blank_3.smd",
+        "present": true
+      },
+      {
+        "path": "blank_4.smd",
+        "present": true
+      },
+      {
+        "path": "f_collar_badges.smd",
+        "present": true
+      },
+      {
+        "path": "f_epaulette_0.smd",
+        "present": true
+      },
+      {
+        "path": "f_epaulette_3.smd",
+        "present": true
+      },
+      {
+        "path": "f_epaulette_5.smd",
+        "present": true
+      },
+      {
+        "path": "f_hands.smd",
+        "present": true
+      },
+      {
+        "path": "f_hands_gloves.smd",
+        "present": true
+      },
+      {
+        "path": "f_pants.smd",
+        "present": true
+      },
+      {
+        "path": "f_pants_in_boots.smd",
+        "present": true
+      },
+      {
+        "path": "f_ribbons.smd",
+        "present": true
+      },
+      {
+        "path": "f_ribbons_big.smd",
+        "present": true
+      },
+      {
+        "path": "f_skirt_boots.smd",
+        "present": true
+      },
+      {
+        "path": "f_skirt_pumps.smd",
+        "present": true
+      },
+      {
+        "path": "f_tunic.smd",
+        "present": true
+      },
+      {
+        "path": "fang_headset_holo.smd",
+        "present": true
+      },
+      {
+        "path": "fang_headset_in.smd",
+        "present": true
+      },
+      {
+        "path": "fang_headset_on.smd",
+        "present": true
+      },
+      {
+        "path": "fang_headset_out.smd",
+        "present": true
+      },
+      {
+        "path": "female_hawke_01.vta",
+        "present": true
+      },
+      {
+        "path": "female_hawke_anims/ragdoll.smd",
+        "present": true
+      },
+      {
+        "path": "female_hawke_physics.smd",
+        "present": true
+      },
+      {
+        "path": "hawke_beret.smd",
+        "present": true
+      },
+      {
+        "path": "hawke_beret_badge.smd",
+        "present": true
+      },
+      {
+        "path": "hawke_hair.smd",
+        "present": true
+      },
+      {
+        "path": "hawke_head.smd",
+        "present": true
+      }
+    ],
+    "external_animation_models": [
+      "humans/female_shared.mdl",
+      "humans/female_ss.mdl",
+      "humans/female_gestures.mdl",
+      "humans/female_postures.mdl",
+      "f_anm.mdl",
+      "f_shd.mdl",
+      "f_gst.mdl",
+      "f_pst.mdl"
+    ],
+    "eyeballs": [
+      {
+        "name": "eye_right",
+        "bone": "ValveBiped.Bip01_Head1",
+        "position_su": [
+          -1.22,
+          -2.72,
+          64.397016
+        ],
+        "material": "hawke_eyeball_r"
+      },
+      {
+        "name": "eye_left",
+        "bone": "ValveBiped.Bip01_Head1",
+        "position_su": [
+          1.22,
+          -2.72,
+          64.397016
+        ],
+        "material": "hawke_eyeball_l"
+      }
+    ],
+    "attachments_raw": [
+      "eyes\" \"ValveBiped.Bip01_Head1\" 5 -3 0 rotate 0 -90 0",
+      "forward\" \"ValveBiped.Bip01_Head1\" 1.5 5 0 rotate 0 110 -180",
+      "eyes\" \"ValveBiped.Bip01_Head1\" 2.66 -4.29 0.04 rotate 0 -80.1 -90",
+      "mouth\" \"ValveBiped.Bip01_Head1\" 0.1 -5.7 0 rotate 0 -80 -90",
+      "chest\" \"ValveBiped.Bip01_Spine2\" 4 4 0 rotate 0 95 90",
+      "forward\" \"ValveBiped.forward\" 0 0 0 rotate 0 0 0",
+      "anim_attachment_RH\" \"ValveBiped.Anim_Attachment_RH\" 0 0 0 rotate -90 -90 0",
+      "anim_attachment_LH\" \"ValveBiped.Anim_Attachment_LH\" 0 0 0 rotate -90 -90 0"
+    ],
+    "definebone_count": 70,
+    "procedural_bones_files": [],
+    "joint_constraints": 54,
+    "default_smds": [
+      "hawke_head.smd",
+      "hawke_hair.smd",
+      "blank.smd",
+      "f_skirt_pumps.smd",
+      "f_epaulette_3.smd",
+      "f_ribbons_big.smd",
+      "f_collar_badges.smd",
+      "f_hands.smd",
+      "f_tunic.smd"
+    ],
+    "default_assembly_bounds_su": [
+      [
+        -21.533859,
+        -6.261673,
+        -0.225619
+      ],
+      [
+        21.50231,
+        5.2631,
+        69.900215
+      ]
+    ],
+    "default_assembly_height_m": 1.7811961835999999,
+    "default_assembly_triangle_count": 13309,
+    "default_has_head": true
+  },
+  {
+    "qc": "female_rochelle.qc",
+    "sha256": "e57cb5341807492209277b9fb95db11721fbe92b107f7d9f3ff3ea331d5d4252",
+    "modelname": "lt_c\\sci_fi\\humans\\female_rochelle.mdl",
+    "heads": [
+      {
+        "name": "rochelle_scifi",
+        "smd": "rochelle_head.smd"
+      }
+    ],
+    "bodygroups": [
+      {
+        "name": "beret",
+        "choices": [
+          "blank.smd",
+          "rochelle_beret.smd",
+          "rochelle_beret_badge.smd"
+        ]
+      },
+      {
+        "name": "Headset",
+        "choices": [
+          "blank_2.smd",
+          "rochelle_headset_in.smd",
+          "rochelle_headset_out.smd",
+          "rochelle_headset_holo.smd"
+        ]
+      },
+      {
+        "name": "Pants",
+        "choices": [
+          "f_skirt_pumps_black.smd",
+          "f_skirt_boots_black.smd",
+          "f_pants_in_boots.smd",
+          "f_pants.smd"
+        ]
+      },
+      {
+        "name": "Epaulettes",
+        "choices": [
+          "f_epaulette_2.smd",
+          "f_epaulette_3.smd",
+          "f_epaulette_0.smd",
+          "blank_3.smd"
+        ]
+      },
+      {
+        "name": "Ribbons",
+        "choices": [
+          "f_ribbons.smd",
+          "f_ribbons_big.smd",
+          "blank_4.smd"
+        ]
+      },
+      {
+        "name": "Collar",
+        "choices": [
+          "f_collar_badges.smd",
+          "blank_5.smd"
+        ]
+      },
+      {
+        "name": "hands",
+        "choices": [
+          "f_hands_black.smd",
+          "f_hands_gloves.smd"
+        ]
+      },
+      {
+        "name": "Tunic",
+        "choices": [
+          "f_tunic.smd"
+        ]
+      }
+    ],
+    "bodygroup_cartesian_state_count": 2304,
+    "skin_families": [
+      [
+        "beret",
+        "headset_hologram",
+        "eve_skirt",
+        "pants",
+        "female_gloves",
+        "female_tunic"
+      ],
+      [
+        "beret",
+        "headset_hologram_blr",
+        "eve_skirt_2",
+        "pants_2",
+        "female_gloves",
+        "female_tunic_2"
+      ],
+      [
+        "beret_3",
+        "headset_hologram",
+        "eve_skirt_3",
+        "pants_3",
+        "female_gloves_white",
+        "female_tunic_3"
+      ]
+    ],
+    "cdmaterials": [
+      "models\\lt_c\\sci_fi\\humans\\female\\",
+      "models\\lt_c\\sci_fi\\humans\\l4d\\",
+      "models\\lt_c\\sci_fi\\humans\\shared\\"
+    ],
+    "dependencies": [
+      {
+        "path": "blank.smd",
+        "present": true
+      },
+      {
+        "path": "blank_2.smd",
+        "present": true
+      },
+      {
+        "path": "blank_3.smd",
+        "present": true
+      },
+      {
+        "path": "blank_4.smd",
+        "present": true
+      },
+      {
+        "path": "blank_5.smd",
+        "present": true
+      },
+      {
+        "path": "f_collar_badges.smd",
+        "present": true
+      },
+      {
+        "path": "f_epaulette_0.smd",
+        "present": true
+      },
+      {
+        "path": "f_epaulette_2.smd",
+        "present": true
+      },
+      {
+        "path": "f_epaulette_3.smd",
+        "present": true
+      },
+      {
+        "path": "f_hands_black.smd",
+        "present": true
+      },
+      {
+        "path": "f_hands_gloves.smd",
+        "present": true
+      },
+      {
+        "path": "f_pants.smd",
+        "present": true
+      },
+      {
+        "path": "f_pants_in_boots.smd",
+        "present": true
+      },
+      {
+        "path": "f_ribbons.smd",
+        "present": true
+      },
+      {
+        "path": "f_ribbons_big.smd",
+        "present": true
+      },
+      {
+        "path": "f_skirt_boots_black.smd",
+        "present": true
+      },
+      {
+        "path": "f_skirt_pumps_black.smd",
+        "present": true
+      },
+      {
+        "path": "f_tunic.smd",
+        "present": true
+      },
+      {
+        "path": "female_rochelle_01.vta",
+        "present": true
+      },
+      {
+        "path": "female_rochelle_anims/ragdoll.smd",
+        "present": true
+      },
+      {
+        "path": "female_rochelle_physics.smd",
+        "present": true
+      },
+      {
+        "path": "rochelle_beret.smd",
+        "present": true
+      },
+      {
+        "path": "rochelle_beret_badge.smd",
+        "present": true
+      },
+      {
+        "path": "rochelle_head.smd",
+        "present": true
+      },
+      {
+        "path": "rochelle_headset_holo.smd",
+        "present": true
+      },
+      {
+        "path": "rochelle_headset_in.smd",
+        "present": true
+      },
+      {
+        "path": "rochelle_headset_out.smd",
+        "present": true
+      }
+    ],
+    "external_animation_models": [
+      "humans/female_shared.mdl",
+      "humans/female_ss.mdl",
+      "humans/female_gestures.mdl",
+      "humans/female_postures.mdl",
+      "f_anm.mdl",
+      "f_shd.mdl",
+      "f_gst.mdl",
+      "f_pst.mdl"
+    ],
+    "eyeballs": [
+      {
+        "name": "eye_right",
+        "bone": "ValveBiped.Bip01_Head1",
+        "position_su": [
+          -1.26,
+          -2.815996,
+          65.021002
+        ],
+        "material": "producer_eyeball_r"
+      },
+      {
+        "name": "eye_left",
+        "bone": "ValveBiped.Bip01_Head1",
+        "position_su": [
+          1.26,
+          -2.815997,
+          65.021002
+        ],
+        "material": "producer_eyeball_l"
+      }
+    ],
+    "attachments_raw": [
+      "eyes\" \"ValveBiped.Bip01_Head1\" 2.66 -4.29 0.04 rotate 0 -80.1 -90",
+      "mouth\" \"ValveBiped.Bip01_Head1\" 0.1 -5.7 0 rotate 0 -80 -90",
+      "chest\" \"ValveBiped.Bip01_Spine2\" 4 4 0 rotate 0 95 90",
+      "forward\" \"ValveBiped.forward\" 0 0 0 rotate 0 0 0",
+      "anim_attachment_RH\" \"ValveBiped.Anim_Attachment_RH\" 0 0 0 rotate -90 -90 0",
+      "anim_attachment_LH\" \"ValveBiped.Anim_Attachment_LH\" 0 0 0 rotate -90 -90 0"
+    ],
+    "definebone_count": 70,
+    "procedural_bones_files": [],
+    "joint_constraints": 54,
+    "default_smds": [
+      "rochelle_head.smd",
+      "blank.smd",
+      "blank_2.smd",
+      "f_skirt_pumps_black.smd",
+      "f_epaulette_2.smd",
+      "f_ribbons.smd",
+      "f_collar_badges.smd",
+      "f_hands_black.smd",
+      "f_tunic.smd"
+    ],
+    "default_assembly_bounds_su": [
+      [
+        -21.533863,
+        -6.261672,
+        -0.225616
+      ],
+      [
+        21.502314,
+        9.526006,
+        69.807495
+      ]
+    ],
+    "default_assembly_height_m": 1.7788410194000002,
+    "default_assembly_triangle_count": 12232,
+    "default_has_head": true
+  },
+  {
+    "qc": "female_wraith.qc",
+    "sha256": "12ca7f2f2449727d4a5c52100b571aa5283343658fc1e705725010b36f3d2b7b",
+    "modelname": "lt_c\\sci_fi\\humans\\female_wraith.mdl",
+    "heads": [
+      {
+        "name": "wraith_scifi",
+        "smd": "wraith_head.smd"
+      }
+    ],
+    "bodygroups": [
+      {
+        "name": "Hair",
+        "choices": [
+          "wraith_hair.smd",
+          "wraith_beret.smd",
+          "wraith_beret_badge.smd"
+        ]
+      },
+      {
+        "name": "Pants",
+        "choices": [
+          "f_skirt_pumps.smd",
+          "f_skirt_boots.smd",
+          "f_pants_in_boots.smd",
+          "f_pants.smd"
+        ]
+      },
+      {
+        "name": "Epaulettes",
+        "choices": [
+          "f_epaulette_2.smd",
+          "f_epaulette_3.smd",
+          "f_epaulette_0.smd",
+          "blank.smd"
+        ]
+      },
+      {
+        "name": "Ribbons",
+        "choices": [
+          "f_ribbons_2.smd",
+          "f_ribbons_big_2.smd",
+          "blank_2.smd"
+        ]
+      },
+      {
+        "name": "Headset",
+        "choices": [
+          "blank_3.smd",
+          "wraith_headset_in.smd",
+          "wraith_headset_out.smd",
+          "wraith_headset_on.smd",
+          "wraith_headset_holo.smd"
+        ]
+      },
+      {
+        "name": "Collar",
+        "choices": [
+          "f_collar_badges.smd",
+          "blank_4.smd"
+        ]
+      },
+      {
+        "name": "hands",
+        "choices": [
+          "f_hands.smd",
+          "f_hands_gloves.smd"
+        ]
+      },
+      {
+        "name": "Tunic",
+        "choices": [
+          "f_tunic.smd"
+        ]
+      }
+    ],
+    "bodygroup_cartesian_state_count": 2880,
+    "skin_families": [
+      [
+        "beret",
+        "eve_skirt",
+        "pants",
+        "headset_hologram",
+        "female_gloves",
+        "female_tunic"
+      ],
+      [
+        "beret",
+        "eve_skirt_2",
+        "pants_2",
+        "headset_hologram_blr",
+        "female_gloves",
+        "female_tunic_2"
+      ],
+      [
+        "beret_3",
+        "eve_skirt_3",
+        "pants_3",
+        "headset_hologram",
+        "female_gloves_white",
+        "female_tunic_3"
+      ]
+    ],
+    "cdmaterials": [
+      "models\\lt_c\\sci_fi\\humans\\female\\",
+      "models\\lt_c\\sci_fi\\humans\\wraith\\",
+      "models\\lt_c\\sci_fi\\humans\\shared\\"
+    ],
+    "dependencies": [
+      {
+        "path": "blank.smd",
+        "present": true
+      },
+      {
+        "path": "blank_2.smd",
+        "present": true
+      },
+      {
+        "path": "blank_3.smd",
+        "present": true
+      },
+      {
+        "path": "blank_4.smd",
+        "present": true
+      },
+      {
+        "path": "f_collar_badges.smd",
+        "present": true
+      },
+      {
+        "path": "f_epaulette_0.smd",
+        "present": true
+      },
+      {
+        "path": "f_epaulette_2.smd",
+        "present": true
+      },
+      {
+        "path": "f_epaulette_3.smd",
+        "present": true
+      },
+      {
+        "path": "f_hands.smd",
+        "present": true
+      },
+      {
+        "path": "f_hands_gloves.smd",
+        "present": true
+      },
+      {
+        "path": "f_pants.smd",
+        "present": true
+      },
+      {
+        "path": "f_pants_in_boots.smd",
+        "present": true
+      },
+      {
+        "path": "f_ribbons_2.smd",
+        "present": true
+      },
+      {
+        "path": "f_ribbons_big_2.smd",
+        "present": true
+      },
+      {
+        "path": "f_skirt_boots.smd",
+        "present": true
+      },
+      {
+        "path": "f_skirt_pumps.smd",
+        "present": true
+      },
+      {
+        "path": "f_tunic.smd",
+        "present": true
+      },
+      {
+        "path": "female_wraith_01.vta",
+        "present": true
+      },
+      {
+        "path": "female_wraith_anims/ragdoll.smd",
+        "present": true
+      },
+      {
+        "path": "female_wraith_physics.smd",
+        "present": true
+      },
+      {
+        "path": "wraith_beret.smd",
+        "present": true
+      },
+      {
+        "path": "wraith_beret_badge.smd",
+        "present": true
+      },
+      {
+        "path": "wraith_hair.smd",
+        "present": true
+      },
+      {
+        "path": "wraith_head.smd",
+        "present": true
+      },
+      {
+        "path": "wraith_headset_holo.smd",
+        "present": true
+      },
+      {
+        "path": "wraith_headset_in.smd",
+        "present": true
+      },
+      {
+        "path": "wraith_headset_on.smd",
+        "present": true
+      },
+      {
+        "path": "wraith_headset_out.smd",
+        "present": true
+      }
+    ],
+    "external_animation_models": [
+      "humans/female_shared.mdl",
+      "humans/female_ss.mdl",
+      "humans/female_gestures.mdl",
+      "humans/female_postures.mdl",
+      "f_anm.mdl",
+      "f_shd.mdl",
+      "f_gst.mdl",
+      "f_pst.mdl"
+    ],
+    "eyeballs": [
+      {
+        "name": "eye_right",
+        "bone": "ValveBiped.Bip01_Head1",
+        "position_su": [
+          -1.288,
+          -3.031001,
+          64.433018
+        ],
+        "material": "eyeball_r_blue"
+      },
+      {
+        "name": "eye_left",
+        "bone": "ValveBiped.Bip01_Head1",
+        "position_su": [
+          1.134,
+          -3.031001,
+          64.433018
+        ],
+        "material": "eyeball_l_blue"
+      }
+    ],
+    "attachments_raw": [
+      "eyes\" \"ValveBiped.Bip01_Head1\" 5 -3 0 rotate 0 -90 0",
+      "forward\" \"ValveBiped.Bip01_Head1\" 1.5 5 0 rotate 0 110 -180",
+      "eyes\" \"ValveBiped.Bip01_Head1\" 2.66 -4.29 0.04 rotate 0 -80.1 -90",
+      "mouth\" \"ValveBiped.Bip01_Head1\" 0.1 -5.7 0 rotate 0 -80 -90",
+      "chest\" \"ValveBiped.Bip01_Spine2\" 4 4 0 rotate 0 95 90",
+      "forward\" \"ValveBiped.forward\" 0 0 0 rotate 0 0 0",
+      "anim_attachment_RH\" \"ValveBiped.Anim_Attachment_RH\" 0 0 0 rotate -90 -90 0",
+      "anim_attachment_LH\" \"ValveBiped.Anim_Attachment_LH\" 0 0 0 rotate -90 -90 0"
+    ],
+    "definebone_count": 70,
+    "procedural_bones_files": [],
+    "joint_constraints": 54,
+    "default_smds": [
+      "wraith_head.smd",
+      "wraith_hair.smd",
+      "f_skirt_pumps.smd",
+      "f_epaulette_2.smd",
+      "f_ribbons_2.smd",
+      "blank_3.smd",
+      "f_collar_badges.smd",
+      "f_hands.smd",
+      "f_tunic.smd"
+    ],
+    "default_assembly_bounds_su": [
+      [
+        -21.533859,
+        -6.261673,
+        -0.225619
+      ],
+      [
+        21.50231,
+        8.520402,
+        69.590584
+      ]
+    ],
+    "default_assembly_height_m": 1.7733315562,
+    "default_assembly_triangle_count": 7906,
+    "default_has_head": true
+  },
+  {
+    "qc": "female_zoey.qc",
+    "sha256": "bd8a255a13e6dc9fa0f6bcee0ef3c16b191be87b64efa4252a255a7f95fade47",
+    "modelname": "lt_c\\sci_fi\\humans\\female_zoey.mdl",
+    "heads": [
+      {
+        "name": "zoey_scifi",
+        "smd": "zoey_head.smd"
+      }
+    ],
+    "bodygroups": [
+      {
+        "name": "Beret",
+        "choices": [
+          "blank.smd",
+          "zoey_beret.smd",
+          "zoey_beret_badge.smd"
+        ]
+      },
+      {
+        "name": "Headset",
+        "choices": [
+          "blank_2.smd",
+          "zoey_headset_in.smd",
+          "zoey_headset_out.smd",
+          "zoey_headset_holo.smd"
+        ]
+      },
+      {
+        "name": "Pants",
+        "choices": [
+          "f_skirt_pumps.smd",
+          "f_skirt_boots.smd",
+          "f_pants_in_boots.smd",
+          "f_pants.smd"
+        ]
+      },
+      {
+        "name": "Epaulettes",
+        "choices": [
+          "f_epaulette_1.smd",
+          "f_epaulette_2.smd",
+          "f_epaulette_3.smd",
+          "f_epaulette_0.smd",
+          "blank_3.smd"
+        ]
+      },
+      {
+        "name": "Ribbons",
+        "choices": [
+          "f_ribbons_big.smd",
+          "f_ribbons.smd",
+          "blank_4.smd"
+        ]
+      },
+      {
+        "name": "Collar",
+        "choices": [
+          "f_collar_badges.smd",
+          "blank_5.smd"
+        ]
+      },
+      {
+        "name": "hands",
+        "choices": [
+          "f_hands.smd",
+          "f_hands_gloves.smd"
+        ]
+      },
+      {
+        "name": "Tunic",
+        "choices": [
+          "f_tunic.smd"
+        ]
+      }
+    ],
+    "bodygroup_cartesian_state_count": 2880,
+    "skin_families": [
+      [
+        "beret",
+        "eve_skirt",
+        "pants",
+        "female_gloves",
+        "female_tunic"
+      ],
+      [
+        "beret",
+        "eve_skirt_2",
+        "pants_2",
+        "female_gloves",
+        "female_tunic_2"
+      ],
+      [
+        "beret_3",
+        "eve_skirt_3",
+        "pants_3",
+        "female_gloves_white",
+        "female_tunic_3"
+      ]
+    ],
+    "cdmaterials": [
+      "models\\lt_c\\sci_fi\\humans\\female\\",
+      "models\\lt_c\\sci_fi\\humans\\l4d\\",
+      "models\\lt_c\\sci_fi\\humans\\shared\\"
+    ],
+    "dependencies": [
+      {
+        "path": "blank.smd",
+        "present": true
+      },
+      {
+        "path": "blank_2.smd",
+        "present": true
+      },
+      {
+        "path": "blank_3.smd",
+        "present": true
+      },
+      {
+        "path": "blank_4.smd",
+        "present": true
+      },
+      {
+        "path": "blank_5.smd",
+        "present": true
+      },
+      {
+        "path": "f_collar_badges.smd",
+        "present": true
+      },
+      {
+        "path": "f_epaulette_0.smd",
+        "present": true
+      },
+      {
+        "path": "f_epaulette_1.smd",
+        "present": true
+      },
+      {
+        "path": "f_epaulette_2.smd",
+        "present": true
+      },
+      {
+        "path": "f_epaulette_3.smd",
+        "present": true
+      },
+      {
+        "path": "f_hands.smd",
+        "present": true
+      },
+      {
+        "path": "f_hands_gloves.smd",
+        "present": true
+      },
+      {
+        "path": "f_pants.smd",
+        "present": true
+      },
+      {
+        "path": "f_pants_in_boots.smd",
+        "present": true
+      },
+      {
+        "path": "f_ribbons.smd",
+        "present": true
+      },
+      {
+        "path": "f_ribbons_big.smd",
+        "present": true
+      },
+      {
+        "path": "f_skirt_boots.smd",
+        "present": true
+      },
+      {
+        "path": "f_skirt_pumps.smd",
+        "present": true
+      },
+      {
+        "path": "f_tunic.smd",
+        "present": true
+      },
+      {
+        "path": "female_zoey_01.vta",
+        "present": true
+      },
+      {
+        "path": "female_zoey_anims/ragdoll.smd",
+        "present": true
+      },
+      {
+        "path": "female_zoey_physics.smd",
+        "present": true
+      },
+      {
+        "path": "zoey_beret.smd",
+        "present": true
+      },
+      {
+        "path": "zoey_beret_badge.smd",
+        "present": true
+      },
+      {
+        "path": "zoey_head.smd",
+        "present": true
+      },
+      {
+        "path": "zoey_headset_holo.smd",
+        "present": true
+      },
+      {
+        "path": "zoey_headset_in.smd",
+        "present": true
+      },
+      {
+        "path": "zoey_headset_out.smd",
+        "present": true
+      }
+    ],
+    "external_animation_models": [
+      "humans/female_shared.mdl",
+      "humans/female_ss.mdl",
+      "humans/female_gestures.mdl",
+      "humans/female_postures.mdl",
+      "f_anm.mdl",
+      "f_shd.mdl",
+      "f_gst.mdl",
+      "f_pst.mdl"
+    ],
+    "eyeballs": [
+      {
+        "name": "eye_right",
+        "bone": "ValveBiped.Bip01_Head1",
+        "position_su": [
+          -1.11,
+          -2.806977,
+          64.889032
+        ],
+        "material": "teenangst_eyeball_r"
+      },
+      {
+        "name": "eye_left",
+        "bone": "ValveBiped.Bip01_Head1",
+        "position_su": [
+          1.11,
+          -2.806978,
+          64.889032
+        ],
+        "material": "teenangst_eyeball_l"
+      }
+    ],
+    "attachments_raw": [
+      "eyes\" \"ValveBiped.Bip01_Head1\" 2.66 -4.29 0.04 rotate 0 -80.1 -90",
+      "mouth\" \"ValveBiped.Bip01_Head1\" 0.1 -5.7 0 rotate 0 -80 -90",
+      "chest\" \"ValveBiped.Bip01_Spine2\" 4 4 0 rotate 0 95 90",
+      "forward\" \"ValveBiped.forward\" 0 0 0 rotate 0 0 0",
+      "anim_attachment_RH\" \"ValveBiped.Anim_Attachment_RH\" 0 0 0 rotate -90 -90 0",
+      "anim_attachment_LH\" \"ValveBiped.Anim_Attachment_LH\" 0 0 0 rotate -90 -90 0"
+    ],
+    "definebone_count": 70,
+    "procedural_bones_files": [],
+    "joint_constraints": 54,
+    "default_smds": [
+      "zoey_head.smd",
+      "blank.smd",
+      "blank_2.smd",
+      "f_skirt_pumps.smd",
+      "f_epaulette_1.smd",
+      "f_ribbons_big.smd",
+      "f_collar_badges.smd",
+      "f_hands.smd",
+      "f_tunic.smd"
+    ],
+    "default_assembly_bounds_su": [
+      [
+        -21.533859,
+        -6.261673,
+        -0.225619
+      ],
+      [
+        21.50231,
+        7.181706,
+        69.899399
+      ]
+    ],
+    "default_assembly_height_m": 1.7811754571999998,
+    "default_assembly_triangle_count": 10292,
+    "default_has_head": true
+  }
+]

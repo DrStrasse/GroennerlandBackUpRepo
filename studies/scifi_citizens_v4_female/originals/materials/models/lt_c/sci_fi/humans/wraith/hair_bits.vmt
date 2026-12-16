@@ -1,0 +1,15 @@
+"vertexlitGeneric"
+{
+	"$baseTexture" "Models\LT_C\sci_fi\humans\wraith/hair_bits_3"
+	$ambientocclusion 0
+	"$alphatest" 1
+	"$model" 1
+	"$nocull" 1
+	"$halflambert" 1
+	"$bumpmap"	"Models\LT_C\sci_fi\humans\wraith/hair_bits_3_normal"
+
+	"$phong" 				"1"
+	"$phongexponenttexture" 	"Models\LT_C\sci_fi\humans\wraith/hair_bits_3_exp"
+	"$phongboost"			"1.25"
+	"$phongfresnelranges"		"[.05 .1 .2]"
+}

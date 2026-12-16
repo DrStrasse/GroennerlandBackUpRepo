@@ -1,0 +1,1087 @@
+[
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/citizens/chau_facemap.vmt",
+    "sha256": "1f185f5639bbfa70067821108100e69edd4ea00a79474e0c9936815d569d613b",
+    "shader": "VertexLitGeneric",
+    "parameters": {
+      "$basetexture": "models\\lt_c\\sci_fi\\humans\\citizens\\chau_facemap",
+      "$bumpmap": "models\\lt_c\\sci_fi\\humans\\citizens\\chau_facemap_n"
+    }
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/citizens/joey_facemap.vmt",
+    "sha256": "348179a0f3ca7d8bb3dbd1dba5ce64e0779df4f9286b80221d26e0275e633e87",
+    "shader": "VertexLitGeneric",
+    "parameters": {
+      "$basetexture": "Models\\LT_C\\sci_fi\\humans\\citizens\\joey_facemap",
+      "$bumpmap": "Models\\LT_C\\sci_fi\\humans\\citizens\\joey_facemap_n",
+      "$phongfresnelranges": "[0.2 .85 30]",
+      "$phongalbedotint": "1"
+    }
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/citizens/kanisha_cylmap.vmt",
+    "sha256": "07333fc2f91d2f848f54e9a1ec21ee6544ee702963641bb1f8102af728cbdba9",
+    "shader": "VertexLitGeneric",
+    "parameters": {
+      "$basetexture": "models\\lt_c\\sci_fi\\humans\\citizens/kanisha_cylmap",
+      "$bumpmap": "models\\lt_c\\sci_fi\\humans\\citizens/kanisha_cylmap_n"
+    }
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/citizens/kim_facemap.vmt",
+    "sha256": "eeaadafe718d54358ee266ac604fc53e3460098697238ce2df35d86a4b7f8aa8",
+    "shader": "VertexLitGeneric",
+    "parameters": {
+      "$basetexture": "models\\lt_c\\sci_fi\\humans\\citizens\\kim_facemap",
+      "$bumpmap": "models\\lt_c\\sci_fi\\humans\\citizens\\kim_facemap_n"
+    }
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/citizens/lakeetra_facemap.vmt",
+    "sha256": "c5ae46673dc657ec53841c416b73c3d27a3ef9364be40c202eae877b64548c8f",
+    "shader": "VertexLitGeneric",
+    "parameters": {
+      "$basetexture": "models\\lt_c\\sci_fi\\humans\\citizens\\lakeetra_facemap",
+      "$bumpmap": "models\\lt_c\\sci_fi\\humans\\citizens\\lakeetra_facemap_n",
+      "$rimlight": "0",
+      "$rimlightexponent": "15",
+      "$rimlightboost": "0.2"
+    }
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/citizens/naomi_facemap.vmt",
+    "sha256": "bf9863b47a83ae04de49b54256f9bd44913a7e650008b91df2ab599ea22087f6",
+    "shader": "VertexLitGeneric",
+    "parameters": {
+      "$basetexture": "models\\lt_c\\sci_fi\\humans\\citizens\\naomi_facemap",
+      "$bumpmap": "models\\lt_c\\sci_fi\\humans\\citizens\\naomi_facemap_n"
+    }
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/fang/fang_eyeball_l.vmt",
+    "sha256": "e4b6b6f5c439f1c4e39871bfeb0bf4320788d0368ff67fbad00a1f5bf932fdb1",
+    "shader": "EyeRefract",
+    "parameters": {
+      "$iris": "models/lt_c/sci_fi/humans/shared\\eye-iris-green",
+      "$ambientoccltexture": "models/lt_c/sci_fi/humans/shared\\survivor_eye_ao",
+      "$corneatexture": "engine\\eye-cornea",
+      "$envmap": "models/lt_c/sci_fi/humans/shared\\eye-reflection-cubemap-",
+      "$eyeballradius": "0.5",
+      "$ambientocclcolor": "[.7 .7 .7]",
+      "$dilation": "0.5",
+      "$parallaxstrength": "0.25",
+      "$corneabumpstrength": "1.0",
+      "$ambientocclusion": "1",
+      "$halflambert": "1",
+      "$nodecal": "1",
+      "$raytracesphere": "1",
+      "$spheretexkillcombo": "0"
+    }
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/fang/fang_eyeball_r.vmt",
+    "sha256": "00eab07e4fa563abec0859b415291d29debbac60590bf221846943d68e8c37d6",
+    "shader": "EyeRefract",
+    "parameters": {
+      "$iris": "models/lt_c/sci_fi/humans/shared\\eye-iris-green",
+      "$ambientoccltexture": "models/lt_c/sci_fi/humans/shared\\survivor_eye_ao",
+      "$corneatexture": "engine\\eye-cornea",
+      "$envmap": "models/lt_c/sci_fi/humans/shared\\eye-reflection-cubemap-",
+      "$eyeballradius": "0.5",
+      "$ambientocclcolor": "[.7 .7 .7]",
+      "$dilation": "0.5",
+      "$parallaxstrength": "0.25",
+      "$corneabumpstrength": "1.0",
+      "$ambientocclusion": "1",
+      "$halflambert": "1",
+      "$nodecal": "1"
+    }
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/fang/fang_eyelashes.vmt",
+    "sha256": "22bab4f7bebfafff67e76cbda8b04f7c8a28db11888f4babd49c466fbb6d46ed",
+    "shader": "VertexLitGeneric",
+    "parameters": {}
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/fang/fang_hair_alpha.vmt",
+    "sha256": "7790f258327fb0b6b60f4160690829901b26060613c5f6c9fdd27342a535e3a6",
+    "shader": "VertexLitGeneric",
+    "parameters": {}
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/fang/fang_hair_trans.vmt",
+    "sha256": "9dc34a3b821f5e5631e9c4a5cd9c9713a46fe541e19b7fd24ca153d187d5ab83",
+    "shader": "VertexLitGeneric",
+    "parameters": {}
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/fang/fang_hands.vmt",
+    "sha256": "aa297b3c0c543a75c53a625a29616d790ebc4b901eed465304cca1614ef216c2",
+    "shader": "VertexLitGeneric",
+    "parameters": {
+      "$basetexture": "Models\\LT_C\\sci_fi\\humans\\fang/fang_hands",
+      "$bumpmap": "Models\\LT_C\\sci_fi\\humans\\female/female_hands_n",
+      "$halflambert": "1",
+      "$detail": "Models\\LT_C\\sci_fi\\humans\\shared/Detail_Skin"
+    }
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/fang/fang_skin.vmt",
+    "sha256": "70e761f94a8a28412f9f6d322e626d8c06bdec4ca9bbd8236157bfddf4350664",
+    "shader": "VertexLitGeneric",
+    "parameters": {
+      "$detail": "Models\\LT_C\\sci_fi\\humans\\shared/Detail_Skin"
+    }
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/female/eve_boots.vmt",
+    "sha256": "64a71ee9b1cef361b9a26ef65451d5a02a655765d1041d5219717e7449939083",
+    "shader": "VertexLitGeneric",
+    "parameters": {
+      "$basetexture": "Models\\LT_C\\sci_fi\\humans\\female/eve_boots",
+      "$bumpmap": "Models\\LT_C\\sci_fi\\humans\\female/eve_boots_n",
+      "$halflambert": "1",
+      "$envmap": "env_cubemap",
+      "$envmaptint": "[ .7 .7 1 ]",
+      "$envmapsaturation": ".01",
+      "$envmapcontrast": "0.1",
+      "$envmapfresnel": "1",
+      "$phong": "1",
+      "$phongexponenttexture": "Models\\LT_C\\sci_fi\\humans\\female/female_tunic_exp",
+      "$phongboost": "1",
+      "$phongfresnelranges": "[ .3 1.2 8]",
+      "$phongalbedotint": "1",
+      "$rimlight": "1",
+      "$rimlightexponent": "8",
+      "$rimlightboost": ".3",
+      "$rimmask": "1"
+    }
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/female/eve_skirt.vmt",
+    "sha256": "b812486c350dc3378b82b0e607e22091e32bcf79abf258da5fb599db91529665",
+    "shader": "VertexLitGeneric",
+    "parameters": {
+      "$basetexture": "Models\\LT_C\\sci_fi\\humans\\female/eve_skirt",
+      "$bumpmap": "Models\\LT_C\\sci_fi\\humans\\female/eve_skirt_n",
+      "$halflambert": "1",
+      "$nocull": "1",
+      "$blendtintbybasealpha": "1",
+      "$phong": "1",
+      "$phongboost": ".8",
+      "$phongfresnelranges": "[ .3 1.2 8]",
+      "$phongalbedotint": "1"
+    }
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/female/eve_skirt_2.vmt",
+    "sha256": "14ee781de07d9141c506b873d4307bc7f375538007ba83f8130393200baa7024",
+    "shader": "VertexLitGeneric",
+    "parameters": {
+      "$basetexture": "Models\\LT_C\\sci_fi\\humans\\female/eve_skirt_2",
+      "$bumpmap": "Models\\LT_C\\sci_fi\\humans\\female/eve_skirt_n",
+      "$halflambert": "1",
+      "$nocull": "1",
+      "$blendtintbybasealpha": "1",
+      "$phong": "1",
+      "$phongboost": ".8",
+      "$phongfresnelranges": "[ .3 1.2 8]",
+      "$phongalbedotint": "1"
+    }
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/female/eve_skirt_3.vmt",
+    "sha256": "51141f29c05ff687a11576c9b76d6fcaf0679bfc7db1a6bc292e45215041cab0",
+    "shader": "VertexLitGeneric",
+    "parameters": {
+      "$basetexture": "Models\\LT_C\\sci_fi\\humans\\female/eve_skirt_3",
+      "$bumpmap": "Models\\LT_C\\sci_fi\\humans\\female/eve_skirt_n",
+      "$halflambert": "1",
+      "$nocull": "1",
+      "$envmap": "env_cubemap",
+      "$envmaptint": "[ 0.5 0.4 0 ]",
+      "$phong": "1",
+      "$phongboost": ".8",
+      "$phongfresnelranges": "[ .3 1.2 8]",
+      "$phongalbedotint": "1"
+    }
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/female/female_gloves.vmt",
+    "sha256": "5a663eecfb2b32514a0494907c5cd01ff92631dcf7d075d744fddff4fe0175f1",
+    "shader": "VertexLitGeneric",
+    "parameters": {
+      "$basetexture": "Models\\LT_C\\sci_fi\\humans\\female/female_gloves",
+      "$bumpmap": "Models\\LT_C\\sci_fi\\humans\\female/female_gloves_n",
+      "$halflambert": "1",
+      "$envmap": "env_cubemap",
+      "$envmaptint": "[ .03 .03 .05 ]",
+      "$envmapsaturation": ".01",
+      "$envmapcontrast": "0.1",
+      "$envmapfresnel": "1",
+      "$phong": "1",
+      "$phongexponenttexture": "Models\\LT_C\\sci_fi\\humans\\female/female_tunic_exp",
+      "$phongboost": ".7",
+      "$phongfresnelranges": "[ .3 1.2 8]",
+      "$phongalbedotint": "1"
+    }
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/female/female_gloves_white.vmt",
+    "sha256": "3251e6661b325ad809188ed14b0f6b18a80109937b8150c04c0f771f7618a138",
+    "shader": "VertexLitGeneric",
+    "parameters": {
+      "$basetexture": "Models\\LT_C\\sci_fi\\humans\\female/female_gloves_white",
+      "$bumpmap": "Models\\LT_C\\sci_fi\\humans\\female/female_gloves_n",
+      "$halflambert": "1",
+      "$phong": "1",
+      "$phongboost": ".7",
+      "$phongfresnelranges": "[ .3 1.2 8]"
+    }
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/female/female_hands.vmt",
+    "sha256": "154097070f9ec03885de6f802f9994cbaf13bd8bfdc6c2479596bb35d4e741cc",
+    "shader": "VertexLitGeneric",
+    "parameters": {
+      "$basetexture": "Models\\LT_C\\sci_fi\\humans\\female/female_hands",
+      "$bumpmap": "Models\\LT_C\\sci_fi\\humans\\female/female_hands_n",
+      "$halflambert": "1",
+      "$detail": "Models\\LT_C\\sci_fi\\humans\\shared/Detail_Skin"
+    }
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/female/female_hands_black.vmt",
+    "sha256": "78b7932ba464942e325c07ae8902fd6a8b5ce7360cc7c8174e8963f450cfc50b",
+    "shader": "VertexLitGeneric",
+    "parameters": {
+      "$basetexture": "Models\\LT_C\\sci_fi\\humans\\female/female_hands_black",
+      "$bumpmap": "Models\\LT_C\\sci_fi\\humans\\female/female_hands_n",
+      "$halflambert": "1",
+      "$detail": "Models\\LT_C\\sci_fi\\humans\\shared/Detail_Skin"
+    }
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/female/female_tunic.vmt",
+    "sha256": "dd7384ff18354536698142465113d7c78174becc77e62a84c7dec71e6d84fa57",
+    "shader": "VertexLitGeneric",
+    "parameters": {
+      "$basetexture": "Models\\LT_C\\sci_fi\\humans\\female/female_tunic",
+      "$bumpmap": "Models\\LT_C\\sci_fi\\humans\\female/female_tunic_n",
+      "$halflambert": "1",
+      "$nocull": "1",
+      "$blendtintbybasealpha": "1",
+      "$envmap": "env_cubemap",
+      "$envmaptint": "[ 0.05 0.05 0.1 ]",
+      "$envmapsaturation": ".01",
+      "$envmapcontrast": "0.1",
+      "$envmapfresnel": "1",
+      "$phong": "1",
+      "$phongexponenttexture": "Models\\LT_C\\sci_fi\\humans\\female/female_tunic_exp",
+      "$phongboost": ".8",
+      "$phongfresnelranges": "[ .3 1.2 8]",
+      "$phongalbedotint": "1",
+      "$rimlight": "1",
+      "$rimlightexponent": "8",
+      "$rimlightboost": ".3",
+      "$rimmask": "1"
+    }
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/female/female_tunic_2.vmt",
+    "sha256": "5a4f754b716236436e755ffa132ad9ed4bd4276dd732f21926f2dae1eddb58a9",
+    "shader": "VertexLitGeneric",
+    "parameters": {
+      "$basetexture": "Models\\LT_C\\sci_fi\\humans\\female/female_tunic_2",
+      "$bumpmap": "Models\\LT_C\\sci_fi\\humans\\female/female_tunic_n",
+      "$halflambert": "1",
+      "$nocull": "1",
+      "$blendtintbybasealpha": "1",
+      "$envmap": "env_cubemap",
+      "$envmaptint": "[ 0.05 0.05 0.1 ]",
+      "$envmapsaturation": ".01",
+      "$envmapcontrast": "0.1",
+      "$envmapfresnel": "1",
+      "$phong": "1",
+      "$phongexponenttexture": "Models\\LT_C\\sci_fi\\humans\\female/female_tunic_exp",
+      "$phongboost": ".8",
+      "$phongfresnelranges": "[ .3 1.2 8]",
+      "$phongalbedotint": "1",
+      "$rimlight": "1",
+      "$rimlightexponent": "8",
+      "$rimlightboost": ".3",
+      "$rimmask": "1"
+    }
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/female/female_tunic_3.vmt",
+    "sha256": "1cc1a02b03f1610919bfd747a9c158ddedef6954d9a0bb54edd7361ed5373a48",
+    "shader": "VertexLitGeneric",
+    "parameters": {
+      "$basetexture": "Models\\LT_C\\sci_fi\\humans\\female/female_tunic_3",
+      "$bumpmap": "Models\\LT_C\\sci_fi\\humans\\female/female_tunic_3_n",
+      "$halflambert": "1",
+      "$nocull": "1",
+      "$envmap": "env_cubemap",
+      "$envmaptint": "[ 0.5 0.4 0 ]",
+      "$envmapsaturation": ".01",
+      "$envmapcontrast": "0.1",
+      "$envmapfresnel": "1",
+      "$phong": "1",
+      "$phongexponenttexture": "Models\\LT_C\\sci_fi\\humans\\female/pants_exp",
+      "$phongboost": ".8",
+      "$phongfresnelranges": "[ .3 1.2 8]",
+      "$phongalbedotint": "1",
+      "$rimlight": "1",
+      "$rimlightexponent": "8",
+      "$rimlightboost": ".3",
+      "$rimmask": "1"
+    }
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/female/hair.vmt",
+    "sha256": "26def287a979a8aa3a2e9f71e167f0aa0d3c6c91975a129628d62d17b70fb6ff",
+    "shader": "vertexlitgeneric",
+    "parameters": {
+      "$phongfresnelranges": "[0.5 0.35 0.9]",
+      "$phongtint": "[ 0.20 0.13 0.10 ]",
+      "$phongwarptexture": "models\\lt_c\\sci_fi\\humans\\shared/phongwarp_hair"
+    }
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/female/hair_black.vmt",
+    "sha256": "e03cb0339358606ede468343152f06567239d13111e6339464d873dab7d6f29f",
+    "shader": "vertexlitgeneric",
+    "parameters": {
+      "$phongfresnelranges": "[0.5 0.35 0.9]",
+      "$phongtint": "[ 0.20 0.13 0.10 ]",
+      "$phongwarptexture": "models\\lt_c\\sci_fi\\humans\\shared/phongwarp_hair"
+    }
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/female/hair_trans.vmt",
+    "sha256": "c820c5add94163551075d62608cfb3e9955d889c05c298087584df0e0a5fb294",
+    "shader": "vertexlitgeneric",
+    "parameters": {
+      "$phongfresnelranges": "[0.5 0.35 0.9]",
+      "$phongtint": "[ 0.20 0.13 0.10 ]",
+      "$phongwarptexture": "models\\lt_c\\sci_fi\\humans/shared\\phongwarp_hair"
+    }
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/female/pants.vmt",
+    "sha256": "ccb1226b1de34bc75277bf5f721c0cf6ae5a6357381fe5681b5ff9e924b7beeb",
+    "shader": "VertexLitGeneric",
+    "parameters": {
+      "$basetexture": "Models\\LT_C\\sci_fi\\humans\\female/pants",
+      "$bumpmap": "Models\\LT_C\\sci_fi\\humans\\female/pants_n",
+      "$halflambert": "1",
+      "$nocull": "1",
+      "$envmap": "env_cubemap",
+      "$envmaptint": "[ 0.05 0.05 0.1 ]",
+      "$envmapsaturation": ".01",
+      "$envmapcontrast": "0.1",
+      "$envmapfresnel": "1",
+      "$phong": "1",
+      "$phongexponenttexture": "Models\\LT_C\\sci_fi\\humans\\female/pants_exp",
+      "$phongboost": ".8",
+      "$phongfresnelranges": "[ .3 1.2 8]",
+      "$phongalbedotint": "1",
+      "$rimlight": "1",
+      "$rimlightexponent": "8",
+      "$rimlightboost": ".3",
+      "$rimmask": "1"
+    }
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/female/pants_2.vmt",
+    "sha256": "6311cf23e988d2aa1c8eb6847ad43492b514078d843c760c75669f850b0b6896",
+    "shader": "VertexLitGeneric",
+    "parameters": {
+      "$basetexture": "Models\\LT_C\\sci_fi\\humans\\female/pants_2",
+      "$bumpmap": "Models\\LT_C\\sci_fi\\humans\\female/pants_n",
+      "$halflambert": "1",
+      "$nocull": "1",
+      "$envmap": "env_cubemap",
+      "$envmaptint": "[ 0.05 0.05 0.1 ]",
+      "$envmapsaturation": ".01",
+      "$envmapcontrast": "0.1",
+      "$envmapfresnel": "1",
+      "$phong": "1",
+      "$phongexponenttexture": "Models\\LT_C\\sci_fi\\humans\\female/pants_exp",
+      "$phongboost": ".8",
+      "$phongfresnelranges": "[ .3 1.2 8]",
+      "$phongalbedotint": "1",
+      "$rimlight": "1",
+      "$rimlightexponent": "8",
+      "$rimlightboost": ".3",
+      "$rimmask": "1"
+    }
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/female/pants_3.vmt",
+    "sha256": "de83ad14d25d35d44a421cc94cd344897c72e944fbba57d0e5d49836e8293f91",
+    "shader": "VertexLitGeneric",
+    "parameters": {
+      "$basetexture": "Models\\LT_C\\sci_fi\\humans\\female/pants_3",
+      "$bumpmap": "Models\\LT_C\\sci_fi\\humans\\female/pants_3_n",
+      "$halflambert": "1",
+      "$nocull": "1",
+      "$envmap": "env_cubemap",
+      "$envmaptint": "[ 0.5 0.4 0 ]",
+      "$envmapsaturation": ".01",
+      "$envmapcontrast": "0.1",
+      "$envmapfresnel": "1",
+      "$phong": "1",
+      "$phongexponenttexture": "Models\\LT_C\\sci_fi\\humans\\female/pants_exp",
+      "$phongboost": ".8",
+      "$phongfresnelranges": "[ .3 1.2 8]",
+      "$phongalbedotint": "1",
+      "$rimlight": "1",
+      "$rimlightexponent": "8",
+      "$rimlightboost": ".3",
+      "$rimmask": "1"
+    }
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/female/shoes.vmt",
+    "sha256": "af54e52bd4e1f2d85c0ed89cbd1b0406c8c9700c1e9d97c0f1bc3a892b3fe77a",
+    "shader": "VertexlitGeneric",
+    "parameters": {
+      "$basetexture": "Models\\LT_C\\sci_fi\\humans\\female/shoes",
+      "$bumpmap": "Models\\LT_C\\sci_fi\\humans\\female/shoes_n",
+      "$nocull": "1",
+      "$envmap": "env_cubemap",
+      "$envmaptint": "[ .5 .5 .5 ]",
+      "$envmapsaturation": ".01",
+      "$envmapcontrast": "0.1",
+      "$envmapfresnel": "1"
+    }
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/female/skirt.vmt",
+    "sha256": "3027da9f145279d34906c3872ef8a79d3b3a6aff6e24045b2aca4dc827663deb",
+    "shader": "VertexLitGeneric",
+    "parameters": {
+      "$basetexture": "Models\\LT_C\\sci_fi\\humans\\female/skirt",
+      "$bumpmap": "Models\\LT_C\\sci_fi\\humans\\female/skirt_n",
+      "$nocull": "1"
+    }
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/female/skirt_black.vmt",
+    "sha256": "4a2309ffef08d17b40a542593d8b1049d96424afef189a34476322974b27a754",
+    "shader": "VertexLitGeneric",
+    "parameters": {
+      "$basetexture": "Models\\LT_C\\sci_fi\\humans\\female/skirt_black",
+      "$bumpmap": "Models\\LT_C\\sci_fi\\humans\\female/skirt_n",
+      "$nocull": "1"
+    }
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/hawke/hawke_eyeball_l.vmt",
+    "sha256": "fa44fba86bf2503a1ec42ac486326445abf9a81e6315298cbd19e9719fe1525b",
+    "shader": "EyeRefract",
+    "parameters": {
+      "$iris": "models/characters\\Security_Suit_Fem\\hawke\\hawke_iris",
+      "$ambientoccltexture": "models/lt_c/sci_fi/humans/shared\\survivor_eye_ao",
+      "$corneatexture": "engine\\eye-cornea",
+      "$envmap": "models/lt_c/sci_fi/humans/shared\\eye-reflection-cubemap-",
+      "$basetexture": "models/characters\\Security_Suit_Fem\\shared\\eyeball_base",
+      "$nodecal": "1"
+    }
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/hawke/hawke_eyeball_r.vmt",
+    "sha256": "f50b75ab3137579e9548638f8089b445d6292d7f863ad1448300b0a02437e2ad",
+    "shader": "EyeRefract",
+    "parameters": {
+      "$iris": "models/characters\\Security_Suit_Fem\\hawke\\hawke_iris",
+      "$ambientoccltexture": "models/lt_c/sci_fi/humans/shared\\survivor_eye_ao",
+      "$corneatexture": "engine\\eye-cornea",
+      "$envmap": "models/lt_c/sci_fi/humans/shared\\eye-reflection-cubemap-",
+      "$basetexture": "models/characters\\Security_Suit_Fem\\shared\\eyeball_base",
+      "$nodecal": "1"
+    }
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/hawke/hawke_eyelashes.vmt",
+    "sha256": "b0e8f32a4c184fb420b5358952d90f3d49b1c5cfbb8a45a084aaaf172e7a340b",
+    "shader": "VertexLitGeneric",
+    "parameters": {}
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/hawke/hawke_face.vmt",
+    "sha256": "e40e51a41e2a33dcc1c3ddeaacca96ecfeb1f1d0aee7fef92d9850be674915f6",
+    "shader": "VertexLitGeneric",
+    "parameters": {
+      "$detail": "Models\\LT_C\\sci_fi\\humans\\shared/Detail_Skin"
+    }
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/hawke/hawke_hair_alpha.vmt",
+    "sha256": "83533d99e5d03a93d1cf8d4443848a026c20036b3212de5181b8df168cee8e70",
+    "shader": "VertexLitGeneric",
+    "parameters": {}
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/hawke/hawke_hair_trans.vmt",
+    "sha256": "5ea8e8f203c323af5207435033163d41940bf4b03e9c029543de34ee5b89caec",
+    "shader": "VertexLitGeneric",
+    "parameters": {}
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/l4d/producer_eyeball_l.vmt",
+    "sha256": "f0bd283ca523b09908532233f92bf205b51a7b658658286f8d8397c97928a71a",
+    "shader": "EyeRefract",
+    "parameters": {
+      "$iris": "models/lt_c/sci_fi/humans/shared\\eye-iris-brown",
+      "$ambientoccltexture": "models/lt_c/sci_fi/humans/shared\\eyeball_l_ambient",
+      "$envmap": "models/lt_c/sci_fi/humans/shared/eye-reflection-cubemap-",
+      "$corneatexture": "Engine/eye-cornea",
+      "$eyeballradius": "0.5",
+      "$ambientocclcolor": "[0.36 0.25 0.2]",
+      "$dilation": "0.5",
+      "$parallaxstrength": "0.25",
+      "$corneabumpstrength": "1.0",
+      "$ambientocclusion": "1",
+      "$halflambert": "1",
+      "$nodecal": "1",
+      "$raytracesphere": "1",
+      "$spheretexkillcombo": "0"
+    }
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/l4d/producer_eyeball_r.vmt",
+    "sha256": "7fac2077771374eb9407ad91b08678356d42ed5c47848f3830210ae484140c38",
+    "shader": "EyeRefract",
+    "parameters": {
+      "$iris": "models/lt_c/sci_fi/humans/shared\\eye-iris-brown",
+      "$ambientoccltexture": "models/lt_c/sci_fi/humans/shared\\eyeball_r_ambient",
+      "$envmap": "models/lt_c/sci_fi/humans/shared/eye-reflection-cubemap-",
+      "$corneatexture": "Engine/eye-cornea",
+      "$eyeballradius": "0.5",
+      "$ambientocclcolor": "[0.36 0.25 0.2]",
+      "$dilation": "0.5",
+      "$parallaxstrength": "0.25",
+      "$corneabumpstrength": "1.0",
+      "$ambientocclusion": "1",
+      "$halflambert": "1",
+      "$nodecal": "1",
+      "$raytracesphere": "1",
+      "$spheretexkillcombo": "0"
+    }
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/l4d/producer_hair.vmt",
+    "sha256": "74c6986be6e8a31383e86089cb0cdfbf938ced234070f174bcd37794cd127d30",
+    "shader": "VertexLitGeneric",
+    "parameters": {}
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/l4d/producer_head.vmt",
+    "sha256": "91428f9d661c68d13e3fc8b082dbad99367c11f300bdec22c2cb592752c79980",
+    "shader": "vertexlitgeneric",
+    "parameters": {}
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/l4d/teenangst_eyeball_l.vmt",
+    "sha256": "3b90d5421f9935aa08079aee89942692078403f9a528c927e75d4fcb6b97dd0b",
+    "shader": "EyeRefract",
+    "parameters": {
+      "$eyeballradius": "0.8",
+      "$ambientocclcolor": "[0.36 0.25 0.2]",
+      "$dilation": "0.5",
+      "$parallaxstrength": "0.25",
+      "$corneabumpstrength": "1.0",
+      "$ambientocclusion": "1",
+      "$halflambert": "1",
+      "$nodecal": "1",
+      "$raytracesphere": "1",
+      "$spheretexkillcombo": "0",
+      "$basetexture": "models/Humans/Male/eyeball_r",
+      "$iris": "models/Humans/Male/pupil_r"
+    }
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/l4d/teenangst_eyeball_r.vmt",
+    "sha256": "3b90d5421f9935aa08079aee89942692078403f9a528c927e75d4fcb6b97dd0b",
+    "shader": "EyeRefract",
+    "parameters": {
+      "$eyeballradius": "0.8",
+      "$ambientocclcolor": "[0.36 0.25 0.2]",
+      "$dilation": "0.5",
+      "$parallaxstrength": "0.25",
+      "$corneabumpstrength": "1.0",
+      "$ambientocclusion": "1",
+      "$halflambert": "1",
+      "$nodecal": "1",
+      "$raytracesphere": "1",
+      "$spheretexkillcombo": "0",
+      "$basetexture": "models/Humans/Male/eyeball_r",
+      "$iris": "models/Humans/Male/pupil_r"
+    }
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/l4d/zoey_hair.vmt",
+    "sha256": "3489f3136880997753d9fd3d851bd718dc5438a3e0f5690e63d11a36ff295a9d",
+    "shader": "vertexlitgeneric",
+    "parameters": {}
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/l4d/zoey_head.vmt",
+    "sha256": "62b9d15d0bada7a022f7cd94c66ee12dda87b128a309bbf174a15d5eb97d845a",
+    "shader": "vertexlitgeneric",
+    "parameters": {}
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/shared/beret.vmt",
+    "sha256": "7e81652d7e00afaa6469ea9569bcfec3d806ffb923c5fad900fa2bdd49e6c708",
+    "shader": "VertexLitGeneric",
+    "parameters": {
+      "$basetexture": "models/lt_c/sci_fi/humans\\shared/beret",
+      "$bumpmap": "models/lt_c/sci_fi/humans\\shared/beret_n",
+      "$blendtintbybasealpha": "1",
+      "$envmap": "env_cubemap",
+      "$envmaptint": "[ 0.01 0.01 0.01 ]",
+      "$phong": "1",
+      "$phongexponent": "50",
+      "$phongboost": "1",
+      "$phongfresnelranges": "[.3 1 7]",
+      "$halflambert": "1"
+    }
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/shared/beret_3.vmt",
+    "sha256": "abe709a7e603bec7f46661c610e04ea6d30cf1b2bcd412a7527b983c4e47d7e7",
+    "shader": "VertexLitGeneric",
+    "parameters": {
+      "$basetexture": "models/lt_c/sci_fi/humans\\shared/beret_3",
+      "$bumpmap": "models/lt_c/sci_fi/humans\\shared/beret_n",
+      "$blendtintbybasealpha": "1",
+      "$envmap": "env_cubemap",
+      "$envmaptint": "[ 0.01 0.01 0.01 ]",
+      "$phong": "1",
+      "$phongexponent": "50",
+      "$phongboost": "1",
+      "$phongfresnelranges": "[.3 1 7]",
+      "$halflambert": "1"
+    }
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/shared/epaulette.vmt",
+    "sha256": "a24cd033e747ce3866009e994a04bbda56703b1f01e43a98f45861a535140cca",
+    "shader": "VertexLitGeneric",
+    "parameters": {
+      "$basetexture": "models/lt_c/sci_fi/humans/shared/epaulette",
+      "$bumpmap": "models/lt_c/sci_fi/humans/shared/epaulette_n",
+      "$halflambert": "1",
+      "$envmap": "env_cubemap",
+      "$envmaptint": "[ 1 1 1 ]",
+      "$envmapsaturation": ".01",
+      "$envmapfresnel": "1",
+      "$phong": "1",
+      "$phongexponenttexture": "models/lt_c/sci_fi/humans/ribbons_exp",
+      "$phongfresnelranges": "[ .3 1.2 8]",
+      "$phongalbedotint": "1"
+    }
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/shared/epaulette_1.vmt",
+    "sha256": "86fad0fa38fa1a60d766fae632523a960997cbffcd3c749ab4bf749680968400",
+    "shader": "VertexLitGeneric",
+    "parameters": {
+      "$basetexture": "models/lt_c/sci_fi/humans/shared/epaulette_1",
+      "$bumpmap": "models/lt_c/sci_fi/humans/shared/epaulette_n",
+      "$halflambert": "1",
+      "$envmap": "env_cubemap",
+      "$envmaptint": "[ 1 1 1 ]",
+      "$envmapsaturation": ".01",
+      "$envmapfresnel": "1",
+      "$phong": "1",
+      "$phongexponenttexture": "models/lt_c/sci_fi/humans/shared/ribbons_exp",
+      "$phongfresnelranges": "[ .3 1.2 8]",
+      "$phongalbedotint": "1"
+    }
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/shared/epaulette_2.vmt",
+    "sha256": "87ad5e28c213d29cbaa9c4e25d287bdfcb46a85bff7e6d6d1d60261a32e89c5b",
+    "shader": "VertexLitGeneric",
+    "parameters": {
+      "$basetexture": "models/lt_c/sci_fi/humans/shared/epaulette_2",
+      "$bumpmap": "models/lt_c/sci_fi/humans/shared/epaulette_n",
+      "$halflambert": "1",
+      "$envmap": "env_cubemap",
+      "$envmaptint": "[ 1 1 1 ]",
+      "$envmapsaturation": ".01",
+      "$envmapfresnel": "1",
+      "$phong": "1",
+      "$phongexponenttexture": "models/lt_c/sci_fi/humans/shared/ribbons_exp",
+      "$phongfresnelranges": "[ .3 1.2 8]",
+      "$phongalbedotint": "1"
+    }
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/shared/epaulette_3.vmt",
+    "sha256": "ae76e6f245ae4ad9933885c4f243cc4b1d124aac3abe1a5a50871857cb4fd1df",
+    "shader": "VertexLitGeneric",
+    "parameters": {
+      "$basetexture": "models/lt_c/sci_fi/humans/shared/epaulette_3",
+      "$bumpmap": "models/lt_c/sci_fi/humans/shared/epaulette_n",
+      "$halflambert": "1",
+      "$envmap": "env_cubemap",
+      "$envmaptint": "[ 1 1 1 ]",
+      "$envmapsaturation": ".01",
+      "$envmapfresnel": "1",
+      "$phong": "1",
+      "$phongexponenttexture": "models/lt_c/sci_fi/humans/shared/ribbons_exp",
+      "$phongfresnelranges": "[ .3 1.2 8]",
+      "$phongalbedotint": "1"
+    }
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/shared/epaulette_4.vmt",
+    "sha256": "c4a1ca5f36841545256088e3b685bd2fc1922b42d9f141bca5cbf149a6126d17",
+    "shader": "VertexLitGeneric",
+    "parameters": {
+      "$basetexture": "models/lt_c/sci_fi/humans/shared/epaulette_4",
+      "$bumpmap": "models/lt_c/sci_fi/humans/shared/epaulette_n",
+      "$halflambert": "1",
+      "$envmap": "env_cubemap",
+      "$envmaptint": "[ 1 1 1 ]",
+      "$envmapsaturation": ".01",
+      "$envmapfresnel": "1",
+      "$phong": "1",
+      "$phongexponenttexture": "models/lt_c/sci_fi/humans/shared/ribbons_exp",
+      "$phongfresnelranges": "[ .3 1.2 8]",
+      "$phongalbedotint": "1"
+    }
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/shared/epaulette_5.vmt",
+    "sha256": "f63e201298d738eb5358a2893858ccdc30a63eebc9e9ba98e3be04f32fcc2c93",
+    "shader": "VertexLitGeneric",
+    "parameters": {
+      "$basetexture": "models/lt_c/sci_fi/humans/shared/epaulette_5",
+      "$bumpmap": "models/lt_c/sci_fi/humans/shared/epaulette_n",
+      "$halflambert": "1",
+      "$envmap": "env_cubemap",
+      "$envmaptint": "[ 1 1 1 ]",
+      "$envmapsaturation": ".01",
+      "$envmapfresnel": "1",
+      "$phong": "1",
+      "$phongexponenttexture": "models/lt_c/sci_fi/humans/shared/ribbons_exp",
+      "$phongfresnelranges": "[ .3 1.2 8]",
+      "$phongalbedotint": "1"
+    }
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/shared/epaulette_6.vmt",
+    "sha256": "a9f1858dd5805a59ae96a3364d5cbd4cec19f3497bf2c877a7874dfbd1397010",
+    "shader": "VertexLitGeneric",
+    "parameters": {
+      "$basetexture": "models/lt_c/sci_fi/humans/shared/epaulette_6",
+      "$bumpmap": "models/lt_c/sci_fi/humans/shared/epaulette_n",
+      "$halflambert": "1",
+      "$envmap": "env_cubemap",
+      "$envmaptint": "[ 1 1 1 ]",
+      "$envmapsaturation": ".01",
+      "$envmapfresnel": "1",
+      "$phong": "1",
+      "$phongexponenttexture": "models/lt_c/sci_fi/humans/shared/ribbons_exp",
+      "$phongfresnelranges": "[ .3 1.2 8]",
+      "$phongalbedotint": "1"
+    }
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/shared/eyeball_l.vmt",
+    "sha256": "4841b5f0533aef988da95fe387274f3a9eae0f15b3ed524c2f3cbf9991ea7885",
+    "shader": "EyeRefract",
+    "parameters": {
+      "$iris": "models/lt_c/sci_fi/humans/shared\\eye-iris-lt",
+      "$ambientoccltexture": "models/lt_c/sci_fi/humans/shared\\eyeball_l_ambient",
+      "$envmap": "models/lt_c/sci_fi/humans/shared/eye-reflection-cubemap-",
+      "$corneatexture": "Engine/eye-cornea",
+      "$eyeballradius": "0.5",
+      "$ambientocclcolor": "[0.36 0.25 0.2]",
+      "$dilation": "0.5",
+      "$parallaxstrength": "0.25",
+      "$corneabumpstrength": "1.0",
+      "$ambientocclusion": "1",
+      "$halflambert": "1",
+      "$nodecal": "1",
+      "$raytracesphere": "1",
+      "$spheretexkillcombo": "0"
+    }
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/shared/eyeball_l_black.vmt",
+    "sha256": "fcb8ea5949a16e2d6e40c498aebc372e0a75d5b6748361826dd0b3334aeddbbb",
+    "shader": "EyeRefract",
+    "parameters": {
+      "$iris": "models/lt_c/sci_fi/humans/shared\\eye-iris-dk-brown",
+      "$ambientoccltexture": "models/lt_c/sci_fi/humans/shared\\eyeball_l_ambient",
+      "$envmap": "models/lt_c/sci_fi/humans/shared/eye-reflection-cubemap-",
+      "$corneatexture": "Engine/eye-cornea",
+      "$eyeballradius": "0.5",
+      "$ambientocclcolor": "[0.36 0.25 0.2]",
+      "$dilation": "0.5",
+      "$parallaxstrength": "0.25",
+      "$corneabumpstrength": "1.0",
+      "$ambientocclusion": "1",
+      "$halflambert": "1",
+      "$nodecal": "1",
+      "$raytracesphere": "1",
+      "$spheretexkillcombo": "0"
+    }
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/shared/eyeball_l_blue.vmt",
+    "sha256": "9f0556519d9d7975cfeac1351af64f151c339381dde25bac8830323adb8713f5",
+    "shader": "EyeRefract",
+    "parameters": {
+      "$iris": "models/lt_c/sci_fi/humans/shared\\eye-iris-blue",
+      "$ambientoccltexture": "models/lt_c/sci_fi/humans/shared\\eyeball_l_ambient",
+      "$envmap": "models/lt_c/sci_fi/humans/shared/eye-reflection-cubemap-",
+      "$corneatexture": "Engine/eye-cornea",
+      "$eyeballradius": "0.5",
+      "$ambientocclcolor": "[0.36 0.25 0.2]",
+      "$dilation": "0.5",
+      "$parallaxstrength": "0.25",
+      "$corneabumpstrength": "1.0",
+      "$ambientocclusion": "1",
+      "$halflambert": "1",
+      "$nodecal": "1",
+      "$raytracesphere": "1",
+      "$spheretexkillcombo": "0"
+    }
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/shared/eyeball_r.vmt",
+    "sha256": "494da4d755fe22ccdddcfd179f20d385e107ce269b4bd4f65c9856a24b9dbfc7",
+    "shader": "EyeRefract",
+    "parameters": {
+      "$iris": "models/lt_c/sci_fi/humans/shared\\eye-iris-lt",
+      "$ambientoccltexture": "models/lt_c/sci_fi/humans/shared\\eyeball_r_ambient",
+      "$envmap": "models/lt_c/sci_fi/humans/shared/eye-reflection-cubemap-",
+      "$corneatexture": "Engine/eye-cornea",
+      "$eyeballradius": "0.5",
+      "$ambientocclcolor": "[0.36 0.25 0.2]",
+      "$dilation": "0.5",
+      "$parallaxstrength": "0.25",
+      "$corneabumpstrength": "1.0",
+      "$ambientocclusion": "1",
+      "$halflambert": "1",
+      "$nodecal": "1",
+      "$raytracesphere": "1",
+      "$spheretexkillcombo": "0"
+    }
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/shared/eyeball_r_black.vmt",
+    "sha256": "18723501d8e57d1cdf5ef4ff3f2aaf971aefaa1b8c0687188f1a61545afbd571",
+    "shader": "EyeRefract",
+    "parameters": {
+      "$iris": "models/lt_c/sci_fi/humans/shared\\eye-iris-dk-brown",
+      "$ambientoccltexture": "models/lt_c/sci_fi/humans/shared\\eyeball_r_ambient",
+      "$envmap": "models/lt_c/sci_fi/humans/shared/eye-reflection-cubemap-",
+      "$corneatexture": "Engine/eye-cornea",
+      "$eyeballradius": "0.5",
+      "$ambientocclcolor": "[0.36 0.25 0.2]",
+      "$dilation": "0.5",
+      "$parallaxstrength": "0.25",
+      "$corneabumpstrength": "1.0",
+      "$ambientocclusion": "1",
+      "$halflambert": "1",
+      "$nodecal": "1",
+      "$raytracesphere": "1",
+      "$spheretexkillcombo": "0"
+    }
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/shared/eyeball_r_blue.vmt",
+    "sha256": "693aa1e08205451a66d04a89f14df26ebd25db2dca8dc7105564db125b430d36",
+    "shader": "EyeRefract",
+    "parameters": {
+      "$iris": "models/lt_c/sci_fi/humans/shared\\eye-iris-blue",
+      "$ambientoccltexture": "models/lt_c/sci_fi/humans/shared\\eyeball_r_ambient",
+      "$envmap": "models/lt_c/sci_fi/humans/shared/eye-reflection-cubemap-",
+      "$corneatexture": "Engine/eye-cornea",
+      "$eyeballradius": "0.5",
+      "$ambientocclcolor": "[0.36 0.25 0.2]",
+      "$dilation": "0.5",
+      "$parallaxstrength": "0.25",
+      "$corneabumpstrength": "1.0",
+      "$ambientocclusion": "1",
+      "$halflambert": "1",
+      "$nodecal": "1",
+      "$raytracesphere": "1",
+      "$spheretexkillcombo": "0"
+    }
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/shared/fmouth.vmt",
+    "sha256": "c9875d0c2b94ec93585a646394567d10b6405d413cf5e1c4305433a408b66914",
+    "shader": "Teeth",
+    "parameters": {
+      "$basetexture": "models/lt_c/sci_fi/humans/shared\\fmouth",
+      "$clientshader": "MouthShader"
+    }
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/shared/headset.vmt",
+    "sha256": "2f600d6e45748258b6175ee0b5bcf441a91cec45ae8829f6318d5bb76238cd03",
+    "shader": "VertexLitGeneric",
+    "parameters": {
+      "$basetexture": "models/lt_c/sci_fi/humans/shared/headset",
+      "$bumpmap": "models/lt_c/sci_fi/humans/shared/headset_n",
+      "$halflambert": "1",
+      "$envmap": "env_cubemap",
+      "$envmaptint": "[ .5 .5 .6 ]",
+      "$envmapsaturation": ".01",
+      "$envmapcontrast": "0.1",
+      "$envmapfresnel": "1",
+      "$phong": "1",
+      "$phongexponenttexture": "models/lt_c/sci_fi/humans/shared/headset_exp",
+      "$phongboost": "1",
+      "$phongfresnelranges": "[ .3 1.2 8]",
+      "$phongalbedotint": "1",
+      "$rimlight": "1",
+      "$rimlightexponent": "8",
+      "$rimlightboost": ".3",
+      "$rimmask": "1"
+    }
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/shared/headset_hologram.vmt",
+    "sha256": "5376a1151348ff7c95b38cd06f2e8ec255943b6be4540e1eb917f598e34a8a7b",
+    "shader": "UnLitGeneric",
+    "parameters": {
+      "$detailtexturetransform": "texturescrollrate"
+    }
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/shared/headset_hologram_blr.vmt",
+    "sha256": "50e7401cb2b7427d449a355cfab2659cea34bc320f3af7574643c25b17651549",
+    "shader": "UnLitGeneric",
+    "parameters": {}
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/shared/mouth.vmt",
+    "sha256": "926e247f623e35a13c465c1dd923f2482326d27b3a0666ebfc4f1646e86c1d1c",
+    "shader": "VertexLitGeneric",
+    "parameters": {
+      "$basetexture": "Models\\LT_C\\sci_fi\\humans\\Shared\\mouth"
+    }
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/shared/ribbons.vmt",
+    "sha256": "a13f3931bc25f58d438b97a3ecc951c97f1d49941b9c9f7c555e82c6c07372eb",
+    "shader": "VertexLitGeneric",
+    "parameters": {
+      "$basetexture": "models/lt_c/sci_fi/humans/shared\\ribbons",
+      "$bumpmap": "models/lt_c/sci_fi/humans/shared\\ribbons_n",
+      "$halflambert": "1",
+      "$envmap": "env_cubemap",
+      "$envmaptint": "[ 1 1 1 ]",
+      "$envmapsaturation": ".01",
+      "$envmapfresnel": "1",
+      "$phong": "1",
+      "$phongexponenttexture": "models/lt_c/sci_fi/humans/shared\\ribbons_exp",
+      "$phongfresnelranges": "[ .3 1.2 8]",
+      "$phongalbedotint": "1"
+    }
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/shared/ribbons_2.vmt",
+    "sha256": "cefb07f55c0c97f90f80a921370acf6a7533f2d9da1099dd7cc35b5a73ec4dcb",
+    "shader": "VertexLitGeneric",
+    "parameters": {
+      "$basetexture": "models/lt_c/sci_fi/humans/shared\\ribbons_2",
+      "$bumpmap": "models/lt_c/sci_fi/humans/shared\\ribbons_n",
+      "$halflambert": "1",
+      "$envmap": "env_cubemap",
+      "$envmaptint": "[ 1 1 1 ]",
+      "$envmapsaturation": ".01",
+      "$envmapfresnel": "1",
+      "$phong": "1",
+      "$phongexponenttexture": "models/lt_c/sci_fi/humans/shared\\ribbons_exp",
+      "$phongfresnelranges": "[ .3 1.2 8]",
+      "$phongalbedotint": "1"
+    }
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/wraith/eyeball_l.vmt",
+    "sha256": "8b8f4ce12637719cddae9119738fff05ce3be040018971fabed0283f9c132279",
+    "shader": "EyeRefract",
+    "parameters": {
+      "$iris": "models/lt_c/sci_fi/humans/shared\\eye-iris-blue",
+      "$ambientoccltexture": "models/lt_c/sci_fi/humans/shared\\survivor_eye_ao",
+      "$corneatexture": "engine\\eye-cornea",
+      "$envmap": "models/lt_c/sci_fi/humans/shared\\eye-reflection-cubemap-",
+      "$eyeballradius": "0.7",
+      "$ambientocclcolor": "[.7 .7 .7]",
+      "$dilation": "0.5",
+      "$parallaxstrength": "0.25",
+      "$corneabumpstrength": "1.0",
+      "$ambientocclusion": "1",
+      "$halflambert": "1",
+      "$nodecal": "1",
+      "$raytracesphere": "1",
+      "$spheretexkillcombo": "0"
+    }
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/wraith/eyeball_r.vmt",
+    "sha256": "3003888f8b8ba8fbe1b67df8d5c165cdf5730e0f3cab656b236c2cffccaf6e0b",
+    "shader": "EyeRefract",
+    "parameters": {
+      "$iris": "models/lt_c/sci_fi/humans/shared\\eye-iris-blue",
+      "$ambientoccltexture": "models/lt_c/sci_fi/humans/shared\\survivor_eye_ao",
+      "$corneatexture": "engine\\eye-cornea",
+      "$envmap": "models/lt_c/sci_fi/humans/shared\\eye-reflection-cubemap-",
+      "$eyeballradius": "0.7",
+      "$ambientocclcolor": "[.7 .7 .7]",
+      "$dilation": "0.5",
+      "$parallaxstrength": "0.25",
+      "$corneabumpstrength": "1.0",
+      "$ambientocclusion": "1",
+      "$halflambert": "1",
+      "$nodecal": "1"
+    }
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/wraith/fmouth.vmt",
+    "sha256": "f95bf2ab09856f670ec6471be17a6a685dfc1e9110d0772e5ee6c5206ddc9daf",
+    "shader": "vertexlitgeneric",
+    "parameters": {
+      "$basetexture": "Models\\LT_C\\sci_fi\\humans\\wraith/fmouth",
+      "$clientshader": "MouthShader",
+      "$nodecal": "1"
+    }
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/wraith/hair_bits.vmt",
+    "sha256": "da159cba4b5da635d5aa6ffaa4c39d37b98e48825bf4d8c539f2ac17d90ded80",
+    "shader": "vertexlitGeneric",
+    "parameters": {
+      "$basetexture": "Models\\LT_C\\sci_fi\\humans\\wraith/hair_bits_3",
+      "$bumpmap": "Models\\LT_C\\sci_fi\\humans\\wraith/hair_bits_3_normal",
+      "$phong": "1",
+      "$phongexponenttexture": "Models\\LT_C\\sci_fi\\humans\\wraith/hair_bits_3_exp",
+      "$phongboost": "1.25",
+      "$phongfresnelranges": "[.05 .1 .2]"
+    }
+  },
+  {
+    "file": "materials/models/lt_c/sci_fi/humans/wraith/kit_facemap_diff.vmt",
+    "sha256": "5f3628846c5339f6e8deca61fb7cc353957d11dd88568e68995810a2496f2ac1",
+    "shader": "VertexLitGeneric",
+    "parameters": {
+      "$basetexture": "Models\\LT_C\\sci_fi\\humans\\wraith/kit_facemap_diff"
+    }
+  }
+]
