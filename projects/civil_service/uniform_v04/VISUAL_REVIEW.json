@@ -1,0 +1,28 @@
+{
+  "stage": "V04_TWO_LOCAL_FIXES",
+  "user_approved": false,
+  "reviewed_internally": {
+    "printed_outer_band_views_from_reopened_delivered_archives": 14,
+    "original_front_band_print_views": 14,
+    "cap_macro_front_views": 14,
+    "cap_macro_oblique_views": 14,
+    "cap_macro_edge_views": 14,
+    "individual_female01_texture_and_mount_trial_views": true
+  },
+  "findings": [
+    "The party state mark is now one clean opaque diffuse drawing directly on the existing cloth. All relief pieces are removed. No emblem silhouette mesh, plate, cutout alpha or emblem normal-map was added.",
+    "The original cylindrical-UV trial narrowed the mark; it was discarded. Final planar UV projection preserves the source contour across the visible cloth surface, with a plain red back hemisphere and no second back-side logo. All14 delivered outer-band renders and14 original front-band renders reviewed.",
+    "The first close-cap trial moved the mark too low and hid lower gear teeth behind the unchanged lower cap fitting. It was caught in renders and discarded before final cohort patching.",
+    "Final cap version uniformly scales the entire V03 pin to86percent, translates it as a rigid flat piece onto the straight band panel, and preserves sword straightness and full symbol contour. Full lower gear remains visible above the unchanged lower fitting. All14 front/oblique/edge macro views reviewed.",
+    "Back-plane mean clearance reduced from6.757mm to0.462mm male and7.628mm to0.487mm female; maximum about1.1mm, pin thickness additional. These sampling measurements supplement the reviewed renders, not replace visual review.",
+    "All14 ready ZIPs independently reopened and compared with immutable V03: all objects outside the party band image/removed relief and party pin transform keep geometry/normals/UV/weights/materials. Original files and all government SMDs remain byte-identical. All228modular SMD native numeric headers and bind frames match the original baseline.",
+    "200outfit collections preserved, including independent party A/B and band1/band2 and female trousers/skirts. No deleted pockets/flaps/pocket buttons or lower horizontal welts returned;6mainbuttons and vertical closure retained.",
+    "Pre-existing cap/hair/head fit, native face/eyes/flex and animation limitations outside these two edits remain unchanged. Do not infer all-headwear or game acceptance."
+  ],
+  "not_claimed": [
+    "User acceptance of V04",
+    "StudioMDL compilation or GMod runtime acceptance",
+    "Animation collision approval",
+    "Broad redesign or correction of unrelated inherited source limitations"
+  ]
+}
