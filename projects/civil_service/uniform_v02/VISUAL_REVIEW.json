@@ -1,0 +1,34 @@
+{
+  "stage": "V02_REVISED_FULL_ROSTER_SOURCE_PASS",
+  "user_approved": false,
+  "reviewed_internally": {
+    "FG_front_model_views": 14,
+    "ORPO_front_model_views": 14,
+    "SEC_Gestapo_front_model_views": 14,
+    "SEC_Komitet_front_model_views": 14,
+    "PARTY_A_front_model_views": 14,
+    "PARTY_B_front_model_views": 14,
+    "PARTY_A_women_skirt_views": 11,
+    "outer_right_shoulder_detail_views": 14,
+    "renders_made_from_delivered_combined_scenes_after_switching_collections": 12,
+    "individual_female01_tailoring_closeup": true
+  },
+  "results": [
+    "State crest visibly enlarged and placed on the anatomical outer/lateral right upper arm. Side detail views checked for every one of the 14 characters. Exact train-state contour retained, not replaced by a department logo.",
+    "Breast pocket bags and flaps visibly wider. Male width3.65SU and female3.15SU verified in all delivered collections; lower horizontal welts kept at prior width.",
+    "Female lower-front notch eliminated by rebuilding the garment's lower geometry. No cover plate was used. Front lower garment ray grid28points per variant passes all132female configurations; this is limited source QA, not an exhaustive collision proof.",
+    "Delivered packed scene material overrides and collection switching inspected in12 fresh renders, including male04/07/09, female01/02/Fang, ORPO and party skirt/trousers. Correct department/party colours and visible lower options survive mesh-data deduplication.",
+    "During review, female07's Source phong-mask alpha darkened the opaque face in Blender. Fixed preview face alpha handling without changing source image pixels or head mesh/UV. Corrected female07/Wraith source views regenerated; all14 packed scenes updated and independently checked afterwards.",
+    "Original per-head source geometry, QC and VTA are retained. Variants use their own original numeric bone headers/bind frames; all178 modular SMD headers independently checked against the corresponding head source.",
+    "V12 cap geometry is reused, not redesigned again. Different native heads/hair/bind orientations still need final individual cap/animation fitting. Do not infer all-headwear approval from these uniform source previews.",
+    "Working departmental palette and source clothing do not replace acceptedV35. Full V35 recovery and production materials/QC/animation/game tests remain pending."
+  ],
+  "not_claimed": [
+    "Native StudioMDL compilation",
+    "GMod runtime acceptance",
+    "All-angle or animation collision acceptance",
+    "Face flex conversion into Blender",
+    "Finished ranks, parade/office variants, all headwear and accessory integration",
+    "User approval of the changes"
+  ]
+}

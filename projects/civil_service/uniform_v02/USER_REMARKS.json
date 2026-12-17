@@ -1,0 +1,28 @@
+{
+  "references": ["image-20.png", "image-21.png", "image-22.png"],
+  "requests": [
+    "Знак государства на повязке увеличить и перенести на наружную сторону правого плеча.",
+    "Нагрудные карманы сделать шире.",
+    "У женской туники не должно быть нижнего переднего разреза/дыры.",
+    "FG/SEC/ORPO/PARTY для всех мужских и женских моделей."
+  ],
+  "explicit_roster_confirmation": {
+    "method": "User selected all in clarification question",
+    "male": ["04", "07", "09"],
+    "female": ["01", "02", "03", "04", "06", "07", "fang", "hawke", "rochelle", "wraith", "zoey"],
+    "sec_branches": ["gestapo", "komitet"],
+    "female_lower_options": ["trousers", "skirt"],
+    "party_accents_retained": ["A_white_buttons", "B_white_cuffs"]
+  },
+  "implemented_candidate": {
+    "state_emblem_location": "ANATOMICAL_OUTER_RIGHT_UPPER_ARM",
+    "state_emblem_height_to_band_height": 0.79,
+    "pocket_width_male_su": [2.5, 3.65],
+    "pocket_width_female_su": [2.15, 3.15],
+    "female_hem": "original bottom section trimmed and replaced with continuous joined lower garment loft; no cover overlay",
+    "character_models": 14,
+    "configuration_count": 150
+  },
+  "approval": "AWAITING_USER_REVIEW",
+  "delivery": "GitHub only; do not present deliverables inside Arena"
+}
