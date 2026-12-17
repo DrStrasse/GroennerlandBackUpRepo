@@ -1,0 +1,21 @@
+{
+  "stage": "FIRST_3D_TAILORING_PASS",
+  "user_approved": false,
+  "reviewed": {
+    "front_full_character_views": 16,
+    "rear_character_views": 8,
+    "party_closeups": ["male_party_trousers_A", "female_party_skirt_A", "female_party_trousers_A"],
+    "cap_side_views": 8
+  },
+  "observations": [
+    "Latest full front/rear contact sheets inspected internally; individual male/female party closeups and cap side views also inspected.",
+    "Earlier ray-grid armbands showed armpit spikes and rear intersections. Superseded by actual source-sleeve triangle clipping, welding before thickness, largest connected band shell; rebuilt all 16 scenes and exports.",
+    "Latest rear overview no longer shows the earlier long red spikes towards the torso; fitted bands and A/B accents are present.",
+    "Party female emblem reads towards the inner/front quadrant in the chosen oblique view: final badge centering, all-angle fit and animation remain work items, not certified fit2/game acceptance.",
+    "Original female front lower-jacket slit and rear skirt slit remain. Source collar cut is retained; final throat/closure detailing is unfinished.",
+    "New pocket flaps and lower horizontal welts are real raised meshes. Pocket thickness, seam detail, lining, back shaping and material baking are first-pass work, not final tailoring.",
+    "Cap V12 preserves V11 main profile; tiny local side-junction area was relaxed, without a new strip or changed visor inclination. This is a cleanup candidate, not user approval.",
+    "Historical departmental working palette is provisional pending authoritative V35 recovery. These scenes do not silently replace the accepted release."
+  ],
+  "not_tested": ["StudioMDL compilation", "Source/GMod runtime", "native animation compatibility", "full collision/penetration sweep", "production material conversion", "all head/rank/bodygroup variants"]
+}
