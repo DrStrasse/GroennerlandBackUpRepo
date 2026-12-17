@@ -1,0 +1,1811 @@
+{
+  "status": "PASS",
+  "states": 200,
+  "comparison_quantization": {
+    "coordinates_normals_UV": 1e-05,
+    "weights": 1e-06
+  },
+  "head_is_separate_native_QC_model": true,
+  "reports": [
+    {
+      "model": "female_01",
+      "variant": "fg_trousers",
+      "qc": "modelsrc/female_01/fg/civil_service_female_01_fg.qc",
+      "triangles": 6213,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_01",
+      "variant": "fg_skirt",
+      "qc": "modelsrc/female_01/fg/civil_service_female_01_fg.qc",
+      "triangles": 6522,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_01",
+      "variant": "orpo_trousers",
+      "qc": "modelsrc/female_01/orpo/civil_service_female_01_orpo.qc",
+      "triangles": 6213,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_01",
+      "variant": "orpo_skirt",
+      "qc": "modelsrc/female_01/orpo/civil_service_female_01_orpo.qc",
+      "triangles": 6522,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_01",
+      "variant": "gestapo_trousers",
+      "qc": "modelsrc/female_01/gestapo/civil_service_female_01_gestapo.qc",
+      "triangles": 6213,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_01",
+      "variant": "gestapo_skirt",
+      "qc": "modelsrc/female_01/gestapo/civil_service_female_01_gestapo.qc",
+      "triangles": 6522,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_01",
+      "variant": "komitet_trousers",
+      "qc": "modelsrc/female_01/komitet/civil_service_female_01_komitet.qc",
+      "triangles": 6213,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_01",
+      "variant": "komitet_skirt",
+      "qc": "modelsrc/female_01/komitet/civil_service_female_01_komitet.qc",
+      "triangles": 6522,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_01",
+      "variant": "party_trousers_A_band1",
+      "qc": "modelsrc/female_01/party/civil_service_female_01_party.qc",
+      "triangles": 4789,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_01",
+      "variant": "party_trousers_A_band2",
+      "qc": "modelsrc/female_01/party/civil_service_female_01_party.qc",
+      "triangles": 4789,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_01",
+      "variant": "party_trousers_B_band1",
+      "qc": "modelsrc/female_01/party/civil_service_female_01_party.qc",
+      "triangles": 4981,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_01",
+      "variant": "party_trousers_B_band2",
+      "qc": "modelsrc/female_01/party/civil_service_female_01_party.qc",
+      "triangles": 4981,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_01",
+      "variant": "party_skirt_A_band1",
+      "qc": "modelsrc/female_01/party/civil_service_female_01_party.qc",
+      "triangles": 5098,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_01",
+      "variant": "party_skirt_A_band2",
+      "qc": "modelsrc/female_01/party/civil_service_female_01_party.qc",
+      "triangles": 5098,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_01",
+      "variant": "party_skirt_B_band1",
+      "qc": "modelsrc/female_01/party/civil_service_female_01_party.qc",
+      "triangles": 5290,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_01",
+      "variant": "party_skirt_B_band2",
+      "qc": "modelsrc/female_01/party/civil_service_female_01_party.qc",
+      "triangles": 5290,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_02",
+      "variant": "fg_trousers",
+      "qc": "modelsrc/female_02/fg/civil_service_female_02_fg.qc",
+      "triangles": 6213,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_02",
+      "variant": "fg_skirt",
+      "qc": "modelsrc/female_02/fg/civil_service_female_02_fg.qc",
+      "triangles": 6522,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_02",
+      "variant": "orpo_trousers",
+      "qc": "modelsrc/female_02/orpo/civil_service_female_02_orpo.qc",
+      "triangles": 6213,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_02",
+      "variant": "orpo_skirt",
+      "qc": "modelsrc/female_02/orpo/civil_service_female_02_orpo.qc",
+      "triangles": 6522,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_02",
+      "variant": "gestapo_trousers",
+      "qc": "modelsrc/female_02/gestapo/civil_service_female_02_gestapo.qc",
+      "triangles": 6213,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_02",
+      "variant": "gestapo_skirt",
+      "qc": "modelsrc/female_02/gestapo/civil_service_female_02_gestapo.qc",
+      "triangles": 6522,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_02",
+      "variant": "komitet_trousers",
+      "qc": "modelsrc/female_02/komitet/civil_service_female_02_komitet.qc",
+      "triangles": 6213,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_02",
+      "variant": "komitet_skirt",
+      "qc": "modelsrc/female_02/komitet/civil_service_female_02_komitet.qc",
+      "triangles": 6522,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_02",
+      "variant": "party_trousers_A_band1",
+      "qc": "modelsrc/female_02/party/civil_service_female_02_party.qc",
+      "triangles": 4789,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_02",
+      "variant": "party_trousers_A_band2",
+      "qc": "modelsrc/female_02/party/civil_service_female_02_party.qc",
+      "triangles": 4789,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_02",
+      "variant": "party_trousers_B_band1",
+      "qc": "modelsrc/female_02/party/civil_service_female_02_party.qc",
+      "triangles": 4981,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_02",
+      "variant": "party_trousers_B_band2",
+      "qc": "modelsrc/female_02/party/civil_service_female_02_party.qc",
+      "triangles": 4981,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_02",
+      "variant": "party_skirt_A_band1",
+      "qc": "modelsrc/female_02/party/civil_service_female_02_party.qc",
+      "triangles": 5098,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_02",
+      "variant": "party_skirt_A_band2",
+      "qc": "modelsrc/female_02/party/civil_service_female_02_party.qc",
+      "triangles": 5098,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_02",
+      "variant": "party_skirt_B_band1",
+      "qc": "modelsrc/female_02/party/civil_service_female_02_party.qc",
+      "triangles": 5290,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_02",
+      "variant": "party_skirt_B_band2",
+      "qc": "modelsrc/female_02/party/civil_service_female_02_party.qc",
+      "triangles": 5290,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_03",
+      "variant": "fg_trousers",
+      "qc": "modelsrc/female_03/fg/civil_service_female_03_fg.qc",
+      "triangles": 6213,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_03",
+      "variant": "fg_skirt",
+      "qc": "modelsrc/female_03/fg/civil_service_female_03_fg.qc",
+      "triangles": 6522,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_03",
+      "variant": "orpo_trousers",
+      "qc": "modelsrc/female_03/orpo/civil_service_female_03_orpo.qc",
+      "triangles": 6213,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_03",
+      "variant": "orpo_skirt",
+      "qc": "modelsrc/female_03/orpo/civil_service_female_03_orpo.qc",
+      "triangles": 6522,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_03",
+      "variant": "gestapo_trousers",
+      "qc": "modelsrc/female_03/gestapo/civil_service_female_03_gestapo.qc",
+      "triangles": 6213,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_03",
+      "variant": "gestapo_skirt",
+      "qc": "modelsrc/female_03/gestapo/civil_service_female_03_gestapo.qc",
+      "triangles": 6522,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_03",
+      "variant": "komitet_trousers",
+      "qc": "modelsrc/female_03/komitet/civil_service_female_03_komitet.qc",
+      "triangles": 6213,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_03",
+      "variant": "komitet_skirt",
+      "qc": "modelsrc/female_03/komitet/civil_service_female_03_komitet.qc",
+      "triangles": 6522,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_03",
+      "variant": "party_trousers_A_band1",
+      "qc": "modelsrc/female_03/party/civil_service_female_03_party.qc",
+      "triangles": 4789,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_03",
+      "variant": "party_trousers_A_band2",
+      "qc": "modelsrc/female_03/party/civil_service_female_03_party.qc",
+      "triangles": 4789,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_03",
+      "variant": "party_trousers_B_band1",
+      "qc": "modelsrc/female_03/party/civil_service_female_03_party.qc",
+      "triangles": 4981,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_03",
+      "variant": "party_trousers_B_band2",
+      "qc": "modelsrc/female_03/party/civil_service_female_03_party.qc",
+      "triangles": 4981,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_03",
+      "variant": "party_skirt_A_band1",
+      "qc": "modelsrc/female_03/party/civil_service_female_03_party.qc",
+      "triangles": 5098,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_03",
+      "variant": "party_skirt_A_band2",
+      "qc": "modelsrc/female_03/party/civil_service_female_03_party.qc",
+      "triangles": 5098,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_03",
+      "variant": "party_skirt_B_band1",
+      "qc": "modelsrc/female_03/party/civil_service_female_03_party.qc",
+      "triangles": 5290,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_03",
+      "variant": "party_skirt_B_band2",
+      "qc": "modelsrc/female_03/party/civil_service_female_03_party.qc",
+      "triangles": 5290,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_04",
+      "variant": "fg_trousers",
+      "qc": "modelsrc/female_04/fg/civil_service_female_04_fg.qc",
+      "triangles": 6213,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_04",
+      "variant": "fg_skirt",
+      "qc": "modelsrc/female_04/fg/civil_service_female_04_fg.qc",
+      "triangles": 6522,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_04",
+      "variant": "orpo_trousers",
+      "qc": "modelsrc/female_04/orpo/civil_service_female_04_orpo.qc",
+      "triangles": 6213,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_04",
+      "variant": "orpo_skirt",
+      "qc": "modelsrc/female_04/orpo/civil_service_female_04_orpo.qc",
+      "triangles": 6522,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_04",
+      "variant": "gestapo_trousers",
+      "qc": "modelsrc/female_04/gestapo/civil_service_female_04_gestapo.qc",
+      "triangles": 6213,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_04",
+      "variant": "gestapo_skirt",
+      "qc": "modelsrc/female_04/gestapo/civil_service_female_04_gestapo.qc",
+      "triangles": 6522,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_04",
+      "variant": "komitet_trousers",
+      "qc": "modelsrc/female_04/komitet/civil_service_female_04_komitet.qc",
+      "triangles": 6213,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_04",
+      "variant": "komitet_skirt",
+      "qc": "modelsrc/female_04/komitet/civil_service_female_04_komitet.qc",
+      "triangles": 6522,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_04",
+      "variant": "party_trousers_A_band1",
+      "qc": "modelsrc/female_04/party/civil_service_female_04_party.qc",
+      "triangles": 4773,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_04",
+      "variant": "party_trousers_A_band2",
+      "qc": "modelsrc/female_04/party/civil_service_female_04_party.qc",
+      "triangles": 4773,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_04",
+      "variant": "party_trousers_B_band1",
+      "qc": "modelsrc/female_04/party/civil_service_female_04_party.qc",
+      "triangles": 4965,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_04",
+      "variant": "party_trousers_B_band2",
+      "qc": "modelsrc/female_04/party/civil_service_female_04_party.qc",
+      "triangles": 4965,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_04",
+      "variant": "party_skirt_A_band1",
+      "qc": "modelsrc/female_04/party/civil_service_female_04_party.qc",
+      "triangles": 5082,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_04",
+      "variant": "party_skirt_A_band2",
+      "qc": "modelsrc/female_04/party/civil_service_female_04_party.qc",
+      "triangles": 5082,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_04",
+      "variant": "party_skirt_B_band1",
+      "qc": "modelsrc/female_04/party/civil_service_female_04_party.qc",
+      "triangles": 5274,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_04",
+      "variant": "party_skirt_B_band2",
+      "qc": "modelsrc/female_04/party/civil_service_female_04_party.qc",
+      "triangles": 5274,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_06",
+      "variant": "fg_trousers",
+      "qc": "modelsrc/female_06/fg/civil_service_female_06_fg.qc",
+      "triangles": 6213,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_06",
+      "variant": "fg_skirt",
+      "qc": "modelsrc/female_06/fg/civil_service_female_06_fg.qc",
+      "triangles": 6522,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_06",
+      "variant": "orpo_trousers",
+      "qc": "modelsrc/female_06/orpo/civil_service_female_06_orpo.qc",
+      "triangles": 6213,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_06",
+      "variant": "orpo_skirt",
+      "qc": "modelsrc/female_06/orpo/civil_service_female_06_orpo.qc",
+      "triangles": 6522,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_06",
+      "variant": "gestapo_trousers",
+      "qc": "modelsrc/female_06/gestapo/civil_service_female_06_gestapo.qc",
+      "triangles": 6213,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_06",
+      "variant": "gestapo_skirt",
+      "qc": "modelsrc/female_06/gestapo/civil_service_female_06_gestapo.qc",
+      "triangles": 6522,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_06",
+      "variant": "komitet_trousers",
+      "qc": "modelsrc/female_06/komitet/civil_service_female_06_komitet.qc",
+      "triangles": 6213,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_06",
+      "variant": "komitet_skirt",
+      "qc": "modelsrc/female_06/komitet/civil_service_female_06_komitet.qc",
+      "triangles": 6522,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_06",
+      "variant": "party_trousers_A_band1",
+      "qc": "modelsrc/female_06/party/civil_service_female_06_party.qc",
+      "triangles": 4773,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_06",
+      "variant": "party_trousers_A_band2",
+      "qc": "modelsrc/female_06/party/civil_service_female_06_party.qc",
+      "triangles": 4773,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_06",
+      "variant": "party_trousers_B_band1",
+      "qc": "modelsrc/female_06/party/civil_service_female_06_party.qc",
+      "triangles": 4965,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_06",
+      "variant": "party_trousers_B_band2",
+      "qc": "modelsrc/female_06/party/civil_service_female_06_party.qc",
+      "triangles": 4965,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_06",
+      "variant": "party_skirt_A_band1",
+      "qc": "modelsrc/female_06/party/civil_service_female_06_party.qc",
+      "triangles": 5082,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_06",
+      "variant": "party_skirt_A_band2",
+      "qc": "modelsrc/female_06/party/civil_service_female_06_party.qc",
+      "triangles": 5082,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_06",
+      "variant": "party_skirt_B_band1",
+      "qc": "modelsrc/female_06/party/civil_service_female_06_party.qc",
+      "triangles": 5274,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_06",
+      "variant": "party_skirt_B_band2",
+      "qc": "modelsrc/female_06/party/civil_service_female_06_party.qc",
+      "triangles": 5274,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_07",
+      "variant": "fg_trousers",
+      "qc": "modelsrc/female_07/fg/civil_service_female_07_fg.qc",
+      "triangles": 6213,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_07",
+      "variant": "fg_skirt",
+      "qc": "modelsrc/female_07/fg/civil_service_female_07_fg.qc",
+      "triangles": 6522,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_07",
+      "variant": "orpo_trousers",
+      "qc": "modelsrc/female_07/orpo/civil_service_female_07_orpo.qc",
+      "triangles": 6213,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_07",
+      "variant": "orpo_skirt",
+      "qc": "modelsrc/female_07/orpo/civil_service_female_07_orpo.qc",
+      "triangles": 6522,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_07",
+      "variant": "gestapo_trousers",
+      "qc": "modelsrc/female_07/gestapo/civil_service_female_07_gestapo.qc",
+      "triangles": 6213,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_07",
+      "variant": "gestapo_skirt",
+      "qc": "modelsrc/female_07/gestapo/civil_service_female_07_gestapo.qc",
+      "triangles": 6522,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_07",
+      "variant": "komitet_trousers",
+      "qc": "modelsrc/female_07/komitet/civil_service_female_07_komitet.qc",
+      "triangles": 6213,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_07",
+      "variant": "komitet_skirt",
+      "qc": "modelsrc/female_07/komitet/civil_service_female_07_komitet.qc",
+      "triangles": 6522,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_07",
+      "variant": "party_trousers_A_band1",
+      "qc": "modelsrc/female_07/party/civil_service_female_07_party.qc",
+      "triangles": 4773,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_07",
+      "variant": "party_trousers_A_band2",
+      "qc": "modelsrc/female_07/party/civil_service_female_07_party.qc",
+      "triangles": 4773,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_07",
+      "variant": "party_trousers_B_band1",
+      "qc": "modelsrc/female_07/party/civil_service_female_07_party.qc",
+      "triangles": 4965,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_07",
+      "variant": "party_trousers_B_band2",
+      "qc": "modelsrc/female_07/party/civil_service_female_07_party.qc",
+      "triangles": 4965,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_07",
+      "variant": "party_skirt_A_band1",
+      "qc": "modelsrc/female_07/party/civil_service_female_07_party.qc",
+      "triangles": 5082,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_07",
+      "variant": "party_skirt_A_band2",
+      "qc": "modelsrc/female_07/party/civil_service_female_07_party.qc",
+      "triangles": 5082,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_07",
+      "variant": "party_skirt_B_band1",
+      "qc": "modelsrc/female_07/party/civil_service_female_07_party.qc",
+      "triangles": 5274,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_07",
+      "variant": "party_skirt_B_band2",
+      "qc": "modelsrc/female_07/party/civil_service_female_07_party.qc",
+      "triangles": 5274,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_fang",
+      "variant": "fg_trousers",
+      "qc": "modelsrc/female_fang/fg/civil_service_female_fang_fg.qc",
+      "triangles": 6213,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_fang",
+      "variant": "fg_skirt",
+      "qc": "modelsrc/female_fang/fg/civil_service_female_fang_fg.qc",
+      "triangles": 6522,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_fang",
+      "variant": "orpo_trousers",
+      "qc": "modelsrc/female_fang/orpo/civil_service_female_fang_orpo.qc",
+      "triangles": 6213,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_fang",
+      "variant": "orpo_skirt",
+      "qc": "modelsrc/female_fang/orpo/civil_service_female_fang_orpo.qc",
+      "triangles": 6522,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_fang",
+      "variant": "gestapo_trousers",
+      "qc": "modelsrc/female_fang/gestapo/civil_service_female_fang_gestapo.qc",
+      "triangles": 6213,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_fang",
+      "variant": "gestapo_skirt",
+      "qc": "modelsrc/female_fang/gestapo/civil_service_female_fang_gestapo.qc",
+      "triangles": 6522,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_fang",
+      "variant": "komitet_trousers",
+      "qc": "modelsrc/female_fang/komitet/civil_service_female_fang_komitet.qc",
+      "triangles": 6213,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_fang",
+      "variant": "komitet_skirt",
+      "qc": "modelsrc/female_fang/komitet/civil_service_female_fang_komitet.qc",
+      "triangles": 6522,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_fang",
+      "variant": "party_trousers_A_band1",
+      "qc": "modelsrc/female_fang/party/civil_service_female_fang_party.qc",
+      "triangles": 4773,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_fang",
+      "variant": "party_trousers_A_band2",
+      "qc": "modelsrc/female_fang/party/civil_service_female_fang_party.qc",
+      "triangles": 4773,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_fang",
+      "variant": "party_trousers_B_band1",
+      "qc": "modelsrc/female_fang/party/civil_service_female_fang_party.qc",
+      "triangles": 4965,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_fang",
+      "variant": "party_trousers_B_band2",
+      "qc": "modelsrc/female_fang/party/civil_service_female_fang_party.qc",
+      "triangles": 4965,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_fang",
+      "variant": "party_skirt_A_band1",
+      "qc": "modelsrc/female_fang/party/civil_service_female_fang_party.qc",
+      "triangles": 5082,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_fang",
+      "variant": "party_skirt_A_band2",
+      "qc": "modelsrc/female_fang/party/civil_service_female_fang_party.qc",
+      "triangles": 5082,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_fang",
+      "variant": "party_skirt_B_band1",
+      "qc": "modelsrc/female_fang/party/civil_service_female_fang_party.qc",
+      "triangles": 5274,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_fang",
+      "variant": "party_skirt_B_band2",
+      "qc": "modelsrc/female_fang/party/civil_service_female_fang_party.qc",
+      "triangles": 5274,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_hawke",
+      "variant": "fg_trousers",
+      "qc": "modelsrc/female_hawke/fg/civil_service_female_hawke_fg.qc",
+      "triangles": 6213,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_hawke",
+      "variant": "fg_skirt",
+      "qc": "modelsrc/female_hawke/fg/civil_service_female_hawke_fg.qc",
+      "triangles": 6522,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_hawke",
+      "variant": "orpo_trousers",
+      "qc": "modelsrc/female_hawke/orpo/civil_service_female_hawke_orpo.qc",
+      "triangles": 6213,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_hawke",
+      "variant": "orpo_skirt",
+      "qc": "modelsrc/female_hawke/orpo/civil_service_female_hawke_orpo.qc",
+      "triangles": 6522,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_hawke",
+      "variant": "gestapo_trousers",
+      "qc": "modelsrc/female_hawke/gestapo/civil_service_female_hawke_gestapo.qc",
+      "triangles": 6213,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_hawke",
+      "variant": "gestapo_skirt",
+      "qc": "modelsrc/female_hawke/gestapo/civil_service_female_hawke_gestapo.qc",
+      "triangles": 6522,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_hawke",
+      "variant": "komitet_trousers",
+      "qc": "modelsrc/female_hawke/komitet/civil_service_female_hawke_komitet.qc",
+      "triangles": 6213,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_hawke",
+      "variant": "komitet_skirt",
+      "qc": "modelsrc/female_hawke/komitet/civil_service_female_hawke_komitet.qc",
+      "triangles": 6522,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_hawke",
+      "variant": "party_trousers_A_band1",
+      "qc": "modelsrc/female_hawke/party/civil_service_female_hawke_party.qc",
+      "triangles": 4773,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_hawke",
+      "variant": "party_trousers_A_band2",
+      "qc": "modelsrc/female_hawke/party/civil_service_female_hawke_party.qc",
+      "triangles": 4773,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_hawke",
+      "variant": "party_trousers_B_band1",
+      "qc": "modelsrc/female_hawke/party/civil_service_female_hawke_party.qc",
+      "triangles": 4965,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_hawke",
+      "variant": "party_trousers_B_band2",
+      "qc": "modelsrc/female_hawke/party/civil_service_female_hawke_party.qc",
+      "triangles": 4965,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_hawke",
+      "variant": "party_skirt_A_band1",
+      "qc": "modelsrc/female_hawke/party/civil_service_female_hawke_party.qc",
+      "triangles": 5082,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_hawke",
+      "variant": "party_skirt_A_band2",
+      "qc": "modelsrc/female_hawke/party/civil_service_female_hawke_party.qc",
+      "triangles": 5082,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_hawke",
+      "variant": "party_skirt_B_band1",
+      "qc": "modelsrc/female_hawke/party/civil_service_female_hawke_party.qc",
+      "triangles": 5274,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_hawke",
+      "variant": "party_skirt_B_band2",
+      "qc": "modelsrc/female_hawke/party/civil_service_female_hawke_party.qc",
+      "triangles": 5274,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_rochelle",
+      "variant": "fg_trousers",
+      "qc": "modelsrc/female_rochelle/fg/civil_service_female_rochelle_fg.qc",
+      "triangles": 6213,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_rochelle",
+      "variant": "fg_skirt",
+      "qc": "modelsrc/female_rochelle/fg/civil_service_female_rochelle_fg.qc",
+      "triangles": 6522,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_rochelle",
+      "variant": "orpo_trousers",
+      "qc": "modelsrc/female_rochelle/orpo/civil_service_female_rochelle_orpo.qc",
+      "triangles": 6213,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_rochelle",
+      "variant": "orpo_skirt",
+      "qc": "modelsrc/female_rochelle/orpo/civil_service_female_rochelle_orpo.qc",
+      "triangles": 6522,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_rochelle",
+      "variant": "gestapo_trousers",
+      "qc": "modelsrc/female_rochelle/gestapo/civil_service_female_rochelle_gestapo.qc",
+      "triangles": 6213,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_rochelle",
+      "variant": "gestapo_skirt",
+      "qc": "modelsrc/female_rochelle/gestapo/civil_service_female_rochelle_gestapo.qc",
+      "triangles": 6522,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_rochelle",
+      "variant": "komitet_trousers",
+      "qc": "modelsrc/female_rochelle/komitet/civil_service_female_rochelle_komitet.qc",
+      "triangles": 6213,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_rochelle",
+      "variant": "komitet_skirt",
+      "qc": "modelsrc/female_rochelle/komitet/civil_service_female_rochelle_komitet.qc",
+      "triangles": 6522,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_rochelle",
+      "variant": "party_trousers_A_band1",
+      "qc": "modelsrc/female_rochelle/party/civil_service_female_rochelle_party.qc",
+      "triangles": 4773,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_rochelle",
+      "variant": "party_trousers_A_band2",
+      "qc": "modelsrc/female_rochelle/party/civil_service_female_rochelle_party.qc",
+      "triangles": 4773,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_rochelle",
+      "variant": "party_trousers_B_band1",
+      "qc": "modelsrc/female_rochelle/party/civil_service_female_rochelle_party.qc",
+      "triangles": 4965,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_rochelle",
+      "variant": "party_trousers_B_band2",
+      "qc": "modelsrc/female_rochelle/party/civil_service_female_rochelle_party.qc",
+      "triangles": 4965,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_rochelle",
+      "variant": "party_skirt_A_band1",
+      "qc": "modelsrc/female_rochelle/party/civil_service_female_rochelle_party.qc",
+      "triangles": 5082,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_rochelle",
+      "variant": "party_skirt_A_band2",
+      "qc": "modelsrc/female_rochelle/party/civil_service_female_rochelle_party.qc",
+      "triangles": 5082,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_rochelle",
+      "variant": "party_skirt_B_band1",
+      "qc": "modelsrc/female_rochelle/party/civil_service_female_rochelle_party.qc",
+      "triangles": 5274,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_rochelle",
+      "variant": "party_skirt_B_band2",
+      "qc": "modelsrc/female_rochelle/party/civil_service_female_rochelle_party.qc",
+      "triangles": 5274,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_wraith",
+      "variant": "fg_trousers",
+      "qc": "modelsrc/female_wraith/fg/civil_service_female_wraith_fg.qc",
+      "triangles": 6213,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_wraith",
+      "variant": "fg_skirt",
+      "qc": "modelsrc/female_wraith/fg/civil_service_female_wraith_fg.qc",
+      "triangles": 6522,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_wraith",
+      "variant": "orpo_trousers",
+      "qc": "modelsrc/female_wraith/orpo/civil_service_female_wraith_orpo.qc",
+      "triangles": 6213,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_wraith",
+      "variant": "orpo_skirt",
+      "qc": "modelsrc/female_wraith/orpo/civil_service_female_wraith_orpo.qc",
+      "triangles": 6522,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_wraith",
+      "variant": "gestapo_trousers",
+      "qc": "modelsrc/female_wraith/gestapo/civil_service_female_wraith_gestapo.qc",
+      "triangles": 6213,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_wraith",
+      "variant": "gestapo_skirt",
+      "qc": "modelsrc/female_wraith/gestapo/civil_service_female_wraith_gestapo.qc",
+      "triangles": 6522,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_wraith",
+      "variant": "komitet_trousers",
+      "qc": "modelsrc/female_wraith/komitet/civil_service_female_wraith_komitet.qc",
+      "triangles": 6213,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_wraith",
+      "variant": "komitet_skirt",
+      "qc": "modelsrc/female_wraith/komitet/civil_service_female_wraith_komitet.qc",
+      "triangles": 6522,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_wraith",
+      "variant": "party_trousers_A_band1",
+      "qc": "modelsrc/female_wraith/party/civil_service_female_wraith_party.qc",
+      "triangles": 4789,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_wraith",
+      "variant": "party_trousers_A_band2",
+      "qc": "modelsrc/female_wraith/party/civil_service_female_wraith_party.qc",
+      "triangles": 4789,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_wraith",
+      "variant": "party_trousers_B_band1",
+      "qc": "modelsrc/female_wraith/party/civil_service_female_wraith_party.qc",
+      "triangles": 4981,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_wraith",
+      "variant": "party_trousers_B_band2",
+      "qc": "modelsrc/female_wraith/party/civil_service_female_wraith_party.qc",
+      "triangles": 4981,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_wraith",
+      "variant": "party_skirt_A_band1",
+      "qc": "modelsrc/female_wraith/party/civil_service_female_wraith_party.qc",
+      "triangles": 5098,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_wraith",
+      "variant": "party_skirt_A_band2",
+      "qc": "modelsrc/female_wraith/party/civil_service_female_wraith_party.qc",
+      "triangles": 5098,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_wraith",
+      "variant": "party_skirt_B_band1",
+      "qc": "modelsrc/female_wraith/party/civil_service_female_wraith_party.qc",
+      "triangles": 5290,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_wraith",
+      "variant": "party_skirt_B_band2",
+      "qc": "modelsrc/female_wraith/party/civil_service_female_wraith_party.qc",
+      "triangles": 5290,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_zoey",
+      "variant": "fg_trousers",
+      "qc": "modelsrc/female_zoey/fg/civil_service_female_zoey_fg.qc",
+      "triangles": 6213,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_zoey",
+      "variant": "fg_skirt",
+      "qc": "modelsrc/female_zoey/fg/civil_service_female_zoey_fg.qc",
+      "triangles": 6522,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_zoey",
+      "variant": "orpo_trousers",
+      "qc": "modelsrc/female_zoey/orpo/civil_service_female_zoey_orpo.qc",
+      "triangles": 6213,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_zoey",
+      "variant": "orpo_skirt",
+      "qc": "modelsrc/female_zoey/orpo/civil_service_female_zoey_orpo.qc",
+      "triangles": 6522,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_zoey",
+      "variant": "gestapo_trousers",
+      "qc": "modelsrc/female_zoey/gestapo/civil_service_female_zoey_gestapo.qc",
+      "triangles": 6213,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_zoey",
+      "variant": "gestapo_skirt",
+      "qc": "modelsrc/female_zoey/gestapo/civil_service_female_zoey_gestapo.qc",
+      "triangles": 6522,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_zoey",
+      "variant": "komitet_trousers",
+      "qc": "modelsrc/female_zoey/komitet/civil_service_female_zoey_komitet.qc",
+      "triangles": 6213,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_zoey",
+      "variant": "komitet_skirt",
+      "qc": "modelsrc/female_zoey/komitet/civil_service_female_zoey_komitet.qc",
+      "triangles": 6522,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_zoey",
+      "variant": "party_trousers_A_band1",
+      "qc": "modelsrc/female_zoey/party/civil_service_female_zoey_party.qc",
+      "triangles": 4773,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_zoey",
+      "variant": "party_trousers_A_band2",
+      "qc": "modelsrc/female_zoey/party/civil_service_female_zoey_party.qc",
+      "triangles": 4773,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_zoey",
+      "variant": "party_trousers_B_band1",
+      "qc": "modelsrc/female_zoey/party/civil_service_female_zoey_party.qc",
+      "triangles": 4965,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_zoey",
+      "variant": "party_trousers_B_band2",
+      "qc": "modelsrc/female_zoey/party/civil_service_female_zoey_party.qc",
+      "triangles": 4965,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_zoey",
+      "variant": "party_skirt_A_band1",
+      "qc": "modelsrc/female_zoey/party/civil_service_female_zoey_party.qc",
+      "triangles": 5082,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_zoey",
+      "variant": "party_skirt_A_band2",
+      "qc": "modelsrc/female_zoey/party/civil_service_female_zoey_party.qc",
+      "triangles": 5082,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_zoey",
+      "variant": "party_skirt_B_band1",
+      "qc": "modelsrc/female_zoey/party/civil_service_female_zoey_party.qc",
+      "triangles": 5274,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "female_zoey",
+      "variant": "party_skirt_B_band2",
+      "qc": "modelsrc/female_zoey/party/civil_service_female_zoey_party.qc",
+      "triangles": 5274,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "male_04",
+      "variant": "fg_trousers",
+      "qc": "modelsrc/male_04/fg/civil_service_male_04_fg.qc",
+      "triangles": 8605,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "male_04",
+      "variant": "orpo_trousers",
+      "qc": "modelsrc/male_04/orpo/civil_service_male_04_orpo.qc",
+      "triangles": 8605,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "male_04",
+      "variant": "gestapo_trousers",
+      "qc": "modelsrc/male_04/gestapo/civil_service_male_04_gestapo.qc",
+      "triangles": 8605,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "male_04",
+      "variant": "komitet_trousers",
+      "qc": "modelsrc/male_04/komitet/civil_service_male_04_komitet.qc",
+      "triangles": 8605,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "male_04",
+      "variant": "party_trousers_A_band1",
+      "qc": "modelsrc/male_04/party/civil_service_male_04_party.qc",
+      "triangles": 7257,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "male_04",
+      "variant": "party_trousers_A_band2",
+      "qc": "modelsrc/male_04/party/civil_service_male_04_party.qc",
+      "triangles": 7257,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "male_04",
+      "variant": "party_trousers_B_band1",
+      "qc": "modelsrc/male_04/party/civil_service_male_04_party.qc",
+      "triangles": 7449,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "male_04",
+      "variant": "party_trousers_B_band2",
+      "qc": "modelsrc/male_04/party/civil_service_male_04_party.qc",
+      "triangles": 7449,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "male_07",
+      "variant": "fg_trousers",
+      "qc": "modelsrc/male_07/fg/civil_service_male_07_fg.qc",
+      "triangles": 8605,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "male_07",
+      "variant": "orpo_trousers",
+      "qc": "modelsrc/male_07/orpo/civil_service_male_07_orpo.qc",
+      "triangles": 8605,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "male_07",
+      "variant": "gestapo_trousers",
+      "qc": "modelsrc/male_07/gestapo/civil_service_male_07_gestapo.qc",
+      "triangles": 8605,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "male_07",
+      "variant": "komitet_trousers",
+      "qc": "modelsrc/male_07/komitet/civil_service_male_07_komitet.qc",
+      "triangles": 8605,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "male_07",
+      "variant": "party_trousers_A_band1",
+      "qc": "modelsrc/male_07/party/civil_service_male_07_party.qc",
+      "triangles": 7257,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "male_07",
+      "variant": "party_trousers_A_band2",
+      "qc": "modelsrc/male_07/party/civil_service_male_07_party.qc",
+      "triangles": 7257,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "male_07",
+      "variant": "party_trousers_B_band1",
+      "qc": "modelsrc/male_07/party/civil_service_male_07_party.qc",
+      "triangles": 7449,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "male_07",
+      "variant": "party_trousers_B_band2",
+      "qc": "modelsrc/male_07/party/civil_service_male_07_party.qc",
+      "triangles": 7449,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "male_09",
+      "variant": "fg_trousers",
+      "qc": "modelsrc/male_09/fg/civil_service_male_09_fg.qc",
+      "triangles": 8605,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "male_09",
+      "variant": "orpo_trousers",
+      "qc": "modelsrc/male_09/orpo/civil_service_male_09_orpo.qc",
+      "triangles": 8605,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "male_09",
+      "variant": "gestapo_trousers",
+      "qc": "modelsrc/male_09/gestapo/civil_service_male_09_gestapo.qc",
+      "triangles": 8605,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "male_09",
+      "variant": "komitet_trousers",
+      "qc": "modelsrc/male_09/komitet/civil_service_male_09_komitet.qc",
+      "triangles": 8605,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "male_09",
+      "variant": "party_trousers_A_band1",
+      "qc": "modelsrc/male_09/party/civil_service_male_09_party.qc",
+      "triangles": 7257,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "male_09",
+      "variant": "party_trousers_A_band2",
+      "qc": "modelsrc/male_09/party/civil_service_male_09_party.qc",
+      "triangles": 7257,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "male_09",
+      "variant": "party_trousers_B_band1",
+      "qc": "modelsrc/male_09/party/civil_service_male_09_party.qc",
+      "triangles": 7449,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    },
+    {
+      "model": "male_09",
+      "variant": "party_trousers_B_band2",
+      "qc": "modelsrc/male_09/party/civil_service_male_09_party.qc",
+      "triangles": 7449,
+      "selected_QC_states_reconstruct_approved_V04": true,
+      "extra_triangles": 0,
+      "missing_triangles": 0
+    }
+  ]
+}

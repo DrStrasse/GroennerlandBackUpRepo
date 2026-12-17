@@ -1,0 +1,31 @@
+{
+  "status": "SOURCE_GEOMETRY_DIAGNOSTICS_REVIEWED_NOT_ENGINE_ACCEPTANCE",
+  "images": 37,
+  "characters": 14,
+  "reviewed_groups": [
+    "male17ranks_source_audit+rank00/01/16top_visuals_on_m04_m07_m09",
+    "male3eyewear_shapes_and_none",
+    "male9lowerbody_variants_each",
+    "male2upper_silhouettes_each",
+    "female4lowerbody_variants_each_11women",
+    "female_model_specific_native_epaulettes_each"
+  ],
+  "reviewed_internal_sheets": [
+    "women_lowerbody",
+    "women_epaulettes",
+    "men_rank_top",
+    "men_footwear",
+    "men_uniforms"
+  ],
+  "observations": [
+    "Distinct male rank00/01/general16 shapes and markings visible in top view; no need to enlarge/reinvent shoulderboards.",
+    "Male9 lowerbody variants visibly differ in trouser stripe/shape and sh/jb/cb footwear.",
+    "Female4 lowerbody choices are visibly restored; continuous accepted jacket hem kept.",
+    "Female native Epaulettes vary by original artwork as well as state; not falsely represented as17 geometry ranks.",
+    "Blender diagnostic eyes/lens shaders are not Source EyeRefract; white/frosted diagnostic appearance not called final game appearance.",
+    "Some sampled female renders omit optional hair/headsets to expose garment geometry; original hair switch is preserved separately.",
+    "Headwear fit/hair intersections and new female accessory individual fitting remain explicitly documented limitations."
+  ],
+  "native_compiler_executed": false,
+  "runtime_accepted": false
+}
