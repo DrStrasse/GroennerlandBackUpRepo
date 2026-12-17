@@ -1,0 +1,1931 @@
+{
+  "reference": "ValveSoftware/source-sdk-2013/src/public/studio.h",
+  "url": "https://raw.githubusercontent.com/ValveSoftware/source-sdk-2013/master/src/public/studio.h",
+  "per_source_triangle_limit": 65536,
+  "per_material_mesh_vertex_limit": 65536,
+  "texture_material_limit": 32,
+  "max_actual_material_slots": 32,
+  "note": "Text-file upper-bound counts, not actual StudioMDL compiled mesh allocation or a runtime-performance certification. All alternative states contribute to package size; not all are drawn simultaneously.",
+  "sources": [
+    {
+      "file": "modelsrc/female_fang/party_trousers_A_band1.smd",
+      "triangles": 4773,
+      "unique_full_corner_records": 11847,
+      "max_unique_records_per_material_mesh": 6911
+    },
+    {
+      "file": "modelsrc/female_fang/party_skirt_B_band1.smd",
+      "triangles": 5274,
+      "unique_full_corner_records": 12968,
+      "max_unique_records_per_material_mesh": 6953
+    },
+    {
+      "file": "modelsrc/female_fang/gestapo_skirt.smd",
+      "triangles": 6522,
+      "unique_full_corner_records": 15082,
+      "max_unique_records_per_material_mesh": 6953
+    },
+    {
+      "file": "modelsrc/female_fang/orpo_skirt.smd",
+      "triangles": 6522,
+      "unique_full_corner_records": 15082,
+      "max_unique_records_per_material_mesh": 6953
+    },
+    {
+      "file": "modelsrc/female_fang/party_skirt_A_band2.smd",
+      "triangles": 5082,
+      "unique_full_corner_records": 12772,
+      "max_unique_records_per_material_mesh": 6953
+    },
+    {
+      "file": "modelsrc/female_fang/party_trousers_B_band1.smd",
+      "triangles": 4965,
+      "unique_full_corner_records": 12043,
+      "max_unique_records_per_material_mesh": 6911
+    },
+    {
+      "file": "modelsrc/female_fang/komitet_trousers.smd",
+      "triangles": 6213,
+      "unique_full_corner_records": 14157,
+      "max_unique_records_per_material_mesh": 6911
+    },
+    {
+      "file": "modelsrc/female_fang/komitet_skirt.smd",
+      "triangles": 6522,
+      "unique_full_corner_records": 15082,
+      "max_unique_records_per_material_mesh": 6953
+    },
+    {
+      "file": "modelsrc/female_fang/hat_party_cap.smd",
+      "triangles": 21008,
+      "unique_full_corner_records": 12428,
+      "max_unique_records_per_material_mesh": 8644
+    },
+    {
+      "file": "modelsrc/female_fang/fg_trousers.smd",
+      "triangles": 6213,
+      "unique_full_corner_records": 14157,
+      "max_unique_records_per_material_mesh": 6911
+    },
+    {
+      "file": "modelsrc/female_fang/hat_party_peaked.smd",
+      "triangles": 42506,
+      "unique_full_corner_records": 47938,
+      "max_unique_records_per_material_mesh": 17264
+    },
+    {
+      "file": "modelsrc/female_fang/party_skirt_A_band1.smd",
+      "triangles": 5082,
+      "unique_full_corner_records": 12772,
+      "max_unique_records_per_material_mesh": 6953
+    },
+    {
+      "file": "modelsrc/female_fang/gestapo_trousers.smd",
+      "triangles": 6213,
+      "unique_full_corner_records": 14157,
+      "max_unique_records_per_material_mesh": 6911
+    },
+    {
+      "file": "modelsrc/female_fang/native_hair.smd",
+      "triangles": 6554,
+      "unique_full_corner_records": 7142,
+      "max_unique_records_per_material_mesh": 3572
+    },
+    {
+      "file": "modelsrc/female_fang/female_fang_physics.smd",
+      "triangles": 276,
+      "unique_full_corner_records": 176,
+      "max_unique_records_per_material_mesh": 176
+    },
+    {
+      "file": "modelsrc/female_fang/hat_government_peaked.smd",
+      "triangles": 34022,
+      "unique_full_corner_records": 26752,
+      "max_unique_records_per_material_mesh": 17266
+    },
+    {
+      "file": "modelsrc/female_fang/hat_government_beret.smd",
+      "triangles": 3686,
+      "unique_full_corner_records": 2151,
+      "max_unique_records_per_material_mesh": 2015
+    },
+    {
+      "file": "modelsrc/female_fang/party_skirt_B_band2.smd",
+      "triangles": 5274,
+      "unique_full_corner_records": 12968,
+      "max_unique_records_per_material_mesh": 6953
+    },
+    {
+      "file": "modelsrc/female_fang/party_trousers_A_band2.smd",
+      "triangles": 4773,
+      "unique_full_corner_records": 11847,
+      "max_unique_records_per_material_mesh": 6911
+    },
+    {
+      "file": "modelsrc/female_fang/hat_party_beret.smd",
+      "triangles": 3686,
+      "unique_full_corner_records": 2151,
+      "max_unique_records_per_material_mesh": 2015
+    },
+    {
+      "file": "modelsrc/female_fang/hat_government_cap.smd",
+      "triangles": 21008,
+      "unique_full_corner_records": 12428,
+      "max_unique_records_per_material_mesh": 8644
+    },
+    {
+      "file": "modelsrc/female_fang/orpo_trousers.smd",
+      "triangles": 6213,
+      "unique_full_corner_records": 14157,
+      "max_unique_records_per_material_mesh": 6911
+    },
+    {
+      "file": "modelsrc/female_fang/head.smd",
+      "triangles": 6179,
+      "unique_full_corner_records": 5977,
+      "max_unique_records_per_material_mesh": 3301
+    },
+    {
+      "file": "modelsrc/female_fang/fg_skirt.smd",
+      "triangles": 6522,
+      "unique_full_corner_records": 15082,
+      "max_unique_records_per_material_mesh": 6953
+    },
+    {
+      "file": "modelsrc/female_fang/party_trousers_B_band2.smd",
+      "triangles": 4965,
+      "unique_full_corner_records": 12043,
+      "max_unique_records_per_material_mesh": 6911
+    },
+    {
+      "file": "modelsrc/male_04/party_trousers_A_band1.smd",
+      "triangles": 7257,
+      "unique_full_corner_records": 19069,
+      "max_unique_records_per_material_mesh": 9428
+    },
+    {
+      "file": "modelsrc/male_04/party_trousers_B_band1.smd",
+      "triangles": 7449,
+      "unique_full_corner_records": 19265,
+      "max_unique_records_per_material_mesh": 9428
+    },
+    {
+      "file": "modelsrc/male_04/komitet_trousers.smd",
+      "triangles": 8605,
+      "unique_full_corner_records": 24121,
+      "max_unique_records_per_material_mesh": 9428
+    },
+    {
+      "file": "modelsrc/male_04/hat_party_cap.smd",
+      "triangles": 21008,
+      "unique_full_corner_records": 12428,
+      "max_unique_records_per_material_mesh": 8644
+    },
+    {
+      "file": "modelsrc/male_04/fg_trousers.smd",
+      "triangles": 8605,
+      "unique_full_corner_records": 24121,
+      "max_unique_records_per_material_mesh": 9428
+    },
+    {
+      "file": "modelsrc/male_04/hat_party_peaked.smd",
+      "triangles": 23312,
+      "unique_full_corner_records": 37184,
+      "max_unique_records_per_material_mesh": 14698
+    },
+    {
+      "file": "modelsrc/male_04/gestapo_trousers.smd",
+      "triangles": 8605,
+      "unique_full_corner_records": 24121,
+      "max_unique_records_per_material_mesh": 9428
+    },
+    {
+      "file": "modelsrc/male_04/hat_government_peaked.smd",
+      "triangles": 14828,
+      "unique_full_corner_records": 16008,
+      "max_unique_records_per_material_mesh": 7763
+    },
+    {
+      "file": "modelsrc/male_04/hat_government_beret.smd",
+      "triangles": 3686,
+      "unique_full_corner_records": 2151,
+      "max_unique_records_per_material_mesh": 2015
+    },
+    {
+      "file": "modelsrc/male_04/party_trousers_A_band2.smd",
+      "triangles": 7257,
+      "unique_full_corner_records": 19069,
+      "max_unique_records_per_material_mesh": 9428
+    },
+    {
+      "file": "modelsrc/male_04/hat_party_beret.smd",
+      "triangles": 3686,
+      "unique_full_corner_records": 2151,
+      "max_unique_records_per_material_mesh": 2015
+    },
+    {
+      "file": "modelsrc/male_04/hat_government_cap.smd",
+      "triangles": 21008,
+      "unique_full_corner_records": 12428,
+      "max_unique_records_per_material_mesh": 8644
+    },
+    {
+      "file": "modelsrc/male_04/orpo_trousers.smd",
+      "triangles": 8605,
+      "unique_full_corner_records": 24121,
+      "max_unique_records_per_material_mesh": 9428
+    },
+    {
+      "file": "modelsrc/male_04/head.smd",
+      "triangles": 2133,
+      "unique_full_corner_records": 1295,
+      "max_unique_records_per_material_mesh": 1038
+    },
+    {
+      "file": "modelsrc/male_04/male_04_physics.smd",
+      "triangles": 280,
+      "unique_full_corner_records": 178,
+      "max_unique_records_per_material_mesh": 178
+    },
+    {
+      "file": "modelsrc/male_04/party_trousers_B_band2.smd",
+      "triangles": 7449,
+      "unique_full_corner_records": 19265,
+      "max_unique_records_per_material_mesh": 9428
+    },
+    {
+      "file": "modelsrc/female_01/party_trousers_A_band1.smd",
+      "triangles": 4789,
+      "unique_full_corner_records": 11856,
+      "max_unique_records_per_material_mesh": 6910
+    },
+    {
+      "file": "modelsrc/female_01/party_skirt_B_band1.smd",
+      "triangles": 5290,
+      "unique_full_corner_records": 12976,
+      "max_unique_records_per_material_mesh": 6952
+    },
+    {
+      "file": "modelsrc/female_01/gestapo_skirt.smd",
+      "triangles": 6522,
+      "unique_full_corner_records": 15082,
+      "max_unique_records_per_material_mesh": 6952
+    },
+    {
+      "file": "modelsrc/female_01/orpo_skirt.smd",
+      "triangles": 6522,
+      "unique_full_corner_records": 15082,
+      "max_unique_records_per_material_mesh": 6952
+    },
+    {
+      "file": "modelsrc/female_01/party_skirt_A_band2.smd",
+      "triangles": 5098,
+      "unique_full_corner_records": 12780,
+      "max_unique_records_per_material_mesh": 6952
+    },
+    {
+      "file": "modelsrc/female_01/party_trousers_B_band1.smd",
+      "triangles": 4981,
+      "unique_full_corner_records": 12052,
+      "max_unique_records_per_material_mesh": 6910
+    },
+    {
+      "file": "modelsrc/female_01/komitet_trousers.smd",
+      "triangles": 6213,
+      "unique_full_corner_records": 14158,
+      "max_unique_records_per_material_mesh": 6910
+    },
+    {
+      "file": "modelsrc/female_01/komitet_skirt.smd",
+      "triangles": 6522,
+      "unique_full_corner_records": 15082,
+      "max_unique_records_per_material_mesh": 6952
+    },
+    {
+      "file": "modelsrc/female_01/hat_party_cap.smd",
+      "triangles": 21008,
+      "unique_full_corner_records": 12428,
+      "max_unique_records_per_material_mesh": 8644
+    },
+    {
+      "file": "modelsrc/female_01/fg_trousers.smd",
+      "triangles": 6213,
+      "unique_full_corner_records": 14158,
+      "max_unique_records_per_material_mesh": 6910
+    },
+    {
+      "file": "modelsrc/female_01/hat_party_peaked.smd",
+      "triangles": 42506,
+      "unique_full_corner_records": 47935,
+      "max_unique_records_per_material_mesh": 17264
+    },
+    {
+      "file": "modelsrc/female_01/party_skirt_A_band1.smd",
+      "triangles": 5098,
+      "unique_full_corner_records": 12780,
+      "max_unique_records_per_material_mesh": 6952
+    },
+    {
+      "file": "modelsrc/female_01/gestapo_trousers.smd",
+      "triangles": 6213,
+      "unique_full_corner_records": 14158,
+      "max_unique_records_per_material_mesh": 6910
+    },
+    {
+      "file": "modelsrc/female_01/native_hair.smd",
+      "triangles": 6136,
+      "unique_full_corner_records": 2578,
+      "max_unique_records_per_material_mesh": 2578
+    },
+    {
+      "file": "modelsrc/female_01/female_01_physics.smd",
+      "triangles": 276,
+      "unique_full_corner_records": 176,
+      "max_unique_records_per_material_mesh": 176
+    },
+    {
+      "file": "modelsrc/female_01/hat_government_peaked.smd",
+      "triangles": 34022,
+      "unique_full_corner_records": 26752,
+      "max_unique_records_per_material_mesh": 17266
+    },
+    {
+      "file": "modelsrc/female_01/hat_government_beret.smd",
+      "triangles": 3686,
+      "unique_full_corner_records": 2151,
+      "max_unique_records_per_material_mesh": 2015
+    },
+    {
+      "file": "modelsrc/female_01/party_skirt_B_band2.smd",
+      "triangles": 5290,
+      "unique_full_corner_records": 12976,
+      "max_unique_records_per_material_mesh": 6952
+    },
+    {
+      "file": "modelsrc/female_01/party_trousers_A_band2.smd",
+      "triangles": 4789,
+      "unique_full_corner_records": 11856,
+      "max_unique_records_per_material_mesh": 6910
+    },
+    {
+      "file": "modelsrc/female_01/hat_party_beret.smd",
+      "triangles": 3686,
+      "unique_full_corner_records": 2151,
+      "max_unique_records_per_material_mesh": 2015
+    },
+    {
+      "file": "modelsrc/female_01/hat_government_cap.smd",
+      "triangles": 21008,
+      "unique_full_corner_records": 12428,
+      "max_unique_records_per_material_mesh": 8644
+    },
+    {
+      "file": "modelsrc/female_01/orpo_trousers.smd",
+      "triangles": 6213,
+      "unique_full_corner_records": 14158,
+      "max_unique_records_per_material_mesh": 6910
+    },
+    {
+      "file": "modelsrc/female_01/head.smd",
+      "triangles": 1612,
+      "unique_full_corner_records": 1038,
+      "max_unique_records_per_material_mesh": 755
+    },
+    {
+      "file": "modelsrc/female_01/fg_skirt.smd",
+      "triangles": 6522,
+      "unique_full_corner_records": 15082,
+      "max_unique_records_per_material_mesh": 6952
+    },
+    {
+      "file": "modelsrc/female_01/party_trousers_B_band2.smd",
+      "triangles": 4981,
+      "unique_full_corner_records": 12052,
+      "max_unique_records_per_material_mesh": 6910
+    },
+    {
+      "file": "modelsrc/female_04/party_trousers_A_band1.smd",
+      "triangles": 4773,
+      "unique_full_corner_records": 11848,
+      "max_unique_records_per_material_mesh": 6910
+    },
+    {
+      "file": "modelsrc/female_04/party_skirt_B_band1.smd",
+      "triangles": 5274,
+      "unique_full_corner_records": 12968,
+      "max_unique_records_per_material_mesh": 6952
+    },
+    {
+      "file": "modelsrc/female_04/gestapo_skirt.smd",
+      "triangles": 6522,
+      "unique_full_corner_records": 15082,
+      "max_unique_records_per_material_mesh": 6952
+    },
+    {
+      "file": "modelsrc/female_04/orpo_skirt.smd",
+      "triangles": 6522,
+      "unique_full_corner_records": 15082,
+      "max_unique_records_per_material_mesh": 6952
+    },
+    {
+      "file": "modelsrc/female_04/party_skirt_A_band2.smd",
+      "triangles": 5082,
+      "unique_full_corner_records": 12772,
+      "max_unique_records_per_material_mesh": 6952
+    },
+    {
+      "file": "modelsrc/female_04/party_trousers_B_band1.smd",
+      "triangles": 4965,
+      "unique_full_corner_records": 12044,
+      "max_unique_records_per_material_mesh": 6910
+    },
+    {
+      "file": "modelsrc/female_04/komitet_trousers.smd",
+      "triangles": 6213,
+      "unique_full_corner_records": 14158,
+      "max_unique_records_per_material_mesh": 6910
+    },
+    {
+      "file": "modelsrc/female_04/komitet_skirt.smd",
+      "triangles": 6522,
+      "unique_full_corner_records": 15082,
+      "max_unique_records_per_material_mesh": 6952
+    },
+    {
+      "file": "modelsrc/female_04/hat_party_cap.smd",
+      "triangles": 21008,
+      "unique_full_corner_records": 12428,
+      "max_unique_records_per_material_mesh": 8644
+    },
+    {
+      "file": "modelsrc/female_04/fg_trousers.smd",
+      "triangles": 6213,
+      "unique_full_corner_records": 14158,
+      "max_unique_records_per_material_mesh": 6910
+    },
+    {
+      "file": "modelsrc/female_04/hat_party_peaked.smd",
+      "triangles": 42506,
+      "unique_full_corner_records": 47935,
+      "max_unique_records_per_material_mesh": 17264
+    },
+    {
+      "file": "modelsrc/female_04/party_skirt_A_band1.smd",
+      "triangles": 5082,
+      "unique_full_corner_records": 12772,
+      "max_unique_records_per_material_mesh": 6952
+    },
+    {
+      "file": "modelsrc/female_04/gestapo_trousers.smd",
+      "triangles": 6213,
+      "unique_full_corner_records": 14158,
+      "max_unique_records_per_material_mesh": 6910
+    },
+    {
+      "file": "modelsrc/female_04/female_04_physics.smd",
+      "triangles": 276,
+      "unique_full_corner_records": 176,
+      "max_unique_records_per_material_mesh": 176
+    },
+    {
+      "file": "modelsrc/female_04/native_hair.smd",
+      "triangles": 3660,
+      "unique_full_corner_records": 2999,
+      "max_unique_records_per_material_mesh": 2999
+    },
+    {
+      "file": "modelsrc/female_04/hat_government_peaked.smd",
+      "triangles": 34022,
+      "unique_full_corner_records": 26752,
+      "max_unique_records_per_material_mesh": 17266
+    },
+    {
+      "file": "modelsrc/female_04/hat_government_beret.smd",
+      "triangles": 3686,
+      "unique_full_corner_records": 2151,
+      "max_unique_records_per_material_mesh": 2015
+    },
+    {
+      "file": "modelsrc/female_04/party_skirt_B_band2.smd",
+      "triangles": 5274,
+      "unique_full_corner_records": 12968,
+      "max_unique_records_per_material_mesh": 6952
+    },
+    {
+      "file": "modelsrc/female_04/party_trousers_A_band2.smd",
+      "triangles": 4773,
+      "unique_full_corner_records": 11848,
+      "max_unique_records_per_material_mesh": 6910
+    },
+    {
+      "file": "modelsrc/female_04/hat_party_beret.smd",
+      "triangles": 3686,
+      "unique_full_corner_records": 2151,
+      "max_unique_records_per_material_mesh": 2015
+    },
+    {
+      "file": "modelsrc/female_04/hat_government_cap.smd",
+      "triangles": 21008,
+      "unique_full_corner_records": 12428,
+      "max_unique_records_per_material_mesh": 8644
+    },
+    {
+      "file": "modelsrc/female_04/orpo_trousers.smd",
+      "triangles": 6213,
+      "unique_full_corner_records": 14158,
+      "max_unique_records_per_material_mesh": 6910
+    },
+    {
+      "file": "modelsrc/female_04/head.smd",
+      "triangles": 1919,
+      "unique_full_corner_records": 1196,
+      "max_unique_records_per_material_mesh": 925
+    },
+    {
+      "file": "modelsrc/female_04/fg_skirt.smd",
+      "triangles": 6522,
+      "unique_full_corner_records": 15082,
+      "max_unique_records_per_material_mesh": 6952
+    },
+    {
+      "file": "modelsrc/female_04/party_trousers_B_band2.smd",
+      "triangles": 4965,
+      "unique_full_corner_records": 12044,
+      "max_unique_records_per_material_mesh": 6910
+    },
+    {
+      "file": "modelsrc/female_wraith/party_trousers_A_band1.smd",
+      "triangles": 4789,
+      "unique_full_corner_records": 11855,
+      "max_unique_records_per_material_mesh": 6910
+    },
+    {
+      "file": "modelsrc/female_wraith/party_skirt_B_band1.smd",
+      "triangles": 5290,
+      "unique_full_corner_records": 12975,
+      "max_unique_records_per_material_mesh": 6953
+    },
+    {
+      "file": "modelsrc/female_wraith/gestapo_skirt.smd",
+      "triangles": 6522,
+      "unique_full_corner_records": 15081,
+      "max_unique_records_per_material_mesh": 6953
+    },
+    {
+      "file": "modelsrc/female_wraith/orpo_skirt.smd",
+      "triangles": 6522,
+      "unique_full_corner_records": 15081,
+      "max_unique_records_per_material_mesh": 6953
+    },
+    {
+      "file": "modelsrc/female_wraith/party_skirt_A_band2.smd",
+      "triangles": 5098,
+      "unique_full_corner_records": 12779,
+      "max_unique_records_per_material_mesh": 6953
+    },
+    {
+      "file": "modelsrc/female_wraith/party_trousers_B_band1.smd",
+      "triangles": 4981,
+      "unique_full_corner_records": 12051,
+      "max_unique_records_per_material_mesh": 6910
+    },
+    {
+      "file": "modelsrc/female_wraith/komitet_trousers.smd",
+      "triangles": 6213,
+      "unique_full_corner_records": 14157,
+      "max_unique_records_per_material_mesh": 6910
+    },
+    {
+      "file": "modelsrc/female_wraith/komitet_skirt.smd",
+      "triangles": 6522,
+      "unique_full_corner_records": 15081,
+      "max_unique_records_per_material_mesh": 6953
+    },
+    {
+      "file": "modelsrc/female_wraith/hat_party_cap.smd",
+      "triangles": 21008,
+      "unique_full_corner_records": 12428,
+      "max_unique_records_per_material_mesh": 8644
+    },
+    {
+      "file": "modelsrc/female_wraith/fg_trousers.smd",
+      "triangles": 6213,
+      "unique_full_corner_records": 14157,
+      "max_unique_records_per_material_mesh": 6910
+    },
+    {
+      "file": "modelsrc/female_wraith/hat_party_peaked.smd",
+      "triangles": 42506,
+      "unique_full_corner_records": 47932,
+      "max_unique_records_per_material_mesh": 17264
+    },
+    {
+      "file": "modelsrc/female_wraith/female_wraith_physics.smd",
+      "triangles": 276,
+      "unique_full_corner_records": 176,
+      "max_unique_records_per_material_mesh": 176
+    },
+    {
+      "file": "modelsrc/female_wraith/party_skirt_A_band1.smd",
+      "triangles": 5098,
+      "unique_full_corner_records": 12779,
+      "max_unique_records_per_material_mesh": 6953
+    },
+    {
+      "file": "modelsrc/female_wraith/gestapo_trousers.smd",
+      "triangles": 6213,
+      "unique_full_corner_records": 14157,
+      "max_unique_records_per_material_mesh": 6910
+    },
+    {
+      "file": "modelsrc/female_wraith/native_hair.smd",
+      "triangles": 941,
+      "unique_full_corner_records": 1005,
+      "max_unique_records_per_material_mesh": 803
+    },
+    {
+      "file": "modelsrc/female_wraith/hat_government_peaked.smd",
+      "triangles": 34022,
+      "unique_full_corner_records": 26753,
+      "max_unique_records_per_material_mesh": 17266
+    },
+    {
+      "file": "modelsrc/female_wraith/hat_government_beret.smd",
+      "triangles": 3686,
+      "unique_full_corner_records": 2151,
+      "max_unique_records_per_material_mesh": 2015
+    },
+    {
+      "file": "modelsrc/female_wraith/party_skirt_B_band2.smd",
+      "triangles": 5290,
+      "unique_full_corner_records": 12975,
+      "max_unique_records_per_material_mesh": 6953
+    },
+    {
+      "file": "modelsrc/female_wraith/party_trousers_A_band2.smd",
+      "triangles": 4789,
+      "unique_full_corner_records": 11855,
+      "max_unique_records_per_material_mesh": 6910
+    },
+    {
+      "file": "modelsrc/female_wraith/hat_party_beret.smd",
+      "triangles": 3686,
+      "unique_full_corner_records": 2151,
+      "max_unique_records_per_material_mesh": 2015
+    },
+    {
+      "file": "modelsrc/female_wraith/hat_government_cap.smd",
+      "triangles": 21008,
+      "unique_full_corner_records": 12428,
+      "max_unique_records_per_material_mesh": 8644
+    },
+    {
+      "file": "modelsrc/female_wraith/orpo_trousers.smd",
+      "triangles": 6213,
+      "unique_full_corner_records": 14157,
+      "max_unique_records_per_material_mesh": 6910
+    },
+    {
+      "file": "modelsrc/female_wraith/head.smd",
+      "triangles": 1725,
+      "unique_full_corner_records": 1248,
+      "max_unique_records_per_material_mesh": 933
+    },
+    {
+      "file": "modelsrc/female_wraith/fg_skirt.smd",
+      "triangles": 6522,
+      "unique_full_corner_records": 15081,
+      "max_unique_records_per_material_mesh": 6953
+    },
+    {
+      "file": "modelsrc/female_wraith/party_trousers_B_band2.smd",
+      "triangles": 4981,
+      "unique_full_corner_records": 12051,
+      "max_unique_records_per_material_mesh": 6910
+    },
+    {
+      "file": "modelsrc/female_06/party_trousers_A_band1.smd",
+      "triangles": 4773,
+      "unique_full_corner_records": 11847,
+      "max_unique_records_per_material_mesh": 6911
+    },
+    {
+      "file": "modelsrc/female_06/party_skirt_B_band1.smd",
+      "triangles": 5274,
+      "unique_full_corner_records": 12968,
+      "max_unique_records_per_material_mesh": 6953
+    },
+    {
+      "file": "modelsrc/female_06/gestapo_skirt.smd",
+      "triangles": 6522,
+      "unique_full_corner_records": 15082,
+      "max_unique_records_per_material_mesh": 6953
+    },
+    {
+      "file": "modelsrc/female_06/orpo_skirt.smd",
+      "triangles": 6522,
+      "unique_full_corner_records": 15082,
+      "max_unique_records_per_material_mesh": 6953
+    },
+    {
+      "file": "modelsrc/female_06/party_skirt_A_band2.smd",
+      "triangles": 5082,
+      "unique_full_corner_records": 12772,
+      "max_unique_records_per_material_mesh": 6953
+    },
+    {
+      "file": "modelsrc/female_06/party_trousers_B_band1.smd",
+      "triangles": 4965,
+      "unique_full_corner_records": 12043,
+      "max_unique_records_per_material_mesh": 6911
+    },
+    {
+      "file": "modelsrc/female_06/komitet_trousers.smd",
+      "triangles": 6213,
+      "unique_full_corner_records": 14157,
+      "max_unique_records_per_material_mesh": 6911
+    },
+    {
+      "file": "modelsrc/female_06/komitet_skirt.smd",
+      "triangles": 6522,
+      "unique_full_corner_records": 15082,
+      "max_unique_records_per_material_mesh": 6953
+    },
+    {
+      "file": "modelsrc/female_06/hat_party_cap.smd",
+      "triangles": 21008,
+      "unique_full_corner_records": 12428,
+      "max_unique_records_per_material_mesh": 8644
+    },
+    {
+      "file": "modelsrc/female_06/fg_trousers.smd",
+      "triangles": 6213,
+      "unique_full_corner_records": 14157,
+      "max_unique_records_per_material_mesh": 6911
+    },
+    {
+      "file": "modelsrc/female_06/hat_party_peaked.smd",
+      "triangles": 42506,
+      "unique_full_corner_records": 47938,
+      "max_unique_records_per_material_mesh": 17264
+    },
+    {
+      "file": "modelsrc/female_06/party_skirt_A_band1.smd",
+      "triangles": 5082,
+      "unique_full_corner_records": 12772,
+      "max_unique_records_per_material_mesh": 6953
+    },
+    {
+      "file": "modelsrc/female_06/gestapo_trousers.smd",
+      "triangles": 6213,
+      "unique_full_corner_records": 14157,
+      "max_unique_records_per_material_mesh": 6911
+    },
+    {
+      "file": "modelsrc/female_06/hat_government_peaked.smd",
+      "triangles": 34022,
+      "unique_full_corner_records": 26752,
+      "max_unique_records_per_material_mesh": 17266
+    },
+    {
+      "file": "modelsrc/female_06/female_06_physics.smd",
+      "triangles": 276,
+      "unique_full_corner_records": 176,
+      "max_unique_records_per_material_mesh": 176
+    },
+    {
+      "file": "modelsrc/female_06/hat_government_beret.smd",
+      "triangles": 3686,
+      "unique_full_corner_records": 2151,
+      "max_unique_records_per_material_mesh": 2015
+    },
+    {
+      "file": "modelsrc/female_06/party_skirt_B_band2.smd",
+      "triangles": 5274,
+      "unique_full_corner_records": 12968,
+      "max_unique_records_per_material_mesh": 6953
+    },
+    {
+      "file": "modelsrc/female_06/party_trousers_A_band2.smd",
+      "triangles": 4773,
+      "unique_full_corner_records": 11847,
+      "max_unique_records_per_material_mesh": 6911
+    },
+    {
+      "file": "modelsrc/female_06/hat_party_beret.smd",
+      "triangles": 3686,
+      "unique_full_corner_records": 2151,
+      "max_unique_records_per_material_mesh": 2015
+    },
+    {
+      "file": "modelsrc/female_06/hat_government_cap.smd",
+      "triangles": 21008,
+      "unique_full_corner_records": 12428,
+      "max_unique_records_per_material_mesh": 8644
+    },
+    {
+      "file": "modelsrc/female_06/orpo_trousers.smd",
+      "triangles": 6213,
+      "unique_full_corner_records": 14157,
+      "max_unique_records_per_material_mesh": 6911
+    },
+    {
+      "file": "modelsrc/female_06/head.smd",
+      "triangles": 1560,
+      "unique_full_corner_records": 937,
+      "max_unique_records_per_material_mesh": 735
+    },
+    {
+      "file": "modelsrc/female_06/fg_skirt.smd",
+      "triangles": 6522,
+      "unique_full_corner_records": 15082,
+      "max_unique_records_per_material_mesh": 6953
+    },
+    {
+      "file": "modelsrc/female_06/party_trousers_B_band2.smd",
+      "triangles": 4965,
+      "unique_full_corner_records": 12043,
+      "max_unique_records_per_material_mesh": 6911
+    },
+    {
+      "file": "modelsrc/male_07/party_trousers_A_band1.smd",
+      "triangles": 7257,
+      "unique_full_corner_records": 19070,
+      "max_unique_records_per_material_mesh": 9430
+    },
+    {
+      "file": "modelsrc/male_07/party_trousers_B_band1.smd",
+      "triangles": 7449,
+      "unique_full_corner_records": 19266,
+      "max_unique_records_per_material_mesh": 9430
+    },
+    {
+      "file": "modelsrc/male_07/komitet_trousers.smd",
+      "triangles": 8605,
+      "unique_full_corner_records": 24123,
+      "max_unique_records_per_material_mesh": 9430
+    },
+    {
+      "file": "modelsrc/male_07/hat_party_cap.smd",
+      "triangles": 21008,
+      "unique_full_corner_records": 12428,
+      "max_unique_records_per_material_mesh": 8644
+    },
+    {
+      "file": "modelsrc/male_07/fg_trousers.smd",
+      "triangles": 8605,
+      "unique_full_corner_records": 24123,
+      "max_unique_records_per_material_mesh": 9430
+    },
+    {
+      "file": "modelsrc/male_07/hat_party_peaked.smd",
+      "triangles": 23312,
+      "unique_full_corner_records": 37185,
+      "max_unique_records_per_material_mesh": 14694
+    },
+    {
+      "file": "modelsrc/male_07/gestapo_trousers.smd",
+      "triangles": 8605,
+      "unique_full_corner_records": 24123,
+      "max_unique_records_per_material_mesh": 9430
+    },
+    {
+      "file": "modelsrc/male_07/hat_government_peaked.smd",
+      "triangles": 14828,
+      "unique_full_corner_records": 16008,
+      "max_unique_records_per_material_mesh": 7763
+    },
+    {
+      "file": "modelsrc/male_07/hat_government_beret.smd",
+      "triangles": 3686,
+      "unique_full_corner_records": 2151,
+      "max_unique_records_per_material_mesh": 2015
+    },
+    {
+      "file": "modelsrc/male_07/male_07_physics.smd",
+      "triangles": 280,
+      "unique_full_corner_records": 178,
+      "max_unique_records_per_material_mesh": 178
+    },
+    {
+      "file": "modelsrc/male_07/party_trousers_A_band2.smd",
+      "triangles": 7257,
+      "unique_full_corner_records": 19070,
+      "max_unique_records_per_material_mesh": 9430
+    },
+    {
+      "file": "modelsrc/male_07/hat_party_beret.smd",
+      "triangles": 3686,
+      "unique_full_corner_records": 2151,
+      "max_unique_records_per_material_mesh": 2015
+    },
+    {
+      "file": "modelsrc/male_07/hat_government_cap.smd",
+      "triangles": 21008,
+      "unique_full_corner_records": 12428,
+      "max_unique_records_per_material_mesh": 8644
+    },
+    {
+      "file": "modelsrc/male_07/orpo_trousers.smd",
+      "triangles": 8605,
+      "unique_full_corner_records": 24123,
+      "max_unique_records_per_material_mesh": 9430
+    },
+    {
+      "file": "modelsrc/male_07/head.smd",
+      "triangles": 2061,
+      "unique_full_corner_records": 1235,
+      "max_unique_records_per_material_mesh": 962
+    },
+    {
+      "file": "modelsrc/male_07/party_trousers_B_band2.smd",
+      "triangles": 7449,
+      "unique_full_corner_records": 19266,
+      "max_unique_records_per_material_mesh": 9430
+    },
+    {
+      "file": "modelsrc/female_07/party_trousers_A_band1.smd",
+      "triangles": 4773,
+      "unique_full_corner_records": 11847,
+      "max_unique_records_per_material_mesh": 6911
+    },
+    {
+      "file": "modelsrc/female_07/party_skirt_B_band1.smd",
+      "triangles": 5274,
+      "unique_full_corner_records": 12968,
+      "max_unique_records_per_material_mesh": 6953
+    },
+    {
+      "file": "modelsrc/female_07/gestapo_skirt.smd",
+      "triangles": 6522,
+      "unique_full_corner_records": 15082,
+      "max_unique_records_per_material_mesh": 6953
+    },
+    {
+      "file": "modelsrc/female_07/orpo_skirt.smd",
+      "triangles": 6522,
+      "unique_full_corner_records": 15082,
+      "max_unique_records_per_material_mesh": 6953
+    },
+    {
+      "file": "modelsrc/female_07/party_skirt_A_band2.smd",
+      "triangles": 5082,
+      "unique_full_corner_records": 12772,
+      "max_unique_records_per_material_mesh": 6953
+    },
+    {
+      "file": "modelsrc/female_07/party_trousers_B_band1.smd",
+      "triangles": 4965,
+      "unique_full_corner_records": 12043,
+      "max_unique_records_per_material_mesh": 6911
+    },
+    {
+      "file": "modelsrc/female_07/komitet_trousers.smd",
+      "triangles": 6213,
+      "unique_full_corner_records": 14157,
+      "max_unique_records_per_material_mesh": 6911
+    },
+    {
+      "file": "modelsrc/female_07/komitet_skirt.smd",
+      "triangles": 6522,
+      "unique_full_corner_records": 15082,
+      "max_unique_records_per_material_mesh": 6953
+    },
+    {
+      "file": "modelsrc/female_07/hat_party_cap.smd",
+      "triangles": 21008,
+      "unique_full_corner_records": 12428,
+      "max_unique_records_per_material_mesh": 8644
+    },
+    {
+      "file": "modelsrc/female_07/fg_trousers.smd",
+      "triangles": 6213,
+      "unique_full_corner_records": 14157,
+      "max_unique_records_per_material_mesh": 6911
+    },
+    {
+      "file": "modelsrc/female_07/hat_party_peaked.smd",
+      "triangles": 42506,
+      "unique_full_corner_records": 47938,
+      "max_unique_records_per_material_mesh": 17264
+    },
+    {
+      "file": "modelsrc/female_07/party_skirt_A_band1.smd",
+      "triangles": 5082,
+      "unique_full_corner_records": 12772,
+      "max_unique_records_per_material_mesh": 6953
+    },
+    {
+      "file": "modelsrc/female_07/gestapo_trousers.smd",
+      "triangles": 6213,
+      "unique_full_corner_records": 14157,
+      "max_unique_records_per_material_mesh": 6911
+    },
+    {
+      "file": "modelsrc/female_07/native_hair.smd",
+      "triangles": 0,
+      "unique_full_corner_records": 0,
+      "max_unique_records_per_material_mesh": 0
+    },
+    {
+      "file": "modelsrc/female_07/hat_government_peaked.smd",
+      "triangles": 34022,
+      "unique_full_corner_records": 26752,
+      "max_unique_records_per_material_mesh": 17266
+    },
+    {
+      "file": "modelsrc/female_07/hat_government_beret.smd",
+      "triangles": 3686,
+      "unique_full_corner_records": 2151,
+      "max_unique_records_per_material_mesh": 2015
+    },
+    {
+      "file": "modelsrc/female_07/party_skirt_B_band2.smd",
+      "triangles": 5274,
+      "unique_full_corner_records": 12968,
+      "max_unique_records_per_material_mesh": 6953
+    },
+    {
+      "file": "modelsrc/female_07/party_trousers_A_band2.smd",
+      "triangles": 4773,
+      "unique_full_corner_records": 11847,
+      "max_unique_records_per_material_mesh": 6911
+    },
+    {
+      "file": "modelsrc/female_07/hat_party_beret.smd",
+      "triangles": 3686,
+      "unique_full_corner_records": 2151,
+      "max_unique_records_per_material_mesh": 2015
+    },
+    {
+      "file": "modelsrc/female_07/hat_government_cap.smd",
+      "triangles": 21008,
+      "unique_full_corner_records": 12428,
+      "max_unique_records_per_material_mesh": 8644
+    },
+    {
+      "file": "modelsrc/female_07/female_07_physics.smd",
+      "triangles": 276,
+      "unique_full_corner_records": 176,
+      "max_unique_records_per_material_mesh": 176
+    },
+    {
+      "file": "modelsrc/female_07/orpo_trousers.smd",
+      "triangles": 6213,
+      "unique_full_corner_records": 14157,
+      "max_unique_records_per_material_mesh": 6911
+    },
+    {
+      "file": "modelsrc/female_07/head.smd",
+      "triangles": 1519,
+      "unique_full_corner_records": 969,
+      "max_unique_records_per_material_mesh": 702
+    },
+    {
+      "file": "modelsrc/female_07/fg_skirt.smd",
+      "triangles": 6522,
+      "unique_full_corner_records": 15082,
+      "max_unique_records_per_material_mesh": 6953
+    },
+    {
+      "file": "modelsrc/female_07/party_trousers_B_band2.smd",
+      "triangles": 4965,
+      "unique_full_corner_records": 12043,
+      "max_unique_records_per_material_mesh": 6911
+    },
+    {
+      "file": "modelsrc/male_09/party_trousers_A_band1.smd",
+      "triangles": 7257,
+      "unique_full_corner_records": 19068,
+      "max_unique_records_per_material_mesh": 9429
+    },
+    {
+      "file": "modelsrc/male_09/party_trousers_B_band1.smd",
+      "triangles": 7449,
+      "unique_full_corner_records": 19264,
+      "max_unique_records_per_material_mesh": 9429
+    },
+    {
+      "file": "modelsrc/male_09/komitet_trousers.smd",
+      "triangles": 8605,
+      "unique_full_corner_records": 24119,
+      "max_unique_records_per_material_mesh": 9429
+    },
+    {
+      "file": "modelsrc/male_09/hat_party_cap.smd",
+      "triangles": 21008,
+      "unique_full_corner_records": 12428,
+      "max_unique_records_per_material_mesh": 8644
+    },
+    {
+      "file": "modelsrc/male_09/fg_trousers.smd",
+      "triangles": 8605,
+      "unique_full_corner_records": 24119,
+      "max_unique_records_per_material_mesh": 9429
+    },
+    {
+      "file": "modelsrc/male_09/hat_party_peaked.smd",
+      "triangles": 23312,
+      "unique_full_corner_records": 37197,
+      "max_unique_records_per_material_mesh": 14708
+    },
+    {
+      "file": "modelsrc/male_09/gestapo_trousers.smd",
+      "triangles": 8605,
+      "unique_full_corner_records": 24119,
+      "max_unique_records_per_material_mesh": 9429
+    },
+    {
+      "file": "modelsrc/male_09/hat_government_peaked.smd",
+      "triangles": 14828,
+      "unique_full_corner_records": 16007,
+      "max_unique_records_per_material_mesh": 7764
+    },
+    {
+      "file": "modelsrc/male_09/hat_government_beret.smd",
+      "triangles": 3686,
+      "unique_full_corner_records": 2151,
+      "max_unique_records_per_material_mesh": 2015
+    },
+    {
+      "file": "modelsrc/male_09/male_09_physics.smd",
+      "triangles": 280,
+      "unique_full_corner_records": 178,
+      "max_unique_records_per_material_mesh": 178
+    },
+    {
+      "file": "modelsrc/male_09/party_trousers_A_band2.smd",
+      "triangles": 7257,
+      "unique_full_corner_records": 19068,
+      "max_unique_records_per_material_mesh": 9429
+    },
+    {
+      "file": "modelsrc/male_09/hat_party_beret.smd",
+      "triangles": 3686,
+      "unique_full_corner_records": 2151,
+      "max_unique_records_per_material_mesh": 2015
+    },
+    {
+      "file": "modelsrc/male_09/hat_government_cap.smd",
+      "triangles": 21008,
+      "unique_full_corner_records": 12428,
+      "max_unique_records_per_material_mesh": 8644
+    },
+    {
+      "file": "modelsrc/male_09/orpo_trousers.smd",
+      "triangles": 8605,
+      "unique_full_corner_records": 24119,
+      "max_unique_records_per_material_mesh": 9429
+    },
+    {
+      "file": "modelsrc/male_09/head.smd",
+      "triangles": 2225,
+      "unique_full_corner_records": 1353,
+      "max_unique_records_per_material_mesh": 1055
+    },
+    {
+      "file": "modelsrc/male_09/party_trousers_B_band2.smd",
+      "triangles": 7449,
+      "unique_full_corner_records": 19264,
+      "max_unique_records_per_material_mesh": 9429
+    },
+    {
+      "file": "modelsrc/female_zoey/party_trousers_A_band1.smd",
+      "triangles": 4773,
+      "unique_full_corner_records": 11848,
+      "max_unique_records_per_material_mesh": 6910
+    },
+    {
+      "file": "modelsrc/female_zoey/party_skirt_B_band1.smd",
+      "triangles": 5274,
+      "unique_full_corner_records": 12968,
+      "max_unique_records_per_material_mesh": 6953
+    },
+    {
+      "file": "modelsrc/female_zoey/gestapo_skirt.smd",
+      "triangles": 6522,
+      "unique_full_corner_records": 15081,
+      "max_unique_records_per_material_mesh": 6953
+    },
+    {
+      "file": "modelsrc/female_zoey/orpo_skirt.smd",
+      "triangles": 6522,
+      "unique_full_corner_records": 15081,
+      "max_unique_records_per_material_mesh": 6953
+    },
+    {
+      "file": "modelsrc/female_zoey/party_skirt_A_band2.smd",
+      "triangles": 5082,
+      "unique_full_corner_records": 12772,
+      "max_unique_records_per_material_mesh": 6953
+    },
+    {
+      "file": "modelsrc/female_zoey/party_trousers_B_band1.smd",
+      "triangles": 4965,
+      "unique_full_corner_records": 12044,
+      "max_unique_records_per_material_mesh": 6910
+    },
+    {
+      "file": "modelsrc/female_zoey/komitet_trousers.smd",
+      "triangles": 6213,
+      "unique_full_corner_records": 14157,
+      "max_unique_records_per_material_mesh": 6910
+    },
+    {
+      "file": "modelsrc/female_zoey/komitet_skirt.smd",
+      "triangles": 6522,
+      "unique_full_corner_records": 15081,
+      "max_unique_records_per_material_mesh": 6953
+    },
+    {
+      "file": "modelsrc/female_zoey/hat_party_cap.smd",
+      "triangles": 21008,
+      "unique_full_corner_records": 12428,
+      "max_unique_records_per_material_mesh": 8644
+    },
+    {
+      "file": "modelsrc/female_zoey/fg_trousers.smd",
+      "triangles": 6213,
+      "unique_full_corner_records": 14157,
+      "max_unique_records_per_material_mesh": 6910
+    },
+    {
+      "file": "modelsrc/female_zoey/hat_party_peaked.smd",
+      "triangles": 42506,
+      "unique_full_corner_records": 47936,
+      "max_unique_records_per_material_mesh": 17264
+    },
+    {
+      "file": "modelsrc/female_zoey/party_skirt_A_band1.smd",
+      "triangles": 5082,
+      "unique_full_corner_records": 12772,
+      "max_unique_records_per_material_mesh": 6953
+    },
+    {
+      "file": "modelsrc/female_zoey/gestapo_trousers.smd",
+      "triangles": 6213,
+      "unique_full_corner_records": 14157,
+      "max_unique_records_per_material_mesh": 6910
+    },
+    {
+      "file": "modelsrc/female_zoey/hat_government_peaked.smd",
+      "triangles": 34022,
+      "unique_full_corner_records": 26752,
+      "max_unique_records_per_material_mesh": 17266
+    },
+    {
+      "file": "modelsrc/female_zoey/hat_government_beret.smd",
+      "triangles": 3686,
+      "unique_full_corner_records": 2151,
+      "max_unique_records_per_material_mesh": 2015
+    },
+    {
+      "file": "modelsrc/female_zoey/party_skirt_B_band2.smd",
+      "triangles": 5274,
+      "unique_full_corner_records": 12968,
+      "max_unique_records_per_material_mesh": 6953
+    },
+    {
+      "file": "modelsrc/female_zoey/party_trousers_A_band2.smd",
+      "triangles": 4773,
+      "unique_full_corner_records": 11848,
+      "max_unique_records_per_material_mesh": 6910
+    },
+    {
+      "file": "modelsrc/female_zoey/hat_party_beret.smd",
+      "triangles": 3686,
+      "unique_full_corner_records": 2151,
+      "max_unique_records_per_material_mesh": 2015
+    },
+    {
+      "file": "modelsrc/female_zoey/hat_government_cap.smd",
+      "triangles": 21008,
+      "unique_full_corner_records": 12428,
+      "max_unique_records_per_material_mesh": 8644
+    },
+    {
+      "file": "modelsrc/female_zoey/female_zoey_physics.smd",
+      "triangles": 276,
+      "unique_full_corner_records": 176,
+      "max_unique_records_per_material_mesh": 176
+    },
+    {
+      "file": "modelsrc/female_zoey/orpo_trousers.smd",
+      "triangles": 6213,
+      "unique_full_corner_records": 14157,
+      "max_unique_records_per_material_mesh": 6910
+    },
+    {
+      "file": "modelsrc/female_zoey/head.smd",
+      "triangles": 4968,
+      "unique_full_corner_records": 3830,
+      "max_unique_records_per_material_mesh": 2222
+    },
+    {
+      "file": "modelsrc/female_zoey/fg_skirt.smd",
+      "triangles": 6522,
+      "unique_full_corner_records": 15081,
+      "max_unique_records_per_material_mesh": 6953
+    },
+    {
+      "file": "modelsrc/female_zoey/party_trousers_B_band2.smd",
+      "triangles": 4965,
+      "unique_full_corner_records": 12044,
+      "max_unique_records_per_material_mesh": 6910
+    },
+    {
+      "file": "modelsrc/female_03/party_trousers_A_band1.smd",
+      "triangles": 4789,
+      "unique_full_corner_records": 11855,
+      "max_unique_records_per_material_mesh": 6909
+    },
+    {
+      "file": "modelsrc/female_03/party_skirt_B_band1.smd",
+      "triangles": 5290,
+      "unique_full_corner_records": 12973,
+      "max_unique_records_per_material_mesh": 6952
+    },
+    {
+      "file": "modelsrc/female_03/gestapo_skirt.smd",
+      "triangles": 6522,
+      "unique_full_corner_records": 15079,
+      "max_unique_records_per_material_mesh": 6952
+    },
+    {
+      "file": "modelsrc/female_03/orpo_skirt.smd",
+      "triangles": 6522,
+      "unique_full_corner_records": 15079,
+      "max_unique_records_per_material_mesh": 6952
+    },
+    {
+      "file": "modelsrc/female_03/party_skirt_A_band2.smd",
+      "triangles": 5098,
+      "unique_full_corner_records": 12777,
+      "max_unique_records_per_material_mesh": 6952
+    },
+    {
+      "file": "modelsrc/female_03/party_trousers_B_band1.smd",
+      "triangles": 4981,
+      "unique_full_corner_records": 12051,
+      "max_unique_records_per_material_mesh": 6909
+    },
+    {
+      "file": "modelsrc/female_03/komitet_trousers.smd",
+      "triangles": 6213,
+      "unique_full_corner_records": 14157,
+      "max_unique_records_per_material_mesh": 6909
+    },
+    {
+      "file": "modelsrc/female_03/komitet_skirt.smd",
+      "triangles": 6522,
+      "unique_full_corner_records": 15079,
+      "max_unique_records_per_material_mesh": 6952
+    },
+    {
+      "file": "modelsrc/female_03/hat_party_cap.smd",
+      "triangles": 21008,
+      "unique_full_corner_records": 12428,
+      "max_unique_records_per_material_mesh": 8644
+    },
+    {
+      "file": "modelsrc/female_03/fg_trousers.smd",
+      "triangles": 6213,
+      "unique_full_corner_records": 14157,
+      "max_unique_records_per_material_mesh": 6909
+    },
+    {
+      "file": "modelsrc/female_03/hat_party_peaked.smd",
+      "triangles": 42506,
+      "unique_full_corner_records": 47933,
+      "max_unique_records_per_material_mesh": 17264
+    },
+    {
+      "file": "modelsrc/female_03/party_skirt_A_band1.smd",
+      "triangles": 5098,
+      "unique_full_corner_records": 12777,
+      "max_unique_records_per_material_mesh": 6952
+    },
+    {
+      "file": "modelsrc/female_03/female_03_physics.smd",
+      "triangles": 276,
+      "unique_full_corner_records": 176,
+      "max_unique_records_per_material_mesh": 176
+    },
+    {
+      "file": "modelsrc/female_03/gestapo_trousers.smd",
+      "triangles": 6213,
+      "unique_full_corner_records": 14157,
+      "max_unique_records_per_material_mesh": 6909
+    },
+    {
+      "file": "modelsrc/female_03/native_hair.smd",
+      "triangles": 3671,
+      "unique_full_corner_records": 3098,
+      "max_unique_records_per_material_mesh": 3098
+    },
+    {
+      "file": "modelsrc/female_03/hat_government_peaked.smd",
+      "triangles": 34022,
+      "unique_full_corner_records": 26753,
+      "max_unique_records_per_material_mesh": 17266
+    },
+    {
+      "file": "modelsrc/female_03/hat_government_beret.smd",
+      "triangles": 3686,
+      "unique_full_corner_records": 2151,
+      "max_unique_records_per_material_mesh": 2015
+    },
+    {
+      "file": "modelsrc/female_03/party_skirt_B_band2.smd",
+      "triangles": 5290,
+      "unique_full_corner_records": 12973,
+      "max_unique_records_per_material_mesh": 6952
+    },
+    {
+      "file": "modelsrc/female_03/party_trousers_A_band2.smd",
+      "triangles": 4789,
+      "unique_full_corner_records": 11855,
+      "max_unique_records_per_material_mesh": 6909
+    },
+    {
+      "file": "modelsrc/female_03/hat_party_beret.smd",
+      "triangles": 3686,
+      "unique_full_corner_records": 2151,
+      "max_unique_records_per_material_mesh": 2015
+    },
+    {
+      "file": "modelsrc/female_03/hat_government_cap.smd",
+      "triangles": 21008,
+      "unique_full_corner_records": 12428,
+      "max_unique_records_per_material_mesh": 8644
+    },
+    {
+      "file": "modelsrc/female_03/orpo_trousers.smd",
+      "triangles": 6213,
+      "unique_full_corner_records": 14157,
+      "max_unique_records_per_material_mesh": 6909
+    },
+    {
+      "file": "modelsrc/female_03/head.smd",
+      "triangles": 1583,
+      "unique_full_corner_records": 999,
+      "max_unique_records_per_material_mesh": 728
+    },
+    {
+      "file": "modelsrc/female_03/fg_skirt.smd",
+      "triangles": 6522,
+      "unique_full_corner_records": 15079,
+      "max_unique_records_per_material_mesh": 6952
+    },
+    {
+      "file": "modelsrc/female_03/party_trousers_B_band2.smd",
+      "triangles": 4981,
+      "unique_full_corner_records": 12051,
+      "max_unique_records_per_material_mesh": 6909
+    },
+    {
+      "file": "modelsrc/female_hawke/party_trousers_A_band1.smd",
+      "triangles": 4773,
+      "unique_full_corner_records": 11847,
+      "max_unique_records_per_material_mesh": 6911
+    },
+    {
+      "file": "modelsrc/female_hawke/party_skirt_B_band1.smd",
+      "triangles": 5274,
+      "unique_full_corner_records": 12968,
+      "max_unique_records_per_material_mesh": 6953
+    },
+    {
+      "file": "modelsrc/female_hawke/gestapo_skirt.smd",
+      "triangles": 6522,
+      "unique_full_corner_records": 15082,
+      "max_unique_records_per_material_mesh": 6953
+    },
+    {
+      "file": "modelsrc/female_hawke/orpo_skirt.smd",
+      "triangles": 6522,
+      "unique_full_corner_records": 15082,
+      "max_unique_records_per_material_mesh": 6953
+    },
+    {
+      "file": "modelsrc/female_hawke/party_skirt_A_band2.smd",
+      "triangles": 5082,
+      "unique_full_corner_records": 12772,
+      "max_unique_records_per_material_mesh": 6953
+    },
+    {
+      "file": "modelsrc/female_hawke/party_trousers_B_band1.smd",
+      "triangles": 4965,
+      "unique_full_corner_records": 12043,
+      "max_unique_records_per_material_mesh": 6911
+    },
+    {
+      "file": "modelsrc/female_hawke/komitet_trousers.smd",
+      "triangles": 6213,
+      "unique_full_corner_records": 14157,
+      "max_unique_records_per_material_mesh": 6911
+    },
+    {
+      "file": "modelsrc/female_hawke/komitet_skirt.smd",
+      "triangles": 6522,
+      "unique_full_corner_records": 15082,
+      "max_unique_records_per_material_mesh": 6953
+    },
+    {
+      "file": "modelsrc/female_hawke/hat_party_cap.smd",
+      "triangles": 21008,
+      "unique_full_corner_records": 12428,
+      "max_unique_records_per_material_mesh": 8644
+    },
+    {
+      "file": "modelsrc/female_hawke/fg_trousers.smd",
+      "triangles": 6213,
+      "unique_full_corner_records": 14157,
+      "max_unique_records_per_material_mesh": 6911
+    },
+    {
+      "file": "modelsrc/female_hawke/female_hawke_physics.smd",
+      "triangles": 276,
+      "unique_full_corner_records": 176,
+      "max_unique_records_per_material_mesh": 176
+    },
+    {
+      "file": "modelsrc/female_hawke/hat_party_peaked.smd",
+      "triangles": 42506,
+      "unique_full_corner_records": 47938,
+      "max_unique_records_per_material_mesh": 17264
+    },
+    {
+      "file": "modelsrc/female_hawke/party_skirt_A_band1.smd",
+      "triangles": 5082,
+      "unique_full_corner_records": 12772,
+      "max_unique_records_per_material_mesh": 6953
+    },
+    {
+      "file": "modelsrc/female_hawke/gestapo_trousers.smd",
+      "triangles": 6213,
+      "unique_full_corner_records": 14157,
+      "max_unique_records_per_material_mesh": 6911
+    },
+    {
+      "file": "modelsrc/female_hawke/native_hair.smd",
+      "triangles": 3616,
+      "unique_full_corner_records": 3118,
+      "max_unique_records_per_material_mesh": 1560
+    },
+    {
+      "file": "modelsrc/female_hawke/hat_government_peaked.smd",
+      "triangles": 34022,
+      "unique_full_corner_records": 26752,
+      "max_unique_records_per_material_mesh": 17266
+    },
+    {
+      "file": "modelsrc/female_hawke/hat_government_beret.smd",
+      "triangles": 3686,
+      "unique_full_corner_records": 2151,
+      "max_unique_records_per_material_mesh": 2015
+    },
+    {
+      "file": "modelsrc/female_hawke/party_skirt_B_band2.smd",
+      "triangles": 5274,
+      "unique_full_corner_records": 12968,
+      "max_unique_records_per_material_mesh": 6953
+    },
+    {
+      "file": "modelsrc/female_hawke/party_trousers_A_band2.smd",
+      "triangles": 4773,
+      "unique_full_corner_records": 11847,
+      "max_unique_records_per_material_mesh": 6911
+    },
+    {
+      "file": "modelsrc/female_hawke/hat_party_beret.smd",
+      "triangles": 3686,
+      "unique_full_corner_records": 2151,
+      "max_unique_records_per_material_mesh": 2015
+    },
+    {
+      "file": "modelsrc/female_hawke/hat_government_cap.smd",
+      "triangles": 21008,
+      "unique_full_corner_records": 12428,
+      "max_unique_records_per_material_mesh": 8644
+    },
+    {
+      "file": "modelsrc/female_hawke/orpo_trousers.smd",
+      "triangles": 6213,
+      "unique_full_corner_records": 14157,
+      "max_unique_records_per_material_mesh": 6911
+    },
+    {
+      "file": "modelsrc/female_hawke/head.smd",
+      "triangles": 4369,
+      "unique_full_corner_records": 2441,
+      "max_unique_records_per_material_mesh": 2111
+    },
+    {
+      "file": "modelsrc/female_hawke/fg_skirt.smd",
+      "triangles": 6522,
+      "unique_full_corner_records": 15082,
+      "max_unique_records_per_material_mesh": 6953
+    },
+    {
+      "file": "modelsrc/female_hawke/party_trousers_B_band2.smd",
+      "triangles": 4965,
+      "unique_full_corner_records": 12043,
+      "max_unique_records_per_material_mesh": 6911
+    },
+    {
+      "file": "modelsrc/female_02/party_trousers_A_band1.smd",
+      "triangles": 4789,
+      "unique_full_corner_records": 11855,
+      "max_unique_records_per_material_mesh": 6909
+    },
+    {
+      "file": "modelsrc/female_02/party_skirt_B_band1.smd",
+      "triangles": 5290,
+      "unique_full_corner_records": 12973,
+      "max_unique_records_per_material_mesh": 6952
+    },
+    {
+      "file": "modelsrc/female_02/gestapo_skirt.smd",
+      "triangles": 6522,
+      "unique_full_corner_records": 15079,
+      "max_unique_records_per_material_mesh": 6952
+    },
+    {
+      "file": "modelsrc/female_02/orpo_skirt.smd",
+      "triangles": 6522,
+      "unique_full_corner_records": 15079,
+      "max_unique_records_per_material_mesh": 6952
+    },
+    {
+      "file": "modelsrc/female_02/party_skirt_A_band2.smd",
+      "triangles": 5098,
+      "unique_full_corner_records": 12777,
+      "max_unique_records_per_material_mesh": 6952
+    },
+    {
+      "file": "modelsrc/female_02/party_trousers_B_band1.smd",
+      "triangles": 4981,
+      "unique_full_corner_records": 12051,
+      "max_unique_records_per_material_mesh": 6909
+    },
+    {
+      "file": "modelsrc/female_02/female_02_physics.smd",
+      "triangles": 276,
+      "unique_full_corner_records": 176,
+      "max_unique_records_per_material_mesh": 176
+    },
+    {
+      "file": "modelsrc/female_02/komitet_trousers.smd",
+      "triangles": 6213,
+      "unique_full_corner_records": 14157,
+      "max_unique_records_per_material_mesh": 6909
+    },
+    {
+      "file": "modelsrc/female_02/komitet_skirt.smd",
+      "triangles": 6522,
+      "unique_full_corner_records": 15079,
+      "max_unique_records_per_material_mesh": 6952
+    },
+    {
+      "file": "modelsrc/female_02/hat_party_cap.smd",
+      "triangles": 21008,
+      "unique_full_corner_records": 12428,
+      "max_unique_records_per_material_mesh": 8644
+    },
+    {
+      "file": "modelsrc/female_02/fg_trousers.smd",
+      "triangles": 6213,
+      "unique_full_corner_records": 14157,
+      "max_unique_records_per_material_mesh": 6909
+    },
+    {
+      "file": "modelsrc/female_02/hat_party_peaked.smd",
+      "triangles": 42506,
+      "unique_full_corner_records": 47933,
+      "max_unique_records_per_material_mesh": 17264
+    },
+    {
+      "file": "modelsrc/female_02/party_skirt_A_band1.smd",
+      "triangles": 5098,
+      "unique_full_corner_records": 12777,
+      "max_unique_records_per_material_mesh": 6952
+    },
+    {
+      "file": "modelsrc/female_02/gestapo_trousers.smd",
+      "triangles": 6213,
+      "unique_full_corner_records": 14157,
+      "max_unique_records_per_material_mesh": 6909
+    },
+    {
+      "file": "modelsrc/female_02/native_hair.smd",
+      "triangles": 6204,
+      "unique_full_corner_records": 2553,
+      "max_unique_records_per_material_mesh": 2553
+    },
+    {
+      "file": "modelsrc/female_02/hat_government_peaked.smd",
+      "triangles": 34022,
+      "unique_full_corner_records": 26753,
+      "max_unique_records_per_material_mesh": 17266
+    },
+    {
+      "file": "modelsrc/female_02/hat_government_beret.smd",
+      "triangles": 3686,
+      "unique_full_corner_records": 2151,
+      "max_unique_records_per_material_mesh": 2015
+    },
+    {
+      "file": "modelsrc/female_02/party_skirt_B_band2.smd",
+      "triangles": 5290,
+      "unique_full_corner_records": 12973,
+      "max_unique_records_per_material_mesh": 6952
+    },
+    {
+      "file": "modelsrc/female_02/party_trousers_A_band2.smd",
+      "triangles": 4789,
+      "unique_full_corner_records": 11855,
+      "max_unique_records_per_material_mesh": 6909
+    },
+    {
+      "file": "modelsrc/female_02/hat_party_beret.smd",
+      "triangles": 3686,
+      "unique_full_corner_records": 2151,
+      "max_unique_records_per_material_mesh": 2015
+    },
+    {
+      "file": "modelsrc/female_02/hat_government_cap.smd",
+      "triangles": 21008,
+      "unique_full_corner_records": 12428,
+      "max_unique_records_per_material_mesh": 8644
+    },
+    {
+      "file": "modelsrc/female_02/orpo_trousers.smd",
+      "triangles": 6213,
+      "unique_full_corner_records": 14157,
+      "max_unique_records_per_material_mesh": 6909
+    },
+    {
+      "file": "modelsrc/female_02/head.smd",
+      "triangles": 1506,
+      "unique_full_corner_records": 897,
+      "max_unique_records_per_material_mesh": 693
+    },
+    {
+      "file": "modelsrc/female_02/fg_skirt.smd",
+      "triangles": 6522,
+      "unique_full_corner_records": 15079,
+      "max_unique_records_per_material_mesh": 6952
+    },
+    {
+      "file": "modelsrc/female_02/party_trousers_B_band2.smd",
+      "triangles": 4981,
+      "unique_full_corner_records": 12051,
+      "max_unique_records_per_material_mesh": 6909
+    },
+    {
+      "file": "modelsrc/female_rochelle/party_trousers_A_band1.smd",
+      "triangles": 4773,
+      "unique_full_corner_records": 11847,
+      "max_unique_records_per_material_mesh": 6911
+    },
+    {
+      "file": "modelsrc/female_rochelle/female_rochelle_physics.smd",
+      "triangles": 276,
+      "unique_full_corner_records": 176,
+      "max_unique_records_per_material_mesh": 176
+    },
+    {
+      "file": "modelsrc/female_rochelle/party_skirt_B_band1.smd",
+      "triangles": 5274,
+      "unique_full_corner_records": 12968,
+      "max_unique_records_per_material_mesh": 6953
+    },
+    {
+      "file": "modelsrc/female_rochelle/gestapo_skirt.smd",
+      "triangles": 6522,
+      "unique_full_corner_records": 15082,
+      "max_unique_records_per_material_mesh": 6953
+    },
+    {
+      "file": "modelsrc/female_rochelle/orpo_skirt.smd",
+      "triangles": 6522,
+      "unique_full_corner_records": 15082,
+      "max_unique_records_per_material_mesh": 6953
+    },
+    {
+      "file": "modelsrc/female_rochelle/party_skirt_A_band2.smd",
+      "triangles": 5082,
+      "unique_full_corner_records": 12772,
+      "max_unique_records_per_material_mesh": 6953
+    },
+    {
+      "file": "modelsrc/female_rochelle/party_trousers_B_band1.smd",
+      "triangles": 4965,
+      "unique_full_corner_records": 12043,
+      "max_unique_records_per_material_mesh": 6911
+    },
+    {
+      "file": "modelsrc/female_rochelle/komitet_trousers.smd",
+      "triangles": 6213,
+      "unique_full_corner_records": 14157,
+      "max_unique_records_per_material_mesh": 6911
+    },
+    {
+      "file": "modelsrc/female_rochelle/komitet_skirt.smd",
+      "triangles": 6522,
+      "unique_full_corner_records": 15082,
+      "max_unique_records_per_material_mesh": 6953
+    },
+    {
+      "file": "modelsrc/female_rochelle/hat_party_cap.smd",
+      "triangles": 21008,
+      "unique_full_corner_records": 12428,
+      "max_unique_records_per_material_mesh": 8644
+    },
+    {
+      "file": "modelsrc/female_rochelle/fg_trousers.smd",
+      "triangles": 6213,
+      "unique_full_corner_records": 14157,
+      "max_unique_records_per_material_mesh": 6911
+    },
+    {
+      "file": "modelsrc/female_rochelle/hat_party_peaked.smd",
+      "triangles": 42506,
+      "unique_full_corner_records": 47938,
+      "max_unique_records_per_material_mesh": 17264
+    },
+    {
+      "file": "modelsrc/female_rochelle/party_skirt_A_band1.smd",
+      "triangles": 5082,
+      "unique_full_corner_records": 12772,
+      "max_unique_records_per_material_mesh": 6953
+    },
+    {
+      "file": "modelsrc/female_rochelle/gestapo_trousers.smd",
+      "triangles": 6213,
+      "unique_full_corner_records": 14157,
+      "max_unique_records_per_material_mesh": 6911
+    },
+    {
+      "file": "modelsrc/female_rochelle/hat_government_peaked.smd",
+      "triangles": 34022,
+      "unique_full_corner_records": 26752,
+      "max_unique_records_per_material_mesh": 17266
+    },
+    {
+      "file": "modelsrc/female_rochelle/hat_government_beret.smd",
+      "triangles": 3686,
+      "unique_full_corner_records": 2151,
+      "max_unique_records_per_material_mesh": 2015
+    },
+    {
+      "file": "modelsrc/female_rochelle/party_skirt_B_band2.smd",
+      "triangles": 5274,
+      "unique_full_corner_records": 12968,
+      "max_unique_records_per_material_mesh": 6953
+    },
+    {
+      "file": "modelsrc/female_rochelle/party_trousers_A_band2.smd",
+      "triangles": 4773,
+      "unique_full_corner_records": 11847,
+      "max_unique_records_per_material_mesh": 6911
+    },
+    {
+      "file": "modelsrc/female_rochelle/hat_party_beret.smd",
+      "triangles": 3686,
+      "unique_full_corner_records": 2151,
+      "max_unique_records_per_material_mesh": 2015
+    },
+    {
+      "file": "modelsrc/female_rochelle/hat_government_cap.smd",
+      "triangles": 21008,
+      "unique_full_corner_records": 12428,
+      "max_unique_records_per_material_mesh": 8644
+    },
+    {
+      "file": "modelsrc/female_rochelle/orpo_trousers.smd",
+      "triangles": 6213,
+      "unique_full_corner_records": 14157,
+      "max_unique_records_per_material_mesh": 6911
+    },
+    {
+      "file": "modelsrc/female_rochelle/head.smd",
+      "triangles": 6992,
+      "unique_full_corner_records": 4053,
+      "max_unique_records_per_material_mesh": 3947
+    },
+    {
+      "file": "modelsrc/female_rochelle/fg_skirt.smd",
+      "triangles": 6522,
+      "unique_full_corner_records": 15082,
+      "max_unique_records_per_material_mesh": 6953
+    },
+    {
+      "file": "modelsrc/female_rochelle/party_trousers_B_band2.smd",
+      "triangles": 4965,
+      "unique_full_corner_records": 12043,
+      "max_unique_records_per_material_mesh": 6911
+    }
+  ]
+}

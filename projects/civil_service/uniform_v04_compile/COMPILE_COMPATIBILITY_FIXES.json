@@ -1,0 +1,9 @@
+[
+  {
+    "file": "modelsrc/female_hawke/native_hair.smd",
+    "source_sha256": "1d588693fc23e767e3869bd78a049a07d345c71629d474b8853d8af3e2cd44be",
+    "output_sha256": "9a82e25dfe22a677b0dac97cdb6a7d49b1982c38780d29cc07772ea009d3acc6",
+    "normal_rows_repaired": 9,
+    "rule": "Only invalid native hair normals: use valid same-position corner normal, face normal, or unitZ for zero-area triangle. Positions/UV/weights/triorder untouched; source original retained separately."
+  }
+]

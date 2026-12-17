@@ -1,0 +1,41 @@
+{
+  "archive": "civil_service_uniform_v04_all_characters_compile.zip",
+  "bytes": 270445525,
+  "sha256": "fa64ab62d37d7be8b58d83e8f65551d263fad6b953daee5f4c6c24547f3d2c37",
+  "members": 983,
+  "all_delivered_member_sha256_verified": true,
+  "crc": "PASS",
+  "summary": {
+    "status": "SOURCE_COMPILE_KIT_WITH_DISCLOSED_NATIVE_LIMITATIONS",
+    "approved_uniform_base": "V04",
+    "base_commit": "517a6d82696d9f4144ff552eadb4d06b3717fac3",
+    "models": 14,
+    "uniform_configurations": 200,
+    "primary_qc": 14,
+    "standalone_holster_qc": 3,
+    "headwear_types_per_model": 6,
+    "headwear_states_including_blank": 7,
+    "all_84_headwear_SMDs_weight1_native_Head1": true,
+    "uniform_geometry_normals_UV_weights_triangle_order_equal_to_approved_V04": true,
+    "native_compiler_executed": false,
+    "runtime_or_animation_accepted": false,
+    "native_eye_missing_texture_paths": 5,
+    "native_eye_VMT_missing_references": 10,
+    "materials_max_per_character": 32,
+    "images": 32,
+    "files_by_extension_before_integrity_manifest": {
+      ".json": 29,
+      ".md": 5,
+      ".csv": 1,
+      ".py": 9,
+      ".jpg": 32,
+      ".vtf": 244,
+      ".vmt": 177,
+      ".smd": 375,
+      ".qc": 31,
+      ".png": 35,
+      ".qci": 14,
+      ".vta": 28
+    }
+  }
+}

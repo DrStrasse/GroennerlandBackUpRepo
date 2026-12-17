@@ -1,0 +1,2 @@
+# Rigid attachment
+All six exported headwear types per character bind to the native ValveBiped.Bip01_Head1 with exactly one influence of1.0. Exported nodeindex/parent/bindframes match that character, not a shared numeric ID. Emblem triangles are in the same rigid headwear SMD, not a flexible separate body part. Under any rigid head-bone transform the relative emblem-to-cap transform is constant; this is a source-level property, not a claim of an engine animation test. HEADWEAR_RIGID_AUDIT.json and SOURCE_PREFLIGHT.json contain the measured row counts/checks.

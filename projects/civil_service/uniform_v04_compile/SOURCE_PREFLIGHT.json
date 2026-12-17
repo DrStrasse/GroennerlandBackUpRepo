@@ -1,0 +1,1952 @@
+{
+  "status": "PASS_LOCAL_QC_SMD_WITH_DOCUMENTED_NATIVE_EYE_TEXTURE_DEPENDENCIES",
+  "native_eye_texture_warnings": [
+    "VTF models/Humans/Male/eyeball_r via addon/materials/models/lt_c/sci_fi/humans/l4d/teenangst_eyeball_l.vmt",
+    "VTF models/Humans/Male/eyeball_r via addon/materials/models/lt_c/sci_fi/humans/l4d/teenangst_eyeball_r.vmt",
+    "VTF models/Humans/Male/pupil_r via addon/materials/models/lt_c/sci_fi/humans/l4d/teenangst_eyeball_l.vmt",
+    "VTF models/Humans/Male/pupil_r via addon/materials/models/lt_c/sci_fi/humans/l4d/teenangst_eyeball_r.vmt",
+    "VTF models/characters/Security_Suit_Fem/hawke/hawke_iris via addon/materials/models/lt_c/sci_fi/humans/hawke/hawke_eyeball_l.vmt",
+    "VTF models/characters/Security_Suit_Fem/hawke/hawke_iris via addon/materials/models/lt_c/sci_fi/humans/hawke/hawke_eyeball_r.vmt",
+    "VTF models/characters/Security_Suit_Fem/shared/eyeball_base via addon/materials/models/lt_c/sci_fi/humans/hawke/hawke_eyeball_l.vmt",
+    "VTF models/characters/Security_Suit_Fem/shared/eyeball_base via addon/materials/models/lt_c/sci_fi/humans/hawke/hawke_eyeball_r.vmt",
+    "VTF models/lt_c/sci_fi/humans/l4d/eye-iris-weyland via addon/materials/models/lt_c/sci_fi/humans/l4d/teenangst_eyeball_l.vmt",
+    "VTF models/lt_c/sci_fi/humans/l4d/eye-iris-weyland via addon/materials/models/lt_c/sci_fi/humans/l4d/teenangst_eyeball_r.vmt"
+  ],
+  "models": 14,
+  "outfit_configurations": 200,
+  "headwear_states_per_character": 7,
+  "compiled_here": false,
+  "runtime_accepted": false,
+  "approved_v04_geometry_preserved": true,
+  "generated_PNG_VTF_pairs_verified": 35,
+  "referenced_VMTs": 73,
+  "engine_builtin_texture_dependencies": [
+    "Engine/eye-cornea",
+    "engine/eye-cornea"
+  ],
+  "missing_material_dependencies": [
+    "VTF models/Humans/Male/eyeball_r via addon/materials/models/lt_c/sci_fi/humans/l4d/teenangst_eyeball_l.vmt",
+    "VTF models/Humans/Male/eyeball_r via addon/materials/models/lt_c/sci_fi/humans/l4d/teenangst_eyeball_r.vmt",
+    "VTF models/Humans/Male/pupil_r via addon/materials/models/lt_c/sci_fi/humans/l4d/teenangst_eyeball_l.vmt",
+    "VTF models/Humans/Male/pupil_r via addon/materials/models/lt_c/sci_fi/humans/l4d/teenangst_eyeball_r.vmt",
+    "VTF models/characters/Security_Suit_Fem/hawke/hawke_iris via addon/materials/models/lt_c/sci_fi/humans/hawke/hawke_eyeball_l.vmt",
+    "VTF models/characters/Security_Suit_Fem/hawke/hawke_iris via addon/materials/models/lt_c/sci_fi/humans/hawke/hawke_eyeball_r.vmt",
+    "VTF models/characters/Security_Suit_Fem/shared/eyeball_base via addon/materials/models/lt_c/sci_fi/humans/hawke/hawke_eyeball_l.vmt",
+    "VTF models/characters/Security_Suit_Fem/shared/eyeball_base via addon/materials/models/lt_c/sci_fi/humans/hawke/hawke_eyeball_r.vmt",
+    "VTF models/lt_c/sci_fi/humans/l4d/eye-iris-weyland via addon/materials/models/lt_c/sci_fi/humans/l4d/teenangst_eyeball_l.vmt",
+    "VTF models/lt_c/sci_fi/humans/l4d/eye-iris-weyland via addon/materials/models/lt_c/sci_fi/humans/l4d/teenangst_eyeball_r.vmt"
+  ],
+  "errors": [],
+  "reports": [
+    {
+      "model": "female_01",
+      "qc_sources": 28,
+      "material_slots_including_skins_and_hair": 31,
+      "all_headwear_weight1_head1_rows": 377748,
+      "total_triangles_all_bodygroup_states": 225196,
+      "max_triangles_single_source": 42506,
+      "max_corner_count_single_source": 127518,
+      "max_native_bones": 70,
+      "files": [
+        {
+          "file": "female_01_anims\\ragdoll.smd",
+          "triangles": 0,
+          "bind_max_error": 0.007533999999999708
+        },
+        {
+          "file": "female_01_physics.smd",
+          "triangles": 276,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "fg_skirt.smd",
+          "triangles": 6522,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "fg_trousers.smd",
+          "triangles": 6213,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "gestapo_skirt.smd",
+          "triangles": 6522,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "gestapo_trousers.smd",
+          "triangles": 6213,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_government_beret.smd",
+          "triangles": 3686,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_government_cap.smd",
+          "triangles": 21008,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_government_peaked.smd",
+          "triangles": 34022,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_party_beret.smd",
+          "triangles": 3686,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_party_cap.smd",
+          "triangles": 21008,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_party_peaked.smd",
+          "triangles": 42506,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "head.smd",
+          "triangles": 1612,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "idle.smd",
+          "triangles": 0,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "komitet_skirt.smd",
+          "triangles": 6522,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "komitet_trousers.smd",
+          "triangles": 6213,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "native_hair.smd",
+          "triangles": 6136,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "orpo_skirt.smd",
+          "triangles": 6522,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "orpo_trousers.smd",
+          "triangles": 6213,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_skirt_A_band1.smd",
+          "triangles": 5098,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_skirt_A_band2.smd",
+          "triangles": 5098,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_skirt_B_band1.smd",
+          "triangles": 5290,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_skirt_B_band2.smd",
+          "triangles": 5290,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_trousers_A_band1.smd",
+          "triangles": 4789,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_trousers_A_band2.smd",
+          "triangles": 4789,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_trousers_B_band1.smd",
+          "triangles": 4981,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_trousers_B_band2.smd",
+          "triangles": 4981,
+          "bind_max_error": 0.0
+        }
+      ]
+    },
+    {
+      "model": "female_02",
+      "qc_sources": 28,
+      "material_slots_including_skins_and_hair": 32,
+      "all_headwear_weight1_head1_rows": 377748,
+      "total_triangles_all_bodygroup_states": 225158,
+      "max_triangles_single_source": 42506,
+      "max_corner_count_single_source": 127518,
+      "max_native_bones": 70,
+      "files": [
+        {
+          "file": "female_02_anims\\ragdoll.smd",
+          "triangles": 0,
+          "bind_max_error": 0.007533999999999708
+        },
+        {
+          "file": "female_02_physics.smd",
+          "triangles": 276,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "fg_skirt.smd",
+          "triangles": 6522,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "fg_trousers.smd",
+          "triangles": 6213,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "gestapo_skirt.smd",
+          "triangles": 6522,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "gestapo_trousers.smd",
+          "triangles": 6213,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_government_beret.smd",
+          "triangles": 3686,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_government_cap.smd",
+          "triangles": 21008,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_government_peaked.smd",
+          "triangles": 34022,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_party_beret.smd",
+          "triangles": 3686,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_party_cap.smd",
+          "triangles": 21008,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_party_peaked.smd",
+          "triangles": 42506,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "head.smd",
+          "triangles": 1506,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "idle.smd",
+          "triangles": 0,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "komitet_skirt.smd",
+          "triangles": 6522,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "komitet_trousers.smd",
+          "triangles": 6213,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "native_hair.smd",
+          "triangles": 6204,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "orpo_skirt.smd",
+          "triangles": 6522,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "orpo_trousers.smd",
+          "triangles": 6213,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_skirt_A_band1.smd",
+          "triangles": 5098,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_skirt_A_band2.smd",
+          "triangles": 5098,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_skirt_B_band1.smd",
+          "triangles": 5290,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_skirt_B_band2.smd",
+          "triangles": 5290,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_trousers_A_band1.smd",
+          "triangles": 4789,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_trousers_A_band2.smd",
+          "triangles": 4789,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_trousers_B_band1.smd",
+          "triangles": 4981,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_trousers_B_band2.smd",
+          "triangles": 4981,
+          "bind_max_error": 0.0
+        }
+      ]
+    },
+    {
+      "model": "female_03",
+      "qc_sources": 28,
+      "material_slots_including_skins_and_hair": 30,
+      "all_headwear_weight1_head1_rows": 377748,
+      "total_triangles_all_bodygroup_states": 222702,
+      "max_triangles_single_source": 42506,
+      "max_corner_count_single_source": 127518,
+      "max_native_bones": 70,
+      "files": [
+        {
+          "file": "female_03_anims\\ragdoll.smd",
+          "triangles": 0,
+          "bind_max_error": 0.007533999999999708
+        },
+        {
+          "file": "female_03_physics.smd",
+          "triangles": 276,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "fg_skirt.smd",
+          "triangles": 6522,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "fg_trousers.smd",
+          "triangles": 6213,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "gestapo_skirt.smd",
+          "triangles": 6522,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "gestapo_trousers.smd",
+          "triangles": 6213,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_government_beret.smd",
+          "triangles": 3686,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_government_cap.smd",
+          "triangles": 21008,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_government_peaked.smd",
+          "triangles": 34022,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_party_beret.smd",
+          "triangles": 3686,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_party_cap.smd",
+          "triangles": 21008,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_party_peaked.smd",
+          "triangles": 42506,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "head.smd",
+          "triangles": 1583,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "idle.smd",
+          "triangles": 0,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "komitet_skirt.smd",
+          "triangles": 6522,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "komitet_trousers.smd",
+          "triangles": 6213,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "native_hair.smd",
+          "triangles": 3671,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "orpo_skirt.smd",
+          "triangles": 6522,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "orpo_trousers.smd",
+          "triangles": 6213,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_skirt_A_band1.smd",
+          "triangles": 5098,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_skirt_A_band2.smd",
+          "triangles": 5098,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_skirt_B_band1.smd",
+          "triangles": 5290,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_skirt_B_band2.smd",
+          "triangles": 5290,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_trousers_A_band1.smd",
+          "triangles": 4789,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_trousers_A_band2.smd",
+          "triangles": 4789,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_trousers_B_band1.smd",
+          "triangles": 4981,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_trousers_B_band2.smd",
+          "triangles": 4981,
+          "bind_max_error": 0.0
+        }
+      ]
+    },
+    {
+      "model": "female_04",
+      "qc_sources": 28,
+      "material_slots_including_skins_and_hair": 30,
+      "all_headwear_weight1_head1_rows": 377748,
+      "total_triangles_all_bodygroup_states": 222899,
+      "max_triangles_single_source": 42506,
+      "max_corner_count_single_source": 127518,
+      "max_native_bones": 70,
+      "files": [
+        {
+          "file": "female_04_anims\\ragdoll.smd",
+          "triangles": 0,
+          "bind_max_error": 0.356759
+        },
+        {
+          "file": "female_04_physics.smd",
+          "triangles": 276,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "fg_skirt.smd",
+          "triangles": 6522,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "fg_trousers.smd",
+          "triangles": 6213,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "gestapo_skirt.smd",
+          "triangles": 6522,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "gestapo_trousers.smd",
+          "triangles": 6213,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_government_beret.smd",
+          "triangles": 3686,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_government_cap.smd",
+          "triangles": 21008,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_government_peaked.smd",
+          "triangles": 34022,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_party_beret.smd",
+          "triangles": 3686,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_party_cap.smd",
+          "triangles": 21008,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_party_peaked.smd",
+          "triangles": 42506,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "head.smd",
+          "triangles": 1919,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "idle.smd",
+          "triangles": 0,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "komitet_skirt.smd",
+          "triangles": 6522,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "komitet_trousers.smd",
+          "triangles": 6213,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "native_hair.smd",
+          "triangles": 3660,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "orpo_skirt.smd",
+          "triangles": 6522,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "orpo_trousers.smd",
+          "triangles": 6213,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_skirt_A_band1.smd",
+          "triangles": 5082,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_skirt_A_band2.smd",
+          "triangles": 5082,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_skirt_B_band1.smd",
+          "triangles": 5274,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_skirt_B_band2.smd",
+          "triangles": 5274,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_trousers_A_band1.smd",
+          "triangles": 4773,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_trousers_A_band2.smd",
+          "triangles": 4773,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_trousers_B_band1.smd",
+          "triangles": 4965,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_trousers_B_band2.smd",
+          "triangles": 4965,
+          "bind_max_error": 0.0
+        }
+      ]
+    },
+    {
+      "model": "female_06",
+      "qc_sources": 27,
+      "material_slots_including_skins_and_hair": 29,
+      "all_headwear_weight1_head1_rows": 377748,
+      "total_triangles_all_bodygroup_states": 218880,
+      "max_triangles_single_source": 42506,
+      "max_corner_count_single_source": 127518,
+      "max_native_bones": 70,
+      "files": [
+        {
+          "file": "female_06_anims\\ragdoll.smd",
+          "triangles": 0,
+          "bind_max_error": 0.356759
+        },
+        {
+          "file": "female_06_physics.smd",
+          "triangles": 276,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "fg_skirt.smd",
+          "triangles": 6522,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "fg_trousers.smd",
+          "triangles": 6213,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "gestapo_skirt.smd",
+          "triangles": 6522,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "gestapo_trousers.smd",
+          "triangles": 6213,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_government_beret.smd",
+          "triangles": 3686,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_government_cap.smd",
+          "triangles": 21008,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_government_peaked.smd",
+          "triangles": 34022,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_party_beret.smd",
+          "triangles": 3686,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_party_cap.smd",
+          "triangles": 21008,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_party_peaked.smd",
+          "triangles": 42506,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "head.smd",
+          "triangles": 1560,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "idle.smd",
+          "triangles": 0,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "komitet_skirt.smd",
+          "triangles": 6522,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "komitet_trousers.smd",
+          "triangles": 6213,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "orpo_skirt.smd",
+          "triangles": 6522,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "orpo_trousers.smd",
+          "triangles": 6213,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_skirt_A_band1.smd",
+          "triangles": 5082,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_skirt_A_band2.smd",
+          "triangles": 5082,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_skirt_B_band1.smd",
+          "triangles": 5274,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_skirt_B_band2.smd",
+          "triangles": 5274,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_trousers_A_band1.smd",
+          "triangles": 4773,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_trousers_A_band2.smd",
+          "triangles": 4773,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_trousers_B_band1.smd",
+          "triangles": 4965,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_trousers_B_band2.smd",
+          "triangles": 4965,
+          "bind_max_error": 0.0
+        }
+      ]
+    },
+    {
+      "model": "female_07",
+      "qc_sources": 28,
+      "material_slots_including_skins_and_hair": 29,
+      "all_headwear_weight1_head1_rows": 377748,
+      "total_triangles_all_bodygroup_states": 218839,
+      "max_triangles_single_source": 42506,
+      "max_corner_count_single_source": 127518,
+      "max_native_bones": 70,
+      "files": [
+        {
+          "file": "female_07_anims\\ragdoll.smd",
+          "triangles": 0,
+          "bind_max_error": 0.356759
+        },
+        {
+          "file": "female_07_physics.smd",
+          "triangles": 276,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "fg_skirt.smd",
+          "triangles": 6522,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "fg_trousers.smd",
+          "triangles": 6213,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "gestapo_skirt.smd",
+          "triangles": 6522,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "gestapo_trousers.smd",
+          "triangles": 6213,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_government_beret.smd",
+          "triangles": 3686,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_government_cap.smd",
+          "triangles": 21008,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_government_peaked.smd",
+          "triangles": 34022,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_party_beret.smd",
+          "triangles": 3686,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_party_cap.smd",
+          "triangles": 21008,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_party_peaked.smd",
+          "triangles": 42506,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "head.smd",
+          "triangles": 1519,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "idle.smd",
+          "triangles": 0,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "komitet_skirt.smd",
+          "triangles": 6522,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "komitet_trousers.smd",
+          "triangles": 6213,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "native_hair.smd",
+          "triangles": 0,
+          "bind_max_error": 1.1999999999900979e-05
+        },
+        {
+          "file": "orpo_skirt.smd",
+          "triangles": 6522,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "orpo_trousers.smd",
+          "triangles": 6213,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_skirt_A_band1.smd",
+          "triangles": 5082,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_skirt_A_band2.smd",
+          "triangles": 5082,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_skirt_B_band1.smd",
+          "triangles": 5274,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_skirt_B_band2.smd",
+          "triangles": 5274,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_trousers_A_band1.smd",
+          "triangles": 4773,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_trousers_A_band2.smd",
+          "triangles": 4773,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_trousers_B_band1.smd",
+          "triangles": 4965,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_trousers_B_band2.smd",
+          "triangles": 4965,
+          "bind_max_error": 0.0
+        }
+      ]
+    },
+    {
+      "model": "female_fang",
+      "qc_sources": 28,
+      "material_slots_including_skins_and_hair": 31,
+      "all_headwear_weight1_head1_rows": 377748,
+      "total_triangles_all_bodygroup_states": 230053,
+      "max_triangles_single_source": 42506,
+      "max_corner_count_single_source": 127518,
+      "max_native_bones": 70,
+      "files": [
+        {
+          "file": "female_fang_anims\\ragdoll.smd",
+          "triangles": 0,
+          "bind_max_error": 0.356759
+        },
+        {
+          "file": "female_fang_physics.smd",
+          "triangles": 276,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "fg_skirt.smd",
+          "triangles": 6522,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "fg_trousers.smd",
+          "triangles": 6213,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "gestapo_skirt.smd",
+          "triangles": 6522,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "gestapo_trousers.smd",
+          "triangles": 6213,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_government_beret.smd",
+          "triangles": 3686,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_government_cap.smd",
+          "triangles": 21008,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_government_peaked.smd",
+          "triangles": 34022,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_party_beret.smd",
+          "triangles": 3686,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_party_cap.smd",
+          "triangles": 21008,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_party_peaked.smd",
+          "triangles": 42506,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "head.smd",
+          "triangles": 6179,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "idle.smd",
+          "triangles": 0,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "komitet_skirt.smd",
+          "triangles": 6522,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "komitet_trousers.smd",
+          "triangles": 6213,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "native_hair.smd",
+          "triangles": 6554,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "orpo_skirt.smd",
+          "triangles": 6522,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "orpo_trousers.smd",
+          "triangles": 6213,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_skirt_A_band1.smd",
+          "triangles": 5082,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_skirt_A_band2.smd",
+          "triangles": 5082,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_skirt_B_band1.smd",
+          "triangles": 5274,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_skirt_B_band2.smd",
+          "triangles": 5274,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_trousers_A_band1.smd",
+          "triangles": 4773,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_trousers_A_band2.smd",
+          "triangles": 4773,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_trousers_B_band1.smd",
+          "triangles": 4965,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_trousers_B_band2.smd",
+          "triangles": 4965,
+          "bind_max_error": 0.0
+        }
+      ]
+    },
+    {
+      "model": "female_hawke",
+      "qc_sources": 28,
+      "material_slots_including_skins_and_hair": 31,
+      "all_headwear_weight1_head1_rows": 377748,
+      "total_triangles_all_bodygroup_states": 225305,
+      "max_triangles_single_source": 42506,
+      "max_corner_count_single_source": 127518,
+      "max_native_bones": 70,
+      "files": [
+        {
+          "file": "female_hawke_anims\\ragdoll.smd",
+          "triangles": 0,
+          "bind_max_error": 0.356759
+        },
+        {
+          "file": "female_hawke_physics.smd",
+          "triangles": 276,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "fg_skirt.smd",
+          "triangles": 6522,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "fg_trousers.smd",
+          "triangles": 6213,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "gestapo_skirt.smd",
+          "triangles": 6522,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "gestapo_trousers.smd",
+          "triangles": 6213,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_government_beret.smd",
+          "triangles": 3686,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_government_cap.smd",
+          "triangles": 21008,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_government_peaked.smd",
+          "triangles": 34022,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_party_beret.smd",
+          "triangles": 3686,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_party_cap.smd",
+          "triangles": 21008,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_party_peaked.smd",
+          "triangles": 42506,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "head.smd",
+          "triangles": 4369,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "idle.smd",
+          "triangles": 0,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "komitet_skirt.smd",
+          "triangles": 6522,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "komitet_trousers.smd",
+          "triangles": 6213,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "native_hair.smd",
+          "triangles": 3616,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "orpo_skirt.smd",
+          "triangles": 6522,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "orpo_trousers.smd",
+          "triangles": 6213,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_skirt_A_band1.smd",
+          "triangles": 5082,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_skirt_A_band2.smd",
+          "triangles": 5082,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_skirt_B_band1.smd",
+          "triangles": 5274,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_skirt_B_band2.smd",
+          "triangles": 5274,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_trousers_A_band1.smd",
+          "triangles": 4773,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_trousers_A_band2.smd",
+          "triangles": 4773,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_trousers_B_band1.smd",
+          "triangles": 4965,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_trousers_B_band2.smd",
+          "triangles": 4965,
+          "bind_max_error": 0.0
+        }
+      ]
+    },
+    {
+      "model": "female_rochelle",
+      "qc_sources": 27,
+      "material_slots_including_skins_and_hair": 29,
+      "all_headwear_weight1_head1_rows": 377748,
+      "total_triangles_all_bodygroup_states": 224312,
+      "max_triangles_single_source": 42506,
+      "max_corner_count_single_source": 127518,
+      "max_native_bones": 70,
+      "files": [
+        {
+          "file": "female_rochelle_anims\\ragdoll.smd",
+          "triangles": 0,
+          "bind_max_error": 0.356759
+        },
+        {
+          "file": "female_rochelle_physics.smd",
+          "triangles": 276,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "fg_skirt.smd",
+          "triangles": 6522,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "fg_trousers.smd",
+          "triangles": 6213,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "gestapo_skirt.smd",
+          "triangles": 6522,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "gestapo_trousers.smd",
+          "triangles": 6213,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_government_beret.smd",
+          "triangles": 3686,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_government_cap.smd",
+          "triangles": 21008,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_government_peaked.smd",
+          "triangles": 34022,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_party_beret.smd",
+          "triangles": 3686,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_party_cap.smd",
+          "triangles": 21008,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_party_peaked.smd",
+          "triangles": 42506,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "head.smd",
+          "triangles": 6992,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "idle.smd",
+          "triangles": 0,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "komitet_skirt.smd",
+          "triangles": 6522,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "komitet_trousers.smd",
+          "triangles": 6213,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "orpo_skirt.smd",
+          "triangles": 6522,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "orpo_trousers.smd",
+          "triangles": 6213,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_skirt_A_band1.smd",
+          "triangles": 5082,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_skirt_A_band2.smd",
+          "triangles": 5082,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_skirt_B_band1.smd",
+          "triangles": 5274,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_skirt_B_band2.smd",
+          "triangles": 5274,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_trousers_A_band1.smd",
+          "triangles": 4773,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_trousers_A_band2.smd",
+          "triangles": 4773,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_trousers_B_band1.smd",
+          "triangles": 4965,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_trousers_B_band2.smd",
+          "triangles": 4965,
+          "bind_max_error": 0.0
+        }
+      ]
+    },
+    {
+      "model": "female_wraith",
+      "qc_sources": 28,
+      "material_slots_including_skins_and_hair": 30,
+      "all_headwear_weight1_head1_rows": 377748,
+      "total_triangles_all_bodygroup_states": 220114,
+      "max_triangles_single_source": 42506,
+      "max_corner_count_single_source": 127518,
+      "max_native_bones": 70,
+      "files": [
+        {
+          "file": "female_wraith_anims\\ragdoll.smd",
+          "triangles": 0,
+          "bind_max_error": 0.007533999999999708
+        },
+        {
+          "file": "female_wraith_physics.smd",
+          "triangles": 276,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "fg_skirt.smd",
+          "triangles": 6522,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "fg_trousers.smd",
+          "triangles": 6213,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "gestapo_skirt.smd",
+          "triangles": 6522,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "gestapo_trousers.smd",
+          "triangles": 6213,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_government_beret.smd",
+          "triangles": 3686,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_government_cap.smd",
+          "triangles": 21008,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_government_peaked.smd",
+          "triangles": 34022,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_party_beret.smd",
+          "triangles": 3686,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_party_cap.smd",
+          "triangles": 21008,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_party_peaked.smd",
+          "triangles": 42506,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "head.smd",
+          "triangles": 1725,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "idle.smd",
+          "triangles": 0,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "komitet_skirt.smd",
+          "triangles": 6522,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "komitet_trousers.smd",
+          "triangles": 6213,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "native_hair.smd",
+          "triangles": 941,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "orpo_skirt.smd",
+          "triangles": 6522,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "orpo_trousers.smd",
+          "triangles": 6213,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_skirt_A_band1.smd",
+          "triangles": 5098,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_skirt_A_band2.smd",
+          "triangles": 5098,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_skirt_B_band1.smd",
+          "triangles": 5290,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_skirt_B_band2.smd",
+          "triangles": 5290,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_trousers_A_band1.smd",
+          "triangles": 4789,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_trousers_A_band2.smd",
+          "triangles": 4789,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_trousers_B_band1.smd",
+          "triangles": 4981,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_trousers_B_band2.smd",
+          "triangles": 4981,
+          "bind_max_error": 0.0
+        }
+      ]
+    },
+    {
+      "model": "female_zoey",
+      "qc_sources": 27,
+      "material_slots_including_skins_and_hair": 29,
+      "all_headwear_weight1_head1_rows": 377748,
+      "total_triangles_all_bodygroup_states": 222288,
+      "max_triangles_single_source": 42506,
+      "max_corner_count_single_source": 127518,
+      "max_native_bones": 70,
+      "files": [
+        {
+          "file": "female_zoey_anims\\ragdoll.smd",
+          "triangles": 0,
+          "bind_max_error": 0.356759
+        },
+        {
+          "file": "female_zoey_physics.smd",
+          "triangles": 276,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "fg_skirt.smd",
+          "triangles": 6522,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "fg_trousers.smd",
+          "triangles": 6213,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "gestapo_skirt.smd",
+          "triangles": 6522,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "gestapo_trousers.smd",
+          "triangles": 6213,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_government_beret.smd",
+          "triangles": 3686,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_government_cap.smd",
+          "triangles": 21008,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_government_peaked.smd",
+          "triangles": 34022,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_party_beret.smd",
+          "triangles": 3686,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_party_cap.smd",
+          "triangles": 21008,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_party_peaked.smd",
+          "triangles": 42506,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "head.smd",
+          "triangles": 4968,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "idle.smd",
+          "triangles": 0,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "komitet_skirt.smd",
+          "triangles": 6522,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "komitet_trousers.smd",
+          "triangles": 6213,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "orpo_skirt.smd",
+          "triangles": 6522,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "orpo_trousers.smd",
+          "triangles": 6213,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_skirt_A_band1.smd",
+          "triangles": 5082,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_skirt_A_band2.smd",
+          "triangles": 5082,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_skirt_B_band1.smd",
+          "triangles": 5274,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_skirt_B_band2.smd",
+          "triangles": 5274,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_trousers_A_band1.smd",
+          "triangles": 4773,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_trousers_A_band2.smd",
+          "triangles": 4773,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_trousers_B_band1.smd",
+          "triangles": 4965,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_trousers_B_band2.smd",
+          "triangles": 4965,
+          "bind_max_error": 0.0
+        }
+      ]
+    },
+    {
+      "model": "male_04",
+      "qc_sources": 19,
+      "material_slots_including_skins_and_hair": 28,
+      "all_headwear_weight1_head1_rows": 262584,
+      "total_triangles_all_bodygroup_states": 153773,
+      "max_triangles_single_source": 23312,
+      "max_corner_count_single_source": 69936,
+      "max_native_bones": 58,
+      "files": [
+        {
+          "file": "fg_trousers.smd",
+          "triangles": 8605,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "gestapo_trousers.smd",
+          "triangles": 8605,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_government_beret.smd",
+          "triangles": 3686,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_government_cap.smd",
+          "triangles": 21008,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_government_peaked.smd",
+          "triangles": 14828,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_party_beret.smd",
+          "triangles": 3686,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_party_cap.smd",
+          "triangles": 21008,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_party_peaked.smd",
+          "triangles": 23312,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "head.smd",
+          "triangles": 2133,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "idle.smd",
+          "triangles": 0,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "komitet_trousers.smd",
+          "triangles": 8605,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "male_04_anims\\ragdoll.smd",
+          "triangles": 0,
+          "bind_max_error": 0.004413999999997031
+        },
+        {
+          "file": "male_04_physics.smd",
+          "triangles": 280,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "orpo_trousers.smd",
+          "triangles": 8605,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_trousers_A_band1.smd",
+          "triangles": 7257,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_trousers_A_band2.smd",
+          "triangles": 7257,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_trousers_B_band1.smd",
+          "triangles": 7449,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_trousers_B_band2.smd",
+          "triangles": 7449,
+          "bind_max_error": 0.0
+        }
+      ]
+    },
+    {
+      "model": "male_07",
+      "qc_sources": 19,
+      "material_slots_including_skins_and_hair": 28,
+      "all_headwear_weight1_head1_rows": 262584,
+      "total_triangles_all_bodygroup_states": 153701,
+      "max_triangles_single_source": 23312,
+      "max_corner_count_single_source": 69936,
+      "max_native_bones": 58,
+      "files": [
+        {
+          "file": "fg_trousers.smd",
+          "triangles": 8605,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "gestapo_trousers.smd",
+          "triangles": 8605,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_government_beret.smd",
+          "triangles": 3686,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_government_cap.smd",
+          "triangles": 21008,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_government_peaked.smd",
+          "triangles": 14828,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_party_beret.smd",
+          "triangles": 3686,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_party_cap.smd",
+          "triangles": 21008,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_party_peaked.smd",
+          "triangles": 23312,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "head.smd",
+          "triangles": 2061,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "idle.smd",
+          "triangles": 0,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "komitet_trousers.smd",
+          "triangles": 8605,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "male_07_anims\\ragdoll.smd",
+          "triangles": 0,
+          "bind_max_error": 0.004413999999997031
+        },
+        {
+          "file": "male_07_physics.smd",
+          "triangles": 280,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "orpo_trousers.smd",
+          "triangles": 8605,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_trousers_A_band1.smd",
+          "triangles": 7257,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_trousers_A_band2.smd",
+          "triangles": 7257,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_trousers_B_band1.smd",
+          "triangles": 7449,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_trousers_B_band2.smd",
+          "triangles": 7449,
+          "bind_max_error": 0.0
+        }
+      ]
+    },
+    {
+      "model": "male_09",
+      "qc_sources": 19,
+      "material_slots_including_skins_and_hair": 28,
+      "all_headwear_weight1_head1_rows": 262584,
+      "total_triangles_all_bodygroup_states": 153865,
+      "max_triangles_single_source": 23312,
+      "max_corner_count_single_source": 69936,
+      "max_native_bones": 58,
+      "files": [
+        {
+          "file": "fg_trousers.smd",
+          "triangles": 8605,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "gestapo_trousers.smd",
+          "triangles": 8605,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_government_beret.smd",
+          "triangles": 3686,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_government_cap.smd",
+          "triangles": 21008,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_government_peaked.smd",
+          "triangles": 14828,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_party_beret.smd",
+          "triangles": 3686,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_party_cap.smd",
+          "triangles": 21008,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "hat_party_peaked.smd",
+          "triangles": 23312,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "head.smd",
+          "triangles": 2225,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "idle.smd",
+          "triangles": 0,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "komitet_trousers.smd",
+          "triangles": 8605,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "male_09_anims\\ragdoll.smd",
+          "triangles": 0,
+          "bind_max_error": 0.067907
+        },
+        {
+          "file": "male_09_physics.smd",
+          "triangles": 280,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "orpo_trousers.smd",
+          "triangles": 8605,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_trousers_A_band1.smd",
+          "triangles": 7257,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_trousers_A_band2.smd",
+          "triangles": 7257,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_trousers_B_band1.smd",
+          "triangles": 7449,
+          "bind_max_error": 0.0
+        },
+        {
+          "file": "party_trousers_B_band2.smd",
+          "triangles": 7449,
+          "bind_max_error": 0.0
+        }
+      ]
+    }
+  ],
+  "approved_v04_collection_state_order_preserved": true,
+  "approved_v04_baseline_comparison_executed": true
+}

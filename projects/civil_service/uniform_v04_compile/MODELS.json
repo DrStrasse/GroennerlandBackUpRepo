@@ -1,0 +1,1370 @@
+[
+  {
+    "id": "female_01",
+    "sex": "female",
+    "qc": "modelsrc/female_01/civil_service_female_01.qc",
+    "uniform_states": 16,
+    "native_head_sha256": "312df13ff12437616cd18f8b73241c57654d0925544f7c5a4b6929794aa9425f",
+    "native_physics_sha256": "18447685f1fff2af122c1eb00db27024a736cb8bcd4e6887197d1efa2597a076",
+    "native_ragdoll_sha256": "8b53df0848bd14ac95c5c050e35411b354cd73afcf01c7922a1b6967abfbc796",
+    "materials_referenced_estimate": 27,
+    "outfits": [
+      {
+        "variant": "fg_trousers",
+        "source_sha256": "4b2768900dfe10dc90041703108d327a5f9143c486e8c39096b04c2e8925489d",
+        "export_sha256": "bf88fb0d5fcd900545e888c499c2e3db8fc0fe15695941b74059abad979918b4",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "fg_skirt",
+        "source_sha256": "9e7aff3f1dd43353edbf081bac7dd6e63b328c3d7bdc6f274ef4e4319c068e83",
+        "export_sha256": "93dcb493edd3fd13dbf57335ed803aaa64b6e8cb85d68bd3278854fe7d89156f",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "orpo_trousers",
+        "source_sha256": "18436f44ffaaecef360a66f3e0ccc4526e3b1cfbae66304f47abd889a7b54c56",
+        "export_sha256": "ef4225397d452873e5633b86d9bc602337d0708b0f65dc6132b966e1d9f651aa",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "orpo_skirt",
+        "source_sha256": "53491a01aba691374086bd0b486775919986939e00c9745580422faa0ae90f42",
+        "export_sha256": "005f15d9ba5cd0d88e799c04b8ed002c92377682bed3ca28951d0960ac82e479",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "gestapo_trousers",
+        "source_sha256": "5035fc17e802f4830a25bc3727c4725c0743d9d92b564239364e883170c96639",
+        "export_sha256": "1a7529ed0fc9e4572e362a7abd5fe9075c55c7efe1626db80d068a60e4bea6ca",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "gestapo_skirt",
+        "source_sha256": "abfb2ee5fad0e5b140baf46e05e5b3b8fa50dc1b0f8a5b2f2b87ff0e4d087b0f",
+        "export_sha256": "574ac0f9f17b2bc44809bf1313b27ffb07eca74fbf12c80593ad106b11fe87e9",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "komitet_trousers",
+        "source_sha256": "fe776c5ee3ef5e929038e5b96ef4c6801786afeea871ba2aaf4cdfd20baf23bc",
+        "export_sha256": "79e50d698c863ebd8ddf946cda044838a133e0f150ffa45d14d71f478a2d6089",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "komitet_skirt",
+        "source_sha256": "2a49da32da322aa1acf8c67721ba05f6be8850119388f34f946b370fe1d795ff",
+        "export_sha256": "df2b613f9405bc0333adafbc440e0d581668a05c4afd3e89bb4326dcc934d442",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_trousers_A_band1",
+        "source_sha256": "0437f7b6e88a1f6c24b2efd936cbd8542df4fc6f65313121d7ec848ddd397e4a",
+        "export_sha256": "3c5621e2d39a451257ada659accd410d65323d2ae1278586fa6e50ad22223aa0",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_trousers_A_band2",
+        "source_sha256": "e47140e4e6552a2dde5e02a50edaa414dbdd9ceb9315f7b5eef71054ad082ecd",
+        "export_sha256": "d3a03b898bf3f2f0b92bc429a7bf289191156d057f152380fa38f1c815e54189",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_trousers_B_band1",
+        "source_sha256": "e2638e2dd473ee71108103f4296583744dae12faabeb991687da36e4415bc69c",
+        "export_sha256": "0c96146370f1920ed8b184acdcf3d4a37c7b50a3746b1e160249f537dbc9db39",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_trousers_B_band2",
+        "source_sha256": "73d66741a72b9ae607b2925fdbd12f39207bad36528ba2dce698e03a7510a24e",
+        "export_sha256": "6676ec5e8c38656a2b899fd055466f1691ed912f7a83d4fafb5652c758ca896c",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_skirt_A_band1",
+        "source_sha256": "01b22a2ae7951a12b52b29e625c6e270a75c8469bf77636f66800fb1b0d99bc9",
+        "export_sha256": "d7bf7c0f4dd555536410a2b776998e7e7fc2a01e4ec59f020e8dcbcf25eee475",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_skirt_A_band2",
+        "source_sha256": "e4fb313630e66eb88448d340b8c01529f7d7f833c2759d21f64a211b92cf5d0e",
+        "export_sha256": "2b7057f2b1b974c25cd3246f3c6156ea671b7b57a8a417383c2e91867981bf2e",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_skirt_B_band1",
+        "source_sha256": "2ace0eb125cca75ae7fc3c4dec26346b8d12feff1629b20d314ba7db9acfe646",
+        "export_sha256": "54c002e587c6f59f03630938878ec7ef5f27cb9c0e91f08d5b696fcfc66dd911",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_skirt_B_band2",
+        "source_sha256": "2bc50fec1ad5097bd5d52aa516dfc180b02dd930e2de8f1800576a476ad2cbf8",
+        "export_sha256": "57a1fe0ee1e1b23757a19d908e23a0690de3f687c9db3c7ed3f8150f04ad4d97",
+        "only_material_names_changed": true
+      }
+    ]
+  },
+  {
+    "id": "female_02",
+    "sex": "female",
+    "qc": "modelsrc/female_02/civil_service_female_02.qc",
+    "uniform_states": 16,
+    "native_head_sha256": "d9bb7210e9a4a98a5a47ea022fb165f7a20d7c56b4570fdb1be338110bb0c85f",
+    "native_physics_sha256": "df66b5a535710b40150bf1b32d6f4a741ce2959b26fca3ff16d54cb29016aecb",
+    "native_ragdoll_sha256": "53445c12736c939671a85acefba13be61b381e89ca32889dddcabb2a69650bea",
+    "materials_referenced_estimate": 28,
+    "outfits": [
+      {
+        "variant": "fg_trousers",
+        "source_sha256": "a2faf26dc4311da455f299ff5daadda462c2bb1bb3d0ea02a8498bd069efe425",
+        "export_sha256": "eb1fa25545758ff29bbbecc69ccf7a08ea9b815b3a60da7559c65f264cbf525b",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "fg_skirt",
+        "source_sha256": "6971053cf8de82fece29b7c5d460b651058f6ee97cd610c5c61b2e32ab8836d8",
+        "export_sha256": "55eb2a4aa4b6560de39e26a149ce69c10299f82bc2d0dadfeb8d9973393e2173",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "orpo_trousers",
+        "source_sha256": "c0c58c96c80f9778fc7a9a6b6e14b83769ffc96e6063940abef6e1cfd165a9a1",
+        "export_sha256": "9d0507e665822885b9f6c8bf0ab62bcae93befc3e92ab7fc3ae17a2ceb080b76",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "orpo_skirt",
+        "source_sha256": "72d14018e343797b47aaa4c437e874ab58a1aa22edf4a58c9dee0e74b249608f",
+        "export_sha256": "665189dfcf67061f6fa67fa46163ed183de9c61ec37c9df125434082dc7033e2",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "gestapo_trousers",
+        "source_sha256": "17e7d58269f12bda586b97d8aa63e02fee261518c5416cbc7debe74e665a51bb",
+        "export_sha256": "3b837ceefff9540311f08e7646723b634e900749457b3aeccc190eaf2e0c4fa3",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "gestapo_skirt",
+        "source_sha256": "add614f9cf07a1ba59b5e57e62d1406e8f59ae46550a0fe89146a3bc92f3698a",
+        "export_sha256": "28ee2d106be14bfc8a986529a7a2a4200ce607d76245f39487a855f8deddcc32",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "komitet_trousers",
+        "source_sha256": "93c0b99f223c597e648d542e50b7ef9d0696fdc432b324ca200d0d9403ccd4f3",
+        "export_sha256": "bfde1df81c122e6a9a8e2f3d5004660953de0235e1f41b1f478c3b44f902510e",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "komitet_skirt",
+        "source_sha256": "de6735d39c211ffc24055482b0eb54bdaee9e9e9a17b3605ecd1caf5a074459b",
+        "export_sha256": "b237c0962d995b0ffd95bf8e5d031a646048d89b9cda53ec5571770c8c96469d",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_trousers_A_band1",
+        "source_sha256": "c70718930087c41d48b74cb9512f0138be737d3fc0194f2ce975fe652a16c7b7",
+        "export_sha256": "51529e407ca27f9b8111dc6e8b587c45f055461993ac1a57fc190d212c30af53",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_trousers_A_band2",
+        "source_sha256": "314e786a4a6577aa18fa2a0a982aeab6692dd73d361df9b6911efce53d1a294f",
+        "export_sha256": "63974562f295a28d32b22048281fca6be049bfcf3f2195af5a87d855b158081c",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_trousers_B_band1",
+        "source_sha256": "45510b88555eaa80280bf549df96d88ac12bb9f28b74ea72f9e8693af8d9e24e",
+        "export_sha256": "96f283b3ff023cde4cbb7587ddf57ae511472acbe41228bf6cdfb268cfb6849a",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_trousers_B_band2",
+        "source_sha256": "689539c30d24d44730d5e15cf79fa58ef68652944e7ffe24dea153b5e746f63d",
+        "export_sha256": "c6c809a29d4bafadea67e7e0437d4485263670dceb0ae528ab1e00c764db8d1b",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_skirt_A_band1",
+        "source_sha256": "6c68250eae7fe17839d75e27344079314f3eeee056dfdacc795d13204ef9501c",
+        "export_sha256": "ac89a871dd0701f99fe817bdd0ef359b6828f53283069acdcf9ab4beadbfe092",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_skirt_A_band2",
+        "source_sha256": "bfa7526b58784c1a614a36999060be9517bbab12052f2277685b87559c0ddfb9",
+        "export_sha256": "baff87f46e3ce411c761897fc1b9bdb177db9f742a25cb4d69d12f7633c75a41",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_skirt_B_band1",
+        "source_sha256": "ed6dc70771fb7224aef2d49965f568256c676e71aa5730e317c9f15b763932be",
+        "export_sha256": "6909aec23e8895d712d492f0944cc507cac7e1493febeb77e1c945d2c9d29aa9",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_skirt_B_band2",
+        "source_sha256": "364d8d0a3e02886075fbd9b682f606dcce3548be3b0bac8f2915dde156e6fbc9",
+        "export_sha256": "2589960e1e9f7844170afb5384c61ac7b5ada0bd4b38b6afd7febe8c8c37b010",
+        "only_material_names_changed": true
+      }
+    ]
+  },
+  {
+    "id": "female_03",
+    "sex": "female",
+    "qc": "modelsrc/female_03/civil_service_female_03.qc",
+    "uniform_states": 16,
+    "native_head_sha256": "1084a7de0a148842a90815c9d72b93b2b49477df6c254db7f4ad2d898943277b",
+    "native_physics_sha256": "cec7009bffd7ae8522edc3dcdec8556c689a95d153e604df37f7991e85c2a3dc",
+    "native_ragdoll_sha256": "67ba59b6473dd5c5f831382162459ba9f2862d399aee011962361a8307260111",
+    "materials_referenced_estimate": 27,
+    "outfits": [
+      {
+        "variant": "fg_trousers",
+        "source_sha256": "8e2862ef6bc33596319ce577768fbb7e118ce6827d9bf446b6dc831361dcb696",
+        "export_sha256": "423cfe0d7939609002de1af5ca923401d0e70d64f941b90ae09d4f5480302fb2",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "fg_skirt",
+        "source_sha256": "bc2762c8c2b5831efbe82b55255bea89457d44bfa75670b81c4b4ebff5903aa7",
+        "export_sha256": "a0379e1f50ad71dca666d34909bd09529163f5241a24066a0990ee775152ff8e",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "orpo_trousers",
+        "source_sha256": "97c56ba108397946cda9488d7bd984e86c33a7ef8e149577edeb7b91e81a7de0",
+        "export_sha256": "af30ddf214cd80023f835048ca46ca93b2a6567bcecd17f6ec1cf83ac6d4c9f3",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "orpo_skirt",
+        "source_sha256": "d060aa4e1b980480f70551643cdd8f251a8c7a91b5e11b7494ea027e79cece45",
+        "export_sha256": "a2ec0fbd07adb577dadada599b2b7d6fb7c551c55d5d7b4c77011092d1e4a759",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "gestapo_trousers",
+        "source_sha256": "a2410224a17b56706c499c023bba5c7d3766c53859290cf542103e8d7259b251",
+        "export_sha256": "8e154c9e18bf0ba55a8f5ce762569012b53604b51f8d3963b2271f79b948f7b1",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "gestapo_skirt",
+        "source_sha256": "617c99f72d14b1b851ff58e3830e331a122f5d734d259a87b21e513dcdfc0029",
+        "export_sha256": "bd5c3c2995996897f403a92a9ea54c1c485619c124310be3b295fb34187bf008",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "komitet_trousers",
+        "source_sha256": "96c16fa8b22156c5551baf5642a835e4588fc0efbcb8a5202131ebe2ea858426",
+        "export_sha256": "4d354358f5b7824ba7bed20f5f80c8ff9eaac4f9bf987c981183d89b1eb7eb0b",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "komitet_skirt",
+        "source_sha256": "9138c502c87cf0436fc7ab49591a763ebced747610c4916fc32a2077cc89f9fb",
+        "export_sha256": "2a7e564f25d6e8d0eecd943988b92da94cbfab2836fcc9e662de522c0f8ffec5",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_trousers_A_band1",
+        "source_sha256": "fcc4d5535fcf4f0cb9522ccb6a8f91e96c4a840198986878584d08364d62b766",
+        "export_sha256": "f3acf1cb9a189f14bfd64164d345248f43b0fd197c531d3976ea16a27ae6923a",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_trousers_A_band2",
+        "source_sha256": "a6f8644895120076bb7d4821972bd9303fc4ebfb70efb093ad6b2832c4238bd3",
+        "export_sha256": "e1ca31f56d0888a80130f7ef535c756c42641a21d8010bdad4dbfeb8a2fff570",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_trousers_B_band1",
+        "source_sha256": "3861cc4d6f178a4942049281817d3f96df225d4047920f8b30c53083b5f1e705",
+        "export_sha256": "a852689eb5d384cda33e538f45b955a9c0b0d52df122231c993b7926dc5c4d32",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_trousers_B_band2",
+        "source_sha256": "9ef6c70ac8c4a31772caa55f5331342df7e085bd9dffb8718ad718e64774464e",
+        "export_sha256": "fe3b54aa7e877b8b25abc199eb3af2c2e58ea2f3ef5e328478a3b2973ae33703",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_skirt_A_band1",
+        "source_sha256": "29835b86bb56651c86e32f32b80afe2d0b5b67c4abea6b8166e3c4a5f83a6687",
+        "export_sha256": "2fee81be37e0becb409b2363df39b9f26a4373f13bddfe80c2227fce17e4d2cd",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_skirt_A_band2",
+        "source_sha256": "5000b919cbe0b2f31031c79e2be650c007a8d0cc1abc9651b9cdb6316da9e8c1",
+        "export_sha256": "d64a1dc658e66ab84705ef62a37edbe3336f5c9149c997e943af0383242657d9",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_skirt_B_band1",
+        "source_sha256": "f41239c42c6521c214ad6c2c990cb1a54fcf5666190f33f8799ea8b9cc5171d2",
+        "export_sha256": "bbdc622249205f33584825ed644dcab4c66b496189d7cbd709a912e9b6c19851",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_skirt_B_band2",
+        "source_sha256": "bc3ee1b9bddbd6b89ca96277c183531bbcd2f864df34ef16370943aa08aa9b92",
+        "export_sha256": "c433dcc9dae61f89f06c84fe47c0c0f3ec705d5188becbb8c96c1cc76bf2c080",
+        "only_material_names_changed": true
+      }
+    ]
+  },
+  {
+    "id": "female_04",
+    "sex": "female",
+    "qc": "modelsrc/female_04/civil_service_female_04.qc",
+    "uniform_states": 16,
+    "native_head_sha256": "27ced3b1ed3fda6ce38e424de201b31672ecc37e9fe2951e65397b4c0eb8544a",
+    "native_physics_sha256": "fb03dd3b23936fd37271a760f903e831ce4168699fb42d5bf785ddd11640b842",
+    "native_ragdoll_sha256": "d17fbdd9ce5848e1a3b76f51d67f255d397857110f73f6004bb09116c2526a11",
+    "materials_referenced_estimate": 27,
+    "outfits": [
+      {
+        "variant": "fg_trousers",
+        "source_sha256": "c54126555980865af1a15ce1aa5d5e7eb1d22b433c637500f8723f6a42bbd400",
+        "export_sha256": "16ed0977613848f41f77a48e7cd0c10f260ec02882550de4f7ae0dd508e946d8",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "fg_skirt",
+        "source_sha256": "d1e82ea804605af0b447e720f81a09d8de6b0b5bfa4d8f4ed0d8ff55d9651561",
+        "export_sha256": "6d9f0681f6ae7aef76a4042d2458583091d87cbf57d3068c4236af0556368168",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "orpo_trousers",
+        "source_sha256": "dedd87cb4f76dcb8a8d82e9597311ee0e004aa8d0b8200240db61dbfc78dfc8c",
+        "export_sha256": "db0e5c43eaae047fd1efe969718724f819ab63fbcaa693231677d023f6dba646",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "orpo_skirt",
+        "source_sha256": "9481c9fb9ce837715f7719474f5446ffa3dc12a846680f00cbc591e8e1e9cf3c",
+        "export_sha256": "843138220e99fe2809fdb1d16c6d6eddf817ea708405cc1b289257dad3a1841e",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "gestapo_trousers",
+        "source_sha256": "2bf6b7d806b6bd63a18572708229c4ca740dc3082a58258ce473322867f10cd5",
+        "export_sha256": "65f61c71589d16a77877d091cbc902237e4735318736b8019ccdee65e1fec6a4",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "gestapo_skirt",
+        "source_sha256": "5825c246373afb8bda7605f57e939e9acced22cfd0c3459f3984e2a7b2c45041",
+        "export_sha256": "2aae2b20231c5d912352b931dc68a8502e6b5ac4ef226fbad86cc2cf67d0a50e",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "komitet_trousers",
+        "source_sha256": "f8438ef2def993d49e523061ff5fbde28d1db9ea6a5b0c7c79c70c8ff51f0d54",
+        "export_sha256": "b8f1280187b25bfae8ab90a803dff72db450b38ee1e2f8ebc21289123d9a32aa",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "komitet_skirt",
+        "source_sha256": "288be2a2442381c0e7de84448862c1af4296d753aa3e126512e8ad5fd1d4ae1b",
+        "export_sha256": "2f56ddcd78fdbb78a0c0977a75932ea0b1baf08656af64159d030333c19d4bfa",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_trousers_A_band1",
+        "source_sha256": "d41fa5c5b05a952a0714ceda9fc3aaa9663f1a7f833f7a5c3bd7668df931f0aa",
+        "export_sha256": "db7b3243be9cd52e00d8112413b17a93ce8ceae454adff50ce131407ee1816c7",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_trousers_A_band2",
+        "source_sha256": "c5bcf1ba838aab299eb9f178695e4a96fddc7374704a43efe9edfb7fc31ad45f",
+        "export_sha256": "0b5e14752b64b3386b2ded13477eba3c5ed912a2fee035295ebf8f778c065817",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_trousers_B_band1",
+        "source_sha256": "ca491574ec7127cf6ea62fd0b0fb4b91b7dad2ed34d4e04cbde8211b1eb021b0",
+        "export_sha256": "ad7be47d614570fc5d4fb17035cc6e7663ef64cd588662271c3c4cebcce590f1",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_trousers_B_band2",
+        "source_sha256": "b02d739af6ec4fd3e7e0b5be7c59e9bed4dcfe55414a221df610bec19395c8a3",
+        "export_sha256": "e2dea67945c549776b17626438b6b96d1baa8f035108ba5430443e0fe8c50b49",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_skirt_A_band1",
+        "source_sha256": "eb5a6d53510b58eda74c62a09c635d129a0b5beec7e26799dbbcc4ae01dbe989",
+        "export_sha256": "67716a1dddef52072f30f4f037e403c93c7d491538247324f11522322cb6c0bb",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_skirt_A_band2",
+        "source_sha256": "ae207ff410c18ae08aade86bac28774c5a1721b83bf7111f800bb380a50eeb58",
+        "export_sha256": "b58e0c9173d014a1f5a65ae7dc808113a1a21a4d7702880d24a2d3a5b1517b5a",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_skirt_B_band1",
+        "source_sha256": "d00403894e0ebe81606dc49e56211b3142c575c7cab408bc32c7213825a1c30f",
+        "export_sha256": "e2545c76f99665973751f307a84a2a0ce7aafad9d5c108e6646b37233e578284",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_skirt_B_band2",
+        "source_sha256": "f67ad62b514a59b9e967b2b07f864cd26f47cf30e22b916c04bd49ebc26bae58",
+        "export_sha256": "5b7f7ac9751c82bf32d3b8eff3b946341b34554e871b230997eb129a5349e999",
+        "only_material_names_changed": true
+      }
+    ]
+  },
+  {
+    "id": "female_06",
+    "sex": "female",
+    "qc": "modelsrc/female_06/civil_service_female_06.qc",
+    "uniform_states": 16,
+    "native_head_sha256": "b92c47eea4d5b90760aaa99ee990a4e4040e1913522829864d7192d473903c3e",
+    "native_physics_sha256": "93fc2d1ace7b811a8e8d1a203296c0059f6ea1e6a314c898b3874223c62dd0c9",
+    "native_ragdoll_sha256": "c38370099dd0af2a6cb24fe902214a9d11a819a7e42ee7169cb3f7e7f6feb34b",
+    "materials_referenced_estimate": 27,
+    "outfits": [
+      {
+        "variant": "fg_trousers",
+        "source_sha256": "e9ff5d64e2624acd43ca13a58a02bea9bcb31851eabff7bcf5972343ad5bf6da",
+        "export_sha256": "3296b2d7ce0a6093cbd9bd7fc9914f8f13794da94b4111284d38cd5869f42398",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "fg_skirt",
+        "source_sha256": "3f11345c4bb81d5552aa9e823a6789bfa5914ff7d1b814b11136bbe5635fd2b4",
+        "export_sha256": "14205821967f64696bcd959c21d5cf2c5920ac4502b761275b80497861d0aa00",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "orpo_trousers",
+        "source_sha256": "fbb13a999d2a1f0d3db94f458c26dd267dd0921bd4cf7946c46286edb2471c71",
+        "export_sha256": "7f01e462cb7bb2901533fbc3316d588019ae0b506bcfe9aa2e2aac9c6fd8c1a3",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "orpo_skirt",
+        "source_sha256": "e84234c389a509c4731d43dc22ef1118d85953e27b2d9081a4d490a180983291",
+        "export_sha256": "7b5a271059948ad9db2504e0402e737dc3b1fc5497bded486b719cba75ec1130",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "gestapo_trousers",
+        "source_sha256": "f91d7b36a5072c968b5fab13a584ce1e8d4c6c3c807f95a3b7bc1ab6e2b2c5cb",
+        "export_sha256": "bd187431c36483b1850f3c05b927734c309b7852b6bd82c7aad0abe53f8c338f",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "gestapo_skirt",
+        "source_sha256": "5c03a4f90f7e784ed7415887e97f7fafaa6f70225989d5ce36e49b51eb8ebad5",
+        "export_sha256": "403ec1f28013f7ef5c031e5cb3866a675b881afadbe9c999e40df6f877ea0241",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "komitet_trousers",
+        "source_sha256": "0505b573aac765ee1392fcde2ba7d0961e29a950da6dda68bdcd00759cc290be",
+        "export_sha256": "6a6e025a1dd67aa3114302588d9a9c7bc91760a7e3b8a74a1f28311778c729aa",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "komitet_skirt",
+        "source_sha256": "977768071946854c6774577fa4af31db2f75ac1dfabc55e22306e1a0dc3d1828",
+        "export_sha256": "d3307c650ab02f8a2efe2646f256eda8010d85a9febe1554230d6319810b509e",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_trousers_A_band1",
+        "source_sha256": "f001eb37071d8496e4f4263f170c0338dd78d435c34ef1a451d3e1cfa7d3efa6",
+        "export_sha256": "b32103d8d5fce95d150804201fd1776b635f03562cc54bd72bd7fcc2b855c5d2",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_trousers_A_band2",
+        "source_sha256": "4607102285c94610eb6aabc375a3e7ffeaa668a24dfed1ed64e90419ceddd14c",
+        "export_sha256": "186fb6af483efe95af846ee7d974899f7689dba167c5674cb5136391c9062e68",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_trousers_B_band1",
+        "source_sha256": "392d263a91cf842fa983a29bf6de3352ea78dd1d97fcf6a100351cc8d7c32991",
+        "export_sha256": "5563e7d7d7d28fab97faa66dbd0a6ded2af6057be5cc4b974ce52952b4525cae",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_trousers_B_band2",
+        "source_sha256": "4b6906cbe61c091cc8d046044265e4213ed7259d7d52f85bf81a05482072dbe9",
+        "export_sha256": "5a39ce5560f0141caa931365dbb13982ab7f782a6a9c4b9d65da15b6497b1de8",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_skirt_A_band1",
+        "source_sha256": "7487911a8d83b645f8acce0041246175cc9bb6b309aec0c0a91bdb4f252f2ea3",
+        "export_sha256": "dba0892a51fa9262c662d9eb7d4596e180c42778560e7d41b978a9ca49d86955",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_skirt_A_band2",
+        "source_sha256": "004ae438a3dbd6a50dc8e68b81c50126799ae0cf98962e65cc8256c2c4e64667",
+        "export_sha256": "8fc7375fa884acb5c70293f473d702e0fff25d09847dd3be7e1c05ab634accc7",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_skirt_B_band1",
+        "source_sha256": "ca1e6f6d61ac0bfe631406a9ee3d355140d4a42c1688e6256ae6154d164e219e",
+        "export_sha256": "7d8e784124d05ab375648da7fa184d000169f8fda976f3f9308cc3ac69b808a0",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_skirt_B_band2",
+        "source_sha256": "2457cba7de3a260450330e852e6922a53252eb0f7daabbda0c449cfd5297184d",
+        "export_sha256": "c21bd274d686535adeccbe4919e5d3b30802f5ef77549d28556f1811d7c47a46",
+        "only_material_names_changed": true
+      }
+    ]
+  },
+  {
+    "id": "female_07",
+    "sex": "female",
+    "qc": "modelsrc/female_07/civil_service_female_07.qc",
+    "uniform_states": 16,
+    "native_head_sha256": "c053fb28968ae358e60f0335b7161ad439158eb469d870ab74a6c986b73ae461",
+    "native_physics_sha256": "93fc2d1ace7b811a8e8d1a203296c0059f6ea1e6a314c898b3874223c62dd0c9",
+    "native_ragdoll_sha256": "c38370099dd0af2a6cb24fe902214a9d11a819a7e42ee7169cb3f7e7f6feb34b",
+    "materials_referenced_estimate": 27,
+    "outfits": [
+      {
+        "variant": "fg_trousers",
+        "source_sha256": "93adfc110fed8c8a3e989fde537e561178e9da5621bc3d10fd4aa759f85eec31",
+        "export_sha256": "3296b2d7ce0a6093cbd9bd7fc9914f8f13794da94b4111284d38cd5869f42398",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "fg_skirt",
+        "source_sha256": "ab780579e9f1223ffaf597b81c12003357e50067f3f7b4bad069e91ac40d0ea4",
+        "export_sha256": "14205821967f64696bcd959c21d5cf2c5920ac4502b761275b80497861d0aa00",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "orpo_trousers",
+        "source_sha256": "37de379665c2b6f4119e0455ff79ec1050f91ae8b0885255bb4d09def716079f",
+        "export_sha256": "7f01e462cb7bb2901533fbc3316d588019ae0b506bcfe9aa2e2aac9c6fd8c1a3",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "orpo_skirt",
+        "source_sha256": "a6062b0151ad2435bfc63373bd755bf069e366125507522505aa3b8fff936ebe",
+        "export_sha256": "7b5a271059948ad9db2504e0402e737dc3b1fc5497bded486b719cba75ec1130",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "gestapo_trousers",
+        "source_sha256": "74bac40c0b0b1ceba68e400ab7397c07a09f3c6f2aed1746136e3268840130c7",
+        "export_sha256": "bd187431c36483b1850f3c05b927734c309b7852b6bd82c7aad0abe53f8c338f",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "gestapo_skirt",
+        "source_sha256": "6a938c931c41a948cd05c069162a336b1da333f256bf0af7672cde04fc9e403e",
+        "export_sha256": "403ec1f28013f7ef5c031e5cb3866a675b881afadbe9c999e40df6f877ea0241",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "komitet_trousers",
+        "source_sha256": "8131d90f95fbd4d0d49475b0e5c6252aaf09613b332e91dae1d21de7f946f901",
+        "export_sha256": "6a6e025a1dd67aa3114302588d9a9c7bc91760a7e3b8a74a1f28311778c729aa",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "komitet_skirt",
+        "source_sha256": "b76aeb0a1308df49a3579a2df954ee421520185ea29e6f5f0599b242e7ff20af",
+        "export_sha256": "d3307c650ab02f8a2efe2646f256eda8010d85a9febe1554230d6319810b509e",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_trousers_A_band1",
+        "source_sha256": "3456666f03f65cb3ae5b32482f064b8304d362162a45fc6919c7626975854b28",
+        "export_sha256": "b32103d8d5fce95d150804201fd1776b635f03562cc54bd72bd7fcc2b855c5d2",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_trousers_A_band2",
+        "source_sha256": "ed3e32ec543eaabc8a8e769be0b6acf68b4e6bf0792c47973ea45aa2e5a6cf08",
+        "export_sha256": "186fb6af483efe95af846ee7d974899f7689dba167c5674cb5136391c9062e68",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_trousers_B_band1",
+        "source_sha256": "3fa3c338e328151e1a28b789d44dcf2fe7410d875d82ea3d5051436c2455a470",
+        "export_sha256": "5563e7d7d7d28fab97faa66dbd0a6ded2af6057be5cc4b974ce52952b4525cae",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_trousers_B_band2",
+        "source_sha256": "29d34e70ebe51cd87aa18bf68813b7379285e54b5e35bfc3215c66d4d262593e",
+        "export_sha256": "5a39ce5560f0141caa931365dbb13982ab7f782a6a9c4b9d65da15b6497b1de8",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_skirt_A_band1",
+        "source_sha256": "371db6db5387a4e8eda0e54c5bfd96c366b9de3d64f4fd5cd94a882881a0cc02",
+        "export_sha256": "dba0892a51fa9262c662d9eb7d4596e180c42778560e7d41b978a9ca49d86955",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_skirt_A_band2",
+        "source_sha256": "efd476d987bf3767dc7e1f58f061f36a9553c628552c8b8b13e5b612f6163bbc",
+        "export_sha256": "8fc7375fa884acb5c70293f473d702e0fff25d09847dd3be7e1c05ab634accc7",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_skirt_B_band1",
+        "source_sha256": "af035ae7558c8884950830e61ae70fd2d7e49f5baca3d6b5da397519127a7ac0",
+        "export_sha256": "7d8e784124d05ab375648da7fa184d000169f8fda976f3f9308cc3ac69b808a0",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_skirt_B_band2",
+        "source_sha256": "474039f7b70285e1b48addc2f18a542256686b48a7cba96f4000164546f124a5",
+        "export_sha256": "c21bd274d686535adeccbe4919e5d3b30802f5ef77549d28556f1811d7c47a46",
+        "only_material_names_changed": true
+      }
+    ]
+  },
+  {
+    "id": "female_fang",
+    "sex": "female",
+    "qc": "modelsrc/female_fang/civil_service_female_fang.qc",
+    "uniform_states": 16,
+    "native_head_sha256": "e84408c1f6ca29df8c1c5c171178a1e5d36270d89475eba7b65d2d3a45f9a7b5",
+    "native_physics_sha256": "93fc2d1ace7b811a8e8d1a203296c0059f6ea1e6a314c898b3874223c62dd0c9",
+    "native_ragdoll_sha256": "c38370099dd0af2a6cb24fe902214a9d11a819a7e42ee7169cb3f7e7f6feb34b",
+    "materials_referenced_estimate": 27,
+    "outfits": [
+      {
+        "variant": "fg_trousers",
+        "source_sha256": "bae26b14d2e7bb05d582284d12f924f62f0938cb03f664c956dc230f6f0ac01a",
+        "export_sha256": "3296b2d7ce0a6093cbd9bd7fc9914f8f13794da94b4111284d38cd5869f42398",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "fg_skirt",
+        "source_sha256": "5b8a80f81e0377ae5f09ff9d707956842b4a776d2bf511aa68b1fe774ad7f763",
+        "export_sha256": "14205821967f64696bcd959c21d5cf2c5920ac4502b761275b80497861d0aa00",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "orpo_trousers",
+        "source_sha256": "25df25cb21c3c56fc6c3ef1a28d8d33b858955a83fcd74d491242b6f3f8ff356",
+        "export_sha256": "7f01e462cb7bb2901533fbc3316d588019ae0b506bcfe9aa2e2aac9c6fd8c1a3",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "orpo_skirt",
+        "source_sha256": "2ae8d505dd9ba391215d722e8fb54b708213faf80568eb6792d1edfeac576c8a",
+        "export_sha256": "7b5a271059948ad9db2504e0402e737dc3b1fc5497bded486b719cba75ec1130",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "gestapo_trousers",
+        "source_sha256": "82fe9dd9faae0490dbe7846f7ad546cee5ddac10382401f8ce91ae676b3f86e9",
+        "export_sha256": "bd187431c36483b1850f3c05b927734c309b7852b6bd82c7aad0abe53f8c338f",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "gestapo_skirt",
+        "source_sha256": "fc3d964797dcd568fda57ecbc3801213fcf37300584025a68db1b86aac92dc10",
+        "export_sha256": "403ec1f28013f7ef5c031e5cb3866a675b881afadbe9c999e40df6f877ea0241",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "komitet_trousers",
+        "source_sha256": "7d9c129a928eb40dc9ad80e2ce265dea270987e956e166e67949b03b96859430",
+        "export_sha256": "6a6e025a1dd67aa3114302588d9a9c7bc91760a7e3b8a74a1f28311778c729aa",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "komitet_skirt",
+        "source_sha256": "75b3923cb0365f52c496c6fb824a91dac90836e893a20c039a097407166c541c",
+        "export_sha256": "d3307c650ab02f8a2efe2646f256eda8010d85a9febe1554230d6319810b509e",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_trousers_A_band1",
+        "source_sha256": "ba43fa7b9ead3d859d86b3411f7bab9c4ba052495f8776fe9c0cdd11f7901e13",
+        "export_sha256": "b32103d8d5fce95d150804201fd1776b635f03562cc54bd72bd7fcc2b855c5d2",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_trousers_A_band2",
+        "source_sha256": "8467f37f591d51b9f323a3b34743a7af6a7df1867829630271ff047342435c62",
+        "export_sha256": "186fb6af483efe95af846ee7d974899f7689dba167c5674cb5136391c9062e68",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_trousers_B_band1",
+        "source_sha256": "c1ce0f1592a0ef64bf5bafc2af8ce98ff5cec0f33dd6ca9d31a387003cc2c18b",
+        "export_sha256": "5563e7d7d7d28fab97faa66dbd0a6ded2af6057be5cc4b974ce52952b4525cae",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_trousers_B_band2",
+        "source_sha256": "7ce4cb61aef71115e45833414f0250aeaa7b5d8b7897d839c9e7717d2b6da3df",
+        "export_sha256": "5a39ce5560f0141caa931365dbb13982ab7f782a6a9c4b9d65da15b6497b1de8",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_skirt_A_band1",
+        "source_sha256": "a8a3462bbb63aa13ca435df1021a16bc697e92726613210a6042e149efc0faa4",
+        "export_sha256": "dba0892a51fa9262c662d9eb7d4596e180c42778560e7d41b978a9ca49d86955",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_skirt_A_band2",
+        "source_sha256": "c626646d0ea73dd3bd3663b1e941a9abfdd8c9920e9b3cb096227cf5fb99c32f",
+        "export_sha256": "8fc7375fa884acb5c70293f473d702e0fff25d09847dd3be7e1c05ab634accc7",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_skirt_B_band1",
+        "source_sha256": "eb57d6dc46c9bb78367d68435cad7e675e87965bab4d0d13576c26ad270dcf6c",
+        "export_sha256": "7d8e784124d05ab375648da7fa184d000169f8fda976f3f9308cc3ac69b808a0",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_skirt_B_band2",
+        "source_sha256": "f44dc548de56b52e56deb6bcd00034d2e91a7b1392d2ffccfef47fd48756a704",
+        "export_sha256": "c21bd274d686535adeccbe4919e5d3b30802f5ef77549d28556f1811d7c47a46",
+        "only_material_names_changed": true
+      }
+    ]
+  },
+  {
+    "id": "female_hawke",
+    "sex": "female",
+    "qc": "modelsrc/female_hawke/civil_service_female_hawke.qc",
+    "uniform_states": 16,
+    "native_head_sha256": "930ed04f6ab15d173e652ff4b9e7d2c2b40fc9f5d5f7f4b45945f0559d22140a",
+    "native_physics_sha256": "93fc2d1ace7b811a8e8d1a203296c0059f6ea1e6a314c898b3874223c62dd0c9",
+    "native_ragdoll_sha256": "c38370099dd0af2a6cb24fe902214a9d11a819a7e42ee7169cb3f7e7f6feb34b",
+    "materials_referenced_estimate": 27,
+    "outfits": [
+      {
+        "variant": "fg_trousers",
+        "source_sha256": "b170d613f2558c0001057696eb440632ff889dbc1b89571b56c186b4ca4ffe2b",
+        "export_sha256": "3296b2d7ce0a6093cbd9bd7fc9914f8f13794da94b4111284d38cd5869f42398",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "fg_skirt",
+        "source_sha256": "e52606132506c00b5cee9609b5fcaa4e9e7bf0341822ebca69f4c6b0dbb284a4",
+        "export_sha256": "14205821967f64696bcd959c21d5cf2c5920ac4502b761275b80497861d0aa00",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "orpo_trousers",
+        "source_sha256": "4a70ff24963f5d67efa804e05dbe9876c4945a2e1ffe36d6c50bcbab20c7ee6e",
+        "export_sha256": "7f01e462cb7bb2901533fbc3316d588019ae0b506bcfe9aa2e2aac9c6fd8c1a3",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "orpo_skirt",
+        "source_sha256": "ec14da5306bb054ea06448778ce9027dc2c17c8453bbd7f283fb095afd16b67e",
+        "export_sha256": "7b5a271059948ad9db2504e0402e737dc3b1fc5497bded486b719cba75ec1130",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "gestapo_trousers",
+        "source_sha256": "852348354a4f2ea2bcba9c08c77c58ff6d5d4d68b4ffc775c035f8749994331d",
+        "export_sha256": "bd187431c36483b1850f3c05b927734c309b7852b6bd82c7aad0abe53f8c338f",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "gestapo_skirt",
+        "source_sha256": "0fbebbc9ce0209f432b76ce4e810c64900593a488f26ed1013e6d7f82d0a5cc9",
+        "export_sha256": "403ec1f28013f7ef5c031e5cb3866a675b881afadbe9c999e40df6f877ea0241",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "komitet_trousers",
+        "source_sha256": "19ba564d71bbd4e055d1aeef2194010c307748dae9298cefbbecef0701a2e323",
+        "export_sha256": "6a6e025a1dd67aa3114302588d9a9c7bc91760a7e3b8a74a1f28311778c729aa",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "komitet_skirt",
+        "source_sha256": "a2977ffed97794fca0f545af22145b2b6e4bd3572c3df863d0e56ece7aad0491",
+        "export_sha256": "d3307c650ab02f8a2efe2646f256eda8010d85a9febe1554230d6319810b509e",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_trousers_A_band1",
+        "source_sha256": "9a6a881ade564b7a5fcaf0508717ccf0458d72c58ebf7f225145c0208805455f",
+        "export_sha256": "b32103d8d5fce95d150804201fd1776b635f03562cc54bd72bd7fcc2b855c5d2",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_trousers_A_band2",
+        "source_sha256": "fc9c91c99c92b8e24aac8d009b35c069f80b6666ec606a8b9766463ffca26796",
+        "export_sha256": "186fb6af483efe95af846ee7d974899f7689dba167c5674cb5136391c9062e68",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_trousers_B_band1",
+        "source_sha256": "6ad9fc896693fb090b83fa121b2ea77bb515188abb03367d7d4db9d3c8d5d7f9",
+        "export_sha256": "5563e7d7d7d28fab97faa66dbd0a6ded2af6057be5cc4b974ce52952b4525cae",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_trousers_B_band2",
+        "source_sha256": "ef122ec19e9a30e21c436a6ab7da20e5f0b93160a7d6ecbe4b75fa00992fea3b",
+        "export_sha256": "5a39ce5560f0141caa931365dbb13982ab7f782a6a9c4b9d65da15b6497b1de8",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_skirt_A_band1",
+        "source_sha256": "16505c1926ce8bfa0d26e15966462b3f36a168fb4cb110160b543d37574dc7f4",
+        "export_sha256": "dba0892a51fa9262c662d9eb7d4596e180c42778560e7d41b978a9ca49d86955",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_skirt_A_band2",
+        "source_sha256": "e44985b116d5693b824215e9e55298a8d6885240ed5ce1d35d6d2ee809940bc4",
+        "export_sha256": "8fc7375fa884acb5c70293f473d702e0fff25d09847dd3be7e1c05ab634accc7",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_skirt_B_band1",
+        "source_sha256": "8bfe19769fd4d96bed87ccc4f74b9db1d393fed4d5eb01911ae7cb18774fc47c",
+        "export_sha256": "7d8e784124d05ab375648da7fa184d000169f8fda976f3f9308cc3ac69b808a0",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_skirt_B_band2",
+        "source_sha256": "33d71f0c44b05a530b5ad034b39651902abaf2f8c539eb79e03017774f1002a2",
+        "export_sha256": "c21bd274d686535adeccbe4919e5d3b30802f5ef77549d28556f1811d7c47a46",
+        "only_material_names_changed": true
+      }
+    ]
+  },
+  {
+    "id": "female_rochelle",
+    "sex": "female",
+    "qc": "modelsrc/female_rochelle/civil_service_female_rochelle.qc",
+    "uniform_states": 16,
+    "native_head_sha256": "97c42b4e1bed3b6a45fb69b6ffb9fe050e0c61bf569fa6b100a090a0dc12185a",
+    "native_physics_sha256": "93fc2d1ace7b811a8e8d1a203296c0059f6ea1e6a314c898b3874223c62dd0c9",
+    "native_ragdoll_sha256": "c38370099dd0af2a6cb24fe902214a9d11a819a7e42ee7169cb3f7e7f6feb34b",
+    "materials_referenced_estimate": 27,
+    "outfits": [
+      {
+        "variant": "fg_trousers",
+        "source_sha256": "9bdb1b0eb410f2a87a2ef62ca11fbcbb0d1a2b7b572857b5854ab8288a1fbc36",
+        "export_sha256": "3296b2d7ce0a6093cbd9bd7fc9914f8f13794da94b4111284d38cd5869f42398",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "fg_skirt",
+        "source_sha256": "3c1e4c623bb6f2f200f280e17a3cf96dc98e32f4c0717e239a10435f682b0681",
+        "export_sha256": "14205821967f64696bcd959c21d5cf2c5920ac4502b761275b80497861d0aa00",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "orpo_trousers",
+        "source_sha256": "f1e43ed8e9206a7dbfbe976b053ec0d7fed6c89e32d0ac3de226b4c9eab8d020",
+        "export_sha256": "7f01e462cb7bb2901533fbc3316d588019ae0b506bcfe9aa2e2aac9c6fd8c1a3",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "orpo_skirt",
+        "source_sha256": "e52df39ce138bfba3737ebb61715ff3a667c3f2259461fde85e56a87acfe8c02",
+        "export_sha256": "7b5a271059948ad9db2504e0402e737dc3b1fc5497bded486b719cba75ec1130",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "gestapo_trousers",
+        "source_sha256": "e6b5a3f2c3502b2362bf360c2d5d050818387eba2973736a4e99bebf1c15dca0",
+        "export_sha256": "bd187431c36483b1850f3c05b927734c309b7852b6bd82c7aad0abe53f8c338f",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "gestapo_skirt",
+        "source_sha256": "f55b70245f511cfb3e1e15fe1fbfd757bb5ca30f84e9353f13857271d08c4aaa",
+        "export_sha256": "403ec1f28013f7ef5c031e5cb3866a675b881afadbe9c999e40df6f877ea0241",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "komitet_trousers",
+        "source_sha256": "effccdf177b91f3d5da157446add3ad16e82b9540831b16fff58aa5174de316e",
+        "export_sha256": "6a6e025a1dd67aa3114302588d9a9c7bc91760a7e3b8a74a1f28311778c729aa",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "komitet_skirt",
+        "source_sha256": "9325a41c336fed86cddabae3116b14707477a29b3c192810c5b1d56d07b88199",
+        "export_sha256": "d3307c650ab02f8a2efe2646f256eda8010d85a9febe1554230d6319810b509e",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_trousers_A_band1",
+        "source_sha256": "24df2f42d20f5dbc7918e031e37bf9cbea9f99f5e349203c17e79f82bab6e554",
+        "export_sha256": "b32103d8d5fce95d150804201fd1776b635f03562cc54bd72bd7fcc2b855c5d2",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_trousers_A_band2",
+        "source_sha256": "914fa2faa92a22de632a0a500fd4ea5dc3bd95255607c5a32165629521de9318",
+        "export_sha256": "186fb6af483efe95af846ee7d974899f7689dba167c5674cb5136391c9062e68",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_trousers_B_band1",
+        "source_sha256": "84b9492e1906a0a9ec5ec50a15a1e1fda248ba3f899dcfca134ad0cd4bb8d7f0",
+        "export_sha256": "5563e7d7d7d28fab97faa66dbd0a6ded2af6057be5cc4b974ce52952b4525cae",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_trousers_B_band2",
+        "source_sha256": "03ef487b9b8b4e81ca14142cfa214ff90426f21527c3c5fa3f5c42dd9f33ae39",
+        "export_sha256": "5a39ce5560f0141caa931365dbb13982ab7f782a6a9c4b9d65da15b6497b1de8",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_skirt_A_band1",
+        "source_sha256": "50b348efd04d3b9c660fad88b6ce5aa52de9bf517e3244d6c089058ebe66769d",
+        "export_sha256": "dba0892a51fa9262c662d9eb7d4596e180c42778560e7d41b978a9ca49d86955",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_skirt_A_band2",
+        "source_sha256": "4d5ca89b0a2d969a7484020b71eb315d9b6ddeb9c1b38b6c74f666c6beb11fa8",
+        "export_sha256": "8fc7375fa884acb5c70293f473d702e0fff25d09847dd3be7e1c05ab634accc7",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_skirt_B_band1",
+        "source_sha256": "dadce4455d05c70c139ee3b87331e8f9ff1cdfb29c8a3d9e0dd28857393cc878",
+        "export_sha256": "7d8e784124d05ab375648da7fa184d000169f8fda976f3f9308cc3ac69b808a0",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_skirt_B_band2",
+        "source_sha256": "2fcceaedcc4761774119114273981b1c4c5ad1b28745ff12a92de4af4f970067",
+        "export_sha256": "c21bd274d686535adeccbe4919e5d3b30802f5ef77549d28556f1811d7c47a46",
+        "only_material_names_changed": true
+      }
+    ]
+  },
+  {
+    "id": "female_wraith",
+    "sex": "female",
+    "qc": "modelsrc/female_wraith/civil_service_female_wraith.qc",
+    "uniform_states": 16,
+    "native_head_sha256": "39c45313ff9b8cb1ca8b79ae5cb6cb3c94d1602398313ff2a8e17e1f52201309",
+    "native_physics_sha256": "d82046c2925a0f42eb89fd2e3399cc856d2fb04b5b4ab9e90c13004a7dc4f24c",
+    "native_ragdoll_sha256": "eda16f5f92d7eddebe872783b61277887fb792c122e560bf994bb2491c726477",
+    "materials_referenced_estimate": 27,
+    "outfits": [
+      {
+        "variant": "fg_trousers",
+        "source_sha256": "42afbe86ae28e56b1069b86899075c2dc47bddcf0858bd381cc89fb693086f82",
+        "export_sha256": "be8811c4212ca30b92cef23b17cadfa307d66e9ef3083d67bc7cde776bea4e02",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "fg_skirt",
+        "source_sha256": "b32e2c11fda1a2d99de6a7955e84c767fd2d3980b96c87d672cb54ee3b97fb81",
+        "export_sha256": "65674f2dd44a203ce28e049e17495fdb1684b66570c8ea3a537e1495bb55fedc",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "orpo_trousers",
+        "source_sha256": "c9e2640ad1467fbe2ce7bc1750b5efc6df3707da722268a5ceaae74cbfbf1a47",
+        "export_sha256": "0033d1c3860315f31d1fbf8702ea3cbd863ca69f5cb4f58627cfa761271baae2",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "orpo_skirt",
+        "source_sha256": "181e08c7653723f77e4640ae3bb21967cfd08f31b41b082725d5980995bc9708",
+        "export_sha256": "58146ebdcf20d72f7aa49e983071b16255b864beca1384e7ccab90ce1f54d528",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "gestapo_trousers",
+        "source_sha256": "e16674549daa3c552a60b65d912e2962b6742d68ca97ae9eb49712ffa2c9793e",
+        "export_sha256": "d1ba09f3135542b550a7eae0de04744efca434aaa8c9df9b6bf36783282e1ee9",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "gestapo_skirt",
+        "source_sha256": "89db46f66da9279fbc6ba0c90589e8205cedf08bb9c83dc94753554398bee437",
+        "export_sha256": "a4226bc3b75f26645ae6a71519829d4e7e3db966b6eead3503aa088c017b9b61",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "komitet_trousers",
+        "source_sha256": "aff9a2c9b0715826eff9185caa11a54b0030b6bc4e85c8865315d05355e7d0cf",
+        "export_sha256": "72529a2fcd375f6a621b95e2ede777c3fbc81a3463544c52ccb6671423d4787b",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "komitet_skirt",
+        "source_sha256": "289201420d0dbc80383a5af972b1bf297aac3cc17f17a6f748f3b998211ddb81",
+        "export_sha256": "022d0155059d7837a064567c434368e30e313c1961748e60e5f468b83711e3ac",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_trousers_A_band1",
+        "source_sha256": "378ac7606cc13d2136f6a41893b6980670cf19080a2543e4e8ab02506214209b",
+        "export_sha256": "d08fbcd0d60e8d1785f4aae5d6a175e3f1bba7b9df5cdc305c92489ea4970272",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_trousers_A_band2",
+        "source_sha256": "f5ba02830dcb6a4e9c130722c9765a50e243f9ca23d7722f3b02574254220876",
+        "export_sha256": "f869b08b3c38bbb4f9b7831e0f9f4dbd46586793639168993e1aaf7a64ba8e62",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_trousers_B_band1",
+        "source_sha256": "2c33734885bfd157a68128e8039fec518bccd0b6c6e453da66977711f6b8815c",
+        "export_sha256": "45e9af7076bbbe43f3c559d68f4176d9b1bea14d7f54fc5634fadf2d7affaf36",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_trousers_B_band2",
+        "source_sha256": "1349b9dadfc305a4c5582ade4d0cd41d98756a1ec7da5b226165304b212440d8",
+        "export_sha256": "9fe5dc4b6512498d5893bd48855e2bf8a379000982675490b2786ce1f4c3febb",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_skirt_A_band1",
+        "source_sha256": "bf921caabd5685181f9b3fd5f76fc62863bd683650f9a11c8ecdb3f3c32033ad",
+        "export_sha256": "d5adf100509882cdce533906f05745cf1f9338d0ac0ffee3e757325b6f243c02",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_skirt_A_band2",
+        "source_sha256": "0c97f46ddd01c680c934268779ef2f358f5c1d88b6d387b2665713297ff84d2e",
+        "export_sha256": "6e3113725fcc60a4b96c18036102a9d62daad310d35236c0bfef737048646abf",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_skirt_B_band1",
+        "source_sha256": "5a5e0195181f6e8a2ae6ae13a665dde1ecc9c42af3083f53bcc6c17c8f4a3d1e",
+        "export_sha256": "ab63c51db329cabb67931983b27a548ab8ba0bcd81a4144598a15c9bcd6edb44",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_skirt_B_band2",
+        "source_sha256": "af059602c3d6cced04e4c75878ba3aa3f780b1d99890c0011a1cba8b9f515f2f",
+        "export_sha256": "44a5fd093f40fb0e3099f6250ca1582867bfd9a2324567837fb401c98bd672eb",
+        "only_material_names_changed": true
+      }
+    ]
+  },
+  {
+    "id": "female_zoey",
+    "sex": "female",
+    "qc": "modelsrc/female_zoey/civil_service_female_zoey.qc",
+    "uniform_states": 16,
+    "native_head_sha256": "1061738441044caaf0306803461f2b235d16e2de221b3b483fa6dc67f2c6161c",
+    "native_physics_sha256": "f2ce06a6d868ea0c55ae73406852d31107e56c4d53b14a95743c60279f253f25",
+    "native_ragdoll_sha256": "20815ca45689adec02af8be465a9d73df51b835e8461b79277a135e076fd877e",
+    "materials_referenced_estimate": 27,
+    "outfits": [
+      {
+        "variant": "fg_trousers",
+        "source_sha256": "77d20c7fb2767c68163ec2c1a6cad19c4af8c3c0bc983f3018578d394b16c1c1",
+        "export_sha256": "f2071338e4917141c43b6a8b1c2552dfce081f7043d8dbf00b76dd6e765dfd65",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "fg_skirt",
+        "source_sha256": "3244ed9098623fb489933cb98118dddb7baac96191064ec5b04a6cb7efba2cf0",
+        "export_sha256": "da34bfd46235817a8528e59ae314ac16e35387a745170f5ef1932222bb903c32",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "orpo_trousers",
+        "source_sha256": "99cc53ef8e98080b064a4d5c5de59129538f39354f076aeb9a8b490572a52e13",
+        "export_sha256": "383a859d7bbe0dff62684de4c792736afdb4dfab28bc99f34f90352ac24624d1",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "orpo_skirt",
+        "source_sha256": "74f57bce721dfbcf2b1b086ee09068716c95318bbacf5b6022932958be88b95b",
+        "export_sha256": "bd7bafb4448af9be2ff235498e4ba50f2a89504ae03a09c53184933c211f1ddc",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "gestapo_trousers",
+        "source_sha256": "40f9b132ac92613f9acc45e84d235edcee23285969cfa1e9acdd1594c62e5640",
+        "export_sha256": "077ec184a662ff405d63ed9669be712be28f204235a73291bff4e9ef59313d17",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "gestapo_skirt",
+        "source_sha256": "85b71a03c237281aabce0c1cd9adcd16eb8713cd5c23e47266d05f1d11455784",
+        "export_sha256": "b45c74a13d17ed8b982ea096fa39fa57740f7f1b10839ec8aee6c166fdd04458",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "komitet_trousers",
+        "source_sha256": "6eb48f7fcf70838a769b1169d065a65bf465996e5b783fb310878f81633c41c4",
+        "export_sha256": "289aac44c0c2818fb4d0862f83f6da5549e3f788c5cca31c08be2bca7e629b83",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "komitet_skirt",
+        "source_sha256": "eface3c3625123d6907c44ac4bb28cc20589f5c37cc71dc58620a7505ea0c46d",
+        "export_sha256": "c45b635936c364b2b5d2cbc33412a4be936c4257a35ce1d767d8d019af33d3e3",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_trousers_A_band1",
+        "source_sha256": "eba30ce6c5c88a266d28aed4b9967e9f864075acd9ee9609ed894395156d0f5c",
+        "export_sha256": "3ae2ea557276474793eb232721bf4e85c95b3971f2e115cc1c5bc632deb374ed",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_trousers_A_band2",
+        "source_sha256": "6e677080de5296af4cddc4135fb165aa239557e53a5497438404fa2f2d44e965",
+        "export_sha256": "22264c2935d60333d62ab00467be731416586dcb59e8936c08220fd72abc03b1",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_trousers_B_band1",
+        "source_sha256": "3f8b359a0021450094c8a5d9ec2dd3985ebc958521005a63f80109ab4a5b396e",
+        "export_sha256": "a4ec4f2be0f210b95ca3f0606366326b9c54825bc5a25eb90be490da07a08ccc",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_trousers_B_band2",
+        "source_sha256": "99e762afac4e818097ee2fcdf0cb7a408aca5d5700c3d1f33419e5011a56f4b9",
+        "export_sha256": "65e093ebdef6b3171f7377854175b03b99e6bd122aca7e9273584e6543cc879f",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_skirt_A_band1",
+        "source_sha256": "b2d3de3cdece60ac6c554c7d496525f1571530ce7b6dc1cce266cbf546310f30",
+        "export_sha256": "2c7e2415826be5ce61bac793aec20a8079eded0301ba7fa616881c1952709519",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_skirt_A_band2",
+        "source_sha256": "008523ef2eb52f4428ecdc3dd0bae5cbe82b7e95bd422042652850fd3d18a26d",
+        "export_sha256": "e7c5e49134a2dc9a1bab726789223611f3ffdbcdf3182f908b4c6221899d0b88",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_skirt_B_band1",
+        "source_sha256": "e60c8e3583b503a8f084103186b0171fadd1bc1c4b524a1b5e34c812af995afa",
+        "export_sha256": "7a66a37a30dd79029e6a80ff2adbf78106af9b97225d36c7d4e569be27322a63",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_skirt_B_band2",
+        "source_sha256": "077a9bee848e33c5507a23e0ababbd71b064fcf9b0076032c39be6732218d807",
+        "export_sha256": "6f2eef44ece5ca9404d1bf8c51a6170d16fa889ddb3a29f0b0c28c9ae3e7267e",
+        "only_material_names_changed": true
+      }
+    ]
+  },
+  {
+    "id": "male_04",
+    "sex": "male",
+    "qc": "modelsrc/male_04/civil_service_male_04.qc",
+    "uniform_states": 8,
+    "native_head_sha256": "e5f32d705dad1bbfe4beacf38a7e2f50cd8711cad1797255b4b4768f52a3c983",
+    "native_physics_sha256": "0428ba427a87611dc37d2fba225a452159d707702d4d5c46a7ba436a120965a2",
+    "native_ragdoll_sha256": "12492588ebd95f421ee58de8c40696f525ee211c1ebc238935533f4e52b6a3b8",
+    "materials_referenced_estimate": 26,
+    "outfits": [
+      {
+        "variant": "fg_trousers",
+        "source_sha256": "9922e4815d2896a692b8bfb01c8a88891d346bec2618eec51047fb28adc3f2cb",
+        "export_sha256": "87bf66146063816b9b8f678bee18b29b66e98a05d983b7e240953d4a42cd0fc3",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "orpo_trousers",
+        "source_sha256": "9910c5dd6251dc32d550c5f5189afe46727e8fbb9fa2fb9545725f80978756c8",
+        "export_sha256": "be2a20a7cd8c4b58e243ae29cbb8ca4acbb0805ad70ac13c01ada803c0ef8aca",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "gestapo_trousers",
+        "source_sha256": "b8b6f0d0e83eddb0d1551b9854d490bb788c51f34f39ae7739213ea55a44ba2c",
+        "export_sha256": "f2d616a42867f90d7cd1a54d1b08ce7ccfec2ce89a3d6b7ca0f831e36d985370",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "komitet_trousers",
+        "source_sha256": "49b5e15c1f0b662a2e761ebaad5859a76e6c3336305cefa4f982f842e4f383dc",
+        "export_sha256": "6befe43af564ba88619df9a2c2c0f0282dab0646c93bfec746a28555d1a8cbca",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_trousers_A_band1",
+        "source_sha256": "04bc1317534560a6b375c3c279edd73cce39d727874382843ba28d584169b1fa",
+        "export_sha256": "6d8e17527289673e70a693497fc6408529772476d8c41b80311fe5be8d431555",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_trousers_A_band2",
+        "source_sha256": "8de4a387694bdf75dee7c2a895bacaddabf8075701963a0bf4c8249060ceae25",
+        "export_sha256": "339757c69fede663336fa1d6c0120947e9ef02d03141cf443aa218223403bbe1",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_trousers_B_band1",
+        "source_sha256": "91a7439e0d06f547c7035f17a4e3624aa4cb55e8011f169285ae7d48e0f4ef14",
+        "export_sha256": "b33f5848bb7ad1b62832c460aaddc8ec17000a4697cde12e58d504689f0de031",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_trousers_B_band2",
+        "source_sha256": "cfac67e9c2461f7c49593bd1bc41a2d4fcace867d1ba7da33df02fc5a7386fa8",
+        "export_sha256": "4551484c9bfa7ac152a71ab7af0c25675a09c2bc03ef9a48c45a39e2946f7f04",
+        "only_material_names_changed": true
+      }
+    ]
+  },
+  {
+    "id": "male_07",
+    "sex": "male",
+    "qc": "modelsrc/male_07/civil_service_male_07.qc",
+    "uniform_states": 8,
+    "native_head_sha256": "65c07dbed7a34deb2cb0ee872529cc0a1c57d06c3e9fecf3ed22835a931858fe",
+    "native_physics_sha256": "441ef6607d0f58532450e1be9f6a4cecbb33c041bd6e2815344565dc24dfeba0",
+    "native_ragdoll_sha256": "8979860fd820ba2b762b2ad8cc3240cfd1f2bf9a85e9544f900421dc97ad780d",
+    "materials_referenced_estimate": 26,
+    "outfits": [
+      {
+        "variant": "fg_trousers",
+        "source_sha256": "3f36b96616072acd1f87a312c0e895186d7c4ff4c67b52832549396ab948e86f",
+        "export_sha256": "146566de7e83e66e976bf62026682cafa7de14912645a1adc3d9b9a389cc36d2",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "orpo_trousers",
+        "source_sha256": "c28108b31f7f7073990e48cb3ee91c87a05b5bd2f83ff1eef823420fc68cf995",
+        "export_sha256": "460543c591b71f537ed8bbeb999e73080bc690f9ef3d70641243e32a9511ef4c",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "gestapo_trousers",
+        "source_sha256": "55db2c089b680e36037caf5147132be416e603e2dd7e40cb2d41150246a7bbd0",
+        "export_sha256": "fa98593170014d0ba552598b06c89007a91535d2c7466bcffbe7e9f3e99fad05",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "komitet_trousers",
+        "source_sha256": "f1c48ae8aa85a3d717d77a949c6dfb74a78c638664e8bfc0962b041c14fe9539",
+        "export_sha256": "b2e2e41c179f101d898cc464b190da06b60ac691bf6d5e9bc5228688f1e952c2",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_trousers_A_band1",
+        "source_sha256": "c351dd3307bf3389f76da66a4b5553f53dcb1f85c3e2f79acf98a493f2aa40c7",
+        "export_sha256": "52666e413b2dfdfb800e83d093a95eda03bedc6e1dd9a001e8493b360ae7efca",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_trousers_A_band2",
+        "source_sha256": "015ed74098b807f556c1208932ef31ed67d6f3295068ee78616e463424535125",
+        "export_sha256": "e932988d345db027a9139bfc6136194db59bc629931404df322ea2f838f3c1ed",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_trousers_B_band1",
+        "source_sha256": "dd5b078c5e3ba97d8e230aa0a9ab9bb80ac773129d7ad43851f24c3a7490ef71",
+        "export_sha256": "e4f01cadea2fc9533ab9573b0932332e4b9f14ccff6e7cb0959b5a7f02f63e81",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_trousers_B_band2",
+        "source_sha256": "b75e40143790a4d76455d8e68d080be5fc8ea80af0d3ee9c5945a2263f78c9aa",
+        "export_sha256": "b8fe3a5ab0c66613dcbf5cb38a117f82d3db30edf7ea2d12d529e13659c85619",
+        "only_material_names_changed": true
+      }
+    ]
+  },
+  {
+    "id": "male_09",
+    "sex": "male",
+    "qc": "modelsrc/male_09/civil_service_male_09.qc",
+    "uniform_states": 8,
+    "native_head_sha256": "15f63a6c6851e5b7c0309ea4a0e9d7c32f2b09c0e4dd51572ee8802a3defb17d",
+    "native_physics_sha256": "235c414095d02dfebcd7fb6dc47d2900d37d17af257588c9399576d1b73ca450",
+    "native_ragdoll_sha256": "ec0fce5701ea03dafdb5c086efc9155f822fa34800608d506c34cf8e29dbb40c",
+    "materials_referenced_estimate": 26,
+    "outfits": [
+      {
+        "variant": "fg_trousers",
+        "source_sha256": "c2ae5e362dbb5329096026e901d0edf028747a2707fc1149f983b7fbae4e748c",
+        "export_sha256": "f4f4e4ae7b37df367102186929393cff63c729a7d507a38da47b85094b74e351",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "orpo_trousers",
+        "source_sha256": "d5c0e2860b1092d8ef2fe30bea513049f7c3f8559cd30def0cb2c4e242cd1881",
+        "export_sha256": "42d61c0b0c1e42fd043ba613c6c14e5a0d74c0671e90da93a99eb6d1acd34c81",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "gestapo_trousers",
+        "source_sha256": "f0798440ea941610dff8f3e4aa1534d99a783cebcf1902b25c2ad9b9df908aee",
+        "export_sha256": "19f797143ccafb506c065153ff5da5b451314dfc6ce40954d12eac77126321a0",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "komitet_trousers",
+        "source_sha256": "61acfcff1b1d2fd42d232596ab67aebcde7e95cb49e37918db8c6ad62a32d552",
+        "export_sha256": "54f9740b1f3c9dcb158b092a4be003c23c12dbf1e331224db7866a677bb657b3",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_trousers_A_band1",
+        "source_sha256": "9282be4ea922dda0933f1fb99ecea0606fbfe91ed5b9f72807d23ff4525c27a2",
+        "export_sha256": "7b3d0ce7cdc39f5039bdd1b7ceeab52cc74a685ad953815b7abe66560d86d7a0",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_trousers_A_band2",
+        "source_sha256": "f4642ac1175f22d19b0379f3caac9c922c296e659fb26f30f1cee229cc977bb7",
+        "export_sha256": "49714343376967e2e54732aa08ae38f044044367e069c60c8732f503dffbdd2a",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_trousers_B_band1",
+        "source_sha256": "99181e2a435ffc53950593e05b3ffd6a7abe7986f46fb8b485194c2c620e5597",
+        "export_sha256": "74b089411bbd186afee3205382bc8a390d57a509a18d8ea30764d0474ea2b53a",
+        "only_material_names_changed": true
+      },
+      {
+        "variant": "party_trousers_B_band2",
+        "source_sha256": "ca625de958064c1695a1905fe85a72362c113e5eec58f390b230a2424e031e12",
+        "export_sha256": "da8142917020f49d0176218b42f76246a787ec6e0b132b8194d2ead2935f1c17",
+        "only_material_names_changed": true
+      }
+    ]
+  }
+]
