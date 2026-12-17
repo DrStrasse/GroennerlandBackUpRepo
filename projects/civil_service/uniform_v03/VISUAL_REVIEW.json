@@ -1,0 +1,35 @@
+{
+  "stage": "V03_SOURCE_REVISION",
+  "user_approved": false,
+  "internally_reviewed": {
+    "ORPO_full_fronts": 14,
+    "Gestapo_full_fronts": 14,
+    "PARTY_A_band2_full_fronts": 14,
+    "PARTY_B_band1_female_skirt_full_fronts": 11,
+    "original_tall_government_band_packed_scene_side_details": 14,
+    "PARTY_band1_packed_details": 14,
+    "PARTY_band2_packed_details": 14,
+    "party_cap_packed_oblique_views": 14,
+    "party_cap_packed_profile_views": 14,
+    "rigid_pin_macro_front_oblique_edge": "female01 and male04, six renders",
+    "FG_Gestapo_Komitet_original_tall_band_additional_details": "female01 and male04, six renders"
+  },
+  "findings": [
+    "Clean front: no breast pocket bags/flaps/pocket buttons or lower horizontal welts visible; main vertical buttons and central raised closure retained.",
+    "Female lower tunic remains continuous, in both trousers and skirt source collections. No new cover overlay substituted for the closed-hem mesh.",
+    "Original tall government bands visibly extend to shoulder again; FG/ORPO/SEC art and source textures recovered from hash-verified V35. Male geometry preserved under native bind conversion; female radial adaptation documented separately, never described as previously approved female geometry.",
+    "Earlier female fitting tests with unconstrained torso rays produced protrusions; discarded before full build. Final full roster uses intact original topology/UV and a smooth envelope with exterior positive clearance. All14 final ORPO side previews reviewed; six FG/SEC detail previews reviewed.",
+    "Party band1 retains the original pre-V02 front-facing small crest; band2 retains the enlarged outer-right crest. All14 final side details for both reviewed; the bands remain independent of white-buttonA/white-cuffB.",
+    "State pin on caps is a rigid exact-contour plane, uniformly90percent of the prior size, not wrapped around the crown. Front/oblique/edge macro views confirm straight sword and unchanged symbol contour. All14cap oblique/profile previews reviewed, and all200delivered cap instances numerically match corrected rigid canonical sources after native bind conversion.",
+    "Government original diamond badges contain no sword and were kept unchanged. No cap/visor tilt or non-emblem geometry was changed.",
+    "Pre-existing head-specific hair/cap fit and native-head eye/flex presentation remain source-work limitations, not corrected by unrequested cap reshaping. Some hair protrusion remains on individual heads in the profile views. Do not call the entire headwear line finally approved.",
+    "All200collections source QA passes, including228modular SMD native numeric headers/bind frames, original head byte identity, UV and normalized weights,6mainbuttons/centralplacket, removed details, original male government-band coordinates and4928female fronthem ray hits. These tests are not runtime or animation acceptance."
+  ],
+  "limits": [
+    "No StudioMDL compilation or GMod runtime test",
+    "No full animation/collision approval",
+    "No face-flex conversion claim; original QC/VTA preserved",
+    "Restoring V35 band assets does not replace the rest of accepted V35 with this working uniform derivative",
+    "No user approval inferred from this internal review"
+  ]
+}
