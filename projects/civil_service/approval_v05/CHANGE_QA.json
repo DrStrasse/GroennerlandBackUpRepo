@@ -1,0 +1,89 @@
+{
+  "status": "PASS_TARGETED_CORRECTIONS",
+  "records": [
+    {
+      "name": "male_gov_peaked_v05",
+      "visor_vs_crown_bands_head_surface_crossings": {
+        "source_component_0": 0,
+        "source_component_4": 0,
+        "source_component_9": 0,
+        "head_or_hair": 0
+      },
+      "upper_crown_vertices_preserved": 273,
+      "max_upper_crown_coordinate_error_su": 0.0,
+      "untouched_band_and_fastener_components_preserved": true,
+      "party_diamond_removed": false,
+      "state_crest_mesh_pieces": 0,
+      "images_packed": true
+    },
+    {
+      "name": "male_party_peaked_v05",
+      "visor_vs_crown_bands_head_surface_crossings": {
+        "source_component_0": 0,
+        "source_component_4": 0,
+        "source_component_9": 0,
+        "head_or_hair": 0
+      },
+      "upper_crown_vertices_preserved": 273,
+      "max_upper_crown_coordinate_error_su": 0.0,
+      "untouched_band_and_fastener_components_preserved": true,
+      "party_diamond_removed": true,
+      "state_crest_mesh_pieces": 6,
+      "images_packed": true
+    },
+    {
+      "name": "female_gov_peaked_v05",
+      "visor_vs_crown_bands_head_surface_crossings": {
+        "source_component_0": 0,
+        "source_component_4": 0,
+        "source_component_9": 0,
+        "head_or_hair": 0
+      },
+      "upper_crown_vertices_preserved": 273,
+      "max_upper_crown_coordinate_error_su": 0.0,
+      "untouched_band_and_fastener_components_preserved": true,
+      "party_diamond_removed": false,
+      "state_crest_mesh_pieces": 0,
+      "images_packed": true
+    },
+    {
+      "name": "female_party_peaked_v05",
+      "visor_vs_crown_bands_head_surface_crossings": {
+        "source_component_0": 0,
+        "source_component_4": 0,
+        "source_component_9": 0,
+        "head_or_hair": 0
+      },
+      "upper_crown_vertices_preserved": 273,
+      "max_upper_crown_coordinate_error_su": 0.0,
+      "untouched_band_and_fastener_components_preserved": true,
+      "party_diamond_removed": true,
+      "state_crest_mesh_pieces": 6,
+      "images_packed": true
+    }
+  ],
+  "original_crown_vs_visor_surface_crossings_male": 141,
+  "party_emblem_height_cm": 3.2,
+  "party_state_emblem_source_sha256": "41911696a2ac43f9ade65bd0e2a3b0702aae53511168c144001c2e8820a45751",
+  "cap_beret_previous_sources_unchanged": true,
+  "lower_welt_pockets": {
+    "symmetric": true,
+    "horizontal": true,
+    "dart_end_y_max": 245,
+    "pocket_y_min": 256,
+    "dart_clearance_design_units": 11,
+    "pocket_x_spans": [
+      [
+        79,
+        94
+      ],
+      [
+        106,
+        121
+      ]
+    ],
+    "placket_x": 102
+  },
+  "native_compiler_executed": false,
+  "game_executed": false
+}
