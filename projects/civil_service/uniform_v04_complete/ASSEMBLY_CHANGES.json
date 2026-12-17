@@ -1,0 +1,138 @@
+{
+  "base_commit": "b9c208a36d17e3b876173ffda0ac781f41c3e62f",
+  "female_fit_and_alignment_commit": "4213c0dfca123e931d697ca1eab34d64a324f25a",
+  "female_mesh_replacements": [
+    "modelsrc/female_01/fg/armband.smd",
+    "modelsrc/female_01/gestapo/armband.smd",
+    "modelsrc/female_01/komitet/armband.smd",
+    "modelsrc/female_01/orpo/armband.smd",
+    "modelsrc/female_02/fg/armband.smd",
+    "modelsrc/female_02/gestapo/armband.smd",
+    "modelsrc/female_02/komitet/armband.smd",
+    "modelsrc/female_02/orpo/armband.smd",
+    "modelsrc/female_03/fg/armband.smd",
+    "modelsrc/female_03/gestapo/armband.smd",
+    "modelsrc/female_03/komitet/armband.smd",
+    "modelsrc/female_03/orpo/armband.smd",
+    "modelsrc/female_04/fg/armband.smd",
+    "modelsrc/female_04/gestapo/armband.smd",
+    "modelsrc/female_04/komitet/armband.smd",
+    "modelsrc/female_04/orpo/armband.smd",
+    "modelsrc/female_06/fg/armband.smd",
+    "modelsrc/female_06/gestapo/armband.smd",
+    "modelsrc/female_06/komitet/armband.smd",
+    "modelsrc/female_06/orpo/armband.smd",
+    "modelsrc/female_07/fg/armband.smd",
+    "modelsrc/female_07/gestapo/armband.smd",
+    "modelsrc/female_07/komitet/armband.smd",
+    "modelsrc/female_07/orpo/armband.smd",
+    "modelsrc/female_fang/fg/armband.smd",
+    "modelsrc/female_fang/gestapo/armband.smd",
+    "modelsrc/female_fang/komitet/armband.smd",
+    "modelsrc/female_fang/orpo/armband.smd",
+    "modelsrc/female_hawke/fg/armband.smd",
+    "modelsrc/female_hawke/gestapo/armband.smd",
+    "modelsrc/female_hawke/komitet/armband.smd",
+    "modelsrc/female_hawke/orpo/armband.smd",
+    "modelsrc/female_rochelle/fg/armband.smd",
+    "modelsrc/female_rochelle/gestapo/armband.smd",
+    "modelsrc/female_rochelle/komitet/armband.smd",
+    "modelsrc/female_rochelle/orpo/armband.smd",
+    "modelsrc/female_wraith/fg/armband.smd",
+    "modelsrc/female_wraith/gestapo/armband.smd",
+    "modelsrc/female_wraith/komitet/armband.smd",
+    "modelsrc/female_wraith/orpo/armband.smd",
+    "modelsrc/female_zoey/fg/armband.smd",
+    "modelsrc/female_zoey/gestapo/armband.smd",
+    "modelsrc/female_zoey/komitet/armband.smd",
+    "modelsrc/female_zoey/orpo/armband.smd"
+  ],
+  "party_removal_changes": [
+    {
+      "model": "female_01",
+      "qc": "modelsrc/female_01/party/civil_service_female_01_party.qc",
+      "added_armband_index": 2,
+      "previous_indices_unchanged": true
+    },
+    {
+      "model": "female_02",
+      "qc": "modelsrc/female_02/party/civil_service_female_02_party.qc",
+      "added_armband_index": 2,
+      "previous_indices_unchanged": true
+    },
+    {
+      "model": "female_03",
+      "qc": "modelsrc/female_03/party/civil_service_female_03_party.qc",
+      "added_armband_index": 2,
+      "previous_indices_unchanged": true
+    },
+    {
+      "model": "female_04",
+      "qc": "modelsrc/female_04/party/civil_service_female_04_party.qc",
+      "added_armband_index": 2,
+      "previous_indices_unchanged": true
+    },
+    {
+      "model": "female_06",
+      "qc": "modelsrc/female_06/party/civil_service_female_06_party.qc",
+      "added_armband_index": 2,
+      "previous_indices_unchanged": true
+    },
+    {
+      "model": "female_07",
+      "qc": "modelsrc/female_07/party/civil_service_female_07_party.qc",
+      "added_armband_index": 2,
+      "previous_indices_unchanged": true
+    },
+    {
+      "model": "female_fang",
+      "qc": "modelsrc/female_fang/party/civil_service_female_fang_party.qc",
+      "added_armband_index": 2,
+      "previous_indices_unchanged": true
+    },
+    {
+      "model": "female_hawke",
+      "qc": "modelsrc/female_hawke/party/civil_service_female_hawke_party.qc",
+      "added_armband_index": 2,
+      "previous_indices_unchanged": true
+    },
+    {
+      "model": "female_rochelle",
+      "qc": "modelsrc/female_rochelle/party/civil_service_female_rochelle_party.qc",
+      "added_armband_index": 2,
+      "previous_indices_unchanged": true
+    },
+    {
+      "model": "female_wraith",
+      "qc": "modelsrc/female_wraith/party/civil_service_female_wraith_party.qc",
+      "added_armband_index": 2,
+      "previous_indices_unchanged": true
+    },
+    {
+      "model": "female_zoey",
+      "qc": "modelsrc/female_zoey/party/civil_service_female_zoey_party.qc",
+      "added_armband_index": 2,
+      "previous_indices_unchanged": true
+    },
+    {
+      "model": "male_04",
+      "qc": "modelsrc/male_04/party/civil_service_male_04_party.qc",
+      "added_armband_index": 2,
+      "previous_indices_unchanged": true
+    },
+    {
+      "model": "male_07",
+      "qc": "modelsrc/male_07/party/civil_service_male_07_party.qc",
+      "added_armband_index": 2,
+      "previous_indices_unchanged": true
+    },
+    {
+      "model": "male_09",
+      "qc": "modelsrc/male_09/party/civil_service_male_09_party.qc",
+      "added_armband_index": 2,
+      "previous_indices_unchanged": true
+    }
+  ],
+  "geometry_outside_44_female_government_armbands_unchanged": true,
+  "historical_versions_untouched": true
+}
