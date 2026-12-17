@@ -1,0 +1,182 @@
+{
+  "status": "PASS_V09_INCLINATION_WITH_VERTICAL_TRANSLATION_ONLY",
+  "method": "Independent ray-sampled centerline profiles and triangle-center surface distances against packed V09 source; V10 measured for comparison. Angle is a regression on the curved centerline, not an absolute design specification.",
+  "records": [
+    {
+      "sex": "male",
+      "V09": {
+        "centerline_points_yz": [
+          [
+            -4.9,
+            70.26283264160156
+          ],
+          [
+            -5.0,
+            70.11485290527344
+          ],
+          [
+            -5.1,
+            69.97356414794922
+          ],
+          [
+            -5.2,
+            69.83783721923828
+          ],
+          [
+            -5.3,
+            69.70736694335938
+          ]
+        ],
+        "fitted_slope_dz_dy": 1.3879470825194768,
+        "fitted_inclination_degrees": 54.22768140037256
+      },
+      "V10": {
+        "centerline_points_yz": [
+          [
+            -4.9,
+            70.23531341552734
+          ],
+          [
+            -5.0,
+            70.07969665527344
+          ],
+          [
+            -5.1,
+            69.92404174804688
+          ],
+          [
+            -5.2,
+            69.76840209960938
+          ],
+          [
+            -5.3,
+            69.61285400390625
+          ]
+        ],
+        "fitted_slope_dz_dy": 1.5562133789062944,
+        "fitted_inclination_degrees": 57.275791841078465
+      },
+      "V11": {
+        "centerline_points_yz": [
+          [
+            -4.9,
+            70.1828384399414
+          ],
+          [
+            -5.0,
+            70.03485107421875
+          ],
+          [
+            -5.1,
+            69.89356231689453
+          ],
+          [
+            -5.2,
+            69.75784301757812
+          ],
+          [
+            -5.3,
+            69.62736511230469
+          ]
+        ],
+        "fitted_slope_dz_dy": 1.3879547119140303,
+        "fitted_inclination_degrees": 54.227830775358555
+      },
+      "V11_rotation_relative_to_V09_centerline_degrees": 0.0001493749859946547,
+      "V11_vertical_translation_source_units": -0.08,
+      "V11_vertical_translation_mm": 2.032,
+      "independent_V09_visible_surface_samples": 1694,
+      "max_translated_surface_distance_source_units": 0.00028193951584398746,
+      "max_centerline_translation_error_source_units": 5.798339843751665e-06,
+      "sampling_region": "Front working surface, outside the two hidden attachment rows; original surface including thickness is tested, not just a declared transform."
+    },
+    {
+      "sex": "female",
+      "V09": {
+        "centerline_points_yz": [
+          [
+            -5.488000000000001,
+            67.37640380859375
+          ],
+          [
+            -5.6000000000000005,
+            67.23089599609375
+          ],
+          [
+            -5.712,
+            67.09109497070312
+          ],
+          [
+            -5.824000000000001,
+            66.95643615722656
+          ],
+          [
+            -5.936,
+            66.82669067382812
+          ]
+        ],
+        "fitted_slope_dz_dy": 1.226684025355786,
+        "fitted_inclination_degrees": 50.81287946330487
+      },
+      "V10": {
+        "centerline_points_yz": [
+          [
+            -5.488000000000001,
+            67.36834716796875
+          ],
+          [
+            -5.6000000000000005,
+            67.21269226074219
+          ],
+          [
+            -5.712,
+            67.0569839477539
+          ],
+          [
+            -5.824000000000001,
+            66.90128326416016
+          ],
+          [
+            -5.936,
+            66.74565887451172
+          ]
+        ],
+        "fitted_slope_dz_dy": 1.3899871281215532,
+        "fitted_inclination_degrees": 54.267584733606654
+      },
+      "V11": {
+        "centerline_points_yz": [
+          [
+            -5.488000000000001,
+            67.29640197753906
+          ],
+          [
+            -5.6000000000000005,
+            67.15089416503906
+          ],
+          [
+            -5.712,
+            67.01109313964844
+          ],
+          [
+            -5.824000000000001,
+            66.8764419555664
+          ],
+          [
+            -5.936,
+            66.74669647216797
+          ]
+        ],
+        "fitted_slope_dz_dy": 1.226663589477602,
+        "fitted_inclination_degrees": 50.812411991676726
+      },
+      "V11_rotation_relative_to_V09_centerline_degrees": 0.00046747162814142484,
+      "V11_vertical_translation_source_units": -0.08,
+      "V11_vertical_translation_mm": 2.032,
+      "independent_V09_visible_surface_samples": 5397,
+      "max_translated_surface_distance_source_units": 0.00015379795513581485,
+      "max_centerline_translation_error_source_units": 5.798339843751665e-06,
+      "sampling_region": "Front working surface, outside the two hidden attachment rows; original surface including thickness is tested, not just a declared transform."
+    }
+  ]
+}
