@@ -1,0 +1,20 @@
+{
+  "user_remark": "Лишняя полоса под ремешком. Не добавлять фантомные полосы/накладки при исправлении геометрии. В целом форма V07 починена.",
+  "diagnosis": "Object-ID render: apparent lower extra stripe is exposed unified cloth shell below the sole chinstrap, plus cast shadow; not a separate duplicate strap object.",
+  "allowed_scope": [
+    "existing visor rear attachment only: close exposed step beneath the unchanged single strap",
+    "no new objects; strap, crown, insignia, hardware, heads unchanged; front outer visor edge pinned"
+  ],
+  "forbidden": [
+    "new decorative strips",
+    "new overlays",
+    "unrequested silhouette changes"
+  ],
+  "status": "implemented_without_new_objects",
+  "resolved_scope": [
+    "existing visor rear attachment only: close exposed step beneath the unchanged single strap",
+    "no new objects; strap, crown, insignia, hardware, heads unchanged; front outer visor edge pinned"
+  ],
+  "earlier_proposal_rejected": "Moving strap lower created intersections in tests. Rejected before publication; accepted strap kept byte-coordinate-identical.",
+  "final_fix": "Only the rear root of the existing visor changed. The accepted strap, shell, insignia, hardware and heads remain unchanged."
+}
