@@ -1,0 +1,67 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "sex": "male",
+      "unchanged_head_crown_and_seam_meshes": [
+        "male04_head",
+        "C_ru_field_tailored_crown",
+        "C_ru_field_top_seam",
+        "C_ru_field_turned_top_join",
+        "C_ru_field_vertical_panel_stitch",
+        "C_ru_field_vertical_panel_stitch.001",
+        "C_ru_field_vertical_panel_stitch.002",
+        "C_ru_field_stitched_vent",
+        "C_ru_field_vent_shadow",
+        "C_ru_field_stitched_vent.001",
+        "C_ru_field_vent_shadow.001"
+      ],
+      "central_visor_length_and_height_preserved": true,
+      "new_transverse_camber_centre_above_sides": true,
+      "lowered_side_vs_centre_cm": [
+        0.19812744140625,
+        0.19812744140625
+      ],
+      "leather_band_continuous_quads": 96,
+      "rear_lap_joint_present": true,
+      "evaluated_bill_band_vs_head_crossings": {
+        "C_ru_field_curved_bill": 0,
+        "C_ru_field_lower_facing": 0
+      }
+    },
+    {
+      "sex": "female",
+      "unchanged_head_crown_and_seam_meshes": [
+        "female01_head",
+        "C_ru_field_tailored_crown",
+        "C_ru_field_top_seam",
+        "C_ru_field_turned_top_join",
+        "C_ru_field_vertical_panel_stitch",
+        "C_ru_field_vertical_panel_stitch.001",
+        "C_ru_field_vertical_panel_stitch.002",
+        "C_ru_field_stitched_vent",
+        "C_ru_field_vent_shadow",
+        "C_ru_field_stitched_vent.001",
+        "C_ru_field_vent_shadow.001"
+      ],
+      "central_visor_length_and_height_preserved": true,
+      "new_transverse_camber_centre_above_sides": true,
+      "lowered_side_vs_centre_cm": [
+        0.19812744140625,
+        0.19812744140625
+      ],
+      "leather_band_continuous_quads": 96,
+      "rear_lap_joint_present": true,
+      "evaluated_bill_band_vs_head_crossings": {
+        "C_ru_field_curved_bill": 0,
+        "C_ru_field_lower_facing": 0
+      }
+    }
+  ],
+  "source_smd_count": 10,
+  "packed_blend_count": 10,
+  "render_count": 20,
+  "party_design": "2D SVG technical flats, not skinned character meshes",
+  "native_compiler_executed": false,
+  "game_executed": false
+}
