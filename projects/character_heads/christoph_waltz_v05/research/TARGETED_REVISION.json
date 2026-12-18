@@ -1,0 +1,87 @@
+{
+  "automatic_hair_suggestion_rejected_after_render": true,
+  "rejected_automatic_hair_cm": {
+    "vault_hair": 1.5999999999999999,
+    "swept_forelock": 0.24724990853770223,
+    "temple_hair": 0.9999999999999999,
+    "occipital_hair": 1.5999999999999999
+  },
+  "hair_selection": "reduced after actual helmet-like render; not declared a correct final haircut",
+  "status": "NEW_EDITABLE_CANDIDATE_REQUIRES_VISUAL_REVIEW",
+  "rejected_joint_fit_not_applied": true,
+  "skull_correction_is_art_directed_not_measured_bone": true,
+  "skull_parameters_cm": {
+    "crown_height": 0.75,
+    "front_vault_height": -0.1,
+    "posterior_depth": 2.2,
+    "posterior_vault_height": 0.15,
+    "parietal_breadth": 0.85,
+    "lower_occiput_depth": 0.25,
+    "upper_forehead_recession": 0.05,
+    "additional_hair_envelope": 0.0
+  },
+  "hair_parameters_cm": {
+    "vault_hair": 0.55,
+    "swept_forelock": 0.45,
+    "temple_hair": 0.2,
+    "occipital_hair": 0.35
+  },
+  "face_camera_fixed": true,
+  "camera_and_photographic_hair_limits_retained": true,
+  "views": [
+    {
+      "file": "HANSLANDA_(1).jpg",
+      "weight": 1.0,
+      "projected_envelope_rms_before_model_cm": 3.059551253013334,
+      "projected_envelope_rms_after_model_cm": 1.6179758654395835,
+      "not_physical_measurement": true
+    },
+    {
+      "file": "images (2).jpeg",
+      "weight": 0.85,
+      "projected_envelope_rms_before_model_cm": 3.254562746452979,
+      "projected_envelope_rms_after_model_cm": 1.8873064835289473,
+      "not_physical_measurement": true
+    },
+    {
+      "file": "Landa_cinema_closeup.jpg",
+      "weight": 1.3,
+      "projected_envelope_rms_before_model_cm": 3.3221256358421876,
+      "projected_envelope_rms_after_model_cm": 1.641675674829333,
+      "not_physical_measurement": true
+    },
+    {
+      "file": "ear_side_observation.jpg",
+      "weight": 0.12,
+      "projected_envelope_rms_before_model_cm": 3.7981978435998727,
+      "projected_envelope_rms_after_model_cm": 2.457923199302762,
+      "not_physical_measurement": true
+    }
+  ],
+  "protected_vertices": 10032,
+  "core_face_max_displacement_cm": 0.0,
+  "head_bounds_before_cm": [
+    [
+      -8.21950626373291,
+      -7.898702144622803,
+      -6.0
+    ],
+    [
+      8.219400405883789,
+      8.489945411682129,
+      21.796566009521484
+    ]
+  ],
+  "head_bounds_after_cm": [
+    [
+      -8.448860801939441,
+      -7.898702144622803,
+      -6.0
+    ],
+    [
+      8.440837466853884,
+      10.90219716159194,
+      22.567585455241236
+    ]
+  ]
+}
