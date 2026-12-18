@@ -1,0 +1,31 @@
+{
+  "status": "IMPROVED_PRINT_CANDIDATE_NOT_IDEAL_ACCEPTANCE",
+  "user_requirement_closed": false,
+  "native_compiled": false,
+  "native_gmod_tested": false,
+  "women": 11,
+  "departments": ["fg", "orpo", "gestapo", "komitet", "party"],
+  "poses": ["rest", "elbow", "raised"],
+  "current_pose_images": 165,
+  "current_department_pose_sheets": 15,
+  "all15_current_sheets_visually_inspected": true,
+  "main_fg_three_pose_review_presented": true,
+  "observations": [
+    "FG source print deskewed about 4.50 degrees; old oblique print placement visibly improved in shown side view.",
+    "All55 female-only runtime material bindings prepared; government44 original geometry, weights and UV exact; PARTY11 original geometry/weights exact with separate continuous angular print UV.",
+    "Current PARTY side-print duplication no longer visible in inspected final33 diagnostic views after seam unwrap before UV clamping.",
+    "Printed designs remain attached to the bands; no separate floating geometry created.",
+    "Residual pose-dependent shear and changing apparent proportions remain, especially PARTY in strong elbow/raised poses; several government labels retain small local curvature/tilt. This does NOT satisfy a claim of ideal appearance for every department/woman/pose.",
+    "Only one side camera and three procedural diagnostic poses checked; arbitrary views, full animation sweeps and native Source/GMod still unverified.",
+    "Background fabric UV/RGB outside the replacement mask preserved for government44; original flat red PARTY background retained.",
+    "Jagged cropped garment silhouettes on these fragment renders are render-only filtering; source garment meshes were not cut."
+  ],
+  "rejected_trials": [
+    "small isotropic planar glyph: too small/flattened in raised pose",
+    "direct government UV projection: altered cloth texture mapping, superseded by original-UV baking",
+    "PARTY legacy-UV bake: overlapping atlas caused narrow side duplicate on some women",
+    "PARTY per-vertex hemisphere UV cut: interpolating across the cut produced side artifacts",
+    "stale texture decode previews: fixed both render helpers to key decoded texture by path AND VTF mtime_ns; affected final images regenerated"
+  ],
+  "next_required": "Stabilise the actual deforming print region and evaluate landmark axes/proportions across more poses/views without recreating band/garment clipping. Do not mark the user's ideal-upright-symbol requirement as complete."
+}

@@ -1,0 +1,2287 @@
+{
+  "artwork": [
+    {
+      "department": "fg",
+      "source_box": [
+        670,
+        246,
+        940,
+        576
+      ],
+      "source_deskew_degrees_CCW": 4.497077387807375,
+      "upright_art_aspect": 0.8369230769230769,
+      "physical_emblem_width_height_su": [
+        1.7191406249999999,
+        4.524609375
+      ],
+      "separate_female_material": "models/gr/uniform_fix03/female_bands/fg_female_upright"
+    },
+    {
+      "department": "orpo",
+      "source_box": [
+        681,
+        242,
+        929,
+        580
+      ],
+      "source_deskew_degrees_CCW": 0.0,
+      "upright_art_aspect": 0.7337278106508875,
+      "physical_emblem_width_height_su": [
+        1.5790624999999998,
+        4.6342968749999995
+      ],
+      "separate_female_material": "models/gr/uniform_fix03/female_bands/orpo_female_upright"
+    },
+    {
+      "department": "gestapo",
+      "source_box": [
+        665,
+        242,
+        910,
+        618
+      ],
+      "source_deskew_degrees_CCW": 0.0,
+      "upright_art_aspect": 0.651595744680851,
+      "physical_emblem_width_height_su": [
+        1.5599609374999999,
+        5.1553125
+      ],
+      "separate_female_material": "models/gr/uniform_fix03/female_bands/gestapo_female_upright"
+    },
+    {
+      "department": "komitet",
+      "source_box": [
+        665,
+        253,
+        943,
+        618
+      ],
+      "source_deskew_degrees_CCW": 0.0,
+      "upright_art_aspect": 0.7616438356164383,
+      "physical_emblem_width_height_su": [
+        1.770078125,
+        5.0044921874999995
+      ],
+      "separate_female_material": "models/gr/uniform_fix03/female_bands/komitet_female_upright"
+    },
+    {
+      "department": "party",
+      "source_box": [
+        423,
+        107,
+        1625,
+        917
+      ],
+      "source_deskew_degrees_CCW": 0.0,
+      "upright_art_aspect": 1.4839506172839507,
+      "physical_emblem_width_height_su": [
+        2.08,
+        3.55
+      ],
+      "separate_female_material": "models/gr/uniform_fix03/female_bands/party_female_upright"
+    }
+  ],
+  "meshes": [
+    {
+      "model": "female_01",
+      "department": "fg",
+      "centre_along_upperarm_su": 4.5644955020248075,
+      "UV_scale_per_su": [
+        0.2851624630765735,
+        0.1295001295001295
+      ],
+      "horizontal_in_native_bind": [
+        -0.0,
+        -0.9999307082940512,
+        0.011771941664693936
+      ],
+      "vertical_in_native_bind": [
+        0.5530428937159874,
+        0.009807825944344086,
+        0.8330950511559245
+      ],
+      "geometry_and_weights_not_edited": true,
+      "three_pose_residual_UV_shear_correction": [
+        0.057941673530665934,
+        -0.04612010515949375
+      ],
+      "per_pose_shear_samples": [
+        [
+          -0.022316713036959278,
+          -0.024086862569948974
+        ],
+        [
+          0.09807086681447855,
+          -0.01866433976525331
+        ],
+        [
+          0.09807086681447855,
+          -0.09560911314327897
+        ]
+      ],
+      "front_vertex_corners": 24300,
+      "status": "UV_TRIAL_PENDING_POSED_RENDER"
+    },
+    {
+      "model": "female_01",
+      "department": "orpo",
+      "centre_along_upperarm_su": 4.5644955020248075,
+      "UV_scale_per_su": [
+        0.27211557490599647,
+        0.12643503767764125
+      ],
+      "horizontal_in_native_bind": [
+        -0.0,
+        -0.9999307082940512,
+        0.011771941664693936
+      ],
+      "vertical_in_native_bind": [
+        0.5530428937159874,
+        0.009807825944344086,
+        0.8330950511559245
+      ],
+      "geometry_and_weights_not_edited": true,
+      "three_pose_residual_UV_shear_correction": [
+        0.05802585974030211,
+        -0.04820927226485942
+      ],
+      "per_pose_shear_samples": [
+        [
+          -0.021822965629142058,
+          -0.025400739582739446
+        ],
+        [
+          0.09795027242502419,
+          -0.019458815426619546
+        ],
+        [
+          0.09795027242502419,
+          -0.09976826178521926
+        ]
+      ],
+      "front_vertex_corners": 24300,
+      "status": "UV_TRIAL_PENDING_POSED_RENDER"
+    },
+    {
+      "model": "female_01",
+      "department": "gestapo",
+      "centre_along_upperarm_su": 4.5644955020248075,
+      "UV_scale_per_su": [
+        0.24477275572805812,
+        0.11365702855064558
+      ],
+      "horizontal_in_native_bind": [
+        -0.0,
+        -0.9999307082940512,
+        0.011771941664693936
+      ],
+      "vertical_in_native_bind": [
+        0.5530428937159874,
+        0.009807825944344086,
+        0.8330950511559245
+      ],
+      "geometry_and_weights_not_edited": true,
+      "three_pose_residual_UV_shear_correction": [
+        0.05578794419732489,
+        -0.056265950831397626
+      ],
+      "per_pose_shear_samples": [
+        [
+          -0.021831886140868444,
+          -0.029160861008767327
+        ],
+        [
+          0.09459785936642155,
+          -0.023763043347816176
+        ],
+        [
+          0.09459785936642155,
+          -0.11587394813760936
+        ]
+      ],
+      "front_vertex_corners": 24300,
+      "status": "UV_TRIAL_PENDING_POSED_RENDER"
+    },
+    {
+      "model": "female_01",
+      "department": "komitet",
+      "centre_along_upperarm_su": 4.5644955020248075,
+      "UV_scale_per_su": [
+        0.25212958467581764,
+        0.1170823088631308
+      ],
+      "horizontal_in_native_bind": [
+        -0.0,
+        -0.9999307082940512,
+        0.011771941664693936
+      ],
+      "vertical_in_native_bind": [
+        0.5530428937159874,
+        0.009807825944344086,
+        0.8330950511559245
+      ],
+      "geometry_and_weights_not_edited": true,
+      "three_pose_residual_UV_shear_correction": [
+        0.05458936501915238,
+        -0.05345601008145984
+      ],
+      "per_pose_shear_samples": [
+        [
+          -0.02181706918910825,
+          -0.028544914750084156
+        ],
+        [
+          0.0927925821232827,
+          -0.022016898236892738
+        ],
+        [
+          0.0927925821232827,
+          -0.10980621725740261
+        ]
+      ],
+      "front_vertex_corners": 24300,
+      "status": "UV_TRIAL_PENDING_POSED_RENDER"
+    },
+    {
+      "model": "female_01",
+      "department": "party",
+      "centre_along_upperarm_su": 6.759015082573658,
+      "UV_scale_per_su": [
+        0.3849909855769231,
+        0.1521236795774648
+      ],
+      "horizontal_in_native_bind": [
+        0.0,
+        0.9999307082940512,
+        -0.011771941664693936
+      ],
+      "vertical_in_native_bind": [
+        0.5530428937159874,
+        0.009807825944344086,
+        0.8330950511559245
+      ],
+      "geometry_and_weights_not_edited": true,
+      "three_pose_residual_UV_shear_correction": [
+        -0.13632314997639738,
+        0.00780353120533626
+      ],
+      "per_pose_shear_samples": [
+        [
+          0.0255711847070325,
+          0.011408382526396102
+        ],
+        [
+          -0.21727031731811233,
+          -0.01779424735248935
+        ],
+        [
+          -0.21727031731811233,
+          0.029796458442102026
+        ]
+      ],
+      "front_vertex_corners": 4170,
+      "status": "UV_TRIAL_PENDING_POSED_RENDER"
+    },
+    {
+      "model": "female_02",
+      "department": "fg",
+      "centre_along_upperarm_su": 4.564494032837131,
+      "UV_scale_per_su": [
+        0.2851624630765735,
+        0.1295001295001295
+      ],
+      "horizontal_in_native_bind": [
+        -8.673617379884035e-19,
+        -0.999930710469538,
+        0.01177175687335493
+      ],
+      "vertical_in_native_bind": [
+        0.5530420009305257,
+        0.00980767896117628,
+        0.8330956455534713
+      ],
+      "geometry_and_weights_not_edited": true,
+      "three_pose_residual_UV_shear_correction": [
+        0.057935551364395176,
+        -0.04612247136035821
+      ],
+      "per_pose_shear_samples": [
+        [
+          -0.02231636353192335,
+          -0.024087082819573474
+        ],
+        [
+          0.09806150881255445,
+          -0.018668095639429477
+        ],
+        [
+          0.09806150881255445,
+          -0.09561223562207165
+        ]
+      ],
+      "front_vertex_corners": 24300,
+      "status": "UV_TRIAL_PENDING_POSED_RENDER"
+    },
+    {
+      "model": "female_02",
+      "department": "orpo",
+      "centre_along_upperarm_su": 4.564494032837131,
+      "UV_scale_per_su": [
+        0.27211557490599647,
+        0.12643503767764125
+      ],
+      "horizontal_in_native_bind": [
+        -8.673617379884035e-19,
+        -0.999930710469538,
+        0.01177175687335493
+      ],
+      "vertical_in_native_bind": [
+        0.5530420009305257,
+        0.00980767896117628,
+        0.8330956455534713
+      ],
+      "geometry_and_weights_not_edited": true,
+      "three_pose_residual_UV_shear_correction": [
+        0.05802046534710603,
+        -0.04821128436757271
+      ],
+      "per_pose_shear_samples": [
+        [
+          -0.021822627167356657,
+          -0.025400955059643564
+        ],
+        [
+          0.09794201160433737,
+          -0.019461939956458608
+        ],
+        [
+          0.09794201160433737,
+          -0.09977095808661594
+        ]
+      ],
+      "front_vertex_corners": 24300,
+      "status": "UV_TRIAL_PENDING_POSED_RENDER"
+    },
+    {
+      "model": "female_02",
+      "department": "gestapo",
+      "centre_along_upperarm_su": 4.564494032837131,
+      "UV_scale_per_su": [
+        0.24477275572805812,
+        0.11365702855064558
+      ],
+      "horizontal_in_native_bind": [
+        -8.673617379884035e-19,
+        -0.999930710469538,
+        0.01177175687335493
+      ],
+      "vertical_in_native_bind": [
+        0.5530420009305257,
+        0.00980767896117628,
+        0.8330956455534713
+      ],
+      "geometry_and_weights_not_edited": true,
+      "three_pose_residual_UV_shear_correction": [
+        0.05578437909871679,
+        -0.05626843292764342
+      ],
+      "per_pose_shear_samples": [
+        [
+          -0.02183154910271832,
+          -0.029161071799987916
+        ],
+        [
+          0.09459234319943434,
+          -0.023765350817419623
+        ],
+        [
+          0.09459234319943434,
+          -0.11587887616552273
+        ]
+      ],
+      "front_vertex_corners": 24300,
+      "status": "UV_TRIAL_PENDING_POSED_RENDER"
+    },
+    {
+      "model": "female_02",
+      "department": "komitet",
+      "centre_along_upperarm_su": 4.564494032837131,
+      "UV_scale_per_su": [
+        0.25212958467581764,
+        0.1170823088631308
+      ],
+      "horizontal_in_native_bind": [
+        -8.673617379884035e-19,
+        -0.999930710469538,
+        0.01177175687335493
+      ],
+      "vertical_in_native_bind": [
+        0.5530420009305257,
+        0.00980767896117628,
+        0.8330956455534713
+      ],
+      "geometry_and_weights_not_edited": true,
+      "three_pose_residual_UV_shear_correction": [
+        0.05458561383561433,
+        -0.05345888832770932
+      ],
+      "per_pose_shear_samples": [
+        [
+          -0.021816728868351242,
+          -0.0285451453196022
+        ],
+        [
+          0.09278678518759713,
+          -0.022019601665781936
+        ],
+        [
+          0.09278678518759713,
+          -0.10981191799774384
+        ]
+      ],
+      "front_vertex_corners": 24300,
+      "status": "UV_TRIAL_PENDING_POSED_RENDER"
+    },
+    {
+      "model": "female_02",
+      "department": "party",
+      "centre_along_upperarm_su": 6.7590155578066575,
+      "UV_scale_per_su": [
+        0.3849909855769231,
+        0.1521236795774648
+      ],
+      "horizontal_in_native_bind": [
+        8.673617379884035e-19,
+        0.999930710469538,
+        -0.01177175687335493
+      ],
+      "vertical_in_native_bind": [
+        0.5530420009305257,
+        0.00980767896117628,
+        0.8330956455534713
+      ],
+      "geometry_and_weights_not_edited": true,
+      "three_pose_residual_UV_shear_correction": [
+        -0.1363236703357548,
+        0.007804401101527897
+      ],
+      "per_pose_shear_samples": [
+        [
+          0.025570778056742086,
+          0.011408936415674014
+        ],
+        [
+          -0.2172708945320032,
+          -0.01779357645345052
+        ],
+        [
+          -0.2172708945320032,
+          0.029797843342360197
+        ]
+      ],
+      "front_vertex_corners": 4170,
+      "status": "UV_TRIAL_PENDING_POSED_RENDER"
+    },
+    {
+      "model": "female_03",
+      "department": "fg",
+      "centre_along_upperarm_su": 4.564494032837131,
+      "UV_scale_per_su": [
+        0.2851624630765735,
+        0.1295001295001295
+      ],
+      "horizontal_in_native_bind": [
+        -8.673617379884035e-19,
+        -0.999930710469538,
+        0.01177175687335493
+      ],
+      "vertical_in_native_bind": [
+        0.5530420009305257,
+        0.00980767896117628,
+        0.8330956455534713
+      ],
+      "geometry_and_weights_not_edited": true,
+      "three_pose_residual_UV_shear_correction": [
+        0.057935551364395176,
+        -0.04612247136035821
+      ],
+      "per_pose_shear_samples": [
+        [
+          -0.02231636353192335,
+          -0.024087082819573474
+        ],
+        [
+          0.09806150881255445,
+          -0.018668095639429477
+        ],
+        [
+          0.09806150881255445,
+          -0.09561223562207165
+        ]
+      ],
+      "front_vertex_corners": 24300,
+      "status": "UV_TRIAL_PENDING_POSED_RENDER"
+    },
+    {
+      "model": "female_03",
+      "department": "orpo",
+      "centre_along_upperarm_su": 4.564494032837131,
+      "UV_scale_per_su": [
+        0.27211557490599647,
+        0.12643503767764125
+      ],
+      "horizontal_in_native_bind": [
+        -8.673617379884035e-19,
+        -0.999930710469538,
+        0.01177175687335493
+      ],
+      "vertical_in_native_bind": [
+        0.5530420009305257,
+        0.00980767896117628,
+        0.8330956455534713
+      ],
+      "geometry_and_weights_not_edited": true,
+      "three_pose_residual_UV_shear_correction": [
+        0.05802046534710603,
+        -0.04821128436757271
+      ],
+      "per_pose_shear_samples": [
+        [
+          -0.021822627167356657,
+          -0.025400955059643564
+        ],
+        [
+          0.09794201160433737,
+          -0.019461939956458608
+        ],
+        [
+          0.09794201160433737,
+          -0.09977095808661594
+        ]
+      ],
+      "front_vertex_corners": 24300,
+      "status": "UV_TRIAL_PENDING_POSED_RENDER"
+    },
+    {
+      "model": "female_03",
+      "department": "gestapo",
+      "centre_along_upperarm_su": 4.564494032837131,
+      "UV_scale_per_su": [
+        0.24477275572805812,
+        0.11365702855064558
+      ],
+      "horizontal_in_native_bind": [
+        -8.673617379884035e-19,
+        -0.999930710469538,
+        0.01177175687335493
+      ],
+      "vertical_in_native_bind": [
+        0.5530420009305257,
+        0.00980767896117628,
+        0.8330956455534713
+      ],
+      "geometry_and_weights_not_edited": true,
+      "three_pose_residual_UV_shear_correction": [
+        0.05578437909871679,
+        -0.05626843292764342
+      ],
+      "per_pose_shear_samples": [
+        [
+          -0.02183154910271832,
+          -0.029161071799987916
+        ],
+        [
+          0.09459234319943434,
+          -0.023765350817419623
+        ],
+        [
+          0.09459234319943434,
+          -0.11587887616552273
+        ]
+      ],
+      "front_vertex_corners": 24300,
+      "status": "UV_TRIAL_PENDING_POSED_RENDER"
+    },
+    {
+      "model": "female_03",
+      "department": "komitet",
+      "centre_along_upperarm_su": 4.564494032837131,
+      "UV_scale_per_su": [
+        0.25212958467581764,
+        0.1170823088631308
+      ],
+      "horizontal_in_native_bind": [
+        -8.673617379884035e-19,
+        -0.999930710469538,
+        0.01177175687335493
+      ],
+      "vertical_in_native_bind": [
+        0.5530420009305257,
+        0.00980767896117628,
+        0.8330956455534713
+      ],
+      "geometry_and_weights_not_edited": true,
+      "three_pose_residual_UV_shear_correction": [
+        0.05458561383561433,
+        -0.05345888832770932
+      ],
+      "per_pose_shear_samples": [
+        [
+          -0.021816728868351242,
+          -0.0285451453196022
+        ],
+        [
+          0.09278678518759713,
+          -0.022019601665781936
+        ],
+        [
+          0.09278678518759713,
+          -0.10981191799774384
+        ]
+      ],
+      "front_vertex_corners": 24300,
+      "status": "UV_TRIAL_PENDING_POSED_RENDER"
+    },
+    {
+      "model": "female_03",
+      "department": "party",
+      "centre_along_upperarm_su": 6.7590155578066575,
+      "UV_scale_per_su": [
+        0.3849909855769231,
+        0.1521236795774648
+      ],
+      "horizontal_in_native_bind": [
+        8.673617379884035e-19,
+        0.999930710469538,
+        -0.01177175687335493
+      ],
+      "vertical_in_native_bind": [
+        0.5530420009305257,
+        0.00980767896117628,
+        0.8330956455534713
+      ],
+      "geometry_and_weights_not_edited": true,
+      "three_pose_residual_UV_shear_correction": [
+        -0.1363236703357548,
+        0.007804401101527897
+      ],
+      "per_pose_shear_samples": [
+        [
+          0.025570778056742086,
+          0.011408936415674014
+        ],
+        [
+          -0.2172708945320032,
+          -0.01779357645345052
+        ],
+        [
+          -0.2172708945320032,
+          0.029797843342360197
+        ]
+      ],
+      "front_vertex_corners": 4170,
+      "status": "UV_TRIAL_PENDING_POSED_RENDER"
+    },
+    {
+      "model": "female_04",
+      "department": "fg",
+      "centre_along_upperarm_su": 4.600835733811539,
+      "UV_scale_per_su": [
+        0.2851624630765735,
+        0.1295001295001295
+      ],
+      "horizontal_in_native_bind": [
+        -0.0,
+        -0.9873722474307525,
+        -0.15841731282768684
+      ],
+      "vertical_in_native_bind": [
+        0.5367371968531228,
+        -0.1336645249941012,
+        0.8330948182964251
+      ],
+      "geometry_and_weights_not_edited": true,
+      "three_pose_residual_UV_shear_correction": [
+        0.3,
+        -0.09097444264300729
+      ],
+      "per_pose_shear_samples": [
+        [
+          0.30413995386547615,
+          -0.0815735923890451
+        ],
+        [
+          0.4633254207798563,
+          -0.06695082613841619
+        ],
+        [
+          0.4633254207798563,
+          -0.12439890940156055
+        ]
+      ],
+      "front_vertex_corners": 24300,
+      "status": "UV_TRIAL_PENDING_POSED_RENDER"
+    },
+    {
+      "model": "female_04",
+      "department": "orpo",
+      "centre_along_upperarm_su": 4.600835733811539,
+      "UV_scale_per_su": [
+        0.27211557490599647,
+        0.12643503767764125
+      ],
+      "horizontal_in_native_bind": [
+        -0.0,
+        -0.9873722474307525,
+        -0.15841731282768684
+      ],
+      "vertical_in_native_bind": [
+        0.5367371968531228,
+        -0.1336645249941012,
+        0.8330948182964251
+      ],
+      "geometry_and_weights_not_edited": true,
+      "three_pose_residual_UV_shear_correction": [
+        0.3,
+        -0.09477999115170177
+      ],
+      "per_pose_shear_samples": [
+        [
+          0.29706944186019424,
+          -0.08379690474387289
+        ],
+        [
+          0.4499521909329857,
+          -0.06904261305886006
+        ],
+        [
+          0.4499521909329857,
+          -0.1315004556523724
+        ]
+      ],
+      "front_vertex_corners": 24300,
+      "status": "UV_TRIAL_PENDING_POSED_RENDER"
+    },
+    {
+      "model": "female_04",
+      "department": "gestapo",
+      "centre_along_upperarm_su": 4.600835733811539,
+      "UV_scale_per_su": [
+        0.24477275572805812,
+        0.11365702855064558
+      ],
+      "horizontal_in_native_bind": [
+        -0.0,
+        -0.9873722474307525,
+        -0.15841731282768684
+      ],
+      "vertical_in_native_bind": [
+        0.5367371968531228,
+        -0.1336645249941012,
+        0.8330948182964251
+      ],
+      "geometry_and_weights_not_edited": true,
+      "three_pose_residual_UV_shear_correction": [
+        0.3,
+        -0.08795786717828184
+      ],
+      "per_pose_shear_samples": [
+        [
+          0.2977763756562296,
+          -0.08225308503239248
+        ],
+        [
+          0.4317673357291982,
+          -0.062075866299801545
+        ],
+        [
+          0.4317673357291982,
+          -0.1195446502026515
+        ]
+      ],
+      "front_vertex_corners": 24300,
+      "status": "UV_TRIAL_PENDING_POSED_RENDER"
+    },
+    {
+      "model": "female_04",
+      "department": "komitet",
+      "centre_along_upperarm_su": 4.600835733811539,
+      "UV_scale_per_su": [
+        0.25212958467581764,
+        0.1170823088631308
+      ],
+      "horizontal_in_native_bind": [
+        -0.0,
+        -0.9873722474307525,
+        -0.15841731282768684
+      ],
+      "vertical_in_native_bind": [
+        0.5367371968531228,
+        -0.1336645249941012,
+        0.8330948182964251
+      ],
+      "geometry_and_weights_not_edited": true,
+      "three_pose_residual_UV_shear_correction": [
+        0.3,
+        -0.09023614716830684
+      ],
+      "per_pose_shear_samples": [
+        [
+          0.2975058682854969,
+          -0.08199763986065155
+        ],
+        [
+          0.43525625978684895,
+          -0.06516277237547585
+        ],
+        [
+          0.43525625978684895,
+          -0.12354802926879312
+        ]
+      ],
+      "front_vertex_corners": 24300,
+      "status": "UV_TRIAL_PENDING_POSED_RENDER"
+    },
+    {
+      "model": "female_04",
+      "department": "party",
+      "centre_along_upperarm_su": 7.307524718568961,
+      "UV_scale_per_su": [
+        0.3849909855769231,
+        0.1521236795774648
+      ],
+      "horizontal_in_native_bind": [
+        0.0,
+        0.9873722474307525,
+        0.15841731282768684
+      ],
+      "vertical_in_native_bind": [
+        0.5367371968531228,
+        -0.1336645249941012,
+        0.8330948182964251
+      ],
+      "geometry_and_weights_not_edited": true,
+      "three_pose_residual_UV_shear_correction": [
+        -0.3,
+        0.008209534975360469
+      ],
+      "per_pose_shear_samples": [
+        [
+          -0.3436990562134123,
+          0.060102236888113586
+        ],
+        [
+          -0.5548244088205171,
+          -0.026797803890094295
+        ],
+        [
+          -0.5548244088205171,
+          -0.008675828071937884
+        ]
+      ],
+      "front_vertex_corners": 4142,
+      "status": "UV_TRIAL_PENDING_POSED_RENDER"
+    },
+    {
+      "model": "female_06",
+      "department": "fg",
+      "centre_along_upperarm_su": 4.600831621438521,
+      "UV_scale_per_su": [
+        0.2851624630765735,
+        0.1295001295001295
+      ],
+      "horizontal_in_native_bind": [
+        -1.3877787807814457e-17,
+        -0.9873722474307729,
+        -0.15841731282755833
+      ],
+      "vertical_in_native_bind": [
+        0.5367371968526037,
+        -0.1336645249940451,
+        0.8330948182967685
+      ],
+      "geometry_and_weights_not_edited": true,
+      "three_pose_residual_UV_shear_correction": [
+        0.3,
+        -0.090952531021409
+      ],
+      "per_pose_shear_samples": [
+        [
+          0.30413989754232196,
+          -0.08157382634070848
+        ],
+        [
+          0.4632182190766164,
+          -0.06691701715546364
+        ],
+        [
+          0.4632182190766164,
+          -0.1243667495680549
+        ]
+      ],
+      "front_vertex_corners": 24300,
+      "status": "UV_TRIAL_PENDING_POSED_RENDER"
+    },
+    {
+      "model": "female_06",
+      "department": "orpo",
+      "centre_along_upperarm_su": 4.600831621438521,
+      "UV_scale_per_su": [
+        0.27211557490599647,
+        0.12643503767764125
+      ],
+      "horizontal_in_native_bind": [
+        -1.3877787807814457e-17,
+        -0.9873722474307729,
+        -0.15841731282755833
+      ],
+      "vertical_in_native_bind": [
+        0.5367371968526037,
+        -0.1336645249940451,
+        0.8330948182967685
+      ],
+      "geometry_and_weights_not_edited": true,
+      "three_pose_residual_UV_shear_correction": [
+        0.3,
+        -0.0947613710126125
+      ],
+      "per_pose_shear_samples": [
+        [
+          0.29706939090664125,
+          -0.08379714053901134
+        ],
+        [
+          0.44986307528421837,
+          -0.06901378949587673
+        ],
+        [
+          0.44986307528421837,
+          -0.1314731830029494
+        ]
+      ],
+      "front_vertex_corners": 24300,
+      "status": "UV_TRIAL_PENDING_POSED_RENDER"
+    },
+    {
+      "model": "female_06",
+      "department": "gestapo",
+      "centre_along_upperarm_su": 4.600831621438521,
+      "UV_scale_per_su": [
+        0.24477275572805812,
+        0.11365702855064558
+      ],
+      "horizontal_in_native_bind": [
+        -1.3877787807814457e-17,
+        -0.9873722474307729,
+        -0.15841731282755833
+      ],
+      "vertical_in_native_bind": [
+        0.5367371968526037,
+        -0.1336645249940451,
+        0.8330948182967685
+      ],
+      "geometry_and_weights_not_edited": true,
+      "three_pose_residual_UV_shear_correction": [
+        0.3,
+        -0.08794627812934079
+      ],
+      "per_pose_shear_samples": [
+        [
+          0.2977763093725463,
+          -0.08225325346151634
+        ],
+        [
+          0.4317140840069745,
+          -0.06205792196689859
+        ],
+        [
+          0.4317140840069745,
+          -0.11952765895960742
+        ]
+      ],
+      "front_vertex_corners": 24300,
+      "status": "UV_TRIAL_PENDING_POSED_RENDER"
+    },
+    {
+      "model": "female_06",
+      "department": "komitet",
+      "centre_along_upperarm_su": 4.600831621438521,
+      "UV_scale_per_su": [
+        0.25212958467581764,
+        0.1170823088631308
+      ],
+      "horizontal_in_native_bind": [
+        -1.3877787807814457e-17,
+        -0.9873722474307729,
+        -0.15841731282755833
+      ],
+      "vertical_in_native_bind": [
+        0.5367371968526037,
+        -0.1336645249940451,
+        0.8330948182967685
+      ],
+      "geometry_and_weights_not_edited": true,
+      "three_pose_residual_UV_shear_correction": [
+        0.3,
+        -0.09022281081759842
+      ],
+      "per_pose_shear_samples": [
+        [
+          0.2975057947791526,
+          -0.08199782000368701
+        ],
+        [
+          0.4351965381950299,
+          -0.06514226909759882
+        ],
+        [
+          0.4351965381950299,
+          -0.12352834335150945
+        ]
+      ],
+      "front_vertex_corners": 24300,
+      "status": "UV_TRIAL_PENDING_POSED_RENDER"
+    },
+    {
+      "model": "female_06",
+      "department": "party",
+      "centre_along_upperarm_su": 7.307518849363281,
+      "UV_scale_per_su": [
+        0.3849909855769231,
+        0.1521236795774648
+      ],
+      "horizontal_in_native_bind": [
+        1.3877787807814457e-17,
+        0.9873722474307729,
+        0.15841731282755833
+      ],
+      "vertical_in_native_bind": [
+        0.5367371968526037,
+        -0.1336645249940451,
+        0.8330948182967685
+      ],
+      "geometry_and_weights_not_edited": true,
+      "three_pose_residual_UV_shear_correction": [
+        -0.3,
+        0.00817948919882553
+      ],
+      "per_pose_shear_samples": [
+        [
+          -0.34369899414373245,
+          0.06010217092302752
+        ],
+        [
+          -0.5541128918209034,
+          -0.02684434040232547
+        ],
+        [
+          -0.5541128918209034,
+          -0.008719362924225463
+        ]
+      ],
+      "front_vertex_corners": 4142,
+      "status": "UV_TRIAL_PENDING_POSED_RENDER"
+    },
+    {
+      "model": "female_07",
+      "department": "fg",
+      "centre_along_upperarm_su": 4.600831621438521,
+      "UV_scale_per_su": [
+        0.2851624630765735,
+        0.1295001295001295
+      ],
+      "horizontal_in_native_bind": [
+        -1.3877787807814457e-17,
+        -0.9873722474307729,
+        -0.15841731282755833
+      ],
+      "vertical_in_native_bind": [
+        0.5367371968526037,
+        -0.1336645249940451,
+        0.8330948182967685
+      ],
+      "geometry_and_weights_not_edited": true,
+      "three_pose_residual_UV_shear_correction": [
+        0.3,
+        -0.090952531021409
+      ],
+      "per_pose_shear_samples": [
+        [
+          0.30413989754232196,
+          -0.08157382634070848
+        ],
+        [
+          0.4632182190766164,
+          -0.06691701715546364
+        ],
+        [
+          0.4632182190766164,
+          -0.1243667495680549
+        ]
+      ],
+      "front_vertex_corners": 24300,
+      "status": "UV_TRIAL_PENDING_POSED_RENDER"
+    },
+    {
+      "model": "female_07",
+      "department": "orpo",
+      "centre_along_upperarm_su": 4.600831621438521,
+      "UV_scale_per_su": [
+        0.27211557490599647,
+        0.12643503767764125
+      ],
+      "horizontal_in_native_bind": [
+        -1.3877787807814457e-17,
+        -0.9873722474307729,
+        -0.15841731282755833
+      ],
+      "vertical_in_native_bind": [
+        0.5367371968526037,
+        -0.1336645249940451,
+        0.8330948182967685
+      ],
+      "geometry_and_weights_not_edited": true,
+      "three_pose_residual_UV_shear_correction": [
+        0.3,
+        -0.0947613710126125
+      ],
+      "per_pose_shear_samples": [
+        [
+          0.29706939090664125,
+          -0.08379714053901134
+        ],
+        [
+          0.44986307528421837,
+          -0.06901378949587673
+        ],
+        [
+          0.44986307528421837,
+          -0.1314731830029494
+        ]
+      ],
+      "front_vertex_corners": 24300,
+      "status": "UV_TRIAL_PENDING_POSED_RENDER"
+    },
+    {
+      "model": "female_07",
+      "department": "gestapo",
+      "centre_along_upperarm_su": 4.600831621438521,
+      "UV_scale_per_su": [
+        0.24477275572805812,
+        0.11365702855064558
+      ],
+      "horizontal_in_native_bind": [
+        -1.3877787807814457e-17,
+        -0.9873722474307729,
+        -0.15841731282755833
+      ],
+      "vertical_in_native_bind": [
+        0.5367371968526037,
+        -0.1336645249940451,
+        0.8330948182967685
+      ],
+      "geometry_and_weights_not_edited": true,
+      "three_pose_residual_UV_shear_correction": [
+        0.3,
+        -0.08794627812934079
+      ],
+      "per_pose_shear_samples": [
+        [
+          0.2977763093725463,
+          -0.08225325346151634
+        ],
+        [
+          0.4317140840069745,
+          -0.06205792196689859
+        ],
+        [
+          0.4317140840069745,
+          -0.11952765895960742
+        ]
+      ],
+      "front_vertex_corners": 24300,
+      "status": "UV_TRIAL_PENDING_POSED_RENDER"
+    },
+    {
+      "model": "female_07",
+      "department": "komitet",
+      "centre_along_upperarm_su": 4.600831621438521,
+      "UV_scale_per_su": [
+        0.25212958467581764,
+        0.1170823088631308
+      ],
+      "horizontal_in_native_bind": [
+        -1.3877787807814457e-17,
+        -0.9873722474307729,
+        -0.15841731282755833
+      ],
+      "vertical_in_native_bind": [
+        0.5367371968526037,
+        -0.1336645249940451,
+        0.8330948182967685
+      ],
+      "geometry_and_weights_not_edited": true,
+      "three_pose_residual_UV_shear_correction": [
+        0.3,
+        -0.09022281081759842
+      ],
+      "per_pose_shear_samples": [
+        [
+          0.2975057947791526,
+          -0.08199782000368701
+        ],
+        [
+          0.4351965381950299,
+          -0.06514226909759882
+        ],
+        [
+          0.4351965381950299,
+          -0.12352834335150945
+        ]
+      ],
+      "front_vertex_corners": 24300,
+      "status": "UV_TRIAL_PENDING_POSED_RENDER"
+    },
+    {
+      "model": "female_07",
+      "department": "party",
+      "centre_along_upperarm_su": 7.307518849363281,
+      "UV_scale_per_su": [
+        0.3849909855769231,
+        0.1521236795774648
+      ],
+      "horizontal_in_native_bind": [
+        1.3877787807814457e-17,
+        0.9873722474307729,
+        0.15841731282755833
+      ],
+      "vertical_in_native_bind": [
+        0.5367371968526037,
+        -0.1336645249940451,
+        0.8330948182967685
+      ],
+      "geometry_and_weights_not_edited": true,
+      "three_pose_residual_UV_shear_correction": [
+        -0.3,
+        0.00817948919882553
+      ],
+      "per_pose_shear_samples": [
+        [
+          -0.34369899414373245,
+          0.06010217092302752
+        ],
+        [
+          -0.5541128918209034,
+          -0.02684434040232547
+        ],
+        [
+          -0.5541128918209034,
+          -0.008719362924225463
+        ]
+      ],
+      "front_vertex_corners": 4142,
+      "status": "UV_TRIAL_PENDING_POSED_RENDER"
+    },
+    {
+      "model": "female_fang",
+      "department": "fg",
+      "centre_along_upperarm_su": 4.600831621438521,
+      "UV_scale_per_su": [
+        0.2851624630765735,
+        0.1295001295001295
+      ],
+      "horizontal_in_native_bind": [
+        -1.3877787807814457e-17,
+        -0.9873722474307729,
+        -0.15841731282755833
+      ],
+      "vertical_in_native_bind": [
+        0.5367371968526037,
+        -0.1336645249940451,
+        0.8330948182967685
+      ],
+      "geometry_and_weights_not_edited": true,
+      "three_pose_residual_UV_shear_correction": [
+        0.3,
+        -0.090952531021409
+      ],
+      "per_pose_shear_samples": [
+        [
+          0.30413989754232196,
+          -0.08157382634070848
+        ],
+        [
+          0.4632182190766164,
+          -0.06691701715546364
+        ],
+        [
+          0.4632182190766164,
+          -0.1243667495680549
+        ]
+      ],
+      "front_vertex_corners": 24300,
+      "status": "UV_TRIAL_PENDING_POSED_RENDER"
+    },
+    {
+      "model": "female_fang",
+      "department": "orpo",
+      "centre_along_upperarm_su": 4.600831621438521,
+      "UV_scale_per_su": [
+        0.27211557490599647,
+        0.12643503767764125
+      ],
+      "horizontal_in_native_bind": [
+        -1.3877787807814457e-17,
+        -0.9873722474307729,
+        -0.15841731282755833
+      ],
+      "vertical_in_native_bind": [
+        0.5367371968526037,
+        -0.1336645249940451,
+        0.8330948182967685
+      ],
+      "geometry_and_weights_not_edited": true,
+      "three_pose_residual_UV_shear_correction": [
+        0.3,
+        -0.0947613710126125
+      ],
+      "per_pose_shear_samples": [
+        [
+          0.29706939090664125,
+          -0.08379714053901134
+        ],
+        [
+          0.44986307528421837,
+          -0.06901378949587673
+        ],
+        [
+          0.44986307528421837,
+          -0.1314731830029494
+        ]
+      ],
+      "front_vertex_corners": 24300,
+      "status": "UV_TRIAL_PENDING_POSED_RENDER"
+    },
+    {
+      "model": "female_fang",
+      "department": "gestapo",
+      "centre_along_upperarm_su": 4.600831621438521,
+      "UV_scale_per_su": [
+        0.24477275572805812,
+        0.11365702855064558
+      ],
+      "horizontal_in_native_bind": [
+        -1.3877787807814457e-17,
+        -0.9873722474307729,
+        -0.15841731282755833
+      ],
+      "vertical_in_native_bind": [
+        0.5367371968526037,
+        -0.1336645249940451,
+        0.8330948182967685
+      ],
+      "geometry_and_weights_not_edited": true,
+      "three_pose_residual_UV_shear_correction": [
+        0.3,
+        -0.08794627812934079
+      ],
+      "per_pose_shear_samples": [
+        [
+          0.2977763093725463,
+          -0.08225325346151634
+        ],
+        [
+          0.4317140840069745,
+          -0.06205792196689859
+        ],
+        [
+          0.4317140840069745,
+          -0.11952765895960742
+        ]
+      ],
+      "front_vertex_corners": 24300,
+      "status": "UV_TRIAL_PENDING_POSED_RENDER"
+    },
+    {
+      "model": "female_fang",
+      "department": "komitet",
+      "centre_along_upperarm_su": 4.600831621438521,
+      "UV_scale_per_su": [
+        0.25212958467581764,
+        0.1170823088631308
+      ],
+      "horizontal_in_native_bind": [
+        -1.3877787807814457e-17,
+        -0.9873722474307729,
+        -0.15841731282755833
+      ],
+      "vertical_in_native_bind": [
+        0.5367371968526037,
+        -0.1336645249940451,
+        0.8330948182967685
+      ],
+      "geometry_and_weights_not_edited": true,
+      "three_pose_residual_UV_shear_correction": [
+        0.3,
+        -0.09022281081759842
+      ],
+      "per_pose_shear_samples": [
+        [
+          0.2975057947791526,
+          -0.08199782000368701
+        ],
+        [
+          0.4351965381950299,
+          -0.06514226909759882
+        ],
+        [
+          0.4351965381950299,
+          -0.12352834335150945
+        ]
+      ],
+      "front_vertex_corners": 24300,
+      "status": "UV_TRIAL_PENDING_POSED_RENDER"
+    },
+    {
+      "model": "female_fang",
+      "department": "party",
+      "centre_along_upperarm_su": 7.307518849363281,
+      "UV_scale_per_su": [
+        0.3849909855769231,
+        0.1521236795774648
+      ],
+      "horizontal_in_native_bind": [
+        1.3877787807814457e-17,
+        0.9873722474307729,
+        0.15841731282755833
+      ],
+      "vertical_in_native_bind": [
+        0.5367371968526037,
+        -0.1336645249940451,
+        0.8330948182967685
+      ],
+      "geometry_and_weights_not_edited": true,
+      "three_pose_residual_UV_shear_correction": [
+        -0.3,
+        0.00817948919882553
+      ],
+      "per_pose_shear_samples": [
+        [
+          -0.34369899414373245,
+          0.06010217092302752
+        ],
+        [
+          -0.5541128918209034,
+          -0.02684434040232547
+        ],
+        [
+          -0.5541128918209034,
+          -0.008719362924225463
+        ]
+      ],
+      "front_vertex_corners": 4142,
+      "status": "UV_TRIAL_PENDING_POSED_RENDER"
+    },
+    {
+      "model": "female_hawke",
+      "department": "fg",
+      "centre_along_upperarm_su": 4.600831621438521,
+      "UV_scale_per_su": [
+        0.2851624630765735,
+        0.1295001295001295
+      ],
+      "horizontal_in_native_bind": [
+        -1.3877787807814457e-17,
+        -0.9873722474307729,
+        -0.15841731282755833
+      ],
+      "vertical_in_native_bind": [
+        0.5367371968526037,
+        -0.1336645249940451,
+        0.8330948182967685
+      ],
+      "geometry_and_weights_not_edited": true,
+      "three_pose_residual_UV_shear_correction": [
+        0.3,
+        -0.090952531021409
+      ],
+      "per_pose_shear_samples": [
+        [
+          0.30413989754232196,
+          -0.08157382634070848
+        ],
+        [
+          0.4632182190766164,
+          -0.06691701715546364
+        ],
+        [
+          0.4632182190766164,
+          -0.1243667495680549
+        ]
+      ],
+      "front_vertex_corners": 24300,
+      "status": "UV_TRIAL_PENDING_POSED_RENDER"
+    },
+    {
+      "model": "female_hawke",
+      "department": "orpo",
+      "centre_along_upperarm_su": 4.600831621438521,
+      "UV_scale_per_su": [
+        0.27211557490599647,
+        0.12643503767764125
+      ],
+      "horizontal_in_native_bind": [
+        -1.3877787807814457e-17,
+        -0.9873722474307729,
+        -0.15841731282755833
+      ],
+      "vertical_in_native_bind": [
+        0.5367371968526037,
+        -0.1336645249940451,
+        0.8330948182967685
+      ],
+      "geometry_and_weights_not_edited": true,
+      "three_pose_residual_UV_shear_correction": [
+        0.3,
+        -0.0947613710126125
+      ],
+      "per_pose_shear_samples": [
+        [
+          0.29706939090664125,
+          -0.08379714053901134
+        ],
+        [
+          0.44986307528421837,
+          -0.06901378949587673
+        ],
+        [
+          0.44986307528421837,
+          -0.1314731830029494
+        ]
+      ],
+      "front_vertex_corners": 24300,
+      "status": "UV_TRIAL_PENDING_POSED_RENDER"
+    },
+    {
+      "model": "female_hawke",
+      "department": "gestapo",
+      "centre_along_upperarm_su": 4.600831621438521,
+      "UV_scale_per_su": [
+        0.24477275572805812,
+        0.11365702855064558
+      ],
+      "horizontal_in_native_bind": [
+        -1.3877787807814457e-17,
+        -0.9873722474307729,
+        -0.15841731282755833
+      ],
+      "vertical_in_native_bind": [
+        0.5367371968526037,
+        -0.1336645249940451,
+        0.8330948182967685
+      ],
+      "geometry_and_weights_not_edited": true,
+      "three_pose_residual_UV_shear_correction": [
+        0.3,
+        -0.08794627812934079
+      ],
+      "per_pose_shear_samples": [
+        [
+          0.2977763093725463,
+          -0.08225325346151634
+        ],
+        [
+          0.4317140840069745,
+          -0.06205792196689859
+        ],
+        [
+          0.4317140840069745,
+          -0.11952765895960742
+        ]
+      ],
+      "front_vertex_corners": 24300,
+      "status": "UV_TRIAL_PENDING_POSED_RENDER"
+    },
+    {
+      "model": "female_hawke",
+      "department": "komitet",
+      "centre_along_upperarm_su": 4.600831621438521,
+      "UV_scale_per_su": [
+        0.25212958467581764,
+        0.1170823088631308
+      ],
+      "horizontal_in_native_bind": [
+        -1.3877787807814457e-17,
+        -0.9873722474307729,
+        -0.15841731282755833
+      ],
+      "vertical_in_native_bind": [
+        0.5367371968526037,
+        -0.1336645249940451,
+        0.8330948182967685
+      ],
+      "geometry_and_weights_not_edited": true,
+      "three_pose_residual_UV_shear_correction": [
+        0.3,
+        -0.09022281081759842
+      ],
+      "per_pose_shear_samples": [
+        [
+          0.2975057947791526,
+          -0.08199782000368701
+        ],
+        [
+          0.4351965381950299,
+          -0.06514226909759882
+        ],
+        [
+          0.4351965381950299,
+          -0.12352834335150945
+        ]
+      ],
+      "front_vertex_corners": 24300,
+      "status": "UV_TRIAL_PENDING_POSED_RENDER"
+    },
+    {
+      "model": "female_hawke",
+      "department": "party",
+      "centre_along_upperarm_su": 7.307518849363281,
+      "UV_scale_per_su": [
+        0.3849909855769231,
+        0.1521236795774648
+      ],
+      "horizontal_in_native_bind": [
+        1.3877787807814457e-17,
+        0.9873722474307729,
+        0.15841731282755833
+      ],
+      "vertical_in_native_bind": [
+        0.5367371968526037,
+        -0.1336645249940451,
+        0.8330948182967685
+      ],
+      "geometry_and_weights_not_edited": true,
+      "three_pose_residual_UV_shear_correction": [
+        -0.3,
+        0.00817948919882553
+      ],
+      "per_pose_shear_samples": [
+        [
+          -0.34369899414373245,
+          0.06010217092302752
+        ],
+        [
+          -0.5541128918209034,
+          -0.02684434040232547
+        ],
+        [
+          -0.5541128918209034,
+          -0.008719362924225463
+        ]
+      ],
+      "front_vertex_corners": 4142,
+      "status": "UV_TRIAL_PENDING_POSED_RENDER"
+    },
+    {
+      "model": "female_rochelle",
+      "department": "fg",
+      "centre_along_upperarm_su": 4.600831621438521,
+      "UV_scale_per_su": [
+        0.2851624630765735,
+        0.1295001295001295
+      ],
+      "horizontal_in_native_bind": [
+        -1.3877787807814457e-17,
+        -0.9873722474307729,
+        -0.15841731282755833
+      ],
+      "vertical_in_native_bind": [
+        0.5367371968526037,
+        -0.1336645249940451,
+        0.8330948182967685
+      ],
+      "geometry_and_weights_not_edited": true,
+      "three_pose_residual_UV_shear_correction": [
+        0.3,
+        -0.090952531021409
+      ],
+      "per_pose_shear_samples": [
+        [
+          0.30413989754232196,
+          -0.08157382634070848
+        ],
+        [
+          0.4632182190766164,
+          -0.06691701715546364
+        ],
+        [
+          0.4632182190766164,
+          -0.1243667495680549
+        ]
+      ],
+      "front_vertex_corners": 24300,
+      "status": "UV_TRIAL_PENDING_POSED_RENDER"
+    },
+    {
+      "model": "female_rochelle",
+      "department": "orpo",
+      "centre_along_upperarm_su": 4.600831621438521,
+      "UV_scale_per_su": [
+        0.27211557490599647,
+        0.12643503767764125
+      ],
+      "horizontal_in_native_bind": [
+        -1.3877787807814457e-17,
+        -0.9873722474307729,
+        -0.15841731282755833
+      ],
+      "vertical_in_native_bind": [
+        0.5367371968526037,
+        -0.1336645249940451,
+        0.8330948182967685
+      ],
+      "geometry_and_weights_not_edited": true,
+      "three_pose_residual_UV_shear_correction": [
+        0.3,
+        -0.0947613710126125
+      ],
+      "per_pose_shear_samples": [
+        [
+          0.29706939090664125,
+          -0.08379714053901134
+        ],
+        [
+          0.44986307528421837,
+          -0.06901378949587673
+        ],
+        [
+          0.44986307528421837,
+          -0.1314731830029494
+        ]
+      ],
+      "front_vertex_corners": 24300,
+      "status": "UV_TRIAL_PENDING_POSED_RENDER"
+    },
+    {
+      "model": "female_rochelle",
+      "department": "gestapo",
+      "centre_along_upperarm_su": 4.600831621438521,
+      "UV_scale_per_su": [
+        0.24477275572805812,
+        0.11365702855064558
+      ],
+      "horizontal_in_native_bind": [
+        -1.3877787807814457e-17,
+        -0.9873722474307729,
+        -0.15841731282755833
+      ],
+      "vertical_in_native_bind": [
+        0.5367371968526037,
+        -0.1336645249940451,
+        0.8330948182967685
+      ],
+      "geometry_and_weights_not_edited": true,
+      "three_pose_residual_UV_shear_correction": [
+        0.3,
+        -0.08794627812934079
+      ],
+      "per_pose_shear_samples": [
+        [
+          0.2977763093725463,
+          -0.08225325346151634
+        ],
+        [
+          0.4317140840069745,
+          -0.06205792196689859
+        ],
+        [
+          0.4317140840069745,
+          -0.11952765895960742
+        ]
+      ],
+      "front_vertex_corners": 24300,
+      "status": "UV_TRIAL_PENDING_POSED_RENDER"
+    },
+    {
+      "model": "female_rochelle",
+      "department": "komitet",
+      "centre_along_upperarm_su": 4.600831621438521,
+      "UV_scale_per_su": [
+        0.25212958467581764,
+        0.1170823088631308
+      ],
+      "horizontal_in_native_bind": [
+        -1.3877787807814457e-17,
+        -0.9873722474307729,
+        -0.15841731282755833
+      ],
+      "vertical_in_native_bind": [
+        0.5367371968526037,
+        -0.1336645249940451,
+        0.8330948182967685
+      ],
+      "geometry_and_weights_not_edited": true,
+      "three_pose_residual_UV_shear_correction": [
+        0.3,
+        -0.09022281081759842
+      ],
+      "per_pose_shear_samples": [
+        [
+          0.2975057947791526,
+          -0.08199782000368701
+        ],
+        [
+          0.4351965381950299,
+          -0.06514226909759882
+        ],
+        [
+          0.4351965381950299,
+          -0.12352834335150945
+        ]
+      ],
+      "front_vertex_corners": 24300,
+      "status": "UV_TRIAL_PENDING_POSED_RENDER"
+    },
+    {
+      "model": "female_rochelle",
+      "department": "party",
+      "centre_along_upperarm_su": 7.307518849363281,
+      "UV_scale_per_su": [
+        0.3849909855769231,
+        0.1521236795774648
+      ],
+      "horizontal_in_native_bind": [
+        1.3877787807814457e-17,
+        0.9873722474307729,
+        0.15841731282755833
+      ],
+      "vertical_in_native_bind": [
+        0.5367371968526037,
+        -0.1336645249940451,
+        0.8330948182967685
+      ],
+      "geometry_and_weights_not_edited": true,
+      "three_pose_residual_UV_shear_correction": [
+        -0.3,
+        0.00817948919882553
+      ],
+      "per_pose_shear_samples": [
+        [
+          -0.34369899414373245,
+          0.06010217092302752
+        ],
+        [
+          -0.5541128918209034,
+          -0.02684434040232547
+        ],
+        [
+          -0.5541128918209034,
+          -0.008719362924225463
+        ]
+      ],
+      "front_vertex_corners": 4142,
+      "status": "UV_TRIAL_PENDING_POSED_RENDER"
+    },
+    {
+      "model": "female_wraith",
+      "department": "fg",
+      "centre_along_upperarm_su": 4.564493978016168,
+      "UV_scale_per_su": [
+        0.2851624630765735,
+        0.1295001295001295
+      ],
+      "horizontal_in_native_bind": [
+        -1.734723475976807e-18,
+        -0.9999307081938744,
+        0.011771950173892052
+      ],
+      "vertical_in_native_bind": [
+        0.5530425849378782,
+        0.00980783544664832,
+        0.8330952560236322
+      ],
+      "geometry_and_weights_not_edited": true,
+      "three_pose_residual_UV_shear_correction": [
+        0.05791522144229394,
+        -0.046116027500221535
+      ],
+      "per_pose_shear_samples": [
+        [
+          -0.022316717158771822,
+          -0.024086939108773
+        ],
+        [
+          0.09803119074282683,
+          -0.01865617828675356
+        ],
+        [
+          0.09803119074282683,
+          -0.09560496510513804
+        ]
+      ],
+      "front_vertex_corners": 24300,
+      "status": "UV_TRIAL_PENDING_POSED_RENDER"
+    },
+    {
+      "model": "female_wraith",
+      "department": "orpo",
+      "centre_along_upperarm_su": 4.564493978016168,
+      "UV_scale_per_su": [
+        0.27211557490599647,
+        0.12643503767764125
+      ],
+      "horizontal_in_native_bind": [
+        -1.734723475976807e-18,
+        -0.9999307081938744,
+        0.011771950173892052
+      ],
+      "vertical_in_native_bind": [
+        0.5530425849378782,
+        0.00980783544664832,
+        0.8330952560236322
+      ],
+      "geometry_and_weights_not_edited": true,
+      "three_pose_residual_UV_shear_correction": [
+        0.058002590219381533,
+        -0.04820521690465823
+      ],
+      "per_pose_shear_samples": [
+        [
+          -0.021822973548144834,
+          -0.02540082681326794
+        ],
+        [
+          0.09791537210314472,
+          -0.01945069948459505
+        ],
+        [
+          0.09791537210314472,
+          -0.0997641244161117
+        ]
+      ],
+      "front_vertex_corners": 24300,
+      "status": "UV_TRIAL_PENDING_POSED_RENDER"
+    },
+    {
+      "model": "female_wraith",
+      "department": "gestapo",
+      "centre_along_upperarm_su": 4.564493978016168,
+      "UV_scale_per_su": [
+        0.24477275572805812,
+        0.11365702855064558
+      ],
+      "horizontal_in_native_bind": [
+        -1.734723475976807e-18,
+        -0.9999307081938744,
+        0.011771950173892052
+      ],
+      "vertical_in_native_bind": [
+        0.5530425849378782,
+        0.00980783544664832,
+        0.8330952560236322
+      ],
+      "geometry_and_weights_not_edited": true,
+      "three_pose_residual_UV_shear_correction": [
+        0.05577325196189603,
+        -0.05626427960298219
+      ],
+      "per_pose_shear_samples": [
+        [
+          -0.021831895367659268,
+          -0.029160953665695506
+        ],
+        [
+          0.09457582562667367,
+          -0.023759382087069417
+        ],
+        [
+          0.09457582562667367,
+          -0.11587250305618164
+        ]
+      ],
+      "front_vertex_corners": 24300,
+      "status": "UV_TRIAL_PENDING_POSED_RENDER"
+    },
+    {
+      "model": "female_wraith",
+      "department": "komitet",
+      "centre_along_upperarm_su": 4.564493978016168,
+      "UV_scale_per_su": [
+        0.25212958467581764,
+        0.1170823088631308
+      ],
+      "horizontal_in_native_bind": [
+        -1.734723475976807e-18,
+        -0.9999307081938744,
+        0.011771950173892052
+      ],
+      "vertical_in_native_bind": [
+        0.5530425849378782,
+        0.00980783544664832,
+        0.8330952560236322
+      ],
+      "geometry_and_weights_not_edited": true,
+      "three_pose_residual_UV_shear_correction": [
+        0.054573419120175624,
+        -0.053454035106462426
+      ],
+      "per_pose_shear_samples": [
+        [
+          -0.021817075962159586,
+          -0.028545038032487875
+        ],
+        [
+          0.09276866666134323,
+          -0.022012609074091315
+        ],
+        [
+          0.09276866666134323,
+          -0.1098044582128081
+        ]
+      ],
+      "front_vertex_corners": 24300,
+      "status": "UV_TRIAL_PENDING_POSED_RENDER"
+    },
+    {
+      "model": "female_wraith",
+      "department": "party",
+      "centre_along_upperarm_su": 6.759011308574365,
+      "UV_scale_per_su": [
+        0.3849909855769231,
+        0.1521236795774648
+      ],
+      "horizontal_in_native_bind": [
+        1.734723475976807e-18,
+        0.9999307081938744,
+        -0.011771950173892052
+      ],
+      "vertical_in_native_bind": [
+        0.5530425849378782,
+        0.00980783544664832,
+        0.8330952560236322
+      ],
+      "geometry_and_weights_not_edited": true,
+      "three_pose_residual_UV_shear_correction": [
+        -0.136323113948431,
+        0.007804606531302345
+      ],
+      "per_pose_shear_samples": [
+        [
+          0.025571185193038377,
+          0.011409024534142104
+        ],
+        [
+          -0.21727026351916567,
+          -0.017793670546852207
+        ],
+        [
+          -0.21727026351916567,
+          0.029798465606617138
+        ]
+      ],
+      "front_vertex_corners": 4170,
+      "status": "UV_TRIAL_PENDING_POSED_RENDER"
+    },
+    {
+      "model": "female_zoey",
+      "department": "fg",
+      "centre_along_upperarm_su": 4.600833072029601,
+      "UV_scale_per_su": [
+        0.2851624630765735,
+        0.1295001295001295
+      ],
+      "horizontal_in_native_bind": [
+        1.3877787807814457e-17,
+        -0.9873722590167575,
+        -0.15841724061523488
+      ],
+      "vertical_in_native_bind": [
+        0.5367365922423792,
+        -0.13366452499417536,
+        0.8330952078280845
+      ],
+      "geometry_and_weights_not_edited": true,
+      "three_pose_residual_UV_shear_correction": [
+        0.3,
+        -0.09095600984587482
+      ],
+      "per_pose_shear_samples": [
+        [
+          0.3041398735115583,
+          -0.08157369656367408
+        ],
+        [
+          0.4631742174459751,
+          -0.06692246696956786
+        ],
+        [
+          0.4631742174459751,
+          -0.12437186600438255
+        ]
+      ],
+      "front_vertex_corners": 24300,
+      "status": "UV_TRIAL_PENDING_POSED_RENDER"
+    },
+    {
+      "model": "female_zoey",
+      "department": "orpo",
+      "centre_along_upperarm_su": 4.600833072029601,
+      "UV_scale_per_su": [
+        0.27211557490599647,
+        0.12643503767764125
+      ],
+      "horizontal_in_native_bind": [
+        1.3877787807814457e-17,
+        -0.9873722590167575,
+        -0.15841724061523488
+      ],
+      "vertical_in_native_bind": [
+        0.5367365922423792,
+        -0.13366452499417536,
+        0.8330952078280845
+      ],
+      "geometry_and_weights_not_edited": true,
+      "three_pose_residual_UV_shear_correction": [
+        0.3,
+        -0.09476462653852769
+      ],
+      "per_pose_shear_samples": [
+        [
+          0.2970693591137409,
+          -0.08379699585751853
+        ],
+        [
+          0.4498238591774616,
+          -0.06901887807533887
+        ],
+        [
+          0.4498238591774616,
+          -0.13147800568272563
+        ]
+      ],
+      "front_vertex_corners": 24300,
+      "status": "UV_TRIAL_PENDING_POSED_RENDER"
+    },
+    {
+      "model": "female_zoey",
+      "department": "gestapo",
+      "centre_along_upperarm_su": 4.600833072029601,
+      "UV_scale_per_su": [
+        0.24477275572805812,
+        0.11365702855064558
+      ],
+      "horizontal_in_native_bind": [
+        1.3877787807814457e-17,
+        -0.9873722590167575,
+        -0.15841724061523488
+      ],
+      "vertical_in_native_bind": [
+        0.5367365922423792,
+        -0.13366452499417536,
+        0.8330952078280845
+      ],
+      "geometry_and_weights_not_edited": true,
+      "three_pose_residual_UV_shear_correction": [
+        0.3,
+        -0.087948513370722
+      ],
+      "per_pose_shear_samples": [
+        [
+          0.29777629149256163,
+          -0.0822531535382069
+        ],
+        [
+          0.43168936961475224,
+          -0.06206142388697875
+        ],
+        [
+          0.43168936961475224,
+          -0.11953096268698031
+        ]
+      ],
+      "front_vertex_corners": 24300,
+      "status": "UV_TRIAL_PENDING_POSED_RENDER"
+    },
+    {
+      "model": "female_zoey",
+      "department": "komitet",
+      "centre_along_upperarm_su": 4.600833072029601,
+      "UV_scale_per_su": [
+        0.25212958467581764,
+        0.1170823088631308
+      ],
+      "horizontal_in_native_bind": [
+        1.3877787807814457e-17,
+        -0.9873722590167575,
+        -0.15841724061523488
+      ],
+      "vertical_in_native_bind": [
+        0.5367365922423792,
+        -0.13366452499417536,
+        0.8330952078280845
+      ],
+      "geometry_and_weights_not_edited": true,
+      "three_pose_residual_UV_shear_correction": [
+        0.3,
+        -0.09022577163839059
+      ],
+      "per_pose_shear_samples": [
+        [
+          0.2975057776773286,
+          -0.0819977115004593
+        ],
+        [
+          0.4351694067637676,
+          -0.06514685695654365
+        ],
+        [
+          0.4351694067637676,
+          -0.12353274645816881
+        ]
+      ],
+      "front_vertex_corners": 24300,
+      "status": "UV_TRIAL_PENDING_POSED_RENDER"
+    },
+    {
+      "model": "female_zoey",
+      "department": "party",
+      "centre_along_upperarm_su": 7.307519587132733,
+      "UV_scale_per_su": [
+        0.3849909855769231,
+        0.1521236795774648
+      ],
+      "horizontal_in_native_bind": [
+        -1.3877787807814457e-17,
+        0.9873722590167575,
+        0.15841724061523488
+      ],
+      "vertical_in_native_bind": [
+        0.5367365922423792,
+        -0.13366452499417536,
+        0.8330952078280845
+      ],
+      "geometry_and_weights_not_edited": true,
+      "three_pose_residual_UV_shear_correction": [
+        -0.3,
+        0.008209548880329064
+      ],
+      "per_pose_shear_samples": [
+        [
+          -0.34369897783489545,
+          0.06010211979870796
+        ],
+        [
+          -0.5548253821532076,
+          -0.026797611030900923
+        ],
+        [
+          -0.5548253821532076,
+          -0.008675862126819846
+        ]
+      ],
+      "front_vertex_corners": 4142,
+      "status": "UV_TRIAL_PENDING_POSED_RENDER"
+    }
+  ],
+  "native_tested": false
+}

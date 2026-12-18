@@ -1,0 +1,1 @@
+NOT A FINAL ACCEPTED RELEASE. Early small planar-glyph and direct-UV trials rejected. This source candidate uses original-UV texture baking. Remaining natural pose-dependent shear, especially PARTY, must not be advertised as ideal. See VISUAL_REVIEW.json.
