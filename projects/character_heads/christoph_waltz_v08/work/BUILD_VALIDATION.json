@@ -1,0 +1,100 @@
+{
+  "status": "V08_NECK_PROPORTION_CANDIDATE_REQUIRES_VISUAL_REVIEW",
+  "source_v07_sha256": "d698744f0cb20b304735155a366101748aba93ac5b8936ead7de95b28543a635",
+  "scope": "neck width, depth, lower flare and submandibular/nuchal transitions only",
+  "protected_face_vertices": 10032,
+  "unchanged_entire_head_above_z_cm": 8.1,
+  "hair_and_eyes_objects_untouched": true,
+  "chin_anterior_vertices_unchanged": true,
+  "neck_length_unchanged": true,
+  "native_collar_fit_tested": false,
+  "native_gmod_tested": false,
+  "keys": {
+    "Basis": {
+      "protected_face_max_delta_cm": 0.0,
+      "upper_head_max_delta_cm": 0.0
+    },
+    "blink_R": {
+      "protected_face_max_delta_cm": 0.0,
+      "upper_head_max_delta_cm": 0.0
+    },
+    "blink_L": {
+      "protected_face_max_delta_cm": 0.0,
+      "upper_head_max_delta_cm": 0.0
+    },
+    "jaw_open": {
+      "protected_face_max_delta_cm": 0.0,
+      "upper_head_max_delta_cm": 0.0
+    },
+    "mouth_smile": {
+      "protected_face_max_delta_cm": 0.0,
+      "upper_head_max_delta_cm": 0.0
+    },
+    "brow_raise": {
+      "protected_face_max_delta_cm": 0.0,
+      "upper_head_max_delta_cm": 0.0
+    },
+    "brow_down": {
+      "protected_face_max_delta_cm": 0.0,
+      "upper_head_max_delta_cm": 0.0
+    }
+  },
+  "moved_vertices": 924,
+  "max_neck_displacement_cm": 1.9161214242797693,
+  "sample_original_neck_rings": [
+    {
+      "source_z_cm": -6,
+      "vertices": 48,
+      "width_before_cm": 9.100000381469727,
+      "width_after_cm": 12.922000541687012,
+      "depth_before_cm": 7.300000011920929,
+      "depth_after_cm": 9.052000014781951,
+      "not_actor_measurement": true
+    },
+    {
+      "source_z_cm": -3.75,
+      "vertices": 48,
+      "width_before_cm": 8.449438095092773,
+      "width_after_cm": 11.833585855760617,
+      "depth_before_cm": 6.9555851221084595,
+      "depth_after_cm": 8.511842986591056,
+      "not_actor_measurement": true
+    },
+    {
+      "source_z_cm": -1.5,
+      "vertices": 48,
+      "width_before_cm": 7.897918701171875,
+      "width_after_cm": 10.76741907600241,
+      "depth_before_cm": 6.663603752851486,
+      "depth_after_cm": 7.933489343927997,
+      "not_actor_measurement": true
+    },
+    {
+      "source_z_cm": 0.75,
+      "vertices": 47,
+      "width_before_cm": 7.529404640197754,
+      "width_after_cm": 10.091652346876543,
+      "depth_before_cm": 6.474849104881287,
+      "depth_after_cm": 7.577264582919766,
+      "not_actor_measurement": true
+    },
+    {
+      "source_z_cm": 3.0,
+      "vertices": 29,
+      "width_before_cm": 7.400003433227539,
+      "width_after_cm": 9.916037142971337,
+      "depth_before_cm": 4.789057970046997,
+      "depth_after_cm": 5.604507093269762,
+      "not_actor_measurement": true
+    },
+    {
+      "source_z_cm": 5.25,
+      "vertices": 20,
+      "width_before_cm": 7.896133661270142,
+      "width_after_cm": 10.11347080267684,
+      "depth_before_cm": 3.5399978160858154,
+      "depth_after_cm": 4.1158900109988945,
+      "not_actor_measurement": true
+    }
+  ]
+}
