@@ -1,0 +1,57 @@
+{
+  "status": "V09_CHEEKS_EAR_PLACEMENT_HAIR_CANDIDATE",
+  "source_v08_sha256": "8553c2173d2d34ea995a6de0c6e255c5324a11d6a73e77beef5cefdf70ce09ff",
+  "scope": "requested lateral cheek/zygomatic form, ear placement and limited hair silhouette correction",
+  "old_protected_face_vertices": 10032,
+  "old_protected_cheek_vertices_intentionally_revised": 501,
+  "neck_v08_moved_vertices_preserved": 924,
+  "ear_parameters_art_directed": {
+    "lateral_cm": 0.0,
+    "posterior_cm": 0.5,
+    "vertical_cm": -0.75,
+    "upper_back_tilt_deg": 6.0,
+    "height_scale": 1.0
+  },
+  "automatic_fit_not_applied_limits_reached": true,
+  "cartilage_relief_projection_not_used": true,
+  "attachment_fairing_capped_cm": 0.13,
+  "not_a_scan_or_exact_anthropometry": true,
+  "native_gmod_tested": false,
+  "keys": {
+    "Basis": {
+      "central_face_neck_frozen_max_delta_cm": 0.0
+    },
+    "blink_R": {
+      "central_face_neck_frozen_max_delta_cm": 0.0
+    },
+    "blink_L": {
+      "central_face_neck_frozen_max_delta_cm": 0.0
+    },
+    "jaw_open": {
+      "central_face_neck_frozen_max_delta_cm": 0.0
+    },
+    "mouth_smile": {
+      "central_face_neck_frozen_max_delta_cm": 0.0
+    },
+    "brow_raise": {
+      "central_face_neck_frozen_max_delta_cm": 0.0
+    },
+    "brow_down": {
+      "central_face_neck_frozen_max_delta_cm": 0.0
+    }
+  },
+  "hair": [
+    {
+      "object": "Hair / v07 swept silhouette with directional strand atlas",
+      "max_shape_delta_cm": 0.1619325009904043
+    },
+    {
+      "object": "Hair / v07 flow and fine edge accents",
+      "max_shape_delta_cm": 0.16116125661578967
+    }
+  ],
+  "max_head_delta_cm": 1.2112039184976333,
+  "moved_head_vertices": 13354,
+  "central_frozen_vertices": 16395,
+  "head_central_features_not_resculpted": true
+}
