@@ -1,0 +1,4 @@
+MediaPipe canonical_face_model.obj: Google LLC / MediaPipe contributors, Apache License2.0. Source: https://github.com/google-ai-edge/mediapipe/tree/master/mediapipe/modules/face_geometry/data
+Modified here: photo-landmark registration, facial aperture construction, quad splitting; additional geometry and eye texture generated for this work. See tools/MEDIAPIPE_LICENSE.txt for the full license.
+The user reference photographs are not relicensed under Apache2.0; this package makes no claim to their copyright or to commercial likeness rights.
+The landmark inference model is not bundled; resource URL and SHA256 are provided separately. It is unnecessary for opening the packed Blender scene.
