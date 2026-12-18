@@ -85,7 +85,7 @@ shell(paint,0,0,[(111,17,13),(112,20,15),(117,19,15),(118,17,13)],12)
 box(iron,0,-14.8,114.5,10,2,5);box(steel,0,-16,114.5,6,1,3)
 for s in [-1,1]:
     tube(gasket,(s*9,0,104),(s*20,0,104),9);hub(s*12,0,105,7,s)
-    box(paint,s*18,0,109,6,18,13);bolt(s*12,-11.5,114)
+    shell(paint,s*18,0,[(102,2.5,8,s*2,0),(104,3,9,s*2,0),(113,3.6,9),(117,2,7,-s*2,0)],8);bolt(s*12,-11.5,114)
 joint('lumbar','pelvis',(0,0,116),((0,0,127),(24,18,19)))
 tube(gasket,(0,0,115),(0,0,142),12,16)
 for i in range(4):
@@ -131,32 +131,52 @@ joint('neck','thorax',(0,0,176))
 tube(iron,(0,0,174),(0,0,190),8);ribs(0,0,177,9,1.7,6)
 for s in [-1,1]:
     for y in [-4,3]:tube(steel,(s*10,y,175),(s*6,y,189),1.25)
-joint('head','neck',(0,0,186),((0,0,197),(21,22,23)))
-shell(iron,0,-1,[(183,5,8),(187,8,11),(194,11,12),(204,10,11),(210,6,7)],14)
-shell(paint,0,-8,[(183,4,4),(185,6,6),(193,10,7),(195,10,6)],8)
-box(iron,0,-13.8,188,8,3,9)
-for i in range(5):box(gasket,0,-15.4,185.5+i*1.3,5+i*.38,.7,.68)
-box(gasket,0,-10.6,197,22,9,5.6,.52);box(glass,0,-15.1,197,18,1.1,3.65)
-for s in [-1,1]:
+joint('head','neck',(0,0,186),((0,-1,197),(21,24,23)))
+# R02: angular mandible tapering into a broad chin. No protruding binoculars.
+shell(iron,0,-1,[(183,6,8),(188,9,11),(194,11,12),(204,10,11),(210,6,7)],16)
+for mat,offset in [(gasket,.6),(paint,0)]:
+    sections=[]
+    for z,width,front,drop in [(183,5.6,-13.8,1),(184,6.4,-15.3,1),
+                               (190,9.4,-16,1.6),(194.8,10.6,-15.4,.7)]:
+        sections.append([(u*width,front+d+offset,z+drop*abs(u)-offset) for u,d in
+                         [(0,0),(.53,.85),(1,7),(.88,13),(-.88,13),(-1,7),(-.53,.85)]])
+    add(mat,sections)
+# Recessed wraparound smoke glass between a lower metal lip and helmet brow.
+for mat,z0,z1,dy in [(iron,194.5,195.3,-.5),(glass,195.25,199.4,0),(iron,199,200,-.85)]:
+    add(mat,[[(x,y+dy,z+.085*abs(x)) for x,y in [(0,-15.7),(7,-15),(11,-10),
+              (10,-6),(-10,-6),(-11,-10),(-7,-15)]] for z in (z0,z1)])
+for s in (-1,1):
     hub(s*7.5,-1,195,4.7,s)
-    tube(steel,(s*5,-12,184),(s*10,-7,194),1.15)
-    for mat,r,y in [(iron,1.67,-15.6),(bronze,1.31,-16),(glass,1.0,-16.3),(amber,.63,-16.55)]:tube(mat,(s*5,y+.3,197),(s*5,y-.24,197),r,14)
-    bolt(s*7,-12.9,192)
-# A projecting brow and flared nape guard, not a horizontal cylinder.
+    for material,r,depth in [(iron,1.25,-15.2),(bronze,1,-15.48),(glass,.8,-15.67),(amber,.37,-15.88)]:
+        tube(material,(s*5.7,depth+.25,197.3),(s*5.7,depth-.18,197.3),r,12)
+    tube(amber,(s*4.8,-16.02,197.15),(s*6.65,-15.96,197.48),.21,8)
+    tube(iron,(s*4.7,-12,184),(s*10.4,-6,194),1.35,8)
+    tube(steel,(s*5.1,-12.9,184),(s*10.9,-6.9,194),.42,8)
+    tube(iron,(s*3.2,-15.05,184),(s*5.2,-15.15,194.8),.37,8)
+    for j in range(3):
+        tube(gasket,(s*(5.5+j*.25),-13.3,189+j*1.5),(s*9,-8,191+j*1.5),.44,6)
+    bolt(s*3.6,-14.97,192.8,.58)
+box(iron,0,-15.25,184.3,5.6,1.6,1.5)
+# Flared skirt, low sloping rim, nearly flat crown.
 helmet=[]
-for z,a,b,rise in [(195,15,17,5.8),(196,15.25,17.3,5.8),(200,13.5,15.8,2),(207,12,14,0),(211,8,10,0),(212,5,6,0)]:
-    helmet.append([(a*sin(t),-b*cos(t),z+rise*cos(t)) for t in np.arange(24)*pi/12])
-add(paint,helmet);add(iron,[[(x,y,z-.55) for x,y,z in helmet[0]],helmet[0]])
+for z,a,b,rise in [(194,15.8,18,5.2),(194.7,15.8,18,5.2),(198,13.7,16.2,3.5),
+                   (205.8,12.3,14.3,.2),(209,10.5,12.4,0),(211,7.6,9,0),(212,4,6,0)]:
+    helmet.append([(a*sin(t),-b*cos(t),z+rise*cos(t)+1.5*max(0,cos(t))**2*(rise/5.2))
+                   for t in np.arange(32)*pi/16])
+add(paint,helmet)
+add(iron,[[(x*1.005,y*1.005,z-.65) for x,y,z in helmet[0]],helmet[0]])
+for s in (-1,1):
+    for i in range(3):box(iron,s*(13.3-i*.22),1,200+i*1.5,1.65,5,.72)
 for s,side in [(-1,'R'),(1,'L')]:
     arm=side+'_arm';elbow=side+'_elbow';hand=side+'_hand'
     joint(arm,'thorax',(s*32,0,165),((s*36,0,149),(16,17,30)))
     tube(gasket,(s*25,0,165),(s*38,0,165),11,18)
     tube(iron,(s*32,0,165),(s*41,-1,130),8,14)
     for i in range(4):ribs(s*(36-i*.5),0,146+i*2.4,9.5,1,1)
-    shell(paint,s*32,0,[(151,12,13,s*5,0),(153,13,14,s*5,0),(161,14,15,s*4,0),(167,13,14,s*3,0),(173,11,12),(176,7,9),(177,4,6)],12)
-    shell(iron,s*32,0,[(151,12.4,13.6,s*5,0),(152,12.7,13.9,s*5,0)],12)
+    shell(paint,s*32,0,[(151,10.8,12,s*6,0),(153,11.4,12.6,s*6,0),(161,12.7,14,s*4,0),(167,12,13.7,s*2,0),(172,10,12),(175,7,9,-s*2,0),(176,4,6,-s*4,0)],16)
+    shell(iron,s*32,0,[(151,11,12.3,s*6,0),(152,11.4,12.6,s*6,0)],16)
     shell(paint,s*39,-1,[(132,7,8,s*2,0),(135,9,10,s*1,0),(146,10,11,-s*2,0),(147,9,10,-s*2,0)],10)
-    for z in (158,163):bolt(s*39,-13,z,.77)
+    for z in (158,163):bolt(s*39,-12.9,z,.77)
     for z in [136,139,142]:box(gasket,s*39,-11,z,8,1,.87)
     joint(elbow,arm,(s*41,-1,130),((s*44,-4,116),(14,15,28)))
     hub(s*41,-1,130,7.5,s);tube(iron,(s*41,-1,130),(s*47,-7,100),6.8)
@@ -176,7 +196,8 @@ for s,side in [(-1,'R'),(1,'L')]:
     joint(hip,'pelvis',(s*13,0,103),((s*15,0,82),(19,20,40)))
     tube(gasket,(s*13,0,104),(s*17,-1,57),10,14)
     shell(paint,s*15,0,[(62,9,11,s*2,-1),(65,11,12,s*2,-1),(86,13,14),(96,11,12,-s*2,0),(99,8,10,-s*2,0)],10)
-    box(iron,s*25,0,80,5,14,26);box(paint,s*28,0,80,4,12,22)
+    shell(iron,s*25,0,[(68,2,5),(74,3,7),(90,3,8),(94,1.5,5)],8)
+    shell(paint,s*27,0,[(71,1,3),(78,2,6),(89,2,7),(92,1,5)],8)
     for z in (70,86):bolt(s*20,-11.5,z,.8)
     ribs(s*17,-1,58,10,1.5,4)
     joint(knee,hip,(s*17,-1,56),((s*18,1,37),(17,18,40)))
@@ -190,17 +211,10 @@ for s,side in [(-1,'R'),(1,'L')]:
     hub(s*19,1,13,7.6,s)
     box(gasket,s*19,-6,3,20,36,5,.5);box(iron,s*19,-6,6,20,36,4,.6)
     for y in range(-21,12,5):box(gasket,s*19,y,1,20.5,3.8,2)
-    box(paint,s*19,-3,10,19,24,9,.55);box(paint,s*19,-19,8,20,11,6,.55)
+    shell(paint,s*19,-4,[(6,10,16),(10,10,15),(15,9,11,0,3),(18,8,9,0,5)],12)
+    shell(paint,s*19,-17,[(6,10,7.5),(9,9.8,7),(12,8,5,0,2)],10)
     for y in [-13,-9]:box(steel,s*19,y,13,18,2,3)
 # Service seams, blanking plates, conduits, visor cage and wear strips.
-current='head'
-box(iron,0,-16.2,199.3,20,2.6,1.18);box(iron,0,-16,194.9,19,1.9,.94)
-for s in [-1,1]:
-    box(iron,s*10,-12,197,3,7,6)
-    tube(iron,(s*9,-11,193),(s*4,-14,184),1.32,8)
-    tube(steel,(s*9.4,-11.7,193),(s*4.5,-14.6,184),.45,8)
-    bolt(s*8,-13.8,192,.68)
-    for i in range(3):box(iron,s*12.5,0,201+i*1.5,1.8,5,.84)
 current='thorax'
 for s in [-1,1]:
     tube(iron,(s*18,-20.25,158),(s*16.8,-15.2,172),.51,8)
@@ -224,8 +238,8 @@ for col,letter in enumerate(['111/100/101/101/111','110/101/110/101/101','111/10
                 tube(ivory,(x,y-.14,z-.37),(x,y+.14,z+.37),.29,4)
 for s,side in [(-1,'R'),(1,'L')]:
     current=side+'_arm'
-    shell(iron,s*36,0,[(160,14,15),(161,14.1,15.1)],12)
-    for z in [154,165]:bolt(s*38,-14,z,.88)
+    shell(iron,s*36,0,[(160,12.95,14.2),(161,13,14.3)],16)
+    for z in [154,165]:bolt(s*38,-13.3,z,.88)
     for y in [-5,5]:tube(steel,(s*45,y,131),(s*45,y,150),1.6)
     current=side+'_elbow'
     tube(gasket,(s*43,-10,130),(s*43,-9,127),3.5)
@@ -239,4 +253,47 @@ for s,side in [(-1,'R'),(1,'L')]:
     for z in [40,43,46]:box(iron,s*18,-13,z,9,1,1.25)
     tube(iron,(s*25,0,23),(s*29,0,41),2.2)
     current=side+'_foot'
-    for j in [-1,0,1]:box(iron,s*19+j*5.6,-22,8,5,7,6,.62)
+    for j in [-1,0,1]:box(iron,s*19+j*5.6,-22+abs(j),7,5,7,4,.72)
+
+
+def reprofile(name, origin, target, scale, shear=0, yaw=0, pitch=0):
+    """Move meshes, pivots and collision proxies together in cm, before export.
+
+    The scale and shear are baked into geometry, never into animation channels.
+    Hulls stay axis aligned; their centres follow the new segment axes.
+    """
+    matrix = np.diag(np.array(scale, float))
+    matrix[0, 2] = shear
+    matrix = np.array([[cos(yaw),-sin(yaw),0],[sin(yaw),cos(yaw),0],[0,0,1]]) @ matrix
+    matrix = np.array([[1,0,0],[0,cos(pitch),-sin(pitch)],[0,sin(pitch),cos(pitch)]]) @ matrix
+    inverse = np.linalg.inv(matrix)
+    def transform(v):
+        return (v-origin) @ matrix.T + target
+    parent, pivot = bones[name]
+    bones[name] = parent, transform(pivot)
+    if name in hulls:
+        center, size = hulls[name]
+        hulls[name] = transform(np.array(center)), np.multiply(size, scale)
+    for _, faces in parts[name]:
+        for vertices, normals, _ in faces:
+            vertices[:] = transform(vertices)
+            normals[:] = normals @ inverse
+            normals /= np.linalg.norm(normals,axis=1,keepdims=True)
+
+
+# Proportion pass: increase inseam by 18 cm, rib cage and waist by 6 cm.
+# Joint-to-joint distances set the scale, so all successive pivots coincide.
+reprofile('pelvis',(0,0,105),(0,0,123),(.96,1,1))
+reprofile('lumbar',(0,0,116),(0,0,134),(.96,1,24/21))
+reprofile('thorax',(0,0,137),(0,0,158),(1.03,1.04,42/39))
+reprofile('neck',(0,0,176),(0,-.3,200),(1,1,1))
+reprofile('head',(0,0,186),(0,-1.5,210),(.91,.96,23/26),pitch=.145)
+for s,side in [(-1,'R'),(1,'L')]:
+    reprofile(side+'_hip',(s*13,0,103),(s*12.5,0,121),(.93,.96,56/47),-s*.044)
+    reprofile(side+'_knee',(s*17,-1,56),(s*18.288,-1,65),(.95,.97,51/42),-s*.083)
+    reprofile(side+'_foot',(s*19,2,14),(s*23.674,2,14),(.95,1.04,1),yaw=s*.12)
+    reprofile(side+'_arm',(s*32,0,165),(s*32,0,188),(.96,.97,40/35),-s*.017)
+    reprofile(side+'_elbow',(s*41,-1,130),(s*41.235,-1,148),(.93,.96,35/31),s*.065)
+    for name in bones:
+        if name==side+'_hand' or name.startswith(side+'_digit'):
+            reprofile(name,(s*47,-7,99),(s*44.8,-7,113),(1.04,1.05,1.16),s*.10)

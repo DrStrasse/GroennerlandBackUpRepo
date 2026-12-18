@@ -21,12 +21,12 @@ for i,name in enumerate(materials):
     scene[name]={'type':'obj','filename':str(p),'bsdf':bs}
     if i==amber:scene[name]['emitter']={'type':'area','sampling_weight':.0002,'radiance':{'type':'rgb','value':[4,.68,.04]}}
 scene['ground']={'type':'rectangle','to_world':T.scale([5000,5000,1]),'bsdf':{'type':'diffuse','reflectance':{'type':'rgb','value':[.085,.098,.12]}}}
-a=angle*pi/180;eye=[540*sin(a),-540*cos(a),144]
+a=angle*pi/180;eye=[594*sin(a),-594*cos(a),119]
 scene['wall']={'type':'rectangle','to_world':T.look_at(origin=[-340*sin(a),340*cos(a),10],target=[0,0,10],up=[0,0,1])@T.scale([1200,1200,1]),'bsdf':{'type':'diffuse','reflectance':{'type':'rgb','value':[.056,.068,.085]}}}
 for j,(pos,power,size,clr) in enumerate([((-210,-230,355),12,140,[1,.93,.8]),((240,130,285),17,92,[.75,.87,1]),((175,-145,130),4,90,[.83,.89,1]),((-225,80,220),6,85,[1,.93,.8])]):
     x,y,z=pos;pos=(cos(a)*x-sin(a)*y,sin(a)*x+cos(a)*y,z)
     scene['light'+str(j)]={'type':'rectangle','to_world':T.look_at(origin=pos,target=[0,0,120],up=[0,0,1])@T.scale([size*.63,size,1]),'emitter':{'type':'area','radiance':{'type':'rgb','value':list(power*np.array(clr))}}}
-scene['camera']={'type':'perspective','fov_axis':'y','fov':25.4,'to_world':T.look_at(origin=eye,target=[0,0,106],up=[0,0,1]),'film':{'type':'hdrfilm','width':width,'height':height,'rfilter':{'type':'gaussian'}}}
+scene['camera']={'type':'perspective','fov_axis':'y','fov':25.4,'to_world':T.look_at(origin=eye,target=[0,0,116],up=[0,0,1]),'film':{'type':'hdrfilm','width':width,'height':height,'rfilter':{'type':'gaussian'}}}
 from denoise import filter_image
 img=mi.render(mi.load_dict(scene),spp=spp);c=filter_image(np.array(img))*.67
 c=np.clip((c*(2.51*c+.03))/(c*(2.43*c+.59)+.14),0,1)**(1/2.2)

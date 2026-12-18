@@ -44,6 +44,18 @@ for s,k in [('L',1),('R',-1)]:
 
 def edges(x):return np.linalg.norm(x-np.roll(x,1,axis=1),axis=2)
 report=dict(triangles=len(v),joints=len(nodes),hulls=len(set(hi)),hull_triangles=len(h),height_cm=round(float(np.ptp(v[:,:,2])),4),materials=len(mats),skins=skins,vtfs=len(vtfs),native_compiler=False,gmod=False,pose_errors_cm={})
+# Verify the new proportions on the serialized SMD, not the authoring constants.
+pivots={}
+for i,(_,name,parent) in enumerate(nodes):
+    pivots[name]=bind[i,1:4]*2.54+(pivots[nodes[int(parent)][1]] if int(parent)>=0 else 0)
+assert np.isclose(report['height_cm'],233.59,atol=.01)
+for side in ('R','L'):
+    for suffix,z in [('hip',121),('knee',65),('foot',14),('arm',188),('elbow',148),('hand',113)]:
+        assert np.isclose(pivots[side+'_'+suffix][2],z)
+    feet=v[idx==next(i for i,row in enumerate(nodes) if row[1]==side+'_foot')]
+    assert abs(feet[:,:,2].min())<1e-5
+report['pivot_cm']={k:np.round(t,3).tolist() for k,t in pivots.items() if 'digit' not in k}
+
 for name,rotations in poses.items():
     rest=[];rots=[];translations=[]
     for i,(_,bone,parent) in enumerate(nodes):

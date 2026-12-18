@@ -119,7 +119,7 @@ def source():
     write('physics',collision)
     qc=['$modelname "groennerland/gr07/gr07_ragdoll.mdl"',f'$cdmaterials "{prefix}/"','$surfaceprop "metal"','$contents "solid"','$body "chassis" "chassis.smd"','$texturegroup skinfamilies','{']+[f'    {{ "{k}" }}' for k in patterns]+['}']
     qc+=[f'$bonemerge "{n}"' for n in names]
-    qc+=['$sequence "ragdoll" "rest.smd" activity ACT_DIERAGDOLL 1 fps 1','$illumposition 0 0 43','$collisionjoints "physics.smd"','{','    $mass 170','    $inertia 5','    $damping 0.1','    $rotdamping 2','    $rootbone "pelvis"']
+    qc+=['$sequence "ragdoll" "rest.smd" activity ACT_DIERAGDOLL 1 fps 1','$illumposition 0 0 46','$collisionjoints "physics.smd"','{','    $mass 170','    $inertia 5','    $damping 0.1','    $rotdamping 2','    $rootbone "pelvis"']
     limits={'head':[(-32,28),(-23,23),(-65,65)],'lumbar':[(-20,28),(-12,12),(-18,18)],'thorax':[(-15,23),(-14,14),(-23,23)],'hand':[(-50,50),(-30,30),(-55,55)],'elbow':[(-118,0),(-6,6),(-40,40)],'hip':[(-100,28),(-25,25),(-26,26)],'knee':[(0,121),(0,0),(-4,4)],'foot':[(-22,32),(-12,12),(-10,10)]}
     for n in hulls:
         if n=='pelvis':continue

@@ -1,4 +1,4 @@
-# Self-contained R01 download and previews: keep real files in this subtree without LFS.
-GR07_R01.zip -filter -diff -merge -text
+# Self-contained GR07 download and previews: keep real files in this subtree without LFS.
+GR07_R0[12].zip -filter -diff -merge -text
 *.jpg -filter -diff -merge -text
 GR07.glb -filter -diff -merge -text
