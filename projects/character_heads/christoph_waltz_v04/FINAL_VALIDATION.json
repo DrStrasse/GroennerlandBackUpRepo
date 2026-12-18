@@ -1,0 +1,242 @@
+{
+  "protected_used_face_vertices": 10032,
+  "omitted_unused_source_points": [
+    75,
+    305
+  ],
+  "missing_used_core_vertices": [],
+  "shape_keys": {
+    "Basis": {
+      "max_core_displacement_cm": 0.0
+    },
+    "blink_R": {
+      "max_core_displacement_cm": 0.0
+    },
+    "blink_L": {
+      "max_core_displacement_cm": 0.0
+    },
+    "jaw_open": {
+      "max_core_displacement_cm": 0.0
+    },
+    "mouth_smile": {
+      "max_core_displacement_cm": 0.0
+    },
+    "brow_raise": {
+      "max_core_displacement_cm": 0.0
+    },
+    "brow_down": {
+      "max_core_displacement_cm": 0.0
+    }
+  },
+  "frames": [
+    {
+      "frame": 1,
+      "keys": {
+        "Basis": 0.0,
+        "blink_R": 0.0,
+        "blink_L": 0.0,
+        "jaw_open": 0.0,
+        "mouth_smile": 0.0,
+        "brow_raise": 0.0,
+        "brow_down": 0.0
+      },
+      "eyes": {
+        "Eye.L": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "Eye.R": [
+          0.0,
+          -0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "frame": 16,
+      "keys": {
+        "Basis": 0.0,
+        "blink_R": 1.0,
+        "blink_L": 1.0,
+        "jaw_open": 0.0,
+        "mouth_smile": 0.0,
+        "brow_raise": 0.0,
+        "brow_down": 0.0
+      },
+      "eyes": {
+        "Eye.L": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "Eye.R": [
+          0.0,
+          -0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "frame": 30,
+      "keys": {
+        "Basis": 0.0,
+        "blink_R": 0.0,
+        "blink_L": 0.0,
+        "jaw_open": 1.0,
+        "mouth_smile": 0.0,
+        "brow_raise": 0.0,
+        "brow_down": 0.0
+      },
+      "eyes": {
+        "Eye.L": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "Eye.R": [
+          0.0,
+          -0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "frame": 50,
+      "keys": {
+        "Basis": 0.0,
+        "blink_R": 0.0,
+        "blink_L": 0.0,
+        "jaw_open": 0.0,
+        "mouth_smile": 0.800000011920929,
+        "brow_raise": 0.0,
+        "brow_down": 0.0
+      },
+      "eyes": {
+        "Eye.L": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "Eye.R": [
+          0.0,
+          -0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "frame": 70,
+      "keys": {
+        "Basis": 0.0,
+        "blink_R": 0.0,
+        "blink_L": 0.0,
+        "jaw_open": 0.0,
+        "mouth_smile": 0.0,
+        "brow_raise": 0.0,
+        "brow_down": 0.0
+      },
+      "eyes": {
+        "Eye.L": [
+          -0.10471975803375244,
+          -0.0,
+          0.3141592741012573
+        ],
+        "Eye.R": [
+          -0.10471975803375244,
+          -0.0,
+          0.3141592741012573
+        ]
+      }
+    }
+  ],
+  "native_gmod_tested": false,
+  "images": [
+    {
+      "name": "125233.jpg",
+      "packed": true,
+      "resolution": [
+        500,
+        333
+      ]
+    },
+    {
+      "name": "eyes_generated_iris_sclera.png",
+      "packed": true,
+      "resolution": [
+        2048,
+        1024
+      ]
+    },
+    {
+      "name": "face_photo_albedo_WIP.png",
+      "packed": true,
+      "resolution": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "HANSLANDA_(1).jpg",
+      "packed": true,
+      "resolution": [
+        434,
+        652
+      ]
+    },
+    {
+      "name": "images (2).jpeg",
+      "packed": true,
+      "resolution": [
+        447,
+        447
+      ]
+    }
+  ],
+  "blink": {
+    "L": {
+      "neutral_aperture_cm2": 1.3414628526274441,
+      "closed_aperture_cm2": 0.000865201987664932,
+      "remaining_ratio": 0.0006449690246511947
+    },
+    "R": {
+      "neutral_aperture_cm2": 1.3492210798425504,
+      "closed_aperture_cm2": 0.000888415226484085,
+      "remaining_ratio": 0.0006584652728578479
+    }
+  },
+  "jaw_lip_gap_cm": {
+    "neutral": 0.035462629132188846,
+    "open": 2.295685536342217
+  },
+  "zero_area_triangles": 2,
+  "nonfinite_vertices": 0,
+  "extra_subdivision_enabled": false,
+  "subdivision_note": "Optional global subdivision disabled: exact-boolean cage with ngons has high memory cost; renders use the existing dense smooth-shaded cage.",
+  "visible_skin_meshes": [
+    "Eyeball.R",
+    "Eyeball.L",
+    "Upper_tooth_1",
+    "Upper_tooth_2",
+    "Upper_tooth_3",
+    "Upper_tooth_4",
+    "Upper_tooth_5",
+    "Upper_tooth_6",
+    "Upper_tooth_7",
+    "Upper_tooth_8",
+    "Upper_tooth_9",
+    "Upper_tooth_10",
+    "Lower_tooth_1",
+    "Lower_tooth_2",
+    "Lower_tooth_3",
+    "Lower_tooth_4",
+    "Lower_tooth_5",
+    "Lower_tooth_6",
+    "Lower_tooth_7",
+    "Lower_tooth_8",
+    "Lower_tooth_9",
+    "Lower_tooth_10",
+    "Hair / reference-guided side-part WIP03",
+    "CW_Head_Cage_WIP"
+  ]
+}

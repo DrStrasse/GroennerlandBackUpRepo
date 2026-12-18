@@ -1,0 +1,63 @@
+{
+  "source": "Christoph_Waltz_Landa_HEAD_WIP_v03.blend",
+  "method": "exact local boolean union, constrained seam fairing, facial-key reconstruction; no voxel resampling of accepted face",
+  "unions": [
+    {
+      "part": "UNION operand Neck / unfitted collar seam",
+      "vertices_after": 19610,
+      "polygons_after": 19326
+    },
+    {
+      "part": "UNION operand Ear.R / sculpted pinna v03",
+      "vertices_after": 25499,
+      "polygons_after": 24833
+    },
+    {
+      "part": "UNION operand Ear.L / sculpted pinna v03",
+      "vertices_after": 31613,
+      "polygons_after": 30592
+    }
+  ],
+  "seam_seed_vertices": 5825,
+  "faired_vertices": 13627,
+  "protected_vertices": 10032,
+  "core_face_keys": {
+    "Basis": {
+      "max_displacement_cm": 0.0,
+      "count": 10032
+    },
+    "blink_R": {
+      "max_displacement_cm": 0.0,
+      "count": 10032
+    },
+    "blink_L": {
+      "max_displacement_cm": 0.0,
+      "count": 10032
+    },
+    "jaw_open": {
+      "max_displacement_cm": 0.0,
+      "count": 10032
+    },
+    "mouth_smile": {
+      "max_displacement_cm": 0.0,
+      "count": 10032
+    },
+    "brow_raise": {
+      "max_displacement_cm": 0.0,
+      "count": 10032
+    },
+    "brow_down": {
+      "max_displacement_cm": 0.0,
+      "count": 10032
+    }
+  },
+  "mesh_components": [
+    31613
+  ],
+  "vertices": 31613,
+  "polygons": 33714,
+  "boundary_edges": 128,
+  "edges_over2": 0,
+  "native_gmod_tested": false,
+  "final_anatomy_user_approved": false
+}

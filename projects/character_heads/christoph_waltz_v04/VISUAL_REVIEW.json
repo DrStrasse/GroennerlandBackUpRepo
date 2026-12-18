@@ -1,0 +1,26 @@
+{
+  "status": "WIP_V04_VISUALLY_REVIEWED_NOT_FINAL_ANATOMY_APPROVED",
+  "reviewed_final_renders": [
+    "bald_clay_profile",
+    "bald_clay_rear_threequarter",
+    "ear_closeup",
+    "blink_front",
+    "jaw_open_front",
+    "bald_clay_threequarter and textured_threequarter on review board"
+  ],
+  "observations": [
+    "Real shared skin surface removes the separate neck cut-line; transition is visibly smoother.",
+    "Ear attachment integrated, but conchal/tragal detail has softened; small pinches and shallow slivers remain near the root. Further anatomical polish/retopology needed.",
+    "Actual blink render covers eyeballs; inner-corner pinching remains.",
+    "Jaw opens in actual render; oral interior remains provisional.",
+    "Protected face cage is preserved exactly, but extra global subdivision is now disabled to avoid excessive memory use on boolean topology.",
+    "Inherited photographic albedo/hair remain WIP."
+  ],
+  "known_mesh_residuals": {
+    "near_zero_tessellation_triangles": 2,
+    "nonfinite_vertices": 0,
+    "native_GMod_tested": false
+  },
+  "not_a_scan_or_final_manual_sculpt": true,
+  "github_publication_requested": true
+}
