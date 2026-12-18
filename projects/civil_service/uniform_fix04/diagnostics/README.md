@@ -1,0 +1,1 @@
+SOURCE WIP, NOT NATIVE ACCEPTANCE. Actual female band rim geometry replacement. Static textile print still undergoes pose-dependent curvature/proportion change. See VISUAL_REVIEW.json and POSE_CLEARANCE.json.

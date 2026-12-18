@@ -1,0 +1,33 @@
+{
+  "status": "UPPER_RIM_IMPROVED_SOURCE_CANDIDATE_NOT_IDEAL_PRINT_OR_NATIVE_ACCEPTANCE",
+  "user_requirement_closed": false,
+  "native_tested": false,
+  "reviewed_final_renders": 165,
+  "reviewed_final_sheets": 15,
+  "models": ["female_01", "female_02", "female_03", "female_04", "female_06", "female_07", "female_fang", "female_hawke", "female_rochelle", "female_wraith", "female_zoey"],
+  "departments": ["fg", "orpo", "gestapo", "komitet", "party"],
+  "poses": ["rest", "elbow", "raised"],
+  "render_method": "Blender 4.5.9, serial Cycles, 400x460 per view, 12 samples, denoising off. Complete upper_long garment loaded, not diagnostic garment-triangle filtering. No image paint-over.",
+  "observed_improvements": [
+    "The former isolated tall/narrow upper protrusion is replaced by a broad smooth outer rim across all 55 combinations.",
+    "The upper inner edge transitions smoothly around the armpit; there is no large ad-hoc radial clearance bulge in final geometry.",
+    "One centered emblem is visible on each outer surface in all inspected final views; no second PARTY side glyph was observed.",
+    "Government and PARTY retain their departmental artwork/color associations; no unrelated garment cuts were used to obtain the silhouette.",
+    "Emblem placement is centered vertically on the corrected outer strip, leaving upper/lower margins instead of clipping taller artwork against the texture boundary. Nominal prior print footprint was not reduced to conceal the geometry defect."
+  ],
+  "remaining_visual_issues": [
+    "Government symbols still appear too narrow/tall, especially Gestapo. Preserving the previous nominal footprint does not constitute correct final visual proportions.",
+    "Female_04 and the female_06/07/fang/hawke/rochelle/zoey body/pose family retain visible print slant; this is not an all-women ideal-upright pass.",
+    "Raised-arm poses show substantial apparent compression and shear, notably PARTY and the above body family. This should not be dismissed as only camera perspective or called fully undistorted.",
+    "Lower edge remains curved to follow the sleeve. Source-only diagnostic pose checks do not establish every-animation or hidden inner/back acceptance."
+  ],
+  "source_clearance_diagnostic": {
+    "representative_meshes": "FG and PARTY separately for each woman; ORPO/Gestapo/Komitet geometry and UV are checked identical to that woman's FG before reusing its fitted weights",
+    "pose_cases": 66,
+    "tested_outer_vertices_per_case": 5248,
+    "negative_nearest_surface_distance_cases": 0,
+    "minimum_signed_nearest_distance_su": 0.00028998452762607485,
+    "limit": "Nearest garment-triangle normals oriented radially in bind pose. Not robust solid containment, an inner-shell collision guarantee, or a native engine/all-animation test."
+  },
+  "acceptance": "Checkpoint the actual top-contour improvement separately. Do not replace accepted historical versions or mark the broader upright/ideal-symbol requirement complete."
+}
