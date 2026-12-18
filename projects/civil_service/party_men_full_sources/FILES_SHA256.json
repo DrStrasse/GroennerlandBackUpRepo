@@ -1,0 +1,1175 @@
+{
+  "status": "FULL_PARTY_MALE_SOURCE_INTEGRITY_NOT_NATIVE_ACCEPTANCE",
+  "characters": 3,
+  "models": 3,
+  "department": "party",
+  "standalone_relative_to_previous_patches": true,
+  "no_source_asset_edits": true,
+  "files": [
+    {
+      "file": "BODYGROUPS_ALL.csv",
+      "bytes": 5333,
+      "sha256": "7f4b95c062c338eb653a6ef5d15eec443a29306320114f68e741d4dd0ee2dea2"
+    },
+    {
+      "file": "COMPILE_DRY_RUN.txt",
+      "bytes": 458,
+      "sha256": "477c42629b6d577d513445f376dbeb473e757c56f4abc909a0a0ba3696e772ec"
+    },
+    {
+      "file": "KNOWN_LIMITATIONS.md",
+      "bytes": 1244,
+      "sha256": "5393837607cb12ccdb620fa1025007c16b6bcdfc23cebe63f76fdbf2ba73ead5"
+    },
+    {
+      "file": "MODELS.json",
+      "bytes": 17402,
+      "sha256": "7feeef00df8aecfc39289fbce306d2db5be4c933eddb97bce28ada2ef3dea984"
+    },
+    {
+      "file": "README.md",
+      "bytes": 3985,
+      "sha256": "03af3ff891d377f434b4ca723eacde5950ba7b453519bdd5bceecfe0d6009885"
+    },
+    {
+      "file": "addon/materials/models/gr/uniform_v04_compile/t_0888f7473714313c.vtf",
+      "bytes": 1104,
+      "sha256": "74cd3485508e4d1505ab6315af2340e666835ad12b21ec09d1423576a5586277"
+    },
+    {
+      "file": "addon/materials/models/gr/uniform_v04_compile/t_26a0d5b390e83407.vtf",
+      "bytes": 8388688,
+      "sha256": "a1b0aabc541563c137a22bddb58df7a6fc94878e7bcc8bbf83dab93c67c08632"
+    },
+    {
+      "file": "addon/materials/models/gr/uniform_v04_compile/t_2eaaf00a6d94f24c.vtf",
+      "bytes": 1104,
+      "sha256": "1fa5663b1d23f0ca38d3166c678b5f4cdb7b067aaefce5a7b439d8258f1b72c2"
+    },
+    {
+      "file": "addon/materials/models/gr/uniform_v04_compile/t_34adf244dd2c9347.vtf",
+      "bytes": 1104,
+      "sha256": "bd9c7fda52cf4790ddb591f3e51ecaa57fb013ddebaacb7fe61cb4a153bb8b45"
+    },
+    {
+      "file": "addon/materials/models/gr/uniform_v04_compile/t_479e5e3218aa8fde.vtf",
+      "bytes": 1104,
+      "sha256": "646eed2641e5af825173ce9164dc48288e9068ee1189632a7694411497a2d43e"
+    },
+    {
+      "file": "addon/materials/models/gr/uniform_v04_compile/t_584fd7ffd1fa11a8.vtf",
+      "bytes": 1104,
+      "sha256": "e7ec72b78c228634624b46dc6b5ba4b0f38025ba51c39f1750392b02688a2ffc"
+    },
+    {
+      "file": "addon/materials/models/gr/uniform_v04_compile/t_751150f383930d87.vtf",
+      "bytes": 1104,
+      "sha256": "bed7c5dbdacd06f674cecf6d36b3458b6aae92380cdad4135affc033490d0330"
+    },
+    {
+      "file": "addon/materials/models/gr/uniform_v04_compile/t_7d178350948acaab.vtf",
+      "bytes": 1104,
+      "sha256": "71d677bd58bd21c49770fdc72e41c03acfdd814c0f985d68078de2a415843241"
+    },
+    {
+      "file": "addon/materials/models/gr/uniform_v04_compile/t_873658298ff334a3.vtf",
+      "bytes": 1104,
+      "sha256": "a2e92d084af91ddd6d01b641412951233f4ed80d38ede81a6074b7a161ac4ae9"
+    },
+    {
+      "file": "addon/materials/models/gr/uniform_v04_compile/t_d59495f55cb29c4b.vtf",
+      "bytes": 1104,
+      "sha256": "68a72fe58ba286e318255fca13bdb4149c014e504ecad01b24126226c6d93e04"
+    },
+    {
+      "file": "addon/materials/models/gr/uniform_v04_compile/t_df47ef5a72ed980d.vtf",
+      "bytes": 1104,
+      "sha256": "03af72745f64c51057fe615fceba1c7e15337943b1d635f114acd7c13d45ae2a"
+    },
+    {
+      "file": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+      "bytes": 118,
+      "sha256": "ffc44fb95ad3d23d7359b540cc197af946647d7468bed5a7a9bbb642e327279b"
+    },
+    {
+      "file": "addon/materials/models/gr/uniform_v04_compile/u_26a0d5b390e83407.vmt",
+      "bytes": 118,
+      "sha256": "a1413c5edca6eba2c454d8f1ef113c7b4b6c2280d9174798e13a944e2d57733d"
+    },
+    {
+      "file": "addon/materials/models/gr/uniform_v04_compile/u_2eaaf00a6d94f24c.vmt",
+      "bytes": 118,
+      "sha256": "77a12cd6342aff9455b487c40f4ef97ea0f0f82d744fae5f8f2902b5976207f7"
+    },
+    {
+      "file": "addon/materials/models/gr/uniform_v04_compile/u_34adf244dd2c9347.vmt",
+      "bytes": 118,
+      "sha256": "b162d304e386d37871c002f46f54cdc0dde66f0bcfd0910b09095e5a6f49a134"
+    },
+    {
+      "file": "addon/materials/models/gr/uniform_v04_compile/u_479e5e3218aa8fde.vmt",
+      "bytes": 118,
+      "sha256": "3423e0b1d33dad2bd1d135345ef7f578851b8edb8532959f5e695b821d6f19c6"
+    },
+    {
+      "file": "addon/materials/models/gr/uniform_v04_compile/u_584fd7ffd1fa11a8.vmt",
+      "bytes": 148,
+      "sha256": "78380d598b166a60d7408add818c502e228ee396a8564cfc83af90fcec65b49f"
+    },
+    {
+      "file": "addon/materials/models/gr/uniform_v04_compile/u_751150f383930d87.vmt",
+      "bytes": 118,
+      "sha256": "6b28373d3d313ffb5e1bc10b0860c58047c8debce22bb958cfa987e555b3a6c8"
+    },
+    {
+      "file": "addon/materials/models/gr/uniform_v04_compile/u_7d178350948acaab.vmt",
+      "bytes": 162,
+      "sha256": "5e1c1dc3457c955ce81afadb2b6317c0809b9979c84d18caffe365a55d429701"
+    },
+    {
+      "file": "addon/materials/models/gr/uniform_v04_compile/u_873658298ff334a3.vmt",
+      "bytes": 118,
+      "sha256": "e81cdd50f62bc7476705d686f44debd446a4bf9e3c54204270a36f3270ece2a7"
+    },
+    {
+      "file": "addon/materials/models/gr/uniform_v04_compile/u_d59495f55cb29c4b.vmt",
+      "bytes": 162,
+      "sha256": "f066ccaf3648c9eccb1af35ba1c5ef6a6b893006d6b6e5a36a17f160fac692e7"
+    },
+    {
+      "file": "addon/materials/models/gr/uniform_v04_compile/u_df47ef5a72ed980d.vmt",
+      "bytes": 118,
+      "sha256": "5303249307575557c958346371e50eee3e9b64d24d161763789caf72242e8cda"
+    },
+    {
+      "file": "addon/materials/models/gr/v35/accessories/gl_dark.vmt",
+      "bytes": 163,
+      "sha256": "256cb829bbf17fe977055fd60ce328f3bb7eb492b45eb870c6d5f05d24b15a67"
+    },
+    {
+      "file": "addon/materials/models/gr/v35/accessories/gl_dark.vtf",
+      "bytes": 336,
+      "sha256": "17f224d265a719e20a099ac586680d59cd5f3e99efb72cc1970dc46901fa0be0"
+    },
+    {
+      "file": "addon/materials/models/gr/v35/accessories/gl_lens.vmt",
+      "bytes": 156,
+      "sha256": "458b12c84a3f81ec3c50af334f2b2e68659194fd9e4edeaeda56edc93e5caf7e"
+    },
+    {
+      "file": "addon/materials/models/gr/v35/accessories/gl_lens.vtf",
+      "bytes": 336,
+      "sha256": "054490a906fc8da7ff50ae995d06682a6e5fe9116b5b651fc50fdc5f12584c0a"
+    },
+    {
+      "file": "addon/materials/models/gr/v35/accessories/gl_oval.vmt",
+      "bytes": 163,
+      "sha256": "8c237c6db1d181d93ab019a9f9c9dd97c8bda4f4c3b385cf5c17d96e63ceb9d4"
+    },
+    {
+      "file": "addon/materials/models/gr/v35/accessories/gl_oval.vtf",
+      "bytes": 336,
+      "sha256": "44d9783cf5557c541da1010eea677f28334795e9abd02e9d62900b65aed88604"
+    },
+    {
+      "file": "addon/materials/models/gr/v35/accessories/gl_round.vmt",
+      "bytes": 164,
+      "sha256": "710e4e23dae85499dda2af137fd65bbf732aa26e75208861aee50c4d4359f2e0"
+    },
+    {
+      "file": "addon/materials/models/gr/v35/accessories/gl_round.vtf",
+      "bytes": 336,
+      "sha256": "dd2f08e8be03f1130c6f7fbe0c7b5cdc0b3321faffafe45a0d537a1ff7607eb9"
+    },
+    {
+      "file": "addon/materials/models/gr/v35/h/m04/fg/par/hand.vtf",
+      "bytes": 2796384,
+      "sha256": "d2e90c95e0e016599d1acb06d6df7daeef85396b141625ef3af4cf5267203881"
+    },
+    {
+      "file": "addon/materials/models/gr/v35/h/m04/fg/par/hand_n.vtf",
+      "bytes": 2796384,
+      "sha256": "4f9abea2a3c65b9ddececbafeece96cb8ff72896cf55d7fef68f4e320127b44f"
+    },
+    {
+      "file": "addon/materials/models/gr/v35/h/m04/sec/svc/m04_sec_s_hand.vmt",
+      "bytes": 135,
+      "sha256": "1c07992e89852875161b931d1de8fcbd8a3ba0b95aa472951226f8987d44f81b"
+    },
+    {
+      "file": "addon/materials/models/gr/v35/h/m04/sec/svc/m04_sec_s_legs.vmt",
+      "bytes": 91,
+      "sha256": "458d0503af62d8de50217236122bd41e61236065d4a3330e432652a8e671b1db"
+    },
+    {
+      "file": "addon/materials/models/gr/v35/h/m04/sec/svc/m04_sec_s_pal.vmt",
+      "bytes": 114,
+      "sha256": "e3202002f1c9c5739ec8dfef5e77d970b1214036b3fa74c7e94c2e095660afff"
+    },
+    {
+      "file": "addon/materials/models/gr/v35/h/m07/fg/par/hand.vtf",
+      "bytes": 2796384,
+      "sha256": "d2e90c95e0e016599d1acb06d6df7daeef85396b141625ef3af4cf5267203881"
+    },
+    {
+      "file": "addon/materials/models/gr/v35/h/m07/fg/par/hand_n.vtf",
+      "bytes": 2796384,
+      "sha256": "4f9abea2a3c65b9ddececbafeece96cb8ff72896cf55d7fef68f4e320127b44f"
+    },
+    {
+      "file": "addon/materials/models/gr/v35/h/m07/sec/svc/m07_sec_s_hand.vmt",
+      "bytes": 135,
+      "sha256": "63450982e8526e6277e4ccfdb0c08b468545a86a9a650e931ce690cf532812ef"
+    },
+    {
+      "file": "addon/materials/models/gr/v35/h/m07/sec/svc/m07_sec_s_legs.vmt",
+      "bytes": 91,
+      "sha256": "458d0503af62d8de50217236122bd41e61236065d4a3330e432652a8e671b1db"
+    },
+    {
+      "file": "addon/materials/models/gr/v35/h/m07/sec/svc/m07_sec_s_pal.vmt",
+      "bytes": 114,
+      "sha256": "e3202002f1c9c5739ec8dfef5e77d970b1214036b3fa74c7e94c2e095660afff"
+    },
+    {
+      "file": "addon/materials/models/gr/v35/h/m09/fg/par/hand.vtf",
+      "bytes": 2796384,
+      "sha256": "d2e90c95e0e016599d1acb06d6df7daeef85396b141625ef3af4cf5267203881"
+    },
+    {
+      "file": "addon/materials/models/gr/v35/h/m09/fg/par/hand_n.vtf",
+      "bytes": 2796384,
+      "sha256": "4f9abea2a3c65b9ddececbafeece96cb8ff72896cf55d7fef68f4e320127b44f"
+    },
+    {
+      "file": "addon/materials/models/gr/v35/h/m09/sec/svc/m09_sec_s_hand.vmt",
+      "bytes": 135,
+      "sha256": "b54c112c45f0c5bb0522656809bb89721ba0695732496c0b3e83b723a93c82de"
+    },
+    {
+      "file": "addon/materials/models/gr/v35/h/m09/sec/svc/m09_sec_s_legs.vmt",
+      "bytes": 91,
+      "sha256": "458d0503af62d8de50217236122bd41e61236065d4a3330e432652a8e671b1db"
+    },
+    {
+      "file": "addon/materials/models/gr/v35/h/m09/sec/svc/m09_sec_s_pal.vmt",
+      "bytes": 114,
+      "sha256": "e3202002f1c9c5739ec8dfef5e77d970b1214036b3fa74c7e94c2e095660afff"
+    },
+    {
+      "file": "addon/materials/models/gr/v35/h/shared/sec/cloth_of.vtf",
+      "bytes": 349604,
+      "sha256": "72f752b513f315793e7d1807a2ff62ae52348c73722880a5a59f411b0aaf9e16"
+    },
+    {
+      "file": "addon/materials/models/groennerland/accessories/holsters_v01/holster_a_flap.vmt",
+      "bytes": 395,
+      "sha256": "63bad4c8bb35053edba2df9c068b03326513e1fd4deb91584316486f53e58d39"
+    },
+    {
+      "file": "addon/materials/models/groennerland/accessories/holsters_v01/holster_a_flap.vtf",
+      "bytes": 349604,
+      "sha256": "e85f54da967d0eb99bc286b70aa5e50f8a4f7ebe363efda2111909c5b0d1040d"
+    },
+    {
+      "file": "addon/materials/models/groennerland/accessories/holsters_v01/holster_a_main.vmt",
+      "bytes": 395,
+      "sha256": "2211775e4e00fe57ed2fd484ac7eece545218c4012b83ae3b6569041ca64159d"
+    },
+    {
+      "file": "addon/materials/models/groennerland/accessories/holsters_v01/holster_a_main.vtf",
+      "bytes": 349604,
+      "sha256": "e85f54da967d0eb99bc286b70aa5e50f8a4f7ebe363efda2111909c5b0d1040d"
+    },
+    {
+      "file": "addon/materials/models/groennerland/accessories/holsters_v01/holster_a_metal.vmt",
+      "bytes": 303,
+      "sha256": "b8bb6f8264d64269411fe284bbbe1408a30b7fd0605044335a4ef75f8e784bc4"
+    },
+    {
+      "file": "addon/materials/models/groennerland/accessories/holsters_v01/holster_a_metal.vtf",
+      "bytes": 349604,
+      "sha256": "49281fb5b870e0090c10bdf5da4bf483b4cb8d1c4c62e3d9b109f34003c0fc1c"
+    },
+    {
+      "file": "addon/materials/models/groennerland/accessories/holsters_v01/holster_a_straps.vmt",
+      "bytes": 397,
+      "sha256": "b2ce69a60469555ed821e3c805e81ae3e80d71fb2f6eed06d75adff71300afa8"
+    },
+    {
+      "file": "addon/materials/models/groennerland/accessories/holsters_v01/holster_a_straps.vtf",
+      "bytes": 349604,
+      "sha256": "df2089bd87c63dab0e81bdd886a623de9fec1267ebb767a37bd86082f713c953"
+    },
+    {
+      "file": "addon/materials/models/groennerland/accessories/holsters_v01/holster_b_flap.vmt",
+      "bytes": 395,
+      "sha256": "7354e1ce04d3dc6f6fb2fb44098220beb4f5af44f3736c4ebeeb3d1dc8ee4637"
+    },
+    {
+      "file": "addon/materials/models/groennerland/accessories/holsters_v01/holster_b_flap.vtf",
+      "bytes": 349604,
+      "sha256": "8a55a0281e501c7751e2a8526ebb00960514973277b31c57081bd0d56d030b3a"
+    },
+    {
+      "file": "addon/materials/models/groennerland/accessories/holsters_v01/holster_b_main.vmt",
+      "bytes": 395,
+      "sha256": "f70269019a3b5de91c90296d90c2ce226051bc2d12bec949566f343073ea32c3"
+    },
+    {
+      "file": "addon/materials/models/groennerland/accessories/holsters_v01/holster_b_main.vtf",
+      "bytes": 349604,
+      "sha256": "8a55a0281e501c7751e2a8526ebb00960514973277b31c57081bd0d56d030b3a"
+    },
+    {
+      "file": "addon/materials/models/groennerland/accessories/holsters_v01/holster_b_metal.vmt",
+      "bytes": 303,
+      "sha256": "d3c80e102b5a3277b0caff4c2e76326b418010833579eeff3ed2cc2d6a67e78e"
+    },
+    {
+      "file": "addon/materials/models/groennerland/accessories/holsters_v01/holster_b_metal.vtf",
+      "bytes": 349604,
+      "sha256": "cb92663697428094a298b0eb2bb4d8cbabde76258beb18a6df2b652c1a93bf71"
+    },
+    {
+      "file": "addon/materials/models/groennerland/accessories/holsters_v01/holster_b_straps.vmt",
+      "bytes": 397,
+      "sha256": "b4ac9473f7848f32d7ae4267fb46a517a3201d6892bb6cc170fb488d3d201531"
+    },
+    {
+      "file": "addon/materials/models/groennerland/accessories/holsters_v01/holster_b_straps.vtf",
+      "bytes": 349604,
+      "sha256": "62024637cbf1518575d7e19a9c9e37e9a4a01048b9cd2c882a1026a0e1a85c38"
+    },
+    {
+      "file": "addon/materials/models/groennerland/accessories/holsters_v01/holster_c_flap.vmt",
+      "bytes": 395,
+      "sha256": "edc54b119a47c2366178c46a71c2623647803aca673c219630d1547dc3f35e57"
+    },
+    {
+      "file": "addon/materials/models/groennerland/accessories/holsters_v01/holster_c_flap.vtf",
+      "bytes": 349604,
+      "sha256": "334f6c673b1b6c8265efe0e2bf0759eef25b2a62bc852ccd1d3c114f7a097f7e"
+    },
+    {
+      "file": "addon/materials/models/groennerland/accessories/holsters_v01/holster_c_main.vmt",
+      "bytes": 395,
+      "sha256": "79d8afffc41814d27c9f894f56d074e33eaba90efe444368826cad9c13b3181e"
+    },
+    {
+      "file": "addon/materials/models/groennerland/accessories/holsters_v01/holster_c_main.vtf",
+      "bytes": 349604,
+      "sha256": "334f6c673b1b6c8265efe0e2bf0759eef25b2a62bc852ccd1d3c114f7a097f7e"
+    },
+    {
+      "file": "addon/materials/models/groennerland/accessories/holsters_v01/holster_c_metal.vmt",
+      "bytes": 303,
+      "sha256": "0acdd3c96681a8cb2213a6119a6e03e05bb142833601a6460bb86dd7e6d09a9a"
+    },
+    {
+      "file": "addon/materials/models/groennerland/accessories/holsters_v01/holster_c_metal.vtf",
+      "bytes": 349604,
+      "sha256": "ddb2507a2e3d49205ff1f041ae6779333ed75f0f7704baca1907418eaaa05478"
+    },
+    {
+      "file": "addon/materials/models/groennerland/accessories/holsters_v01/holster_c_straps.vmt",
+      "bytes": 397,
+      "sha256": "be234bc32fe8c63d43df40deeb44ed48fac8d7fec687d9b2c30918ca2f853045"
+    },
+    {
+      "file": "addon/materials/models/groennerland/accessories/holsters_v01/holster_c_straps.vtf",
+      "bytes": 349604,
+      "sha256": "773d6f8b35312314ab6b2ef5e93e144c1c06327e8ecab56e67156906217a6e0c"
+    },
+    {
+      "file": "addon/materials/models/groennerland/accessories/holsters_v01/holster_leather_normal.vtf",
+      "bytes": 349604,
+      "sha256": "af797cc72b3c76a941dc59ac0765686d65cdd480b7160b67e9e7f826051ec100"
+    },
+    {
+      "file": "addon/materials/models/lt_c/sci_fi/humans/citizens/erdim_facemap.vmt",
+      "bytes": 343,
+      "sha256": "0d22f5fbd674495dcc0a4ab85db036c8565ebe4501ab40ed2b9023937132b318"
+    },
+    {
+      "file": "addon/materials/models/lt_c/sci_fi/humans/citizens/erdim_facemap.vtf",
+      "bytes": 174944,
+      "sha256": "ab3e7f7b7f3693e24b18261cd74fa69d83d6ee3b7c5199900849cb3767531c57"
+    },
+    {
+      "file": "addon/materials/models/lt_c/sci_fi/humans/citizens/erdim_facemap_n.vtf",
+      "bytes": 699232,
+      "sha256": "832f1be5a426cde12ac749e292e656ca094e6c06c8a2c93278f44bb09ac32551"
+    },
+    {
+      "file": "addon/materials/models/lt_c/sci_fi/humans/citizens/eric_facemap.vmt",
+      "bytes": 316,
+      "sha256": "fdb1d7a71e08236e4ffd076340063862d9150f935a8149a10ad146c3879f1980"
+    },
+    {
+      "file": "addon/materials/models/lt_c/sci_fi/humans/citizens/eric_facemap.vtf",
+      "bytes": 699232,
+      "sha256": "f402795484533ed8dd6cff836db8f8ac42642fb4bc29f525909c34c7ba19df40"
+    },
+    {
+      "file": "addon/materials/models/lt_c/sci_fi/humans/citizens/eric_facemap_n.vtf",
+      "bytes": 699232,
+      "sha256": "8f0daad72c60e5d2b2063ae2a26e9e3da9c8bc5907850f8792a8bae79e58b66b"
+    },
+    {
+      "file": "addon/materials/models/lt_c/sci_fi/humans/citizens/mike_facemap.vmt",
+      "bytes": 340,
+      "sha256": "6ba2aea37ca9c7c13f3dccf16d6ce1237cbed1df98edbd8a565a7e3e8271801b"
+    },
+    {
+      "file": "addon/materials/models/lt_c/sci_fi/humans/citizens/mike_facemap.vtf",
+      "bytes": 699232,
+      "sha256": "c6b818afd93893eda22de554be0822d3503055169bce6d56d9176753753feb62"
+    },
+    {
+      "file": "addon/materials/models/lt_c/sci_fi/humans/citizens/mike_facemap_n.vtf",
+      "bytes": 699232,
+      "sha256": "eed29c53cf33078742a8d34d6a15ba1f32a0b5cb288075cba669909cd55ca286"
+    },
+    {
+      "file": "addon/materials/models/lt_c/sci_fi/humans/shared/eye-iris-blue-yellow.vtf",
+      "bytes": 349732,
+      "sha256": "fa7e81dd7eed7d9b8174303d2ce3122dfdbaa87e255a24940b9affe24de4ad76"
+    },
+    {
+      "file": "addon/materials/models/lt_c/sci_fi/humans/shared/eye-iris-blue.vtf",
+      "bytes": 87616,
+      "sha256": "25befdfd74758882290a841d48dcbbb7b4ad3efaa665d381501128cf3825979b"
+    },
+    {
+      "file": "addon/materials/models/lt_c/sci_fi/humans/shared/eye-iris-lt.vtf",
+      "bytes": 349732,
+      "sha256": "cd40f39804f5152c3566f831fc5205df65b96c72c0ca35919fdf689f3ea45370"
+    },
+    {
+      "file": "addon/materials/models/lt_c/sci_fi/humans/shared/eye-reflection-cubemap-.vtf",
+      "bytes": 43784,
+      "sha256": "6221f0f6ea2a269c33b372a43d6b7291c98e2d56e317e2d9621572d3e3b9b235"
+    },
+    {
+      "file": "addon/materials/models/lt_c/sci_fi/humans/shared/eyeball_l.vmt",
+      "bytes": 1106,
+      "sha256": "4841b5f0533aef988da95fe387274f3a9eae0f15b3ed524c2f3cbf9991ea7885"
+    },
+    {
+      "file": "addon/materials/models/lt_c/sci_fi/humans/shared/eyeball_l_ambient.vtf",
+      "bytes": 11144,
+      "sha256": "f18b23b8e436e71649e2c073ad38c5501fee00ec0dc7cb1f71d44b4dee6f7831"
+    },
+    {
+      "file": "addon/materials/models/lt_c/sci_fi/humans/shared/eyeball_l_blue-yellow.vmt",
+      "bytes": 1115,
+      "sha256": "290b7e234f75b664286fa0eada9bba2988965726d976f54734bf582433ebd2d9"
+    },
+    {
+      "file": "addon/materials/models/lt_c/sci_fi/humans/shared/eyeball_l_blue.vmt",
+      "bytes": 1108,
+      "sha256": "9f0556519d9d7975cfeac1351af64f151c339381dde25bac8830323adb8713f5"
+    },
+    {
+      "file": "addon/materials/models/lt_c/sci_fi/humans/shared/eyeball_r.vmt",
+      "bytes": 1108,
+      "sha256": "494da4d755fe22ccdddcfd179f20d385e107ce269b4bd4f65c9856a24b9dbfc7"
+    },
+    {
+      "file": "addon/materials/models/lt_c/sci_fi/humans/shared/eyeball_r_ambient.vtf",
+      "bytes": 11144,
+      "sha256": "ccec6e0431fa04df741ba7e083e96803bdee8d69d64be1933039ee2612d0d6df"
+    },
+    {
+      "file": "addon/materials/models/lt_c/sci_fi/humans/shared/eyeball_r_blue-yellow.vmt",
+      "bytes": 1117,
+      "sha256": "d7f3131784dfe384f1b4c104ae0caea755cfc968cf339e671e3d97639d1e58da"
+    },
+    {
+      "file": "addon/materials/models/lt_c/sci_fi/humans/shared/eyeball_r_blue.vmt",
+      "bytes": 1110,
+      "sha256": "693aa1e08205451a66d04a89f14df26ebd25db2dca8dc7105564db125b430d36"
+    },
+    {
+      "file": "addon/materials/models/lt_c/sci_fi/humans/shared/mouth.vmt",
+      "bytes": 117,
+      "sha256": "926e247f623e35a13c465c1dd923f2482326d27b3a0666ebfc4f1646e86c1d1c"
+    },
+    {
+      "file": "addon/materials/models/lt_c/sci_fi/humans/shared/mouth.vtf",
+      "bytes": 43888,
+      "sha256": "97de70a3fe379a56d1eb6ca7073adb3e0dc65810727b6562c40349136b2e27cd"
+    },
+    {
+      "file": "compile_all.py",
+      "bytes": 3328,
+      "sha256": "b64d89a93cb144be8b61645a759292de3a4c10cb447f14b9117c959a49c7be39"
+    },
+    {
+      "file": "modelsrc/male_04/common/empty.smd",
+      "bytes": 6494,
+      "sha256": "adb348ffb6585b001b7daa57eaa80a0266d0312c211821dad72b3ef5077b3970"
+    },
+    {
+      "file": "modelsrc/male_04/common/gl_dark.smd",
+      "bytes": 1038535,
+      "sha256": "a89cc9d8af2261fdd4f68fcbab0d3a3b16bf80f2a6dc72b13bd65164ae6e3a70"
+    },
+    {
+      "file": "modelsrc/male_04/common/gl_oval.smd",
+      "bytes": 1038469,
+      "sha256": "d6d5203ff1b24f72472ede3ec584d85cb64549fc380e16ce99b60db05abbefa7"
+    },
+    {
+      "file": "modelsrc/male_04/common/gl_round.smd",
+      "bytes": 1041533,
+      "sha256": "a75803363e8d76f0186d188603ebcda38ff6804b13a5b6e4cb1d7e351d05a12e"
+    },
+    {
+      "file": "modelsrc/male_04/common/head.smd",
+      "bytes": 651194,
+      "sha256": "e5f32d705dad1bbfe4beacf38a7e2f50cd8711cad1797255b4b4768f52a3c983"
+    },
+    {
+      "file": "modelsrc/male_04/common/holster_A.smd",
+      "bytes": 168210,
+      "sha256": "156cdbccd386d9a29ca4250079746c2edb071fd729c20d9daafba441b3722b2f"
+    },
+    {
+      "file": "modelsrc/male_04/common/holster_B.smd",
+      "bytes": 168210,
+      "sha256": "4ce45ab295c6c6107147a245edd155a70b066e74024bf03e33c09538194b0bf8"
+    },
+    {
+      "file": "modelsrc/male_04/common/holster_C.smd",
+      "bytes": 168210,
+      "sha256": "5644904807a2a515a82d3688cae642cfcee0bf2f5899749777def167acf19691"
+    },
+    {
+      "file": "modelsrc/male_04/common/idle.smd",
+      "bytes": 6480,
+      "sha256": "fe9910c7f97a400f4e3d3919969445500646a8dde8f33a95cf8ec5c7025c25ed"
+    },
+    {
+      "file": "modelsrc/male_04/common/male_04_01.vta",
+      "bytes": 2166263,
+      "sha256": "24d73d6c09b3ccb7d06e812d25c0f1f5e75b0a07086381b89b65a8ce526bc4d2"
+    },
+    {
+      "file": "modelsrc/male_04/common/male_04_anims/ragdoll.smd",
+      "bytes": 378429,
+      "sha256": "12492588ebd95f421ee58de8c40696f525ee211c1ebc238935533f4e52b6a3b8"
+    },
+    {
+      "file": "modelsrc/male_04/common/male_04_physics.smd",
+      "bytes": 66010,
+      "sha256": "0428ba427a87611dc37d2fba225a452159d707702d4d5c46a7ba436a120965a2"
+    },
+    {
+      "file": "modelsrc/male_04/common/qa_crouch.smd",
+      "bytes": 42680,
+      "sha256": "fd6c30bc77a13d644f437225f01e6551313662fb593374baf800c87ec39bf8a4"
+    },
+    {
+      "file": "modelsrc/male_04/common/qa_down.smd",
+      "bytes": 42652,
+      "sha256": "af0e502fc9c3d49ee03b0296f4aca433fb18698a9f0d6ddf2ac97f2d6f85f6b2"
+    },
+    {
+      "file": "modelsrc/male_04/common/qa_reach.smd",
+      "bytes": 42645,
+      "sha256": "80c94ed497a9ef3282aba7a0589e4b94a9988b0577893b93b09df11abb2e37a8"
+    },
+    {
+      "file": "modelsrc/male_04/common/qa_twist.smd",
+      "bytes": 42645,
+      "sha256": "1d800b97667478bab49fdd0b2610e8fce271cf117e0ab5f91c1492c1923020f4"
+    },
+    {
+      "file": "modelsrc/male_04/common/qa_up.smd",
+      "bytes": 42645,
+      "sha256": "bc43c0504d3a04733da8e7b9f3a541e7bb3dc8a099ba941ec557acd6c405fb7e"
+    },
+    {
+      "file": "modelsrc/male_04/party/BODYGROUPS.json",
+      "bytes": 5294,
+      "sha256": "dfd0df7c5a54cff808ce22baf7a5eb6cd8d5125cdb0faf7546ff85c37c2262a5"
+    },
+    {
+      "file": "modelsrc/male_04/party/band2.smd",
+      "bytes": 143751,
+      "sha256": "ef4decb64ca04706b421e184eaf035b5cad6291718febe0c3c4d1f94b71a780f"
+    },
+    {
+      "file": "modelsrc/male_04/party/belt.smd",
+      "bytes": 1416047,
+      "sha256": "b353e6e619266063285cd11fa8c5db658ff5a25f3702d8bf64999c6dd51f92ee"
+    },
+    {
+      "file": "modelsrc/male_04/party/civil_service_male_04_party.qc",
+      "bytes": 22397,
+      "sha256": "ed055ebfc0ffb76d331f4da68b26ff4f28476f223f4318825a77e9a6a85dffb4"
+    },
+    {
+      "file": "modelsrc/male_04/party/finish_A.smd",
+      "bytes": 87392,
+      "sha256": "00753a10c27106376ad9b01246dc550c996520462e3223f510fbeee043ec89cc"
+    },
+    {
+      "file": "modelsrc/male_04/party/finish_B.smd",
+      "bytes": 157790,
+      "sha256": "f2d989621702b69eee43e0cccc7ca2ed39141cf871e42cb73a36624547a17b7e"
+    },
+    {
+      "file": "modelsrc/male_04/party/hand_bare.smd",
+      "bytes": 5156805,
+      "sha256": "987d43628e7d20bf3611670be3f82af08fc336b81cda6b0e217e24af2253fe47"
+    },
+    {
+      "file": "modelsrc/male_04/party/hand_glove.smd",
+      "bytes": 882258,
+      "sha256": "2a0f9860553cb5393a263b0f0aff5e29e2f1ecac20b9a7949198ac70415c795f"
+    },
+    {
+      "file": "modelsrc/male_04/party/hat_beret.smd",
+      "bytes": 1108419,
+      "sha256": "1c15c85a5687b7b7e4e696d514766dbdc5e9058e028aa29aceae227e6c12c562"
+    },
+    {
+      "file": "modelsrc/male_04/party/hat_cap.smd",
+      "bytes": 6259733,
+      "sha256": "9e0f16edfc66a6520bb7f5b098674dafb49dd779cf62b349fca254050606b1ce"
+    },
+    {
+      "file": "modelsrc/male_04/party/hat_peaked.smd",
+      "bytes": 6949691,
+      "sha256": "243a10fa19ced5bbbdb9d84b1ff1f87ce159a4642a37a3769fd6bc8b810dab5f"
+    },
+    {
+      "file": "modelsrc/male_04/party/holster.smd",
+      "bytes": 167597,
+      "sha256": "2baa32478c739ec8bba6831b7e9502bc3a5ad42f65ba61028c3640880766bfdd"
+    },
+    {
+      "file": "modelsrc/male_04/party/lo_cb_gen.smd",
+      "bytes": 3563634,
+      "sha256": "e0c0dd699b976f49143a7e010ba5e5064e1104ea5e080b83b4af3214c618ac8f"
+    },
+    {
+      "file": "modelsrc/male_04/party/lo_cb_off.smd",
+      "bytes": 3256667,
+      "sha256": "ef5378f79fad522acb4c7ef36aa88b8af9229eb5a1430ab46931b8cf0db2371d"
+    },
+    {
+      "file": "modelsrc/male_04/party/lo_cb_std.smd",
+      "bytes": 3096502,
+      "sha256": "a18242fbab5b280d87931506c845b199788b0b7dd5a8c8c4398dfcec573ca812"
+    },
+    {
+      "file": "modelsrc/male_04/party/lo_jb_gen.smd",
+      "bytes": 3784397,
+      "sha256": "ab818681e65e11cf3f68312e01ffbeaf64d93a9a71c54536a19125e3277aa6ed"
+    },
+    {
+      "file": "modelsrc/male_04/party/lo_jb_off.smd",
+      "bytes": 3528593,
+      "sha256": "2318061e80fdeb4c14a50bf9b415266569726f0c93adf5f65e840758e6a726ee"
+    },
+    {
+      "file": "modelsrc/male_04/party/lo_jb_std.smd",
+      "bytes": 3395738,
+      "sha256": "a6f5a9641d5f6577923f1010b65b55697643f2a646e3a237c5b0c846bb438120"
+    },
+    {
+      "file": "modelsrc/male_04/party/lo_sh_gen.smd",
+      "bytes": 1288387,
+      "sha256": "4dace6ebb0d97c488107b4d25307b0d67236ecd3325392f900552ab1d68186d2"
+    },
+    {
+      "file": "modelsrc/male_04/party/lo_sh_off.smd",
+      "bytes": 689207,
+      "sha256": "ca7314667c68321be9b69cf894d8c974466b21e33efe953a7d0aa4b4f9cc4c1f"
+    },
+    {
+      "file": "modelsrc/male_04/party/lo_sh_std.smd",
+      "bytes": 396216,
+      "sha256": "4a9015075512dc331756ff176e01b9958609072753c5478f8ff0e5ae85cbd558"
+    },
+    {
+      "file": "modelsrc/male_04/party/upper_long.smd",
+      "bytes": 944880,
+      "sha256": "c2d253f8d9494f29fe07abc4e8730421c6d7f6c9416a238e862d16291eddf4cf"
+    },
+    {
+      "file": "modelsrc/male_04/party/upper_short.smd",
+      "bytes": 883397,
+      "sha256": "81308b167943c43b0f683b1e711922ebd77ab8c724a18ffbe878eef0475a8cec"
+    },
+    {
+      "file": "modelsrc/male_07/common/empty.smd",
+      "bytes": 6500,
+      "sha256": "ae6f1d114c5321fa4e8534cff9960580219757b9b9b59116399b445865074955"
+    },
+    {
+      "file": "modelsrc/male_07/common/gl_dark.smd",
+      "bytes": 1038653,
+      "sha256": "3ac2427a154307b1e48baa7bd1dd4264731cf833a559f83af2e30d36dbd8c049"
+    },
+    {
+      "file": "modelsrc/male_07/common/gl_oval.smd",
+      "bytes": 1038653,
+      "sha256": "23526474ab9add163b9cec4e7c46a8dbb7e8bb6fd81c1fef69120c2b26824893"
+    },
+    {
+      "file": "modelsrc/male_07/common/gl_round.smd",
+      "bytes": 1041628,
+      "sha256": "e2e4019d6c9e8b0fb4fb6c56b0d0a404b60932c8b2f619564738d3ab4abb0c91"
+    },
+    {
+      "file": "modelsrc/male_07/common/head.smd",
+      "bytes": 631256,
+      "sha256": "65c07dbed7a34deb2cb0ee872529cc0a1c57d06c3e9fecf3ed22835a931858fe"
+    },
+    {
+      "file": "modelsrc/male_07/common/holster_A.smd",
+      "bytes": 168216,
+      "sha256": "e5fc3a1e4f9d8d0a79a60e62d7838bea82460aad22ec8343cb1526304389f184"
+    },
+    {
+      "file": "modelsrc/male_07/common/holster_B.smd",
+      "bytes": 168216,
+      "sha256": "b8828458c05e06c870ea5a63bd3b46c1a469bcf912a8dc9833d953a0fe80214d"
+    },
+    {
+      "file": "modelsrc/male_07/common/holster_C.smd",
+      "bytes": 168216,
+      "sha256": "214cfc1fb910955e39f055ba0ab0a0d5f72fc7a1d28ab4a36e6cd2f22c7f78cc"
+    },
+    {
+      "file": "modelsrc/male_07/common/idle.smd",
+      "bytes": 6486,
+      "sha256": "eef7b5757f1f01b8213ee772c23bf7b9769e984bd29804fa22e6334b830a341d"
+    },
+    {
+      "file": "modelsrc/male_07/common/male_07_01.vta",
+      "bytes": 2060123,
+      "sha256": "13cb9a393d9ca10ab41a615ce989933ca90ece0db4b5593c6caef4b32343a2d0"
+    },
+    {
+      "file": "modelsrc/male_07/common/male_07_anims/ragdoll.smd",
+      "bytes": 379035,
+      "sha256": "8979860fd820ba2b762b2ad8cc3240cfd1f2bf9a85e9544f900421dc97ad780d"
+    },
+    {
+      "file": "modelsrc/male_07/common/male_07_physics.smd",
+      "bytes": 66011,
+      "sha256": "441ef6607d0f58532450e1be9f6a4cecbb33c041bd6e2815344565dc24dfeba0"
+    },
+    {
+      "file": "modelsrc/male_07/common/qa_crouch.smd",
+      "bytes": 42680,
+      "sha256": "fd6c30bc77a13d644f437225f01e6551313662fb593374baf800c87ec39bf8a4"
+    },
+    {
+      "file": "modelsrc/male_07/common/qa_down.smd",
+      "bytes": 42652,
+      "sha256": "af0e502fc9c3d49ee03b0296f4aca433fb18698a9f0d6ddf2ac97f2d6f85f6b2"
+    },
+    {
+      "file": "modelsrc/male_07/common/qa_reach.smd",
+      "bytes": 42645,
+      "sha256": "80c94ed497a9ef3282aba7a0589e4b94a9988b0577893b93b09df11abb2e37a8"
+    },
+    {
+      "file": "modelsrc/male_07/common/qa_twist.smd",
+      "bytes": 42645,
+      "sha256": "1d800b97667478bab49fdd0b2610e8fce271cf117e0ab5f91c1492c1923020f4"
+    },
+    {
+      "file": "modelsrc/male_07/common/qa_up.smd",
+      "bytes": 42645,
+      "sha256": "bc43c0504d3a04733da8e7b9f3a541e7bb3dc8a099ba941ec557acd6c405fb7e"
+    },
+    {
+      "file": "modelsrc/male_07/party/BODYGROUPS.json",
+      "bytes": 5294,
+      "sha256": "1865037bbd06affac444daa5a70d5fc82122870c9458508b6f1666b8efbbe9a0"
+    },
+    {
+      "file": "modelsrc/male_07/party/band2.smd",
+      "bytes": 143915,
+      "sha256": "0932777da27652bfb371c39f6c4c41ad714fc5157d145b4337e2a93c4ff471c7"
+    },
+    {
+      "file": "modelsrc/male_07/party/belt.smd",
+      "bytes": 1416053,
+      "sha256": "925cc2fe29ab2cb41b20bb18ddf91b1f36d97a4b57f840bf0341d9e47c0b00dd"
+    },
+    {
+      "file": "modelsrc/male_07/party/civil_service_male_07_party.qc",
+      "bytes": 22336,
+      "sha256": "dba25faf728428ae369748739f18e233b015c8d5ab3c7da6308085a837253dff"
+    },
+    {
+      "file": "modelsrc/male_07/party/finish_A.smd",
+      "bytes": 87406,
+      "sha256": "13587f4a1f0a0a70180dfb1b696e240d6769d035de9b5e32f5186246b435d198"
+    },
+    {
+      "file": "modelsrc/male_07/party/finish_B.smd",
+      "bytes": 157804,
+      "sha256": "a94bfef287cdf1d76611e67d5e1d1df1be5d5cbfab642748b946fc71c508c134"
+    },
+    {
+      "file": "modelsrc/male_07/party/hand_bare.smd",
+      "bytes": 5156811,
+      "sha256": "f22974adfbb94b7e35cd9c6e90ce167d5ad9702c3c7da3deebd1cd146670733c"
+    },
+    {
+      "file": "modelsrc/male_07/party/hand_glove.smd",
+      "bytes": 882264,
+      "sha256": "590d67228cc3bbfca16289ccdd7f64d1f59f1a58ee710c5acd4602a0f52d128b"
+    },
+    {
+      "file": "modelsrc/male_07/party/hat_beret.smd",
+      "bytes": 1108425,
+      "sha256": "1f9dea5766228f4b7534e214ae467b850f0ecf5edc6bbb1b7fa1dcd14bb12787"
+    },
+    {
+      "file": "modelsrc/male_07/party/hat_cap.smd",
+      "bytes": 6259739,
+      "sha256": "b845400102aebf3153d31b7bdb2cf3df797f0bd322c503d7d4a19388a5a0dd71"
+    },
+    {
+      "file": "modelsrc/male_07/party/hat_peaked.smd",
+      "bytes": 6949696,
+      "sha256": "4d077e039bc57530bd72b239957ce67f966ddf01c16f68ea142b9d9d2da34bcd"
+    },
+    {
+      "file": "modelsrc/male_07/party/holster.smd",
+      "bytes": 167603,
+      "sha256": "3e47f976ae2c20bf85427a7c06d04ea2824d3407e26036cad463b42f07bc346f"
+    },
+    {
+      "file": "modelsrc/male_07/party/lo_cb_gen.smd",
+      "bytes": 3563640,
+      "sha256": "dc3d8300df986bf42e77a2b3d7db5f417e3cba11b5b517ddb326dd579b6e344e"
+    },
+    {
+      "file": "modelsrc/male_07/party/lo_cb_off.smd",
+      "bytes": 3256673,
+      "sha256": "cf8cb9574fd6702bbf1411e464fd3b196945b8a2c9a66a000908b4cd50d4cff8"
+    },
+    {
+      "file": "modelsrc/male_07/party/lo_cb_std.smd",
+      "bytes": 3096508,
+      "sha256": "661b80834a51324fe6e374ba2a7108259e4382e2de1b528a7d4d07bea4bee122"
+    },
+    {
+      "file": "modelsrc/male_07/party/lo_jb_gen.smd",
+      "bytes": 3784403,
+      "sha256": "ea0623f24402e8a2694df955fdb2ac830bdd13c78b7da9f40e921d6e06712365"
+    },
+    {
+      "file": "modelsrc/male_07/party/lo_jb_off.smd",
+      "bytes": 3528599,
+      "sha256": "cace4b9e21116fb332cbbd09192616e7d2eb3cb996a1f459e59c8bfd99016f8c"
+    },
+    {
+      "file": "modelsrc/male_07/party/lo_jb_std.smd",
+      "bytes": 3395744,
+      "sha256": "a4945433ed60ccd2fce882de7fa4d519d4755fd581e90c815854417c998e62b5"
+    },
+    {
+      "file": "modelsrc/male_07/party/lo_sh_gen.smd",
+      "bytes": 1288393,
+      "sha256": "04e9bc05c2624db0130d030fea2d134c34581fee04ea688bac5294d0a34ecbb9"
+    },
+    {
+      "file": "modelsrc/male_07/party/lo_sh_off.smd",
+      "bytes": 689213,
+      "sha256": "cd0ddec388adf7aef5f594a1976b1f4d76fcf4a5a9db9d5848cd738fe3992287"
+    },
+    {
+      "file": "modelsrc/male_07/party/lo_sh_std.smd",
+      "bytes": 396224,
+      "sha256": "f77c09448fe4ce876517a0c1639afe98a957b25f376b29ea53e94959ffc2b7a1"
+    },
+    {
+      "file": "modelsrc/male_07/party/upper_long.smd",
+      "bytes": 944886,
+      "sha256": "94ffff3b4c6be8b0e11f235ec120ca198bf7016d1447050a9aa8dae6970ce138"
+    },
+    {
+      "file": "modelsrc/male_07/party/upper_short.smd",
+      "bytes": 883403,
+      "sha256": "22b90a87b4b285d8c2f4fafd9371e9ca7935e68dbe3523207ae1697b4b98d9a6"
+    },
+    {
+      "file": "modelsrc/male_09/common/empty.smd",
+      "bytes": 6497,
+      "sha256": "68f3ae3115327999d623f0e08ffc34a5d34406728bb07b63f0402f64efff4fc8"
+    },
+    {
+      "file": "modelsrc/male_09/common/gl_dark.smd",
+      "bytes": 1038482,
+      "sha256": "c58b7309b1fcfdf3a25ec1d3d3d5b884054380f67e4a7d0a011de27c37f0b18c"
+    },
+    {
+      "file": "modelsrc/male_09/common/gl_oval.smd",
+      "bytes": 1038512,
+      "sha256": "7a9e3f00c805c670bbfc0b0cfe7dc64b84b862cf6f9ec51a976af44b23025ac3"
+    },
+    {
+      "file": "modelsrc/male_09/common/gl_round.smd",
+      "bytes": 1041516,
+      "sha256": "6b515880bab8aea863eda2ccbb1e7d63a54cfc9634d77a178535314928367c36"
+    },
+    {
+      "file": "modelsrc/male_09/common/head.smd",
+      "bytes": 682292,
+      "sha256": "15f63a6c6851e5b7c0309ea4a0e9d7c32f2b09c0e4dd51572ee8802a3defb17d"
+    },
+    {
+      "file": "modelsrc/male_09/common/holster_A.smd",
+      "bytes": 168213,
+      "sha256": "bd14ece2f071d94e22b0075fd17253813e1764d3a430dee4b9f7ae74730d47ce"
+    },
+    {
+      "file": "modelsrc/male_09/common/holster_B.smd",
+      "bytes": 168213,
+      "sha256": "4f321adff8121340f8017dc5347d7dded4936f113e527bd5ac91597916a3ea8f"
+    },
+    {
+      "file": "modelsrc/male_09/common/holster_C.smd",
+      "bytes": 168213,
+      "sha256": "c77ef796187d6bfa5500eff8a258eb34ea0e862a8126a8033811900657c0851f"
+    },
+    {
+      "file": "modelsrc/male_09/common/idle.smd",
+      "bytes": 6483,
+      "sha256": "69dc7040064a9e15b2ed12ef4a0a4c477092a6ae26feb5d9f9c24d27078e99f8"
+    },
+    {
+      "file": "modelsrc/male_09/common/male_09_01.vta",
+      "bytes": 2216066,
+      "sha256": "54a5d277b9628d9d299785722089cf461f37896bc500feb53e5097c82404af66"
+    },
+    {
+      "file": "modelsrc/male_09/common/male_09_anims/ragdoll.smd",
+      "bytes": 378631,
+      "sha256": "ec0fce5701ea03dafdb5c086efc9155f822fa34800608d506c34cf8e29dbb40c"
+    },
+    {
+      "file": "modelsrc/male_09/common/male_09_physics.smd",
+      "bytes": 66019,
+      "sha256": "235c414095d02dfebcd7fb6dc47d2900d37d17af257588c9399576d1b73ca450"
+    },
+    {
+      "file": "modelsrc/male_09/common/qa_crouch.smd",
+      "bytes": 42680,
+      "sha256": "fd6c30bc77a13d644f437225f01e6551313662fb593374baf800c87ec39bf8a4"
+    },
+    {
+      "file": "modelsrc/male_09/common/qa_down.smd",
+      "bytes": 42652,
+      "sha256": "af0e502fc9c3d49ee03b0296f4aca433fb18698a9f0d6ddf2ac97f2d6f85f6b2"
+    },
+    {
+      "file": "modelsrc/male_09/common/qa_reach.smd",
+      "bytes": 42645,
+      "sha256": "80c94ed497a9ef3282aba7a0589e4b94a9988b0577893b93b09df11abb2e37a8"
+    },
+    {
+      "file": "modelsrc/male_09/common/qa_twist.smd",
+      "bytes": 42645,
+      "sha256": "1d800b97667478bab49fdd0b2610e8fce271cf117e0ab5f91c1492c1923020f4"
+    },
+    {
+      "file": "modelsrc/male_09/common/qa_up.smd",
+      "bytes": 42645,
+      "sha256": "bc43c0504d3a04733da8e7b9f3a541e7bb3dc8a099ba941ec557acd6c405fb7e"
+    },
+    {
+      "file": "modelsrc/male_09/party/BODYGROUPS.json",
+      "bytes": 5294,
+      "sha256": "d89e4808cf62d384cd519f1c7e15a06ff00fc1849b2ed4aca16d9a0f4d9b89a4"
+    },
+    {
+      "file": "modelsrc/male_09/party/band2.smd",
+      "bytes": 143926,
+      "sha256": "1963052ff6c3e693ce41a0e23e251afd2ebdfa07c08f50b7771bdd3e8a8e1fac"
+    },
+    {
+      "file": "modelsrc/male_09/party/belt.smd",
+      "bytes": 1415987,
+      "sha256": "7a72223f820bf3446aec289e07bda9582d049e2a2d8cc5429a6328074ede9e29"
+    },
+    {
+      "file": "modelsrc/male_09/party/civil_service_male_09_party.qc",
+      "bytes": 22422,
+      "sha256": "695ca7b4a53697374b4685e886834fccde98044fa0dbca7d9b10e88d1a749841"
+    },
+    {
+      "file": "modelsrc/male_09/party/finish_A.smd",
+      "bytes": 87513,
+      "sha256": "da16f2c90bc597af6f555cc1b10e3b8e07b73ae69f8611cbbd0473a1cf234625"
+    },
+    {
+      "file": "modelsrc/male_09/party/finish_B.smd",
+      "bytes": 157953,
+      "sha256": "27d1b48d188cec1bcbe8b58ef10532b4c77da12b9620ebe40f6cb94a96046440"
+    },
+    {
+      "file": "modelsrc/male_09/party/hand_bare.smd",
+      "bytes": 5156548,
+      "sha256": "36452e54ac3952cebdec69a6d425c6f127932ebb848230a1e76ee6539f7332a6"
+    },
+    {
+      "file": "modelsrc/male_09/party/hand_glove.smd",
+      "bytes": 882278,
+      "sha256": "add50dd2dc6f37f29d92cbc709244ba9e82a11ef606fbece59ad5424871f3bd0"
+    },
+    {
+      "file": "modelsrc/male_09/party/hat_beret.smd",
+      "bytes": 1108418,
+      "sha256": "5da48cc46334ac1f3281d197db5dbf18375fe0b61e2f592a6bd935b4d558521e"
+    },
+    {
+      "file": "modelsrc/male_09/party/hat_cap.smd",
+      "bytes": 6260971,
+      "sha256": "1d16c875798e50485c71d2823ab3d0280fd2c8a65bd9209c4b0170277bd19a36"
+    },
+    {
+      "file": "modelsrc/male_09/party/hat_peaked.smd",
+      "bytes": 6949899,
+      "sha256": "35a4aca7ca8206490f9fa111d25caf6028eb2743896c0b450551dc1635765dba"
+    },
+    {
+      "file": "modelsrc/male_09/party/holster.smd",
+      "bytes": 167607,
+      "sha256": "1fab0a3ec43178a4ad2443d5495bcadd71482ff3447bd32bd32ad858ff19da6a"
+    },
+    {
+      "file": "modelsrc/male_09/party/lo_cb_gen.smd",
+      "bytes": 3563626,
+      "sha256": "85aef5952de7d2000aee83f2f8c0752cce627481615d0142a4d270b3d5a0e9e5"
+    },
+    {
+      "file": "modelsrc/male_09/party/lo_cb_off.smd",
+      "bytes": 3256659,
+      "sha256": "74ed1b96df02e0e54b4b85de39ec0ab6a832a1cdcad8c2a518de9c0de5cc5900"
+    },
+    {
+      "file": "modelsrc/male_09/party/lo_cb_std.smd",
+      "bytes": 3096488,
+      "sha256": "b48582ead2fd2e0c3d181c84d3310f753585e77a4ebeae725ecce01dde290623"
+    },
+    {
+      "file": "modelsrc/male_09/party/lo_jb_gen.smd",
+      "bytes": 3784394,
+      "sha256": "34192d49d5fa27643e32f3c815a5d90981d24a21b0c01b896b02586b7743bb99"
+    },
+    {
+      "file": "modelsrc/male_09/party/lo_jb_off.smd",
+      "bytes": 3528596,
+      "sha256": "c99600c32001dcbd142ee8d5a48acd19e48e6d154b4895770d9c124b4302c672"
+    },
+    {
+      "file": "modelsrc/male_09/party/lo_jb_std.smd",
+      "bytes": 3395741,
+      "sha256": "84880aebcb65f85a7a18fb8ab7bfe852c5af0c46d2d800363076bf762b4d9252"
+    },
+    {
+      "file": "modelsrc/male_09/party/lo_sh_gen.smd",
+      "bytes": 1288384,
+      "sha256": "e059e38836888d97853bd1e69aab93fa39e7f28d83f0f1ec5d995c122a594b2c"
+    },
+    {
+      "file": "modelsrc/male_09/party/lo_sh_off.smd",
+      "bytes": 689210,
+      "sha256": "4292679a2fa85eb01f5c493aabf131368f533c7466b8b87db68d38b5cab1f449"
+    },
+    {
+      "file": "modelsrc/male_09/party/lo_sh_std.smd",
+      "bytes": 396229,
+      "sha256": "6af70b9c749b06c63f38d79a9e9524b631d8a193f1ce48575c2a65826de47ab0"
+    },
+    {
+      "file": "modelsrc/male_09/party/upper_long.smd",
+      "bytes": 944908,
+      "sha256": "2cf3ccd59be7d2c8a3e8308c438962478eb45ed69547c8d42e8f874e5656f057"
+    },
+    {
+      "file": "modelsrc/male_09/party/upper_short.smd",
+      "bytes": 883425,
+      "sha256": "2ddff8ea47b0ca321386c6f8e3ce0fff34ca2ce235417ad32fd00c0adab782cf"
+    },
+    {
+      "file": "qa_reports/PACKAGE_PREFLIGHT.json",
+      "bytes": 17942,
+      "sha256": "f3e5f6f1c9bf9fd5b2f726d653e637b3650b5684425fb55de20125399928e116"
+    },
+    {
+      "file": "textures/models/gr/uniform_v04_compile/t_0888f7473714313c.png",
+      "bytes": 86,
+      "sha256": "7bfe1c95ff6775dc69bb6933f357673a0afb943c3bb7bcd54901c2db739cdca1"
+    },
+    {
+      "file": "textures/models/gr/uniform_v04_compile/t_26a0d5b390e83407.png",
+      "bytes": 179098,
+      "sha256": "0403dfd637bbd5720f31e140fa931a96df49e56ade85cb80b66f15ffaf99db1c"
+    },
+    {
+      "file": "textures/models/gr/uniform_v04_compile/t_2eaaf00a6d94f24c.png",
+      "bytes": 86,
+      "sha256": "f7c43a5d88fd9cf0d1aab57ba6c31aaaa107ad3a7fe4e7046d68e37b9c3cfffe"
+    },
+    {
+      "file": "textures/models/gr/uniform_v04_compile/t_34adf244dd2c9347.png",
+      "bytes": 86,
+      "sha256": "3892776beb64a86b27ac5e915e5cc0f0d81d56d4586e74f9edd464525a35c340"
+    },
+    {
+      "file": "textures/models/gr/uniform_v04_compile/t_479e5e3218aa8fde.png",
+      "bytes": 86,
+      "sha256": "e84177f638c0048757811019eeb47a0269e8aa0dd4151412713890c7fc11a6e7"
+    },
+    {
+      "file": "textures/models/gr/uniform_v04_compile/t_584fd7ffd1fa11a8.png",
+      "bytes": 86,
+      "sha256": "fb4b6afa6fee02603e34d78a35fbc88e3aea45fe5d03c56f6c549826504f153d"
+    },
+    {
+      "file": "textures/models/gr/uniform_v04_compile/t_751150f383930d87.png",
+      "bytes": 87,
+      "sha256": "1b285f3936913e90a0dd6e0e07b8f09b964a4e4b95cca70b1883a576183642fc"
+    },
+    {
+      "file": "textures/models/gr/uniform_v04_compile/t_7d178350948acaab.png",
+      "bytes": 86,
+      "sha256": "daa36e75f47803ad400b1214429ad87cf304792ff514b7dd34316f6dcbcf6d11"
+    },
+    {
+      "file": "textures/models/gr/uniform_v04_compile/t_873658298ff334a3.png",
+      "bytes": 86,
+      "sha256": "9ecff8be37feedd09edb165f5a5ec29911f6e1ec988c72534812955da9c918df"
+    },
+    {
+      "file": "textures/models/gr/uniform_v04_compile/t_d59495f55cb29c4b.png",
+      "bytes": 87,
+      "sha256": "540a4570200d1326e291aed581b8a6aa05cc1c26626d74720ec7543558a1058a"
+    },
+    {
+      "file": "textures/models/gr/uniform_v04_compile/t_df47ef5a72ed980d.png",
+      "bytes": 86,
+      "sha256": "6cf70778b99051dc05be7d2f29162a407c09e58bb1cb1688ffabef7beb8dee9c"
+    },
+    {
+      "file": "verify_sources.py",
+      "bytes": 870,
+      "sha256": "926440c6ffb8ba87246c7a2689582ff29d6fd82659c0dc81d0cb0fef5892c465"
+    }
+  ]
+}
