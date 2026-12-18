@@ -1,0 +1,40 @@
+{
+  "status": "V07_EDITABLE_CANDIDATE_REQUIRES_VISUAL_REVIEW",
+  "source_v06_sha256": "e98a9f29b0852df9922a0ce1b37bd0c0bd0527eac54c29ec5d7c84f1d0bb842a",
+  "protected_vertices": 10032,
+  "keys": {
+    "Basis": {
+      "protected_max_delta_cm": 0.0
+    },
+    "blink_R": {
+      "protected_max_delta_cm": 0.0
+    },
+    "blink_L": {
+      "protected_max_delta_cm": 0.0
+    },
+    "jaw_open": {
+      "protected_max_delta_cm": 0.0
+    },
+    "mouth_smile": {
+      "protected_max_delta_cm": 0.0
+    },
+    "brow_raise": {
+      "protected_max_delta_cm": 0.0
+    },
+    "brow_down": {
+      "protected_max_delta_cm": 0.0
+    }
+  },
+  "cranial_correction": "reduced high posterior excess, local crown/temple refinement; uncalibrated artistic interpretation, not measured bone",
+  "ear_correction": "upper attachment tilt, compact lobule, local concha/root relaxation; no claim of final actor-specific cartilage",
+  "native_gmod_tested": false,
+  "ear_relief_review": {
+    "status": "REJECTED_NOT_APPLIED",
+    "reason": "front-surface relief projection produced cartilage foldovers on actual close render; only original local tilt/lobule/relaxation retained"
+  },
+  "max_head_displacement_cm": 0.6226603849433202,
+  "hair_volume_vertices": 22784,
+  "hair_accent_fibres": 620,
+  "thick_regular_ribbons_removed": true,
+  "source_v06_unchanged": true
+}
