@@ -1,0 +1,45 @@
+{
+  "status": "WIP02_MULTIVIEW_SCULPT_NOT_LIKENESS_APPROVED",
+  "face_cage_vertices": 20242,
+  "face_cage_quads": 20176,
+  "non_quad_faces": 0,
+  "head_boundary_edges": 128,
+  "head_nonmanifold_edges_over2": 0,
+  "shape_keys": [
+    "Basis",
+    "blink_R",
+    "blink_L",
+    "jaw_open",
+    "mouth_smile",
+    "brow_raise",
+    "brow_down"
+  ],
+  "eye_objects": 2,
+  "eyes_independently_generated": true,
+  "rig_bones": [
+    "Head",
+    "Jaw",
+    "Eye.R",
+    "Eye.L"
+  ],
+  "native_project_skeleton_bound": false,
+  "QC_generated": false,
+  "StudioMDL_GMod_tested": false,
+  "source_references": 9,
+  "automatic_views": 8,
+  "manual_profile": true,
+  "same_face_photo_atlas_as_v01": true,
+  "albedo_report": "research/ALBEDO_V02_REPORT.json",
+  "modeled_nostril_cavities": 2,
+  "individual_eyebrow_hairs": true,
+  "monocular_depth_is_approximate": true,
+  "retopology": "automatic quad correspondence cage, not final manual facial retopology",
+  "reference_topology_license": "Apache2 MediaPipe",
+  "unknown_anatomy": [
+    "uncalibrated profile/depth",
+    "back of skull",
+    "neck seam"
+  ],
+  "additional_surface_detail": "nasolabial folds, lower lid transitions, forehead and glabella creases in mesh space",
+  "controls_on": "CW_WIP_Rig / controls custom properties"
+}
