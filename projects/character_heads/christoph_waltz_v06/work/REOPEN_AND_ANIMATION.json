@@ -1,0 +1,185 @@
+{
+  "reopened": true,
+  "frame_on_open": 1,
+  "vertices": 31613,
+  "polygons": 33714,
+  "protected_vertices": 10032,
+  "keys": {
+    "Basis": {
+      "max_protected_difference_cm": 0.0
+    },
+    "blink_R": {
+      "max_protected_difference_cm": 0.0
+    },
+    "blink_L": {
+      "max_protected_difference_cm": 0.0
+    },
+    "jaw_open": {
+      "max_protected_difference_cm": 0.0
+    },
+    "mouth_smile": {
+      "max_protected_difference_cm": 0.0
+    },
+    "brow_raise": {
+      "max_protected_difference_cm": 0.0
+    },
+    "brow_down": {
+      "max_protected_difference_cm": 0.0
+    }
+  },
+  "frames": [
+    {
+      "frame": 1,
+      "keys": {
+        "Basis": 0.0,
+        "blink_R": 0.0,
+        "blink_L": 0.0,
+        "jaw_open": 0.0,
+        "mouth_smile": 0.0,
+        "brow_raise": 0.0,
+        "brow_down": 0.0
+      },
+      "eye_eulers": {
+        "Eye.L": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "Eye.R": [
+          0.0,
+          -0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "frame": 16,
+      "keys": {
+        "Basis": 0.0,
+        "blink_R": 1.0,
+        "blink_L": 1.0,
+        "jaw_open": 0.0,
+        "mouth_smile": 0.0,
+        "brow_raise": 0.0,
+        "brow_down": 0.0
+      },
+      "eye_eulers": {
+        "Eye.L": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "Eye.R": [
+          0.0,
+          -0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "frame": 30,
+      "keys": {
+        "Basis": 0.0,
+        "blink_R": 0.0,
+        "blink_L": 0.0,
+        "jaw_open": 1.0,
+        "mouth_smile": 0.0,
+        "brow_raise": 0.0,
+        "brow_down": 0.0
+      },
+      "eye_eulers": {
+        "Eye.L": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "Eye.R": [
+          0.0,
+          -0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "frame": 50,
+      "keys": {
+        "Basis": 0.0,
+        "blink_R": 0.0,
+        "blink_L": 0.0,
+        "jaw_open": 0.0,
+        "mouth_smile": 0.800000011920929,
+        "brow_raise": 0.0,
+        "brow_down": 0.0
+      },
+      "eye_eulers": {
+        "Eye.L": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "Eye.R": [
+          0.0,
+          -0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "frame": 70,
+      "keys": {
+        "Basis": 0.0,
+        "blink_R": 0.0,
+        "blink_L": 0.0,
+        "jaw_open": 0.0,
+        "mouth_smile": 0.0,
+        "brow_raise": 0.0,
+        "brow_down": 0.0
+      },
+      "eye_eulers": {
+        "Eye.L": [
+          -0.10471975803375244,
+          -0.0,
+          0.3141592741012573
+        ],
+        "Eye.R": [
+          -0.10471975803375244,
+          -0.0,
+          0.3141592741012573
+        ]
+      }
+    }
+  ],
+  "native_gmod_tested": false,
+  "boundary_edges": 128,
+  "edges_over2": 0,
+  "all_original_file_images_packed": true,
+  "source_v05_sha256": "1ea6696cc2bb08b9c3b519b3dd2f24cc3996cd6f80990311aa060afc1e457491",
+  "master_sha256": "e98a9f29b0852df9922a0ce1b37bd0c0bd0527eac54c29ec5d7c84f1d0bb842a",
+  "hair_objects": [
+    {
+      "name": "Hair / v06 fitted volume and asymmetric hairline",
+      "type": "MESH",
+      "parent": "CW_WIP_Rig / controls",
+      "parent_type": "BONE",
+      "parent_bone": "Head",
+      "finite": true
+    },
+    {
+      "name": "Hair / v06 layered side-swept locks",
+      "type": "MESH",
+      "parent": "CW_WIP_Rig / controls",
+      "parent_type": "BONE",
+      "parent_bone": "Head",
+      "finite": true
+    },
+    {
+      "name": "Hair / v06 restrained flow fibres",
+      "type": "CURVE",
+      "parent": "CW_WIP_Rig / controls",
+      "parent_type": "BONE",
+      "parent_bone": "Head",
+      "finite": true
+    }
+  ],
+  "hair_follows_head_pose": true
+}

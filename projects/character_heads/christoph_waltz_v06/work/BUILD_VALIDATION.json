@@ -1,0 +1,44 @@
+{
+  "status": "V06_CANDIDATE_REQUIRES_RENDER_REVIEW",
+  "source_v05_sha256": "1ea6696cc2bb08b9c3b519b3dd2f24cc3996cd6f80990311aa060afc1e457491",
+  "skull_changes": [
+    "local reduction of low posterior corner",
+    "softened nuchal transition",
+    "less flattened posterior crown and refined upper-temple/parietal relation",
+    "local pinna-root transition relaxation"
+  ],
+  "protected_face_vertices": 10032,
+  "shape_keys": {
+    "Basis": {
+      "protected_max_delta_cm": 0.0
+    },
+    "blink_R": {
+      "protected_max_delta_cm": 0.0
+    },
+    "blink_L": {
+      "protected_max_delta_cm": 0.0
+    },
+    "jaw_open": {
+      "protected_max_delta_cm": 0.0
+    },
+    "mouth_smile": {
+      "protected_max_delta_cm": 0.0
+    },
+    "brow_raise": {
+      "protected_max_delta_cm": 0.0
+    },
+    "brow_down": {
+      "protected_max_delta_cm": 0.0
+    }
+  },
+  "skull_correction_art_directed_not_measured_bone": true,
+  "native_gmod_tested": false,
+  "first_hair_candidate_rejected": "regular plastic ribs and zipper part; reduced heights and added directional breakup before delivery",
+  "hair_lock_count": 53,
+  "hair_volume_vertices": 14016,
+  "hair_lock_vertices": 16218,
+  "hair_fibre_splines": 1484,
+  "max_skull_displacement_cm": 0.41805682001547617,
+  "hair_type": "editable fitted shell + convex swept lock meshes + sparse flow fibres; no hair texture photo added",
+  "source_v05_unchanged": true
+}
