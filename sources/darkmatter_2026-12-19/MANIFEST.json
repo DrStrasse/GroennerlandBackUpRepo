@@ -1,5 +1,5 @@
 {
-  "pack": "gr_darkmatter_core_v2",
+  "pack": "gr_darkmatter_core_v3",
   "created": "2026-12-19",
   "packs": {
     "gr_darkmatter_core_v1": {
@@ -28,6 +28,21 @@
         "smd_files": 97
       },
       "notes": "слоистое ядро: dm_core_hot / dm_plasma / dm_void / dm_field / dm_arc / dm_spark"
+    },
+    "gr_darkmatter_core_v3": {
+      "file": "gr_darkmatter_core_v3.zip",
+      "bytes": 11525833,
+      "sha256": "2b8d6be0ef5e8ff3fdd39cd7eb1ae04f775a43b4833d749ba6d453989c71e372",
+      "entries": 253,
+      "uncompressed_bytes": 72770236,
+      "content": {
+        "props": 7,
+        "materials_vmt": 34,
+        "materials_vtf": 34,
+        "smd_files": 128,
+        "triangles": 131718
+      },
+      "notes": "бронестеклянная камера вокруг ядра (dm_core_rig_sealed), новые пульты, dm_terminal, ограждение палубы"
     }
   },
   "contents": [
@@ -35,6 +50,7 @@
     "modelsrc/gr/props/dm_emitter_pod",
     "modelsrc/gr/props/dm_console_main",
     "modelsrc/gr/props/dm_console_side",
+    "modelsrc/gr/props/dm_terminal",
     "modelsrc/gr/props/dm_cable_run",
     "materials/models/gr/props/darkmatter/*.vmt|*.vtf|*.png",
     "README_RU.txt"
@@ -42,10 +58,12 @@
   "notes": [
     "Все модели $staticprop, $contents \"solid\", коллизия — бокс-халл.",
     "13 материалов с $selfillum: dm_keyboard, dm_screen, dm_screen_amber, dm_core_hot, dm_plasma, dm_field, dm_arc, dm_spark, dm_glow, dm_energy, dm_energy_violet, dm_lamp_amber, dm_lamp_green, dm_lamp_red.",
-    "Прозрачность: dm_plasma / dm_field / dm_arc / dm_spark — $additive + $nocull; dm_void — $translucent + $nocull.",
-    "Текстуры процедурные (PIL+numpy), 32 шт.; пересобираются build_darkmatter_art.py.",
-    "Геометрия: 5 моделей, 94 830 треугольников суммарно; крупнейшая — dm_core_rig (86 054).",
-    "Ядро слоистое: радиусы 23 / 62 / 74 / 82 плюс дуги (r≈78–81) и 26 мотыльков (r=92–118).",
+    "Прозрачность: dm_plasma / dm_field / dm_arc / dm_spark — $additive + $nocull; dm_void и dm_armor_glass — $translucent + $nocull.",
+    "Текстуры процедурные (PIL+numpy), 34 шт.; пересобираются build_darkmatter_art.py.",
+    "Геометрия: 7 моделей, 131 718 треугольников суммарно; крупнейшая — dm_core_rig (108 938), вариант со стеклом — 113 986.",
+    "dm_core_rig_sealed лежит в одном modelsrc с dm_core_rig и ссылается на те же SMD плюс свои (стекло и рама).",
+    "Ядро слоистое: радиусы 23 / 62 / 74 / 82 плюс дуги (r≈78–81), 11 внутренних разрядов и 26 мотыльков (r=92–118).",
+    "Дизайн-листы для геометрии: concept/dm4_installation_concept.png, concept/dm4_console_concept.png, concept/dm4_glass_cell_concept.png.",
     "VTF — BGRA8888, степени двойки, srctools; StudioMDL не запускался (нет движка в песочнице)."
   ]
 }

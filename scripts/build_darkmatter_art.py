@@ -477,6 +477,60 @@ def mat_concrete(size=256):
 
 # --------------------------------------------------------------------------- #
 
+def mat_armor_glass(size=512, seed=181):
+    """Armoured glass: faint green tint, dust streaks and scratches (translucent)."""
+    n = fbm(size, 5, seed)
+    n2 = fbm(size, 8, seed + 7)
+    streak = np.clip((fbm(size, 3, seed + 19) - 0.55) * 3.0, 0, 1)
+    yy = np.mgrid[0:size, 0:size][0].astype(np.float32) / size
+    rgb = np.zeros((size, size, 3), dtype=np.float32)
+    rgb += np.array([66, 88, 88])
+    rgb += (n[..., None] - 0.5) * np.array([26, 34, 34])
+    rgb += streak[..., None] * np.array([70, 84, 82])
+    rgb += (n2[..., None] - 0.5) * np.array([18, 20, 20])
+    # grime collects along the bottom, dust sheets near the top
+    rgb *= (0.86 + 0.20 * (1.0 - yy))[..., None]
+    alpha = 0.19 + 0.12 * streak + 0.07 * np.clip(1.0 - yy * 3.0, 0, 1)
+    return _rgba(np.clip(rgb, 0, 255), np.clip(alpha, 0, 0.38))
+
+
+def mat_gauge(size=256, seed=191):
+    """Round analogue dial: dark face, white scale, red needle, brass rim."""
+    ss = 4
+    big = size * ss
+    img = Image.new("RGB", (big, big), (14, 15, 17))
+    d = ImageDraw.Draw(img)
+    c = big / 2.0
+    R = big * 0.47
+    d.ellipse([c - R, c - R, c + R, c + R], fill=(226, 220, 200))
+    R2 = R * 0.86
+    d.ellipse([c - R2, c - R2, c + R2, c + R2], fill=(26, 28, 32))
+    f = _font(int(big * 0.075))
+    for i in range(11):
+        a = math.radians(-140 + 280 * i / 10.0)
+        ca, sa = math.cos(a), math.sin(a)
+        r0, r1 = R2 * 0.72, R2 * 0.93
+        w = 3 if i % 5 else 6
+        d.line([(c + ca * r0, c + sa * r0), (c + ca * r1, c + sa * r1)],
+               fill=(224, 224, 214), width=w)
+        if i % 5 == 0:
+            tx, ty = c + ca * R2 * 0.52, c + sa * R2 * 0.52
+            d.text((tx, ty), str(i), font=f, fill=(206, 206, 196), anchor="mm")
+    # red danger arc from 8 to 10
+    d.arc([c - R2 * 0.86, c - R2 * 0.86, c + R2 * 0.86, c + R2 * 0.86],
+          28, 40, fill=(206, 46, 34), width=int(big * 0.016))
+    a = math.radians(-140 + 280 * 0.62)
+    d.line([(c - math.cos(a) * R2 * 0.12, c - math.sin(a) * R2 * 0.12),
+            (c + math.cos(a) * R2 * 0.78, c + math.sin(a) * R2 * 0.78)],
+           fill=(212, 48, 36), width=int(big * 0.020))
+    d.ellipse([c - big * 0.026, c - big * 0.026, c + big * 0.026, c + big * 0.026],
+              fill=(70, 66, 58))
+    # glass reflection
+    d.arc([c - R2 * 0.9, c - R2 * 0.9, c + R2 * 0.9, c + R2 * 0.9],
+          200, 260, fill=(96, 102, 110), width=int(big * 0.010))
+    return img.resize((size, size), Image.LANCZOS)
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--out", default="props/darkmatter/art")
@@ -525,6 +579,8 @@ def main(argv=None):
     save(mat_keyboard(), "dm_keyboard")
     save(mat_glass(), "dm_glass")
     save(mat_concrete(), "dm_concrete")
+    save(mat_armor_glass(), "dm_armor_glass")
+    save(mat_gauge(), "dm_gauge")
 
     meta = {"generator": "scripts/build_darkmatter_art.py",
             "note": "procedural; no external art", "textures": written}

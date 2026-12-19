@@ -354,6 +354,10 @@ MATERIALS = {
                           selfillum=True, selfillumtint=(0.7, 1.0, 0.7)),
     "dm_lamp_red": dict(art="dm_lamp_red.png", surfaceprop="glass", phong=False,
                         selfillum=True, selfillumtint=(1.0, 0.5, 0.4)),
+    "dm_armor_glass": dict(art="dm_armor_glass.png", surfaceprop="glass", phong=False,
+                           alpha_mode="translucent"),
+    "dm_gauge": dict(art="dm_gauge.png", surfaceprop="glass", phongexponent=36,
+                     phong=False),
 }
 
 # --------------------------------------------------------------------------- #
@@ -628,6 +632,151 @@ def sphere_and_cage():
         A.add("dm_cable_black",
               cable((20 * c, 20 * s, SPH_Z + CAGE_R + 22), (14 * c, 14 * s, 452),
                     radius=1.4, sag=-4.0))
+    return A
+
+
+
+# --------------------------------------------------------------------------- #
+# armoured glass cell around the core
+# --------------------------------------------------------------------------- #
+
+CELL_R = 150.0
+CELL_TOP = 468.0
+CELL_BOT = 44.0
+CELL_FACE = 22.5                      # octagon: posts at 0/45/90..., faces between
+
+
+def _face_halfwidth(radius=CELL_R):
+    return radius * math.tan(math.radians(22.5))
+
+
+def glass_cell():
+    """Octagonal armoured-glass cell: bolted posts, layered panes, hazard sill.
+
+    Posts sit exactly on the ring-support azimuths (0/45/90...), so the containment
+    arms pass behind them instead of clipping through a pane.
+    """
+    A = Asm()
+    hw = _face_halfwidth()
+    face_w = 2.0 * hw
+
+    def rot(tris, deg):
+        return transform(tris, rot=(0, 0, deg))
+
+    # sill, coping and the octagonal base the whole cell stands on
+    A.add("dm_steel", cylinder(CELL_R + 9, 12, (0, 0, 50), segments=8, scale=26.0))
+    A.add("dm_hazard", cylinder(CELL_R + 10.5, 8, (0, 0, 40), segments=8, scale=44.0))
+    A.add("dm_steel_light", cylinder(CELL_R + 12, 5, (0, 0, 36.5), segments=8, scale=24.0))
+    A.add("dm_steel_light", cylinder(CELL_R + 7, 11, (0, 0, CELL_TOP + 3),
+                                     segments=8, scale=26.0))
+    A.add("dm_brass", cylinder(CELL_R + 8.5, 3.2, (0, 0, CELL_TOP - 2.4),
+                               segments=8, scale=26.0))
+    for k in range(8):                                            # sill anchor bolts
+        a = math.radians(CELL_FACE + 45 * k)
+        x, y = (CELL_R + 4) * math.cos(a), (CELL_R + 4) * math.sin(a)
+        A.add("dm_steel_light", bolt((x, y, 56.6), r=2.6, h=2.4, segments=8))
+
+    for k in range(8):
+        az = CELL_FACE + 45.0 * k
+        a = math.radians(az)
+        c, sn = math.cos(a), math.sin(a)
+
+        # --- pane: two stacked layers so the armour reads as thick glass
+        A.add("dm_armor_glass",
+              rot(box((2.2, face_w - 13, 186), (CELL_R + 0.4, 0, 158),
+                      art_faces=("+x", "-x"), scale=1.0), az))
+        A.add("dm_armor_glass",
+              rot(box((2.2, face_w - 13, 186), (CELL_R + 0.4, 0, 352),
+                      art_faces=("+x", "-x"), scale=1.0), az))
+        # frame: jambs, transom, head and sill rails
+        for side in (-1, 1):
+            y = side * (hw - 5.0)
+            A.add("dm_steel_light", rot(box((11, 11, 404), (CELL_R - 1.5, y, 253),
+                                            scale=14.0), az))
+        A.add("dm_steel", rot(box((12, face_w, 14), (CELL_R - 1.0, 0, 60), scale=18.0), az))
+        A.add("dm_steel", rot(box((10, face_w, 9), (CELL_R - 0.5, 0, 255), scale=16.0), az))
+        A.add("dm_steel", rot(box((12, face_w, 13), (CELL_R - 1.0, 0, 450), scale=18.0), az))
+        # clamp plates where the transom meets the jambs
+        for side in (-1, 1):
+            A.add("dm_galv", rot(box((5, 13, 22), (CELL_R + 3.2, side * (hw - 5.0), 255),
+                                     scale=8.0), az))
+            A.add("dm_brass", rot(bolt_ring(1, 0, n=2, r=1.5, h=1.4,
+                                            center=(CELL_R + 5.4, side * (hw - 5.0), 255)),
+                                  az))
+        # diagonal hazard corner flashes on the head rail
+        A.add("dm_hazard", rot(plate((0.8, 26, 9), (CELL_R + 5.2, 0, 450), scale=1.0), az))
+
+    # posts on the eight vertices, with clamps, bolts and status lamps
+    for k in range(8):
+        az = 0.0 + 45.0 * k
+        a = math.radians(az)
+        c, sn = math.cos(a), math.sin(a)
+        A.add("dm_steel_light", rot(box((22, 22, 416), (CELL_R * c, CELL_R * sn, 252),
+                                        scale=20.0), az))
+        A.add("dm_steel", rot(box((32, 32, 8), (CELL_R * c, CELL_R * sn, 62), scale=12.0), az))
+        A.add("dm_steel", rot(box((32, 32, 8), (CELL_R * c, CELL_R * sn, 446), scale=12.0), az))
+        for dz in (62.0, 446.0):
+            A.add("dm_brass", rot(bolt_ring(12, 0, n=4, r=1.8, h=1.8,
+                                            center=(CELL_R * c, CELL_R * sn, dz)), az))
+        lamp = "dm_lamp_green" if k % 2 else "dm_lamp_red"
+        A.add("dm_black", rot(box((9, 12, 15),
+                                  ((CELL_R + 1) * c, (CELL_R + 1) * sn, 400),
+                                  scale=8.0), az))
+        A.add(lamp, rot(cylinder(3.1, 1.6,
+                                 ((CELL_R + 6.2) * c, (CELL_R + 6.2) * sn, 405),
+                                 segments=10), az))
+        # thimble of cable hanging off the post head
+        A.add("dm_cable_black", cable((CELL_R * c, CELL_R * sn, 470),
+                                      (CELL_R * c * 0.93, CELL_R * sn * 0.93, 396),
+                                      radius=1.3, sag=-6.0))
+
+    # service door on the back face (azimuth 202.5) with a brass hand wheel
+    az = 202.5
+    a = math.radians(az)
+    c, sn = math.cos(a), math.sin(a)
+    door_z = 130.0
+    A.add("dm_steel_light", rot(box((9, 62, 148), (CELL_R - 2.0, 0, door_z), scale=20.0), az))
+    A.add("dm_steel", rot(box((5, 52, 136), (CELL_R - 6.0, 0, door_z), scale=18.0), az))
+    A.add("dm_hazard", rot(plate((0.8, 40, 11), (CELL_R - 8.8, 0, door_z + 52), scale=1.0), az))
+    A.add("dm_black", rot(box((3, 8, 8), (CELL_R - 9.2, 20, door_z), scale=8.0), az))
+    A.add("dm_brass", rot(transform(torus_arc(8.0, 1.6, seg_u=20, seg_v=6),
+                                    (CELL_R - 11.0, 0, door_z)), az))
+    A.add("dm_brass", rot(cylinder(2.4, 4.0, (CELL_R - 11.0, 0, door_z), segments=10), az))
+    for i in range(4):                                  # hand-wheel spokes
+        ang = math.radians(45 + 90 * i)
+        A.add("dm_brass", rot(box((1.8, 15.0, 1.8),
+                                  (CELL_R - 11.0, 0.0, door_z), scale=6.0), az + 45 * i))
+    return A
+
+
+# --------------------------------------------------------------------------- #
+# inner discharges: jagged bolts between the singularity and the plasma shell
+# --------------------------------------------------------------------------- #
+
+def core_lightning(count=11, seed=31):
+    A = Asm()
+    rnd = _rng(seed)
+    for k in range(count):
+        z0 = 2.0 * next(rnd) - 1.0
+        a0 = math.tau * next(rnd)
+        r0 = math.sqrt(max(0.0, 1 - z0 * z0))
+        d = (r0 * math.cos(a0), r0 * math.sin(a0), z0)
+        up = (0.0, 0.0, 1.0) if abs(d[2]) < 0.9 else (1.0, 0.0, 0.0)
+        side = (d[1] * up[2] - d[2] * up[1], d[2] * up[0] - d[0] * up[2],
+                d[0] * up[1] - d[1] * up[0])
+        ln = math.sqrt(sum(v * v for v in side)) or 1.0
+        side = tuple(v / ln for v in side)
+        pts = []
+        r_in, r_out = 26.0, SPH_R * (0.62 + 0.3 * next(rnd))
+        steps = 6
+        for i in range(steps + 1):
+            t = i / steps
+            r = r_in + (r_out - r_in) * t
+            j1 = (next(rnd) - 0.5) * 9.0 * math.sin(math.pi * t)
+            j2 = (next(rnd) - 0.5) * 9.0 * math.sin(math.pi * t)
+            pts.append((r * d[0] + j1 * side[0], r * d[1] + j1 * side[1],
+                        SPH_Z + r * d[2] + j2))
+        A.add(["dm_energy", "dm_energy_violet"][k % 2], bp.tube(pts, 0.9, segments=4))
     return A
 
 
@@ -1015,20 +1164,228 @@ def emitter_pod(radial=POD_R):
 
 
 def console(main=True, at=(0.0, 0.0)):
-    """Operator console facing +X: the operator stands at +X, the panel tilts to them.
+    """Operator desk built from the console concept sheet.
 
-    Panel-local axes: `lx` is depth (panel-local +X points away from the operator),
-    `ly` is width, `lz` is up out of the panel.
+    Facing +X (the operator stands at +X).  `lx` is depth, `ly` width, `lz` out of
+    the panel plane, so every control is placed in panel space and tilted with it.
     """
     A = Asm()
-    w = 96.0 if main else 60.0
-    d = 52.0 if main else 44.0
-    body_h = 44.0 if main else 34.0
+    w = 104.0 if main else 70.0
+    d = 54.0 if main else 46.0
+    body_h = 46.0 if main else 38.0
     X, Y = at
     z0 = DECK_TOP
-    tilt = 22.0
+    tilt = 32.0
     ca, sa = math.cos(math.radians(tilt)), math.sin(math.radians(tilt))
-    base_z = z0 + 13 + body_h
+    top_z = z0 + 12 + body_h
+
+    def ptop(lx, ly, lz):
+        return (X + lx * ca + lz * sa, Y + ly, top_z + (-lx * sa + lz * ca))
+
+    def pon(sx, sy, sz, lx, ly, lz, scale=12.0, art=False):
+        kw = dict(art_faces=("+z",)) if art else {}
+        return transform(box((sx, sy, sz), (0, 0, 0), scale=(1.0 if art else scale), **kw),
+                         ptop(lx, ly, lz), (0, tilt, 0))
+
+    # ---- plinth, cabinet, cheeks -----------------------------------------
+    A.add("dm_steel_light", box((d + 12, w + 12, 6), (X, Y, z0 + 3), scale=20.0))
+    A.add("dm_hazard", box((d + 14, w + 14, 3.5), (X, Y, z0 + 7.5), scale=30.0))
+    A.add("dm_steel", box((d, w, body_h), (X, Y, z0 + 9 + body_h / 2), scale=26.0))
+    # angled side cheeks (the trapezoid silhouette from the concept)
+    for sy in (-1, 1):
+        A.add("dm_steel_light",
+              transform(box((d * 1.02, 4.0, body_h * 0.92), (0, 0, 0), scale=18.0),
+                        (X, Y + sy * (w / 2 + 1.4), z0 + 9 + body_h / 2), (0, 0, 0)))
+        A.add("dm_galv", box((d * 0.74, 1.8, body_h * 0.62),
+                             (X - 1, Y + sy * (w / 2 + 3.4), z0 + 32), scale=16.0))
+        A.add("dm_brass", bolt_ring(9, 0, n=4, r=1.2,
+                                    center=(X - 1, Y + sy * (w / 2 + 4.6), z0 + 32)))
+        hx = X + d * 0.42
+        A.add("dm_orange", strut((hx, Y + sy * (w / 2 + 4), z0 + 30),
+                                 (hx, Y + sy * (w / 2 + 4), z0 + 58), 1.7, segments=8))
+        A.add("dm_orange", strut((hx, Y + sy * (w / 2 + 4), z0 + 58),
+                                 (hx - 16, Y + sy * (w / 2 + 4), z0 + 58), 1.7, segments=8))
+
+    # ---- front face: hazard plate, grille, drawers, label ----------------
+    A.add("dm_hazard", plate((1.2, w * 0.52, 12), (X + d / 2 + 0.8, Y - w * 0.10, z0 + 21),
+                             scale=1.0))
+    A.add("dm_black", box((1.0, w * 0.20, 16), (X + d / 2 + 0.3, Y + w * 0.31, z0 + 33),
+                          scale=10.0))
+    for i in range(5):
+        A.add("dm_steel_light", box((1.8, w * 0.17, 1.3),
+                                    (X + d / 2 + 1.2, Y + w * 0.31, z0 + 26 + i * 3.6),
+                                    scale=8.0))
+    A.add("dm_steel_light", box((2.6, w * 0.22, 13), (X + d / 2 + 1.0, Y - w * 0.33,
+                                                      z0 + 30), scale=10.0))
+    A.add("dm_orange", box((3.4, w * 0.16, 1.8), (X + d / 2 + 2.2, Y - w * 0.33,
+                                                  z0 + 32), scale=8.0))
+    A.add("dm_label", plate((0.9, 34, 13), (X + d / 2 + 1.4, Y - w * 0.30, z0 + 14),
+                            scale=1.0))
+    for i in range(2):                                   # drawer stack, brass pulls
+        A.add("dm_steel_light", box((2.0, w * 0.20, 11),
+                                    (X + d / 2 + 1.0, Y - w * 0.06, z0 + 14 + i * 14),
+                                    scale=10.0))
+        A.add("dm_brass", box((1.4, 9, 1.8), (X + d / 2 + 2.3, Y - w * 0.06,
+                                              z0 + 14 + i * 14), scale=8.0))
+    A.add("dm_black", box((2.6, w * 0.94, 5.0), (X + d / 2 - 1.2, Y, z0 + 11.5), scale=10.0))
+    for sy in (-1, 1):                                   # stiffener ribs
+        A.add("dm_steel_light", box((2.2, 4.0, body_h * 0.86),
+                                    (X + d / 2 + 0.6, Y + sy * (w * 0.42), z0 + 9 + body_h / 2),
+                                    scale=10.0))
+
+    # ---- sloped panel ----------------------------------------------------
+    A.add("dm_steel", pon(40, w - 6, 5.0, -2, 0, 13, scale=24.0))
+    A.add("dm_black", pon(35, w - 14, 1.0, -2, 0, 15.8, scale=10.0))
+
+    # ---- rear hood with the CRTs recessed into its face ------------------
+    hood_h = 38.0 if main else 32.0
+    hood_d = 26.0
+    hz = -0.5 + hood_h / 2.0                  # hood centre, measured off the panel plane
+    A.add("dm_steel_light", pon(hood_d, w - 26, hood_h, -23, 0, hz, scale=22.0))
+    A.add("dm_steel", pon(hood_d + 3, w - 22, 4.5, -23, 0, -0.5 + hood_h + 2.2, scale=16.0))
+    A.add("dm_galv", pon(hood_d + 2, 3.0, hood_h + 5, -23 + hood_d / 2 + 1.0, 0,
+                         -0.5 + hood_h / 2, scale=12.0))       # centre divider
+    screens = 2 if main else 1
+    sw = 26.0 if main else 30.0
+    for i in range(screens):
+        ly = (-25.0 if i == 0 else 25.0) if main else 0.0
+        front = -23 + hood_d / 2.0        # hood face nearest the operator
+        A.add("dm_black", pon(3.0, sw + 8, hood_h - 10, front - 1.5, ly, hz, scale=8.0))
+        A.add("dm_screen", pon(1.6, sw, hood_h - 16, front + 0.4, ly, hz,
+                               art=True))                     # glowing CRT face
+        A.add("dm_steel_light", pon(2.2, sw + 10, 1.8, front + 0.6, ly,
+                                    hz + (hood_h - 6) / 2, scale=8.0))   # bezel lip
+        A.add("dm_steel_light", pon(2.2, sw + 10, 1.8, front + 0.6, ly,
+                                    hz - (hood_h - 6) / 2, scale=8.0))
+        for sy in (-1, 1):                                     # bezel screws
+            A.add("dm_brass", transform(cylinder(1.5, 1.2, (0, 0, 0), segments=6),
+                                        ptop(front + 1.0, ly + sy * (sw / 2 + 4.5),
+                                             hz + (hood_h - 8) / 2), (0, tilt + 90, 0)))
+            A.add("dm_brass", transform(cylinder(1.5, 1.2, (0, 0, 0), segments=6),
+                                        ptop(front + 1.0, ly + sy * (sw / 2 + 4.5),
+                                             hz - (hood_h - 8) / 2), (0, tilt + 90, 0)))
+        A.add("dm_lamp_amber", transform(cylinder(1.6, 1.4, (0, 0, 0), segments=8),
+                                         ptop(front + 0.9, ly - sw / 2 - 1.0,
+                                              hz - (hood_h - 6) / 2 - 3.0), (0, tilt + 90, 0)))
+    for i in range(3):                                         # hood cooling fins
+        A.add("dm_galv", pon(hood_d * 0.92, 2.2, hood_h * 0.62, -20,
+                             (i - 1) * (w * 0.26), hz + 1.0, scale=10.0))
+    A.extend(bundle(ptop(-23 - hood_d / 2 + 2, w * 0.34, hz - 8),
+                    (X - d / 2 - 26, Y + w * 0.42, z0 + 20), n=3, radius=1.2, sag=8))
+
+    # ---- control cluster -------------------------------------------------
+    # panel spans lx -22..18, ly -w/2..w/2; the hood face sits at lx -7,
+    # so every control lives between lx -6 and 18.
+    # emergency stop on a brass collar (front left)
+    ex, ey = 12.0, -w / 2 + 13
+    A.add("dm_brass", transform(torus_arc(7.4, 2.0, seg_u=20, seg_v=6),
+                                ptop(ex, ey, 16.4), (0, tilt, 0)))
+    A.add("dm_black", transform(cylinder(8.2, 1.6, (0, 0, 0), segments=14),
+                                ptop(ex, ey, 16.7), (0, tilt, 0)))
+    A.add("dm_lamp_red", transform(sphere(6.6, (0, 0, 0), segments=16, rings=8,
+                                          scale=(1, 1, 0.62)),
+                                   ptop(ex, ey, 19.6), (0, tilt, 0)))
+    A.add("dm_lamp_green", transform(cylinder(1.8, 1.2, (0, 0, 0), segments=8),
+                                     ptop(ex - 11, ey, 16.6), (0, tilt, 0)))
+    A.add("dm_lamp_amber", transform(cylinder(1.8, 1.2, (0, 0, 0), segments=8),
+                                     ptop(ex - 16, ey, 16.6), (0, tilt, 0)))
+    # trackball in a raised bezel
+    A.add("dm_steel_light", pon(11, 15, 2.2, 2.0, -w / 2 + 15, 16.5, scale=8.0))
+    A.add("dm_black", transform(sphere(5.2, (0, 0, 0), segments=14, rings=7,
+                                       scale=(1, 1, 0.7)),
+                                ptop(2.0, -w / 2 + 15, 18.2), (0, tilt, 0)))
+    # keyboard across the front
+    A.add("dm_keyboard", pon(15, 46, 1.6, 9.0, -3.0, 16.9, art=True))
+    A.add("dm_black", pon(17, 50, 0.9, 9.0, -3.0, 16.2, scale=8.0))
+    # gate lever, front right
+    lvx, lvy = 11.0, w / 2 - 21
+    A.add("dm_black", pon(9, 13, 1.8, lvx, lvy, 16.5, scale=8.0))
+    A.add("dm_brass", transform(torus_arc(4.8, 1.2, seg_u=14, seg_v=5),
+                                ptop(lvx, lvy, 16.8), (0, tilt, 0)))
+    A.add("dm_galv", transform(cylinder(1.6, 15, (0, 0, 0), segments=8),
+                               ptop(lvx, lvy, 23.0), (0, tilt - 16, 0)))
+    A.add("dm_black", transform(cylinder(2.7, 9, (0, 0, 0), segments=10),
+                                ptop(lvx + 4.0, lvy, 30.0), (0, tilt - 16, 0)))
+    # knob column (middle-left)
+    for i in range(4):
+        ly = -w / 2 + 32 + i * 11.0
+        A.add("dm_brass", transform(torus_arc(3.2, 0.9, seg_u=12, seg_v=5),
+                                    ptop(4.0, ly, 16.5), (0, tilt, 0)))
+        A.add("dm_black", transform(cylinder(2.7, 3.0, (0, 0, 0), segments=12,
+                                            radius_top=2.1),
+                                    ptop(4.0, ly, 18.0), (0, tilt, 0)))
+        A.add("dm_yellow", transform(box((0.9, 2.2, 0.8), (0, 0, 0), scale=6.0),
+                                     ptop(4.0, ly, 19.6), (0, tilt, 0)))
+    # toggle bank (middle-right)
+    for i in range(6):
+        ly = -w / 2 + 32 + i * 11.0
+        A.add("dm_black", transform(box((5.0, 5.0, 1.3), (0, 0, 0), scale=6.0),
+                                    ptop(-3.0, ly, 16.5), (0, tilt, 0)))
+        A.add("dm_galv", transform(cylinder(1.0, 4.6, (0, 0, 0), segments=6),
+                                   ptop(-3.0, ly, 18.6), (0, tilt + 22, 0)))
+    # dials (back row, clear of the hood)
+    for i in range(4):
+        lx = -2.0 + (i // 2) * 0.0
+        ly = 2.0 + i * 12.0
+        A.add("dm_brass", transform(torus_arc(7.4, 1.4, seg_u=16, seg_v=6),
+                                    ptop(lx, ly, 16.5), (0, tilt, 0)))
+        A.add("dm_gauge", pon(7.6, 7.6, 0.9, lx, ly, 16.9, art=True))
+    # hazard-striped guard bar across the front of the panel
+    A.add("dm_hazard", pon(2.6, w - 18, 2.8, 16.4, 0, 18.0, scale=1.0))
+    A.add("dm_steel_light", pon(3.4, w - 16, 2.4, 17.6, 0, 16.9, scale=10.0))
+    # square push-button pad (front left, under the e-stop)
+    for i in range(3):
+        for j in range(2):
+            A.add("dm_black", transform(box((4.2, 4.2, 1.2), (0, 0, 0), scale=6.0),
+                                        ptop(15.0, -w / 2 + 26 + j * 6.0,
+                                             16.6 + i * 0.0), (0, tilt, 0)))
+            A.add(["dm_lamp_amber", "dm_lamp_green"][j],
+                  transform(cylinder(1.5, 1.0, (0, 0, 0), segments=8),
+                            ptop(15.0, -w / 2 + 26 + j * 6.0, 17.5), (0, tilt, 0)))
+    # pilot lamp row along the hood edge
+    for i in range(5):
+        ly = -18.0 + i * 10.0
+        mat = ("dm_lamp_green", "dm_lamp_amber", "dm_lamp_red",
+               "dm_lamp_amber", "dm_lamp_green")[i]
+        A.add("dm_black", transform(box((5.4, 5.4, 1.2), (0, 0, 0), scale=6.0),
+                                    ptop(-5.5, ly, 16.5), (0, tilt, 0)))
+        A.add(mat, transform(sphere(2.1, (0, 0, 0), segments=10, rings=5,
+                                    scale=(1, 1, 0.7)),
+                             ptop(-5.5, ly, 17.6), (0, tilt, 0)))
+
+    # ---- work light ------------------------------------------------------
+    lx, ly = X - d * 0.30, Y + w / 2 - 9
+    A.add("dm_steel_light", cylinder(4.4, 5, (lx, ly, z0 + 9 + body_h + 4.5), segments=10))
+    A.add("dm_galv", cable((lx, ly, z0 + 14 + body_h), (lx + 9, ly - 3, z0 + 32 + body_h),
+                           radius=1.1, sag=-6))
+    A.add("dm_steel_light", lathe_smooth([(6, 0), (5, 4), (3, 7)], segments=14,
+                                         center=(lx + 9, ly - 3, z0 + 30 + body_h)))
+    A.add("dm_glow", cylinder(3.6, 1.2, (lx + 9, ly - 3, z0 + 30 + body_h), segments=14))
+
+    # ---- cable looms to the floor ---------------------------------------
+    A.extend(bundle((X - d / 2 - 2, Y - 16, z0 + 26), (X - d / 2 - 40, Y - 52, z0 + 4),
+                    n=4, radius=1.3, sag=10))
+    A.extend(bundle((X - d / 2 - 2, Y + 12, z0 + 20), (X - d / 2 - 30, Y + 56, z0 + 4),
+                    n=3, radius=1.2, sag=8))
+    A.add("dm_cable_black", ring_xf(7.0, 1.5, (X - d / 2 - 14, Y + 36, z0 + 4),
+                                    rot=(90, 0, 0), seg_u=16, seg_v=6))
+    return A
+
+
+def terminal(at=(0.0, 0.0), az=0.0):
+    """Standing operator terminal: pedestal, raked button deck, hooded CRT.
+
+    Built with the same panel-space helpers as `console()`, so the controls always
+    sit on the raked plate instead of floating inside it.
+    """
+    A = Asm()
+    X, Y = at
+    z0 = DECK_TOP
+    w, d = 34.0, 40.0
+    body_h = 40.0
+    tilt = 30.0
+    ca, sa = math.cos(math.radians(tilt)), math.sin(math.radians(tilt))
+    base_z = z0 + 8 + body_h
 
     def ptop(lx, ly, lz):
         return (X + lx * ca + lz * sa, Y + ly, base_z + (-lx * sa + lz * ca))
@@ -1038,85 +1395,62 @@ def console(main=True, at=(0.0, 0.0)):
         return transform(box((sx, sy, sz), (0, 0, 0), scale=(1.0 if art else scale), **kw),
                          ptop(lx, ly, lz), (0, tilt, 0))
 
-    # plinth, hazard skirt, cabinet, top slab
-    A.add("dm_steel_light", box((d + 10, w + 10, 6), (X, Y, z0 + 3), scale=20.0))
-    A.add("dm_hazard", box((d + 12, w + 12, 3), (X, Y, z0 + 7.5), scale=30.0))
-    A.add("dm_steel", box((d, w, body_h), (X, Y, z0 + 9 + body_h / 2), scale=26.0))
-    A.add("dm_steel_light", box((d + 4, w + 4, 4), (X, Y, z0 + 9 + body_h + 2), scale=24.0))
+    # plinth + pedestal
+    A.add("dm_steel_light", box((d + 8, w + 8, 5), (X, Y, z0 + 2.5), scale=18.0))
+    A.add("dm_hazard", box((d + 10, w + 10, 3), (X, Y, z0 + 6.5), scale=30.0))
+    A.add("dm_steel", box((d, w, body_h), (X, Y, z0 + 8 + body_h / 2), scale=22.0))
+    A.add("dm_steel_light", box((d + 3, w + 3, 3.5), (X, Y, z0 + 8 + body_h + 1.7),
+                                scale=18.0))
+    # front panel details: label, vent, kick plate
+    A.add("dm_label", plate((0.9, 20, 9), (X + d / 2 + 0.7, Y - 3, z0 + 26), scale=1.0))
+    A.add("dm_black", box((1.4, 18, 9), (X + d / 2 + 0.5, Y + 8, z0 + 26), scale=10.0))
+    for i in range(3):
+        A.add("dm_steel_light", box((2.0, 15, 1.2), (X + d / 2 + 1.1, Y + 8,
+                                                     z0 + 23 + i * 3.0), scale=6.0))
+    A.add("dm_black", box((1.2, w * 0.8, 4.0), (X + d / 2 - 0.4, Y, z0 + 11), scale=8.0))
 
-    # front face: vents, drawer stack, kick grille, warning plate
+    # raked control deck
+    A.add("dm_steel", pon(30, w - 4, 4.5, 0, 0, 2.0, scale=20.0))
+    A.add("dm_black", pon(26, w - 8, 0.8, 0, 0, 4.4, scale=10.0))
+    lamp_cycle = ("dm_lamp_green", "dm_lamp_amber", "dm_lamp_red",
+                  "dm_lamp_green", "dm_lamp_amber")
+    for i in range(4):
+        for j in range(4):
+            lx, ly = -0.5 + j * 3.5, -10.5 + i * 4.7
+            A.add("dm_black", pon(3.0, 3.0, 1.0, lx, ly, 4.9, scale=6.0))
+            A.add(lamp_cycle[(i * 5 + j) % 5],
+                  transform(cylinder(1.05, 0.9, (0, 0, 0), segments=8),
+                            ptop(lx, ly, 5.6), (0, tilt, 0)))
+    for i in range(3):                                    # knob column, right side
+        ly = 3.0 + i * 5.6
+        A.add("dm_brass", transform(torus_arc(3.4, 0.9, seg_u=12, seg_v=5),
+                                    ptop(6.5, ly, 4.9), (0, tilt, 0)))
+        A.add("dm_black", transform(cylinder(2.8, 2.8, (0, 0, 0), segments=10),
+                                    ptop(6.5, ly, 6.2), (0, tilt, 0)))
+    A.add("dm_lamp_red", transform(sphere(2.4, (0, 0, 0), segments=12, rings=6,
+                                          scale=(1, 1, 0.7)),
+                                   ptop(-9.0, -w / 2 + 5.0, 5.4), (0, tilt, 0)))
+
+    # hood with the CRT, facing the operator
+    A.add("dm_steel_light", pon(18, w - 8, 24, -16.5, 0, 18, scale=20.0))
+    A.add("dm_steel", pon(20, w - 5, 4.0, -16.5, 0, 30.5, scale=14.0))
+    A.add("dm_black", pon(3.0, 24, 15, -8.0, 0, 18, scale=8.0))
+    A.add("dm_screen", pon(1.6, 22, 13, -6.8, 0, 18, art=True))
+    A.add("dm_steel_light", pon(2.4, 26, 1.8, -6.6, 0, 26.0, scale=8.0))
+    A.add("dm_lamp_amber", transform(cylinder(1.2, 1.2, (0, 0, 0), segments=8),
+                                     ptop(-6.4, -12.0, 10.0), (0, tilt + 90, 0)))
+    # side grab handles
     for sy in (-1, 1):
-        vy = Y + sy * (w * 0.29)
-        A.add("dm_black", box((1.0, w * 0.24, 16), (X + d / 2 + 0.2, vy, z0 + 36), scale=10.0))
-        for i in range(4):
-            A.add("dm_steel_light", box((1.6, w * 0.21, 1.4),
-                                        (X + d / 2 + 1.0, vy, z0 + 30 + i * 4), scale=8.0))
-    A.add("dm_steel_light", box((2.4, 24, 12), (X + d / 2 + 0.8, Y + 4, z0 + 19), scale=10.0))
-    A.add("dm_orange", box((3.2, 15, 1.6), (X + d / 2 + 2.0, Y + 4, z0 + 21), scale=8.0))
-    A.add("dm_label", plate((0.8, 34, 13), (X + d / 2 + 1.4, Y - w * 0.27, z0 + 18), scale=1.0))
-
-    # wedge under the panel so it does not float above the cabinet
-    A.add("dm_steel_light", box((d * 0.62, w - 12, 11),
-                                (X + 2, Y, z0 + 9 + body_h + 7), scale=20.0))
-    # tilted panel body
-    A.add("dm_steel", pon(34, w - 8, 4.5, -2, 0, 12, scale=24.0))
-    A.add("dm_black", pon(30, w - 14, 1.0, -2, 0, 14.6, scale=10.0))
-
-    screens = (2 if main else 1)
-    for i in range(screens):
-        ly = (-21.0 if i == 0 else 21.0) if main else 0.0
-        sw = 34.0 if main else 30.0
-        A.add("dm_steel_light", pon(24, sw + 6, 2.4, -7, ly, 15.6, scale=14.0))
-        A.add("dm_screen", pon(20, sw, 1.2, -7, ly, 17.0, art=True))
-        A.add("dm_steel", pon(4, sw + 6, 9, -19, ly, 20.5, scale=12.0))     # hood
-    # keyboard, switch bank, kill switch
-    A.add("dm_keyboard", pon(12, 40, 1.2, 9, -8, 16.6, art=True))
-    for i in range(8):
-        mat = ("dm_lamp_green", "dm_lamp_amber", "dm_lamp_red", "dm_lamp_green")[i % 4]
-        lx = 12 - (i % 2) * 4.0
-        ly = 6 + (i // 2) * 5.5
-        A.add(mat, transform(cylinder(1.7, 2.2, (0, 0, 0), segments=8),
-                             ptop(lx, ly, 16.4), (0, tilt, 0)))
-        A.add("dm_black", transform(box((4.4, 4.4, 1.0), (0, 0, 0), scale=6.0),
-                                    ptop(lx, ly, 15.8), (0, tilt, 0)))
-    A.add("dm_black", transform(cylinder(4.4, 2.0, (0, 0, 0), segments=12),
-                                ptop(-16, w / 2 - 12, 16.0), (0, tilt, 0)))
-    A.add("dm_lamp_red", transform(sphere(3.8, (0, 0, 0), segments=14, rings=7,
-                                          scale=(1, 1, 0.65)),
-                                   ptop(-16, w / 2 - 12, 18.0), (0, tilt, 0)))
-    for k in range(3):
-        A.add("dm_galv", transform(cylinder(0.9, 5, (0, 0, 0), segments=6),
-                                   ptop(-14, -w / 2 + 12 + k * 5, 17.4), (0, tilt + 20, 0)))
-
-    # side panels with brass fixings, plus orange grab handles
-    for sy in (-1, 1):
-        A.add("dm_galv", box((d * 0.72, 1.6, body_h * 0.6), (X - 2, Y + sy * (w / 2 + 0.4),
-                                                             z0 + 34), scale=16.0))
-        A.add("dm_brass", bolt_ring(9, 0, n=4, r=1.2,
-                                    center=(X - 2, Y + sy * (w / 2 + 1.6), z0 + 34)))
-        hx = X + d * 0.44
-        A.add("dm_orange", strut((hx, Y + sy * (w / 2 + 3), z0 + 34),
-                                 (hx, Y + sy * (w / 2 + 3), z0 + 54), 1.6, segments=8))
-        A.add("dm_orange", strut((hx, Y + sy * (w / 2 + 3), z0 + 54),
-                                 (hx - 14, Y + sy * (w / 2 + 3), z0 + 54), 1.6, segments=8))
-
-    # cables out of the back, with a coil on the floor
-    A.extend(bundle((X - d / 2 - 2, Y - 16, z0 + 26), (X - d / 2 - 38, Y - 50, z0 + 4),
-                    n=4, radius=1.3, sag=10))
-    A.extend(bundle((X - d / 2 - 2, Y + 12, z0 + 20), (X - d / 2 - 28, Y + 54, z0 + 4),
-                    n=3, radius=1.2, sag=8))
-    A.add("dm_cable_black", ring_xf(7.0, 1.5, (X - d / 2 - 14, Y + 34, z0 + 4),
-                                    rot=(90, 0, 0), seg_u=16, seg_v=6))
-
-    # gooseneck work light on the top slab
-    lx, ly = X - d * 0.28, Y + w / 2 - 8
-    A.add("dm_steel_light", cylinder(4.2, 5, (lx, ly, z0 + 9 + body_h + 4.5), segments=10))
-    A.add("dm_galv", cable((lx, ly, z0 + 14 + body_h), (lx + 8, ly - 3, z0 + 30 + body_h),
-                           radius=1.1, sag=-6))
-    A.add("dm_steel_light", lathe_smooth([(6, 0), (5, 4), (3, 7)], segments=14,
-                                         center=(lx + 8, ly - 3, z0 + 28 + body_h)))
-    A.add("dm_glow", cylinder(3.6, 1.2, (lx + 8, ly - 3, z0 + 28 + body_h), segments=14))
-    return A
+        A.add("dm_orange", strut((X - 2, Y + sy * (w / 2 + 2.5), z0 + 26),
+                                 (X - 2, Y + sy * (w / 2 + 2.5), z0 + 44), 1.4, segments=7))
+        A.add("dm_orange", strut((X - 2, Y + sy * (w / 2 + 2.5), z0 + 44),
+                                 (X + 12, Y + sy * (w / 2 + 2.5), z0 + 44), 1.4, segments=7))
+    # cables into the floor behind
+    A.extend(bundle(ptop(-20, 8, 14), (X - d / 2 - 22, Y + 26, z0 + 2.4),
+                    n=3, radius=0.9, sag=2.0))
+    A.extend(bundle(ptop(-20, -8, 12), (X - d / 2 - 18, Y - 22, z0 + 2.4),
+                    n=2, radius=0.85, sag=1.6))
+    return A.xf(rot=(0, 0, az))
 
 
 # --------------------------------------------------------------------------- #
@@ -1207,6 +1541,35 @@ def cable_run():
     return A
 
 
+
+def deck_railing():
+    """Pipe railing and a rusty service pipe around the deck rim (stair gap at +X)."""
+    A = Asm()
+    R = 240.0
+    a0, a1 = 26.0, 334.0
+    n = 15
+    for i in range(n + 1):
+        a = math.radians(a0 + (a1 - a0) * i / n)
+        x, y = R * math.cos(a), R * math.sin(a)
+        A.add("dm_steel_light", cylinder(2.0, 34, (x, y, 36 + 17), segments=8))
+        A.add("dm_steel_light", box((7, 7, 2.4), (x, y, 36 + 1.2), scale=8.0))
+        A.add("dm_brass", bolt((x, y, 38.6), r=1.4, h=1.3, segments=6))
+    for z, minor in ((68.0, 1.7), (53.0, 1.4)):
+        A.add("dm_galv", torus_arc(R, minor, u0=a0, u1=a1, seg_u=48, seg_v=7,
+                                   center=(0, 0, z)))
+    A.add("dm_hazard", torus_arc(R, 1.0, u0=a0, u1=a1, seg_u=48, seg_v=5,
+                                 center=(0, 0, 44.0)))
+    # rusty service pipe hugging the rim, with hangers
+    A.add("dm_rust", torus_arc(R - 9, 4.2, u0=8.0, u1=352.0, seg_u=56, seg_v=9,
+                               center=(0, 0, 26.0)))
+    for i in range(10):
+        a = math.radians(18.0 + 32.4 * i)
+        x, y = (R - 9) * math.cos(a), (R - 9) * math.sin(a)
+        A.add("dm_steel", box((9, 4, 12), (x, y, 30.0), scale=8.0))
+        A.add("dm_brass", cylinder(5.0, 3.0, (x, y, 26.0), segments=10))
+    return A
+
+
 def warning_posts():
     A = Asm()
     for i in range(4):
@@ -1233,9 +1596,11 @@ def build_props_spec():
 
     rig = Asm()
     rig.extend(deck())
+    rig.extend(deck_railing())
     rig.extend(warning_posts())
     rig.extend(cradle())
     rig.extend(sphere_and_cage())
+    rig.extend(core_lightning())
     rig.extend(gyro_rings_built())
     rig.extend(ring_supports())
     rig.extend(gantry())
@@ -1245,9 +1610,11 @@ def build_props_spec():
         rig.extend(pylon().xf(rot=(0, 0, ang)))
     for ang in (22.5, 112.5, 202.5, 292.5):
         rig.extend(upper_emitter(ang))
-    rig.extend(console(main=True, at=(174.0, 0.0)).xf(rot=(0, 0, 24.0)))
+    rig.extend(console(main=True, at=(177.0, 0.0)).xf(rot=(0, 0, 24.0)))
     for ang in (-34.0, 72.0, 186.0):
-        rig.extend(console(main=False, at=(178.0, 0.0)).xf(rot=(0, 0, ang)))
+        rig.extend(console(main=False, at=(181.0, 0.0)).xf(rot=(0, 0, ang)))
+    rig.extend(terminal(at=(212.0, 0.0), az=112.0))
+    rig.extend(terminal(at=(212.0, 0.0), az=262.0))
     for ang in (-100.0, 100.0):
         rig.extend(tank(ang))
     rig.extend(cable_run().xf(move=(120, -60, 0), rot=(0, 0, 20)))
@@ -1258,7 +1625,9 @@ def build_props_spec():
                         ((0, -150, 40), (120, -60, 40), 22)):
         rig.extend(bundle(p0, p1, n=3, radius=1.4, sag=sag, spread=3.0))
     props.append({"name": "dm_core_rig", "asm": rig, "mass": 9000,
-                  "surfaceprop": "metal", "note": "dark-matter core installation"})
+                  "surfaceprop": "metal", "note": "dark-matter core installation",
+                  "variants": [{"name": "dm_core_rig_sealed", "asm": glass_cell(),
+                                "note": "installation sealed in the armoured-glass cell"}]})
 
     props.append({"name": "dm_emitter_pod", "asm": emitter_pod(radial=0.0), "mass": 900,
                   "surfaceprop": "metal", "note": "containment emitter"})
@@ -1268,6 +1637,8 @@ def build_props_spec():
                   "mass": 420, "surfaceprop": "metal", "note": "operator console, 1 screen"})
     props.append({"name": "dm_cable_run", "asm": cable_run(), "mass": 120,
                   "surfaceprop": "metal", "note": "floor cable bundle, 96 units"})
+    props.append({"name": "dm_terminal", "asm": terminal(at=(0.0, 0.0)), "mass": 320,
+                  "surfaceprop": "metal", "note": "standing operator terminal"})
     return props
 
 
@@ -1282,9 +1653,11 @@ def write_prop(spec, out_root):
     for mat, tris in spec["asm"].items:
         groups.setdefault(mat, []).extend(tris)
 
+    ground_shift = 0.0
     if spec.get("ground", True):
         zmin = min(p[2] for tris in groups.values() for tri in tris for p in tri[:3])
         if abs(zmin) > 1e-6:
+            ground_shift = zmin
             for mat, tris in list(groups.items()):
                 groups[mat] = [((a[0], a[1], a[2] - zmin), (b[0], b[1], b[2] - zmin),
                                 (c[0], c[1], c[2] - zmin), ua, ub, uc, n)
@@ -1315,11 +1688,50 @@ def write_prop(spec, out_root):
                  mass=spec.get("mass", 500), solid=True, collision=True)
     with open(os.path.join(modelsrc, f"{name}.qc"), "w", encoding="utf-8", newline="\n") as fh:
         fh.write(qc)
+
+    variants = []
+    for var in spec.get("variants", []):
+        vname = var["name"]
+        vparts = list(parts)
+        vwritten = []
+        vgroups = {}
+        for mat, tris in var["asm"].items:
+            vgroups.setdefault(mat, []).extend(tris)
+        vp = [p for tris in vgroups.values() for tri in tris for p in tri[:3]]
+        vlo = [min(q[i] for q in vp) for i in range(3)]
+        vhi = [max(q[i] for q in vp) for i in range(3)]
+        # variants share the main model's origin: shift them exactly as the rig was
+        zshift = ground_shift
+        for mat, tris in vgroups.items():
+            shifted = [((a[0], a[1], a[2] - zshift), (b[0], b[1], b[2] - zshift),
+                        (c[0], c[1], c[2] - zshift), ua, ub, uc, nn)
+                       for a, b, c, ua, ub, uc, nn in tris]
+            fname = f"{vname}_{mat.replace('dm_', '')}.smd"
+            with open(os.path.join(modelsrc, fname), "w", encoding="utf-8",
+                      newline="\n") as fh:
+                fh.write(smd_text(shifted, mat))
+            vparts.append((mat, fname))
+            vwritten.append({"material": mat, "smd": fname, "triangles": len(shifted)})
+        vmodel = f"gr/props/{name}/{vname}.mdl"
+        vqc = qc_text(vname, vmodel, vparts, CDMAT, spec.get("surfaceprop", "metal"),
+                      mass=spec.get("mass", 500), solid=True, collision=True)
+        with open(os.path.join(modelsrc, f"{vname}.qc"), "w", encoding="utf-8",
+                  newline="\n") as fh:
+            fh.write(vqc)
+        allv = vp
+        variants.append({"name": vname, "qc": os.path.join(modelsrc, f"{vname}.qc"),
+                         "modelname": vmodel, "note": var.get("note", ""),
+                         "parts": vwritten,
+                         "bbox_units": [round(vhi[i] - vlo[i], 2) for i in range(3)],
+                         "triangles": sum(w["triangles"] for w in vwritten)})
+
     return {"name": name, "qc": os.path.join(modelsrc, f"{name}.qc"), "modelname": modelname,
-            "note": spec.get("note", ""), "parts": written,
+            "note": spec.get("note", ""), "parts": written, "variants": variants,
             "bbox_units": [round(v, 2) for v in size],
             "bbox_cm": [round(v * 2.54, 1) for v in size],
             "triangles": sum(w["triangles"] for w in written)}
+
+
 
 
 def main(argv=None):
@@ -1339,8 +1751,12 @@ def main(argv=None):
 
     for spec in build_props_spec():
         info = write_prop(spec, out_root)
+        for var in info.pop("variants", []):
+            report["props"].append(var)
+            print(f"[prop] {var['name']:20s} {len(var['parts']):2d} smd  "
+                  f"{var['triangles']:6d} tris  bbox {var['bbox_units']} in  (variant)")
         report["props"].append(info)
-        print(f"[prop] {info['name']:16s} {len(info['parts']):2d} smd  "
+        print(f"[prop] {info['name']:20s} {len(info['parts']):2d} smd  "
               f"{info['triangles']:6d} tris  bbox {info['bbox_units']} in")
 
     blob = json.dumps(report, indent=2, ensure_ascii=False)

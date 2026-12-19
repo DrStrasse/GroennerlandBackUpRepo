@@ -73,27 +73,28 @@ def main():
         return os.path.join(d, name)
 
     rig = [
-        (p("rig_front.png"), "dm_core_rig — фронт", "14.0 × 12.9 × 17.1 м · 86 054 тр."),
-        (p("rig34_threequarter.png"), "dm_core_rig — 3/4", "ферма, корона, пилоны, кабели"),
-        (p("rigcore_front.png"), "ядро + кольца (макро)", "5 слоёв сферы, дуги, мотыльки"),
+        (p("rig_front.png"), "dm_core_rig_sealed — фронт", "за бронестеклом · 21.7 × 22.3 × 30.7 м"),
+        (p("rigbare_threequarter.png"), "dm_core_rig — 3/4 без стекла", "108 938 треугольников"),
+        (p("rigcore_front.png"), "ядро за стеклом (макро)", "камера-октагон, 5 слоёв сферы, разряды"),
         (p("rigtop_front.png"), "корона и ферма", "сопло, катушки, излучатели"),
     ]
     parts = [
-        (p("rigdeck_front.png"), "палуба", "пульты, баки, трубопровод, трап"),
-        (p("console_front.png"), "dm_console_main", "2 экрана, кнопки, ОПАСНО"),
+        (p("rigdeck_front.png"), "палуба", "пульты, терминалы, трап"),
+        (p("console_front.png"), "dm_console_main", "2 ЭЛТ, приборы, рычаг"),
         (p("consoleside_threequarter.png"), "dm_console_side", "1 экран"),
+        (p("terminal_front.png"), "dm_terminal", "стоечный пульт"),
         (p("pod_threequarter.png"), "dm_emitter_pod", "излучатель 7.2 м"),
         (p("cablerun_threequarter.png"), "dm_cable_run", "кабельная трасса 2.4 м"),
     ]
     sheet(p("sheet_rig.png"), "ДМ-4 — установка: общие виды",
-          "рендеры Blender по тем же SMD и текстурам, что в паке gr_darkmatter_core_v2",
-          [(rig, 420)])
+          "рендеры Blender по тем же SMD и текстурам, что в паке gr_darkmatter_core_v3",
+          [(rig, 430)])
     sheet(p("sheet_parts.png"), "ДМ-4 — узлы и отдельные пропы",
           "$staticprop, $contents \"solid\", коллизия — бокс-халл",
           [(parts, 380)])
     sheet(p("sheet_all.png"), "ДМ-4 — УСТАНОВКА ЯДРА НА ТЁМНОЙ МАТЕРИИ",
           "Blender-рендеры по SMD из пака · текстуры из пака · StudioMDL не запускался",
-          [(rig, 400), (parts, 330)])
+          [(rig, 400), (parts, 320)])
 
 
 if __name__ == "__main__":
