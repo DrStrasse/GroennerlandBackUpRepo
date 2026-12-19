@@ -85,18 +85,19 @@
       "vta": 1,
       "bodygroups": 1
     },
-    "female_01_refit01": {
-      "zip": "packs/female_01_refit01.zip",
-      "bytes": 46636990,
-      "sha256": "eff627bef5f9b1a617bd840e2dad758a83f2b2c9a0568fca45f6dbff87ea7fc1",
-      "files": 218,
+    "female_01_refit02": {
+      "zip": "packs/female_01_refit02.zip",
+      "bytes": 46911622,
+      "sha256": "e3e3931dc265fd713d6eeff17952ca9bfad58de5fe214b9895665dcda0859352",
+      "files": 227,
       "smd": 205,
       "qc": 6,
       "vta": 1,
       "bodygroups": 6,
       "base": "female_01",
-      "change": "accessory refit 01: belt/holster hug the body, headwear seated on the skull",
-      "report": "refit/female_01_refit01_report.json"
+      "change": "accessory refit 02: belt/holster hug the body (as refit 01), hair fitted to the skull, all 18 headwear items seated on the hair and on the bald head",
+      "report": "refit/female_01_refit02_report.json",
+      "supersedes": "female_01_refit01 (removed: its headwear did not sit on the head)"
     }
   },
   "pending_packs": [
@@ -108,37 +109,50 @@
     "female_wraith",
     "female_rochelle"
   ],
-  "refit_01": {
+  "refit_02": {
     "date": "2026-12-19",
-    "pack": "female_01_refit01",
-    "files_changed": 27,
+    "pack": "female_01_refit02",
+    "files_changed": 34,
     "by_role": {
       "belt": 6,
       "holster": 3,
+      "hair": 7,
       "headwear": 18
     },
     "recipe": {
-      "belt": "radial offset fit, one offset per 2 deg angle (smoothed x6), inner surface = body + 0.15 in",
-      "holster": "radial offset fit per (angle, 2 in z-slice), body + 0.10 in, reference = union of all tunics and skirts",
-      "headwear": "translate z -1.2 in, scale XY x0.96 about the hat centre"
+      "hair": "shrink toward the skull x0.82, kept >=0.35 above the skin, then z-squash x0.75 above z=68 (top 70.36 -> 69.77)",
+      "headwear": "radial wrap onto the fitted hair, margin 0.35, outward only, band graded so the crown keeps its shape",
+      "cap": "z-scale x1.18 about the hat bottom (crown 69.91 -> 70.63)",
+      "beret": "z-scale x1.18 about the hat bottom + xy x1.03 (crown 69.94 -> 70.80)",
+      "belt": "unchanged from refit 01: radial offset fit, body + 0.15",
+      "holster": "unchanged from refit 01: radial offset fit per (angle, 2 in z-slice), body + 0.10"
     },
-    "measured_before": {
-      "belt_gap_units": [
-        -1.33,
-        0.21
-      ],
-      "holster_gap_units": [
-        -2.78,
-        -0.79
-      ]
+    "measured_after": {
+      "peaked": {
+        "rim_gap_hair_median": 0.42,
+        "poke_hair_max": 0.82,
+        "crown_clear_hair": 1.91,
+        "rim_gap_skull_min": 0.42
+      },
+      "cap": {
+        "poke_hair_max": -0.08,
+        "crown_clear_hair": 0.86
+      },
+      "beret": {
+        "rim_gap_hair_median": 0.65,
+        "poke_hair_max": 0.09,
+        "crown_clear_hair": 1.04,
+        "rim_gap_skull_min": 0.34
+      }
     },
     "tools": [
       "scripts/refit_smd.py",
       "scripts/refit_pack.py",
+      "scripts/check_hat_fit.py",
       "scripts/check_fit.py"
     ],
     "report_ru": "reports/FEMALE_ACCESSORY_REFIT_2026-12-19_RU.md",
-    "previews": "previews/civil_service_2026-12-19/female_01_refit01/",
+    "previews": "previews/civil_service_2026-12-19/female_01_refit02/",
     "qc_unchanged": true
   }
 }

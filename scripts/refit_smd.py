@@ -280,6 +280,160 @@ def wrap(pts, ref_pts, margin, max_ref_radius, smooth_angle=3, z_pad=1.0,
     return out, stats
 
 
+def squash_z(pts, z0, factor):
+    """Compress everything above z0 vertically — used to tuck hair under a cap."""
+    out = pts.copy()
+    m = out[:, 2] > z0
+    out[m, 2] = z0 + (out[m, 2] - z0) * factor
+    return out, {"mode": "squash-z", "z0": z0, "factor": factor,
+                 "zmax_before": round(float(pts[:, 2].max()), 3),
+                 "zmax_after": round(float(out[:, 2].max()), 3)}
+
+
+def shrink_z(pts, z0, z1, factor):
+    """Radial scale that ramps in with height: 1.0 at z<=z0, `factor` at z>=z1.
+
+    Used to tuck hair (and anything else soft) under a cap: the part of the mesh
+    that a hat covers gets slimmer, the part below stays untouched.
+    """
+    out = pts.copy()
+    r = np.hypot(pts[:, 0], pts[:, 1])
+    t = np.clip((pts[:, 2] - z0) / max(1e-6, z1 - z0), 0.0, 1.0)
+    t = t * t * (3 - 2 * t)
+    k = 1.0 + (factor - 1.0) * t
+    safe = r > 1e-6
+    out[safe, 0] = pts[safe, 0] * k[safe]
+    out[safe, 1] = pts[safe, 1] * k[safe]
+    return out, {"mode": "shrink-z", "z0": z0, "z1": z1, "factor": factor,
+                 "min_k": round(float(k.min()), 3), "max_k": round(float(k.max()), 3)}
+
+
+def shrink_floored(pts, ref_pts, factor, floor, z0=None, z1=None,
+                    max_ref_radius=9.5, smooth_angle=2):
+    """Slim a shell (hair) towards a reference surface without letting it sink in.
+
+    new_radius = max(radius * factor, reference_radius + floor)
+
+    The floor keeps the hair outside the skull (otherwise the scalp shows through
+    when no hat is worn), while the shrink is what lets a cap enclose the hair.
+    """
+    body = smooth_field(radius_field(ref_pts, max_radius=max_ref_radius),
+                        angle_passes=smooth_angle, z_passes=1)
+    r = np.hypot(pts[:, 0], pts[:, 1])
+    ang = np.degrees(np.arctan2(pts[:, 1], pts[:, 0])) % 360.0
+    out = pts.copy()
+    changed, floored = 0, 0
+    for i in range(len(pts)):
+        if r[i] < 1e-6:
+            continue
+        t = 1.0
+        if z0 is not None and z1 is not None:
+            t = float(np.clip((pts[i, 2] - z0) / max(1e-6, z1 - z0), 0.0, 1.0))
+            t = t * t * (3 - 2 * t)
+        ref_r = lookup_max(body, pts[i, 2], ang[i])
+        if ref_r is not None and r[i] <= ref_r + 0.10:
+            # interior shell / hair roots — leave them alone, pushing them out
+            # would tear the mesh apart
+            continue
+        target = r[i] * (1.0 + (factor - 1.0) * t)
+        if ref_r is not None:
+            min_r = ref_r + floor
+            if target < min_r:
+                target = min_r
+                floored += 1
+        if abs(target - r[i]) < 1e-5:
+            continue
+        k = target / r[i]
+        out[i, 0] = pts[i, 0] * k
+        out[i, 1] = pts[i, 1] * k
+        changed += 1
+    return out, {"mode": "shrink-floored", "factor": factor, "floor": floor,
+                 "changed": changed, "floored": floored,
+                 "radius_before": round(float(r.mean()), 3),
+                 "radius_after": round(float(np.hypot(out[:, 0], out[:, 1]).mean()), 3)}
+
+
+def wrap_graded(pts, ref_pts, margin, upto=0.45, max_ref_radius=9.5, smooth_angle=3,
+                z_step=1.0, only_out=False):
+    """Radial offset applied only to the lower part of the mesh, fading upwards.
+
+    Used for headwear: the band/shell is pulled onto the head (skull and hair
+    taken together) while the crown keeps its authored shape.
+    """
+    z0, z1 = float(pts[:, 2].min()), float(pts[:, 2].max())
+    z_stop = z0 + (z1 - z0) * upto
+    r = np.hypot(pts[:, 0], pts[:, 1])
+    ang = np.degrees(np.arctan2(pts[:, 1], pts[:, 0])) % 360.0
+    ai = np.floor(ang / A_BIN).astype(int) % N_ANG
+
+    rz = np.hypot(ref_pts[:, 0], ref_pts[:, 1])
+    good = rz <= max_ref_radius
+    ref = ref_pts[good]
+    rz, rang = rz[good], np.degrees(np.arctan2(ref_pts[good, 1], ref_pts[good, 0])) % 360.0
+    rai = np.floor(rang / A_BIN).astype(int) % N_ANG
+
+    nz = max(1, int(round((z_stop - z0) / z_step)))
+    grid = np.full((nz, N_ANG), np.nan)
+    for zz, aa, rr in zip(ref[:, 2], rai, rz):
+        if not (z0 - 1.0 <= zz <= z_stop + 1.0):
+            continue
+        k = int(np.clip((zz - z0) / z_step, 0, nz - 1))
+        cur = grid[k, aa]
+        if np.isnan(cur) or rr > cur:
+            grid[k, aa] = rr
+    gmin = np.full((nz, N_ANG), np.inf)
+    for i in range(len(pts)):
+        if pts[i, 2] > z_stop + 0.01:
+            continue
+        k = int(np.clip((pts[i, 2] - z0) / z_step, 0, nz - 1))
+        if r[i] < gmin[k, ai[i]]:
+            gmin[k, ai[i]] = r[i]
+
+    for k in range(nz):
+        row = grid[k] + margin - gmin[k]
+        ok = np.isfinite(row) & np.isfinite(gmin[k])
+        if ok.sum() >= 3:
+            idx2 = np.arange(N_ANG)
+            row = np.interp(idx2, idx2[ok], row[ok], period=N_ANG)
+            for _ in range(max(0, smooth_angle)):
+                row = (np.roll(row, 1) + 2 * row + np.roll(row, -1)) / 4.0
+            if only_out:
+                row = np.maximum(row, 0.0)
+            grid[k] = row
+        else:
+            grid[k] = np.nan
+    # carry the nearest filled row into empty ones
+    filled = [k for k in range(nz) if np.isfinite(grid[k]).all()]
+    if not filled:
+        return pts.copy(), {"mode": "wrap-graded", "moved": 0, "note": "no reference rows"}
+    for k in range(nz):
+        if not np.isfinite(grid[k]).all():
+            grid[k] = grid[min(filled, key=lambda f: abs(f - k))]
+
+    out = pts.copy()
+    moved = 0
+    max_shift = 0.0
+    for i in range(len(pts)):
+        if pts[i, 2] > z_stop or r[i] < 1e-6:
+            continue
+        k = int(np.clip((pts[i, 2] - z0) / z_step, 0, nz - 1))
+        w = 1.0 - max(0.0, min(1.0, (pts[i, 2] - z0) / max(1e-6, z_stop - z0)))
+        w = w * w * (3 - 2 * w)                      # smoothstep
+        d = grid[k, ai[i]] * w
+        new_r = r[i] + d
+        if new_r <= 0.2:
+            continue
+        kk = new_r / r[i]
+        out[i, 0] = pts[i, 0] * kk
+        out[i, 1] = pts[i, 1] * kk
+        if abs(d) > 1e-4:
+            moved += 1
+            max_shift = max(max_shift, abs(new_r - r[i]))
+    return out, {"mode": "wrap-graded", "margin": margin, "upto": upto,
+                 "moved": moved, "max_shift": round(float(max_shift), 3),
+                 "z_stop": round(z_stop, 2)}
+
+
 def transform(pts, translate=(0, 0, 0), scale=(1, 1, 1), pivot=None):
     p = pts.copy()
     if pivot is None:
@@ -320,6 +474,21 @@ def main():
     ap.add_argument("--no-smooth", action="store_true", help="disable reference smoothing")
     ap.add_argument("--smooth-angle", type=int, default=3)
     ap.add_argument("--smooth-z", type=int, default=1)
+    ap.add_argument("--wrap-graded", action="store_true",
+                    help="radial wrap only for the lower part of the mesh (headwear)")
+    ap.add_argument("--wrap-upto", type=float, default=0.45)
+    ap.add_argument("--only-out", action="store_true",
+                    help="with --wrap-graded: only push the mesh outward, never in")
+    ap.add_argument("--squash-z", nargs=2, type=float, metavar=("Z0", "FACTOR"),
+                    help="compress everything above Z0 vertically")
+    ap.add_argument("--shrink-floored", action="store_true",
+                    help="slim towards --ref while keeping at least --floor above it")
+    ap.add_argument("--floor", type=float, default=0.35)
+    ap.add_argument("--shrink", type=float, default=0.86)
+    ap.add_argument("--shrink-z0", type=float)
+    ap.add_argument("--shrink-z1", type=float)
+    ap.add_argument("--shrink-z", nargs=3, type=float, metavar=("Z0", "Z1", "FACTOR"),
+                    help="radial scale ramping from 1.0 at Z0 to FACTOR at Z1")
     ap.add_argument("--by-z", action="store_true",
                     help="compute the radial offset per angle *and* z slice (long items)")
     ap.add_argument("--z-step", type=float, default=2.0)
@@ -333,7 +502,29 @@ def main():
         print("no vertices found", file=sys.stderr)
         return 1
 
-    if args.wrap:
+    if args.shrink_floored:
+        refs = []
+        for rp in args.ref:
+            rl = read_smd(rp)
+            refs.append(positions(rl, vertex_indices(rl)))
+        ref = np.vstack(refs) if refs else np.zeros((0, 3))
+        new, stats = shrink_floored(pts, ref, args.shrink, args.floor,
+                                    args.shrink_z0, args.shrink_z1,
+                                    max_ref_radius=args.max_ref_radius)
+    elif args.shrink_z:
+        new, stats = shrink_z(pts, *args.shrink_z)
+    elif args.squash_z:
+        new, stats = squash_z(pts, args.squash_z[0], args.squash_z[1])
+    elif args.wrap_graded:
+        refs = []
+        for rp in args.ref:
+            rl = read_smd(rp)
+            refs.append(positions(rl, vertex_indices(rl)))
+        ref = np.vstack(refs) if refs else np.zeros((0, 3))
+        new, stats = wrap_graded(pts, ref, args.margin, upto=args.wrap_upto,
+                                 max_ref_radius=args.max_ref_radius,
+                                 smooth_angle=args.smooth_angle, only_out=args.only_out)
+    elif args.wrap:
         if not args.ref:
             print("--wrap needs --ref", file=sys.stderr)
             return 1

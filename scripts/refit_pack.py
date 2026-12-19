@@ -91,8 +91,15 @@ def main():
     ap.add_argument("--belt-smooth", type=int, default=6)
     ap.add_argument("--holster-margin", type=float, default=0.1)
     ap.add_argument("--holster-z-step", type=float, default=2.0)
-    ap.add_argument("--headwear-dz", type=float, default=-1.2)
-    ap.add_argument("--headwear-scale", type=float, default=0.96)
+    ap.add_argument("--headwear-margin", type=float, default=0.35)
+    ap.add_argument("--headwear-beret-xy", type=float, default=1.03)
+    ap.add_argument("--headwear-zscale", type=float, default=1.18)
+    ap.add_argument("--hair-shrink", type=float, default=0.82)
+    ap.add_argument("--hair-floor", type=float, default=0.35)
+    ap.add_argument("--hair-z0", type=float, default=65.5)
+    ap.add_argument("--hair-z1", type=float, default=68.0)
+    ap.add_argument("--hair-squash-z0", type=float, default=68.0)
+    ap.add_argument("--hair-squash-factor", type=float, default=0.75)
     ap.add_argument("--report")
     args = ap.parse_args()
 
@@ -160,19 +167,68 @@ def main():
             holder[-1].update({"role": "holster", "department": "common",
                                "out_path": os.path.join(out, "common", name)})
 
-    # ---- headwear --------------------------------------------------------- #
+    # ---- hair: slim what a cap covers, keep it outside the skull ---------- #
+    hair_out = {}
+    hair_files = []
     for d in depts:
+        for name in sorted(os.listdir(os.path.join(src, d))):
+            if "hair" in name.lower() and name.lower().endswith(".smd"):
+                hair_files.append((d, name))
+    if os.path.isdir(common_src):
+        for name in sorted(os.listdir(common_src)):
+            if "hair" in name.lower() and name.lower().endswith(".smd"):
+                hair_files.append(("common", name))
+    skull = verts(os.path.join(src, "common", "head.smd"))
+    for d, name in hair_files:
+        sp = os.path.join(src, d, name)
+        tp = os.path.join(out, d, name)
+        lines = R.read_smd(sp)
+        idx = R.vertex_indices(lines)
+        pts = R.positions(lines, idx)
+        if not len(pts):
+            continue
+        slim, st1 = R.shrink_floored(pts, skull, args.hair_shrink, args.hair_floor,
+                                     args.hair_z0, args.hair_z1)
+        squash, st2 = R.squash_z(slim, args.hair_squash_z0, args.hair_squash_factor)
+        out_lines = R.write_positions(lines, idx, squash)
+        with open(tp, "w", encoding="utf-8", newline="\n") as fh:
+            fh.write("\n".join(out_lines) + "\n")
+        holder.append({"role": "hair", "department": d, "file": name,
+                       "sha1_before": sha(sp), "sha1_after": sha(tp),
+                       "out_path": tp, "shrink": st1, "squash": st2})
+        hair_out[d] = tp
+
+    # ---- headwear: enclose the (fitted) hair, lift the crown --------------- #
+    for d in depts:
+        ref_hair = hair_out.get(d) or hair_out.get("common")
         for name in sorted(os.listdir(os.path.join(src, d))):
             low = name.lower()
             if not low.endswith(".smd") or not (low.startswith("hat_") or "beret" in low):
                 continue
-            stats = apply(os.path.join(src, d, name), os.path.join(out, d, name), holder,
-                          transform=dict(translate=(0.0, 0.0, args.headwear_dz),
-                                         scale=(args.headwear_scale, args.headwear_scale, 1.0)))
-            if stats is None:
+            sp = os.path.join(src, d, name)
+            tp = os.path.join(out, d, name)
+            lines = R.read_smd(sp)
+            idx = R.vertex_indices(lines)
+            pts = R.positions(lines, idx)
+            if not len(pts):
                 continue
-            holder[-1].update({"role": "headwear", "department": d,
-                               "out_path": os.path.join(out, d, name)})
+            refs = [skull]
+            if ref_hair:
+                refs.append(verts(ref_hair))
+            wrapped, st = R.wrap_graded(pts, np.vstack(refs), args.headwear_margin,
+                                        upto=1.0, max_ref_radius=9.5, smooth_angle=2,
+                                        only_out=True)
+            zmin = float(wrapped[:, 2].min())
+            k = args.headwear_zscale if ("cap" in low or "beret" in low) else 1.0
+            xy = args.headwear_beret_xy if "beret" in low else 1.0
+            final, st2 = R.transform(wrapped, (0, 0, 0), (xy, xy, k), (0.0, 0.0, zmin))
+            out_lines = R.write_positions(lines, idx, final)
+            with open(tp, "w", encoding="utf-8", newline="\n") as fh:
+                fh.write("\n".join(out_lines) + "\n")
+            holder.append({"role": "headwear", "department": d, "file": name,
+                           "sha1_before": sha(sp), "sha1_after": sha(tp),
+                           "out_path": tp, "wrap": st, "zscale": st2,
+                           "zscale_factor": k})
 
     blob = json.dumps(report, indent=2, ensure_ascii=False)
     if args.report:
