@@ -1,9 +1,9 @@
 {
-  "pack": "gr_congress_props_v1",
+  "pack": "gr_congress_props_v2",
   "material_dir": "congress",
   "art_root": "art",
   "materials_file": "materials.json",
-  "note": "Flags/banners/transparencies, a tribune and microphones for Grönerland. Static props ($staticprop). Rebuild: scripts/build_prop_art.py then scripts/build_props.py.",
+  "note": "Флаги/баннеры/транспаранты, трибуна и реалистичные микрофоны (+ отдельная капсула, сетка, ярмо, кабель) для Грённерланда. Статические пропы ($staticprop).",
   "props": [
     {
       "name": "flag_desk",
@@ -510,90 +510,323 @@
       "parts": [
         {
           "type": "cylinder",
-          "radius": 3.0,
-          "radius_top": 2.6,
-          "height": 0.8,
+          "radius": 2.55,
+          "radius_top": 2.38,
+          "height": 0.34,
           "center": [
             0,
             0,
-            0.4
+            0.17
+          ],
+          "segments": 24,
+          "mat": "gr_mic_body"
+        },
+        {
+          "type": "cylinder",
+          "radius": 2.38,
+          "height": 0.82,
+          "center": [
+            0,
+            0,
+            0.75
+          ],
+          "segments": 24,
+          "mat": "gr_mic_body"
+        },
+        {
+          "type": "cylinder",
+          "radius": 2.38,
+          "radius_top": 1.42,
+          "height": 0.42,
+          "center": [
+            0,
+            0,
+            1.37
+          ],
+          "segments": 24,
+          "mat": "gr_mic_body"
+        },
+        {
+          "type": "cylinder",
+          "radius": 1.16,
+          "height": 0.26,
+          "center": [
+            0,
+            0,
+            1.68
           ],
           "segments": 20,
-          "mat": "gr_steel"
+          "mat": "gr_mic_steel"
         },
         {
           "type": "cylinder",
-          "radius": 0.35,
-          "height": 11.2,
+          "radius": 0.34,
+          "height": 6.8,
           "center": [
             0,
             0,
-            6.4
+            5.25
           ],
-          "segments": 10,
-          "mat": "gr_steel"
-        },
-        {
-          "type": "cylinder",
-          "radius": 0.62,
-          "height": 0.9,
-          "center": [
-            0,
-            0,
-            12.1
-          ],
-          "segments": 12,
-          "mat": "gr_gold"
+          "segments": 16,
+          "mat": "gr_mic_steel"
         },
         {
           "type": "box",
           "size": [
-            0.45,
-            2.0,
-            0.45
+            0.95,
+            0.5,
+            0.3
           ],
           "center": [
+            1.55,
             0,
-            0,
-            13.1
+            1.62
           ],
-          "mat": "gr_steel"
+          "mat": "gr_brass"
+        },
+        {
+          "type": "box",
+          "size": [
+            1.15,
+            0.7,
+            0.14
+          ],
+          "center": [
+            1.55,
+            0,
+            1.46
+          ],
+          "mat": "gr_mic_steel"
         },
         {
           "type": "cylinder",
-          "radius": 1.06,
-          "height": 3.0,
+          "radius": 0.5,
+          "height": 0.8,
           "center": [
             0,
             0,
-            14.6
+            7.05
           ],
-          "segments": 14,
-          "mat": "gr_steel"
+          "segments": 20,
+          "scale": 1.4,
+          "mat": "gr_mic_knurl"
         },
         {
           "type": "cylinder",
-          "radius": 1.12,
-          "height": 2.4,
+          "radius": 0.3,
+          "height": 4.85,
           "center": [
             0,
             0,
-            17.2
+            9.97
           ],
-          "segments": 14,
-          "mat": "gr_black"
+          "segments": 16,
+          "mat": "gr_mic_steel"
         },
         {
           "type": "cylinder",
-          "radius": 0.89,
-          "height": 0.5,
+          "radius": 0.32,
+          "radius_top": 0.18,
+          "height": 0.55,
+          "center": [
+            -2.15,
+            0,
+            0.34
+          ],
+          "segments": 12,
+          "rot": [
+            0,
+            90,
+            0
+          ],
+          "mat": "gr_mic_body"
+        },
+        {
+          "type": "tube",
+          "points": [
+            [
+              -2.35,
+              0,
+              0.34
+            ],
+            [
+              -3.3,
+              0.35,
+              0.3
+            ],
+            [
+              -4.4,
+              1.05,
+              0.16
+            ],
+            [
+              -5.4,
+              1.85,
+              0.13
+            ],
+            [
+              -6.3,
+              2.55,
+              0.13
+            ]
+          ],
+          "radius": 0.12,
+          "segments": 10,
+          "mat": "gr_mic_cable"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.42,
+          "height": 0.42,
           "center": [
             0,
             0,
-            18.6
+            12.3
           ],
-          "segments": 14,
-          "mat": "gr_steel"
+          "segments": 18,
+          "mat": "gr_mic_steel"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.2,
+            0.22,
+            1.25
+          ],
+          "center": [
+            0,
+            0.62,
+            12.9875
+          ],
+          "mat": "gr_mic_steel"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.2,
+            0.22,
+            1.25
+          ],
+          "center": [
+            0,
+            -0.62,
+            12.9875
+          ],
+          "mat": "gr_mic_steel"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.19,
+          "height": 0.42,
+          "center": [
+            0,
+            0.8,
+            13.450000000000001
+          ],
+          "segments": 12,
+          "rot": [
+            90,
+            0,
+            0
+          ],
+          "mat": "gr_mic_knurl"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.19,
+          "height": 0.42,
+          "center": [
+            0,
+            -0.8,
+            13.450000000000001
+          ],
+          "segments": 12,
+          "rot": [
+            90,
+            0,
+            0
+          ],
+          "mat": "gr_mic_knurl"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.51,
+          "height": 0.3,
+          "center": [
+            0,
+            0,
+            13.700000000000001
+          ],
+          "segments": 20,
+          "mat": "gr_brass"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.5,
+          "radius_top": 0.56,
+          "height": 1.55,
+          "center": [
+            0,
+            0,
+            14.620000000000001
+          ],
+          "segments": 20,
+          "mat": "gr_mic_body"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.58,
+          "height": 2.55,
+          "center": [
+            0,
+            0,
+            16.67
+          ],
+          "segments": 24,
+          "scale": 1.15,
+          "mat": "gr_mic_grille"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.58,
+          "radius_top": 0.522,
+          "height": 0.22,
+          "center": [
+            0,
+            0,
+            18.060000000000002
+          ],
+          "segments": 24,
+          "mat": "gr_mic_steel"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.5336,
+          "scale": [
+            1.0,
+            1.0,
+            0.55
+          ],
+          "segments": 20,
+          "rings": 8,
+          "center": [
+            0,
+            0,
+            18.15
+          ],
+          "mat": "gr_mic_grille"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.625,
+          "height": 0.18,
+          "center": [
+            0,
+            0,
+            13.49
+          ],
+          "segments": 20,
+          "mat": "gr_mic_steel"
         }
       ]
     },
@@ -603,157 +836,453 @@
       "mass": 9,
       "parts": [
         {
+          "type": "tube",
+          "points": [
+            [
+              0.85,
+              0,
+              1.1
+            ],
+            [
+              3.8,
+              0,
+              1.12
+            ],
+            [
+              7.35,
+              0,
+              0.44
+            ]
+          ],
+          "radius": 0.6,
+          "taper": 0.42,
+          "segments": 12,
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "mat": "gr_mic_body"
+        },
+        {
           "type": "cylinder",
-          "radius": 1.7,
-          "height": 1.5,
+          "radius": 0.52,
+          "radius_top": 0.44,
+          "height": 0.44,
           "center": [
-            0,
-            0,
-            1.4
+            7.55,
+            0.0,
+            0.22
           ],
-          "segments": 16,
-          "mat": "gr_steel"
+          "segments": 14,
+          "mat": "gr_mic_body"
         },
         {
-          "type": "box",
-          "size": [
-            13,
-            1.6,
-            1.1
+          "type": "tube",
+          "points": [
+            [
+              0.85,
+              0,
+              1.1
+            ],
+            [
+              3.8,
+              0,
+              1.12
+            ],
+            [
+              7.35,
+              0,
+              0.44
+            ]
           ],
-          "center": [
-            0,
-            0,
-            0
-          ],
-          "move": [
-            5.4,
-            0,
-            0.7
-          ],
-          "mat": "gr_steel"
-        },
-        {
-          "type": "box",
-          "size": [
-            13,
-            1.6,
-            1.1
-          ],
-          "center": [
-            0,
-            0,
-            0
-          ],
+          "radius": 0.6,
+          "taper": 0.42,
+          "segments": 12,
           "rot": [
             0,
             0,
             120
           ],
-          "move": [
-            5.4,
-            0,
-            0.7
-          ],
-          "mat": "gr_steel"
+          "mat": "gr_mic_body"
         },
         {
-          "type": "box",
-          "size": [
-            13,
-            1.6,
-            1.1
-          ],
+          "type": "cylinder",
+          "radius": 0.52,
+          "radius_top": 0.44,
+          "height": 0.44,
           "center": [
-            0,
-            0,
-            0
+            -3.774999999999998,
+            6.538491798572512,
+            0.22
           ],
+          "segments": 14,
+          "mat": "gr_mic_body"
+        },
+        {
+          "type": "tube",
+          "points": [
+            [
+              0.85,
+              0,
+              1.1
+            ],
+            [
+              3.8,
+              0,
+              1.12
+            ],
+            [
+              7.35,
+              0,
+              0.44
+            ]
+          ],
+          "radius": 0.6,
+          "taper": 0.42,
+          "segments": 12,
           "rot": [
             0,
             0,
             240
           ],
-          "move": [
-            5.4,
-            0,
-            0.7
-          ],
-          "mat": "gr_steel"
+          "mat": "gr_mic_body"
         },
         {
           "type": "cylinder",
-          "radius": 0.59,
-          "height": 54,
+          "radius": 0.52,
+          "radius_top": 0.44,
+          "height": 0.44,
           "center": [
-            0,
-            0,
-            29.5
-          ],
-          "segments": 10,
-          "mat": "gr_steel"
-        },
-        {
-          "type": "cylinder",
-          "radius": 1.0,
-          "height": 1.2,
-          "center": [
-            0,
-            0,
-            57.1
-          ],
-          "segments": 12,
-          "mat": "gr_gold"
-        },
-        {
-          "type": "box",
-          "size": [
-            0.5,
-            2.2,
-            0.5
-          ],
-          "center": [
-            0,
-            0,
-            58.2
-          ],
-          "mat": "gr_steel"
-        },
-        {
-          "type": "cylinder",
-          "radius": 1.23,
-          "height": 3.2,
-          "center": [
-            0,
-            0,
-            59.9
+            -3.7750000000000035,
+            -6.53849179857251,
+            0.22
           ],
           "segments": 14,
-          "mat": "gr_steel"
+          "mat": "gr_mic_body"
+        },
+        {
+          "type": "cylinder",
+          "radius": 1.58,
+          "radius_top": 1.3,
+          "height": 1.55,
+          "center": [
+            0,
+            0,
+            1.2
+          ],
+          "segments": 24,
+          "mat": "gr_mic_body"
         },
         {
           "type": "cylinder",
           "radius": 1.3,
-          "height": 2.6,
+          "height": 0.34,
           "center": [
             0,
             0,
-            62.8
+            2.14
           ],
-          "segments": 14,
-          "mat": "gr_black"
+          "segments": 24,
+          "mat": "gr_mic_steel"
         },
         {
           "type": "cylinder",
-          "radius": 1.04,
-          "height": 0.5,
+          "radius": 0.95,
+          "height": 0.98,
           "center": [
             0,
             0,
-            64.3
+            2.8
           ],
-          "segments": 14,
-          "mat": "gr_steel"
+          "segments": 20,
+          "scale": 1.4,
+          "mat": "gr_mic_knurl"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.52,
+          "height": 21.4,
+          "center": [
+            0,
+            0,
+            13.2
+          ],
+          "segments": 18,
+          "mat": "gr_mic_steel"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.74,
+          "height": 1.25,
+          "center": [
+            0,
+            0,
+            23.95
+          ],
+          "segments": 20,
+          "scale": 1.4,
+          "mat": "gr_mic_knurl"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.4,
+          "height": 30.6,
+          "center": [
+            0,
+            0,
+            39.3
+          ],
+          "segments": 16,
+          "mat": "gr_mic_steel"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.56,
+          "height": 0.7,
+          "center": [
+            0,
+            0,
+            54.6
+          ],
+          "segments": 18,
+          "scale": 1.4,
+          "mat": "gr_mic_knurl"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.42,
+            0.62,
+            0.55
+          ],
+          "center": [
+            0,
+            -0.72,
+            46.0
+          ],
+          "mat": "gr_mic_body"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.42,
+            0.62,
+            0.55
+          ],
+          "center": [
+            0,
+            -0.72,
+            22.0
+          ],
+          "mat": "gr_mic_body"
+        },
+        {
+          "type": "tube",
+          "points": [
+            [
+              0,
+              -0.52,
+              55.6
+            ],
+            [
+              -0.1,
+              -1.05,
+              52.0
+            ],
+            [
+              -0.1,
+              -1.05,
+              46.0
+            ],
+            [
+              -0.1,
+              -1.02,
+              30.0
+            ],
+            [
+              -0.1,
+              -1.02,
+              22.0
+            ],
+            [
+              -0.15,
+              -1.05,
+              8.0
+            ],
+            [
+              -0.55,
+              -1.35,
+              1.2
+            ],
+            [
+              -2.2,
+              -2.2,
+              0.55
+            ],
+            [
+              -4.6,
+              -3.2,
+              0.16
+            ]
+          ],
+          "radius": 0.13,
+          "segments": 10,
+          "mat": "gr_mic_cable"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.462,
+          "height": 0.462,
+          "center": [
+            0,
+            0,
+            55.1
+          ],
+          "segments": 18,
+          "mat": "gr_mic_steel"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.22000000000000003,
+            0.24200000000000002,
+            1.375
+          ],
+          "center": [
+            0,
+            0.682,
+            55.85625
+          ],
+          "mat": "gr_mic_steel"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.22000000000000003,
+            0.24200000000000002,
+            1.375
+          ],
+          "center": [
+            0,
+            -0.682,
+            55.85625
+          ],
+          "mat": "gr_mic_steel"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.20900000000000002,
+          "height": 0.462,
+          "center": [
+            0,
+            0.8800000000000001,
+            56.365
+          ],
+          "segments": 12,
+          "rot": [
+            90,
+            0,
+            0
+          ],
+          "mat": "gr_mic_knurl"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.20900000000000002,
+          "height": 0.462,
+          "center": [
+            0,
+            -0.8800000000000001,
+            56.365
+          ],
+          "segments": 12,
+          "rot": [
+            90,
+            0,
+            0
+          ],
+          "mat": "gr_mic_knurl"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.5355000000000001,
+          "height": 0.315,
+          "center": [
+            0,
+            0,
+            56.5075
+          ],
+          "segments": 20,
+          "mat": "gr_brass"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.525,
+          "radius_top": 0.5880000000000001,
+          "height": 1.6275000000000002,
+          "center": [
+            0,
+            0,
+            57.4735
+          ],
+          "segments": 20,
+          "mat": "gr_mic_body"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.609,
+          "height": 2.6774999999999998,
+          "center": [
+            0,
+            0,
+            59.626000000000005
+          ],
+          "segments": 24,
+          "scale": 1.15,
+          "mat": "gr_mic_grille"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.609,
+          "radius_top": 0.5481,
+          "height": 0.231,
+          "center": [
+            0,
+            0,
+            61.0855
+          ],
+          "segments": 24,
+          "mat": "gr_mic_steel"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.56028,
+          "scale": [
+            1.0,
+            1.0,
+            0.55
+          ],
+          "segments": 20,
+          "rings": 8,
+          "center": [
+            0,
+            0,
+            61.18
+          ],
+          "mat": "gr_mic_grille"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.65625,
+          "height": 0.189,
+          "center": [
+            0,
+            0,
+            56.287
+          ],
+          "segments": 20,
+          "mat": "gr_mic_steel"
         }
       ]
     },

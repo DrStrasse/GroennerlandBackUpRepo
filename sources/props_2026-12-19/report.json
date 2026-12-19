@@ -1,16 +1,17 @@
 {
   "pack": {
-    "file": "gr_congress_props_v1.zip",
-    "bytes": 876069,
-    "sha256": "8437d4d41696f57c6256d0e7e4dd25696894a1e2d06470481c8f55a47a14356d",
-    "files": 360,
-    "uncompressed_bytes": 12577871
+    "file": "gr_congress_props_v2.zip",
+    "bytes": 931435,
+    "sha256": "485ee99d5e5fc34942dbdf63fbddffab69b248f6d8ed87646fc4906eea59e628",
+    "entries": 381,
+    "uncompressed_bytes": 13844561
   },
   "created": "2026-12-19",
+  "revision_note": "v2 = v1 + переделанные микрофоны (сетка капсюля, купол, ярмо, накатка, литая база/ноги, кабель) + 5 новых материалов",
   "authority": "scripts/build_props.py + scripts/build_prop_letters.py + scripts/build_prop_art.py",
   "compiled": false,
   "game_executed": false,
-  "note": "Static props only; SMD/QC/VMT/VTF are sources for StudioMDL. No .mdl/.vmt compiled here.",
+  "note": "Static props only; SMD/QC/VMT/VTF are sources for StudioMDL. No .mdl compiled here.",
   "source_art": {
     "logo": "sources/props_2026-12-19/art_src/groennerland_reich.jpg",
     "reference": "sources/props_2026-12-19/art_src/congress_hall_reference.jpg",
@@ -123,6 +124,46 @@
       "vtf": {
         "width": 64,
         "height": 64,
+        "format": "BGRA8888"
+      }
+    },
+    "gr_mic_grille": {
+      "surfaceprop": "metal",
+      "vtf": {
+        "width": 256,
+        "height": 256,
+        "format": "BGRA8888"
+      }
+    },
+    "gr_mic_knurl": {
+      "surfaceprop": "metal",
+      "vtf": {
+        "width": 256,
+        "height": 64,
+        "format": "BGRA8888"
+      }
+    },
+    "gr_mic_body": {
+      "surfaceprop": "default",
+      "vtf": {
+        "width": 64,
+        "height": 64,
+        "format": "BGRA8888"
+      }
+    },
+    "gr_mic_cable": {
+      "surfaceprop": "default",
+      "vtf": {
+        "width": 64,
+        "height": 64,
+        "format": "BGRA8888"
+      }
+    },
+    "gr_mic_steel": {
+      "surfaceprop": "metal",
+      "vtf": {
+        "width": 128,
+        "height": 128,
         "format": "BGRA8888"
       }
     }
@@ -287,31 +328,46 @@
       "name": "mic_desk",
       "model": "gr/props/mic_desk/mic_desk.mdl",
       "bbox_units": [
-        6.0,
-        6.0,
-        18.85
+        8.92,
+        5.19,
+        18.44
       ],
       "bbox_cm": [
-        15.2,
-        15.2,
-        47.9
+        22.7,
+        13.2,
+        46.8
       ],
-      "triangles": 348,
+      "triangles": 1652,
       "parts": [
         {
-          "material": "gr_steel",
-          "smd": "mic_desk_steel.smd",
-          "triangles": 244
+          "material": "gr_mic_body",
+          "smd": "mic_desk_mic_body.smd",
+          "triangles": 416
         },
         {
-          "material": "gr_gold",
-          "smd": "mic_desk_gold.smd",
-          "triangles": 48
+          "material": "gr_mic_steel",
+          "smd": "mic_desk_mic_steel.smd",
+          "triangles": 492
         },
         {
-          "material": "gr_black",
-          "smd": "mic_desk_black.smd",
-          "triangles": 56
+          "material": "gr_brass",
+          "smd": "mic_desk_brass.smd",
+          "triangles": 92
+        },
+        {
+          "material": "gr_mic_knurl",
+          "smd": "mic_desk_mic_knurl.smd",
+          "triangles": 176
+        },
+        {
+          "material": "gr_mic_cable",
+          "smd": "mic_desk_mic_cable.smd",
+          "triangles": 100
+        },
+        {
+          "material": "gr_mic_grille",
+          "smd": "mic_desk_mic_grille.smd",
+          "triangles": 376
         }
       ]
     },
@@ -319,31 +375,46 @@
       "name": "mic_floor",
       "model": "gr/props/mic_floor/mic_floor.mdl",
       "bbox_units": [
-        13.6,
-        12.06,
-        64.4
+        12.72,
+        14.09,
+        61.49
       ],
       "bbox_cm": [
-        34.5,
-        30.6,
-        163.6
+        32.3,
+        35.8,
+        156.2
       ],
-      "triangles": 368,
+      "triangles": 2052,
       "parts": [
         {
-          "material": "gr_steel",
-          "smd": "mic_floor_steel.smd",
-          "triangles": 264
+          "material": "gr_mic_body",
+          "smd": "mic_floor_mic_body.smd",
+          "triangles": 584
         },
         {
-          "material": "gr_gold",
-          "smd": "mic_floor_gold.smd",
-          "triangles": 48
+          "material": "gr_mic_steel",
+          "smd": "mic_floor_mic_steel.smd",
+          "triangles": 504
         },
         {
-          "material": "gr_black",
-          "smd": "mic_floor_black.smd",
-          "triangles": 56
+          "material": "gr_mic_knurl",
+          "smd": "mic_floor_mic_knurl.smd",
+          "triangles": 328
+        },
+        {
+          "material": "gr_mic_cable",
+          "smd": "mic_floor_mic_cable.smd",
+          "triangles": 180
+        },
+        {
+          "material": "gr_brass",
+          "smd": "mic_floor_brass.smd",
+          "triangles": 80
+        },
+        {
+          "material": "gr_mic_grille",
+          "smd": "mic_floor_mic_grille.smd",
+          "triangles": 376
         }
       ]
     },

@@ -81,7 +81,52 @@ def main(argv=None):
     _paste_centered(small, emblem, 256, 256, height=470)
     save(small, "emblem_square")
 
-    # 6. flat colour swatches for wood / metal / cloth
+    # 6. microphone grille - dark weave with metal highlights (tiles seamlessly)
+    grille = Image.new("RGB", (256, 256), (18, 18, 20))
+    gd = ImageDraw.Draw(grille)
+    for y in range(0, 256, 16):
+        for x in range(0, 256, 16):
+            off = 8 if (y // 16) % 2 else 0
+            px = (x + off) % 256
+            gd.ellipse([px + 2, y + 2, px + 6, y + 6], fill=(112, 116, 122))
+            gd.ellipse([px + 3, y + 3, px + 5, y + 5], fill=(176, 180, 186))
+    for y in range(0, 256, 16):                       # woven thread lines
+        gd.line([(0, y), (255, y)], fill=(34, 34, 38))
+    for x in range(0, 256, 16):
+        gd.line([(x, 0), (x, 255)], fill=(30, 30, 34))
+    save(grille, "mic_grille")
+
+    # 7. fine-knurl ring for clutches (tiles around a cylinder)
+    knurl = Image.new("RGB", (256, 64), (78, 78, 82))
+    kd = ImageDraw.Draw(knurl)
+    for x in range(0, 256, 8):
+        kd.line([(x, 0), (x + 4, 63)], fill=(52, 52, 56))
+        kd.line([(x + 5, 0), (x + 7, 63)], fill=(116, 116, 120))
+    save(knurl, "mic_knurl")
+
+    # 8. matte rubber / powder-coat black with a faint sheen
+    rubber = Image.new("RGB", (64, 64), (52, 52, 57))
+    rd = ImageDraw.Draw(rubber)
+    for i in range(0, 64, 3):
+        rd.line([(0, i), (63, i)], fill=(58, 58, 64))
+    save(rubber, "mic_body")
+
+    # 9. cable sheath
+    cable = Image.new("RGB", (64, 64), (32, 32, 35))
+    cd = ImageDraw.Draw(cable)
+    for x in range(0, 64, 6):
+        cd.line([(x, 0), (x, 63)], fill=(40, 40, 44))
+    save(cable, "mic_cable")
+
+    # 10. brushed steel band (capsule ring / yoke)
+    brush = Image.new("RGB", (128, 128), (128, 132, 138))
+    bd = ImageDraw.Draw(brush)
+    for i in range(0, 128, 2):
+        shade = 120 + (i * 7) % 22
+        bd.line([(0, i), (127, i)], fill=(shade, shade + 3, shade + 8))
+    save(brush, "mic_steel")
+
+    # 11. flat colour swatches for wood / metal / cloth
     for name, rgb in {
         "cloth_red": (196, 18, 18),
         "deep_red": (138, 14, 14),

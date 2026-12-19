@@ -76,5 +76,35 @@
     "art": "wood_mid.png",
     "surfaceprop": "wood",
     "phong": false
+  },
+  "gr_mic_grille": {
+    "art": "mic_grille.png",
+    "surfaceprop": "metal",
+    "phong": true,
+    "max_size": 256
+  },
+  "gr_mic_knurl": {
+    "art": "mic_knurl.png",
+    "surfaceprop": "metal",
+    "phong": true,
+    "max_size": 256
+  },
+  "gr_mic_body": {
+    "art": "mic_body.png",
+    "surfaceprop": "default",
+    "phong": true,
+    "max_size": 64
+  },
+  "gr_mic_cable": {
+    "art": "mic_cable.png",
+    "surfaceprop": "default",
+    "phong": false,
+    "max_size": 64
+  },
+  "gr_mic_steel": {
+    "art": "mic_steel.png",
+    "surfaceprop": "metal",
+    "phong": true,
+    "max_size": 128
   }
 }

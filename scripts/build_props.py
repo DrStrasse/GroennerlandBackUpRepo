@@ -46,6 +46,13 @@ def quad(a, b, c, d, uvs, flip=False):
     return [(a, b, c, ua, ub, uc, n), (a, c, d, ua, uc, ud, n)]
 
 
+def tri(a, b, c, uvs):
+    """One triangle with a flat normal."""
+    n = _normal(a, b, c)
+    ua, ub, uc = uvs
+    return [(a, b, c, ua, ub, uc, n)]
+
+
 def _face_uvs(art, w, h, scale):
     if art:
         return ((0.0, 0.0), (1.0, 0.0), (1.0, 1.0), (0.0, 1.0))
@@ -118,6 +125,93 @@ def cylinder(radius, height, center=(0.0, 0.0, 0.0), segments=16, scale=16.0,
                     tris.append((ctr, p0, p1, (0.5, 0.5), uv0, uv1, n))
                 else:
                     tris.append((ctr, p1, p0, (0.5, 0.5), uv1, uv0, n))
+    return tris
+
+
+def sphere(radius, center=(0.0, 0.0, 0.0), segments=20, rings=10, scale=(1.0, 1.0, 1.0),
+           scale_bottom=1.0):
+    """UV sphere; `scale` squashes it, `scale_bottom` is the polar scale at z-min."""
+    cx, cy, cz = center
+    sx, sy, sz = scale
+
+    def pt(ri, si):
+        v = ri / rings
+        phi = math.pi * v                       # 0 at +Z
+        r = radius * math.sin(phi)
+        z = radius * math.cos(phi)
+        a = 2 * math.pi * si / segments
+        k = 1.0 - (1.0 - scale_bottom) * v
+        return (cx + r * k * math.cos(a) * sx, cy + r * k * math.sin(a) * sy, cz + z * sz)
+
+    tris = []
+    for ri in range(rings):
+        for si in range(segments):
+            a = pt(ri, si); b = pt(ri, si + 1); c = pt(ri + 1, si + 1); d = pt(ri + 1, si)
+            u0, u1 = si / segments, (si + 1) / segments
+            v0, v1 = ri / rings, (ri + 1) / rings
+            uvs = ((u0, 1 - v0), (u1, 1 - v0), (u1, 1 - v1), (u0, 1 - v1))
+            if ri == 0:                        # top cap: a == b == north pole
+                tris += tri(a, c, d, (uvs[0], uvs[2], uvs[3]))
+            elif ri == rings - 1:              # bottom cap: c == d == south pole
+                tris += tri(a, b, c, (uvs[0], uvs[1], uvs[2]))
+            else:
+                tris += quad(a, b, c, d, uvs)
+    return tris
+
+
+def tube(points, radius, segments=8, caps=True, taper=1.0):
+    """Round tube swept along a polyline (cables, gooseneck, rim rods)."""
+    pts = [tuple(p) for p in points]
+    rings = []
+    up_ref = (0.0, 0.0, 1.0)
+    for i, p in enumerate(pts):
+        if i == 0:
+            t = [pts[1][k] - p[k] for k in range(3)]
+        elif i == len(pts) - 1:
+            t = [p[k] - pts[-2][k] for k in range(3)]
+        else:
+            t = [pts[i + 1][k] - pts[i - 1][k] for k in range(3)]
+        ln = math.sqrt(sum(c * c for c in t)) or 1.0
+        t = [c / ln for c in t]
+        ref = up_ref if abs(t[2]) < 0.92 else (1.0, 0.0, 0.0)
+        u = [t[1] * ref[2] - t[2] * ref[1], t[2] * ref[0] - t[0] * ref[2],
+             t[0] * ref[1] - t[1] * ref[0]]
+        ln = math.sqrt(sum(c * c for c in u)) or 1.0
+        u = [c / ln for c in u]
+        v = [t[1] * u[2] - t[2] * u[1], t[2] * u[0] - t[0] * u[2], t[0] * u[1] - t[1] * u[0]]
+        rr = radius * (1.0 + (taper - 1.0) * i / max(1, len(pts) - 1))
+        ring = []
+        for si in range(segments):
+            a = 2 * math.pi * si / segments
+            ca, sa = math.cos(a), math.sin(a)
+            ring.append((p[0] + rr * (ca * u[0] + sa * v[0]),
+                         p[1] + rr * (ca * u[1] + sa * v[1]),
+                         p[2] + rr * (ca * u[2] + sa * v[2])))
+        rings.append(ring)
+
+    tris = []
+    total = 0.0
+    for i in range(len(rings) - 1):
+        seg = math.dist(pts[i], pts[i + 1])
+        for si in range(segments):
+            a = rings[i][si]; b = rings[i][(si + 1) % segments]
+            c = rings[i + 1][(si + 1) % segments]; d = rings[i + 1][si]
+            u0, u1 = si / segments, (si + 1) / segments
+            v0, v1 = total, total + seg
+            tris += quad(a, b, c, d, ((u0, v0), (u1, v0), (u1, v1), (u0, v1)))
+        total += seg
+    if caps:
+        for ring, flip in ((rings[0], True), (rings[-1], False)):
+            cx = sum(p[0] for p in ring) / segments
+            cy = sum(p[1] for p in ring) / segments
+            cz = sum(p[2] for p in ring) / segments
+            for si in range(segments):
+                a = ring[si]; b = ring[(si + 1) % segments]
+                uvw = ((0.5, 0.5), (0.5, 0.5), (0.5, 0.5))
+                if flip:
+                    tris += tri((cx, cy, cz), b, a, uvw)
+                else:
+                    tris += tri((cx, cy, cz), a, b, uvw)
     return tris
 
 
@@ -220,7 +314,8 @@ def transform(tris, move=(0.0, 0.0, 0.0), rot=(0.0, 0.0, 0.0)):
     return out
 
 
-SHAPES = {"box": box, "plate": plate, "cylinder": cylinder, "frame": frame, "cloth": cloth}
+SHAPES = {"box": box, "plate": plate, "cylinder": cylinder, "frame": frame,
+          "cloth": cloth, "sphere": sphere, "tube": tube}
 
 # --------------------------------------------------------------------------- #
 # writers
@@ -378,11 +473,21 @@ def build_prop(spec, out_root, cdmaterials):
         kwargs = {k: v for k, v in part.items()
                   if k not in ("type", "mat", "role", "move", "rot")}
         kwargs.setdefault("center", (0.0, 0.0, 0.0))
-        if kind == "cloth":
+        if kind in ("cloth", "tube"):
             kwargs.pop("center", None)
-        tris = SHAPES[kind](**kwargs)
-        if part.get("move") or part.get("rot"):
-            tris = transform(tris, part.get("move", (0, 0, 0)), part.get("rot", (0, 0, 0)))
+        rot = part.get("rot") or (0.0, 0.0, 0.0)
+        move = part.get("move") or (0.0, 0.0, 0.0)
+        if any(abs(a) > 1e-9 for a in rot):
+            # rotate the primitive about its own origin, then place it
+            if kind not in ("cloth", "tube"):
+                kwargs["center"] = (0.0, 0.0, 0.0)
+            base = part.get("center") or (0.0, 0.0, 0.0)
+            move = tuple(base[i] + move[i] for i in range(3))
+            tris = transform(SHAPES[kind](**kwargs), move, rot)
+        else:
+            tris = SHAPES[kind](**kwargs)
+            if any(abs(a) > 1e-9 for a in move):
+                tris = transform(tris, move, (0.0, 0.0, 0.0))
         groups.setdefault(mat, []).extend(tris)
 
     if spec.get("ground", True):

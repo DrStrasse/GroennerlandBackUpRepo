@@ -1,4 +1,4 @@
-# ПРЕДПОКАЗ — gr_congress_props_v1
+# ПРЕДПОКАЗ — gr_congress_props_v2
 
 Рендеры Blender по тем же SMD, что лежат в паке, с настоящими текстурами из
 `materials/models/gr/props/congress/`. Ничего не дорисовано.
@@ -20,12 +20,22 @@
 |---|---|
 | ![banner_wall](banner_wall_threequarter.png) **banner_wall** — 163 × 325 см | ![banner_wide](banner_wide_front.png) **banner_wide** — 508 × 127 см |
 
-## Трибуна и микрофоны
+## Трибуна
 
 | | |
 |---|---|
-| ![tribune](tribune_front.png) **tribune** — 183 × 130 × 123 см | ![tribune 3/4](tribune_threequarter.png) **tribune** — 3/4 |
-| ![mic_desk](mic_desk_threequarter.png) **mic_desk** — 48 см | ![mic_floor](mic_floor_threequarter.png) **mic_floor** — 164 см |
+| ![tribune](tribune_front.png) **tribune** — 188 × 132 × 121 см | ![tribune 3/4](tribune_threequarter.png) **tribune** — 3/4 |
+
+## Микрофоны (новые, v2)
+
+![Лист микрофонов](sheet_mics.png)
+
+| | |
+|---|---|
+| ![mic_desk](mic_desk_threequarter.png) **mic_desk** — 47 см, литая база с кнопкой | ![mic_desk head](mic_desk_head.png) **mic_desk** — капсюль: сетка, купол, латунное кольцо, ярмо с винтами |
+| ![mic_floor](mic_floor_threequarter.png) **mic_floor** — 156 см, три литые ноги | ![mic_floor head](mic_floor_head.png) **mic_floor** — капсюль, кабель на клипсах по штанге |
+
+![mic_floor база](mic_floor_base.png)
 
 ## Лозунг из букв
 
@@ -42,4 +52,4 @@
 
 ---
 
-**Пак:** [gr_congress_props_v1.zip](../../sources/props_2026-12-19/packs/gr_congress_props_v1.zip) · 876 069 байт · sha256 `8437d4d41696f57c…`
+**Пак:** [gr_congress_props_v2.zip](../../sources/props_2026-12-19/packs/gr_congress_props_v2.zip) · 931 435 байт · sha256 `485ee99d5e5fc349…`
