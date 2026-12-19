@@ -326,6 +326,22 @@ MATERIALS = {
                       selfillum=True, selfillumtint=(1.0, 1.0, 1.0)),
     "dm_screen_amber": dict(art="dm_screen_amber.png", surfaceprop="glass", phong=False,
                             selfillum=True, selfillumtint=(1.0, 0.82, 0.55)),
+    "dm_core_hot": dict(art="dm_core_hot.png", surfaceprop="glass", phong=False,
+                        selfillum=True, selfillumtint=(1.0, 0.94, 1.0)),
+    "dm_plasma": dict(art="dm_plasma.png", surfaceprop="glass", phong=False,
+                      selfillum=True, selfillumtint=(0.85, 0.60, 1.0),
+                      alpha_mode="additive"),
+    "dm_void": dict(art="dm_void.png", surfaceprop="glass", phong=False,
+                    alpha_mode="translucent"),
+    "dm_field": dict(art="dm_field.png", surfaceprop="glass", phong=False,
+                     selfillum=True, selfillumtint=(0.55, 0.85, 0.95),
+                     alpha_mode="additive"),
+    "dm_arc": dict(art="dm_arc.png", surfaceprop="glass", phong=False,
+                   selfillum=True, selfillumtint=(0.62, 0.70, 0.95),
+                   alpha_mode="additive"),
+    "dm_spark": dict(art="dm_spark.png", surfaceprop="glass", phong=False,
+                     selfillum=True, selfillumtint=(1.0, 0.95, 1.0),
+                     alpha_mode="additive"),
     "dm_glow": dict(art="dm_glow.png", surfaceprop="glass", phong=False,
                     selfillum=True, selfillumtint=(1.0, 0.86, 1.0)),
     "dm_energy": dict(art="dm_energy.png", surfaceprop="glass", phong=False,
@@ -458,24 +474,128 @@ def cradle():
     return A
 
 
+def _rng(seed):
+    x = seed & 0xFFFFFFFF
+    while True:
+        x = (1103515245 * x + 12345) & 0x7FFFFFFF
+        yield x / 0x7FFFFFFF
+
+
+def ribbon_on_sphere(dirs, radius, width, center=(0, 0, 0)):
+    """Flat ribbon following a path of unit directions on a sphere."""
+    n = len(dirs)
+    if n < 2:
+        return []
+    cx, cy, cz = center
+    sides = []
+    for i, d in enumerate(dirs):
+        nxt = dirs[min(i + 1, n - 1)]
+        prv = dirs[max(i - 1, 0)]
+        t = (nxt[0] - prv[0], nxt[1] - prv[1], nxt[2] - prv[2])
+        ln = math.sqrt(sum(c * c for c in t)) or 1.0
+        t = (t[0] / ln, t[1] / ln, t[2] / ln)
+        s = (t[1] * d[2] - t[2] * d[1], t[2] * d[0] - t[0] * d[2], t[0] * d[1] - t[1] * d[0])
+        ln = math.sqrt(sum(c * c for c in s)) or 1.0
+        taper = math.sin(math.pi * (i + 0.5) / n) ** 0.6
+        w = width * taper
+        sides.append(((-s[0] * w / ln, -s[1] * w / ln, -s[2] * w / ln),
+                      (s[0] * w / ln, s[1] * w / ln, s[2] * w / ln)))
+    tris = []
+    total = 0.0
+    for i in range(n - 1):
+        d0, d1 = dirs[i], dirs[i + 1]
+        p0a = (cx + d0[0] * radius + sides[i][0][0], cy + d0[1] * radius + sides[i][0][1],
+               cz + d0[2] * radius + sides[i][0][2])
+        p0b = (cx + d0[0] * radius + sides[i][1][0], cy + d0[1] * radius + sides[i][1][1],
+               cz + d0[2] * radius + sides[i][1][2])
+        p1a = (cx + d1[0] * radius + sides[i + 1][0][0], cy + d1[1] * radius + sides[i + 1][0][1],
+               cz + d1[2] * radius + sides[i + 1][0][2])
+        p1b = (cx + d1[0] * radius + sides[i + 1][1][0], cy + d1[1] * radius + sides[i + 1][1][1],
+               cz + d1[2] * radius + sides[i + 1][1][2])
+        seg = math.dist(d0, d1) * radius
+        v0, v1 = total, total + seg
+        nrm = (d0[0] + d1[0], d0[1] + d1[1], d0[2] + d1[2])
+        ln = math.sqrt(sum(c * c for c in nrm)) or 1.0
+        nrm = (nrm[0] / ln, nrm[1] / ln, nrm[2] / ln)
+        tris += quad(p0a, p0b, p1b, p1a, ((0.0, v0), (1.0, v0), (1.0, v1), (0.0, v1)))
+        for tr in tris[-2:]:
+            pass
+        total = v1
+    return tris
+
+
+def core_arcs(count=7, radius=SPH_R + 4.0, seed=7):
+    """Wandering energy arcs crawling over the core."""
+    A = Asm()
+    rnd = _rng(seed)
+    for k in range(count):
+        # random start direction
+        z0 = 2.0 * next(rnd) - 1.0
+        a0 = math.tau * next(rnd)
+        r0 = math.sqrt(max(0.0, 1 - z0 * z0))
+        d = [r0 * math.cos(a0), r0 * math.sin(a0), z0]
+        drift = [math.tau * next(rnd), math.tau * next(rnd)]
+        pts = [tuple(d)]
+        for step in range(7):
+            # rotate the direction a little around two random axes -> a wandering path
+            ax = (math.cos(drift[0] + step * 0.6), math.sin(drift[0] + step * 0.6), 0.17)
+            ln = math.sqrt(sum(c * c for c in ax)) or 1.0
+            ax = (ax[0] / ln, ax[1] / ln, ax[2] / ln)
+            ang = (0.10 + 0.06 * next(rnd)) * (1.0 - 0.03 * step)
+            ca, sa = math.cos(ang), math.sin(ang)
+            dot = sum(d[i] * ax[i] for i in range(3))
+            cross = (d[1] * ax[2] - d[2] * ax[1], d[2] * ax[0] - d[0] * ax[2],
+                     d[0] * ax[1] - d[1] * ax[0])
+            d = [d[i] * ca + cross[i] * sa + ax[i] * dot * (1 - ca) for i in range(3)]
+            ln = math.sqrt(sum(c * c for c in d)) or 1.0
+            d = [c / ln for c in d]
+            pts.append(tuple(d))
+        w = 1.5 + 1.10 * next(rnd)
+        A.add("dm_arc", ribbon_on_sphere(pts, radius + 3.0 * next(rnd), w,
+                                         center=(0.0, 0.0, SPH_Z)))
+    return A
+
+
+def core_motes(count=26, seed=19):
+    """Slow motes of dark matter drifting around the containment bubble."""
+    A = Asm()
+    rnd = _rng(seed)
+    for k in range(count):
+        z0 = 2.0 * next(rnd) - 1.0
+        a0 = math.tau * next(rnd)
+        r0 = math.sqrt(max(0.0, 1 - z0 * z0))
+        rad = SPH_R + 18.0 + 26.0 * next(rnd)
+        pos = (rad * r0 * math.cos(a0), rad * r0 * math.sin(a0), SPH_Z + rad * z0)
+        size = 0.9 + 1.5 * next(rnd)
+        A.add("dm_spark", sphere(size, pos, segments=6, rings=3))
+    return A
+
+
 def sphere_and_cage():
     A = Asm()
-    # the dark-matter core itself
-    A.add("dm_glow", sphere(SPH_R, (0, 0, SPH_Z), segments=44, rings=22))
-    # plasma veins crawling on the surface
+    # layered core: singularity -> plasma -> dark-matter envelope -> field bubble
+    C = (0.0, 0.0, SPH_Z)
+    A.add("dm_core_hot", sphere(23.0, C, segments=32, rings=18, uv_scale=2.0))
+    A.add("dm_plasma", sphere(SPH_R * 0.84, C, segments=48, rings=24, uv_scale=2.0))
+    A.add("dm_void", sphere(SPH_R, C, segments=48, rings=24, uv_scale=2.0))
+    A.add("dm_field", sphere(SPH_R + 8.0, C, segments=40, rings=20, uv_scale=2.0))
+    # plasma veins crawling on the envelope
     for k in range(6):
         u = math.tau * k / 6
         pts = []
         for i in range(15):
             t = -0.72 + 1.44 * i / 14
             phi = t * math.pi / 2
-            r = SPH_R + 1.2
+            r = SPH_R + 1.4
             pts.append((r * math.cos(phi) * math.cos(u), r * math.cos(phi) * math.sin(u),
                         SPH_Z + r * math.sin(phi)))
         A.add("dm_energy", bp.tube(pts, 1.3, segments=5))
     for dz, minor in ((-34, 1.1), (0, 1.3), (34, 1.1)):
         r = math.sqrt(SPH_R ** 2 - dz ** 2) + 1.0
         A.add("dm_energy_violet", ring_xf(r, minor, (0, 0, SPH_Z + dz), seg_u=32, seg_v=6))
+    # crawling arcs and drifting motes around the envelope
+    A.extend(core_arcs())
+    A.extend(core_motes())
 
     # containment cage: 8 meridian arcs + 3 latitude rings
     for k in range(8):

@@ -1,10 +1,11 @@
 {
   "pack": {
-    "file": "gr_darkmatter_core_v1.zip",
-    "bytes": 6059973,
-    "sha256": "6449d1c613063f3b171855a8a6cbf5c4940b6f85f3665dbd1b3541414846716d",
-    "entries": 189,
-    "uncompressed_bytes": 43603366
+    "name": "gr_darkmatter_core_v2",
+    "file": "gr_darkmatter_core_v2.zip",
+    "bytes": 10477198,
+    "sha256": "fa75372ddc92aab1aa211d2791ff695526ff28a2a4fc28cb9b90874b8862f081",
+    "entries": 213,
+    "uncompressed_bytes": 61981496
   },
   "created": "2026-12-19",
   "title": "ДМ-4 — установка ядра на тёмной материи",
@@ -194,6 +195,60 @@
       },
       "surfaceprop": "glass"
     },
+    "dm_core_hot": {
+      "vmt": "materials/models/gr/props/darkmatter/dm_core_hot.vmt",
+      "vtf": {
+        "width": 512,
+        "height": 512,
+        "format": "BGRA8888"
+      },
+      "surfaceprop": "glass"
+    },
+    "dm_plasma": {
+      "vmt": "materials/models/gr/props/darkmatter/dm_plasma.vmt",
+      "vtf": {
+        "width": 1024,
+        "height": 1024,
+        "format": "BGRA8888"
+      },
+      "surfaceprop": "glass"
+    },
+    "dm_void": {
+      "vmt": "materials/models/gr/props/darkmatter/dm_void.vmt",
+      "vtf": {
+        "width": 1024,
+        "height": 1024,
+        "format": "BGRA8888"
+      },
+      "surfaceprop": "glass"
+    },
+    "dm_field": {
+      "vmt": "materials/models/gr/props/darkmatter/dm_field.vmt",
+      "vtf": {
+        "width": 512,
+        "height": 512,
+        "format": "BGRA8888"
+      },
+      "surfaceprop": "glass"
+    },
+    "dm_arc": {
+      "vmt": "materials/models/gr/props/darkmatter/dm_arc.vmt",
+      "vtf": {
+        "width": 256,
+        "height": 1024,
+        "format": "BGRA8888"
+      },
+      "surfaceprop": "glass"
+    },
+    "dm_spark": {
+      "vmt": "materials/models/gr/props/darkmatter/dm_spark.vmt",
+      "vtf": {
+        "width": 64,
+        "height": 64,
+        "format": "BGRA8888"
+      },
+      "surfaceprop": "glass"
+    },
     "dm_glow": {
       "vmt": "materials/models/gr/props/darkmatter/dm_glow.vmt",
       "vtf": {
@@ -252,19 +307,9 @@
   "props": [
     {
       "name": "dm_core_rig",
-      "model": "gr/props/dm_core_rig/dm_core_rig.mdl",
+      "qc": "/tmp/dm/gr_darkmatter_core/modelsrc/gr/props/dm_core_rig/dm_core_rig.qc",
+      "modelname": "gr/props/dm_core_rig/dm_core_rig.mdl",
       "note": "dark-matter core installation",
-      "bbox_units": [
-        551.6,
-        507.2,
-        675.1
-      ],
-      "bbox_cm": [
-        1401.1,
-        1288.3,
-        1714.7
-      ],
-      "triangles": 80156,
       "parts": [
         {
           "material": "dm_concrete",
@@ -352,14 +397,39 @@
           "triangles": 1664
         },
         {
-          "material": "dm_glow",
-          "smd": "dm_core_rig_glow.smd",
-          "triangles": 2504
+          "material": "dm_core_hot",
+          "smd": "dm_core_rig_core_hot.smd",
+          "triangles": 1088
+        },
+        {
+          "material": "dm_plasma",
+          "smd": "dm_core_rig_plasma.smd",
+          "triangles": 2208
+        },
+        {
+          "material": "dm_void",
+          "smd": "dm_core_rig_void.smd",
+          "triangles": 2208
+        },
+        {
+          "material": "dm_field",
+          "smd": "dm_core_rig_field.smd",
+          "triangles": 1520
         },
         {
           "material": "dm_energy",
           "smd": "dm_core_rig_energy.smd",
           "triangles": 3192
+        },
+        {
+          "material": "dm_arc",
+          "smd": "dm_core_rig_arc.smd",
+          "triangles": 98
+        },
+        {
+          "material": "dm_spark",
+          "smd": "dm_core_rig_spark.smd",
+          "triangles": 624
         },
         {
           "material": "dm_lamp_green",
@@ -377,6 +447,11 @@
           "triangles": 4080
         },
         {
+          "material": "dm_glow",
+          "smd": "dm_core_rig_glow.smd",
+          "triangles": 656
+        },
+        {
           "material": "dm_screen",
           "smd": "dm_core_rig_screen.smd",
           "triangles": 60
@@ -391,23 +466,24 @@
           "smd": "dm_core_rig_glass.smd",
           "triangles": 256
         }
-      ]
+      ],
+      "bbox_units": [
+        551.6,
+        507.2,
+        675.1
+      ],
+      "bbox_cm": [
+        1401.1,
+        1288.3,
+        1714.7
+      ],
+      "triangles": 86054
     },
     {
       "name": "dm_emitter_pod",
-      "model": "gr/props/dm_emitter_pod/dm_emitter_pod.mdl",
+      "qc": "/tmp/dm/gr_darkmatter_core/modelsrc/gr/props/dm_emitter_pod/dm_emitter_pod.qc",
+      "modelname": "gr/props/dm_emitter_pod/dm_emitter_pod.mdl",
       "note": "containment emitter",
-      "bbox_units": [
-        159.81,
-        86.42,
-        284.59
-      ],
-      "bbox_cm": [
-        405.9,
-        219.5,
-        722.9
-      ],
-      "triangles": 3712,
       "parts": [
         {
           "material": "dm_steel",
@@ -484,23 +560,24 @@
           "smd": "dm_emitter_pod_yellow.smd",
           "triangles": 96
         }
-      ]
+      ],
+      "bbox_units": [
+        159.81,
+        86.42,
+        284.59
+      ],
+      "bbox_cm": [
+        405.9,
+        219.5,
+        722.9
+      ],
+      "triangles": 3712
     },
     {
       "name": "dm_console_main",
-      "model": "gr/props/dm_console_main/dm_console_main.mdl",
+      "qc": "/tmp/dm/gr_darkmatter_core/modelsrc/gr/props/dm_console_main/dm_console_main.qc",
+      "modelname": "gr/props/dm_console_main/dm_console_main.mdl",
       "note": "operator console, 2 screens",
-      "bbox_units": [
-        96.89,
-        119.48,
-        122.05
-      ],
-      "bbox_cm": [
-        246.1,
-        303.5,
-        310.0
-      ],
-      "triangles": 2320,
       "parts": [
         {
           "material": "dm_steel_light",
@@ -587,23 +664,24 @@
           "smd": "dm_console_main_glow.smd",
           "triangles": 56
         }
-      ]
+      ],
+      "bbox_units": [
+        96.89,
+        119.48,
+        122.05
+      ],
+      "bbox_cm": [
+        246.1,
+        303.5,
+        310.0
+      ],
+      "triangles": 2320
     },
     {
       "name": "dm_console_side",
-      "model": "gr/props/dm_console_side/dm_console_side.mdl",
+      "qc": "/tmp/dm/gr_darkmatter_core/modelsrc/gr/props/dm_console_side/dm_console_side.qc",
+      "modelname": "gr/props/dm_console_side/dm_console_side.mdl",
       "note": "operator console, 1 screen",
-      "bbox_units": [
-        88.89,
-        111.58,
-        112.05
-      ],
-      "bbox_cm": [
-        225.8,
-        283.4,
-        284.6
-      ],
-      "triangles": 2284,
       "parts": [
         {
           "material": "dm_steel_light",
@@ -690,23 +768,24 @@
           "smd": "dm_console_side_glow.smd",
           "triangles": 56
         }
-      ]
+      ],
+      "bbox_units": [
+        88.89,
+        111.58,
+        112.05
+      ],
+      "bbox_cm": [
+        225.8,
+        283.4,
+        284.6
+      ],
+      "triangles": 2284
     },
     {
       "name": "dm_cable_run",
-      "model": "gr/props/dm_cable_run/dm_cable_run.mdl",
+      "qc": "/tmp/dm/gr_darkmatter_core/modelsrc/gr/props/dm_cable_run/dm_cable_run.qc",
+      "modelname": "gr/props/dm_cable_run/dm_cable_run.mdl",
       "note": "floor cable bundle, 96 units",
-      "bbox_units": [
-        96.31,
-        32.0,
-        5.7
-      ],
-      "bbox_cm": [
-        244.6,
-        81.3,
-        14.5
-      ],
-      "triangles": 460,
       "parts": [
         {
           "material": "dm_cable_black",
@@ -733,10 +812,22 @@
           "smd": "dm_cable_run_hazard.smd",
           "triangles": 12
         }
-      ]
+      ],
+      "bbox_units": [
+        96.31,
+        32.0,
+        5.7
+      ],
+      "bbox_cm": [
+        244.6,
+        81.3,
+        14.5
+      ],
+      "triangles": 460
     }
   ],
   "renderer": "scripts/render_smd_preview.py (Blender/Cycles, emissive materials)",
   "previews": "previews/darkmatter_2026-12-19/",
-  "report_ru": "reports/DARKMATTER_CORE_2026-12-19_RU.md"
+  "report_ru": "reports/DARKMATTER_CORE_2026-12-19_RU.md",
+  "revision": "v2: слоистое ядро (dm_core_hot / dm_plasma / dm_void / dm_field), дуги разряда dm_arc, мотыльки dm_spark, 32 материала, 94 830 тр."
 }

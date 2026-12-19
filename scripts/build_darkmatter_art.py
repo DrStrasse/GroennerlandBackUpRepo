@@ -296,6 +296,107 @@ def mat_energy(size=512, seed=91, rgb=(120, 240, 255)):
     return to_img(out)
 
 
+
+# --------------------------------------------------------------------------- #
+# the core: layered plasma, dark matter, containment field, arcs, motes
+# --------------------------------------------------------------------------- #
+
+def _rgba(rgb, alpha):
+    a = np.clip(alpha, 0.0, 1.0) * 255.0
+    out = np.zeros(rgb.shape[:2] + (4,), dtype=np.float32)
+    out[..., :3] = rgb
+    out[..., 3] = a
+    return Image.fromarray(np.clip(out, 0, 255).astype(np.uint8), "RGBA")
+
+
+def mat_core_hot(size=512, seed=131):
+    """Inner singularity: white-hot centre with a violet halo, seamless-ish."""
+    n = fbm(size, 6, seed)
+    n2 = fbm(size, 7, seed + 5)
+    v = 0.55 + 0.45 * n + 0.25 * np.clip((n2 - 0.5) * 2.0, 0, 1)
+    out = np.zeros((size, size, 3), dtype=np.float32)
+    out += np.clip(v, 0, 1.4)[..., None] * np.array([255, 246, 255])
+    out += np.clip(v - 0.55, 0, 1)[..., None] * np.array([190, 150, 255]) * 0.8
+    return to_img(np.clip(out, 0, 255))
+
+
+def mat_plasma(size=1024, seed=141):
+    """Turbulent plasma shell: bright filaments over a violet haze (additive)."""
+    yy, xx = np.mgrid[0:size, 0:size].astype(np.float32)
+    cx = cy = (size - 1) / 2.0
+    r = np.sqrt((xx - cx) ** 2 + (yy - cy) ** 2) / (size * 0.5)
+    ang = np.arctan2(yy - cy, xx - cx)
+    warp = fbm(size, 5, seed + 3) - 0.5
+    swirl = np.sin(ang * 3.0 + warp * 9.0 + r * 6.0) * 0.5 + 0.5
+    fine = fbm(size, 8, seed + 11)
+    fil = fbm(size, 8, seed + 23)
+    body = 0.17 + 0.30 * swirl * (0.35 + 0.65 * fine)
+    veins = np.clip((fil - 0.52) * 3.6, 0, 1) ** 0.7
+    veins = np.clip(veins + np.clip((fbm(size, 6, seed + 41) - 0.60) * 4.0, 0, 1) * 0.6, 0, 1)
+    out = np.zeros((size, size, 3), dtype=np.float32)
+    out += body[..., None] * np.array([126, 56, 208])
+    out += (veins * 0.58)[..., None] * np.array([228, 166, 255])
+    return _rgba(out, np.ones(out.shape[:2], dtype=np.float32))
+
+
+def mat_void(size=1024, seed=151):
+    """Dark matter envelope: near-black wisps with violet edges, mostly clear."""
+    n1 = fbm(size, 6, seed)
+    n2 = fbm(size, 7, seed + 7)
+    yarn = np.clip((n1 - 0.48) * 2.6, 0, 1) * np.clip((n2 - 0.42) * 2.2, 0, 1)
+    core = np.clip((n2 - 0.62) * 4.0, 0, 1)
+    out = np.zeros((size, size, 3), dtype=np.float32) + np.array([16, 6, 30])
+    out += yarn[..., None] * np.array([64, 20, 104])
+    out += core[..., None] * np.array([186, 128, 255])
+    alpha = np.clip(0.04 + 0.34 * yarn + 0.45 * core, 0, 0.62)
+    return _rgba(out, alpha)
+
+
+def mat_field(size=512, seed=161):
+    """Containment field: organic plasma filaments instead of a geometric net (additive)."""
+    n = fbm(size, 6, seed)
+    w = fbm(size, 4, seed + 13)
+    f1 = np.abs(np.sin((n * 1.35 + w * 0.70) * math.pi * 3.0))
+    f2 = np.abs(np.sin((w * 1.75 - n * 0.55) * math.pi * 2.0))
+    l1 = np.clip((0.075 - f1) / 0.075, 0, 1) ** 0.60
+    l2 = np.clip((0.050 - f2) / 0.050, 0, 1) ** 0.70
+    a = np.zeros((size, size, 3), dtype=np.float32)
+    a += l1[..., None] * np.array([92, 196, 246])
+    a += l2[..., None] * np.array([132, 118, 250])
+    glow = np.asarray(Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
+                      .filter(ImageFilter.GaussianBlur(size * 0.012)), dtype=np.float32)
+    a = a + glow * 0.55
+    a *= np.clip(0.45 + 0.85 * n, 0, 1.35)[..., None]
+    return _rgba(np.clip(a, 0, 255), np.ones((size, size), dtype=np.float32))
+
+
+def mat_arc(size=256, seed=171):
+    """Ribbon for crawling arcs: bright core, soft edges (u across, v along)."""
+    w, h = size, size * 4
+    yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
+    across = (xx - (w - 1) / 2.0) / (w * 0.5)
+    core = np.clip(1.0 - np.abs(across) * 2.2, 0, 1) ** 1.6
+    pulse = 0.80 + 0.20 * np.sin(yy / h * 8.0)
+    n = np.zeros((h, w), dtype=np.float32)
+    for i in range(0, h, 4):
+        n[i] = fbm(16, 3, seed + i)[0, 0] if False else 1.0
+    out = np.zeros((h, w, 3), dtype=np.float32)
+    out += (core * pulse)[..., None] * np.array([235, 245, 255])
+    out += (core * pulse * 0.55)[..., None] * np.array([150, 90, 255])
+    return _rgba(out, np.ones(out.shape[:2], dtype=np.float32))
+
+
+def mat_spark(size=64):
+    yy, xx = np.mgrid[0:size, 0:size].astype(np.float32)
+    c = (size - 1) / 2.0
+    d = np.sqrt((xx - c) ** 2 + (yy - c) ** 2) / (size * 0.5)
+    k = np.clip(1.0 - d, 0, 1) ** 1.8
+    out = np.zeros((size, size, 3), dtype=np.float32)
+    out += k[..., None] * np.array([235, 225, 255])
+    out += (k ** 3)[..., None] * np.array([255, 255, 255])
+    return _rgba(out, np.ones(out.shape[:2], dtype=np.float32))
+
+
 def mat_lamp(rgb, size=64):
     yy, xx = np.mgrid[0:size, 0:size].astype(np.float32)
     c = (size - 1) / 2
@@ -385,8 +486,8 @@ def main(argv=None):
 
     def save(img, name):
         path = os.path.join(args.out, name + ".png")
-        if img.mode != "RGB":
-            img = img.convert("RGB")
+        if img.mode not in ("RGB", "RGBA"):
+            img = img.convert("RGBA" if "A" in img.getbands() else "RGB")
         img.save(path)
         written[name] = {"file": os.path.basename(path), "size": list(img.size)}
         print(f"  {name:18s} {img.size[0]}x{img.size[1]}")
@@ -409,6 +510,12 @@ def main(argv=None):
     save(mat_screen(variant=0), "dm_screen")
     save(mat_screen(seed=73, accent=(255, 176, 72), variant=1), "dm_screen_amber")
     save(mat_glow(), "dm_glow")
+    save(mat_core_hot(), "dm_core_hot")
+    save(mat_plasma(), "dm_plasma")
+    save(mat_void(), "dm_void")
+    save(mat_field(), "dm_field")
+    save(mat_arc(), "dm_arc")
+    save(mat_spark(), "dm_spark")
     save(mat_energy(rgb=(120, 240, 255)), "dm_energy")
     save(mat_energy(seed=93, rgb=(196, 130, 255)), "dm_energy_violet")
     save(mat_lamp((255, 168, 32)), "dm_lamp_amber")

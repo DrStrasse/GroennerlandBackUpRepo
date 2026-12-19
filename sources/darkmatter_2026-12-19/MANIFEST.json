@@ -1,5 +1,5 @@
 {
-  "pack": "gr_darkmatter_core_v1",
+  "pack": "gr_darkmatter_core_v2",
   "created": "2026-12-19",
   "packs": {
     "gr_darkmatter_core_v1": {
@@ -14,6 +14,20 @@
         "materials_vtf": 26,
         "smd_groups": 79
       }
+    },
+    "gr_darkmatter_core_v2": {
+      "file": "gr_darkmatter_core_v2.zip",
+      "bytes": 10477198,
+      "sha256": "fa75372ddc92aab1aa211d2791ff695526ff28a2a4fc28cb9b90874b8862f081",
+      "entries": 213,
+      "uncompressed_bytes": 61981496,
+      "content": {
+        "props": 5,
+        "materials_vmt": 32,
+        "materials_vtf": 32,
+        "smd_files": 97
+      },
+      "notes": "слоистое ядро: dm_core_hot / dm_plasma / dm_void / dm_field / dm_arc / dm_spark"
     }
   },
   "contents": [
@@ -27,9 +41,11 @@
   ],
   "notes": [
     "Все модели $staticprop, $contents \"solid\", коллизия — бокс-халл.",
-    "8 материалов с $selfillum: dm_glow, dm_energy, dm_energy_violet, dm_screen, dm_screen_amber, dm_lamp_amber, dm_lamp_green, dm_lamp_red.",
-    "Текстуры процедурные (PIL+numpy), 26 шт.; пересобираются build_darkmatter_art.py.",
-    "Геометрия: 5 моделей, 88 932 треугольника суммарно; крупнейшая — dm_core_rig (80 156).",
+    "13 материалов с $selfillum: dm_keyboard, dm_screen, dm_screen_amber, dm_core_hot, dm_plasma, dm_field, dm_arc, dm_spark, dm_glow, dm_energy, dm_energy_violet, dm_lamp_amber, dm_lamp_green, dm_lamp_red.",
+    "Прозрачность: dm_plasma / dm_field / dm_arc / dm_spark — $additive + $nocull; dm_void — $translucent + $nocull.",
+    "Текстуры процедурные (PIL+numpy), 32 шт.; пересобираются build_darkmatter_art.py.",
+    "Геометрия: 5 моделей, 94 830 треугольников суммарно; крупнейшая — dm_core_rig (86 054).",
+    "Ядро слоистое: радиусы 23 / 62 / 74 / 82 плюс дуги (r≈78–81) и 26 мотыльков (r=92–118).",
     "VTF — BGRA8888, степени двойки, srctools; StudioMDL не запускался (нет движка в песочнице)."
   ]
 }

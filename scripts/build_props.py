@@ -129,7 +129,7 @@ def cylinder(radius, height, center=(0.0, 0.0, 0.0), segments=16, scale=16.0,
 
 
 def sphere(radius, center=(0.0, 0.0, 0.0), segments=20, rings=10, scale=(1.0, 1.0, 1.0),
-           scale_bottom=1.0):
+           scale_bottom=1.0, uv_scale=1.0):
     """UV sphere; `scale` squashes it, `scale_bottom` is the polar scale at z-min."""
     cx, cy, cz = center
     sx, sy, sz = scale
@@ -147,8 +147,8 @@ def sphere(radius, center=(0.0, 0.0, 0.0), segments=20, rings=10, scale=(1.0, 1.
     for ri in range(rings):
         for si in range(segments):
             a = pt(ri, si); b = pt(ri, si + 1); c = pt(ri + 1, si + 1); d = pt(ri + 1, si)
-            u0, u1 = si / segments, (si + 1) / segments
-            v0, v1 = ri / rings, (ri + 1) / rings
+            u0, u1 = si / segments * uv_scale, (si + 1) / segments * uv_scale
+            v0, v1 = ri / rings * uv_scale, (ri + 1) / rings * uv_scale
             uvs = ((u0, 1 - v0), (u1, 1 - v0), (u1, 1 - v1), (u0, 1 - v1))
             if ri == 0:                        # top cap: a == b == north pole
                 tris += tri(a, c, d, (uvs[0], uvs[2], uvs[3]))
@@ -516,7 +516,15 @@ def qc_text(name, modelname, parts, cdmaterials, surfaceprop, mass=40,
 def vmt_text(basetexture, surfaceprop="metal", phong=True, envmap=False, alphatest=False,
              vertexcolor=False, translucent=False, nocull=False, selfillum=False,
              selfillumtint=None, additive=False, halflambert=False, phongexponent=12,
-             phongboost=1.3, envmaptint=(0.35, 0.35, 0.35)):
+             phongboost=1.3, envmaptint=(0.35, 0.35, 0.35), alpha_mode=None):
+    if alpha_mode == "additive":
+        additive, nocull = True, True
+        alphatest = translucent = False
+    elif alpha_mode == "translucent":
+        translucent, nocull = True, True
+        additive = alphatest = False
+    elif alpha_mode == "alphatest":
+        alphatest = True
     out = ['"VertexLitGeneric"', "{"]
     out.append(f'\t"$basetexture" "{basetexture}"')
     out.append(f'\t"$surfaceprop" "{surfaceprop}"')
@@ -616,6 +624,7 @@ def build_materials(lib, libdir, art_root, out_root):
                               selfillumtint=spec.get("selfillumtint"),
                               additive=spec.get("additive", False),
                               halflambert=spec.get("halflambert", False),
+                              alpha_mode=spec.get("alpha_mode"),
                               phongexponent=spec.get("phongexponent", 12),
                               phongboost=spec.get("phongboost", 1.3),
                               envmaptint=spec.get("envmaptint", (0.35, 0.35, 0.35))))

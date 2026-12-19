@@ -23,6 +23,8 @@ import argparse
 import json
 import math
 import os
+
+import numpy as np
 import re
 import sys
 import time
@@ -275,7 +277,24 @@ def _tex_for(mat, textures):
     return textures.get(mat.lower())
 
 
-EMISSIVE_KEYS = ("glow", "energy", "lamp", "screen", "emit", "core_hot")
+EMISSIVE_KEYS = ("glow", "energy", "lamp", "screen", "emit", "core_hot",
+                 "plasma", "arc", "field", "spark", "hot")
+# additive materials are black where there is nothing: they must not occlude
+ADDITIVE_KEYS = ("plasma", "arc", "field", "spark", "energy")
+
+
+# per-material emission gain for previews (the field texture crowds at the sphere poles)
+MATERIAL_GAIN = {"field": 0.55, "arc": 0.85}
+
+
+def mat_gain(mat_name):
+    n = (mat_name or "").lower()
+    return next((v for k, v in MATERIAL_GAIN.items() if k in n), 1.0)
+
+
+def is_additive(mat_name):
+    n = (mat_name or "").lower()
+    return any(k in n for k in ADDITIVE_KEYS)
 
 
 def is_emissive(mat_name):
@@ -327,6 +346,15 @@ def build_mesh(bpy, name, smd_files, textures=None, emissive_strength=6.0):
             tex.image = bpy.data.images.load(payload)
             tex.location = (-420, 240)
             mat.node_tree.links.new(bsdf.inputs["Base Color"], tex.outputs["Color"])
+            if getattr(tex.image, "depth", 24) == 32:      # RGBA texture -> blend it
+                mat.node_tree.links.new(bsdf.inputs["Alpha"], tex.outputs["Alpha"])
+                for attr, val in (("blend_method", "BLEND"),
+                                  ("surface_render_method", "BLENDED"),
+                                  ("show_transparent_back", False)):
+                    try:
+                        setattr(mat, attr, val)
+                    except Exception:
+                        pass
         emissive = is_emissive(mname)
         if bsdf and is_tex and emissive:
             # glowing parts: the texture drives emission as well as base colour
@@ -334,7 +362,8 @@ def build_mesh(bpy, name, smd_files, textures=None, emissive_strength=6.0):
             if key in bsdf.inputs:
                 mat.node_tree.links.new(bsdf.inputs[key], tex.outputs["Color"])
             if "Emission Strength" in bsdf.inputs:
-                bsdf.inputs["Emission Strength"].default_value = emissive_strength
+                factor = (0.10 if any(k in mname for k in ("hot", "core")) else 1.0) * mat_gain(mname)
+                bsdf.inputs["Emission Strength"].default_value = emissive_strength * factor
         if bsdf and not is_tex:
             r, g, b = payload
             bsdf.inputs["Base Color"].default_value = (r, g, b, 1.0)
@@ -350,6 +379,23 @@ def build_mesh(bpy, name, smd_files, textures=None, emissive_strength=6.0):
                 bsdf.inputs["Specular IOR Level"].default_value = 0.25
             elif "Specular" in bsdf.inputs:
                 bsdf.inputs["Specular"].default_value = 0.25
+        if bsdf is not None and is_additive(mname):
+            nt = mat.node_tree
+            out_node = next((n for n in nt.nodes if n.bl_idname == "ShaderNodeOutputMaterial"),
+                            None)
+            emit = nt.nodes.new("ShaderNodeEmission")
+            emit.inputs["Strength"].default_value = emissive_strength * 0.45 * mat_gain(mname)
+            trans = nt.nodes.new("ShaderNodeBsdfTransparent")
+            add = nt.nodes.new("ShaderNodeAddShader")
+            if is_tex:
+                nt.links.new(tex.outputs["Color"], emit.inputs["Color"])
+            else:
+                r, g, b = payload
+                emit.inputs["Color"].default_value = (r, g, b, 1.0)
+            nt.links.new(trans.outputs[0], add.inputs[0])
+            nt.links.new(emit.outputs[0], add.inputs[1])
+            if out_node:
+                nt.links.new(add.outputs[0], out_node.inputs["Surface"])
         mesh.materials.append(mat)
     for poly, midx in zip(mesh.polygons, face_mats):
         poly.material_index = midx
@@ -361,6 +407,27 @@ def build_mesh(bpy, name, smd_files, textures=None, emissive_strength=6.0):
     except Exception:
         pass
     return obj, [m for m, _p, _t in mat_names], [(m, p) for m, p, _t in mat_names]
+
+
+
+def bloom(path, strength=0.85, threshold=0.72, radius_scale=0.012):
+    """Soft bloom on the rendered PNG: bright areas bleed a little light."""
+    from PIL import Image, ImageFilter
+    img = Image.open(path).convert("RGB")
+    a = np.asarray(img, dtype=np.float32) / 255.0
+    lum = a.max(axis=2)
+    mask = np.clip((lum - threshold) / max(1e-3, 1.0 - threshold), 0.0, 1.0) ** 1.4
+    bright = a * mask[..., None]
+    h, w = lum.shape
+    out = a.copy()
+    for div, weight in ((1, 0.55), (2.4, 0.30), (5.0, 0.18)):
+        r = max(1.0, radius_scale * max(w, h) / div)
+        layer = Image.fromarray(np.clip(bright * 255, 0, 255).astype(np.uint8), "RGB")
+        blurred = layer.filter(ImageFilter.GaussianBlur(r))
+        out += (np.asarray(blurred, dtype=np.float32) / 255.0) * weight * strength
+    # gentle shoulder so the bloom does not clip to flat white
+    out = out / (1.0 + np.clip(out - 0.85, 0.0, None) * 0.65)
+    Image.fromarray(np.clip(out * 255, 0, 255).astype(np.uint8), "RGB").save(path)
 
 
 def bbox_of(objs):
@@ -473,7 +540,7 @@ def place_camera(bpy, sc, center, extent, angle_deg, ortho=True):
     return cam
 
 
-def render_views(bpy, objs, outdir, views, size, samples, tag, focus=None,
+def render_views(bpy, objs, outdir, views, size, samples, tag, focus=None, bloom_strength=0.85,
                  view_offset=0.0, ortho_pad=1.14):
     """Render `views` by rotating the *model* in front of a fixed camera.
 
@@ -580,13 +647,18 @@ def render_views(bpy, objs, outdir, views, size, samples, tag, focus=None,
         sc.render.filepath = path
         t0 = time.time()
         bpy.ops.render.render(write_still=True)
+        if bloom_strength > 0:
+            try:
+                bloom(path, strength=bloom_strength)
+            except Exception as exc:                      # never fail a render for bloom
+                print(f"[warn] bloom failed: {exc}", file=sys.stderr)
         outputs.append({"view": view, "path": path, "seconds": round(time.time() - t0, 1)})
         print(f"  rendered {path} in {outputs[-1]['seconds']}s", flush=True)
     return outputs
 
 
 def render_job(bpy, smd_files, outdir, views, size, samples, tag, focus=None, textures=None,
-               view_offset=0.0, ortho_pad=1.14, emissive=6.0):
+               view_offset=0.0, ortho_pad=1.14, emissive=6.0, bloom_strength=0.85):
     """Reset the scene, build all SMDs into one mesh, render the requested views."""
     bpy.ops.wm.read_factory_settings(use_empty=True)
     obj, mats, colors = build_mesh(bpy, "model", smd_files, textures=textures,
@@ -597,7 +669,8 @@ def render_job(bpy, smd_files, outdir, views, size, samples, tag, focus=None, te
     obj.location = (-(minb[0] + maxb[0]) / 2, -(minb[1] + maxb[1]) / 2, -minb[2])
     bpy.context.view_layer.update()
     outputs = render_views(bpy, [obj], outdir, views, size, samples, tag, focus,
-                           view_offset=view_offset, ortho_pad=ortho_pad)
+                           view_offset=view_offset, ortho_pad=ortho_pad,
+                           bloom_strength=bloom_strength)
     return {
         "tag": tag,
         "smd_files": smd_files,
@@ -634,6 +707,8 @@ def main(argv=None):
                     help="full | head | waist | z0,z1 — crop the framing to a height band")
     ap.add_argument("--size", default="800x1000", help="WxH")
     ap.add_argument("--samples", type=int, default=40)
+    ap.add_argument("--bloom", type=float, default=0.85,
+                    help="bloom strength applied to the render (0 disables)")
     ap.add_argument("--emissive", type=float, default=6.0,
                     help="emission strength for glow/energy/lamp/screen materials")
     ap.add_argument("--json", action="store_true", help="print a JSON report to stdout")
@@ -715,7 +790,8 @@ def main(argv=None):
         rep = render_job(bpy, files, args.out, views, (width, height), args.samples, tag,
                          args.focus if args.focus != "full" else None,
                          textures=tex_table, view_offset=args.view_offset,
-                         ortho_pad=args.ortho_pad, emissive=args.emissive)
+                         ortho_pad=args.ortho_pad, emissive=args.emissive,
+                         bloom_strength=args.bloom)
         if rep is None:
             print(f"[job] {tag}: no triangles, skipped", file=sys.stderr)
             continue
