@@ -1,5 +1,5 @@
 {
-  "triangles": 49586,
+  "triangles": 50818,
   "joints": 47,
   "hulls": 16,
   "hull_triangles": 960,
@@ -27,11 +27,23 @@
     "shell_triangles": 5244,
     "closed_edges": true,
     "extent_cm": [
-      34.31,
-      40.508,
-      24.332
+      36.594,
+      40.869,
+      22.673
     ],
-    "peak_above_nape_cm": 5.719,
+    "side_extrema_cm": [
+      [
+        -18.297,
+        -5.414,
+        216.755
+      ],
+      [
+        18.297,
+        -5.414,
+        216.755
+      ]
+    ],
+    "peak_above_nape_cm": 4.201,
     "optics_crossing": false
   },
   "glb": {
@@ -39,8 +51,8 @@
       "R_foot": 8.978235470635809e-07,
       "L_foot": 8.303491672023711e-07
     },
-    "vertices": 64382,
-    "matched_triangles": 49586,
+    "vertices": 64877,
+    "matched_triangles": 50818,
     "max_position_error_cm": 1.2038746604048356e-05
   },
   "pivot_cm": {

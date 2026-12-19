@@ -2,9 +2,22 @@
 import numpy as np
 
 
+def temple(c):
+    # Ease from the open ear guard into the original peak over the temple.
+    u = np.clip((c - .275) / .31, 0, 1)
+    return u*u*(3-2*u)
+
+
 def edge_height(c):
-    u = np.clip((c - .19) / .325, 0, 1)
-    return 210.9+7.83*u*u*(3-2*u)-.58*c-3.33*np.maximum(-c,0)**2+.28*np.maximum(c,0)**5
+    # R07: lift the ear by 2.55 cm and the rear tip by 1.45 cm, leaving
+    # the front seat untouched. The neck guard retains its downward rake.
+    return (213.45 + 5.28*temple(c) - .58*c
+            - 4.43*np.maximum(-c,0)**1.24 + .28*np.maximum(c,0)**5)
+
+
+def edge_radii(c):
+    t = temple(c)
+    return 18.15-2.93*t, 19.6+1.65*np.maximum(-c,0)-1.01*t
 
 
 def build(group, charts, paint, iron, gasket, tube):
@@ -13,16 +26,18 @@ def build(group, charts, paint, iron, gasket, tube):
     s, c = np.sin(theta), np.cos(theta)
     # Separate curves for the peak and neck guard. The temple cutout must
     # climb sharply, not interpolate a constant-width bell around the skull.
-    u = np.clip((c - .19) / .325, 0, 1)
-    transition = u*u*(3-2*u)
-    lip = np.stack(((17.05-1.83*transition)*s, -4.1-19.6*c+1.14*np.maximum(-c,0)**2+1.01*transition*c, edge_height(c)), axis=1)
+    transition = temple(c)
+    rx, ry = edge_radii(c)
+    lip = np.stack((rx*s, -4.1-ry*c, edge_height(c)), axis=1)
     def oval(z, a, b, cy=-4.1, rake=.06):
         return np.stack((a*s, cy-b*c, z-rake*b*c), axis=1)
     waist = oval(222.54,13.41,16.36)
     # Short projecting front peak; longer, steeper side and neck walls.
     outer = [lip]
     for f in (.22,.5,.74,.9):
-        horizontal = f+(transition*.03+.21)*f*(1-f)
+        # Sweep the last centimetres of the skirt outward, not straight
+        # down the side of the head. Preserve the original peak curvature.
+        horizontal = f+(.24+.31*(1-transition))*f*(1-f)
         ring = lip+(waist-lip)*horizontal[:,None]
         ring[:,2] = lip[:,2]+f*(waist[:,2]-lip[:,2])
         outer.append(ring)

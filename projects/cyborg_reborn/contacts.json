@@ -1,11 +1,35 @@
 {
-  "chassis_sha256": "49a5c39fdd8bf9046da6f8184fdcf9bbb4015a741ed3cb77931bc1e89d46a42e",
+  "chassis_sha256": "c3a3eff516960a0eff82306a2ca4892cd0b8cd508869f96bd17f05454cb09da6",
+  "head_motion": {
+    "limits_xyz_degrees": {
+      "x": [
+        -26,
+        8
+      ],
+      "y": [
+        -12,
+        12
+      ],
+      "z": [
+        -65,
+        65
+      ]
+    },
+    "samples": 4374,
+    "tested": [
+      "shell_neck",
+      "optics_neck",
+      "head_chest"
+    ],
+    "intersections": 0,
+    "space": "SMD local XYZ grid, neck and thorax at rest"
+  },
   "shell_counts": {
     "pelvis": 50,
     "lumbar": 101,
     "thorax": 172,
-    "neck": 91,
-    "head": 92,
+    "neck": 93,
+    "head": 102,
     "R_arm": 42,
     "R_elbow": 39,
     "R_hand": 12,

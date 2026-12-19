@@ -47,25 +47,34 @@ for s,k in [('L',1),('R',-1)]:
 def edges(x):return np.linalg.norm(x-np.roll(x,1,axis=1),axis=2)
 report=dict(triangles=len(v),joints=len(nodes),hulls=len(set(hi)),hull_triangles=len(h),height_cm=round(float(np.ptp(v[:,:,2])),4),materials=len(mats),skins=skins,vtfs=len(vtfs),native_compiler=False,gmod=False,pose_errors_cm={})
 
-def verify_helmet():
+def helmet_component(head):
     """Find the connected shell in chassis.smd, welding across material seams."""
     from scipy.sparse import coo_matrix
     from scipy.sparse.csgraph import connected_components
-    selected=idx==next(i for i,row in enumerate(nodes) if row[1]=='head')
-    head=v[selected]
     points,faces=np.unique(head.reshape(-1,3),axis=0,return_inverse=True)
     faces=faces.reshape(-1,3)
     ends=np.roll(faces,-1,axis=1)
     graph=coo_matrix((np.ones(faces.size),(faces.ravel(),ends.ravel())),shape=(len(points),)*2)
     _,labels=connected_components(graph,directed=False)
-    shell=labels[faces[:,0]]==labels[points[:,2].argmax()]
+    return labels[faces[:,0]]==labels[points[:,2].argmax()],faces,ends
+
+
+def verify_helmet():
+    selected=idx==next(i for i,row in enumerate(nodes) if row[1]=='head')
+    head=v[selected]
+    shell,faces,ends=helmet_component(head)
     # Both sides of the sheet must join at the rolled edge; opposite winding.
     pairs=np.column_stack((faces[shell].ravel(),ends[shell].ravel()))
     directed=set(map(tuple,pairs))
     assert len(directed)==len(pairs) and all((j,i) in directed for i,j in directed)
     xyz=head[shell].reshape(-1,3)
     peak=xyz[xyz[:,1].argmin(),2];guard=xyz[xyz[:,1].argmax(),2]
-    assert peak-guard>5 and peak-xyz[:,2].min()>6
+    # Check the raised flare on the exported geometry, not the input rings.
+    # R06 extrema were +/-17.155 cm at z=214.1. The peak must not move.
+    sides=xyz[[xyz[:,0].argmin(),xyz[:,0].argmax()]]
+    assert 4 < peak-guard < 4.6 and 219.54 < peak < 219.58
+    assert np.all(abs(sides[:,0])>18.2) and np.all(sides[:,2]>216.6)
+    assert np.allclose(sides[0]*[-1,1,1],sides[1],atol=.001)
     # Test the lens and glass mesh against the shell in both directions.
     optics=head[np.isin(np.array(materials)[selected],['optics','signal'])]
     assert len(optics)>0
@@ -87,6 +96,7 @@ def verify_helmet():
     assert not crosses(optics,nearby) and not crosses(nearby,optics)
     return dict(shell_triangles=int(shell.sum()),closed_edges=True,
                 extent_cm=np.ptp(xyz,axis=0).round(3).tolist(),
+                side_extrema_cm=sides.round(3).tolist(),
                 peak_above_nape_cm=round(float(peak-guard),3),optics_crossing=False)
 
 report['helmet']=verify_helmet()

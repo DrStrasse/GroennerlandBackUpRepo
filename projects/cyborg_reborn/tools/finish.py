@@ -1,6 +1,6 @@
 from pathlib import Path
 import numpy as np
-from helmet import edge_height
+from helmet import edge_height, edge_radii
 from PIL import Image,ImageDraw
 
 root=Path(__file__).resolve().parents[1]
@@ -78,7 +78,7 @@ def bake():
     mask=volume(9)*1.2+volume(5.8)*.53+volume(2)*.19+volume(.8)*.09+grain*.023
     # Finer mottling on the helmet. Independent RNG so body wear stays stable.
     # Undo the rigid head pitch for shell-local paint wear and stamped crease.
-    head=(z>205)&(abs(x)<17.4)
+    head=(z>205)&(abs(x)<18.8)
     hy=(y+2.45)*np.cos(.115)+(z-213.75)*np.sin(.115)-1.5
     hz=(z-213.75)*np.cos(.115)-(y+2.45)*np.sin(.115)+210
     cloud=np.random.default_rng(840).normal(size=(64,64,64)).astype('f')
@@ -92,8 +92,12 @@ def bake():
     impacts=chips+edge*1.62+np.clip((32-z)/41,0,.39)
     # Exposed bead and the crease at the base of the pressed crown.
     c=np.clip(-(hy+4.1)/19.6,-1,1)
+    # Recover the same elliptical rim parameter used by helmet.build.
+    for _ in range(5):
+        rx,ry=edge_radii(c)
+        c=np.clip(-(hy+4.1)/ry,-1,1)
     lip=edge_height(c)
-    radius=(x/17.05)**2+((hy+4.1)/19.6)**2
+    radius=(x/rx)**2+((hy+4.1)/ry)**2
     rim=(radius>.95)&head&(abs(hz-lip)<.31)
     impacts[rim]+=1.65
     bare=np.maximum(np.clip((impacts-1.96)*2,0,1),scrape)

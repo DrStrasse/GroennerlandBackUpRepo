@@ -219,19 +219,16 @@ for z in [166,169]:
     y=-22+(z-160)*4/17+1.36
     box(iron,12,y,z,2.64,1,3);box(amber,12,y-.6,z,1.14,.64,.91)
 joint('neck','thorax',(0,0,176))
-tube(iron,(0,0,174),(0,0,190),8);ribs(0,0,177,9,1.7,6)
-for s in [-1,1]:
-    for y in [-4,3]:tube(steel,(s*10,y,175),(s*6,y,189),1.25)
+# Continuous neck bellows, with tapered steps into the head socket. The
+# original buried tubes are replaced by the external drives in final space.
+neck_steps=[(174,8.6),(176.9,8.6)]
+for j in range(6):
+    z=177+1.75*j
+    neck_steps.extend([(z,9),(z+1.13,9),(z+1.32,8.52),(z+1.57,8.52)])
+neck_steps.extend([(188.1,8.18),(190.6,7.73),(192.7,6.95)])
+add(gasket,[[(r*sin(t),-r*cos(t),z) for t in np.arange(16)*pi/8]
+            for z,r in neck_steps],True)
 joint('head','neck',(0,0,186),((0,-.6,199),(26,32,31)))
-current='neck'
-for s in (-1,1):
-    conduit([(s*11,-6,175),(s*10.5,-7,181),(s*9,-5,185),(s*8,-4,190)],.96)
-    # Crimp sleeves and strain relief where the neck hose bends.
-    for y,z in [(-7,181),(-5,185)]:
-        x=10.5 if z==181 else 9
-        tube(iron,(s*x,y,z-.72),(s*x,y,z+.72),1.21,10)
-        tube(steel,(s*x,y,z-.19),(s*x,y,z+.19),1.25,10)
-    shaft(steel,(s*6,-8,174),(s*4.7,-8,185),.94,8)
 for s,side in [(-1,'R'),(1,'L')]:
     arm=side+'_arm';elbow=side+'_elbow';hand=side+'_hand'
     joint(arm,'thorax',(s*33,0,172),((s*36,0,156),(16,17,31)))
@@ -427,6 +424,10 @@ add(iron,[[(x*w,y+dy,z) for x,dy in
                         (213.39,1.86,-20.11),(213.65,1.81,-19.92)]])
 for s in (-1,1):
     hub(s*6.9,-5,212,4.35,s)
+    # Socket-head retainers around the control bearing; these follow head yaw.
+    for t in np.arange(5)*2*pi/5:
+        y=-5+2.43*cos(t);z=212+2.43*sin(t)
+        tube(gasket,(s*11.89,y,z),(s*12.23,y,z),.255,6)
     # Deep bronze iris, dark socket and a small amber emitter.
     for mat,r,y,end in [(gasket,1.63,-18.15,-18.78),(iron,1.35,-18.7,-18.97),
                         (bronze,1.09,-18.9,-19.06),(glass,.86,-19,-19.14),(amber,.39,-19.09,-19.2)]:
@@ -478,19 +479,63 @@ add(gasket,[[(x,y+shift,z-.042*abs(x)) for x,y in
 helmet.build(parts[current],charts,paint,iron,gasket,tube)
 # Tip shell, face and head proxy as one rigid unit. The neck remains free to turn.
 reprofile('head',(0,-1.5,210),(0,-2.45,213.75),(1,1,1),pitch=.115)
-# Two armoured cable runs on either side of the throat, between recessed couplings.
+# R07. All cable runs stay rigid on neck, clear of the head pivot. Their
+# end ferrules sit inside the neck mounting blocks, not on moving cheek plates.
 current='neck'
+
+
+def harness(side, controls, radius, material):
+    """Sweep a jacket along a cubic using a rotation-minimising section frame."""
+    a,b,c,d=np.array(controls,float)*[side,1,1]
+    rings=[]
+    u=np.array([0.,1.,0.])
+    for t in np.linspace(0,1,11):
+        k=1-t
+        center=k**3*a+3*k*k*t*b+3*k*t*t*c+t**3*d
+        axis=k*k*(b-a)+2*k*t*(c-b)+t*t*(d-c)
+        axis/=np.linalg.norm(axis)
+        u-=u.dot(axis)*axis
+        u/=np.linalg.norm(u)
+        v=np.cross(axis,u)
+        rings.append([center+radius*(u*cos(q)+v*sin(q)) for q in np.arange(7)*2*pi/7])
+    add(material,rings,True)
+    for p,q in ((a,b),(d,c)):
+        w=(q-p)/np.linalg.norm(q-p)
+        tube(iron,p-.32*w,p+1.22*w,1.53*radius,8)
+        tube(steel,p+.83*w,p+1.04*w,1.57*radius,8)
+
+
+def ram(start,end,radius):
+    """Stepped cylinder, gland, wiper, piston rod and clevis sleeve."""
+    a=np.array(start);axis=np.array(end)-a
+    for mat,r,t0,t1 in [(iron,1.08,0,.54),(bronze,1.12,.38,.44),
+                         (steel,1.14,.5,.58),(gasket,.87,.57,.64),
+                         (steel,.61,.6,.94),(iron,.93,.86,1.04)]:
+        tube(mat,a+t0*axis,a+t1*axis,radius*r,8)
+
+
 for s in (-1,1):
-    for path in [[(s*11.8,-9,199),(s*11.1,-10.2,204),(s*9.5,-9.5,211)],
-                 [(s*6.5,-10.7,200),(s*6.6,-12,204),(s*7.2,-12,208.7)]]:
-        for a,b in zip(path,path[1:]):
-            a=np.array(a);step=(np.array(b)-a)/5
-            tube(gasket,a,b,1.17,10)
-            for j in range(5):tube(iron,a+j*step,a+(j+.68)*step,1.32,10)
-        for i,k in [(0,1),(-1,-2)]:
-            a=np.array(path[i]);tube(steel,a,a+.24*(np.array(path[k])-a),1.54,10)
-    tube(iron,(s*5.6,-7.1,201),(s*6.6,-11,201),1.51,10)
-    tube(iron,(s*10,-6,200.6),(s*11.72,-9.2,200.6),1.65,10)
+    # Outboard power cable and a smaller control line, bowed away from the ram.
+    harness(s,[(13.2,-3.8,201),(16.1,-4.8,205.8),(15.05,-4.7,209.6),(9.25,-4.5,210.6)],.85,bronze)
+    harness(s,[(12.7,-1.5,201),(15.7,-1.7,205),(13.2,-1.3,210),(8.25,-3.6,210.85)],.54,gasket)
+    harness(s,[(8.35,-10.9,200),(9.75,-12.3,204),(7.55,-11.4,207),(8.2,-8.8,210)],.54,bronze)
+    # Spinal return pair runs inside the guard instead of a bare aft post.
+    harness(s,[(5.5,6.5,201),(6.5,11.6,204.8),(6.75,10.3,210.2),(5.4,4.2,214)],.79,iron)
+    # Forward and rear drives have different throw and body diameters.
+    ram((s*11.8,-8.75,200),(s*9.34,-7.12,210.25),1.24)
+    ram((s*9.7,5.7,200),(s*7.1,3.65,211.4),1.03)
+    # Flexible-looking boots around the two short throat columns.
+    a=np.array([s*5.35,-10.1,199.9]);b=np.array([s*6.35,-11.25,208.34])
+    tube(iron,a,b,.92,8)
+    for j in range(7):
+        tube(gasket,a+(b-a)*j/7,a+(b-a)*(j+.64)/7,1.12,6)
+    tube(steel,a,a+.15*(b-a),1.35,10)
+    # Saddle castings and terminals, below the rotating side bearing.
+    tube(iron,(s*7.1,-5.6,201.3),(s*13.45,-3.2,201.3),2.28,10)
+    tube(iron,(s*5.6,-6,201),(s*6.45,-11,201),1.64,10)
+    tube(iron,(s*10,-4,200.6),(s*11.72,-9.2,200.6),1.73,10)
+    tube(iron,(s*7.5,-5.9,210.44),(s*10.35,-5.9,210.44),1.93,12)
+    tube(iron,(s*9.2,-5.3,210.3),(s*8.35,-9.1,209.5),1.4,8)
 
 
 # Deterministic shelf packing; dimensions in cm until this final step.

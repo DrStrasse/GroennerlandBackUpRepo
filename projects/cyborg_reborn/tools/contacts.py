@@ -53,6 +53,42 @@ def contacts(mesh, main):
             if fcl.collide(objects[i], objects[j], fcl.CollisionRequest(), fcl.CollisionResult())}
 
 
+
+def check_head_motion(names):
+    """Sample local XYZ angles from the shipped QC, not a VPhysics simulation."""
+    from scipy.spatial.transform import Rotation
+    from check import qc, materials, helmet_component
+    import re
+
+    limits = {a:(int(lo),int(hi)) for a,lo,hi in re.findall(
+        r'\$jointconstrain "head" ([xyz]) limit (-?\d+) (-?\d+)',qc)}
+    axes = []
+    for axis, step in zip('xyz', (2, 3, 5)):
+        low, high = limits[axis]
+        assert low < 0 < high
+        axes.append(sorted(set(range(low,high,step)) | {0,high}))
+    mask = idx == names.index('head')
+    geom = v[mask]
+    pivot = pivots['head']
+    shell = bvh(geom[helmet_component(geom)[0]])
+    glass = bvh(geom[np.isin(np.asarray(materials)[mask], ['optics','signal'])])
+    head = bvh(geom)
+    neck = bvh(v[idx == names.index('neck')])
+    chest = bvh(v[idx == names.index('thorax')])
+    cases = [('shell_neck',shell,neck),('optics_neck',glass,neck),('head_chest',head,chest)]
+    count = 0
+    for angles in itertools.product(*axes):
+        rotation = Rotation.from_euler('xyz',angles,degrees=True).as_matrix()
+        transform = fcl.Transform(rotation,pivot-rotation@pivot)
+        for label, moving, fixed in cases:
+            moving.setTransform(transform)
+            if fcl.collide(moving,fixed,fcl.CollisionRequest(),fcl.CollisionResult()):
+                raise AssertionError((label,angles))
+        count += 1
+    return dict(limits_xyz_degrees=limits, samples=count, tested=[name for name,_,_ in cases],
+                intersections=0, space='SMD local XYZ grid, neck and thorax at rest')
+
+
 def audit():
     names = [row[1] for row in nodes]
     counts = {}
@@ -93,7 +129,7 @@ def audit():
             assert all(names[i][:-1] == names[j][:-1] for i,j in pairs), (side,f,pairs)
             assert all((i,i+1) in pairs for i in digits if not names[i].endswith('_2'))
     return dict(chassis_sha256=sha256((folder/'chassis.smd').read_bytes()).hexdigest(),
-                shell_counts=counts, mounted_groups=len(counts), mount_tolerance_cm=.025,
+                head_motion=check_head_motion(names), shell_counts=counts, mounted_groups=len(counts), mount_tolerance_cm=.025,
                 body_groups_excluding_digits=len(main), poses=pose_data,
                 finger_curl_samples_per_hand=11, interdigit_contacts=0,
                 lumbar_hip_sweep_samples=17, lumbar_hip_sweep_max_deg=75,
