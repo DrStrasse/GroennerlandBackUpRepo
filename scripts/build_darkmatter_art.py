@@ -1,0 +1,431 @@
+#!/usr/bin/env python3
+"""Procedural textures for the dark-matter core installation.
+
+Everything is generated here (numpy noise + PIL drawing), so the pack can be
+rebuilt from scratch with no external art.  Textures that wrap around a part
+(steel, hazard, cables, grating) tile seamlessly: noise is mirrored and stripes
+are drawn at an exact period.
+
+    python3 scripts/build_darkmatter_art.py --out props/darkmatter/art
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import math
+import os
+
+import numpy as np
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
+
+FONT_DIRS = ["/usr/share/fonts/truetype/dejavu", "/usr/share/fonts/dejavu"]
+FONT_BOLD = None
+FONT_REG = None
+
+
+def _font(size, bold=True):
+    global FONT_BOLD, FONT_REG
+    names = ("DejaVuSans-Bold.ttf",) if bold else ("DejaVuSans.ttf",)
+    for d in FONT_DIRS:
+        for n in names:
+            p = os.path.join(d, n)
+            if os.path.exists(p):
+                return ImageFont.truetype(p, size)
+    return ImageFont.load_default()
+
+
+# --------------------------------------------------------------------------- #
+# noise helpers
+# --------------------------------------------------------------------------- #
+
+def fbm(size, octaves=6, seed=0, persistence=0.55, tile=True):
+    """Fractal value noise in [0,1], seamlessly tileable."""
+    rng = np.random.default_rng(seed)
+    acc = np.zeros((size, size), dtype=np.float32)
+    amp = 1.0
+    total = 0.0
+    for o in range(octaves):
+        n = 2 ** (o + 2)
+        base = rng.random((n, n)).astype(np.float32)
+        if tile:
+            base[-1, :] = base[0, :]
+            base[:, -1] = base[:, 0]
+        img = Image.fromarray((base * 255).astype(np.uint8), "L").resize(
+            (size, size), Image.BICUBIC)
+        acc += amp * (np.asarray(img, dtype=np.float32) / 255.0)
+        total += amp
+        amp *= persistence
+    acc /= total
+    return acc
+
+
+def streaks(size, seed=0, horizontal=True, strength=1.0):
+    """Brushed-metal streaks: stretched noise."""
+    rng = np.random.default_rng(seed)
+    h, w = (2, size) if horizontal else (size, 2)
+    strip = rng.random((h, w)).astype(np.float32)
+    img = Image.fromarray((strip * 255).astype(np.uint8), "L").resize((size, size),
+                                                                      Image.BICUBIC)
+    a = np.asarray(img, dtype=np.float32) / 255.0
+    return 0.5 + (a - 0.5) * strength
+
+
+def tint(gray, rgb, amount=1.0, lo=0.0, hi=1.0):
+    """Colourise a height field: gray in [0,1] scaled to [lo,hi] around rgb."""
+    g = np.clip((gray - 0.5) * amount + 0.5, 0.0, 1.0)
+    g = lo + g * (hi - lo)
+    out = np.zeros(gray.shape + (3,), dtype=np.float32)
+    for i, c in enumerate(rgb):
+        out[..., i] = g * c
+    return out
+
+
+def to_img(arr):
+    return Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8), "RGB")
+
+
+def grime(base, size, seed, amount=0.35, colour=(38, 34, 28)):
+    """Darken crevices / add dirt blotches on top of a coloured array."""
+    n = fbm(size, octaves=5, seed=seed)[:base.shape[0], :base.shape[1]]
+    mask = np.clip((n - 0.55) * 2.4, 0.0, 1.0) * amount
+    out = base.copy()
+    for i, c in enumerate(colour):
+        out[..., i] = base[..., i] * (1 - mask) + c * mask
+    return out
+
+
+# --------------------------------------------------------------------------- #
+# materials
+# --------------------------------------------------------------------------- #
+
+def mat_steel(size=512, base=(82, 88, 96), seed=1):
+    s = streaks(size, seed, True, 0.55)
+    n = fbm(size, 6, seed + 7)
+    a = tint(s * 0.55 + n * 0.45, base, amount=1.1, lo=0.72, hi=1.22)
+    # panel seams + weld lines
+    img = to_img(a)
+    d = ImageDraw.Draw(img)
+    step = size // 4
+    for x in range(0, size, step):
+        d.line([(x, 0), (x, size)], fill=(40, 43, 48), width=2)
+    for y in range(0, size, step * 2):
+        d.line([(0, y), (size, y)], fill=(40, 43, 48), width=2)
+    a = np.asarray(img, dtype=np.float32)
+    return to_img(grime(a, size, seed + 3, 0.30))
+
+
+def mat_steel_light(size=512, seed=11):
+    s = streaks(size, seed, False, 0.7)
+    n = fbm(size, 6, seed + 5)
+    a = tint(s * 0.4 + n * 0.6, (118, 124, 132), amount=1.0, lo=0.74, hi=1.2)
+    img = to_img(a)
+    d = ImageDraw.Draw(img)
+    for _ in range(90):                      # galvanised spangle
+        x, y = np.random.default_rng(seed + _).integers(0, size, 2)
+        r = int(np.random.default_rng(seed + _ * 3).integers(6, 26))
+        d.arc([x - r, y - r, x + r, y + r], 0, 360, fill=(96, 101, 108))
+    a = np.asarray(img, dtype=np.float32)
+    return to_img(grime(a, size, seed + 9, 0.22, (52, 50, 46)))
+
+
+def mat_rust(size=512, seed=21):
+    n = fbm(size, 7, seed)
+    s = streaks(size, seed + 2, True, 0.5)
+    base = tint(s * 0.5 + n * 0.5, (86, 92, 100), lo=0.6, hi=1.15)
+    rust = tint(fbm(size, 7, seed + 30), (126, 66, 30), amount=1.6, lo=0.15, hi=1.0)
+    mask = np.clip((n - 0.45) * 2.0, 0.0, 1.0)[..., None]
+    out = base * (1 - mask) + rust * mask
+    # vertical rust runs
+    runs = streaks(size, seed + 4, False, 0.8)
+    drip = np.clip((runs - 0.62) * 3.0, 0, 1)[..., None]
+    out = out * (1 - 0.5 * drip) + np.array([92, 44, 20]) * 0.5 * drip
+    return to_img(out)
+
+
+def mat_flat(rgb, size=256, seed=31, wear=0.18, scratches=True):
+    n = fbm(size, 5, seed)
+    a = tint(n, rgb, amount=0.5, lo=0.85, hi=1.1)
+    img = to_img(a)
+    if scratches:
+        d = ImageDraw.Draw(img)
+        rng = np.random.default_rng(seed)
+        for _ in range(26):
+            x0, y0 = rng.integers(0, size, 2)
+            ln = int(rng.integers(6, 40))
+            ang = rng.random() * math.tau
+            x1, y1 = x0 + ln * math.cos(ang), y0 + ln * math.sin(ang)
+            c = tuple(int(v * 1.25) for v in rgb)
+            d.line([(x0, y0), (x1, y1)], fill=c, width=1)
+        a = np.asarray(img, dtype=np.float32)
+    return to_img(grime(a, size, seed + 5, wear))
+
+
+def mat_hazard(size=512, tile_w=64):
+    """45-degree yellow/black stripes, seamlessly tileable."""
+    img = Image.new("RGB", (size, size), (214, 168, 24))
+    d = ImageDraw.Draw(img)
+    period = tile_w * 2
+    for i in range(-size, size * 2, period):
+        d.polygon([(i, 0), (i + tile_w, 0), (i + tile_w - size, size), (i - size, size)],
+                  fill=(22, 20, 18))
+    a = np.asarray(img, dtype=np.float32)
+    n = fbm(size, 6, 41)
+    a = a * (0.78 + 0.35 * n)[..., None]
+    a = grime(a, size, 44, 0.30)
+    img = to_img(a)
+    d = ImageDraw.Draw(img)
+    rng = np.random.default_rng(7)                     # chips / worn paint
+    for _ in range(70):
+        x, y = rng.integers(0, size, 2)
+        r = int(rng.integers(1, 5))
+        d.ellipse([x - r, y - r, x + r, y + r], fill=(96, 88, 76))
+    return img
+
+
+def mat_grating(size=256):
+    img = Image.new("RGB", (size, size), (24, 25, 27))
+    d = ImageDraw.Draw(img)
+    cell = size // 6
+    for y in range(0, size, cell):
+        for x in range(0, size, cell):
+            d.rectangle([x + 3, y + 3, x + cell - 4, y + cell - 4], fill=(6, 6, 7))
+            d.line([(x + 2, y + 2), (x + cell - 2, y + 2)], fill=(96, 100, 106), width=2)
+            d.line([(x + 2, y + 2), (x + 2, y + cell - 2)], fill=(84, 88, 94), width=2)
+            d.line([(x + 3, y + cell - 3), (x + cell - 3, y + cell - 3)], fill=(52, 55, 60), width=1)
+    a = np.asarray(img, dtype=np.float32)
+    return to_img(grime(a, size, 51, 0.28))
+
+
+def mat_cable(rgb, size=128, seed=61, ribs=8):
+    n = fbm(size, 5, seed)
+    a = tint(0.4 + 0.6 * n, rgb, amount=0.8, lo=0.7, hi=1.18)
+    img = to_img(a)
+    d = ImageDraw.Draw(img)
+    for x in range(0, size, ribs):                 # longitudinal ribs
+        d.line([(x, 0), (x, size)], fill=tuple(int(c * 0.72) for c in rgb), width=1)
+    d.line([(0, 0), (size, 0)], fill=tuple(int(c * 1.2) for c in rgb), width=1)
+    return img
+
+
+def mat_screen(size=512, seed=71, accent=(96, 226, 255), variant=0):
+    img = Image.new("RGB", (size, size), (10, 26, 38))
+    d = ImageDraw.Draw(img)
+    d.rectangle([0, 0, size, 46], fill=(18, 52, 68))
+    f = _font(26)
+    fs = _font(15, bold=False)
+    d.text((14, 8), "ДМ-4 // КОНТУР", font=f, fill=accent)
+    d.text((size - 132, 14), "07:12", font=fs, fill=(150, 190, 205))
+    rows = [
+        ("уровень поля", "97.4 %"),
+        ("давление в контуре", "18.6 бар"),
+        ("темп. ядра", "2 410 K"),
+        ("поток сателлитов", "A-OK"),
+        ("утечка тёмной материи", "0.0004"),
+    ]
+    y = 62
+    for k, v in (rows if variant == 0 else rows[::-1]):
+        d.text((14, y), k, font=fs, fill=(120, 160, 175))
+        d.text((300, y), v, font=fs, fill=accent)
+        d.line([(14, y + 22), (size - 14, y + 22)], fill=(34, 86, 104), width=1)
+        y += 30
+    # waveform
+    d.rectangle([14, 232, size - 14, 372], outline=(28, 70, 86))
+    pts = []
+    for i in range(120):
+        t = i / 119
+        val = math.sin(t * 26 + variant) * 26 * math.sin(t * 7.3) + math.sin(t * 61) * 5
+        pts.append((14 + t * (size - 28), 302 - val))
+    d.line(pts, fill=accent, width=2)
+    # bar graph
+    bx = 14
+    for i in range(16):
+        h = int(abs(math.sin(i * 1.7 + variant)) * 92) + 8
+        d.rectangle([bx, 496 - h, bx + 22, 496], fill=(20, 60, 74))
+        d.rectangle([bx, 496 - h, bx + 22, 496 - h + 4], fill=accent)
+        bx += 30
+    # scanlines
+    a = np.asarray(img, dtype=np.float32)
+    for yy in range(0, size, 3):
+        a[yy, :, :] *= 0.82
+    img = to_img(a)
+    d = ImageDraw.Draw(img)
+    d.rectangle([0, 0, size - 1, size - 1], outline=(30, 90, 110))
+    return img
+
+
+def mat_glow(size=512, seed=81):
+    """Dark-matter plasma: deep violet body, hot white filaments, a few voids."""
+    n1 = fbm(size, 6, seed)
+    n2 = fbm(size, 7, seed + 3)
+    n3 = fbm(size, 8, seed + 9)
+    base = 0.30 + 0.34 * n1                       # deep violet, never flat black
+    swirl = np.clip((n2 - 0.5) * 2.4, -1, 1)
+    veins = np.clip((n3 - 0.64) * 5.0, 0, 1) ** 0.8
+    out = np.zeros((size, size, 3), dtype=np.float32)
+    out += base[..., None] * np.array([150, 78, 226])
+    out += np.clip(swirl, 0, 1)[..., None] * np.array([120, 30, 190])
+    out += veins[..., None] * np.array([255, 214, 255]) * 1.25
+    voids = np.clip((fbm(size, 5, seed + 21) - 0.72) * 5.0, 0, 1)[..., None]
+    out *= (1.0 - 0.7 * voids)
+    img = to_img(np.clip(out, 0, 255))
+    d = ImageDraw.Draw(img)                          # plasma filaments
+    rng = np.random.default_rng(seed + 77)
+    for _ in range(46):
+        x, y = rng.integers(0, size, 2).astype(float)
+        pts = [(x, y)]
+        ang = rng.random() * math.tau
+        for _step in range(9):
+            ang += (rng.random() - 0.5) * 1.3
+            x += math.cos(ang) * size * 0.035
+            y += math.sin(ang) * size * 0.035
+            pts.append((x, y))
+        d.line(pts, fill=(255, 236, 255), width=1)
+        d.line([(px + 1.5, py + 1.5) for px, py in pts], fill=(206, 140, 255), width=1)
+    return img
+
+
+def mat_energy(size=512, seed=91, rgb=(120, 240, 255)):
+    n = fbm(size, 7, seed)
+    v = np.clip((n - 0.60) * 4.2, 0, 1)
+    fine = fbm(size, 8, seed + 5)
+    v = np.clip(v * 0.8 + np.clip((fine - 0.72) * 6.0, 0, 1) * 0.7, 0, 1)
+    out = np.zeros((size, size, 3), dtype=np.float32) + np.array([6, 10, 14])
+    out += v[..., None] * np.array(rgb) * 1.05
+    hot = np.clip((v - 0.55) * 2.2, 0, 1)[..., None]
+    out += hot * np.array([240, 255, 255]) * 0.9
+    return to_img(out)
+
+
+def mat_lamp(rgb, size=64):
+    yy, xx = np.mgrid[0:size, 0:size].astype(np.float32)
+    c = (size - 1) / 2
+    r = np.sqrt((xx - c) ** 2 + (yy - c) ** 2) / (size * 0.5)
+    k = np.clip(1.0 - r, 0, 1) ** 0.5
+    out = np.zeros((size, size, 3), dtype=np.float32) + np.array(rgb) * 0.25
+    out += k[..., None] * np.array(rgb) * 1.1
+    out += (k ** 4)[..., None] * np.array([255, 255, 255]) * 0.7
+    return to_img(out)
+
+
+def mat_label(size=1024, h=512):
+    img = Image.new("RGB", (size, h), (206, 162, 22))
+    d = ImageDraw.Draw(img)
+    d.rectangle([0, 0, size - 1, h - 1], outline=(16, 15, 14), width=14)
+    # hazard border
+    for i in range(-h, size + h, 96):
+        d.polygon([(i, 0), (i + 48, 0), (i + 48 - h, h), (i - h, h)],
+                  fill=(22, 20, 18))
+    d.rectangle([86, 56, size - 86, h - 56], fill=(214, 172, 26))
+    d.rectangle([86, 56, size - 86, h - 56], outline=(22, 20, 18), width=6)
+    # trefoil-ish radiation mark
+    cx, cy, R = 210, 250, 84
+    for ang in (-90, 30, 150):
+        a0 = math.radians(ang - 30)
+        a1 = math.radians(ang + 30)
+        d.pieslice([cx - R, cy - R, cx + R, cy + R], ang - 30, ang + 30,
+                   fill=(22, 20, 18))
+    d.ellipse([cx - 26, cy - 26, cx + 26, cy + 26], fill=(214, 172, 26))
+    d.ellipse([cx - 18, cy - 18, cx + 18, cy + 18], fill=(22, 20, 18))
+    # text
+    f1 = _font(66)
+    f2 = _font(29, bold=False)
+    d.text((344, 112), "ОПАСНО", font=f1, fill=(20, 18, 16))
+    d.text((344, 196), "ЯДРО НА ТЁМНОЙ МАТЕРИИ", font=f2, fill=(20, 18, 16))
+    d.text((344, 238), "НЕ ПРИБЛИЖАТЬСЯ БЛИЖЕ 3 М", font=f2, fill=(20, 18, 16))
+    d.text((344, 280), "КОНТУР СДЕРЖИВАНИЯ: 4-Б", font=f2, fill=(20, 18, 16))
+    d.text((344, 322), "СЕКТОР ЗАКРЫТ · ДОСТУП 1", font=f2, fill=(20, 18, 16))
+    a = np.asarray(img, dtype=np.float32)
+    n = fbm(size, 6, 101)[:h, :]
+    a = a * (0.8 + 0.3 * n)[..., None]
+    return to_img(grime(a, size, 102, 0.22)).crop((0, 0, size, h))
+
+
+def mat_keyboard(size=512):
+    img = Image.new("RGB", (size, size), (26, 26, 28))
+    d = ImageDraw.Draw(img)
+    cols, rows = 16, 6
+    kw, kh = size / cols, size / rows
+    f = _font(11, bold=False)
+    letters = "ЙЦУКЕНГШЩЗФЫВАПРОЛДЖЭЯЧСМИТЬБЮ0123456789"
+    for r in range(rows):
+        for c in range(cols):
+            x0, y0 = c * kw + 3, r * kh + 3
+            d.rectangle([x0, y0, x0 + kw - 6, y0 + kh - 6], fill=(44, 45, 48),
+                        outline=(16, 16, 18))
+            ch = letters[(r * cols + c) % len(letters)]
+            d.text((x0 + 6, y0 + 8), ch, font=f, fill=(150, 155, 160))
+    a = np.asarray(img, dtype=np.float32)
+    return to_img(grime(a, size, 111, 0.3))
+
+
+def mat_glass(size=256):
+    yy, xx = np.mgrid[0:size, 0:size].astype(np.float32)
+    g = 0.18 + 0.5 * (xx / size) * 0.4 + 0.2 * (yy / size)
+    out = np.zeros((size, size, 3), dtype=np.float32) + \
+        np.stack([g * 46, g * 58, g * 70], axis=-1)
+    sheen = np.clip(1.0 - abs((xx - yy) / size + 0.15) * 6, 0, 1)[..., None]
+    out += sheen * np.array([90, 110, 130])
+    return to_img(out)
+
+
+def mat_concrete(size=256):
+    n = fbm(size, 7, 121)
+    a = tint(n, (86, 86, 84), amount=1.0, lo=0.72, hi=1.16)
+    return to_img(grime(a, size, 122, 0.25, (40, 38, 34)))
+
+
+# --------------------------------------------------------------------------- #
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("--out", default="props/darkmatter/art")
+    args = ap.parse_args(argv)
+    os.makedirs(args.out, exist_ok=True)
+    written = {}
+
+    def save(img, name):
+        path = os.path.join(args.out, name + ".png")
+        if img.mode != "RGB":
+            img = img.convert("RGB")
+        img.save(path)
+        written[name] = {"file": os.path.basename(path), "size": list(img.size)}
+        print(f"  {name:18s} {img.size[0]}x{img.size[1]}")
+
+    print("[art] dark matter core")
+    save(mat_steel(), "dm_steel")
+    save(mat_steel_light(), "dm_steel_light")
+    save(mat_rust(), "dm_rust")
+    save(mat_flat((34, 34, 37), seed=33, wear=0.12), "dm_black")
+    save(mat_flat((206, 162, 22), seed=35, wear=0.2), "dm_yellow")
+    save(mat_flat((188, 84, 26), seed=37, wear=0.22), "dm_orange")
+    save(mat_flat((124, 130, 138), seed=39, wear=0.15), "dm_galv")
+    save(mat_hazard(), "dm_hazard")
+    save(mat_grating(), "dm_grating")
+    save(mat_cable((150, 26, 22), seed=63, ribs=6), "dm_cable_red")
+    save(mat_cable((30, 30, 34), seed=65, ribs=8), "dm_cable_black")
+    save(mat_cable((186, 96, 20), seed=67, ribs=7), "dm_cable_orange")
+    save(mat_flat((168, 118, 62), seed=43, wear=0.2), "dm_copper")
+    save(mat_flat((166, 134, 70), seed=45, wear=0.22), "dm_brass")
+    save(mat_screen(variant=0), "dm_screen")
+    save(mat_screen(seed=73, accent=(255, 176, 72), variant=1), "dm_screen_amber")
+    save(mat_glow(), "dm_glow")
+    save(mat_energy(rgb=(120, 240, 255)), "dm_energy")
+    save(mat_energy(seed=93, rgb=(196, 130, 255)), "dm_energy_violet")
+    save(mat_lamp((255, 168, 32)), "dm_lamp_amber")
+    save(mat_lamp((90, 255, 140)), "dm_lamp_green")
+    save(mat_lamp((255, 40, 30)), "dm_lamp_red")
+    save(mat_label(), "dm_label")
+    save(mat_keyboard(), "dm_keyboard")
+    save(mat_glass(), "dm_glass")
+    save(mat_concrete(), "dm_concrete")
+
+    meta = {"generator": "scripts/build_darkmatter_art.py",
+            "note": "procedural; no external art", "textures": written}
+    with open(os.path.join(args.out, "art_manifest.json"), "w", encoding="utf-8") as fh:
+        fh.write(json.dumps(meta, indent=2, ensure_ascii=False) + "\n")
+    print(f"[art] {len(written)} textures -> {args.out}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

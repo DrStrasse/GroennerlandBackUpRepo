@@ -275,7 +275,15 @@ def _tex_for(mat, textures):
     return textures.get(mat.lower())
 
 
-def build_mesh(bpy, name, smd_files, textures=None):
+EMISSIVE_KEYS = ("glow", "energy", "lamp", "screen", "emit", "core_hot")
+
+
+def is_emissive(mat_name):
+    n = (mat_name or "").lower()
+    return any(k in n for k in EMISSIVE_KEYS)
+
+
+def build_mesh(bpy, name, smd_files, textures=None, emissive_strength=6.0):
     verts = []
     faces = []
     loop_normals = []
@@ -319,9 +327,23 @@ def build_mesh(bpy, name, smd_files, textures=None):
             tex.image = bpy.data.images.load(payload)
             tex.location = (-420, 240)
             mat.node_tree.links.new(bsdf.inputs["Base Color"], tex.outputs["Color"])
+        emissive = is_emissive(mname)
+        if bsdf and is_tex and emissive:
+            # glowing parts: the texture drives emission as well as base colour
+            key = "Emission Color" if "Emission Color" in bsdf.inputs else "Emission"
+            if key in bsdf.inputs:
+                mat.node_tree.links.new(bsdf.inputs[key], tex.outputs["Color"])
+            if "Emission Strength" in bsdf.inputs:
+                bsdf.inputs["Emission Strength"].default_value = emissive_strength
         if bsdf and not is_tex:
             r, g, b = payload
             bsdf.inputs["Base Color"].default_value = (r, g, b, 1.0)
+            if emissive:
+                key = "Emission Color" if "Emission Color" in bsdf.inputs else "Emission"
+                if key in bsdf.inputs:
+                    bsdf.inputs[key].default_value = (r, g, b, 1.0)
+                if "Emission Strength" in bsdf.inputs:
+                    bsdf.inputs["Emission Strength"].default_value = emissive_strength
             if "Roughness" in bsdf.inputs:
                 bsdf.inputs["Roughness"].default_value = 0.65
             if "Specular IOR Level" in bsdf.inputs:
@@ -373,7 +395,7 @@ def setup_scene(bpy, size, samples, floor=True):
     sc.world = world
     world.use_nodes = True
     bg = world.node_tree.nodes["Background"]
-    bg.inputs[0].default_value = (0.045, 0.048, 0.055, 1.0)
+    bg.inputs[0].default_value = (0.070, 0.074, 0.086, 1.0)
     bg.inputs[1].default_value = 1.0
 
     if floor:
@@ -420,6 +442,16 @@ VIEWS = {
 
 def place_camera(bpy, sc, center, extent, angle_deg, ortho=True):
     from mathutils import Vector
+
+    if k > 1.05:
+        # big set piece: extra soft top light so the crown is not lost in shadow
+        ldata = bpy.data.lights.new("top", "AREA")
+        ldata.energy = 900000.0 * k
+        ldata.size = 260.0 * k
+        top = bpy.data.objects.new("top", ldata)
+        top.location = (center[0], center[1] - 40.0, maxb[2] + 180.0 * k)
+        top.rotation_euler = (0.0, 0.0, 0.0)
+        sc.collection.objects.link(top)
 
     cam_data = bpy.data.cameras.new("cam")
     cam = bpy.data.objects.new("cam", cam_data)
@@ -473,6 +505,25 @@ def render_views(bpy, objs, outdir, views, size, samples, tag, focus=None,
             extent = (max(extent[0], band[1] - band[0]) * 0.55, extent[1],
                       band[1] - band[0])
     sc = setup_scene(bpy, size, samples)
+    # a big prop is further from the fixed studio lights: scale them with it
+    k = max(1.0, max(extent) / 320.0)
+    if k > 1.05:
+        for ob in list(sc.objects):
+            if ob.type == "LIGHT":
+                ob.location = (ob.location[0] * k, ob.location[1] * k, ob.location[2] * k)
+                ob.data.energy *= k * k
+                if hasattr(ob.data, "size"):
+                    ob.data.size *= k
+
+    if k > 1.05:
+        # big set piece: extra soft top light so the crown is not lost in shadow
+        ldata = bpy.data.lights.new("top", "AREA")
+        ldata.energy = 900000.0 * k
+        ldata.size = 260.0 * k
+        top = bpy.data.objects.new("top", ldata)
+        top.location = (center[0], center[1] - 40.0, maxb[2] + 180.0 * k)
+        top.rotation_euler = (0.0, 0.0, 0.0)
+        sc.collection.objects.link(top)
 
     cam_data = bpy.data.cameras.new("cam")
     cam = bpy.data.objects.new("cam", cam_data)
@@ -535,10 +586,11 @@ def render_views(bpy, objs, outdir, views, size, samples, tag, focus=None,
 
 
 def render_job(bpy, smd_files, outdir, views, size, samples, tag, focus=None, textures=None,
-               view_offset=0.0, ortho_pad=1.14):
+               view_offset=0.0, ortho_pad=1.14, emissive=6.0):
     """Reset the scene, build all SMDs into one mesh, render the requested views."""
     bpy.ops.wm.read_factory_settings(use_empty=True)
-    obj, mats, colors = build_mesh(bpy, "model", smd_files, textures=textures)
+    obj, mats, colors = build_mesh(bpy, "model", smd_files, textures=textures,
+                                   emissive_strength=emissive)
     if obj is None:
         return None
     (minb, maxb) = bbox_of([obj])
@@ -582,6 +634,8 @@ def main(argv=None):
                     help="full | head | waist | z0,z1 — crop the framing to a height band")
     ap.add_argument("--size", default="800x1000", help="WxH")
     ap.add_argument("--samples", type=int, default=40)
+    ap.add_argument("--emissive", type=float, default=6.0,
+                    help="emission strength for glow/energy/lamp/screen materials")
     ap.add_argument("--json", action="store_true", help="print a JSON report to stdout")
     ap.add_argument("--report", help="write the JSON report to this file (clean, no log noise)")
     ap.add_argument("--set", action="append", default=[], metavar="BODYGROUP=INDEX",
@@ -661,7 +715,7 @@ def main(argv=None):
         rep = render_job(bpy, files, args.out, views, (width, height), args.samples, tag,
                          args.focus if args.focus != "full" else None,
                          textures=tex_table, view_offset=args.view_offset,
-                         ortho_pad=args.ortho_pad)
+                         ortho_pad=args.ortho_pad, emissive=args.emissive)
         if rep is None:
             print(f"[job] {tag}: no triangles, skipped", file=sys.stderr)
             continue

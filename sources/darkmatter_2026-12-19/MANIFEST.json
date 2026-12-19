@@ -1,0 +1,35 @@
+{
+  "pack": "gr_darkmatter_core_v1",
+  "created": "2026-12-19",
+  "packs": {
+    "gr_darkmatter_core_v1": {
+      "file": "gr_darkmatter_core_v1.zip",
+      "bytes": 6059973,
+      "sha256": "6449d1c613063f3b171855a8a6cbf5c4940b6f85f3665dbd1b3541414846716d",
+      "entries": 189,
+      "uncompressed_bytes": 43603366,
+      "content": {
+        "props": 5,
+        "materials_vmt": 26,
+        "materials_vtf": 26,
+        "smd_groups": 79
+      }
+    }
+  },
+  "contents": [
+    "modelsrc/gr/props/dm_core_rig",
+    "modelsrc/gr/props/dm_emitter_pod",
+    "modelsrc/gr/props/dm_console_main",
+    "modelsrc/gr/props/dm_console_side",
+    "modelsrc/gr/props/dm_cable_run",
+    "materials/models/gr/props/darkmatter/*.vmt|*.vtf|*.png",
+    "README_RU.txt"
+  ],
+  "notes": [
+    "Все модели $staticprop, $contents \"solid\", коллизия — бокс-халл.",
+    "8 материалов с $selfillum: dm_glow, dm_energy, dm_energy_violet, dm_screen, dm_screen_amber, dm_lamp_amber, dm_lamp_green, dm_lamp_red.",
+    "Текстуры процедурные (PIL+numpy), 26 шт.; пересобираются build_darkmatter_art.py.",
+    "Геометрия: 5 моделей, 88 932 треугольника суммарно; крупнейшая — dm_core_rig (80 156).",
+    "VTF — BGRA8888, степени двойки, srctools; StudioMDL не запускался (нет движка в песочнице)."
+  ]
+}

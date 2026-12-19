@@ -514,18 +514,20 @@ def qc_text(name, modelname, parts, cdmaterials, surfaceprop, mass=40,
 
 
 def vmt_text(basetexture, surfaceprop="metal", phong=True, envmap=False, alphatest=False,
-             vertexcolor=False, translucent=False, nocull=False):
+             vertexcolor=False, translucent=False, nocull=False, selfillum=False,
+             selfillumtint=None, additive=False, halflambert=False, phongexponent=12,
+             phongboost=1.3, envmaptint=(0.35, 0.35, 0.35)):
     out = ['"VertexLitGeneric"', "{"]
     out.append(f'\t"$basetexture" "{basetexture}"')
     out.append(f'\t"$surfaceprop" "{surfaceprop}"')
     if phong:
         out.append('\t"$phong" "1"')
-        out.append('\t"$phongexponent" "12"')
-        out.append('\t"$phongboost" "1.3"')
+        out.append(f'\t"$phongexponent" "{phongexponent}"')
+        out.append(f'\t"$phongboost" "{phongboost}"')
         out.append('\t"$phongfresnelranges" "[0.15 0.35 0.8]"')
     if envmap:
         out.append('\t"$envmap" "env_cubemap"')
-        out.append('\t"$envmaptint" "[0.35 0.35 0.35]"')
+        out.append('\t"$envmaptint" "[%.2f %.2f %.2f]"' % envmaptint)
     if alphatest:
         out.append('\t"$alphatest" "1"')
     if vertexcolor:
@@ -535,6 +537,14 @@ def vmt_text(basetexture, surfaceprop="metal", phong=True, envmap=False, alphate
         out.append('\t"$translucent" "1"')
     if nocull:
         out.append('\t"$nocull" "1"')
+    if halflambert:
+        out.append('\t"$halflambert" "1"')
+    if selfillum:
+        out.append('\t"$selfillum" "1"')
+        if selfillumtint:
+            out.append('\t"$selfillumtint" "[%.2f %.2f %.2f]"' % tuple(selfillumtint))
+    if additive:
+        out.append('\t"$additive" "1"')
     out.append("}")
     return "\n".join(out) + "\n"
 
@@ -601,7 +611,14 @@ def build_materials(lib, libdir, art_root, out_root):
                               envmap=spec.get("envmap", False),
                               alphatest=spec.get("alphatest", False),
                               translucent=spec.get("translucent", False),
-                              nocull=spec.get("nocull", False)))
+                              nocull=spec.get("nocull", False),
+                              selfillum=spec.get("selfillum", False),
+                              selfillumtint=spec.get("selfillumtint"),
+                              additive=spec.get("additive", False),
+                              halflambert=spec.get("halflambert", False),
+                              phongexponent=spec.get("phongexponent", 12),
+                              phongboost=spec.get("phongboost", 1.3),
+                              envmaptint=spec.get("envmaptint", (0.35, 0.35, 0.35))))
         info[name] = {"vmt": f"materials/models/gr/props/{libdir}/{name}.vmt",
                       "vtf": vtf, "surfaceprop": spec.get("surfaceprop", "metal")}
     return matdir, info

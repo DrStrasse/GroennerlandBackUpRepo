@@ -1,3 +1,13 @@
+## Установка ядра на тёмной материи ДМ-4 (Half-Life 2 / cyberpunk)
+
+**[Скачать gr_darkmatter_core_v1.zip](sources/darkmatter_2026-12-19/packs/gr_darkmatter_core_v1.zip)** · [Предпоказ](previews/darkmatter_2026-12-19/PREVIEW.md) · [Общий лист](previews/darkmatter_2026-12-19/sheet_all.png) · [Отчёт по-русски](reports/DARKMATTER_CORE_2026-12-19_RU.md)
+
+5 статических моделей, 26 материалов (8 светящихся), 88 932 треугольника: `dm_core_rig` — вся установка 14.0 × 12.9 × 17.1 м (сфера тёмной материи r=74, клетка, три кольца сдерживания по 300° с прижимными блоками и башмаками, колыбель с гидравликой, корона с соплом и четырьмя подвесными излучателями, четыре пилона с сервоприводами и гидроцилиндрами, палуба с пультами, баками, трубопроводом и ~90 кабелями); плюс отдельные `dm_emitter_pod`, `dm_console_main`, `dm_console_side`, `dm_cable_run`.
+
+Размер 6059973 байт, sha256 `6449d1c613063f3b171855a8a6cbf5c4940b6f85f3665dbd1b3541414846716d`. Всё `$staticprop`, `$contents "solid"`, коллизия — бокс-халл. **Нативный StudioMDL/игра не запускались** (`"compiled": false`) — геометрия проверена рендерами Blender по тем же SMD и текстурам.
+
+---
+
 ## Пропы съезда v3: точёные флагштоки, детальная трибуна, микрофоны, буквы для лозунгов
 
 **[Скачать пак gr_congress_props_v3.zip](sources/props_2026-12-19/packs/gr_congress_props_v3.zip)** · [Предпоказ](previews/props_2026-12-19/PREVIEW.md) · [Обзорный лист](previews/props_2026-12-19/sheet_all.png) · [Отчёт по-русски](reports/PROPS_CONGRESS_2026-12-19_RU.md)
