@@ -1,0 +1,1623 @@
+{
+  "src": "/tmp/gr/female_01",
+  "out": "/tmp/refitB/female_01",
+  "departments": [
+    "army",
+    "fg",
+    "gestapo",
+    "komitet",
+    "orpo",
+    "party"
+  ],
+  "reference_vertices": 71466,
+  "files": [
+    {
+      "file": "belt.smd",
+      "sha1_before": "94db3a68657b1ad17e6cad93443c3088795f705f",
+      "sha1_after": "142edaf788000ab546af82d2b4259790b833720f",
+      "mode": "wrap-offset",
+      "margin": 0.15,
+      "moved": 11640,
+      "skipped": 0,
+      "offset_min": -1.333,
+      "offset_max": 0.208,
+      "offset_mean": -0.857,
+      "mean_radius_before": 6.562,
+      "mean_radius_after": 5.706,
+      "max_shift": 1.233,
+      "role": "belt",
+      "department": "army",
+      "out_path": "/tmp/refitB/female_01/army/belt.smd"
+    },
+    {
+      "file": "holster_A.smd",
+      "sha1_before": "c6d9e2ef7f9fff04d7d4b1cde5131640750363c2",
+      "sha1_after": "64e9a96be2b85b2dca40a9a55d3fbe20b286af59",
+      "mode": "wrap-offset",
+      "margin": 0.1,
+      "moved": 1644,
+      "skipped": 0,
+      "offset_min": -2.783,
+      "offset_max": -0.789,
+      "offset_mean": -1.483,
+      "mean_radius_before": 7.964,
+      "mean_radius_after": 6.481,
+      "max_shift": 2.723,
+      "role": "holster",
+      "department": "common",
+      "out_path": "/tmp/refitB/female_01/common/holster_A.smd"
+    },
+    {
+      "file": "holster_B.smd",
+      "sha1_before": "071975b2d10a876c8bc7797aab17b56e8e243090",
+      "sha1_after": "6b2f097dfac54755d131dafaa717d01605b3256b",
+      "mode": "wrap-offset",
+      "margin": 0.1,
+      "moved": 1644,
+      "skipped": 0,
+      "offset_min": -2.783,
+      "offset_max": -0.789,
+      "offset_mean": -1.483,
+      "mean_radius_before": 7.964,
+      "mean_radius_after": 6.481,
+      "max_shift": 2.723,
+      "role": "holster",
+      "department": "common",
+      "out_path": "/tmp/refitB/female_01/common/holster_B.smd"
+    },
+    {
+      "file": "holster_C.smd",
+      "sha1_before": "182082d7f40c91b15b3a9217a2e0effbed999805",
+      "sha1_after": "9840f4bf9263ac2ce388d5e7ff3e15943d87fd81",
+      "mode": "wrap-offset",
+      "margin": 0.1,
+      "moved": 1644,
+      "skipped": 0,
+      "offset_min": -2.783,
+      "offset_max": -0.789,
+      "offset_mean": -1.483,
+      "mean_radius_before": 7.964,
+      "mean_radius_after": 6.481,
+      "max_shift": 2.723,
+      "role": "holster",
+      "department": "common",
+      "out_path": "/tmp/refitB/female_01/common/holster_C.smd"
+    },
+    {
+      "role": "hair",
+      "department": "army",
+      "file": "native_f01_hair.smd",
+      "sha1_before": "e258cd842c6cdaca42e235dbb2d5ffe98a24f119",
+      "sha1_after": "882b92bf485b6e9a72eeb0d1850eb991a3c49e5a",
+      "out_path": "/tmp/refitB/female_01/army/native_f01_hair.smd",
+      "shrink": {
+        "mode": "shrink-floored",
+        "factor": 0.82,
+        "floor": 0.35,
+        "changed": 8052,
+        "floored": 6598,
+        "radius_before": 3.189,
+        "radius_after": 3.17
+      },
+      "squash": {
+        "mode": "squash-z",
+        "z0": 68.0,
+        "factor": 0.75,
+        "zmax_before": 70.358,
+        "zmax_after": 69.769
+      }
+    },
+    {
+      "role": "hair",
+      "department": "fg",
+      "file": "native_f01_hair.smd",
+      "sha1_before": "e258cd842c6cdaca42e235dbb2d5ffe98a24f119",
+      "sha1_after": "882b92bf485b6e9a72eeb0d1850eb991a3c49e5a",
+      "out_path": "/tmp/refitB/female_01/fg/native_f01_hair.smd",
+      "shrink": {
+        "mode": "shrink-floored",
+        "factor": 0.82,
+        "floor": 0.35,
+        "changed": 8052,
+        "floored": 6598,
+        "radius_before": 3.189,
+        "radius_after": 3.17
+      },
+      "squash": {
+        "mode": "squash-z",
+        "z0": 68.0,
+        "factor": 0.75,
+        "zmax_before": 70.358,
+        "zmax_after": 69.769
+      }
+    },
+    {
+      "role": "hair",
+      "department": "gestapo",
+      "file": "native_f01_hair.smd",
+      "sha1_before": "e258cd842c6cdaca42e235dbb2d5ffe98a24f119",
+      "sha1_after": "882b92bf485b6e9a72eeb0d1850eb991a3c49e5a",
+      "out_path": "/tmp/refitB/female_01/gestapo/native_f01_hair.smd",
+      "shrink": {
+        "mode": "shrink-floored",
+        "factor": 0.82,
+        "floor": 0.35,
+        "changed": 8052,
+        "floored": 6598,
+        "radius_before": 3.189,
+        "radius_after": 3.17
+      },
+      "squash": {
+        "mode": "squash-z",
+        "z0": 68.0,
+        "factor": 0.75,
+        "zmax_before": 70.358,
+        "zmax_after": 69.769
+      }
+    },
+    {
+      "role": "hair",
+      "department": "komitet",
+      "file": "native_f01_hair.smd",
+      "sha1_before": "e258cd842c6cdaca42e235dbb2d5ffe98a24f119",
+      "sha1_after": "882b92bf485b6e9a72eeb0d1850eb991a3c49e5a",
+      "out_path": "/tmp/refitB/female_01/komitet/native_f01_hair.smd",
+      "shrink": {
+        "mode": "shrink-floored",
+        "factor": 0.82,
+        "floor": 0.35,
+        "changed": 8052,
+        "floored": 6598,
+        "radius_before": 3.189,
+        "radius_after": 3.17
+      },
+      "squash": {
+        "mode": "squash-z",
+        "z0": 68.0,
+        "factor": 0.75,
+        "zmax_before": 70.358,
+        "zmax_after": 69.769
+      }
+    },
+    {
+      "role": "hair",
+      "department": "orpo",
+      "file": "native_f01_hair.smd",
+      "sha1_before": "e258cd842c6cdaca42e235dbb2d5ffe98a24f119",
+      "sha1_after": "882b92bf485b6e9a72eeb0d1850eb991a3c49e5a",
+      "out_path": "/tmp/refitB/female_01/orpo/native_f01_hair.smd",
+      "shrink": {
+        "mode": "shrink-floored",
+        "factor": 0.82,
+        "floor": 0.35,
+        "changed": 8052,
+        "floored": 6598,
+        "radius_before": 3.189,
+        "radius_after": 3.17
+      },
+      "squash": {
+        "mode": "squash-z",
+        "z0": 68.0,
+        "factor": 0.75,
+        "zmax_before": 70.358,
+        "zmax_after": 69.769
+      }
+    },
+    {
+      "role": "hair",
+      "department": "party",
+      "file": "native_f01_hair.smd",
+      "sha1_before": "e258cd842c6cdaca42e235dbb2d5ffe98a24f119",
+      "sha1_after": "882b92bf485b6e9a72eeb0d1850eb991a3c49e5a",
+      "out_path": "/tmp/refitB/female_01/party/native_f01_hair.smd",
+      "shrink": {
+        "mode": "shrink-floored",
+        "factor": 0.82,
+        "floor": 0.35,
+        "changed": 8052,
+        "floored": 6598,
+        "radius_before": 3.189,
+        "radius_after": 3.17
+      },
+      "squash": {
+        "mode": "squash-z",
+        "z0": 68.0,
+        "factor": 0.75,
+        "zmax_before": 70.358,
+        "zmax_after": 69.769
+      }
+    },
+    {
+      "role": "hair",
+      "department": "common",
+      "file": "native_hair.smd",
+      "sha1_before": "ef7de710cc15a212612b12d2c2ed64a062c2276b",
+      "sha1_after": "5fcc7d802fefd3a44001dc884fc6d404ec332b23",
+      "out_path": "/tmp/refitB/female_01/common/native_hair.smd",
+      "shrink": {
+        "mode": "shrink-floored",
+        "factor": 0.82,
+        "floor": 0.35,
+        "changed": 8052,
+        "floored": 6598,
+        "radius_before": 3.189,
+        "radius_after": 3.17
+      },
+      "squash": {
+        "mode": "squash-z",
+        "z0": 68.0,
+        "factor": 0.75,
+        "zmax_before": 70.358,
+        "zmax_after": 69.769
+      }
+    },
+    {
+      "role": "headwear",
+      "variant": "hair",
+      "department": "army",
+      "file": "hat_peaked.smd",
+      "out_path": "/tmp/refitB/female_01/army/hat_peaked.smd",
+      "sha1_before": "bd75fe5cc3e5928ee946e5c61b2b7b065de98f97",
+      "sha1_after": "855c3a2c119f749aab400bfcbfc827c0e94bb8ce",
+      "wrap": {
+        "mode": "wrap-graded",
+        "margin": 0.35,
+        "upto": 1.0,
+        "moved": 69008,
+        "max_shift": 0.863,
+        "z_stop": 71.68
+      },
+      "zscale": {
+        "mode": "transform",
+        "translate": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "pivot": [
+          0.0,
+          0.0,
+          66.014
+        ],
+        "max_shift": 0.0
+      },
+      "zscale_factor": 1.0,
+      "xy": 1.0
+    },
+    {
+      "role": "headwear-bald",
+      "variant": "bald",
+      "department": "army",
+      "file": "bald/hat_peaked.smd",
+      "out_path": "/tmp/refitB/female_01/army/bald/hat_peaked.smd",
+      "sha1_before": "bd75fe5cc3e5928ee946e5c61b2b7b065de98f97",
+      "sha1_after": "11689f8313d71bdb52277efbc3be41bf2181c4cd",
+      "wrap": {
+        "scale": 1.05,
+        "pull": 0.6,
+        "margin": 0.1
+      },
+      "zscale": {
+        "mode": "transform",
+        "translate": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "pivot": [
+          0.0,
+          0.0,
+          66.014
+        ],
+        "max_shift": 0.0
+      },
+      "zscale_factor": 1.0
+    },
+    {
+      "role": "headwear",
+      "variant": "hair",
+      "department": "army",
+      "file": "hat_cap.smd",
+      "out_path": "/tmp/refitB/female_01/army/hat_cap.smd",
+      "sha1_before": "ec81f583c148aec3aefa2a741b624a6dd340c5a5",
+      "sha1_after": "c7185e051a2909c84597227ee4b7a7cee3ba7833",
+      "wrap": {
+        "mode": "wrap-graded",
+        "margin": 0.35,
+        "upto": 1.0,
+        "moved": 56818,
+        "max_shift": 0.9,
+        "z_stop": 69.91
+      },
+      "zscale": {
+        "mode": "transform",
+        "translate": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.18
+        ],
+        "pivot": [
+          0.0,
+          0.0,
+          65.923
+        ],
+        "max_shift": 0.717
+      },
+      "zscale_factor": 1.18,
+      "xy": 1.0
+    },
+    {
+      "role": "headwear-bald",
+      "variant": "bald",
+      "department": "army",
+      "file": "bald/hat_cap.smd",
+      "out_path": "/tmp/refitB/female_01/army/bald/hat_cap.smd",
+      "sha1_before": "ec81f583c148aec3aefa2a741b624a6dd340c5a5",
+      "sha1_after": "e430286d6b800f44ce9d43a17be4470236d11edd",
+      "wrap": {
+        "scale": 1.0507,
+        "pull": 0.6,
+        "margin": 0.1
+      },
+      "zscale": {
+        "mode": "transform",
+        "translate": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.18
+        ],
+        "pivot": [
+          0.0,
+          0.0,
+          65.923
+        ],
+        "max_shift": 0.717
+      },
+      "zscale_factor": 1.18
+    },
+    {
+      "role": "headwear",
+      "variant": "hair",
+      "department": "army",
+      "file": "hat_beret.smd",
+      "out_path": "/tmp/refitB/female_01/army/hat_beret.smd",
+      "sha1_before": "4530acc8741ec2a07946af967f4db19073566de2",
+      "sha1_after": "d877e6603431d4acbcbd7672fa1b0c5760c77fea",
+      "wrap": {
+        "mode": "wrap-graded",
+        "margin": 0.35,
+        "upto": 1.0,
+        "moved": 8643,
+        "max_shift": 0.884,
+        "z_stop": 69.94
+      },
+      "zscale": {
+        "mode": "transform",
+        "translate": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.03,
+          1.03,
+          1.18
+        ],
+        "pivot": [
+          0.0,
+          0.0,
+          65.123
+        ],
+        "max_shift": 0.867
+      },
+      "zscale_factor": 1.18,
+      "xy": 1.03
+    },
+    {
+      "role": "headwear-bald",
+      "variant": "bald",
+      "department": "army",
+      "file": "bald/hat_beret.smd",
+      "out_path": "/tmp/refitB/female_01/army/bald/hat_beret.smd",
+      "sha1_before": "4530acc8741ec2a07946af967f4db19073566de2",
+      "sha1_after": "d167752386912ff7450a3b775db3e1b99a4c68c7",
+      "wrap": {
+        "scale": 1.1154,
+        "pull": 0.6,
+        "margin": 0.1
+      },
+      "zscale": {
+        "mode": "transform",
+        "translate": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.18
+        ],
+        "pivot": [
+          0.0,
+          0.0,
+          65.123
+        ],
+        "max_shift": 0.867
+      },
+      "zscale_factor": 1.18
+    },
+    {
+      "role": "headwear",
+      "variant": "hair",
+      "department": "fg",
+      "file": "hat_peaked.smd",
+      "out_path": "/tmp/refitB/female_01/fg/hat_peaked.smd",
+      "sha1_before": "07719cdd70e235196925e7aff4c0c15a0fbd43c1",
+      "sha1_after": "6c11d5e67d27138dfb2e3245f97abd4664c9843a",
+      "wrap": {
+        "mode": "wrap-graded",
+        "margin": 0.35,
+        "upto": 1.0,
+        "moved": 69008,
+        "max_shift": 0.863,
+        "z_stop": 71.68
+      },
+      "zscale": {
+        "mode": "transform",
+        "translate": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "pivot": [
+          0.0,
+          0.0,
+          66.014
+        ],
+        "max_shift": 0.0
+      },
+      "zscale_factor": 1.0,
+      "xy": 1.0
+    },
+    {
+      "role": "headwear-bald",
+      "variant": "bald",
+      "department": "fg",
+      "file": "bald/hat_peaked.smd",
+      "out_path": "/tmp/refitB/female_01/fg/bald/hat_peaked.smd",
+      "sha1_before": "07719cdd70e235196925e7aff4c0c15a0fbd43c1",
+      "sha1_after": "24a3b9e0518a8a341ec8413cd1fe74c913be8cf6",
+      "wrap": {
+        "scale": 1.05,
+        "pull": 0.6,
+        "margin": 0.1
+      },
+      "zscale": {
+        "mode": "transform",
+        "translate": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "pivot": [
+          0.0,
+          0.0,
+          66.014
+        ],
+        "max_shift": 0.0
+      },
+      "zscale_factor": 1.0
+    },
+    {
+      "role": "headwear",
+      "variant": "hair",
+      "department": "fg",
+      "file": "hat_cap.smd",
+      "out_path": "/tmp/refitB/female_01/fg/hat_cap.smd",
+      "sha1_before": "36e57cac5b817a9133ce85e9343359b0f0197988",
+      "sha1_after": "58fd6ac0f2e45a259bd13b34e1e6f279db092cff",
+      "wrap": {
+        "mode": "wrap-graded",
+        "margin": 0.35,
+        "upto": 1.0,
+        "moved": 56818,
+        "max_shift": 0.9,
+        "z_stop": 69.91
+      },
+      "zscale": {
+        "mode": "transform",
+        "translate": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.18
+        ],
+        "pivot": [
+          0.0,
+          0.0,
+          65.923
+        ],
+        "max_shift": 0.717
+      },
+      "zscale_factor": 1.18,
+      "xy": 1.0
+    },
+    {
+      "role": "headwear-bald",
+      "variant": "bald",
+      "department": "fg",
+      "file": "bald/hat_cap.smd",
+      "out_path": "/tmp/refitB/female_01/fg/bald/hat_cap.smd",
+      "sha1_before": "36e57cac5b817a9133ce85e9343359b0f0197988",
+      "sha1_after": "cfb7b1c3c452b9d838e3295f44d6d8fee57a55c9",
+      "wrap": {
+        "scale": 1.0507,
+        "pull": 0.6,
+        "margin": 0.1
+      },
+      "zscale": {
+        "mode": "transform",
+        "translate": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.18
+        ],
+        "pivot": [
+          0.0,
+          0.0,
+          65.923
+        ],
+        "max_shift": 0.717
+      },
+      "zscale_factor": 1.18
+    },
+    {
+      "role": "headwear",
+      "variant": "hair",
+      "department": "fg",
+      "file": "hat_beret.smd",
+      "out_path": "/tmp/refitB/female_01/fg/hat_beret.smd",
+      "sha1_before": "0f2837ecfea0b803b3944900aa044eed7afb68e4",
+      "sha1_after": "5620a5ea5326932d240ffb9063b4e98271e4d93b",
+      "wrap": {
+        "mode": "wrap-graded",
+        "margin": 0.35,
+        "upto": 1.0,
+        "moved": 8643,
+        "max_shift": 0.884,
+        "z_stop": 69.94
+      },
+      "zscale": {
+        "mode": "transform",
+        "translate": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.03,
+          1.03,
+          1.18
+        ],
+        "pivot": [
+          0.0,
+          0.0,
+          65.123
+        ],
+        "max_shift": 0.867
+      },
+      "zscale_factor": 1.18,
+      "xy": 1.03
+    },
+    {
+      "role": "headwear-bald",
+      "variant": "bald",
+      "department": "fg",
+      "file": "bald/hat_beret.smd",
+      "out_path": "/tmp/refitB/female_01/fg/bald/hat_beret.smd",
+      "sha1_before": "0f2837ecfea0b803b3944900aa044eed7afb68e4",
+      "sha1_after": "e5cbb784234dcadfead6d5a21a9c547b62eed03c",
+      "wrap": {
+        "scale": 1.1154,
+        "pull": 0.6,
+        "margin": 0.1
+      },
+      "zscale": {
+        "mode": "transform",
+        "translate": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.18
+        ],
+        "pivot": [
+          0.0,
+          0.0,
+          65.123
+        ],
+        "max_shift": 0.867
+      },
+      "zscale_factor": 1.18
+    },
+    {
+      "role": "headwear",
+      "variant": "hair",
+      "department": "gestapo",
+      "file": "hat_peaked.smd",
+      "out_path": "/tmp/refitB/female_01/gestapo/hat_peaked.smd",
+      "sha1_before": "e14432917f09b077bc59d0b0886c458f4f3165f5",
+      "sha1_after": "1a0979c8a35e3bec21e489964d6d5530e44c39c7",
+      "wrap": {
+        "mode": "wrap-graded",
+        "margin": 0.35,
+        "upto": 1.0,
+        "moved": 69008,
+        "max_shift": 0.863,
+        "z_stop": 71.68
+      },
+      "zscale": {
+        "mode": "transform",
+        "translate": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "pivot": [
+          0.0,
+          0.0,
+          66.014
+        ],
+        "max_shift": 0.0
+      },
+      "zscale_factor": 1.0,
+      "xy": 1.0
+    },
+    {
+      "role": "headwear-bald",
+      "variant": "bald",
+      "department": "gestapo",
+      "file": "bald/hat_peaked.smd",
+      "out_path": "/tmp/refitB/female_01/gestapo/bald/hat_peaked.smd",
+      "sha1_before": "e14432917f09b077bc59d0b0886c458f4f3165f5",
+      "sha1_after": "43e8bcea5c54a5bd31a0f9f0ac3f40aa4d008dd7",
+      "wrap": {
+        "scale": 1.05,
+        "pull": 0.6,
+        "margin": 0.1
+      },
+      "zscale": {
+        "mode": "transform",
+        "translate": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "pivot": [
+          0.0,
+          0.0,
+          66.014
+        ],
+        "max_shift": 0.0
+      },
+      "zscale_factor": 1.0
+    },
+    {
+      "role": "headwear",
+      "variant": "hair",
+      "department": "gestapo",
+      "file": "hat_cap.smd",
+      "out_path": "/tmp/refitB/female_01/gestapo/hat_cap.smd",
+      "sha1_before": "e7d5823bd9289434c8a884a933cc2eb048e0e8ea",
+      "sha1_after": "f8ab279cb4f864604439010f82456328261dc65b",
+      "wrap": {
+        "mode": "wrap-graded",
+        "margin": 0.35,
+        "upto": 1.0,
+        "moved": 56818,
+        "max_shift": 0.9,
+        "z_stop": 69.91
+      },
+      "zscale": {
+        "mode": "transform",
+        "translate": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.18
+        ],
+        "pivot": [
+          0.0,
+          0.0,
+          65.923
+        ],
+        "max_shift": 0.717
+      },
+      "zscale_factor": 1.18,
+      "xy": 1.0
+    },
+    {
+      "role": "headwear-bald",
+      "variant": "bald",
+      "department": "gestapo",
+      "file": "bald/hat_cap.smd",
+      "out_path": "/tmp/refitB/female_01/gestapo/bald/hat_cap.smd",
+      "sha1_before": "e7d5823bd9289434c8a884a933cc2eb048e0e8ea",
+      "sha1_after": "3930a762771ad69016b97740e8d91cca0dfb633e",
+      "wrap": {
+        "scale": 1.0507,
+        "pull": 0.6,
+        "margin": 0.1
+      },
+      "zscale": {
+        "mode": "transform",
+        "translate": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.18
+        ],
+        "pivot": [
+          0.0,
+          0.0,
+          65.923
+        ],
+        "max_shift": 0.717
+      },
+      "zscale_factor": 1.18
+    },
+    {
+      "role": "headwear",
+      "variant": "hair",
+      "department": "gestapo",
+      "file": "hat_beret.smd",
+      "out_path": "/tmp/refitB/female_01/gestapo/hat_beret.smd",
+      "sha1_before": "b6df752fff7f87d52cdb29d194693d3fc6d65a21",
+      "sha1_after": "b2accfd05deeef5d28e1133d95915592106801f2",
+      "wrap": {
+        "mode": "wrap-graded",
+        "margin": 0.35,
+        "upto": 1.0,
+        "moved": 8643,
+        "max_shift": 0.884,
+        "z_stop": 69.94
+      },
+      "zscale": {
+        "mode": "transform",
+        "translate": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.03,
+          1.03,
+          1.18
+        ],
+        "pivot": [
+          0.0,
+          0.0,
+          65.123
+        ],
+        "max_shift": 0.867
+      },
+      "zscale_factor": 1.18,
+      "xy": 1.03
+    },
+    {
+      "role": "headwear-bald",
+      "variant": "bald",
+      "department": "gestapo",
+      "file": "bald/hat_beret.smd",
+      "out_path": "/tmp/refitB/female_01/gestapo/bald/hat_beret.smd",
+      "sha1_before": "b6df752fff7f87d52cdb29d194693d3fc6d65a21",
+      "sha1_after": "2ceef8606a36840d7113e96a2e6d336b9fc1fbc0",
+      "wrap": {
+        "scale": 1.1154,
+        "pull": 0.6,
+        "margin": 0.1
+      },
+      "zscale": {
+        "mode": "transform",
+        "translate": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.18
+        ],
+        "pivot": [
+          0.0,
+          0.0,
+          65.123
+        ],
+        "max_shift": 0.867
+      },
+      "zscale_factor": 1.18
+    },
+    {
+      "role": "headwear",
+      "variant": "hair",
+      "department": "komitet",
+      "file": "hat_peaked.smd",
+      "out_path": "/tmp/refitB/female_01/komitet/hat_peaked.smd",
+      "sha1_before": "e14432917f09b077bc59d0b0886c458f4f3165f5",
+      "sha1_after": "1a0979c8a35e3bec21e489964d6d5530e44c39c7",
+      "wrap": {
+        "mode": "wrap-graded",
+        "margin": 0.35,
+        "upto": 1.0,
+        "moved": 69008,
+        "max_shift": 0.863,
+        "z_stop": 71.68
+      },
+      "zscale": {
+        "mode": "transform",
+        "translate": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "pivot": [
+          0.0,
+          0.0,
+          66.014
+        ],
+        "max_shift": 0.0
+      },
+      "zscale_factor": 1.0,
+      "xy": 1.0
+    },
+    {
+      "role": "headwear-bald",
+      "variant": "bald",
+      "department": "komitet",
+      "file": "bald/hat_peaked.smd",
+      "out_path": "/tmp/refitB/female_01/komitet/bald/hat_peaked.smd",
+      "sha1_before": "e14432917f09b077bc59d0b0886c458f4f3165f5",
+      "sha1_after": "43e8bcea5c54a5bd31a0f9f0ac3f40aa4d008dd7",
+      "wrap": {
+        "scale": 1.05,
+        "pull": 0.6,
+        "margin": 0.1
+      },
+      "zscale": {
+        "mode": "transform",
+        "translate": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "pivot": [
+          0.0,
+          0.0,
+          66.014
+        ],
+        "max_shift": 0.0
+      },
+      "zscale_factor": 1.0
+    },
+    {
+      "role": "headwear",
+      "variant": "hair",
+      "department": "komitet",
+      "file": "hat_cap.smd",
+      "out_path": "/tmp/refitB/female_01/komitet/hat_cap.smd",
+      "sha1_before": "e7d5823bd9289434c8a884a933cc2eb048e0e8ea",
+      "sha1_after": "f8ab279cb4f864604439010f82456328261dc65b",
+      "wrap": {
+        "mode": "wrap-graded",
+        "margin": 0.35,
+        "upto": 1.0,
+        "moved": 56818,
+        "max_shift": 0.9,
+        "z_stop": 69.91
+      },
+      "zscale": {
+        "mode": "transform",
+        "translate": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.18
+        ],
+        "pivot": [
+          0.0,
+          0.0,
+          65.923
+        ],
+        "max_shift": 0.717
+      },
+      "zscale_factor": 1.18,
+      "xy": 1.0
+    },
+    {
+      "role": "headwear-bald",
+      "variant": "bald",
+      "department": "komitet",
+      "file": "bald/hat_cap.smd",
+      "out_path": "/tmp/refitB/female_01/komitet/bald/hat_cap.smd",
+      "sha1_before": "e7d5823bd9289434c8a884a933cc2eb048e0e8ea",
+      "sha1_after": "3930a762771ad69016b97740e8d91cca0dfb633e",
+      "wrap": {
+        "scale": 1.0507,
+        "pull": 0.6,
+        "margin": 0.1
+      },
+      "zscale": {
+        "mode": "transform",
+        "translate": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.18
+        ],
+        "pivot": [
+          0.0,
+          0.0,
+          65.923
+        ],
+        "max_shift": 0.717
+      },
+      "zscale_factor": 1.18
+    },
+    {
+      "role": "headwear",
+      "variant": "hair",
+      "department": "komitet",
+      "file": "hat_beret.smd",
+      "out_path": "/tmp/refitB/female_01/komitet/hat_beret.smd",
+      "sha1_before": "b6df752fff7f87d52cdb29d194693d3fc6d65a21",
+      "sha1_after": "b2accfd05deeef5d28e1133d95915592106801f2",
+      "wrap": {
+        "mode": "wrap-graded",
+        "margin": 0.35,
+        "upto": 1.0,
+        "moved": 8643,
+        "max_shift": 0.884,
+        "z_stop": 69.94
+      },
+      "zscale": {
+        "mode": "transform",
+        "translate": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.03,
+          1.03,
+          1.18
+        ],
+        "pivot": [
+          0.0,
+          0.0,
+          65.123
+        ],
+        "max_shift": 0.867
+      },
+      "zscale_factor": 1.18,
+      "xy": 1.03
+    },
+    {
+      "role": "headwear-bald",
+      "variant": "bald",
+      "department": "komitet",
+      "file": "bald/hat_beret.smd",
+      "out_path": "/tmp/refitB/female_01/komitet/bald/hat_beret.smd",
+      "sha1_before": "b6df752fff7f87d52cdb29d194693d3fc6d65a21",
+      "sha1_after": "2ceef8606a36840d7113e96a2e6d336b9fc1fbc0",
+      "wrap": {
+        "scale": 1.1154,
+        "pull": 0.6,
+        "margin": 0.1
+      },
+      "zscale": {
+        "mode": "transform",
+        "translate": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.18
+        ],
+        "pivot": [
+          0.0,
+          0.0,
+          65.123
+        ],
+        "max_shift": 0.867
+      },
+      "zscale_factor": 1.18
+    },
+    {
+      "role": "headwear",
+      "variant": "hair",
+      "department": "orpo",
+      "file": "hat_peaked.smd",
+      "out_path": "/tmp/refitB/female_01/orpo/hat_peaked.smd",
+      "sha1_before": "0fb26f3cf4b40511547b121e297a310e39f0d8b8",
+      "sha1_after": "7c88ee8753dbc09dd74039c1f87e5f7695703212",
+      "wrap": {
+        "mode": "wrap-graded",
+        "margin": 0.35,
+        "upto": 1.0,
+        "moved": 69008,
+        "max_shift": 0.863,
+        "z_stop": 71.68
+      },
+      "zscale": {
+        "mode": "transform",
+        "translate": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "pivot": [
+          0.0,
+          0.0,
+          66.014
+        ],
+        "max_shift": 0.0
+      },
+      "zscale_factor": 1.0,
+      "xy": 1.0
+    },
+    {
+      "role": "headwear-bald",
+      "variant": "bald",
+      "department": "orpo",
+      "file": "bald/hat_peaked.smd",
+      "out_path": "/tmp/refitB/female_01/orpo/bald/hat_peaked.smd",
+      "sha1_before": "0fb26f3cf4b40511547b121e297a310e39f0d8b8",
+      "sha1_after": "1f1ea3ab8733cd82960a8dbed7db3f74604b270e",
+      "wrap": {
+        "scale": 1.05,
+        "pull": 0.6,
+        "margin": 0.1
+      },
+      "zscale": {
+        "mode": "transform",
+        "translate": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "pivot": [
+          0.0,
+          0.0,
+          66.014
+        ],
+        "max_shift": 0.0
+      },
+      "zscale_factor": 1.0
+    },
+    {
+      "role": "headwear",
+      "variant": "hair",
+      "department": "orpo",
+      "file": "hat_cap.smd",
+      "out_path": "/tmp/refitB/female_01/orpo/hat_cap.smd",
+      "sha1_before": "a9d33b7aa61ea1c9e84348f0c04b1133189b7867",
+      "sha1_after": "1b767c09c668dba7f29e078416d9932a137d9aa9",
+      "wrap": {
+        "mode": "wrap-graded",
+        "margin": 0.35,
+        "upto": 1.0,
+        "moved": 56818,
+        "max_shift": 0.9,
+        "z_stop": 69.91
+      },
+      "zscale": {
+        "mode": "transform",
+        "translate": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.18
+        ],
+        "pivot": [
+          0.0,
+          0.0,
+          65.923
+        ],
+        "max_shift": 0.717
+      },
+      "zscale_factor": 1.18,
+      "xy": 1.0
+    },
+    {
+      "role": "headwear-bald",
+      "variant": "bald",
+      "department": "orpo",
+      "file": "bald/hat_cap.smd",
+      "out_path": "/tmp/refitB/female_01/orpo/bald/hat_cap.smd",
+      "sha1_before": "a9d33b7aa61ea1c9e84348f0c04b1133189b7867",
+      "sha1_after": "47657aa8687da34cb2d89b4f2f0977b87ff48fe1",
+      "wrap": {
+        "scale": 1.0507,
+        "pull": 0.6,
+        "margin": 0.1
+      },
+      "zscale": {
+        "mode": "transform",
+        "translate": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.18
+        ],
+        "pivot": [
+          0.0,
+          0.0,
+          65.923
+        ],
+        "max_shift": 0.717
+      },
+      "zscale_factor": 1.18
+    },
+    {
+      "role": "headwear",
+      "variant": "hair",
+      "department": "orpo",
+      "file": "hat_beret.smd",
+      "out_path": "/tmp/refitB/female_01/orpo/hat_beret.smd",
+      "sha1_before": "ad6cd07b44dab018414e1ceceb28721ecb7b3cec",
+      "sha1_after": "7001653f251b57fc3ab4f51d726cde999dbddb3b",
+      "wrap": {
+        "mode": "wrap-graded",
+        "margin": 0.35,
+        "upto": 1.0,
+        "moved": 8643,
+        "max_shift": 0.884,
+        "z_stop": 69.94
+      },
+      "zscale": {
+        "mode": "transform",
+        "translate": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.03,
+          1.03,
+          1.18
+        ],
+        "pivot": [
+          0.0,
+          0.0,
+          65.123
+        ],
+        "max_shift": 0.867
+      },
+      "zscale_factor": 1.18,
+      "xy": 1.03
+    },
+    {
+      "role": "headwear-bald",
+      "variant": "bald",
+      "department": "orpo",
+      "file": "bald/hat_beret.smd",
+      "out_path": "/tmp/refitB/female_01/orpo/bald/hat_beret.smd",
+      "sha1_before": "ad6cd07b44dab018414e1ceceb28721ecb7b3cec",
+      "sha1_after": "11e464474d13c5de617e8c03b2bc15f1e534ea9b",
+      "wrap": {
+        "scale": 1.1154,
+        "pull": 0.6,
+        "margin": 0.1
+      },
+      "zscale": {
+        "mode": "transform",
+        "translate": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.18
+        ],
+        "pivot": [
+          0.0,
+          0.0,
+          65.123
+        ],
+        "max_shift": 0.867
+      },
+      "zscale_factor": 1.18
+    },
+    {
+      "role": "headwear",
+      "variant": "hair",
+      "department": "party",
+      "file": "hat_peaked.smd",
+      "out_path": "/tmp/refitB/female_01/party/hat_peaked.smd",
+      "sha1_before": "181c58f62a40c48bcaf5cea4455a10b782da29c4",
+      "sha1_after": "4b431c34b23269d36c6a405cc995037ca7dca32e",
+      "wrap": {
+        "mode": "wrap-graded",
+        "margin": 0.35,
+        "upto": 1.0,
+        "moved": 72510,
+        "max_shift": 0.863,
+        "z_stop": 71.68
+      },
+      "zscale": {
+        "mode": "transform",
+        "translate": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "pivot": [
+          0.0,
+          0.0,
+          66.014
+        ],
+        "max_shift": 0.0
+      },
+      "zscale_factor": 1.0,
+      "xy": 1.0
+    },
+    {
+      "role": "headwear-bald",
+      "variant": "bald",
+      "department": "party",
+      "file": "bald/hat_peaked.smd",
+      "out_path": "/tmp/refitB/female_01/party/bald/hat_peaked.smd",
+      "sha1_before": "181c58f62a40c48bcaf5cea4455a10b782da29c4",
+      "sha1_after": "81f303953a47906f5dbdf85d54e92f9ec595bc4b",
+      "wrap": {
+        "scale": 1.05,
+        "pull": 0.6,
+        "margin": 0.1
+      },
+      "zscale": {
+        "mode": "transform",
+        "translate": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "pivot": [
+          0.0,
+          0.0,
+          66.014
+        ],
+        "max_shift": 0.0
+      },
+      "zscale_factor": 1.0
+    },
+    {
+      "role": "headwear",
+      "variant": "hair",
+      "department": "party",
+      "file": "hat_cap.smd",
+      "out_path": "/tmp/refitB/female_01/party/hat_cap.smd",
+      "sha1_before": "99ca1d9f27d88ff29566232ff64da7e5694452b5",
+      "sha1_after": "2416d8ee7b94d41bf2caf2cc1fc7349ce53f33e1",
+      "wrap": {
+        "mode": "wrap-graded",
+        "margin": 0.35,
+        "upto": 1.0,
+        "moved": 56818,
+        "max_shift": 0.9,
+        "z_stop": 69.91
+      },
+      "zscale": {
+        "mode": "transform",
+        "translate": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.18
+        ],
+        "pivot": [
+          0.0,
+          0.0,
+          65.923
+        ],
+        "max_shift": 0.717
+      },
+      "zscale_factor": 1.18,
+      "xy": 1.0
+    },
+    {
+      "role": "headwear-bald",
+      "variant": "bald",
+      "department": "party",
+      "file": "bald/hat_cap.smd",
+      "out_path": "/tmp/refitB/female_01/party/bald/hat_cap.smd",
+      "sha1_before": "99ca1d9f27d88ff29566232ff64da7e5694452b5",
+      "sha1_after": "24ed7f7ed2b88cc5d32370cfc664647b979f58df",
+      "wrap": {
+        "scale": 1.0507,
+        "pull": 0.6,
+        "margin": 0.1
+      },
+      "zscale": {
+        "mode": "transform",
+        "translate": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.18
+        ],
+        "pivot": [
+          0.0,
+          0.0,
+          65.923
+        ],
+        "max_shift": 0.717
+      },
+      "zscale_factor": 1.18
+    },
+    {
+      "role": "headwear",
+      "variant": "hair",
+      "department": "party",
+      "file": "hat_beret.smd",
+      "out_path": "/tmp/refitB/female_01/party/hat_beret.smd",
+      "sha1_before": "e7af45f29dc4b070442b497d5af73a0a473d8cb8",
+      "sha1_after": "e20c81b4a356d402707a526d4bb9651a4016f813",
+      "wrap": {
+        "mode": "wrap-graded",
+        "margin": 0.35,
+        "upto": 1.0,
+        "moved": 8643,
+        "max_shift": 0.884,
+        "z_stop": 69.94
+      },
+      "zscale": {
+        "mode": "transform",
+        "translate": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.03,
+          1.03,
+          1.18
+        ],
+        "pivot": [
+          0.0,
+          0.0,
+          65.123
+        ],
+        "max_shift": 0.867
+      },
+      "zscale_factor": 1.18,
+      "xy": 1.03
+    },
+    {
+      "role": "headwear-bald",
+      "variant": "bald",
+      "department": "party",
+      "file": "bald/hat_beret.smd",
+      "out_path": "/tmp/refitB/female_01/party/bald/hat_beret.smd",
+      "sha1_before": "e7af45f29dc4b070442b497d5af73a0a473d8cb8",
+      "sha1_after": "aabec80af0a854d610891b3954035e2a4156e4b5",
+      "wrap": {
+        "scale": 1.1154,
+        "pull": 0.6,
+        "margin": 0.1
+      },
+      "zscale": {
+        "mode": "transform",
+        "translate": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.18
+        ],
+        "pivot": [
+          0.0,
+          0.0,
+          65.123
+        ],
+        "max_shift": 0.867
+      },
+      "zscale_factor": 1.18
+    },
+    {
+      "role": "qc-bodygroup",
+      "department": "army",
+      "file": "civil_service_female_01_army.qc",
+      "change": "headwear: +3 entries (bald variants, indices 4..6)"
+    },
+    {
+      "role": "bodygroups-json",
+      "department": "army",
+      "file": "BODYGROUPS.json",
+      "change": "headwear: +3 states (bald variants, indices 4..6)"
+    },
+    {
+      "role": "qc-bodygroup",
+      "department": "fg",
+      "file": "civil_service_female_01_fg.qc",
+      "change": "headwear: +3 entries (bald variants, indices 4..6)"
+    },
+    {
+      "role": "bodygroups-json",
+      "department": "fg",
+      "file": "BODYGROUPS.json",
+      "change": "headwear: +3 states (bald variants, indices 4..6)"
+    },
+    {
+      "role": "qc-bodygroup",
+      "department": "gestapo",
+      "file": "civil_service_female_01_gestapo.qc",
+      "change": "headwear: +3 entries (bald variants, indices 4..6)"
+    },
+    {
+      "role": "bodygroups-json",
+      "department": "gestapo",
+      "file": "BODYGROUPS.json",
+      "change": "headwear: +3 states (bald variants, indices 4..6)"
+    },
+    {
+      "role": "qc-bodygroup",
+      "department": "komitet",
+      "file": "civil_service_female_01_komitet.qc",
+      "change": "headwear: +3 entries (bald variants, indices 4..6)"
+    },
+    {
+      "role": "bodygroups-json",
+      "department": "komitet",
+      "file": "BODYGROUPS.json",
+      "change": "headwear: +3 states (bald variants, indices 4..6)"
+    },
+    {
+      "role": "qc-bodygroup",
+      "department": "orpo",
+      "file": "civil_service_female_01_orpo.qc",
+      "change": "headwear: +3 entries (bald variants, indices 4..6)"
+    },
+    {
+      "role": "bodygroups-json",
+      "department": "orpo",
+      "file": "BODYGROUPS.json",
+      "change": "headwear: +3 states (bald variants, indices 4..6)"
+    },
+    {
+      "role": "qc-bodygroup",
+      "department": "party",
+      "file": "civil_service_female_01_party.qc",
+      "change": "headwear: +3 entries (bald variants, indices 4..6)"
+    },
+    {
+      "role": "bodygroups-json",
+      "department": "party",
+      "file": "BODYGROUPS.json",
+      "change": "headwear: +3 states (bald variants, indices 4..6)"
+    }
+  ]
+}

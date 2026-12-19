@@ -26,6 +26,7 @@ import argparse
 import hashlib
 import json
 import os
+import re
 import shutil
 import sys
 
@@ -83,6 +84,167 @@ def apply(smd, out_path, stats_holder, transform=None, wrap_args=None):
     return stats
 
 
+
+def _polar(pts):
+    r = np.hypot(pts[:, 0], pts[:, 1])
+    a = np.degrees(np.arctan2(pts[:, 1], pts[:, 0])) % 360.0
+    return r, a
+
+
+def _ref_radius(p, ref, dz=1.2, da=6.0, slab=0.5):
+    """Max reference radius around (z, angle) of every point of p (z-slabbed)."""
+    r_ref, a_ref = _polar(ref)
+    z_ref = ref[:, 2]
+    r_p, a_p = _polar(p)
+    z0 = float(z_ref.min())
+    slabs = {}
+    idx = np.floor((z_ref - z0) / slab).astype(int)
+    order = np.argsort(idx)
+    idx_sorted = idx[order]
+    bounds = np.searchsorted(idx_sorted, np.arange(idx.max() + 2))
+    out = np.full(len(p), np.nan)
+    span = int(np.ceil(dz / slab)) + 1
+    for i in range(len(p)):
+        k = int(np.floor((p[i, 2] - z0) / slab))
+        lo, hi = max(0, k - span), min(idx.max() + 1, k + span + 1)
+        if hi <= lo:
+            continue
+        sel = order[bounds[lo]:bounds[hi]]
+        if not len(sel):
+            continue
+        m = np.abs(z_ref[sel] - p[i, 2]) <= dz
+        if not m.any():
+            continue
+        sel = sel[m]
+        da_v = np.abs(((a_ref[sel] - a_p[i] + 180.0) % 360.0) - 180.0)
+        ok = da_v <= da
+        if ok.any():
+            out[i] = r_ref[sel][ok].max()
+    return out
+
+
+def _ring_smooth(values, z, ang, rings=0.5, bins=60, iters=18, zpass=3):
+    zb = np.floor((z - z.min()) / rings).astype(int)
+    ab = np.floor(ang / 3.0).astype(int) % bins
+    rows = int(zb.max()) + 1
+    key = zb * bins + ab
+    acc = np.zeros(rows * bins)
+    cnt = np.zeros(rows * bins)
+    np.add.at(acc, key, values)
+    np.add.at(cnt, key, 1)
+    m = (acc / np.maximum(cnt, 1)).reshape(rows, bins)
+    for _ in range(iters):
+        m = (np.roll(m, 1, 1) + 2.0 * m + np.roll(m, -1, 1)) / 4.0
+    for _ in range(zpass):
+        up = np.vstack([m[:1], m[:-1]])
+        dn = np.vstack([m[1:], m[-1:]])
+        m = (up + 2.0 * m + dn) / 4.0
+    return m.reshape(-1)[key]
+
+
+def expand_over_ref(pts, ref, margin=0.20, cap=0.8, iters=2, rings=1.0, bins=60,
+                    ang_iters=20, z_iters=10):
+    """Widen the shell where the reference (hair) sticks out of it.
+
+    The offset is a smoothly varying radial field (angle x height), never a
+    per-vertex clamp, so the surface stays smooth instead of getting striped.
+    """
+    out = pts.copy()
+    for _ in range(iters):
+        r, a = _polar(out)
+        rr = _ref_radius(out, ref)
+        need = np.where(np.isfinite(rr), rr + margin - r, 0.0)
+        need = np.clip(need, 0.0, cap)
+        if need.max() <= 0.02:
+            break
+        zb = np.floor((out[:, 2] - out[:, 2].min()) / rings).astype(int)
+        ab = np.floor(a / (360.0 / bins)).astype(int) % bins
+        rows = int(zb.max()) + 1
+        acc = np.zeros(rows * bins)
+        cnt = np.zeros(rows * bins)
+        np.add.at(acc, zb * bins + ab, need)
+        np.add.at(cnt, zb * bins + ab, 1)
+        m = (acc / np.maximum(cnt, 1)).reshape(rows, bins)
+        for _ in range(ang_iters):
+            m = (np.roll(m, 1, 1) + 2.0 * m + np.roll(m, -1, 1)) / 4.0
+        for _ in range(z_iters):
+            up = np.vstack([m[:1], m[:-1]])
+            dn = np.vstack([m[1:], m[-1:]])
+            m = (up + 2.0 * m + dn) / 4.0
+        m = np.maximum(m, 0.0)
+        r = r + m.reshape(-1)[zb * bins + ab]
+        out[:, 0] = np.cos(np.radians(a)) * r
+        out[:, 1] = np.sin(np.radians(a)) * r
+    return out
+
+
+
+def _residual_poke(pts, ref, margin=0.1):
+    r, _ = _polar(pts)
+    rr = _ref_radius(pts, ref)
+    d = np.where(np.isfinite(rr), rr + margin - r, -9.0)
+    return float(d.max())
+
+
+def expand_profile(pts, ref, margin=0.20, cap=1.2, iters=2, bins=60):
+    """Widen the whole shell by one smoothed offset per angle."""
+    out = pts.copy()
+    for _ in range(iters):
+        r, a = _polar(out)
+        rr = _ref_radius(out, ref)
+        need = np.clip(np.where(np.isfinite(rr), rr + margin - r, 0.0), 0.0, cap)
+        if need.max() <= 0.02:
+            break
+        ab = np.floor(a / (360.0 / bins)).astype(int) % bins
+        maxp = np.zeros(bins)
+        np.maximum.at(maxp, ab, need)
+        m = maxp.copy()
+        for _ in range(40):
+            m = (np.roll(m, 1) + 2.0 * m + np.roll(m, -1)) / 4.0
+        m = np.maximum(m, maxp)
+        m = np.minimum(m, 0.9)
+        r = r + m[ab]
+        out[:, 0] = np.cos(np.radians(a)) * r
+        out[:, 1] = np.sin(np.radians(a)) * r
+    return out
+
+
+def _outer_poke(hat, ref):
+    """How far the reference sticks out of the hat's outer surface (Source units)."""
+    import check_hat_fit as C
+    res = C.analyse(hat, {"ref": ref}, "ref")
+    return res.get("poke_ref", {}).get("max", -9.0)
+
+
+def clear_hair(pts, hair, margin=0.20, cap=0.8, limit=0.05):
+    """No hair outside the hat: smooth widening, wider per-angle profile if needed."""
+    out = expand_over_ref(pts, hair, margin=margin, cap=cap, iters=2)
+    if _outer_poke(out, hair) > limit:
+        out = expand_profile(out, hair, margin=margin, cap=0.9, iters=2)
+    return out
+
+def fit_bald_variant(pts, skull, margin=0.10, pull=None, floor=0.05, band=0.8,
+                     band_frac=0.55, push=1.2):
+    """Hat for a bare head: a single uniform scale about the head axis.
+
+    A pure scale cannot fold, crease or self-intersect the shell, so the hat
+    keeps its authored shape; the factor is the smallest one that makes the
+    band clear the skull by `margin` everywhere.
+    """
+    s = 1.0
+    for _ in range(8):
+        q = pts * np.array([s, s, 1.0])
+        r, _ = _polar(q)
+        ref = _ref_radius(q, skull, dz=0.6, da=4.0)
+        zrim = q[:, 2].min() + band
+        need = [(ref[i] + margin) / r[i] for i in np.where((q[:, 2] <= zrim) & np.isfinite(ref))[0]
+                if r[i] > 1e-6]
+        if not need or max(need) <= 1.001:
+            break
+        s *= max(need)
+    out = pts * np.array([s, s, 1.0])
+    return out, {"scale": round(s, 4), "margin": margin}
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--src", required=True, help="source pack folder (with department subfolders)")
@@ -100,6 +262,12 @@ def main():
     ap.add_argument("--hair-z1", type=float, default=68.0)
     ap.add_argument("--hair-squash-z0", type=float, default=68.0)
     ap.add_argument("--hair-squash-factor", type=float, default=0.75)
+    ap.add_argument("--hair-clear-margin", type=float, default=0.20)
+    ap.add_argument("--hair-clear-cap", type=float, default=0.8)
+    ap.add_argument("--bald-margin", type=float, default=0.10)
+    ap.add_argument("--bald-pull", type=float, default=0.60)
+    ap.add_argument("--bald-floor", type=float, default=0.05)
+    ap.add_argument("--bald-crown", type=float, default=0.35)
     ap.add_argument("--report")
     args = ap.parse_args()
 
@@ -198,20 +366,43 @@ def main():
                        "out_path": tp, "shrink": st1, "squash": st2})
         hair_out[d] = tp
 
-    # ---- headwear: enclose the (fitted) hair, lift the crown --------------- #
+    # ---- headwear: two variants per hat ----------------------------------- #
+    # hat_X.smd        -> fitted to the hair (headwear bodygroup index 1..3)
+    # bald/hat_X.smd   -> fitted to the bare skull (index 4..6)
+    # Same basenames, so the existing hat_*.vmt materials are reused and no new
+    # materials have to be shipped.
+    def qc_headwear_entries(dept):
+        """studio entries of $bodygroup "headwear" as written in the QC."""
+        for fname in sorted(os.listdir(os.path.join(src, dept))):
+            if not fname.lower().endswith(".qc"):
+                continue
+            txt = open(os.path.join(src, dept, fname), encoding="utf-8").read()
+            m = re.search(r'\$bodygroup\s+"headwear"\s*\{(.*?)\}', txt, re.S)
+            if not m:
+                continue
+            return re.findall(r'studio\s+"([^"]+)"', m.group(1))
+        return []
+
+    hat_names = []
     for d in depts:
         ref_hair = hair_out.get(d) or hair_out.get("common")
-        for name in sorted(os.listdir(os.path.join(src, d))):
-            low = name.lower()
-            if not low.endswith(".smd") or not (low.startswith("hat_") or "beret" in low):
+        for name in qc_headwear_entries(d):
+            base_name = os.path.basename(name)
+            if not base_name.lower().endswith(".smd"):
                 continue
+            if not os.path.exists(os.path.join(src, d, base_name)):
+                continue
+            name = base_name
+            low = name.lower()
             sp = os.path.join(src, d, name)
-            tp = os.path.join(out, d, name)
             lines = R.read_smd(sp)
             idx = R.vertex_indices(lines)
             pts = R.positions(lines, idx)
             if not len(pts):
                 continue
+            hat_names.append(name)
+
+            # --- variant A: on the hair ---
             refs = [skull]
             if ref_hair:
                 refs.append(verts(ref_hair))
@@ -222,13 +413,90 @@ def main():
             k = args.headwear_zscale if ("cap" in low or "beret" in low) else 1.0
             xy = args.headwear_beret_xy if "beret" in low else 1.0
             final, st2 = R.transform(wrapped, (0, 0, 0), (xy, xy, k), (0.0, 0.0, zmin))
+            if ref_hair:
+                # measured in the final pose, after the crown is stretched
+                final = clear_hair(final, refs[-1], margin=args.hair_clear_margin,
+                                   cap=args.hair_clear_cap)
+            tp = os.path.join(out, d, name)
             out_lines = R.write_positions(lines, idx, final)
             with open(tp, "w", encoding="utf-8", newline="\n") as fh:
                 fh.write("\n".join(out_lines) + "\n")
-            holder.append({"role": "headwear", "department": d, "file": name,
+            holder.append({"role": "headwear", "variant": "hair", "department": d,
+                           "file": name, "out_path": tp,
                            "sha1_before": sha(sp), "sha1_after": sha(tp),
-                           "out_path": tp, "wrap": st, "zscale": st2,
-                           "zscale_factor": k})
+                           "wrap": st, "zscale": st2, "zscale_factor": k, "xy": xy})
+
+            # --- variant B: on the bare skull ---
+            bw, bst = fit_bald_variant(pts, skull, margin=args.bald_margin,
+                                       pull=args.bald_pull, floor=args.bald_floor)
+            zmin_b = float(bw[:, 2].min())
+            clear = float(bw[:, 2].max() - skull[:, 2].max())
+            # the crown lift exists only to clear the hair; a bare head needs none
+            kb = 1.0
+            if clear < args.bald_crown:
+                span = float(bw[:, 2].max()) - zmin_b
+                kb *= max(1.0, (args.bald_crown + 0.05 - clear) / max(span, 1e-6) + 1.0)
+            bw2, bst2 = R.transform(bw, (0, 0, 0), (1.0, 1.0, kb), (0.0, 0.0, zmin_b))
+            bp = os.path.join(out, d, "bald", name)
+            os.makedirs(os.path.dirname(bp), exist_ok=True)
+            out_lines = R.write_positions(lines, idx, bw2)
+            with open(bp, "w", encoding="utf-8", newline="\n") as fh:
+                fh.write("\n".join(out_lines) + "\n")
+            holder.append({"role": "headwear-bald", "variant": "bald", "department": d,
+                           "file": "bald/" + name, "out_path": bp,
+                           "sha1_before": sha(sp), "sha1_after": sha(bp),
+                           "wrap": bst, "zscale": bst2, "zscale_factor": kb})
+
+    # ---- QC + BODYGROUPS.json: register the bald variants ------------------ #
+    seen = []
+    for name in hat_names:
+        if name not in seen:
+            seen.append(name)
+    for d in depts:
+        for fname in sorted(os.listdir(os.path.join(out, d))):
+            if not fname.lower().endswith(".qc"):
+                continue
+            qp = os.path.join(out, d, fname)
+            txt = open(qp, encoding="utf-8").read()
+            if "bald/hat_" in txt:
+                continue
+            m = re.search(r'(\$bodygroup\s+"headwear"\s*\{)(.*?)(\})', txt, re.S)
+            if not m:
+                continue
+            body = m.group(2)
+            stripped = body.rstrip()
+            tail = body[len(stripped):]
+            extra = "".join('\n studio "bald/%s"' % n for n in seen)
+            txt = txt[:m.start(2)] + stripped + extra + "\n" + txt[m.start(2) + len(body):]
+            open(qp, "w", encoding="utf-8", newline="\n").write(txt)
+            holder.append({"role": "qc-bodygroup", "department": d, "file": fname,
+                           "change": "headwear: +3 entries (bald variants, indices 4..6)"})
+        jp = os.path.join(out, d, "BODYGROUPS.json")
+        if os.path.exists(jp):
+            data = json.load(open(jp, encoding="utf-8"))
+            changed = False
+            for bg in data.get("bodygroups", []):
+                if bg.get("name") != "headwear":
+                    continue
+                have = {st.get("file") for st in bg["states"]}
+                for n in seen:
+                    if "bald/" + n in have:
+                        continue
+                    base = os.path.splitext(n)[0]
+                    label = None
+                    for st in bg["states"]:
+                        if st.get("file") == n:
+                            label = st.get("label")
+                    bg["states"].append({"index": len(bg["states"]),
+                                         "file": "bald/" + n,
+                                         "label": (label + " (bald)") if label else (base + " (bald)")})
+                    changed = True
+            if changed:
+                json.dump(data, open(jp, "w", encoding="utf-8"), indent=2, ensure_ascii=False)
+                open(jp, "a", encoding="utf-8").write("\n")
+                holder.append({"role": "bodygroups-json", "department": d,
+                               "file": "BODYGROUPS.json",
+                               "change": "headwear: +3 states (bald variants, indices 4..6)"})
 
     blob = json.dumps(report, indent=2, ensure_ascii=False)
     if args.report:
