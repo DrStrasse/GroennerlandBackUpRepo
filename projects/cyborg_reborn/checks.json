@@ -1,5 +1,5 @@
 {
-  "triangles": 50236,
+  "triangles": 53292,
   "joints": 47,
   "hulls": 16,
   "hull_triangles": 960,
@@ -24,14 +24,20 @@
     "fists": 1.4210854715202004e-14
   },
   "painted_span_cm": {
-    "shoulders": 127.58,
+    "shoulders": 126.68,
     "thorax": 60.96,
-    "forearm": 24.1
+    "forearm": 24.77
+  },
+  "joint_intervals_cm": {
+    "hip_knee": 49.0,
+    "knee_foot": 61.0,
+    "arm_elbow": 40.0,
+    "elbow_hand": 35.0
   },
   "helmet": {
     "pads_touch_inner_wall": true,
     "liner_through_paint": false,
-    "shell_triangles": 5244,
+    "shell_triangles": 5756,
     "closed_edges": true,
     "convex_rim_plan": true,
     "extent_cm": [
@@ -104,11 +110,11 @@
   },
   "glb": {
     "art_pose_sole_error_cm": {
-      "R_foot": 8.978235470635809e-07,
-      "L_foot": 8.303491672023711e-07
+      "R_foot": 2.125950235409846e-06,
+      "L_foot": 1.4194025865776894e-06
     },
-    "vertices": 65227,
-    "matched_triangles": 50236,
+    "vertices": 64684,
+    "matched_triangles": 53292,
     "max_position_error_cm": 1.2038746604048356e-05
   },
   "pivot_cm": {
@@ -143,14 +149,14 @@
       192.0
     ],
     "R_elbow": [
-      -51.964,
+      -50.788,
       -1.31,
-      149.0
+      152.0
     ],
     "R_hand": [
-      -57.024,
-      -7.71,
-      113.0
+      -54.228,
+      -7.51,
+      117.0
     ],
     "R_hip": [
       -13.0,
@@ -158,14 +164,14 @@
       128.0
     ],
     "R_knee": [
-      -24.92,
-      -1.0,
-      73.0
+      -24.912,
+      -1.16,
+      79.0
     ],
     "R_foot": [
-      -33.144,
-      2.0,
-      16.0
+      -33.992,
+      2.47,
+      18.0
     ],
     "L_arm": [
       39.1,
@@ -173,14 +179,14 @@
       192.0
     ],
     "L_elbow": [
-      51.964,
+      50.788,
       -1.31,
-      149.0
+      152.0
     ],
     "L_hand": [
-      57.024,
-      -7.71,
-      113.0
+      54.228,
+      -7.51,
+      117.0
     ],
     "L_hip": [
       13.0,
@@ -188,14 +194,14 @@
       128.0
     ],
     "L_knee": [
-      24.92,
-      -1.0,
-      73.0
+      24.912,
+      -1.16,
+      79.0
     ],
     "L_foot": [
-      33.144,
-      2.0,
-      16.0
+      33.992,
+      2.47,
+      18.0
     ]
   }
 }

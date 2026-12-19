@@ -1,5 +1,5 @@
 {
-  "chassis_sha256": "16388af4a0ce342e11972008e08e004a7ba9927e8cff6acbb70d552845406f26",
+  "chassis_sha256": "b166de520dc3be31b1a7f0d3ab92bda5fd46ac3f0a9a59c37c2bf11144d59ded",
   "head_motion": {
     "limits_xyz_degrees": {
       "x": [
@@ -26,13 +26,13 @@
   },
   "shell_counts": {
     "pelvis": 50,
-    "lumbar": 101,
+    "lumbar": 103,
     "thorax": 184,
     "neck": 93,
-    "head": 103,
-    "R_arm": 43,
-    "R_elbow": 40,
-    "R_hand": 12,
+    "head": 114,
+    "R_arm": 45,
+    "R_elbow": 56,
+    "R_hand": 23,
     "R_digit0_0": 4,
     "R_digit0_1": 4,
     "R_digit0_2": 5,
@@ -48,12 +48,12 @@
     "R_digit4_0": 4,
     "R_digit4_1": 4,
     "R_digit4_2": 5,
-    "R_hip": 24,
-    "R_knee": 51,
-    "R_foot": 42,
-    "L_arm": 43,
-    "L_elbow": 40,
-    "L_hand": 12,
+    "R_hip": 27,
+    "R_knee": 67,
+    "R_foot": 58,
+    "L_arm": 45,
+    "L_elbow": 56,
+    "L_hand": 23,
     "L_digit0_0": 4,
     "L_digit0_1": 4,
     "L_digit0_2": 5,
@@ -69,9 +69,9 @@
     "L_digit4_0": 4,
     "L_digit4_1": 4,
     "L_digit4_2": 5,
-    "L_hip": 24,
-    "L_knee": 51,
-    "L_foot": 42
+    "L_hip": 27,
+    "L_knee": 67,
+    "L_foot": 58
   },
   "mounted_groups": 47,
   "mount_tolerance_cm": 0.025,
@@ -105,6 +105,14 @@
   "shoulder_lift_samples": 19,
   "shoulder_lift_max_deg": 90,
   "reach_samples": 11,
+  "squat_samples": 11,
+  "knee_flexion_samples": 23,
+  "knee_max_deg": 110,
+  "wrist_flexion_samples": 15,
+  "wrist_range_deg": [
+    -35,
+    35
+  ],
   "finger_curl_samples_per_hand": 11,
   "interdigit_contacts": 0,
   "lumbar_hip_sweep_samples": 17,

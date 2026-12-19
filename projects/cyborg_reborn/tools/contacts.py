@@ -119,9 +119,16 @@ def audit():
     for degrees in range(0, 91, 5):
         lift = posed_mesh({'L_arm':(0,-degrees,0), 'R_arm':(0,degrees,0)})
         assert contacts(lift, main) == adjacent, ('lift',degrees)
+    # Check both sides through the raised knee and wrist pivots. Keep the
+    # full body in each query: a relaxed hand can touch a thigh in a squat.
     for step in range(11):
-        reach = posed_mesh({k:np.array(a)*step/10 for k,a in poses['reach'].items()})
-        assert contacts(reach, main) == adjacent, ('reach',step)
+        for key in ('reach', 'squat'):
+            pose = {k:np.array(a)*step/10 for k,a in poses[key].items()}
+            assert contacts(posed_mesh(pose), main) == adjacent, (key,step)
+    for joint, limits in [('knee', range(0,111,5)), ('hand', range(-35,36,5))]:
+        for degrees in limits:
+            pose = {side+'_'+joint:(degrees,0,0) for side in ('L','R')}
+            assert contacts(posed_mesh(pose), main) == adjacent, (joint,degrees)
     for degrees in [*range(0, 76, 5), 68]:
         squat = posed_mesh({'lumbar':(degrees*13/68,0,0),
                              'L_hip':(-degrees,0,0), 'R_hip':(-degrees,0,0)})
@@ -140,6 +147,8 @@ def audit():
                 head_motion=check_head_motion(names), shell_counts=counts, mounted_groups=len(counts), mount_tolerance_cm=.025,
                 body_groups_excluding_digits=len(main), poses=pose_data,
                 shoulder_lift_samples=19, shoulder_lift_max_deg=90, reach_samples=11,
+                squat_samples=11, knee_flexion_samples=23, knee_max_deg=110,
+                wrist_flexion_samples=15, wrist_range_deg=[-35,35],
                 finger_curl_samples_per_hand=11, interdigit_contacts=0,
                 lumbar_hip_sweep_samples=17, lumbar_hip_sweep_max_deg=75,
                 limits='Surface contacts only. No palm depth, joint depth or VPhysics.')

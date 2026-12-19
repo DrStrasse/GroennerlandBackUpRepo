@@ -2,11 +2,11 @@
 from scipy.spatial.transform import Rotation
 
 # Relative XYZ angles in degrees in the modelling basis (Z up).
-angles={'pelvis':(0,-3.634569,0),'lumbar':(0,3.634569,0),'thorax':(-3,1,3),'head':(4,0,-6),
-        'R_arm':(9,4,-5),'R_elbow':(-11,-2,0),'R_hand':(-1,-10,3),
-        'L_arm':(-2,-1,7),'L_elbow':(-4,1,0),'L_hand':(1,6,-5),
-        'R_hip':(-5,6.2,1),'L_hip':(2,6.2,-4),
-        'R_knee':(6,0,0),'L_knee':(3,0,0)}
+angles={'pelvis':(0,-4.15522352,0),'lumbar':(0,4.15522352,0),'thorax':(-3,1,3),'head':(4,0,-6),
+        'R_arm':(9,4,-5),'R_elbow':(-10,-3,0),'R_hand':(-1,-10,3),
+        'L_arm':(-1,-2.2,7),'L_elbow':(-4,0,-2),'L_hand':(1,6,-5),
+        'R_hip':(-8,7.4,1),'L_hip':(4,7.4,-4),
+        'R_knee':(9,0,0),'L_knee':(4,0,0)}
 
 def rotations():
     result={name:Rotation.from_euler('xyz',a,degrees=True) for name,a in angles.items()}

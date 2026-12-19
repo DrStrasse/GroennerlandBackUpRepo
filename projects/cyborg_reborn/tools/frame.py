@@ -86,7 +86,10 @@ def box(mat,x,y,z,w,d,h,cut=.16):
     a,b=w/2,d/2;k=min(a,b)*cut
     ring=np.array([[-a+k,-b],[a-k,-b],[a,-b+k],[a,b-k],[a-k,b],[-a+k,b],[-a,b-k],[-a,-b+k]])
     e=min(.45,h*.15,a*.25,b*.25)
-    add(mat,[[(x+i*s,y+j*s,z+t) for i,j in ring] for t,s in [(-h/2,.92),(-h/2+e,1),(h/2-e,1),(h/2,.92)]])
+    levels=[(-h/2,.92),(-h/2+e,1),(h/2-e,1),(h/2,.92)]
+    if mat!=paint and (h<=4 or d<=8):
+        levels=[(-h/2,1),(h/2,1)]
+    add(mat,[[(x+i*s,y+j*s,z+t) for i,j in ring] for t,s in levels])
 
 def bolt(x,y,z,r=.7):
     for mat,dy,rad in [(iron,0,r),(steel,-.26,.73*r),(gasket,-.42,.37*r)]:tube(mat,(x,y+dy+(.56 if mat==iron else .1),z),(x,y+dy-.28,z),rad,6)
@@ -108,7 +111,7 @@ def form(mat, rows, n=12, power=.77, slope=0):
             u,v=[np.sign(q)*abs(q)**power for q in (sin(a),-cos(a))]
             ring.append((x+w*u,y+d*v,z+slope*v+(tilt[0] if tilt else 0)*u))
         rings.append(ring)
-    add(mat,rings)
+    add(mat,rings,mat in (iron,gasket))
 
 
 def shaft(mat,a,b,r,n=10):
@@ -169,7 +172,7 @@ for i in range(4):
 for s in (-1,1):
     for y in [-1,5]:
         tube(steel,(s*12,y,116),(s*17,y,147),1.45);shaft(iron,(s*13.7,y,126),(s*17,y,147),2.35)
-    conduit([(s*13,-5,119.8),(s*17,-5,125),(s*17.4,-5,138),(s*20,-4,146)])
+    conduit([(s*13,-4,121.35),(s*17,-5,125),(s*17.4,-5,138),(s*20,-4,146)])
     pivot(s*12,0,126,4.8,s)
 joint('thorax','lumbar',(0,0,143),((0,0,163),(46,29,37)))
 form(iron,[(141,0,0,15,11),(150,0,0,21,14),(170,0,0,24,15),(181,0,0,17,12)])
@@ -275,47 +278,77 @@ for s,side in [(-1,'R'),(1,'L')]:
     # Outboard split sleeve locks the paired upper-arm piston rods.
     form(iron,[(138.5,s*48.1,0,1.32,4.93),(140,s*48.15,0,1.84,5.35),
                (147.5,s*47.85,0,1.91,5.44),(149.4,s*47.42,0,1.46,5.07)],8,.69)
+    for z in (141.2,146.7):
+        tube(steel,(s*49.3,-4.36,z),(s*49.3,4.36,z),.51,8)
     for z in (139,147):bolt(s*42,-10.08,z,.58)
     joint(elbow,arm,(s*42,-1,130),((s*44,-3,116),(14,15,29)))
     pivot(s*42,-1,130,7.1,s)
+    # Both faces of the elbow are visible in the reference stance.
+    for mat,r,a,b in [(iron,5.69,6.51,7.11),(steel,4.18,7.05,7.43),
+                      (bronze,3.34,7.4,7.59),(gasket,2.61,7.55,7.72)]:
+        tube(mat,(s*(42-a),-1,130),(s*(42-b),-1,130),r,12)
     tube(iron,(s*42,-1,130),(s*46,-6,99),6.2)
     form(paint,[(102,s*46,-7,6.85,7.4),(112,s*45,-6,8.63,8.91),(118,s*44,-5,9.31,9.72),
                 (123,s*43,-4,8.42,9.21),(126,s*43,-4,7.64,8.3)],10,.81)
     # Stepped cuff retaining the twin actuators under the elbow.
     form(iron,[(124,s*43,-4,7.96,8.65),(126.7,s*43,-4,7.39,8.09)],10,.81)
+    # Staggered vambrace over the extensor rail; leave the inside clear.
+    form(paint,[(105,s*51,-7,1.68,4.08),(109,s*52,-6,2.5,5.84),
+                (117,s*52,-4,2.54,6.1),(121,s*50,-3,2.02,4.68)],8,.76)
     for y in (-5,3):
         shaft(steel,(s*51,y-2,102),(s*50,y-1,121),1.15)
         shaft(iron,(s*51,y-2,108),(s*50,y-1,118),1.87)
+    # Split rim at the wrist. The upper cuff follows the forearm, not the hand.
+    form(gasket,[(102,s*46,-6.44,7.03,8.19),(103.16,s*46,-6.44,7.11,8.24)],10)
+    for y in (-7,-2):
+        tube(steel,(s*53.6,y,114),(s*54.77,y,114),.96,8)
+        tube(gasket,(s*54.68,y,114),(s*54.93,y,114),.55,6)
+    # Groove and latch on the radial side of the gauntlet.
+    shaft(iron,(s*51.8,-10.41,107),(s*52.47,-9.06,118),.89,8)
+    tube(steel,(s*51.88,-10.3,108),(s*52.01,-10.18,110),1.09,8)
     for z in [106,120]:bolt(s*46,-14.15,z,.65)
     form(iron,[(98,s*46,-6,6.1,7),(102,s*46,-6,6.7,7.5)])
     form(paint,[(99,s*46,-6,6.8,7.8),(102,s*46,-6,7,8)])
+    form(steel,[(98.37,s*46,-6,6.82,7.77),(99.26,s*46,-6,6.89,7.92)],10)
+    for r,offset,mat in [(2.42,6.41,iron),(1.49,7.03,steel),(.93,7.3,gasket)]:
+        tube(mat,(s*(46+offset-.97),-6,100.6),(s*(46+offset),-6,100.6),r,10)
     joint(hand,elbow,(s*46,-6,98),((s*46,-6,92),(9,13,12)))
     stack((s*46,-6,94),(s*46,-6,99),5.35,3)
     form(iron,[(86,s*46,-6,4,7),(92,s*46,-6,4.2,7.3),(96,s*46,-6,3.6,5.9)],10)
     form(paint,[(86,s*49,-6,2.1,7),(93,s*49,-6,2.4,7),(96,s*49,-6,1.7,5.4)],8)
+    for j in (-1,0,1):
+        tube(gasket,(s*51.12,-6+j*3.25,87),(s*51.32,-6+j*3.25,92.7),.47,6)
+    for j in range(4):
+        tube(iron,(s*48.45,-10.8+j*3.25,86.75),(s*50.52,-10.8+j*3.25,86.75),1.39,8)
+        tube(steel,(s*50.39,-10.8+j*3.25,86.75),(s*50.76,-10.8+j*3.25,86.75),.78,8)
     for j in range(5):
         parent=hand;start=np.array([s*46,-10.8+j*3.25,87.]) if j<4 else np.array([s*45,-12,94])
         for k in range(3):
             finger=f'{side}_digit{j}_{k}';joint(finger,parent,start);parent=finger
-            step=[(-.32,-4.25),(-2.05,-2.82),(-2.55,-.85)][k]
+            step=[(-.22,-4.32),(-1.72,-3.26),(-2.66,-1.39)][k]
             end=start+np.array([s*step[0],0,step[1]])*[1,1,1.0-j*.045] if j<4 else start+[-s*2,-2+k,-3.2]
             tube(iron,start+[0,-1.55,0],start+[0,1.55,0],1.5,6)
             # Chamfered digit housings, flexible joints, capped distal phalanges.
             axis=end-start
             shaft(iron,start+.08*axis,end,1.38-.09*k,6)
             tube(gasket,start,start+.29*axis,1.44-.09*k,6)
-            tube(steel,start+.3*axis,start+.39*axis,1.41-.09*k,6)
-            if k==2:tube(iron,end-.06*axis,end+.18*axis,1.16,8,.78)
+            tube(steel,start+.3*axis,start+.445*axis,1.445-.09*k,6)
+            if k==2:tube(steel,end-.06*axis,end+.18*axis,1.16,8,.78)
             start=end
     hip=side+'_hip';knee=side+'_knee';foot=side+'_foot'
     joint(hip,'pelvis',(s*13,0,108),((s*15,0,85),(19,20,44)))
-    stack((s*17,-1,61),(s*13,0,107),9.55,11)
+    stack((s*17,-1,61),(s*13,0,104.85),9.55,11)
+    # Shallow oblique rim under the hip casting, with room for the bellows.
+    form(iron,[(97,s*14,0,11.48,11.81,3*s),(100,s*14,0,10.72,11.35,3*s)],10,.85)
     # High-cut thighs leave a clear gap around the pelvis and the knee wheel.
-    form(paint,[(63.8,s*17,-1,9.5,10.3,-2*s),(68,s*17,-1,11,11.7,-2*s),
-                (87,s*15,0,12.9,13.2),(98,s*14,0,11.8,12,3*s),(102,s*14,0,9,10,3*s)],12,.86)
+    form(paint,[(64.65,s*17,-1,9.8,10.6,-3*s),(68,s*17,-1,11.34,12.25,-2.8*s),
+                (85,s*15,0,13.43,13.57),(96,s*14,0,12.2,12.2,3*s),(100,s*14,0,10,10.4,3*s)],12,.86)
     form(iron,[(69,s*26,0,1,5),(75,s*26,0,2.7,8),(98,s*24,0,2.4,8)],8)
     form(paint,[(71,s*27,0,1,4),(78,s*28,0,1.5,6),(96,s*26,0,1.8,7),(98,s*25,0,1,6)],8)
-    for z in (72,92):bolt(s*20,-11.95 if z==72 else -11.65,z,.64)
+    # Recessed rail along the outside of the thigh and its exposed return.
+    tube(steel,(s*28,-6,77),(s*26,-6,97),.84,8)
+    tube(iron,(s*27.58,-6,81),(s*26.8,-6,90),1.33,8)
+    for z in (72,92):bolt(s*20,-12.39 if z==72 else -11.65,z,.64)
     for z in (63.15,64.35,65.55):
         form(gasket,[(z,s*17,-1,9.75,10.7,-2*s),(z+.68,s*17,-1,9.8,10.9,-2*s)],12,.86)
     joint(knee,hip,(s*17,-1,56),((s*18,1,37),(17,18,40)))
@@ -326,26 +359,51 @@ for s,side in [(-1,'R'),(1,'L')]:
         tube(mat,(s*(17-offset+.6),-1,56),(s*(17-offset),-1,56),r,16)
     for _,faces in parts[knee][start:]:
         for vertices,normals,_ in faces:
-            vertices[:,2]=56+(vertices[:,2]-56)*1.15*42/57
-            normals[:,2]*=57/(42*1.15)
+            vertices[:,2]=56+(vertices[:,2]-56)*1.21*42/61
+            normals[:,2]*=61/(42*1.21)
 
     tube(iron,(s*17,-1,56),(s*19,2,14),6.9,16)
     for j in [-1,1]:
         shaft(steel,(s*18+6*j,7,16),(s*17+7*j,9,44),1.4)
         shaft(iron,(s*18+6*j,7,30),(s*17+7*j,9,44),2.13)
-    form(paint,[(17,19*s,1,7,8),(19,19*s,1,7.6,9),(28,19*s,0,7.4,9.5),
-                (38,18*s,-1,10.9,12.5),(45,17*s,-1,10.5,12),(49,17*s,-1,9.6,11)],10,.82)
+    # Rear calf tapers towards the ankle. Separate folded greave in front;
+    # its outer edge sweeps up to the lateral cylinder, not a full cylinder.
+    form(paint,[(17,19*s,1,7.22,8.36),(19,19*s,1,7.95,9.16),
+                (27,19*s,1,7.79,9.31),(35,18*s,1,10.54,12.27),
+                (43,17*s,0,11.24,12.65),(48.2,17*s,0,9.52,11.04)],10,.83)
+    def greave(z,x,y,w,tilt):
+        return [(s*(x+w*a),y+b,z+a*tilt+rise) for a,b,rise in
+                [(-.92,4.1,.4),(-.57,.96,0),(.1,0,0),(.76,1.65,.25),
+                 (1,4.96,1.18),(.61,7.19,.5),(-.77,7,.45)][::s]]
+    add(paint,[greave(*row) for row in [(17.1,19,-9.69,7.4,1.32),
+               (18.35,19,-10.04,7.54,1.28),(29,18.8,-11.3,7.2,.34),
+               (39,17.83,-14.42,9.76,-1.18),(47.9,17,-13.49,9.25,-1.74),
+               (48.7,17,-13.03,8.72,-1.82)]])
+    add(iron,[greave(16.56,19,-9.7,7.4,1.3),greave(17.6,19,-9.8,7.45,1.3)])
     form(iron,[(45,17*s,-1,9.3,11),(50,17*s,-1,8.2,10)])
     shaft(steel,(s*24,0,17),(s*28,0,38),1.36)
     shaft(iron,(s*26,0,27),(s*28,0,38),2.06)
-    for z in (20,43):bolt(s*22,-(7.35 if z==20 else 12.1),z,.72)
+    for z in (20,43):bolt(s*22,-(9.45 if z==20 else 13.04),z,.72)
+    # Raised seam and two countersunk inspection plugs on the outer greave.
+    tube(iron,(s*24.19,-9.64,29.6),(s*25.26,-12.68,39.1),.35,6)
+    tube(iron,(s*25.26,-12.68,39.1),(s*23.55,-11.84,46.15),.35,6)
+    for x,y,z in [(23.6,-10.23,31.5),(24.3,-12.84,40.75)]:
+        tube(steel,(s*x,y+1.46,z),(s*x,y-.19,z),.77,8)
+        tube(gasket,(s*x,y-.17,z),(s*x,y-.33,z),.51,6)
+    # Two halves of the calf are joined by an outboard stepped cleat.
+    form(iron,[(32,27.53*s,-4.01,1.69,3.75),(34,28.04*s,-3.95,2.12,4.15),
+               (41.4,27.81*s,-4.1,2.02,4.56),(43,27.16*s,-4.26,1.53,4.1)],8,.72)
+    # Split sleeve and piston along the outside edge of the calf.
+    shaft(steel,(s*26.1,-4.85,18),(s*28.12,-6.01,42),.94,8)
+    shaft(iron,(s*27.14,-5.62,31),(s*28.22,-6.12,43),1.71,8)
+    tube(bronze,(s*27.15,-5.68,32),(s*27.21,-5.74,33),1.82,8)
     form(iron,[(16.3,19*s,1,7.3,8.4),(17.6,19*s,1,7.36,8.6)],10,.82)
     joint(foot,knee,(s*19,2,14),((s*19,-6,8),(19,32,14)))
     pivot(s*19,1,13,7,s)
     form(gasket,[(.9,19*s,-6,9.4,18),(2,19*s,-6,10,18.5),(5,19*s,-6,10,18)],12,.56)
     for y in range(-21,12,5):box(iron,s*19,y,1.6,19.7 if y>-20 else 17,4,3.2,.6)
     form(iron,[(4,s*19,-6,10,18),(7,s*19,-6,9.6,17),(13,s*19,0,8.2,12)],12,.62)
-    for y,z,w in [(-17,7,9.1),(-10,10,9.4),(-4,14,9.6)]:
+    for y,z,w in [(-17.55,7.15,9.46),(-11.22,10.87,9.76),(-5.25,14.92,9.85)]:
         form(paint,[(z-2,19*s,y,w,7),(z+2,19*s,y,w-.3,6.4),(z+4,19*s,y+1,w-2,5.7)],12,.72,2.1)
         form(iron,[(z-2.45,19*s,y,w+.05,7.15),(z-1.63,19*s,y,w+.08,7.15)],12,.72,2.1)
     for j in [-1,0,1]:box(iron,s*19+j*5.6,-22+abs(j),4.5,5,5,4.8,.66)
@@ -354,6 +412,11 @@ for s,side in [(-1,'R'),(1,'L')]:
     current=knee
     form(iron,[(49,17*s,-6.1,4,2.2),(52,17*s,-7.9,5.4,2.45),
                 (59,17*s,-7.9,5.4,2.45),(62,17*s,-6.3,4.6,2)],8,.68)
+    # Exposed brushed knee shield over a dark flexible boot.
+    form(steel,[(51.65,s*17,-9.3,3.09,1.11),(53,s*17,-9.4,3.8,1.32),
+                (59.96,s*17,-9.35,3.84,1.33),(61.1,s*17,-9.09,3.3,1.14)],8,.63)
+    for z in (53.4,56.1,58.8):
+        tube(gasket,(s*14,-10.61,z),(s*20,-10.61,z),.33,6)
     for j in [-1,1]:
         bolt(s*17+3.6*j,-10.1,58.7,.54)
         tube(iron,(s*17+5.1*j,-8,49),(s*17+5.1*j,-8,61),.51,8)
@@ -362,12 +425,26 @@ for s,side in [(-1,'R'),(1,'L')]:
         tube(steel,(s*28.1,2,z),(s*29.3,2,z),1.38,8)
     # Distinct articulated boot cuffs, with a dark reveal above each plate.
     current=foot
-    for y,z,w in [(-17,7,9.1),(-10,10,9.4),(-4,14,9.6)]:
+    for y,z,w in [(-17.55,7.15,9.46),(-11.22,10.87,9.76),(-5.25,14.92,9.85)]:
         form(gasket,[(z+2.61,19*s,y+.46,w-1,6.28),(z+3.15,19*s,y+.69,w-1.42,6.15)],12,.72,2.1)
     for j in (-1,1):
         tube(iron,(s*19+6*j,-21,3),(s*19+6*j,-9,13.4),.58,8)
     box(iron,19*s,-20,9.8,5,5.6,2.4,.65)
     box(steel,19*s,-21,10.5,3,2,1.65)
+    # Three recessed transverse hinge gaps between the stepped toe plates.
+    for y,z in [(-22.2,10.1),(-16.44,12.53),(-10.61,16.48)]:
+        for j in (-1,1):
+            tube(gasket,(s*19,y,z),(s*19+6*j,y+.72,z-.87),.47,8)
+    # Heel bumper and the dark hinge between sole and overlapping instep.
+    form(iron,[(5,19*s,9,8.67,3.45),(8.67,19*s,9,8.41,3.17),
+               (11.27,19*s,8,7.21,2.43)],8,.59)
+    for x in (-5,5):tube(steel,(19*s+x,11,7),(19*s+x,12.5,7),1.03,8)
+    # The ankle disc stays visible outside the overlapping instep plates.
+    for mat,a,b,r in [(iron,7.8,9.35,5.28),(steel,9.25,9.95,4.13),
+                      (gasket,9.86,10.17,3.52),(iron,10.1,10.43,2.94)]:
+        tube(mat,(s*(19+a),1,13),(s*(19+b),1,13),r,12)
+    for y,z in [(-21,10.34),(-15.44,13.38),(-9.85,17.31)]:
+        tube(iron,(s*16.9,y,z),(s*21.1,y,z),.67,8)
     current=elbow
     for j in (-1,1):
         conduit([(42*s+j*3,-4,136),(42*s+j*3,-7.7,132),(42*s+j*3,-7.8,128),(42*s+j*3,-6,123)],.85)
@@ -416,14 +493,14 @@ reprofile('thorax',(0,0,143),(0,0,163),(1.216,1.19,1))
 reprofile('neck',(0,0,176),(0,-.3,201),(1,1,.90))
 reprofile('head',(0,0,186),(0,-1.5,210),(.91,.97,22.55/26),pitch=.252)
 for s,side in [(-1,'R'),(1,'L')]:
-    reprofile(side+'_hip',(s*13,0,108),(s*13,0,128),(1.095,1.1,55/52),-s*.145)
-    reprofile(side+'_knee',(s*17,-1,56),(s*24.92,-1,73),(1.13,1.15,57/42),-s*.142)
-    reprofile(side+'_foot',(s*19,2,14),(s*33.144,2,16),(1.08,1.12,16/14),yaw=s*.49)
-    reprofile(side+'_arm',(s*33,0,172),(s*39.1,0,192),(1.21,1.31,43/42),-s*.047)
-    reprofile(side+'_elbow',(s*42,-1,130),(s*51.964,-1.31,149),(1.265,1.28,36/32))
+    reprofile(side+'_hip',(s*13,0,108),(s*13,0,128),(1.132,1.16,49/52),-s*.142)
+    reprofile(side+'_knee',(s*17,-1,56),(s*24.912,-1.16,79),(1.18,1.21,61/42),-s*.16)
+    reprofile(side+'_foot',(s*19,2,14),(s*33.992,2.47,18),(1.14,1.15,18/14),yaw=s*.39)
+    reprofile(side+'_arm',(s*33,0,172),(s*39.1,0,192),(1.21,1.31,40/42),-s*.019)
+    reprofile(side+'_elbow',(s*42,-1,130),(s*50.788,-1.31,152),(1.26,1.24,35/32),s*.05)
     for name in bones:
         if name==side+'_hand' or name.startswith(side+'_digit'):
-            reprofile(name,(s*46,-6,98),(s*57.024,-7.71,113),(1.18,1.21,1.18),s*.14)
+            reprofile(name,(s*46,-6,98),(s*54.228,-7.51,117),(1.2,1.25,1.245),s*.098)
 
 current='head'
 # R09. The optical bench sits behind the rolled upper edge of the mask.

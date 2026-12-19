@@ -100,6 +100,13 @@ def bake():
     radius=(x/rx)**2+((hy+4.1)/ry)**2
     rim=(radius>.95)&head&(abs(hz-lip)<.31)
     impacts[rim]+=1.65
+    # The exposed rolled edge and shoulder pick up fine longitudinal wear.
+    # Keep the scuffs in model space, including across UV chart boundaries.
+    shoulder=head & (abs(hz-222.1-.06*(hy+4.1))<.18)
+    impacts[shoulder]+=.63
+    exposed=(z<100)|((abs(x)>46)&(z<165))
+    impacts+=exposed*edge*.48
+    scrape=np.maximum(scrape,.88*((edge>.57)&(streak>.67)&(fleck>-.2)))
     bare=np.maximum(np.clip((impacts-1.96)*2,0,1),scrape)
     primer=np.clip((impacts-1.64)*2,0,1);logo=markings(x,y,z)
     dirt=oil*4+streak*3+fleck*4+grain*4+edge*17

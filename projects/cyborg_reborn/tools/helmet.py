@@ -39,7 +39,9 @@ def build(group, charts, paint, iron, gasket, tube):
         vertical = f-.03*transition*f*(1-f)
         ring[:,2] = lip[:,2]+vertical*(waist[:,2]-lip[:,2])
         outer.append(ring)
-    outer.append(waist)
+    # Pressed transition at the base of the crown. Two close support rings
+    # catch grazing light without a painted-on horizontal stripe.
+    outer.extend([oval(221.72,14.23,16.37),waist,oval(222.17,13.95,16.12)])
     # The crown rolls over the shoulder of the pressing, with no seam.
     for z,a,b in [(222.38,13.82,16.02),(224.05,13.62,15.84),
                   (226,13.39,15.58),(228,12.93,15.08),(229.8,11.99,14.14),
@@ -79,8 +81,8 @@ def build(group, charts, paint, iron, gasket, tube):
                     faces.append((p[r,k%count],n[r,k%count],xy))
         group.append((mat,faces))
         if mat==paint:charts.append(faces)
-    strip(paint,outer[:11],normals[:11],1.95)
-    strip(paint,outer[10:],normals[10:],1.95)
+    strip(paint,outer[:13],normals[:13],1.95)
+    strip(paint,outer[12:],normals[12:],1.95)
     strip(iron,bead,normal(bead))
     strip(gasket,inner[::-1],-normals[::-1])
     for mat,ring,direction in [(paint,outer[-1],1),(gasket,inner[-1],-1)]:
@@ -93,7 +95,7 @@ def build(group, charts, paint, iron, gasket, tube):
     # Liner split pins and two pressed ventilation bosses sit on actual
     # surface samples; no free-floating decals or extruded slots.
     for row,index,vent in [(7,23,False),(7,41,False),(7,0,False),(9,16,True),(9,48,True)]:
-        p=outer[row,index];axis=normals[row,index]
+        p=outer[row+2,index];axis=normals[row+2,index]
         def disc(mat,start,end,radius,tip):
             tube(mat,p+start*axis,p+end*axis,radius,16,tip)
         if vent:
@@ -105,7 +107,15 @@ def build(group, charts, paint, iron, gasket, tube):
                            [(-.14,1.06),(.14,.86),(.32,.74),(.37,.63),(.33,.51),(.03,.47)]])
             strip(iron,wall,normal(wall))
             disc(gasket,-.09,.06,.58,.55)
+            # Narrow nickel liner visible down the dark throat.
+            collar=np.array([p+axis*h+circle*r for h,r in
+                             [(.054,.48),(.13,.49),(.14,.395),(.055,.38)]])
+            strip(iron,collar,normal(collar))
         else:
             disc(gasket,-.17,.08,.9,.86)
-            disc(iron,.075,.28,.83,.69)
-            disc(iron,.28,.39,.69,.38)
+            disc(iron,.075,.20,.83,.76)
+            disc(gasket,.18,.225,.66,.62)
+            disc(iron,.22,.36,.59,.51)
+            tangent=unit(np.cross(axis,[0.,0.,1.]))
+            center=p+.346*axis
+            tube(gasket,center-.34*tangent,center+.34*tangent,.083,6)

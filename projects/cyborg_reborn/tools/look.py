@@ -18,7 +18,8 @@ if shell_only:
         for p,n,_ in faces:
             p[:]=unpitch.apply(p-[0,-2.45,213.75])+[0,-1.5,210]
             n[:]=unpitch.apply(n)
-if portrait or shell_only or 'shoulders' in sys.argv[6:]:height=width
+detail=next((key for key in ('legs','gauntlet','boot') if key in sys.argv[6:]),None)
+if portrait or shell_only or detail or 'shoulders' in sys.argv[6:]:height=width
 if portrait and 'tilt' in sys.argv[6:]:
     # Optional pose study: rotate only the head about its actual joint.
     from scipy.spatial.transform import Rotation
@@ -73,6 +74,12 @@ if portrait:
 if 'shoulders' in sys.argv[6:]:
     eye=[235*sin(a),-235*cos(a),154]
     scene['camera'].update(fov=37,to_world=T.look_at(origin=eye,target=[0,0,167],up=[0,0,1]))
+if detail:
+    center,span={'legs':([0,-3,62],168),'gauntlet':([-51,-5,130],112),
+                 'boot':([-33,-8,34],106)}[detail]
+    eye=np.array(center)+[212*sin(a),-212*cos(a),24]
+    scene['camera'].update(fov=2*np.degrees(np.arctan(span/424)),
+                           to_world=T.look_at(origin=eye,target=center,up=[0,0,1]))
 if 'studio' in sys.argv[6:]:
     # Grazing softboxes separate the dark cheek plates, shoulder bearings and
     # boot edges from the cyclorama. No lights or backdrops enter the asset.

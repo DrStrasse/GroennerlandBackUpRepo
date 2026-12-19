@@ -231,7 +231,7 @@ for i,(_,name,parent) in enumerate(nodes):
     pivots[name]=bind[i,1:4]*2.54+(pivots[nodes[int(parent)][1]] if int(parent)>=0 else 0)
 assert np.isclose(report['height_cm'],237.811,atol=.01)
 for side in ('R','L'):
-    for suffix,z in [('hip',128),('knee',73),('foot',16),('arm',192),('elbow',149),('hand',113)]:
+    for suffix,z in [('hip',128),('knee',79),('foot',18),('arm',192),('elbow',152),('hand',117)]:
         assert np.isclose(pivots[side+'_'+suffix][2],z)
     feet=v[idx==next(i for i,row in enumerate(nodes) if row[1]==side+'_foot')]
     assert abs(feet[:,:,2].min())<1e-5
@@ -248,6 +248,12 @@ widths=dict(shoulders=armour_width('L_arm','R_arm'),thorax=armour_width('thorax'
 assert widths['forearm']==armour_width('R_elbow')
 assert widths['shoulders']>125 and widths['thorax']>60 and widths['forearm']>23
 report['painted_span_cm']=widths
+# Compare vertical joint intervals, not the diagonal Euclidean bone lengths.
+report['joint_intervals_cm']={}
+for proximal,distal in [('hip','knee'),('knee','foot'),('arm','elbow'),('elbow','hand')]:
+    lengths=[pivots[side+'_'+proximal][2]-pivots[side+'_'+distal][2] for side in 'LR']
+    assert np.isclose(*lengths) and min(lengths)>0
+    report['joint_intervals_cm'][proximal+'_'+distal]=round(float(lengths[0]),3)
 report['helmet']=verify_helmet()
 report['sightlines']=verify_sightlines()
 report['glb']=verify_glb()
