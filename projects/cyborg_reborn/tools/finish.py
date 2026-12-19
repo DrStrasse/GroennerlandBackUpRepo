@@ -1,5 +1,6 @@
 from pathlib import Path
 import numpy as np
+from helmet import edge_height
 from PIL import Image,ImageDraw
 
 root=Path(__file__).resolve().parents[1]
@@ -75,6 +76,10 @@ def bake():
         return nd.map_coordinates(rng.normal(size=(64,64,64)).astype('f'),np.moveaxis(xyz,2,0)/period+20,order=1,mode='grid-wrap')
     grain=field(size);fleck=field(880);streak=field(290);oil=field(45)
     mask=volume(9)*1.2+volume(5.8)*.53+volume(2)*.19+volume(.8)*.09+grain*.023
+    # Finer mottling on the helmet. Independent RNG so body wear stays stable.
+    head=(z>204)&(abs(x)<17)
+    cloud=np.random.default_rng(840).normal(size=(64,64,64)).astype('f')
+    mask[head]=mask[head]*.57-.12+nd.map_coordinates(cloud,xyz[head].T/3.8,order=1,mode='grid-wrap')*.92
     labels=np.digitize(mask,[-.58,.05,.66]);chips=fleck*.48+grain*.44+streak*.52+oil*.21
     scratch=Image.new('L',shape);draw=ImageDraw.Draw(scratch)
     for i in range(1900):
@@ -82,6 +87,12 @@ def bake():
         draw.line((sx,sy,sx+np.cos(a)*k,sy+np.sin(a)*k),int(rng.uniform(48,214)))
     scrape=np.array(scratch,dtype='f')/255
     impacts=chips+edge*1.62+np.clip((32-z)/41,0,.39)
+    # Exposed bead and the crease at the base of the pressed crown.
+    c=np.clip(-(y+4.1)/19.6,-1,1)
+    lip=edge_height(c)
+    radius=(x/15.65)**2+((y+4.1)/19.6)**2
+    rim=(radius>.95)&head&(abs(z-lip)<.31)
+    impacts[rim]+=1.65
     bare=np.maximum(np.clip((impacts-1.96)*2,0,1),scrape)
     primer=np.clip((impacts-1.64)*2,0,1);logo=markings(x,y,z)
     dirt=oil*4+streak*3+fleck*4+grain*4+edge*17
@@ -110,6 +121,8 @@ def bake():
         # Dark return under the front shield; leave adjacent arm plates alone.
         bevel=(abs(x)<23)&(y<-13)&(z>171)&(z<180+abs(x)/23)
         paint[bevel]*=.69
+        crease=head&(abs(z-220.7-.06*(y+4.1))<.088)
+        paint[crease]*=.63
         paint+=logo[:,:,None]*(220-paint)
         paint+=wear*primer[:,:,None]*(np.array([95,78,61],dtype='f')-paint)
         paint+=wear*bare[:,:,None]*((153+15*grain)[:,:,None]-paint)

@@ -1,9 +1,9 @@
 {
-  "triangles": 36596,
+  "triangles": 42748,
   "joints": 47,
   "hulls": 16,
   "hull_triangles": 960,
-  "height_cm": 233.6583,
+  "height_cm": 235.122,
   "materials": 12,
   "skins": [
     "woodland",
@@ -23,13 +23,24 @@
     "reach": 2.842170943040401e-14,
     "fists": 1.554312234475219e-14
   },
+  "helmet": {
+    "shell_triangles": 5244,
+    "closed_edges": true,
+    "extent_cm": [
+      31.508,
+      39.548,
+      23.661
+    ],
+    "peak_above_nape_cm": 5.632,
+    "optics_crossing": false
+  },
   "glb": {
     "art_pose_sole_error_cm": {
       "R_foot": 8.978235470635809e-07,
       "L_foot": 8.303491672023711e-07
     },
-    "vertices": 59283,
-    "matched_triangles": 36596,
+    "vertices": 62627,
+    "matched_triangles": 42748,
     "max_position_error_cm": 1.2027694822336343e-05
   },
   "pivot_cm": {

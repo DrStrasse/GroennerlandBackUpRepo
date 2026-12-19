@@ -1,5 +1,6 @@
 """GR-07. Centimetres; +Z up, -Y forward. Each part belongs to one joint."""
 import numpy as np
+import helmet
 from math import pi, sin, cos
 from collections import defaultdict
 
@@ -203,9 +204,9 @@ joint('neck','thorax',(0,0,176))
 tube(iron,(0,0,174),(0,0,190),8);ribs(0,0,177,9,1.7,6)
 for s in [-1,1]:
     for y in [-4,3]:tube(steel,(s*10,y,175),(s*6,y,189),1.25)
-joint('head','neck',(0,0,186),((0,-1,197),(21,24,23)))
+joint('head','neck',(0,0,186),((0,-.6,199),(26,32,31)))
 # R02: angular mandible tapering into a broad chin. No protruding binoculars.
-shell(iron,0,-1,[(183,6,8),(188,9,11),(194,11,12),(204,10,11),(210,6,7)],16)
+shell(iron,0,-1,[(183,6,8),(188,9,11),(194,10.45,11.5),(204,9,10),(210,6,7)],16)
 for mat,offset in [(gasket,.6),(iron,0)]:
     sections=[]
     for z,width,front,drop in [(183,5.6,-13.8,1),(184,6.4,-15.3,1),
@@ -214,33 +215,45 @@ for mat,offset in [(gasket,.6),(iron,0)]:
                          [(0,0),(.53,.85),(1,7),(.88,13),(-.88,13),(-1,7),(-.53,.85)]])
     add(mat,sections)
 # Recessed wraparound smoke glass between a lower metal lip and helmet brow.
-for mat,z0,z1,dy in [(iron,194.5,195.3,-.5),(glass,195.25,199.4,0),(iron,199,200,-.85)]:
-    add(mat,[[(x,y+dy,z+.085*abs(x)) for x,y in [(0,-15.7),(7,-15),(11,-10),
-              (10,-6),(-10,-6),(-11,-10),(-7,-15)]] for z in (z0,z1)])
+for mat,z0,z1,dy in [(iron,194.5,195.3,-.5),(glass,195.25,199.3,0),(iron,199.28,199.8,-.25)]:
+    add(mat,[[(x,y+dy,z+.085*abs(x)) for x,y in [(0,-15.7),(7,-15),(10.35,-9.7),
+              (10,-6),(-10,-6),(-10.35,-9.7),(-7,-15)]] for z in (z0,z1)])
 for s in (-1,1):
     hub(s*7.5,-1,195,4.7,s)
-    for material,r,depth in [(iron,1.25,-15.2),(bronze,1,-15.48),(glass,.8,-15.67),(amber,.46,-15.88)]:
-        tube(material,(s*5.7,depth+.25,197.3),(s*5.7,depth-.18,197.3),r,12)
+    for material,r,depth in [(gasket,1.79,-15.16),(steel,1.48,-15.38),(iron,1.34,-15.56),(bronze,1.02,-15.69),(glass,.8,-15.87),(amber,.50,-16.04)]:
+        tube(material,(s*5.85,depth+.25,197.3),(s*5.85,depth-.18,197.3),r,12)
     tube(iron,(s*4.7,-12,184),(s*10.4,-6,194),1.35,8)
     tube(steel,(s*5.1,-12.9,184),(s*10.9,-6.9,194),.42,8)
     tube(iron,(s*3.2,-15.05,184),(s*5.2,-15.55,194.8),.37,8)
-    for j in range(3):
-        tube(gasket,(s*(5.5+j*.25),-13.3,189+j*1.5),(s*9,-8,191+j*1.5),.44,6)
+    # Narrow overlapping cheek guards straddle a recessed vent bank.
+    for upper in (False,True):
+        rings=[]
+        for t in (0,1):
+            z=(191.15+3.38*t) if upper else (186.9+3.84*t)
+            x=(6.2 if upper else 5.15)+.62*t
+            y=-15.45 if upper else -15.05
+            profile=[(x,y,z),(x+.84,y+.22,z+.06),(10.75,-9.5,z+2.03),
+                     (10.2,-6.4,z+2.33),(8.7,-7.4,z+2),(x-.4,y+1.8,z+.12)]
+            rings.append([(s*a,b,c) for a,b,c in profile[::s]])
+        add(paint,rings)
+    for j in range(4):
+        x=6.2+.68*j;y=-13.8+1.12*j;z=186.45+.37*j
+        tube(steel,(s*x,y,z),(s*(x-.75),y-.32,z-1.4),.26,6)
+    for x,y,z in [(6.99,-15.12,192.16),(5.94,-14.77,188.1)]:
+        tube(gasket,(s*x,y+.1,z),(s*(x+.2),y-.29,z),.31,8)
+    tube(steel,(s*2.65,-15.71,184.2),(s*3.11,-16.03,186.17),.26,6)
     bolt(s*3.6,-14.97,192.8,.58)
-box(iron,0,-15.25,184.3,5.6,1.6,1.5)
-# Flared skirt, low sloping rim, nearly flat crown.
-helmet=[]
-for z,a,b,rise in [(194,15.8,18,5.2),(194.7,15.8,18,5.2),(198,13.7,16.2,3.5),
-                   (205.8,12.7,14.3,.2),(209,11.6,13,0),(211,9.7,11,0),(212,4,6,0)]:
-    helmet.append([(a*sin(t),-b*cos(t),z+rise*cos(t)+1.5*max(0,cos(t))**2*(rise/5.2))
-                   for t in np.arange(32)*pi/16])
-add(paint,helmet)
-add(iron,[[(x*1.005,y*1.005,z-.65) for x,y,z in helmet[0]],helmet[0]])
-for s in (-1,1):
-    for i in range(3):box(iron,s*(13.3-i*.22),1,200+i*1.5,1.65,5,.72)
+box(gasket,0,-15.25,184.6,6.1,2.15,2.1)
+box(steel,0,-16.03,184.65,4.62,1.18,1.57,.54)
+box(iron,0,-16.63,184.65,3.56,.29,1.15,.44)
 current='neck'
 for s in (-1,1):
     conduit([(s*11,-6,175),(s*10.5,-7,181),(s*9,-5,185),(s*8,-4,190)],.96)
+    # Crimp sleeves and strain relief where the neck hose bends.
+    for y,z in [(-7,181),(-5,185)]:
+        x=10.5 if z==181 else 9
+        tube(iron,(s*x,y,z-.72),(s*x,y,z+.72),1.21,10)
+        tube(steel,(s*x,y,z-.19),(s*x,y,z+.19),1.25,10)
     shaft(steel,(s*6,-8,174),(s*4.7,-8,185),.94,8)
 for s,side in [(-1,'R'),(1,'L')]:
     arm=side+'_arm';elbow=side+'_elbow';hand=side+'_hand'
@@ -400,6 +413,9 @@ for s,side in [(-1,'R'),(1,'L')]:
     for name in bones:
         if name==side+'_hand' or name.startswith(side+'_digit'):
             reprofile(name,(s*46,-6,98),(s*53.292,-6,113),(1.08,1.1,1.14),s*.32)
+
+current='head'
+helmet.build(parts[current],charts,paint,iron,gasket,tube)
 
 # Deterministic shelf packing; dimensions in cm until this final step.
 def unwrap(groups):

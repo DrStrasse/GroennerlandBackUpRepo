@@ -46,6 +46,51 @@ for s,k in [('L',1),('R',-1)]:
 
 def edges(x):return np.linalg.norm(x-np.roll(x,1,axis=1),axis=2)
 report=dict(triangles=len(v),joints=len(nodes),hulls=len(set(hi)),hull_triangles=len(h),height_cm=round(float(np.ptp(v[:,:,2])),4),materials=len(mats),skins=skins,vtfs=len(vtfs),native_compiler=False,gmod=False,pose_errors_cm={})
+
+def verify_helmet():
+    """Find the connected shell in chassis.smd, welding across material seams."""
+    from scipy.sparse import coo_matrix
+    from scipy.sparse.csgraph import connected_components
+    selected=idx==next(i for i,row in enumerate(nodes) if row[1]=='head')
+    head=v[selected]
+    points,faces=np.unique(head.reshape(-1,3),axis=0,return_inverse=True)
+    faces=faces.reshape(-1,3)
+    ends=np.roll(faces,-1,axis=1)
+    graph=coo_matrix((np.ones(faces.size),(faces.ravel(),ends.ravel())),shape=(len(points),)*2)
+    _,labels=connected_components(graph,directed=False)
+    shell=labels[faces[:,0]]==labels[points[:,2].argmax()]
+    # Both sides of the sheet must join at the rolled edge; opposite winding.
+    pairs=np.column_stack((faces[shell].ravel(),ends[shell].ravel()))
+    directed=set(map(tuple,pairs))
+    assert len(directed)==len(pairs) and all((j,i) in directed for i,j in directed)
+    xyz=head[shell].reshape(-1,3)
+    peak=xyz[xyz[:,1].argmin(),2];guard=xyz[xyz[:,1].argmax(),2]
+    assert peak-guard>5 and peak-xyz[:,2].min()>6
+    # Test the lens and glass mesh against the shell in both directions.
+    optics=head[np.isin(np.array(materials)[selected],['optics','signal'])]
+    assert len(optics)>0
+    def crosses(src,dst):
+        lo,hi=dst.min(axis=1),dst.max(axis=1)
+        for a,b in zip(src.reshape(-1,3),np.roll(src,-1,axis=1).reshape(-1,3)):
+            subset=dst[((lo<=np.maximum(a,b))&(hi>=np.minimum(a,b))).all(axis=1)]
+            if not len(subset):continue
+            origin,p,q=subset.transpose(1,0,2)
+            e,f,d=p-origin,q-origin,b-a
+            h=np.cross(d,f);det=(e*h).sum(axis=1)
+            r=a-origin;k=np.cross(r,e)
+            with np.errstate(divide='ignore',invalid='ignore'):
+                u=(r*h).sum(1)/det;w=(k*d).sum(1)/det;t=(k*f).sum(1)/det
+            if ((abs(det)>1e-10)&(u>=0)&(w>=0)&(u+w<=1)&(t>=0)&(t<=1)).any():return True
+        return False
+    nearby=head[shell]
+    nearby=nearby[((nearby.min(1)<=optics.max((0,1)))&(nearby.max(1)>=optics.min((0,1)))).all(1)]
+    assert not crosses(optics,nearby) and not crosses(nearby,optics)
+    return dict(shell_triangles=int(shell.sum()),closed_edges=True,
+                extent_cm=np.ptp(xyz,axis=0).round(3).tolist(),
+                peak_above_nape_cm=round(float(peak-guard),3),optics_crossing=False)
+
+report['helmet']=verify_helmet()
+
 def verify_glb():
     """Compare serialized GLB primitives with the corresponding SMD face streams."""
     data=(root/'GR07.glb').read_bytes()
@@ -112,7 +157,7 @@ def verify_glb():
 pivots={}
 for i,(_,name,parent) in enumerate(nodes):
     pivots[name]=bind[i,1:4]*2.54+(pivots[nodes[int(parent)][1]] if int(parent)>=0 else 0)
-assert np.isclose(report['height_cm'],233.6583,atol=.01)
+assert np.isclose(report['height_cm'],235.122,atol=.01)
 for side in ('R','L'):
     for suffix,z in [('hip',128),('knee',73),('foot',16),('arm',192),('elbow',149),('hand',113)]:
         assert np.isclose(pivots[side+'_'+suffix][2],z)
