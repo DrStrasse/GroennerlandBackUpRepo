@@ -471,9 +471,17 @@ SHAPES = {"box": box, "plate": plate, "cylinder": cylinder, "frame": frame,
 
 
 def smd_text(tris, material, bone="root"):
+    """SMD text.
+
+    StudioMDL reads a material name *before every triangle* (one name line,
+    then three vertex lines).  Writing the name once for the whole block makes
+    the compiler treat vertex lines as material names and abort with
+    "Too many materials used, max 64".
+    """
     lines = ["version 1", "nodes", f'0 "{bone}" -1', "end", "skeleton", "time 0",
-             "0 0 0 0 0 0 0", "end", "triangles", material]
+             "0 0 0 0 0 0 0", "end", "triangles"]
     for a, b, c, ua, ub, uc, n in tris:
+        lines.append(material)
         ns = n if (n and isinstance(n[0], (tuple, list))) else (n, n, n)
         for p, uv, nn in ((a, ua, ns[0]), (b, ub, ns[1]), (c, uc, ns[2])):
             lines.append("0 %.6f %.6f %.6f %.6f %.6f %.6f %.6f %.6f"

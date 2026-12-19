@@ -17,16 +17,25 @@
 
 ## Пак
 
-`sources/darkmatter_2026-12-19/packs/gr_darkmatter_core_v3.zip` —
-11 525 833 байта, 253 файла, sha256
-`2b8d6be0ef5e8ff3fdd39cd7eb1ae04f775a43b4833d749ba6d453989c71e372`.
+`sources/darkmatter_2026-12-19/packs/gr_darkmatter_core_v4.zip` —
+11 585 321 байт, 251 файл, sha256
+`13a73cd7852f28daa078ad0af4da617e44a6faf24fa3b7d08f9450a34dfcf2a8`.
+
+## Проверка формата SMD
+
+```
+python3 scripts/check_smd_materials.py <out>/<pack>/modelsrc
+```
+
+StudioMDL читает имя материала перед **каждым** треугольником; скрипт проверяет это во
+всех SMD и лимит в 64 материала на модель.
 
 ## Пересборка
 
 ```bash
 python3 scripts/build_darkmatter_art.py --out props/darkmatter/art
 python3 scripts/build_darkmatter_core.py --out /tmp/dm --report /tmp/dm/report.json
-cd /tmp/dm && zip -9 -r gr_darkmatter_core_v3.zip gr_darkmatter_core
+cd /tmp/dm && zip -9 -r gr_darkmatter_core_v4.zip gr_darkmatter_core
 python3 scripts/build_darkmatter_sheets.py
 ```
 

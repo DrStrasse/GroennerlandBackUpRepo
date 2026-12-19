@@ -1,5 +1,5 @@
 {
-  "pack": "gr_congress_props_v3",
+  "pack": "gr_congress_props_v4",
   "date": "2026-12-19",
   "kind": "static_props",
   "status": "published",
@@ -20,7 +20,7 @@
   "commands": [
     "python3 scripts/build_prop_art.py --out props/congress/art",
     "python3 scripts/build_props.py --spec props/congress/props.json --out <out> --report <out>/report.json",
-    "python3 scripts/build_prop_letters.py --out <out>/gr_congress_props_v3 --height 48 --depth 6 --demo \"ДА ЗДРАВСТВУЕТ XII СЪЕЗД\" --report <out>/letters_report.json"
+    "python3 scripts/build_prop_letters.py --out <out>/gr_congress_props_v4 --height 48 --depth 6 --demo \"ДА ЗДРАВСТВУЕТ XII СЪЕЗД\" --report <out>/letters_report.json"
   ],
   "packs": {
     "gr_congress_props_v3": {
@@ -29,16 +29,26 @@
       "sha256": "665ac247110aa3be045d9ba84f6788a37502fba2c089bac858fe502038f2844b",
       "entries": 392,
       "uncompressed_bytes": 16764304,
+      "broken": "SMD: имя материала один раз на блок triangles -> StudioMDL: Too many materials used, max 64; используйте v4"
+    },
+    "gr_congress_props_v4": {
+      "file": "gr_congress_props_v4.zip",
+      "bytes": 1188381,
+      "sha256": "f5952e8ee5dcc28663e52a4b0a0e7fe4edf05bd96f547e0d28ea61f1dff20d4c",
+      "entries": 392,
+      "uncompressed_bytes": 17123915,
       "content": {
         "modelsrc_qc": 59,
         "materials_vmt": 18,
         "materials_vtf": 18,
+        "smd_files": 210,
         "letters_cyrillic": 33,
         "letters_digits": 10,
         "letters_roman": 7,
         "props": 8,
         "demo_models": 1
-      }
+      },
+      "notes": "v3 + исправление формата SMD (имя материала перед каждым треугольником); геометрия без изменений"
     }
   },
   "docs": {
@@ -52,7 +62,8 @@
     "Микрофоны v2: отдельные материалы сетки, накатки, корпуса, кабеля и стали; капсюль — цилиндр + купол (sphere), кабель — swept tube.",
     "Буквы и цифры — настоящая 3D-геометрия (экструзия TTF DejaVu Serif Bold), высота 48 юнитов.",
     "VTF — BGRA8888, степени двойки, без внешних утилит (srctools).",
-    "Динамические флаги (качание на костях) не делались — по запросу нужны статические."
+    "Динамические флаги (качание на костях) не делались — по запросу нужны статические.",
+    "SMD: имя материала перед КАЖДЫМ треугольником; проверка — scripts/check_smd_materials.py (все 59 моделей ok, максимум 2 материала на модель)."
   ],
   "revision_note": "v3 = v2 + точёные флагштоки (lathe: базы, наконечники, кольца, кронштейны, пьедестал мачты с болтами, фал с уткой) + детальная трибуна (пилястры, 3 филёнки, карниз, поручень, гнёзда микрофонов, ступени)"
 }

@@ -1,7 +1,12 @@
-# Пропы Грённерланда — исходники и пак v3 (2026-12-19)
+# Пропы Грённерланда — исходники и пак v4 (2026-12-19)
 
-Здесь лежит всё, из чего собран пак `gr_congress_props_v3`: исходный логотип,
+Здесь лежит всё, из чего собран пак `gr_congress_props_v4`: исходный логотип,
 референс зала съезда, готовый архив и машинный отчёт.
+
+В v4 исправлена ошибка компиляции «Too many materials used, max 64» (в v3 имя
+материала писалось один раз на блок `triangles`, StudioMDL читает строки вершин
+как имена материалов). Геометрия, UV и материалы не менялись — только текст SMD;
+проверка — `scripts/check_smd_materials.py`.
 
 В v3 переделаны флагштоки (точёные базы, штоки, наконечники, кольца, кронштейны,
 пьедестал мачты) и трибуна (пилястры, три филёнки, карниз, поручень, гнёзда
@@ -11,7 +16,8 @@
 
 | Путь | Что это |
 |---|---|
-| `packs/gr_congress_props_v3.zip` | готовый пак: `modelsrc/` (59 QC + SMD) и `materials/` (18 VMT + VTF) |
+| `packs/gr_congress_props_v4.zip` | **актуальный** пак: `modelsrc/` (59 QC + 210 SMD) и `materials/` (18 VMT + VTF) |
+| `packs/gr_congress_props_v3.zip` | прошлая версия — **не компилируется** (формат SMD), оставлена для истории |
 | `art_src/groennerland_reich.jpg` | ваш логотип 700×1700 — источник всех текстуры флагов |
 | `art_src/congress_hall_reference.jpg` | референс зала (трибуна, транспаранты) |
 | `report.json` | полный отчёт сборки: габариты, треугольники, список букв с ширинами |
@@ -19,8 +25,8 @@
 
 ## Пак
 
-`gr_congress_props_v3.zip` — 1 143 121 байт, 392 файла, 16.8 МБ распакованного,
-sha256 `665ac247110aa3be045d9ba84f6788a37502fba2c089bac858fe502038f2844b`.
+`gr_congress_props_v4.zip` — 1 188 381 байт, 392 файла, 16.3 МБ распакованного,
+sha256 `f5952e8ee5dcc28663e52a4b0a0e7fe4edf05bd96f547e0d28ea61f1dff20d4c`.
 
 Внутри:
 
@@ -38,7 +44,7 @@ sha256 `665ac247110aa3be045d9ba84f6788a37502fba2c089bac858fe502038f2844b`.
 ```
 python3 scripts/build_prop_art.py --out props/congress/art
 python3 scripts/build_props.py --spec props/congress/props.json --out /tmp/out
-python3 scripts/build_prop_letters.py --out /tmp/out/gr_congress_props_v3 \
+python3 scripts/build_prop_letters.py --out /tmp/out/gr_congress_props_v4 \
         --height 48 --depth 6 --demo "ДА ЗДРАВСТВУЕТ XII СЪЕЗД"
 ```
 

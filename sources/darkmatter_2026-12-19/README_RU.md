@@ -2,17 +2,22 @@
 
 | Файл | Что это |
 |---|---|
-| `packs/gr_darkmatter_core_v3.zip` | **актуальный** пак: `modelsrc/` (7 QC + 128 SMD) и `materials/` (34 VMT + VTF + PNG) |
+| `packs/gr_darkmatter_core_v4.zip` | **актуальный** пак: `modelsrc/` (7 QC + 126 SMD) и `materials/` (34 VMT + VTF + PNG) |
 | `packs/gr_darkmatter_core_v2.zip` | прошлая версия (слоистое ядро, 5 моделей, 32 материала) — оставлена для истории |
 | `packs/gr_darkmatter_core_v1.zip` | первая версия (однослойная сфера, 26 материалов) — оставлена для истории |
 | `report.json` | полный отчёт сборки: габариты, треугольники, материалы |
 | `MANIFEST.json` | краткая ведомость паков |
 
-`gr_darkmatter_core_v3.zip` — 11 525 833 байта, 253 файла, 69.4 МБ
+`gr_darkmatter_core_v4.zip` — 11 585 321 байт, 251 файл, 70.8 МБ
 распакованного, sha256
-`2b8d6be0ef5e8ff3fdd39cd7eb1ae04f775a43b4833d749ba6d453989c71e372`.
+`13a73cd7852f28daa078ad0af4da617e44a6faf24fa3b7d08f9450a34dfcf2a8`.
 
-Что нового в v3: ядро посажено за **бронестеклянную камеру** (октагон r=150,
+В v4 исправлена ошибка компиляции «Too many materials used, max 64»: в SMD-файлах
+v1–v3 имя материала писалась один раз на весь блок `triangles`, а StudioMDL ждёт
+имя перед **каждым** треугольником. Геометрия, UV и материалы не менялись —
+изменился только текст SMD; проверка — `scripts/check_smd_materials.py`.
+
+Что появилось в v3: ядро посажено за **бронестеклянную камеру** (октагон r=150,
 8 стоек, 16 двухслойных панелей, ригели, наличники, опасный пояс, служебная
 дверь со штурвалом) — камера вынесена в отдельную модель
 `dm_core_rig_sealed`, так что из одного `modelsrc` собираются два вида
@@ -36,7 +41,7 @@
 ```bash
 python3 scripts/build_darkmatter_art.py --out props/darkmatter/art
 python3 scripts/build_darkmatter_core.py --out /tmp/dm --report /tmp/dm/report.json
-cd /tmp/dm && zip -9 -r gr_darkmatter_core_v3.zip gr_darkmatter_core
+cd /tmp/dm && zip -9 -r gr_darkmatter_core_v4.zip gr_darkmatter_core
 python3 scripts/build_darkmatter_sheets.py
 ```
 

@@ -1,5 +1,5 @@
 {
-  "pack": "gr_darkmatter_core_v3",
+  "pack": "gr_darkmatter_core_v4",
   "created": "2026-12-19",
   "packs": {
     "gr_darkmatter_core_v1": {
@@ -42,7 +42,22 @@
         "smd_files": 128,
         "triangles": 131718
       },
-      "notes": "бронестеклянная камера вокруг ядра (dm_core_rig_sealed), новые пульты, dm_terminal, ограждение палубы"
+      "broken": "SMD: имя материала один раз на блок triangles -> StudioMDL: Too many materials used, max 64; используйте v4"
+    },
+    "gr_darkmatter_core_v4": {
+      "file": "gr_darkmatter_core_v4.zip",
+      "bytes": 11585321,
+      "sha256": "13a73cd7852f28daa078ad0af4da617e44a6faf24fa3b7d08f9450a34dfcf2a8",
+      "entries": 251,
+      "uncompressed_bytes": 74256916,
+      "content": {
+        "props": 7,
+        "materials_vmt": 34,
+        "materials_vtf": 34,
+        "smd_files": 126,
+        "triangles": 131718
+      },
+      "notes": "v3 + исправление формата SMD (имя материала перед каждым треугольником); геометрия без изменений"
     }
   },
   "contents": [
@@ -64,6 +79,8 @@
     "dm_core_rig_sealed лежит в одном modelsrc с dm_core_rig и ссылается на те же SMD плюс свои (стекло и рама).",
     "Ядро слоистое: радиусы 23 / 62 / 74 / 82 плюс дуги (r≈78–81), 11 внутренних разрядов и 26 мотыльков (r=92–118).",
     "Дизайн-листы для геометрии: concept/dm4_installation_concept.png, concept/dm4_console_concept.png, concept/dm4_glass_cell_concept.png.",
+    "SMD: имя материала перед КАЖДЫМ треугольником (StudioMDL читает иначе и падает с 'Too many materials used, max 64'); проверка — scripts/check_smd_materials.py.",
+    "Удалены неиспользуемые dm_console_main_glass.smd / dm_console_side_glass.smd (не входят ни в один QC).",
     "VTF — BGRA8888, степени двойки, srctools; StudioMDL не запускался (нет движка в песочнице)."
   ]
 }

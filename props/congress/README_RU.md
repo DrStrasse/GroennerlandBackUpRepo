@@ -1,6 +1,6 @@
 # props/congress — источники пропов
 
-Здесь только то, из чего собирается пак `gr_congress_props_v3`
+Здесь только то, из чего собирается пак `gr_congress_props_v4`
 (сам архив — `sources/props_2026-12-19/packs/`).
 
 | Файл | Что это |
@@ -22,5 +22,5 @@
 ```
 python3 scripts/build_prop_art.py --out props/congress/art
 python3 scripts/build_props.py --spec props/congress/props.json --out <out>
-python3 scripts/build_prop_letters.py --out <out>/gr_congress_props_v3 --height 48 --depth 6
+python3 scripts/build_prop_letters.py --out <out>/gr_congress_props_v4 --height 48 --depth 6
 ```

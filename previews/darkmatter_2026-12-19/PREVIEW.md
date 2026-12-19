@@ -1,9 +1,9 @@
 # ДМ-4 — установка ядра на тёмной материи
 
-Пак `gr_darkmatter_core_v3` · 7 моделей · 34 материала (13 светящихся) ·
+Пак `gr_darkmatter_core_v4` · 7 моделей · 34 материала (13 светящихся) ·
 131 718 треугольников · всё `$staticprop` с бокс-халлом.
 
-**Пак:** [gr_darkmatter_core_v3.zip](../../sources/darkmatter_2026-12-19/packs/gr_darkmatter_core_v3.zip)
+**Пак:** [gr_darkmatter_core_v4.zip](../../sources/darkmatter_2026-12-19/packs/gr_darkmatter_core_v4.zip)
 · **Отчёт:** [DARKMATTER_CORE_2026-12-19_RU.md](../../reports/DARKMATTER_CORE_2026-12-19_RU.md)
 · **Дизайн-листы:** [concept/](../../concept/)
 
@@ -30,6 +30,12 @@
 | ![палуба](rigdeck_front.png) **палуба** — пульты, терминалы, баки, трубопровод, трап | ![пульт](console_front.png) **dm_console_main** — 2 ЭЛТ, приборы, рычаг | ![пульт](console_threequarter.png) **dm_console_main** — 3/4 |
 | ![пульт](consoleside_threequarter.png) **dm_console_side** — один экран | ![терминал](terminal_front.png) **dm_terminal** — стоечный пульт | ![терминал](terminal34_threequarter.png) **dm_terminal** — 3/4 |
 | ![излучатель](pod_threequarter.png) **dm_emitter_pod** — 7.2 м | ![трасса](cablerun_threequarter.png) **dm_cable_run** — 2.4 м | ![лист](sheet_parts.png) узлы одним листом |
+
+**v4 — исправлена компиляция.** В SMD-файлах v1–v3 имя материала стояло один раз на весь
+блок `triangles`, а StudioMDL ждёт имя перед каждым треугольником — отсюда
+`ERROR: Too many materials used, max 64` при сборке `banner_wall`. Геометрия, UV
+и материалы не изменились, изменился только текст SMD; проверка —
+`scripts/check_smd_materials.py`.
 
 ## Что нового в v3
 

@@ -105,9 +105,12 @@ def glyph_mesh(bpy, char, font, height, depth, shear=0.0):
 
 
 def smd_text(tris, material, bone="root"):
+    """SMD text: a material name line before *every* triangle, as StudioMDL
+    requires (a single block header makes it parse vertices as materials)."""
     lines = ["version 1", "nodes", f'0 "{bone}" -1', "end", "skeleton", "time 0",
-             "0 0 0 0 0 0 0", "end", "triangles", material]
+             "0 0 0 0 0 0 0", "end", "triangles"]
     for a, b, c, ua, ub, uc, n in tris:
+        lines.append(material)
         for p, uv in ((a, ua), (b, ub), (c, uc)):
             lines.append("0 %.6f %.6f %.6f %.6f %.6f %.6f %.6f %.6f"
                          % (p[0], p[1], p[2], n[0], n[1], n[2], uv[0], uv[1]))

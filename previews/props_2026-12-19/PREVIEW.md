@@ -1,4 +1,4 @@
-# ПРЕДПОКАЗ — gr_congress_props_v3
+# ПРЕДПОКАЗ — gr_congress_props_v4
 
 Рендеры Blender по тем же SMD, что лежат в паке, с настоящими текстурами из
 `materials/models/gr/props/congress/`. Ничего не дорисовано.
@@ -54,4 +54,9 @@
 
 ---
 
-**Пак:** [gr_congress_props_v3.zip](../../sources/props_2026-12-19/packs/gr_congress_props_v3.zip) · 1 143 121 байт · sha256 `665ac247110aa3be…`
+**v4 — исправлена компиляция.** В v1–v3 имя материала писалось один раз на весь блок
+`triangles`, из-за чего StudioMDL читал строки вершин как имена материалов и падал с
+`ERROR: Too many materials used, max 64`. Геометрия и UV не менялись, только текст SMD;
+проверка — `scripts/check_smd_materials.py` (все 59 моделей ok).
+
+**Пак:** [gr_congress_props_v4.zip](../../sources/props_2026-12-19/packs/gr_congress_props_v4.zip) · 1 188 381 байт · sha256 `f5952e8ee5dcc286…`

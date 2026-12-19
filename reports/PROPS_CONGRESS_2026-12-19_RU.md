@@ -1,6 +1,11 @@
 # Пропы съезда Грённерланда — v3 (2026-12-19)
 
-Пак `gr_congress_props_v3`: флаги и транспаранты с гербом, трибуна,
+В v4 исправлена ошибка компиляции «Too many materials used, max 64» (в v3 имя
+материала писалось один раз на блок `triangles`, StudioMDL читает строки вершин
+как имена материалов). Геометрия, UV и материалы не менялись — только текст SMD;
+проверка — `scripts/check_smd_materials.py`.
+
+Пак `gr_congress_props_v4` (v3 + исправление формата SMD): флаги и транспаранты с гербом, трибуна,
 реалистичные микрофоны, а также буквы и цифры, из которых собираются лозунги
 вроде «ДА ЗДРАВСТВУЕТ XII СЪЕЗД».
 
@@ -8,8 +13,8 @@
 Полотнища, буквы и цифры без изменений.
 
 Скачать пак:
-`https://github.com/DrStrasse/GroennerlandBackUpRepo/raw/arena/7fc2cdb4-groennerlandbackuprepo/sources/props_2026-12-19/packs/gr_congress_props_v3.zip`
-(1 143 121 байт, 392 файла, 16.8 МБ распакованного, sha256 `665ac247110aa3be…`)
+`https://github.com/DrStrasse/GroennerlandBackUpRepo/raw/arena/7fc2cdb4-groennerlandbackuprepo/sources/props_2026-12-19/packs/gr_congress_props_v4.zip`
+(1 188 381 байт, 392 файла, 16.8 МБ распакованного, sha256 `f5952e8ee5dcc286…`)
 
 Отчёт в JSON: `sources/props_2026-12-19/report.json`
 Превью: `previews/props_2026-12-19/PREVIEW.md`
