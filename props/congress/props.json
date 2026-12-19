@@ -1,9 +1,9 @@
 {
- "pack": "gr_congress_props_v5",
+ "pack": "gr_congress_props_v6",
  "material_dir": "congress",
  "art_root": "art",
  "materials_file": "materials.json",
- "note": "v5: гладкие нормали (авто-сглаживание 40°, как Blender shade smooth + auto smooth) и микрофоны с наклоном головки 0/40/60 градусов (mic_desk, mic_desk_40, mic_desk_60, mic_floor, mic_floor_40, mic_floor_60).",
+ "note": "v6: исправлен набор деталей, которые наклоняются у стоечного микрофона (раньше поворачивалась только сетка, а корпус головки оставался вертикальным). Наклон головки: mic_desk/mic_desk_40/mic_desk_60, mic_floor/mic_floor_40/mic_floor_60. Гладкие нормали (авто-сглаживание 40°) — с v5.",
  "props": [
   {
    "name": "flag_desk",
@@ -3197,6 +3197,24 @@
     },
     {
      "type": "cylinder",
+     "radius": 0.545,
+     "height": 1.6,
+     "center": [
+      0.0,
+      0.0,
+      13.6
+     ],
+     "segments": 28,
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "mat": "gr_mic_steel",
+     "tilt": true
+    },
+    {
+     "type": "cylinder",
      "radius": 0.625,
      "height": 0.18,
      "center": [
@@ -3223,7 +3241,8 @@
      "suffix": "_60",
      "deg": 60
     }
-   ]
+   ],
+   "note": "шарнир: барабан по оси Y в центре (0,0,13.6), головка вращается вокруг него"
   },
   {
    "name": "mic_floor",
@@ -3601,6 +3620,24 @@
     },
     {
      "type": "cylinder",
+     "radius": 0.575,
+     "height": 1.82,
+     "center": [
+      0.0,
+      0.0,
+      56.4
+     ],
+     "segments": 28,
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "mat": "gr_mic_steel",
+     "tilt": true
+    },
+    {
+     "type": "cylinder",
      "radius": 0.5355000000000001,
      "height": 0.315,
      "center": [
@@ -3622,7 +3659,8 @@
       57.4735
      ],
      "segments": 28,
-     "mat": "gr_mic_body"
+     "mat": "gr_mic_body",
+     "tilt": true
     },
     {
      "type": "cylinder",
@@ -3680,8 +3718,7 @@
       56.287
      ],
      "segments": 28,
-     "mat": "gr_mic_steel",
-     "tilt": true
+     "mat": "gr_mic_steel"
     }
    ],
    "tilt_pivot": [
@@ -3699,7 +3736,8 @@
      "suffix": "_60",
      "deg": 60
     }
-   ]
+   ],
+   "note": "шарнир: барабан по оси Y в центре (0,0,56.4), головка вращается вокруг него"
   },
   {
    "name": "flag_mast",

@@ -1,4 +1,4 @@
-# Превью: пропы съезда v5 (2026-12-19)
+# Превью: пропы съезда v6 (2026-12-19)
 
 Рендеры Blender по тем же SMD, которые лежат в паке, с настоящими текстурами
 из `materials/models/gr/props/congress/` (не палитрой).
@@ -14,21 +14,26 @@
 |---|---|
 | `sheet_flags.png` | `flag_desk`, `flag_wall`, `flag_mast` — точёные штоки и гладкие базы |
 | `sheet_banners.png` | `banner_wall` и `banner_wide` (3/4 и фронт) |
-| `sheet_mics.png` | микрофоны 0° / 40° / 60° (настольный и стойка) + макро головок |
+| `sheet_mics.png` | микрофоны 0° / 40° / 60° (настольный и стойка) + макро головок в трёх углах |
 | `sheet_tribune.png` | `tribune` (3/4 и фронт), база стойки, `flag_desk` 3/4 |
 | `sheet_letters.png` | весь набор: 33 буквы, 10 цифр, 7 римских — как они выглядят в игре |
 
 ## Демонстрация
 
-* `mic_desk_front.png`, `mic_desk_40_front.png`, `mic_desk_60_front.png` — настольный
-  микрофон: головка прямо, наклон 40° и 60° (обойма и штанга на месте);
-* `mic_floor_40_threequarter.png`, `mic_floor_60_threequarter.png` — то же на стойке;
-* `mic_desk_head_threequarter.png`, `mic_floor_head_threequarter.png` — макро головок:
-  сетка капсюля гладкая, без граней;
-* `flag_desk_base_threequarter.png`, `flag_mast_base_threequarter.png` — точёные базы
-  после сглаживания (раньше были видны горизонтальные ступени);
+* `mic_floor_head_front.png`, `mic_floor_40_head_front.png`, `mic_floor_60_head_front.png` —
+  кроп по головке стойки в трёх углах: видно, что наклоняется вся головка
+  (корпус + сетка + купол), а не только сетка;
+* `mic_desk_head_front.png`, `mic_desk_40_head_front.png`, `mic_desk_60_head_front.png` —
+  то же для настольного;
+* `mic_desk_front.png`, `mic_desk_40_front.png`, `mic_desk_60_front.png` и
+  `mic_floor_front.png`, `mic_floor_40_front.png`, `mic_floor_60_front.png` — модели
+  целиком в трёх углах (наклон виден, но слабее: кадр по всей стойке);
+* `flag_desk_base.png`, `flag_mast_base.png` — точёные базы после сглаживания;
 * `demo_slogan_front.png` — растяжка «ДА ЗДРАВСТВУЕТ XII СЪЕЗД», вид спереди;
 * `demo_slogan_threequarter.png` — она же в 3/4 (видно толщину букв и тени).
+
+Камера у микрофонов стоит сбоку (offset 0): наклон идёт вокруг оси Y, и если
+смотреть вдоль оси шарнира, наклон проецируется в ноль — кажется, что его нет.
 
 ## Отдельные модели
 
@@ -36,6 +41,10 @@
 `flag_desk`, `flag_wall`, `flag_mast`, `banner_wall`, `banner_wide`,
 `tribune`, `mic_desk`, `mic_floor`.
 
-Макро: `mic_desk_head.png`, `mic_floor_head.png`, `mic_floor_base.png`, `flag_mast_base.png` (пьедестал мачты).
+Макро: `mic_desk_head_front.png`, `mic_floor_head_front.png`, `mic_floor_base_front.png`, `flag_mast_base.png` (пьедестал мачты),
+плюс `*_40_head_front.png` / `*_60_head_front.png` — головки под наклоном.
+
+Перерисовать именно микрофоны из свежей сборки:
+`LD_LIBRARY_PATH=/tmp/xstubs /tmp/bvenv/bin/python scripts/render_congress_mics.py --pack <сборка>/gr_congress_props_v6 --out previews/props_2026-12-19`
 
 Все пропы лицевой стороной в +X, поэтому «фронт» = вид со стороны +X.

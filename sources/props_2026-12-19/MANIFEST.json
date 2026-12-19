@@ -1,5 +1,5 @@
 {
-  "pack": "gr_congress_props_v5",
+  "pack": "gr_congress_props_v6",
   "date": "2026-12-19",
   "kind": "static_props",
   "status": "published",
@@ -14,13 +14,16 @@
     "builders": [
       "scripts/build_prop_art.py",
       "scripts/build_props.py",
-      "scripts/build_prop_letters.py"
+      "scripts/build_prop_letters.py",
+      "scripts/render_congress_mics.py"
     ]
   },
   "commands": [
     "python3 scripts/build_prop_art.py --out props/congress/art",
     "python3 scripts/build_props.py --spec props/congress/props.json --out <out> --report <out>/report.json",
-    "python3 scripts/build_prop_letters.py --out <out>/gr_congress_props_v5 --height 48 --depth 6 --demo \"ДА ЗДРАВСТВУЕТ XII СЪЕЗД\" --report <out>/letters_report.json"
+    "LD_LIBRARY_PATH=/tmp/xstubs /tmp/bvenv/bin/python scripts/build_prop_letters.py --out <out>/gr_congress_props_v6 --height 48 --depth 6 --demo \"ДА ЗДРАВСТВУЕТ XII СЪЕЗД\" --report <out>/letters_report.json",
+    "python3 scripts/check_smd_materials.py <out>/gr_congress_props_v6/modelsrc",
+    "LD_LIBRARY_PATH=/tmp/xstubs /tmp/bvenv/bin/python scripts/render_congress_mics.py --pack <out>/gr_congress_props_v6 --out previews/props_2026-12-19"
   ],
   "packs": {
     "gr_congress_props_v3": {
@@ -69,7 +72,29 @@
         "demo_models": 1,
         "triangles": 50360
       },
-      "notes": "v4 + гладкие нормали (авто-сглаживание 40°) и микрофоны с наклоном головки 0/40/60°: mic_desk, mic_desk_40, mic_desk_60, mic_floor, mic_floor_40, mic_floor_60"
+      "notes": "v4 + гладкие нормали (авто-сглаживание 40°) и микрофоны с наклоном головки 0/40/60°: mic_desk, mic_desk_40, mic_desk_60, mic_floor, mic_floor_40, mic_floor_60",
+      "note": "оставлен для истории: у mic_floor_40 / mic_floor_60 наклонялась только сетка с куполом, корпус оставался вертикальным — используйте v6"
+    },
+    "gr_congress_props_v6": {
+      "file": "gr_congress_props_v6.zip",
+      "bytes": 1379252,
+      "sha256": "a043f7c59e8f31b3936c4e8b1a6bc951c25fc5ee8ad46b201fa2ee1794955bf9",
+      "entries": 432,
+      "uncompressed_bytes": 20140161,
+      "content": {
+        "modelsrc_qc": 63,
+        "materials_vmt": 18,
+        "materials_vtf": 18,
+        "smd_files": 242,
+        "props": 12,
+        "mic_tilt_variants": 3,
+        "letters_cyrillic": 33,
+        "letters_digits": 10,
+        "letters_roman": 7,
+        "demo_models": 1,
+        "triangles": 51032
+      },
+      "notes": "v5 + исправленный наклон напольного микрофона: поворачивается вся головка (корпус + сетка + купол), на оси вращения шарнирный барабан; геометрия остальных пропов без изменений"
     }
   },
   "docs": {
@@ -86,7 +111,7 @@
     "Динамические флаги (качание на костях) не делались — по запросу нужны статические.",
     "SMD: имя материала перед КАЖДЫМ треугольником; проверка — scripts/check_smd_materials.py (все 63 модели ok, максимум 2 материала на модель).",
     "v5: в SMD пишутся нормали на вершину (усреднение соседних граней < 40°, как Blender Shade Smooth + Auto Smooth); геометрия не менялась.",
-    "v5: наклон головки микрофона — вокруг оси Y через шарнир (z=13.6 настольный, z=56.4 стоечный); mic_desk/mic_desk_40/mic_desk_60, mic_floor/mic_floor_40/mic_floor_60."
+    "v6: наклон головки микрофона — вокруг оси Y через шарнир (z=13.6 настольный, z=56.4 стоечный); наклоняются корпус + сетка + верхнее кольцо + купол (props.json: 17-20 и 23-26), на оси — шарнирный барабан (28 сегментов, gr_mic_steel)."
   ],
-  "revision_note": "v3 = v2 + точёные флагштоки (lathe: базы, наконечники, кольца, кронштейны, пьедестал мачты с болтами, фал с уткой) + детальная трибуна (пилястры, 3 филёнки, карниз, поручень, гнёзда микрофонов, ступени)"
+  "revision_note": "v6 = v5 + исправленный наклон напольного микрофона (наклоняется вся головка, а не только сетка) + шарнирный барабан на оси вращения. v5 = гладкие нормали + микрофоны 0/40/60."
 }

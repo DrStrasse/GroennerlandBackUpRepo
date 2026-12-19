@@ -89,28 +89,38 @@ def main():
         (p("mic_desk_front.png"), "mic_desk", "прямо, 0°"),
         (p("mic_desk_40_threequarter.png"), "mic_desk_40", "наклон 40°"),
         (p("mic_desk_60_threequarter.png"), "mic_desk_60", "наклон 60°"),
-        (p("mic_desk_head.png"), "головка", "сетка, капсюль, обойма"),
+        (p("mic_desk_head_front.png"), "головка настольного", "сетка, капсюль, шарнир"),
         (p("mic_floor_front.png"), "mic_floor", "стойка, прямо, 0°"),
         (p("mic_floor_40_threequarter.png"), "mic_floor_40", "наклон 40°"),
         (p("mic_floor_60_threequarter.png"), "mic_floor_60", "наклон 60°"),
-        (p("mic_floor_head.png"), "головка стойки", "сетка, обойма, шарнир"),
+        (p("mic_floor_head_front.png"), "головка стойки", "сетка, обойма, шарнир"),
+    ]
+    # the crop that settles the question: whole head (body + grille + dome)
+    mic_tilt = [
+        (p("mic_floor_head_front.png"), "стойка 0°", "головка вертикально"),
+        (p("mic_floor_40_head_front.png"), "стойка 40°", "наклоняется вся головка"),
+        (p("mic_floor_60_head_front.png"), "стойка 60°", "наклоняется вся головка"),
+        (p("mic_desk_head_front.png"), "настольный 0°", "головка вертикально"),
+        (p("mic_desk_40_head_front.png"), "настольный 40°", "наклоняется вся головка"),
+        (p("mic_desk_60_head_front.png"), "настольный 60°", "наклоняется вся головка"),
     ]
     tribune = [
         (p("tribune_front.png"), "tribune", "фронт, 213 × 172 × 122 см"),
         (p("tribune_threequarter.png"), "tribune — 3/4", "пилястры, филёнки, карниз"),
-        (p("mic_floor_base.png"), "база стойки", "литая, точёная"),
+        (p("mic_floor_base_front.png"), "база стойки", "литая, точёная"),
         (p("flag_desk_threequarter.png"), "flag_desk — 3/4", "кольца, фал, наконечник"),
     ]
 
     sheet(p("sheet_flags.png"), "GRÖNNERLAND — ФЛАГИ",
-          "рендеры Blender по тем же SMD и текстурам, что в паке gr_congress_props_v5",
+          "рендеры Blender по тем же SMD и текстурам, что в паке gr_congress_props_v6",
           [(flags[:3], 400), (flags[3:], 400)])
     sheet(p("sheet_banners.png"), "GRÖNNERLAND — ТРАНСПАРАНТЫ И БУКВЫ",
           "$staticprop, $contents \"solid\", коллизия — бокс-халл",
           [(banners, 400)])
     sheet(p("sheet_mics.png"), "GRÖNNERLAND — МИКРОФОНЫ: 0° / 40° / 60°",
-          "головка поворачивается в обойме; гладкие нормали с авто-сглаживанием 40°",
-          [(mics[:4], 400), (mics[4:], 400)])
+          "вся головка (корпус + сетка + купол) вращается вокруг шарнирного барабана; "
+          "гладкие нормали с авто-сглаживанием 40°",
+          [(mics[:4], 400), (mics[4:], 400), (mic_tilt[:3], 400), (mic_tilt[3:], 400)])
     sheet(p("sheet_tribune.png"), "GRÖNNERLAND — ТРИБУНА",
           "пилястры с базами и капителями, три филёнки, карниз в три уступа",
           [(tribune, 400)])
@@ -125,13 +135,12 @@ def main():
         (p("mic_desk_front.png"), "mic_desk", "0°"),
         (p("mic_desk_40_front.png"), "mic_desk_40", "40°"),
         (p("mic_desk_60_front.png"), "mic_desk_60", "60°"),
-        (p("mic_floor_40_threequarter.png"), "mic_floor_40", "стойка, 40°"),
-        (p("mic_floor_60_threequarter.png"), "mic_floor_60", "стойка, 60°"),
+        (p("mic_floor_60_head_front.png"), "mic_floor_60", "стойка, 60° — вся головка"),
         (p("demo_slogan_threequarter.png"), "demo_slogan", "растяжка"),
     ]
-    sheet(p("sheet_all.png"), "GRÖNNERLAND — ПРОПЫ СЪЕЗДА v5",
+    sheet(p("sheet_all.png"), "GRÖNNERLAND — ПРОПЫ СЪЕЗДА v6",
           "8 пропов (у микрофонов варианты наклона 0° / 40° / 60° = 12 моделей) + 50 букв/цифр · "
-          "гладкие нормали · StudioMDL не запускался",
+          "гладкие нормали · наклоняется вся головка микрофона · StudioMDL не запускался",
           [(overview[:4], 380), (overview[4:8], 380), (overview[8:], 380)])
 
 

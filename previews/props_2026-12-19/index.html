@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="ru">
 <meta charset="utf-8">
-<title>Пропы съезда Грённерланда — gr_congress_props_v5</title>
+<title>Пропы съезда Грённерланда — gr_congress_props_v6</title>
 <style>
   body{background:#14161a;color:#e6e8ea;font:15px/1.5 -apple-system,Segoe UI,Roboto,sans-serif;margin:0;padding:28px}
   h1{font-size:22px;margin:0 0 4px} h2{font-size:17px;margin:30px 0 10px;color:#c9d0d6}
@@ -12,17 +12,28 @@
   figcaption{padding:8px 10px;font-size:13px;color:#a9b4bd}
   code{background:#1b1f24;padding:1px 5px;border-radius:4px;color:#d7c58a}
 </style>
-<h1>gr_congress_props_v5</h1>
-<p class="sub">Флаги, транспаранты, трибуна, микрофоны, буквы и цифры для лозунгов. Статические пропы Source. Ревизия v5: гладкие нормали (Shade Smooth + Auto Smooth 40°) и микрофоны с наклоном головки 0° / 40° / 60°.</p>
+<h1>gr_congress_props_v6</h1>
+<p class="sub">Флаги, транспаранты, трибуна, микрофоны, буквы и цифры для лозунгов. Статические пропы Source. Ревизия v6: у микрофонов наклоняется <b>вся головка</b> (корпус + сетка + купол) вокруг шарнирного барабана; сглаживание нормалей 40° сохранено. Углы 0° / 40° / 60°.</p>
 
-<h2>Микрофоны: три наклона</h2>
+<h2>Микрофоны: 0° / 40° / 60° — крупно по головке</h2>
+<p class="sub">Кроп по головке сбоку: видно, что поворачивается вся головка целиком, а не только сетка.</p>
+<div class="grid">
+  <figure><img src="mic_floor_head_front.png"><figcaption>стойка 0° — головка вертикально</figcaption></figure>
+  <figure><img src="mic_floor_40_head_front.png"><figcaption>стойка 40° — наклоняется вся головка</figcaption></figure>
+  <figure><img src="mic_floor_60_head_front.png"><figcaption>стойка 60° — наклоняется вся головка</figcaption></figure>
+  <figure><img src="mic_desk_head_front.png"><figcaption>настольный 0°</figcaption></figure>
+  <figure><img src="mic_desk_40_head_front.png"><figcaption>настольный 40°</figcaption></figure>
+  <figure><img src="mic_desk_60_head_front.png"><figcaption>настольный 60°</figcaption></figure>
+</div>
+
+<h2>Микрофоны целиком</h2>
 <div class="grid">
   <figure><img src="mic_desk_front.png"><figcaption>mic_desk — головка прямо (0°)</figcaption></figure>
   <figure><img src="mic_desk_40_front.png"><figcaption>mic_desk_40 — наклон 40°</figcaption></figure>
   <figure><img src="mic_desk_60_front.png"><figcaption>mic_desk_60 — наклон 60°</figcaption></figure>
-  <figure><img src="mic_floor_40_threequarter.png"><figcaption>mic_floor_40 — стойка, 40°</figcaption></figure>
-  <figure><img src="mic_floor_60_threequarter.png"><figcaption>mic_floor_60 — стойка, 60°</figcaption></figure>
-  <figure><img src="flag_desk_base.png"><figcaption>точёная база после сглаживания</figcaption></figure>
+  <figure><img src="mic_floor_front.png"><figcaption>mic_floor — стойка, 0°</figcaption></figure>
+  <figure><img src="mic_floor_40_front.png"><figcaption>mic_floor_40 — стойка, 40°</figcaption></figure>
+  <figure><img src="mic_floor_60_front.png"><figcaption>mic_floor_60 — стойка, 60°</figcaption></figure>
 </div>
 
 <h2>Обзор</h2>
@@ -30,7 +41,7 @@
   <figure><img src="sheet_flags.png"><figcaption>Флаги: настольный, настенный, на мачте</figcaption></figure>
   <figure><img src="sheet_banners.png"><figcaption>Баннер и транспарант</figcaption></figure>
   <figure><img src="sheet_tribune.png"><figcaption>Трибуна и микрофоны</figcaption></figure>
-  <figure><img src="sheet_mics.png"><figcaption>Микрофоны: 0° / 40° / 60°, настольный и стойка, макро головок</figcaption></figure>
+  <figure><img src="sheet_mics.png"><figcaption>Микрофоны: 0° / 40° / 60°, настольный и стойка, макро головок — вся головка наклоняется</figcaption></figure>
   <figure><img src="sheet_letters.png"><figcaption>Буквы, цифры, римские цифры</figcaption></figure>
 </div>
 
@@ -44,9 +55,9 @@
 <div class="grid">
   <figure><img src="flag_mast_threequarter.png"><figcaption>flag_mast</figcaption></figure>
   <figure><img src="tribune_threequarter.png"><figcaption>tribune</figcaption></figure>
-  <figure><img src="mic_floor_threequarter.png"><figcaption>mic_floor</figcaption></figure>
-  <figure><img src="mic_desk_head.png"><figcaption>mic_desk — капсюль</figcaption></figure>
-  <figure><img src="mic_floor_base.png"><figcaption>mic_floor — литые ноги и кабель</figcaption></figure>
+  <figure><img src="mic_floor_threequarter.png"><figcaption>mic_floor — 3/4</figcaption></figure>
+  <figure><img src="mic_desk_head_front.png"><figcaption>mic_desk — капсюль</figcaption></figure>
+  <figure><img src="mic_floor_base_front.png"><figcaption>mic_floor — литые ноги и кабель</figcaption></figure>
   <figure><img src="flag_mast_base.png"><figcaption>flag_mast — пьедестал мачты</figcaption></figure>
   <figure><img src="banner_wide_front.png"><figcaption>banner_wide</figcaption></figure>
 </div>
