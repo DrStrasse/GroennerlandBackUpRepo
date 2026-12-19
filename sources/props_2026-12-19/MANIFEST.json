@@ -1,0 +1,55 @@
+{
+  "pack": "gr_congress_props_v1",
+  "date": "2026-12-19",
+  "kind": "static_props",
+  "status": "published",
+  "compiled": false,
+  "game_executed": false,
+  "sources": {
+    "props_spec": "props/congress/props.json",
+    "materials_lib": "props/congress/materials.json",
+    "art": "props/congress/art/",
+    "art_source": "sources/props_2026-12-19/art_src/groennerland_reich.jpg",
+    "reference": "sources/props_2026-12-19/art_src/congress_hall_reference.jpg",
+    "builders": [
+      "scripts/build_prop_art.py",
+      "scripts/build_props.py",
+      "scripts/build_prop_letters.py"
+    ]
+  },
+  "commands": [
+    "python3 scripts/build_prop_art.py --out props/congress/art",
+    "python3 scripts/build_props.py --spec props/congress/props.json --out <out> --report <out>/report.json",
+    "python3 scripts/build_prop_letters.py --out <out>/gr_congress_props_v1 --height 48 --depth 6 --demo \"ДА ЗДРАВСТВУЕТ XII СЪЕЗД\" --report <out>/letters_report.json"
+  ],
+  "packs": {
+    "gr_congress_props_v1": {
+      "file": "gr_congress_props_v1.zip",
+      "bytes": 876069,
+      "sha256": "8437d4d41696f57c6256d0e7e4dd25696894a1e2d06470481c8f55a47a14356d",
+      "entries": 360,
+      "uncompressed_bytes": 12577871,
+      "content": {
+        "modelsrc_qc": 59,
+        "materials_vmt": 13,
+        "materials_vtf": 13,
+        "letters_cyrillic": 33,
+        "letters_digits": 10,
+        "letters_roman": 7,
+        "props": 8,
+        "demo_models": 1
+      }
+    }
+  },
+  "docs": {
+    "ru_report": "reports/PROPS_CONGRESS_2026-12-19_RU.md",
+    "previews": "previews/props_2026-12-19/",
+    "build_report": "sources/props_2026-12-19/report.json"
+  },
+  "notes": [
+    "Флаги/баннеры/трибуна/микрофоны — $staticprop, один бокс-халл каждый.",
+    "Буквы и цифры — настоящая 3D-геометрия (экструзия TTF DejaVu Serif Bold), высота 48 юнитов.",
+    "VTF сконвертированы в BGRA8888 без внешних утилит (srctools), размеры текстур — степень двойки.",
+    "Динамические варианты (качающиеся флаги на костях) не делались — по запросу нужны статические."
+  ]
+}

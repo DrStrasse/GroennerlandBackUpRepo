@@ -23,6 +23,7 @@ import argparse
 import json
 import math
 import os
+import re
 import sys
 import time
 
@@ -32,7 +33,7 @@ import time
 
 
 def parse_smd(path):
-    """Return a list of triangles: (material, ((x,y,z),...)*3, ((nx,ny,nz),...)*3)."""
+    """Return a list of triangles: (material, positions*3, normals*3, uvs*3)."""
     tris = []
     material = "default"
     mode = None
@@ -57,13 +58,20 @@ def parse_smd(path):
             # the civil-service sources: height along +Z, arms along +/-Y).
             pos = (float(parts[1]), float(parts[2]), float(parts[3]))
             nrm = (float(parts[4]), float(parts[5]), float(parts[6]))
-            tris.append(((pos, nrm), material))
+            uv = (0.0, 0.0)
+            if len(parts) >= 9:
+                try:
+                    uv = (float(parts[7]), float(parts[8]))
+                except ValueError:
+                    uv = (0.0, 0.0)
+            tris.append(((pos, nrm, uv), material))
     out = []
     for i in range(0, len(tris) - 2, 3):
         v0, m0 = tris[i]
         v1, m1 = tris[i + 1]
         v2, m2 = tris[i + 2]
-        out.append((m0, (v0[0], v1[0], v2[0]), (v0[1], v1[1], v2[1])))
+        out.append((m0, (v0[0], v1[0], v2[0]), (v0[1], v1[1], v2[1]),
+                    (v0[2], v1[2], v2[2])))
     return out
 
 
@@ -233,16 +241,52 @@ def color_for_smd(smd_path, material):
 # --------------------------------------------------------------------------- #
 
 
-def build_mesh(bpy, name, smd_files):
+def smds_from_qc(qc_path):
+    """Read a QC and return its $body SMDs (absolute paths, in order)."""
+    base = os.path.dirname(os.path.abspath(qc_path))
+    out = []
+    with open(qc_path, encoding="utf-8", errors="replace") as fh:
+        for line in fh:
+            line = line.split("//")[0].strip()
+            if not line.startswith("$body"):
+                continue
+            files = re.findall(r'"([^"]+)"', line)
+            if files and files[-1].lower().endswith(".smd"):
+                out.append(os.path.join(base, files[-1]))
+    return out
+
+
+def collect_textures(root):
+    """Map material name -> image path for every <mat>.png/.jpg under `root`."""
+    table = {}
+    for base, _dirs, files in os.walk(root):
+        for f in files:
+            stem, ext = os.path.splitext(f)
+            if ext.lower() in (".png", ".tga", ".jpg", ".jpeg"):
+                table.setdefault(stem.lower(), os.path.join(base, f))
+    return table
+
+
+def _tex_for(mat, textures):
+    if not textures:
+        return None
+    if isinstance(textures, str):
+        return textures
+    return textures.get(mat.lower())
+
+
+def build_mesh(bpy, name, smd_files, textures=None):
     verts = []
     faces = []
     loop_normals = []
     mat_names = []
     mat_index = {}
     face_mats = []
+    uvs = []
     for path in smd_files:
-        for mat, positions, normals in parse_smd(path):
-            key = (mat, color_for_smd(path, mat))
+        for mat, positions, normals, tri_uvs in parse_smd(path):
+            tex = _tex_for(mat, textures)
+            key = (mat, tex if tex else color_for_smd(path, mat), bool(tex))
             if key not in mat_index:
                 mat_index[key] = len(mat_names)
                 mat_names.append(key)
@@ -252,6 +296,8 @@ def build_mesh(bpy, name, smd_files):
             faces.append((base, base + 1, base + 2))
             for n in normals:
                 loop_normals.append(n)
+            for t in tri_uvs:
+                uvs.append(t)
             face_mats.append(mat_index[key])
     if not faces:
         return None, [], []
@@ -261,11 +307,20 @@ def build_mesh(bpy, name, smd_files):
     obj = bpy.data.objects.new(name, mesh)
     bpy.context.scene.collection.objects.link(obj)
 
-    for mname, (r, g, b) in mat_names:
+    if any(k[2] for k in mat_names):
+        mesh_uv = mesh.uv_layers.new(name="UVMap")
+        mesh_uv.data.foreach_set("uv", [c for uv in uvs for c in uv])
+    for mname, payload, is_tex in mat_names:
         mat = bpy.data.materials.new(f"M_{mname}")
         mat.use_nodes = True
         bsdf = mat.node_tree.nodes.get("Principled BSDF")
-        if bsdf:
+        if bsdf and is_tex:
+            tex = mat.node_tree.nodes.new("ShaderNodeTexImage")
+            tex.image = bpy.data.images.load(payload)
+            tex.location = (-420, 240)
+            mat.node_tree.links.new(bsdf.inputs["Base Color"], tex.outputs["Color"])
+        if bsdf and not is_tex:
+            r, g, b = payload
             bsdf.inputs["Base Color"].default_value = (r, g, b, 1.0)
             if "Roughness" in bsdf.inputs:
                 bsdf.inputs["Roughness"].default_value = 0.65
@@ -283,7 +338,7 @@ def build_mesh(bpy, name, smd_files):
         mesh.normals_split_custom_set(loop_normals)
     except Exception:
         pass
-    return obj, [m for m, _ in mat_names], [(m, rgb) for m, rgb in mat_names]
+    return obj, [m for m, _p, _t in mat_names], [(m, p) for m, p, _t in mat_names]
 
 
 def bbox_of(objs):
@@ -386,7 +441,8 @@ def place_camera(bpy, sc, center, extent, angle_deg, ortho=True):
     return cam
 
 
-def render_views(bpy, objs, outdir, views, size, samples, tag, focus=None):
+def render_views(bpy, objs, outdir, views, size, samples, tag, focus=None,
+                 view_offset=0.0, ortho_pad=1.14):
     """Render `views` by rotating the *model* in front of a fixed camera.
 
     Rotating the model instead of orbiting the camera keeps one identical
@@ -412,6 +468,8 @@ def render_views(bpy, objs, outdir, views, size, samples, tag, focus=None):
     cam = bpy.data.objects.new("cam", cam_data)
     sc.collection.objects.link(cam)
     sc.camera = cam
+    cam_data.clip_start = 0.1
+    cam_data.clip_end = 100000.0
     from mathutils import Vector
 
     base = VIEWS["front"]
@@ -420,7 +478,21 @@ def render_views(bpy, objs, outdir, views, size, samples, tag, focus=None):
     cam.location = Vector(center) + direction * (max(extent) * 3.0 + 600.0)
     cam.rotation_euler = direction.to_track_quat("Z", "Y").to_euler()
     cam_data.type = "ORTHO"
-    cam_data.ortho_scale = max(extent[0], extent[2]) * 1.14
+    cam_data.ortho_scale = max(extent) * ortho_pad
+
+    # rotate about the bbox centre, not about each model's own origin
+    pivot = bpy.data.objects.new("pivot", None)
+    sc.collection.objects.link(pivot)
+    for obj in objs:                       # remember the world placement first
+        obj["_world_loc"] = tuple(obj.location)
+    pivot.location = center
+    bpy.context.view_layer.update()
+    for obj in objs:
+        wl = obj["_world_loc"]
+        obj.parent = pivot
+        obj.matrix_parent_inverse.identity()
+        obj.location = (wl[0] - center[0], wl[1] - center[1], wl[2] - center[2])
+    bpy.context.view_layer.update()
 
     outputs = []
     for view in views:
@@ -431,8 +503,7 @@ def render_views(bpy, objs, outdir, views, size, samples, tag, focus=None):
                 angle = float(view)
             except ValueError:
                 angle = base
-        for obj in objs:
-            obj.rotation_euler = (0.0, 0.0, math.radians(angle - base))
+        pivot.rotation_euler = (0.0, 0.0, math.radians(angle + view_offset - base))
         bpy.context.view_layer.update()
         path = os.path.join(outdir, f"{tag}_{view}.png")
         sc.render.filepath = path
@@ -443,22 +514,26 @@ def render_views(bpy, objs, outdir, views, size, samples, tag, focus=None):
     return outputs
 
 
-def render_job(bpy, smd_files, outdir, views, size, samples, tag, focus=None):
+def render_job(bpy, smd_files, outdir, views, size, samples, tag, focus=None, textures=None,
+               view_offset=0.0, ortho_pad=1.14):
     """Reset the scene, build all SMDs into one mesh, render the requested views."""
     bpy.ops.wm.read_factory_settings(use_empty=True)
-    obj, mats, colors = build_mesh(bpy, "model", smd_files)
+    obj, mats, colors = build_mesh(bpy, "model", smd_files, textures=textures)
     if obj is None:
         return None
     (minb, maxb) = bbox_of([obj])
     obj.location = (-(minb[0] + maxb[0]) / 2, -(minb[1] + maxb[1]) / 2, -minb[2])
     bpy.context.view_layer.update()
-    outputs = render_views(bpy, [obj], outdir, views, size, samples, tag, focus)
+    outputs = render_views(bpy, [obj], outdir, views, size, samples, tag, focus,
+                           view_offset=view_offset, ortho_pad=ortho_pad)
     return {
         "tag": tag,
         "smd_files": smd_files,
         "bbox": {"min": [round(v, 2) for v in minb], "max": [round(v, 2) for v in maxb]},
         "triangles": len(obj.data.polygons),
-        "materials": [{"name": m, "rgb": [round(c, 3) for c in rgb]} for m, rgb in colors],
+        "materials": [{"name": m, "texture": (p if isinstance(p, str) else None),
+                       "rgb": (None if isinstance(p, str) else [round(c, 3) for c in p])}
+                      for m, p in colors],
         "size": list(size),
         "samples": samples,
         "renders": outputs,
@@ -470,6 +545,14 @@ def main(argv=None):
     ap.add_argument("--qc", help="single QC file to preview")
     ap.add_argument("--pack", help="pack directory: render every */[*.qc] inside it")
     ap.add_argument("--smd", action="append", default=[], help="explicit SMD (repeatable)")
+    ap.add_argument("--texture", help="use this single image as the base texture")
+    ap.add_argument("--qcfile", action="append", default=[],
+                    help="render every $body SMD of this QC (repeatable)")
+    ap.add_argument("--view-offset", type=float, default=0.0,
+                    help="rotate every view by N degrees (props face +X: use 90)")
+    ap.add_argument("--ortho-pad", type=float, default=1.14,
+                    help="orthographic framing pad around the longest axis")
+    ap.add_argument("--matdir", help="folder of <material>.png files to texture each material")
     ap.add_argument("--kits", default="full", help="for --pack/--qc: default,full")
     ap.add_argument("--kit", choices=["default", "full"], help="single-kit shortcut")
     ap.add_argument("--out", required=True, help="output directory")
@@ -496,6 +579,11 @@ def main(argv=None):
             args.focus = "full"
     kits = [args.kit] if args.kit else [k.strip() for k in args.kits.split(",") if k.strip()]
 
+    tex_table = args.texture
+    if args.matdir:
+        tex_table = collect_textures(args.matdir)
+        print(f"[tex] {len(tex_table)} material textures from {args.matdir}", flush=True)
+
     overrides = {}
     for item in args.set:
         if "=" in item:
@@ -506,6 +594,13 @@ def main(argv=None):
                 pass
 
     jobs = []          # (tag, list of smd files, picked bodygroups, qc path, kit)
+    for qcfile in args.qcfile:
+        files = smds_from_qc(qcfile)
+        if not files:
+            print(f"[warn] no $body in {qcfile}", file=sys.stderr)
+            continue
+        tag = args.tag or os.path.splitext(os.path.basename(qcfile))[0]
+        jobs.append((tag, files, {}, qcfile, "prop"))
     if args.pack:
         pack = os.path.abspath(args.pack)
         qcs = []
@@ -544,7 +639,9 @@ def main(argv=None):
     for tag, files, picked, qcpath, kit in jobs:
         print(f"[job] {tag}: {len(files)} smd", flush=True)
         rep = render_job(bpy, files, args.out, views, (width, height), args.samples, tag,
-                         args.focus if args.focus != "full" else None)
+                         args.focus if args.focus != "full" else None,
+                         textures=tex_table, view_offset=args.view_offset,
+                         ortho_pad=args.ortho_pad)
         if rep is None:
             print(f"[job] {tag}: no triangles, skipped", file=sys.stderr)
             continue

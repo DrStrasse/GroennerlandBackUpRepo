@@ -1,0 +1,481 @@
+#!/usr/bin/env python3
+"""Build static Source props (.smd/.qc) plus their materials (.vmt/.vtf).
+
+Geometry is generated here from a JSON spec - boxes, plates, cylinders,
+mouldings and wavy cloth - so every prop in a pack can be rebuilt from scratch
+and re-textured by swapping the art files.
+
+Output layout (a normal modelsrc / materials tree):
+
+    <out>/<pack>/modelsrc/gr/props/<prop>/<prop>.qc, *.smd
+    <out>/<pack>/materials/models/gr/props/<lib>/<mat>.vmt, *.vtf, *.png
+
+Nothing is compiled here: the tree is meant for a local StudioMDL run.
+
+    python3 scripts/build_props.py --spec props/congress/props.json --out /tmp/props
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import math
+import os
+import shutil
+import sys
+
+# --------------------------------------------------------------------------- #
+# geometry primitives (Source units: 1 unit = 1 inch, Z up, +X forward)
+# --------------------------------------------------------------------------- #
+
+
+def _normal(a, b, c):
+    ux, uy, uz = b[0] - a[0], b[1] - a[1], b[2] - a[2]
+    vx, vy, vz = c[0] - a[0], c[1] - a[1], c[2] - a[2]
+    nx, ny, nz = uy * vz - uz * vy, uz * vx - ux * vz, ux * vy - uy * vx
+    n = math.sqrt(nx * nx + ny * ny + nz * nz) or 1.0
+    return (nx / n, ny / n, nz / n)
+
+
+def quad(a, b, c, d, uvs, flip=False):
+    """Two triangles sharing one flat normal; uvs = (uv_a, uv_b, uv_c, uv_d)."""
+    if flip:
+        a, b, c, d = d, c, b, a
+        uvs = (uvs[3], uvs[2], uvs[1], uvs[0])
+    n = _normal(a, b, c)
+    ua, ub, uc, ud = uvs
+    return [(a, b, c, ua, ub, uc, n), (a, c, d, ua, uc, ud, n)]
+
+
+def _face_uvs(art, w, h, scale):
+    if art:
+        return ((0.0, 0.0), (1.0, 0.0), (1.0, 1.0), (0.0, 1.0))
+    u, v = w / scale, h / scale
+    return ((0.0, 0.0), (u, 0.0), (u, v), (0.0, v))
+
+
+def box(size, center=(0.0, 0.0, 0.0), uv="box", scale=16.0, art_faces=("+x",)):
+    """Axis-aligned box; the faces listed in `art_faces` take the full artwork."""
+    sx, sy, sz = size
+    cx, cy, cz = center
+    x0, x1 = cx - sx / 2, cx + sx / 2
+    y0, y1 = cy - sy / 2, cy + sy / 2
+    z0, z1 = cz - sz / 2, cz + sz / 2
+
+    def m(face, w, h):
+        return _face_uvs(face in art_faces or uv == "art", w, h, scale)
+
+    tris = []
+    tris += quad((x1, y0, z0), (x1, y1, z0), (x1, y1, z1), (x1, y0, z1), m("+x", sy, sz))
+    tris += quad((x0, y1, z0), (x0, y0, z0), (x0, y0, z1), (x0, y1, z1), m("-x", sy, sz))
+    tris += quad((x1, y1, z0), (x0, y1, z0), (x0, y1, z1), (x1, y1, z1), m("+y", sx, sz))
+    tris += quad((x0, y0, z0), (x1, y0, z0), (x1, y0, z1), (x0, y0, z1), m("-y", sx, sz))
+    tris += quad((x0, y0, z1), (x1, y0, z1), (x1, y1, z1), (x0, y1, z1), m("+z", sx, sy))
+    tris += quad((x1, y0, z0), (x0, y0, z0), (x0, y1, z0), (x1, y1, z0), m("-z", sx, sy))
+    return tris
+
+
+def plate(size, center=(0.0, 0.0, 0.0), scale=16.0):
+    """Thin box; the +X face carries the whole artwork."""
+    return box(size, center, uv="box", scale=scale, art_faces=("+x",))
+
+
+def cylinder(radius, height, center=(0.0, 0.0, 0.0), segments=16, scale=16.0,
+             caps=True, radius_top=None, art_side=False, art_cap=False):
+    """Z-aligned (optionally conical) cylinder."""
+    r0 = radius
+    r1 = radius if radius_top is None else radius_top
+    cx, cy, cz = center
+    z0, z1 = cz - height / 2, cz + height / 2
+    tris, ring = [], []
+    for i in range(segments):
+        a = 2 * math.pi * i / segments
+        ring.append((math.cos(a), math.sin(a)))
+    circ = 2 * math.pi * max(r0, r1)
+    for i in range(segments):
+        ux, uy = ring[i]
+        vx, vy = ring[(i + 1) % segments]
+        u0 = (i / segments) if art_side else circ * i / segments / scale
+        u1 = ((i + 1) / segments) if art_side else circ * (i + 1) / segments / scale
+        v1 = 1.0 if art_side else height / scale
+        tris += quad((cx + r0 * ux, cy + r0 * uy, z0), (cx + r0 * vx, cy + r0 * vy, z0),
+                     (cx + r1 * vx, cy + r1 * vy, z1), (cx + r1 * ux, cy + r1 * uy, z1),
+                     ((u0, 0.0), (u1, 0.0), (u1, v1), (u0, v1)))
+    if caps:
+        for sign, zz, rr in ((1.0, z1, r1), (-1.0, z0, r0)):
+            ctr = (cx, cy, zz)
+            for i in range(segments):
+                a0 = 2 * math.pi * i / segments
+                a1 = 2 * math.pi * (i + 1) / segments
+                p0 = (cx + rr * math.cos(a0), cy + rr * math.sin(a0), zz)
+                p1 = (cx + rr * math.cos(a1), cy + rr * math.sin(a1), zz)
+                uv0 = (0.5 + 0.5 * math.cos(a0), 0.5 + 0.5 * math.sin(a0))
+                uv1 = (0.5 + 0.5 * math.cos(a1), 0.5 + 0.5 * math.sin(a1))
+                if not art_cap:
+                    uv0 = (0.5, 0.5)
+                    uv1 = (0.5, 0.5)
+                n = (0.0, 0.0, sign)
+                if sign > 0:
+                    tris.append((ctr, p0, p1, (0.5, 0.5), uv0, uv1, n))
+                else:
+                    tris.append((ctr, p1, p0, (0.5, 0.5), uv1, uv0, n))
+    return tris
+
+
+def frame(size, bar=2.0, depth=2.0, out=0.0, center=(0.0, 0.0, 0.0), scale=16.0):
+    """Rectangular moulding around the +X face of a plate.
+
+    `size` is (thickness X, width Y, height Z) - the same convention as `plate`.
+    """
+    sx, sy, sz = size
+    cx, cy, cz = center
+    dx = sx + out
+    tris = []
+    tris += box((dx, sy + 2 * out, bar), (cx, cy, cz + sz / 2 + bar / 2), scale=scale)
+    tris += box((dx, sy + 2 * out, bar), (cx, cy, cz - sz / 2 - bar / 2), scale=scale)
+    tris += box((dx, bar, sz), (cx, cy - sy / 2 - bar / 2, cz), scale=scale)
+    tris += box((dx, bar, sz), (cx, cy + sy / 2 + bar / 2, cz), scale=scale)
+    return tris
+
+
+def grid_surface(fn, nu, nv):
+    """Triangulate a parametric patch; fn(u, v) -> (point, uv)."""
+    pts = [[fn(i / nu, j / nv) for j in range(nv + 1)] for i in range(nu + 1)]
+    tris = []
+    for i in range(nu):
+        for j in range(nv):
+            a, ua = pts[i][j]
+            b, ub = pts[i + 1][j]
+            c, uc = pts[i + 1][j + 1]
+            d, ud = pts[i][j + 1]
+            tris += quad(a, b, c, d, (ua, ub, uc, ud))
+    return tris
+
+
+def grid_surface_smooth(fn, nu, nv):
+    """Like grid_surface, but with analytic per-vertex normals (no faceting)."""
+    eps = 1e-3
+    tris = []
+    for i in range(nu):
+        for j in range(nv):
+            corners = []
+            for (u, v) in ((i / nu, j / nv), ((i + 1) / nu, j / nv),
+                           ((i + 1) / nu, (j + 1) / nv), (i / nu, (j + 1) / nv)):
+                p, uv = fn(u, v)
+                u0, u1 = max(0.0, u - eps), min(1.0, u + eps)
+                v0, v1 = max(0.0, v - eps), min(1.0, v + eps)
+                du = [fn(u1, v)[0][k] - fn(u0, v)[0][k] for k in range(3)]
+                dv = [fn(u, v1)[0][k] - fn(u, v0)[0][k] for k in range(3)]
+                n = (dv[1] * du[2] - dv[2] * du[1],
+                     dv[2] * du[0] - dv[0] * du[2],
+                     dv[0] * du[1] - dv[1] * du[0])
+                ln = math.sqrt(sum(c * c for c in n)) or 1.0
+                corners.append((p, uv, (n[0] / ln, n[1] / ln, n[2] / ln)))
+            a, b, c, d = corners
+            # winding must agree with the analytic +X normals, otherwise Cycles
+            # flips them as backfacing and the cloth renders black
+            tris.append((a[0], d[0], c[0], a[1], d[1], c[1], (a[2], d[2], c[2])))
+            tris.append((a[0], c[0], b[0], a[1], c[1], b[1], (a[2], c[2], b[2])))
+    return tris
+
+
+def cloth(width, height, origin=(0.0, 0.0, 0.0), folds=2.5, amp=1.5, taper=0.15,
+          sag=0.0, nu=24, nv=10, tilt=0.0):
+    """Waving cloth hung from `origin` (hoist-top corner), spreading along +Y/Z."""
+    ox, oy, oz = origin
+
+    def fn(u, v):
+        wave = amp * math.sin(2 * math.pi * folds * u + 0.7) * (taper + (1 - taper) * u)
+        wave *= math.sin(math.pi * (0.08 + 0.84 * v))     # pinned along the hoist
+        x = ox + wave
+        y = oy + width * u
+        z = oz - height * v - sag * math.sin(math.pi * u) * 4 * v * (1 - v) - tilt * height * u * 0.0
+        return ((x, y, z), (u, 1.0 - v))
+
+    return grid_surface_smooth(fn, nu, nv)
+
+
+def transform(tris, move=(0.0, 0.0, 0.0), rot=(0.0, 0.0, 0.0)):
+    """Rotate (X then Y then Z, degrees) and translate a triangle list."""
+    rx, ry, rz = (math.radians(a) for a in rot)
+    cx, sx = math.cos(rx), math.sin(rx)
+    cy, sy = math.cos(ry), math.sin(ry)
+    cz, sz = math.cos(rz), math.sin(rz)
+
+    def rotv(v):
+        x, y, z = v
+        y, z = y * cx - z * sx, y * sx + z * cx
+        x, z = x * cy + z * sy, -x * sy + z * cy
+        x, y = x * cz - y * sz, x * sz + y * cz
+        return (x, y, z)
+
+    mx, my, mz = move
+    out = []
+    for a, b, c, ua, ub, uc, n in tris:
+        pts = []
+        for p in (a, b, c):
+            q = rotv(p)
+            pts.append((q[0] + mx, q[1] + my, q[2] + mz))
+        n2 = tuple(rotv(x) for x in n) if (n and isinstance(n[0], (tuple, list))) else rotv(n)
+        out.append((pts[0], pts[1], pts[2], ua, ub, uc, n2))
+    return out
+
+
+SHAPES = {"box": box, "plate": plate, "cylinder": cylinder, "frame": frame, "cloth": cloth}
+
+# --------------------------------------------------------------------------- #
+# writers
+# --------------------------------------------------------------------------- #
+
+
+def smd_text(tris, material, bone="root"):
+    lines = ["version 1", "nodes", f'0 "{bone}" -1', "end", "skeleton", "time 0",
+             "0 0 0 0 0 0 0", "end", "triangles", material]
+    for a, b, c, ua, ub, uc, n in tris:
+        ns = n if (n and isinstance(n[0], (tuple, list))) else (n, n, n)
+        for p, uv, nn in ((a, ua, ns[0]), (b, ub, ns[1]), (c, uc, ns[2])):
+            lines.append("0 %.6f %.6f %.6f %.6f %.6f %.6f %.6f %.6f"
+                         % (p[0], p[1], p[2], nn[0], nn[1], nn[2], uv[0], uv[1]))
+    lines.append("end")
+    return "\n".join(lines) + "\n"
+
+
+def qc_text(name, modelname, parts, cdmaterials, surfaceprop, mass=40,
+            solid=True, collision=True, scale=1.0, extra=()):
+    out = [f"// {name}: generated by scripts/build_props.py", ""]
+    out.append(f'$modelname "{modelname}"')
+    out.append(f'$cdmaterials "{cdmaterials}"')
+    out.append(f'$surfaceprop "{surfaceprop}"')
+    out.append("$staticprop")
+    if solid:
+        out.append('$contents "solid"')
+    if scale != 1.0:
+        out.append(f"$scale {scale}")
+    out.append("")
+    for part_name, smd in parts:
+        out.append(f'$body "{part_name}" "{smd}"')
+    out.append("")
+    out.append('$sequence "idle" "idle.smd" fps 1')
+    out.append("")
+    for line in extra:
+        out.append(line)
+    if collision:
+        out.append('$collisionmodel "phys.smd"')
+        out.append("{")
+        out.append(f"    $mass {mass}")
+        out.append("    $concave")
+        out.append("    $maxconvexpieces 8")
+        out.append("    $remove2d")
+        out.append("}")
+        out.append("")
+    return "\n".join(out)
+
+
+def vmt_text(basetexture, surfaceprop="metal", phong=True, envmap=False, alphatest=False,
+             vertexcolor=False, translucent=False, nocull=False):
+    out = ['"VertexLitGeneric"', "{"]
+    out.append(f'\t"$basetexture" "{basetexture}"')
+    out.append(f'\t"$surfaceprop" "{surfaceprop}"')
+    if phong:
+        out.append('\t"$phong" "1"')
+        out.append('\t"$phongexponent" "12"')
+        out.append('\t"$phongboost" "1.3"')
+        out.append('\t"$phongfresnelranges" "[0.15 0.35 0.8]"')
+    if envmap:
+        out.append('\t"$envmap" "env_cubemap"')
+        out.append('\t"$envmaptint" "[0.35 0.35 0.35]"')
+    if alphatest:
+        out.append('\t"$alphatest" "1"')
+    if vertexcolor:
+        out.append('\t"$vertexcolor" "1"')
+        out.append('\t"$vertexalpha" "1"')
+    if translucent:
+        out.append('\t"$translucent" "1"')
+    if nocull:
+        out.append('\t"$nocull" "1"')
+    out.append("}")
+    return "\n".join(out) + "\n"
+
+
+def next_pow2(n):
+    p = 1
+    while p < n:
+        p *= 2
+    return p
+
+
+def image_to_vtf(src, dst, max_size=2048):
+    """Convert any PIL-readable image to an uncompressed VTF (no external tools)."""
+    from PIL import Image
+    from srctools.vtf import VTF, ImageFormats
+
+    img = Image.open(src).convert("RGBA")
+    w, h = img.size
+    if max(w, h) > max_size:
+        s = max_size / max(w, h)
+        img = img.resize((max(1, int(w * s)), max(1, int(h * s))), Image.LANCZOS)
+        w, h = img.size
+    W, H = next_pow2(w), next_pow2(h)
+    if (W, H) != (w, h):
+        canvas = Image.new("RGBA", (W, H), (0, 0, 0, 255))
+        canvas.paste(img, (0, H - h))          # Source textures grow upwards
+        img = canvas
+    vtf = VTF(W, H, fmt=ImageFormats.BGRA8888, thumb_fmt=ImageFormats.BGRA8888)
+    vtf.get().copy_from(img.tobytes("raw", "RGBA"), ImageFormats.RGBA8888)
+    try:
+        vtf.compute_mipmaps()
+    except Exception:
+        pass
+    with open(dst, "wb") as fh:
+        vtf.save(fh)
+    img.save(os.path.splitext(dst)[0] + ".png")     # preview copy, same pixels
+    return {"width": W, "height": H, "format": "BGRA8888"}
+
+
+# --------------------------------------------------------------------------- #
+# build
+# --------------------------------------------------------------------------- #
+
+
+def build_materials(lib, libdir, art_root, out_root):
+    matdir = os.path.join(out_root, "materials", "models", "gr", "props", libdir)
+    os.makedirs(matdir, exist_ok=True)
+    info = {}
+    for name, spec in lib.items():
+        art = spec.get("art")
+        path = art
+        if art and not os.path.isabs(path):
+            path = os.path.join(art_root, art)
+        vtf = None
+        if path and os.path.exists(path):
+            vtf = image_to_vtf(path, os.path.join(matdir, f"{name}.vtf"),
+                               max_size=spec.get("max_size", 2048))
+        else:
+            print(f"[warn] material {name}: art {art!r} missing, VMT only", file=sys.stderr)
+        with open(os.path.join(matdir, f"{name}.vmt"), "w", encoding="utf-8", newline="\n") as fh:
+            fh.write(vmt_text(f"models/gr/props/{libdir}/{name}",
+                              spec.get("surfaceprop", "metal"),
+                              phong=spec.get("phong", True),
+                              envmap=spec.get("envmap", False),
+                              alphatest=spec.get("alphatest", False),
+                              translucent=spec.get("translucent", False),
+                              nocull=spec.get("nocull", False)))
+        info[name] = {"vmt": f"materials/models/gr/props/{libdir}/{name}.vmt",
+                      "vtf": vtf, "surfaceprop": spec.get("surfaceprop", "metal")}
+    return matdir, info
+
+
+def build_prop(spec, out_root, cdmaterials):
+    name = spec["name"]
+    modelsrc = os.path.join(out_root, "modelsrc", "gr", "props", name)
+    os.makedirs(modelsrc, exist_ok=True)
+
+    groups = {}                 # material -> triangles
+    for part in spec.get("parts", []):
+        kind = part.get("type", "box")
+        if kind not in SHAPES:
+            raise SystemExit(f"unknown part type {kind!r} in {name}")
+        mat = part.get("mat") or spec.get("mat") or "gr_steel"
+        kwargs = {k: v for k, v in part.items()
+                  if k not in ("type", "mat", "role", "move", "rot")}
+        kwargs.setdefault("center", (0.0, 0.0, 0.0))
+        if kind == "cloth":
+            kwargs.pop("center", None)
+        tris = SHAPES[kind](**kwargs)
+        if part.get("move") or part.get("rot"):
+            tris = transform(tris, part.get("move", (0, 0, 0)), part.get("rot", (0, 0, 0)))
+        groups.setdefault(mat, []).extend(tris)
+
+    if spec.get("ground", True):
+        zmin = min(p[2] for tris in groups.values() for tri in tris for p in tri[:3])
+        if abs(zmin) > 1e-6:
+            for mat, tris in groups.items():
+                groups[mat] = [((a[0], a[1], a[2] - zmin), (b[0], b[1], b[2] - zmin),
+                                (c[0], c[1], c[2] - zmin), ua, ub, uc, n)
+                               for a, b, c, ua, ub, uc, n in tris]
+
+    parts, written = [], []
+    for mat, tris in groups.items():
+        if not tris:
+            continue
+        fname = f"{name}_{mat.replace('gr_', '')}.smd"
+        with open(os.path.join(modelsrc, fname), "w", encoding="utf-8", newline="\n") as fh:
+            fh.write(smd_text(tris, mat))
+        parts.append((mat, fname))
+        written.append({"material": mat, "smd": fname, "triangles": len(tris)})
+
+    allp = [p for tris in groups.values() for tri in tris for p in tri[:3]]
+    lo = [min(p[i] for p in allp) for i in range(3)]
+    hi = [max(p[i] for p in allp) for i in range(3)]
+    centre = [(lo[i] + hi[i]) / 2 for i in range(3)]
+    size = [hi[i] - lo[i] for i in range(3)]
+    with open(os.path.join(modelsrc, "phys.smd"), "w", encoding="utf-8", newline="\n") as fh:
+        fh.write(smd_text(box(size, centre, art_faces=()), f"{name}_phys"))
+    with open(os.path.join(modelsrc, "idle.smd"), "w", encoding="utf-8", newline="\n") as fh:
+        fh.write(smd_text([], f"{name}_idle"))
+
+    modelname = spec.get("modelname") or f"gr/props/{name}/{name}.mdl"
+    qc = qc_text(name, modelname, parts, cdmaterials, spec.get("surfaceprop", "metal"),
+                 mass=spec.get("mass", 40), solid=spec.get("solid", True),
+                 collision=spec.get("collision", True), scale=spec.get("scale", 1.0),
+                 extra=spec.get("qc_extra", ()))
+    qc_path = os.path.join(modelsrc, f"{name}.qc")
+    with open(qc_path, "w", encoding="utf-8", newline="\n") as fh:
+        fh.write(qc)
+
+    return {
+        "name": name, "qc": qc_path, "modelname": modelname, "parts": written,
+        "bbox_units": [round(size[0], 2), round(size[1], 2), round(size[2], 2)],
+        "bbox_cm": [round(size[0] * 2.54, 1), round(size[1] * 2.54, 1),
+                    round(size[2] * 2.54, 1)],
+        "triangles": sum(w["triangles"] for w in written),
+    }
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description="Build static Source props from a JSON spec")
+    ap.add_argument("--spec", required=True)
+    ap.add_argument("--out", required=True)
+    ap.add_argument("--report")
+    ap.add_argument("--skip-materials", action="store_true")
+    args = ap.parse_args(argv)
+
+    with open(args.spec, encoding="utf-8") as fh:
+        spec = json.load(fh)
+    spec_dir = os.path.dirname(os.path.abspath(args.spec))
+    art_root = spec.get("art_root", ".")
+    if not os.path.isabs(art_root):
+        art_root = os.path.join(spec_dir, art_root)
+    pack = spec.get("pack", "props")
+    libdir = spec.get("material_dir", "congress")
+    cdmaterials = f"models/gr/props/{libdir}/"
+    out_root = os.path.join(args.out, pack)
+    os.makedirs(out_root, exist_ok=True)
+
+    report = {"pack": pack, "props": [], "materials": {}, "compiled": False}
+    lib = spec.get("materials", {})
+    if not lib and spec.get("materials_file"):
+        mf = spec["materials_file"]
+        if not os.path.isabs(mf):
+            mf = os.path.join(spec_dir, mf)
+        with open(mf, encoding="utf-8") as fh:
+            lib = json.load(fh)
+    if lib and not args.skip_materials:
+        _, report["materials"] = build_materials(lib, libdir, art_root, out_root)
+        print(f"[materials] {len(report['materials'])} vmt/vtf in {libdir}/")
+    for prop in spec["props"]:
+        info = build_prop(prop, out_root, cdmaterials)
+        report["props"].append(info)
+        print(f"[prop] {info['name']}: {len(info['parts'])} smd, {info['triangles']} tris"
+              f", bbox {info['bbox_units']} in")
+
+    blob = json.dumps(report, indent=2, ensure_ascii=False)
+    if args.report:
+        with open(args.report, "w", encoding="utf-8") as fh:
+            fh.write(blob + "\n")
+    print(json.dumps({"pack": pack, "props": len(report["props"]),
+                      "materials": len(report["materials"])}, ensure_ascii=False))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

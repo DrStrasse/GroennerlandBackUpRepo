@@ -1,0 +1,80 @@
+{
+  "gr_flag": {
+    "art": "flag_wide.png",
+    "surfaceprop": "cloth",
+    "phong": false,
+    "nocull": true,
+    "max_size": 1024
+  },
+  "gr_banner_tall": {
+    "art": "banner_tall.png",
+    "surfaceprop": "cloth",
+    "phong": false,
+    "nocull": true,
+    "max_size": 512
+  },
+  "gr_banner_wide": {
+    "art": "banner_wide.png",
+    "surfaceprop": "cloth",
+    "phong": false,
+    "nocull": true,
+    "max_size": 1024
+  },
+  "gr_emblem_panel": {
+    "art": "emblem_panel.png",
+    "surfaceprop": "metal",
+    "phong": true,
+    "max_size": 512
+  },
+  "gr_emblem_square": {
+    "art": "emblem_square.png",
+    "surfaceprop": "metal",
+    "phong": true,
+    "max_size": 256
+  },
+  "gr_cloth_red": {
+    "art": "cloth_red.png",
+    "surfaceprop": "cloth",
+    "phong": false,
+    "nocull": true,
+    "max_size": 128
+  },
+  "gr_deep_red": {
+    "art": "deep_red.png",
+    "surfaceprop": "cloth",
+    "phong": false,
+    "nocull": true,
+    "max_size": 128
+  },
+  "gr_gold": {
+    "art": "gold.png",
+    "surfaceprop": "metal",
+    "phong": true,
+    "envmap": true
+  },
+  "gr_brass": {
+    "art": "brass.png",
+    "surfaceprop": "metal",
+    "phong": true
+  },
+  "gr_steel": {
+    "art": "steel.png",
+    "surfaceprop": "metal",
+    "phong": true
+  },
+  "gr_black": {
+    "art": "black.png",
+    "surfaceprop": "default",
+    "phong": false
+  },
+  "gr_wood_dark": {
+    "art": "wood_dark.png",
+    "surfaceprop": "wood",
+    "phong": false
+  },
+  "gr_wood_mid": {
+    "art": "wood_mid.png",
+    "surfaceprop": "wood",
+    "phong": false
+  }
+}
