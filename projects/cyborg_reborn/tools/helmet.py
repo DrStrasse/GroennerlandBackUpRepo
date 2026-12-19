@@ -3,8 +3,8 @@ import numpy as np
 
 
 def edge_height(c):
-    u = np.clip((c - .14) / .37, 0, 1)
-    return 211.5+6.85*u*u*(3-2*u)-.82*c+1.12*np.maximum(c,0)**5
+    u = np.clip((c - .19) / .325, 0, 1)
+    return 210.9+7.83*u*u*(3-2*u)-.58*c-3.33*np.maximum(-c,0)**2+.28*np.maximum(c,0)**5
 
 
 def build(group, charts, paint, iron, gasket, tube):
@@ -13,23 +13,23 @@ def build(group, charts, paint, iron, gasket, tube):
     s, c = np.sin(theta), np.cos(theta)
     # Separate curves for the peak and neck guard. The temple cutout must
     # climb sharply, not interpolate a constant-width bell around the skull.
-    u = np.clip((c - .14) / .37, 0, 1)
+    u = np.clip((c - .19) / .325, 0, 1)
     transition = u*u*(3-2*u)
-    lip = np.stack(((16.5-1.75*transition)*s, -4.1-19.6*c+.72*np.maximum(-c,0)**2+.74*transition*c, edge_height(c)), axis=1)
+    lip = np.stack(((17.05-1.83*transition)*s, -4.1-19.6*c+1.14*np.maximum(-c,0)**2+1.01*transition*c, edge_height(c)), axis=1)
     def oval(z, a, b, cy=-4.1, rake=.06):
         return np.stack((a*s, cy-b*c, z-rake*b*c), axis=1)
-    waist = oval(221.8,13.47,16.28)
+    waist = oval(222.54,13.41,16.36)
     # Short projecting front peak; longer, steeper side and neck walls.
     outer = [lip]
     for f in (.22,.5,.74,.9):
-        horizontal = f+(transition*.12+.42)*f*(1-f)
+        horizontal = f+(transition*.03+.21)*f*(1-f)
         ring = lip+(waist-lip)*horizontal[:,None]
         ring[:,2] = lip[:,2]+f*(waist[:,2]-lip[:,2])
         outer.append(ring)
     outer.append(waist)
-    for z,a,b in [(222.2,13.28,16.07),(223.8,13.14,15.89),
-                  (226,12.76,15.52),(228,12.19,14.95),(229.8,11.33,14.09),
-                  (231.2,10.12,12.83),(232.16,8.41,10.9),(232.95,6.36,8.5),
+    for z,a,b in [(222.85,13.21,16.13),(224.05,13.06,15.91),
+                  (226,12.76,15.52),(228,12.28,14.99),(229.8,11.62,14.43),
+                  (231.2,10.51,13.2),(232.16,8.41,10.9),(232.95,6.36,8.5),
                   (233.49,4.2,5.76),(233.83,2.04,2.85),(233.95,.5,.7)]:
         outer.append(oval(z,a,b))
     outer = np.array(outer)

@@ -5,10 +5,10 @@ from PIL import Image,ImageDraw
 
 root=Path(__file__).resolve().parents[1]
 out=root/'build/kit'; out.mkdir(exist_ok=True,parents=True)
-colors=['727d4b','4a4641','212324','9b9387','795131','131c21','ff9a27']
+colors=['727d4b','4a4641','212324','9b9387','795131','0c1014','ff9a27']
 materials=['shell','gunmetal','bellows','alloy','copper','optics','signal']
-metal=[.43,.77,.04,.93,.82,.57,.08]
-rough=[.48,.36,.81,.33,.38,.15,.22]
+metal=[.43,.77,.04,.93,.82,.89,.08]
+rough=[.48,.36,.81,.33,.38,.24,.22]
 textured_metals=(1,3,4)
 patterns={'woodland':'282723 393934 50513e 816f59','urban':'282d30 404548 626669 878782','winter':'495152 8a9397 b6bcb9 e0dfd6','steppe':'564832 95744f ba9e78 d4c399','industrial':'171a1b 2b3032 353c3f 45494a','ceremony':'9fa4a0 bcbeb7 c9cbc3 d7d9d0'}
 
@@ -77,9 +77,12 @@ def bake():
     grain=field(size);fleck=field(880);streak=field(290);oil=field(45)
     mask=volume(9)*1.2+volume(5.8)*.53+volume(2)*.19+volume(.8)*.09+grain*.023
     # Finer mottling on the helmet. Independent RNG so body wear stays stable.
-    head=(z>204)&(abs(x)<17)
+    # Undo the rigid head pitch for shell-local paint wear and stamped crease.
+    head=(z>205)&(abs(x)<17.4)
+    hy=(y+2.45)*np.cos(.115)+(z-213.75)*np.sin(.115)-1.5
+    hz=(z-213.75)*np.cos(.115)-(y+2.45)*np.sin(.115)+210
     cloud=np.random.default_rng(840).normal(size=(64,64,64)).astype('f')
-    mask[head]=mask[head]*.57-.12+nd.map_coordinates(cloud,xyz[head].T/3.8,order=1,mode='grid-wrap')*.92
+    mask[head]=mask[head]*.57+.06+nd.map_coordinates(cloud,xyz[head].T/3.8,order=1,mode='grid-wrap')*.92
     labels=np.digitize(mask,[-.58,.05,.66]);chips=fleck*.48+grain*.44+streak*.52+oil*.21
     scratch=Image.new('L',shape);draw=ImageDraw.Draw(scratch)
     for i in range(1900):
@@ -88,10 +91,10 @@ def bake():
     scrape=np.array(scratch,dtype='f')/255
     impacts=chips+edge*1.62+np.clip((32-z)/41,0,.39)
     # Exposed bead and the crease at the base of the pressed crown.
-    c=np.clip(-(y+4.1)/19.6,-1,1)
+    c=np.clip(-(hy+4.1)/19.6,-1,1)
     lip=edge_height(c)
-    radius=(x/16.5)**2+((y+4.1)/19.6)**2
-    rim=(radius>.95)&head&(abs(z-lip)<.31)
+    radius=(x/17.05)**2+((hy+4.1)/19.6)**2
+    rim=(radius>.95)&head&(abs(hz-lip)<.31)
     impacts[rim]+=1.65
     bare=np.maximum(np.clip((impacts-1.96)*2,0,1),scrape)
     primer=np.clip((impacts-1.64)*2,0,1);logo=markings(x,y,z)
@@ -121,8 +124,8 @@ def bake():
         # Dark return under the front shield; leave adjacent arm plates alone.
         bevel=(abs(x)<23)&(y<-13)&(z>171)&(z<180+abs(x)/23)
         paint[bevel]*=.69
-        crease=head&(abs(z-221.8-.06*(y+4.1))<.088)
-        paint[crease]*=.63
+        crease=head&(abs(hz-222.54-.06*(hy+4.1))<.125)
+        paint[crease]*=.49
         paint+=logo[:,:,None]*(220-paint)
         paint+=wear*primer[:,:,None]*(np.array([95,78,61],dtype='f')-paint)
         paint+=wear*bare[:,:,None]*((153+15*grain)[:,:,None]-paint)

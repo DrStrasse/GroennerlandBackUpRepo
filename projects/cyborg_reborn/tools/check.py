@@ -157,7 +157,7 @@ def verify_glb():
 pivots={}
 for i,(_,name,parent) in enumerate(nodes):
     pivots[name]=bind[i,1:4]*2.54+(pivots[nodes[int(parent)][1]] if int(parent)>=0 else 0)
-assert np.isclose(report['height_cm'],234.001,atol=.01)
+assert np.isclose(report['height_cm'],237.791,atol=.01)
 for side in ('R','L'):
     for suffix,z in [('hip',128),('knee',73),('foot',16),('arm',192),('elbow',149),('hand',113)]:
         assert np.isclose(pivots[side+'_'+suffix][2],z)
@@ -166,7 +166,7 @@ for side in ('R','L'):
 report['glb']=verify_glb()
 report['pivot_cm']={k:np.round(t,3).tolist() for k,t in pivots.items() if 'digit' not in k}
 
-for name,rotations in poses.items():
+def posed_mesh(rotations):
     rest=[];rots=[];translations=[]
     for i,(_,bone,parent) in enumerate(nodes):
         p=int(parent);assert -1<=p<i
@@ -175,6 +175,11 @@ for name,rotations in poses.items():
         rots.append(rots[p]@r if p>=0 else r)
         translations.append(translations[p]+rots[p]@offset if p>=0 else offset)
     pose=(v-np.array(rest)[idx,None,:])@np.array(rots)[idx].transpose(0,2,1)+np.array(translations)[idx,None,:]
+    return pose
+
+
+for name,rotations in poses.items():
+    pose=posed_mesh(rotations)
     assert np.isfinite(pose).all() and (name=='bind' or not np.allclose(pose,v))
     err=float(abs(edges(v)-edges(pose)).max());assert err<1e-6;report['pose_errors_cm'][name]=err
     if __name__=='__main__':

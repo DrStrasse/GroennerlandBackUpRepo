@@ -1,0 +1,86 @@
+{
+  "chassis_sha256": "49a5c39fdd8bf9046da6f8184fdcf9bbb4015a741ed3cb77931bc1e89d46a42e",
+  "shell_counts": {
+    "pelvis": 50,
+    "lumbar": 101,
+    "thorax": 172,
+    "neck": 91,
+    "head": 92,
+    "R_arm": 42,
+    "R_elbow": 39,
+    "R_hand": 12,
+    "R_digit0_0": 4,
+    "R_digit0_1": 4,
+    "R_digit0_2": 5,
+    "R_digit1_0": 4,
+    "R_digit1_1": 4,
+    "R_digit1_2": 5,
+    "R_digit2_0": 4,
+    "R_digit2_1": 4,
+    "R_digit2_2": 5,
+    "R_digit3_0": 4,
+    "R_digit3_1": 4,
+    "R_digit3_2": 5,
+    "R_digit4_0": 4,
+    "R_digit4_1": 4,
+    "R_digit4_2": 5,
+    "R_hip": 24,
+    "R_knee": 51,
+    "R_foot": 42,
+    "L_arm": 42,
+    "L_elbow": 39,
+    "L_hand": 12,
+    "L_digit0_0": 4,
+    "L_digit0_1": 4,
+    "L_digit0_2": 5,
+    "L_digit1_0": 4,
+    "L_digit1_1": 4,
+    "L_digit1_2": 5,
+    "L_digit2_0": 4,
+    "L_digit2_1": 4,
+    "L_digit2_2": 5,
+    "L_digit3_0": 4,
+    "L_digit3_1": 4,
+    "L_digit3_2": 5,
+    "L_digit4_0": 4,
+    "L_digit4_1": 4,
+    "L_digit4_2": 5,
+    "L_hip": 24,
+    "L_knee": 51,
+    "L_foot": 42
+  },
+  "mounted_groups": 47,
+  "mount_tolerance_cm": 0.025,
+  "body_groups_excluding_digits": 17,
+  "poses": {
+    "bind": {
+      "adjacent": 16,
+      "nonadjacent": 0
+    },
+    "squat": {
+      "adjacent": 16,
+      "nonadjacent": 0
+    },
+    "turn": {
+      "adjacent": 16,
+      "nonadjacent": 0
+    },
+    "reach": {
+      "adjacent": 16,
+      "nonadjacent": 0
+    },
+    "fists": {
+      "adjacent": 16,
+      "nonadjacent": 0
+    },
+    "GR07_Art": {
+      "adjacent": 16,
+      "nonadjacent": 0
+    }
+  },
+  "finger_curl_samples_per_hand": 11,
+  "interdigit_contacts": 0,
+  "lumbar_hip_sweep_samples": 17,
+  "lumbar_hip_sweep_max_deg": 75,
+  "limits": "Surface contacts only. No palm depth, joint depth or VPhysics."
+}
