@@ -99,13 +99,107 @@ def _face_uvs(art, w, h, scale):
     return ((0.0, 0.0), (u, 0.0), (u, v), (0.0, v))
 
 
-def box(size, center=(0.0, 0.0, 0.0), uv="box", scale=16.0, art_faces=("+x",)):
-    """Axis-aligned box; the faces listed in `art_faces` take the full artwork."""
+def _chamfer_box(size, center, uv, scale, art_faces, c):
+    """Box with 45-degree bevels on all 12 edges and 8 corners.
+
+    The bevels are just flat strips, but they give metal frames, racks and
+    consoles a highlight along every edge instead of the raw CG-box look.  The
+    winding of every polygon is fixed afterwards by comparing its normal with
+    the direction away from the box centre, so nothing can end up inside-out.
+    """
+    sx, sy, sz = size
+    hx, hy, hz = sx / 2.0, sy / 2.0, sz / 2.0
+    ix, iy, iz = hx - c, hy - c, hz - c
+    half = (hx, hy, hz)
+    inner = (ix, iy, iz)
+    cx, cy, cz = center
+    strip = max(c / scale, 0.02)
+
+    def V(signs, kind):
+        out = []
+        for i, ax in enumerate("xyz"):
+            s = signs[ax]
+            ext = inner[i] if ax == kind else half[i]
+            out.append(center[i] + s * ext)
+        return tuple(out)
+
+    polys = []
+    # 6 inset faces
+    for name in "xyz":
+        a1, a2 = [ax for ax in "xyz" if ax != name]
+        for sgn in (1, -1):
+            w, h = {"x": (sy, sz), "y": (sx, sz), "z": (sx, sy)}[name]
+            uvq = _face_uvs((sgn > 0 and "+" + name in art_faces) or uv == "art"
+                            or ("-" + name in art_faces), w, h, scale)
+            pts = [V({name: sgn, a1: b, a2: d}, name)
+                   for b, d in ((-1, -1), (1, -1), (1, 1), (-1, 1))]
+            polys.append((pts, uvq))
+    # 12 bevel strips (edge between axes ai/aj, running along ak)
+    for i in range(3):
+        for j in range(i + 1, 3):
+            ai, aj = "xyz"[i], "xyz"[j]
+            ak = [ax for ax in "xyz" if ax not in (ai, aj)][0]
+            for si in (1, -1):
+                for sj in (1, -1):
+                    pts = [V({ai: si, aj: sj, ak: t}, ai) for t in (1, -1)]
+                    pts += [V({ai: si, aj: sj, ak: t}, aj) for t in (-1, 1)]
+                    polys.append((pts, ((0.0, 0.0), (strip, 0.0),
+                                        (strip, strip), (0.0, strip))))
+    # 8 corner facets
+    for sa in (1, -1):
+        for sb in (1, -1):
+            for sd in (1, -1):
+                base = {"x": sa, "y": sb, "z": sd}
+                pts = [V(base, "x"), V(base, "y"), V(base, "z")]
+                polys.append((pts, ((0.0, 0.0), (strip, 0.0), (strip, strip))))
+
+    centre = (cx, cy, cz)
+    out = []
+    for pts, uvs in polys:
+        if len(pts) == 4:
+            out += _orient_quad(pts, uvs, centre)
+        else:
+            out += _orient_tri(pts, uvs, centre)
+    return out
+
+
+def _orient_tri(pts, uvs, centre):
+    a, b, c = pts
+    n = _normal(a, b, c)
+    ref = ([(a[i] + b[i] + c[i]) / 3.0 - centre[i] for i in range(3)])[0:3]
+    if n[0] * ref[0] + n[1] * ref[1] + n[2] * ref[2] < 0:
+        b, c = c, b
+        uvs = (uvs[0], uvs[2], uvs[1])
+    return tri(a, b, c, uvs)
+
+
+def _orient_quad(pts, uvs, centre):
+    a, b, c, d = pts
+    n = _normal(a, b, c)
+    ref = [(a[i] + b[i] + c[i] + d[i]) / 4.0 - centre[i] for i in range(3)]
+    if n[0] * ref[0] + n[1] * ref[1] + n[2] * ref[2] < 0:
+        a, b, c, d = d, c, b, a
+        uvs = (uvs[3], uvs[2], uvs[1], uvs[0])
+    return quad(a, b, c, d, uvs)
+
+
+def box(size, center=(0.0, 0.0, 0.0), uv="box", scale=16.0, art_faces=("+x",),
+        chamfer=0.0):
+    """Axis-aligned box; the faces listed in `art_faces` take the full artwork.
+
+    `chamfer` > 0 replaces the 12 hard edges with 45° bevel strips (and the 8
+    corners with small facets), which is what makes metal frames and racks catch
+    a highlight instead of reading as raw boxes.  The bevel angle (45°) is above
+    the 40° auto-smooth threshold, so the strips stay crisp.
+    """
     sx, sy, sz = size
     cx, cy, cz = center
     x0, x1 = cx - sx / 2, cx + sx / 2
     y0, y1 = cy - sy / 2, cy + sy / 2
     z0, z1 = cz - sz / 2, cz + sz / 2
+
+    if chamfer and min(sx, sy, sz) > 2.2 * chamfer:
+        return _chamfer_box(size, center, uv, scale, art_faces, chamfer)
 
     def m(face, w, h):
         return _face_uvs(face in art_faces or uv == "art", w, h, scale)

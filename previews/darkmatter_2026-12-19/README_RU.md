@@ -1,7 +1,7 @@
 # Превью: установка ядра ДМ-4 (2026-12-19)
 
 Рендеры Blender/Cycles по тем же SMD, что лежат в паке
-(`gr_darkmatter_core_v4`), с текстурами из пака. StudioMDL не запускался.
+(`gr_darkmatter_core_v5`), с текстурами из пака. StudioMDL не запускался.
 Блум — пост-обработка рендера, в пак не входит.
 
 | Файл | Что на нём |
@@ -21,7 +21,9 @@
 | `cablerun_threequarter.png` | `dm_cable_run` |
 | `index.html` | та же страница в браузере |
 
-Пак: `../../sources/darkmatter_2026-12-19/packs/gr_darkmatter_core_v4.zip` (v4 — исправлен формат SMD)
+Пак: `../../sources/darkmatter_2026-12-19/packs/gr_darkmatter_core_v5.zip` (v5 — гладкие нормали и фаски)
 Отчёт: `../../reports/DARKMATTER_CORE_2026-12-19_RU.md`
 Дизайн-листы, по которым собиралась геометрия: `../../concept/`
 Листы пересобираются: `python3 scripts/build_darkmatter_sheets.py`
+Рендеры из готовой сборки: `LD_LIBRARY_PATH=/tmp/xstubs /tmp/bvenv/bin/python
+scripts/render_darkmatter_previews.py --pack <сборка>/gr_darkmatter_core --out previews/darkmatter_2026-12-19`

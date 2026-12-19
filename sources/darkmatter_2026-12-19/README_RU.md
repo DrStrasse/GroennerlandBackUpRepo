@@ -2,20 +2,27 @@
 
 | Файл | Что это |
 |---|---|
-| `packs/gr_darkmatter_core_v4.zip` | **актуальный** пак: `modelsrc/` (7 QC + 126 SMD) и `materials/` (34 VMT + VTF + PNG) |
+| `packs/gr_darkmatter_core_v5.zip` | **актуальный** пак: `modelsrc/` (7 QC + 126 SMD) и `materials/` (34 VMT + VTF + PNG) |
+| `packs/gr_darkmatter_core_v4.zip` | предыдущая версия (без сглаживания и фасок) — оставлена для истории |
 | `packs/gr_darkmatter_core_v2.zip` | прошлая версия (слоистое ядро, 5 моделей, 32 материала) — оставлена для истории |
 | `packs/gr_darkmatter_core_v1.zip` | первая версия (однослойная сфера, 26 материалов) — оставлена для истории |
 | `report.json` | полный отчёт сборки: габариты, треугольники, материалы |
 | `MANIFEST.json` | краткая ведомость паков |
 
-`gr_darkmatter_core_v4.zip` — 11 585 321 байт, 251 файл, 70.8 МБ
+`gr_darkmatter_core_v5.zip` — 12 260 489 байт, 251 файл, 80.6 МБ
 распакованного, sha256
-`13a73cd7852f28daa078ad0af4da617e44a6faf24fa3b7d08f9450a34dfcf2a8`.
+`1e105de7be2c67f36bdb202cc8f08eb172e1065a6c7919429beb2db6ae057963`.
 
-В v4 исправлена ошибка компиляции «Too many materials used, max 64»: в SMD-файлах
-v1–v3 имя материала писалась один раз на весь блок `triangles`, а StudioMDL ждёт
-имя перед **каждым** треугольником. Геометрия, UV и материалы не менялись —
-изменился только текст SMD; проверка — `scripts/check_smd_materials.py`.
+**В v5 — реализм поверхности:**
+* в SMD пишутся нормали на вершину (усреднение граней с углом < 40°) — круглые
+  детали перестали быть гранёными, прямые углы остались острыми;
+* у всех ~700 коробок снята фаска 45°, ширина ~5 % меньшего размера детали
+  (0.7…3.0 юнита) — на рёбрах появился блик, металл читается как прокат;
+* рёбра клетки: 7 → 12 сегментов трубы, 19 → 25 точек по меридиану;
+* 156 630 треугольников вместо 131 718, габариты не изменились.
+
+В v4 была исправлена ошибка компиляции «Too many materials used, max 64»
+(в v1–v3 имя материала стояло один раз на блок `triangles`).
 
 Что появилось в v3: ядро посажено за **бронестеклянную камеру** (октагон r=150,
 8 стоек, 16 двухслойных панелей, ригели, наличники, опасный пояс, служебная
@@ -40,8 +47,11 @@ v1–v3 имя материала писалась один раз на весь
 
 ```bash
 python3 scripts/build_darkmatter_art.py --out props/darkmatter/art
-python3 scripts/build_darkmatter_core.py --out /tmp/dm --report /tmp/dm/report.json
-cd /tmp/dm && zip -9 -r gr_darkmatter_core_v4.zip gr_darkmatter_core
+python3 scripts/build_darkmatter_core.py --out /tmp/dm --report /tmp/dm/report.json --smooth-angle 40
+python3 scripts/check_smd_materials.py /tmp/dm/gr_darkmatter_core/modelsrc
+cd /tmp/dm && zip -9 -r gr_darkmatter_core_v5.zip gr_darkmatter_core
+LD_LIBRARY_PATH=/tmp/xstubs /tmp/bvenv/bin/python scripts/render_darkmatter_previews.py \
+        --pack /tmp/dm/gr_darkmatter_core --out previews/darkmatter_2026-12-19
 python3 scripts/build_darkmatter_sheets.py
 ```
 

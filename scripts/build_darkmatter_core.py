@@ -30,11 +30,29 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 import build_props as bp                     # noqa: E402  (primitives + writers)
-from build_props import (box, cylinder, lathe, plate, sphere, transform, tri,  # noqa: E402
-                         quad, smd_text, qc_text, build_materials)
+from build_props import (box as _bp_box, cylinder, lathe, plate, sphere,  # noqa: E402
+                         transform, tri, quad, smd_text, qc_text, build_materials)
+
+# Every plain box in this set piece gets a 45-degree bevel: welded steel frames,
+# racks and consoles have a broken edge, and the bevel catches a highlight,
+# which is most of what separates "real hardware" from "CG boxes".  Set
+# CHAMFER = 0 to build the old crisp-edge version.
+CHAMFER = 0.9
+
+
+def box(size, center=(0.0, 0.0, 0.0), uv="box", scale=16.0, art_faces=("+x",),
+        chamfer=None):
+    """Bevel width follows the part: ~5 % of the smallest dimension, clamped to
+    0.7–3.0 units (1.8–7.6 cm).  Small brackets keep a fine edge, the 40-unit
+    gantry beams get a visible 2-unit bevel."""
+    if chamfer is None:
+        chamfer = min(max(0.05 * min(size), 0.7), 3.0)
+    return _bp_box(size, center, uv=uv, scale=scale, art_faces=art_faces,
+                   chamfer=chamfer)
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 PACK = "gr_darkmatter_core"
+SMOOTH_ANGLE = 40.0        # set from --smooth-angle: 0 disables smoothing
 LIBDIR = "darkmatter"
 CDMAT = f"models/gr/props/{LIBDIR}/"
 
@@ -605,12 +623,12 @@ def sphere_and_cage():
     for k in range(8):
         u = math.tau * k / 8
         pts = []
-        for i in range(19):
-            phi = -math.pi / 2 + math.pi * i / 18
+        for i in range(25):
+            phi = -math.pi / 2 + math.pi * i / 24
             r = CAGE_R
             pts.append((r * math.cos(phi) * math.cos(u), r * math.cos(phi) * math.sin(u),
                         SPH_Z + r * math.sin(phi)))
-        A.add("dm_steel_light", bp.tube(pts, 5.0, segments=7))
+        A.add("dm_steel_light", bp.tube(pts, 5.0, segments=12))
         # node pucks where the ribs cross the energy rings
         for dz in (-60, 0, 60):
             r = math.sqrt(CAGE_R ** 2 - dz ** 2)
@@ -1652,6 +1670,11 @@ def write_prop(spec, out_root):
     groups = {}
     for mat, tris in spec["asm"].items:
         groups.setdefault(mat, []).extend(tris)
+    if SMOOTH_ANGLE > 0.0:
+        # Blender "shade smooth" + auto smooth: shared vertices get averaged
+        # normals, creases sharper than SMOOTH_ANGLE stay flat.
+        groups = {mat: bp.smooth_normals(tris, SMOOTH_ANGLE)
+                  for mat, tris in groups.items()}
 
     ground_shift = 0.0
     if spec.get("ground", True):
@@ -1679,7 +1702,8 @@ def write_prop(spec, out_root):
     centre = [(lo[i] + hi[i]) / 2 for i in range(3)]
     size = [hi[i] - lo[i] for i in range(3)]
     with open(os.path.join(modelsrc, "phys.smd"), "w", encoding="utf-8", newline="\n") as fh:
-        fh.write(smd_text(box(tuple(size), tuple(centre), art_faces=()), f"{name}_phys"))
+        fh.write(smd_text(box(tuple(size), tuple(centre), art_faces=(), chamfer=0.0),
+                          f"{name}_phys"))
     with open(os.path.join(modelsrc, "idle.smd"), "w", encoding="utf-8", newline="\n") as fh:
         fh.write(smd_text([], f"{name}_idle"))
 
@@ -1697,6 +1721,9 @@ def write_prop(spec, out_root):
         vgroups = {}
         for mat, tris in var["asm"].items:
             vgroups.setdefault(mat, []).extend(tris)
+        if SMOOTH_ANGLE > 0.0:
+            vgroups = {mat: bp.smooth_normals(tris, SMOOTH_ANGLE)
+                       for mat, tris in vgroups.items()}
         vp = [p for tris in vgroups.values() for tri in tris for p in tri[:3]]
         vlo = [min(q[i] for q in vp) for i in range(3)]
         vhi = [max(q[i] for q in vp) for i in range(3)]
@@ -1740,7 +1767,12 @@ def main(argv=None):
     ap.add_argument("--art", default=os.path.join("props", "darkmatter", "art"))
     ap.add_argument("--report")
     ap.add_argument("--skip-materials", action="store_true")
+    ap.add_argument("--smooth-angle", type=float, default=40.0,
+                    help="auto-smooth crease angle in degrees (0 = flat shading)")
     args = ap.parse_args(argv)
+
+    global SMOOTH_ANGLE
+    SMOOTH_ANGLE = float(args.smooth_angle)
 
     out_root = os.path.join(args.out, PACK)
     os.makedirs(out_root, exist_ok=True)

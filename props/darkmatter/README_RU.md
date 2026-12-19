@@ -17,9 +17,22 @@
 
 ## Пак
 
-`sources/darkmatter_2026-12-19/packs/gr_darkmatter_core_v4.zip` —
-11 585 321 байт, 251 файл, sha256
-`13a73cd7852f28daa078ad0af4da617e44a6faf24fa3b7d08f9450a34dfcf2a8`.
+`sources/darkmatter_2026-12-19/packs/gr_darkmatter_core_v5.zip` —
+12 260 489 байт, 251 файл, sha256
+`1e105de7be2c67f36bdb202cc8f08eb172e1065a6c7919429beb2db6ae057963`.
+
+## Реализм поверхности (v5)
+
+| Что | Ключ / место | Действие |
+|---|---|---|
+| Гладкие нормали | `--smooth-angle 40` | нормали на вершину, усреднение граней с углом < 40° (как Shade Smooth + Auto Smooth); `0` — плоско |
+| Фаска на коробках | `CHAMFER` + обёртка `box()` в `build_darkmatter_core.py` | 45°, ширина ~5 % меньшего размера детали, 0.7…3.0 юнита; `None`/`0` — старые острые кубы |
+| Рёбра клетки | `sphere_and_cage()` | труба 12 сегментов на 25 точках (было 7 / 19) |
+
+Фаска реализована в `build_props.box(..., chamfer=c)`: 6 врезанных граней, 12 полос
+по 45° и 8 угловых фасеток; направление обхода каждой грани проверяется по вектору
+от центра бокса, поэтому «вывернутых» граней не бывает. Порог авто-сглаживания 40°
+меньше угла фаски 45°, поэтому сама фаска остаётся острой и даёт блик по ребру.
 
 ## Проверка формата SMD
 
@@ -34,8 +47,11 @@ StudioMDL читает имя материала перед **каждым** т�
 
 ```bash
 python3 scripts/build_darkmatter_art.py --out props/darkmatter/art
-python3 scripts/build_darkmatter_core.py --out /tmp/dm --report /tmp/dm/report.json
-cd /tmp/dm && zip -9 -r gr_darkmatter_core_v4.zip gr_darkmatter_core
+python3 scripts/build_darkmatter_core.py --out /tmp/dm --report /tmp/dm/report.json --smooth-angle 40
+python3 scripts/check_smd_materials.py /tmp/dm/gr_darkmatter_core/modelsrc
+cd /tmp/dm && zip -9 -r gr_darkmatter_core_v5.zip gr_darkmatter_core
+LD_LIBRARY_PATH=/tmp/xstubs /tmp/bvenv/bin/python scripts/render_darkmatter_previews.py \
+        --pack /tmp/dm/gr_darkmatter_core --out previews/darkmatter_2026-12-19
 python3 scripts/build_darkmatter_sheets.py
 ```
 
@@ -43,13 +59,13 @@ python3 scripts/build_darkmatter_sheets.py
 
 | Модель | Юниты | Треугольники |
 |---|---|---|
-| `dm_core_rig` | 551.6 × 507.2 × 675.1 | 108 938 |
-| `dm_core_rig_sealed` | 854.5 × 877.0 × 1210.3 | 113 986 (установка + камера) |
-| `dm_emitter_pod` | 159.8 × 86.4 × 284.6 | 3 712 |
-| `dm_console_main` | 101.9 × 133.5 × 147.4 | 5 832 |
-| `dm_console_side` | 96.3 × 115.6 × 134.4 | 5 656 |
-| `dm_terminal` | 67.8 × 53.1 × 89.4 | 2 072 |
-| `dm_cable_run` | 96.3 × 32.0 × 5.7 | 460 |
+| `dm_core_rig` | 551.6 × 507.2 × 675.1 | 127 610 |
+| `dm_core_rig_sealed` | 854.5 × 877.0 × 1210.3 | 136 210 (установка + камера) |
+| `dm_emitter_pod` | 159.8 × 86.4 × 284.6 | 3 904 |
+| `dm_console_main` | 101.9 × 133.5 × 147.4 | 6 920 |
+| `dm_console_side` | 96.3 × 115.6 × 134.4 | 6 616 |
+| `dm_terminal` | 67.8 × 53.1 × 89.4 | 2 392 |
+| `dm_cable_run` | 96.3 × 32.0 × 5.7 | 588 |
 
 34 материала, 13 из них с `$selfillum`. Аддитивные (`$additive` + `$nocull`):
 `dm_plasma`, `dm_field`, `dm_arc`, `dm_spark`; полупрозрачные

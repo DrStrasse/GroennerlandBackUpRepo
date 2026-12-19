@@ -1,11 +1,10 @@
 {
   "pack": {
-    "name": "gr_darkmatter_core_v2",
-    "file": "gr_darkmatter_core_v2.zip",
-    "bytes": 10477198,
-    "sha256": "fa75372ddc92aab1aa211d2791ff695526ff28a2a4fc28cb9b90874b8862f081",
-    "entries": 213,
-    "uncompressed_bytes": 61981496
+    "file": "gr_darkmatter_core_v5.zip",
+    "bytes": 12260489,
+    "sha256": "1e105de7be2c67f36bdb202cc8f08eb172e1065a6c7919429beb2db6ae057963",
+    "entries": 251,
+    "uncompressed_bytes": 80583630
   },
   "created": "2026-12-19",
   "title": "ДМ-4 — установка ядра на тёмной материи",
@@ -14,6 +13,18 @@
   "compiled": false,
   "game_executed": false,
   "note": "Static props only; SMD/QC/VMT/VTF are sources for StudioMDL. No .mdl compiled here.",
+  "renderer": "scripts/render_smd_preview.py (Blender/Cycles, emissive materials)",
+  "previews": "previews/darkmatter_2026-12-19/",
+  "report_ru": "reports/DARKMATTER_CORE_2026-12-19_RU.md",
+  "revision": "v5: гладкие нормали (порог 40°), фаска 45° на всех коробках, рёбра клетки 12×25; 156 630 треугольников; габариты и число моделей без изменений. v4: исправление формата SMD. v3: бронестеклянная камера, новые пульты, терминал.",
+  "features": {
+    "smooth_normals_angle_deg": 40.0,
+    "box_chamfer": "45°, ширина ~5 % меньшего размера детали, 0.7…3.0 юнита",
+    "cage_ribs": "12 сегментов трубы на 25 точках (было 7 / 19)"
+  },
+  "triangles": {
+    "total": 156630
+  },
   "materials": {
     "dm_steel": {
       "vmt": "materials/models/gr/props/darkmatter/dm_steel.vmt",
@@ -302,14 +313,110 @@
         "format": "BGRA8888"
       },
       "surfaceprop": "glass"
+    },
+    "dm_armor_glass": {
+      "vmt": "materials/models/gr/props/darkmatter/dm_armor_glass.vmt",
+      "vtf": {
+        "width": 512,
+        "height": 512,
+        "format": "BGRA8888"
+      },
+      "surfaceprop": "glass"
+    },
+    "dm_gauge": {
+      "vmt": "materials/models/gr/props/darkmatter/dm_gauge.vmt",
+      "vtf": {
+        "width": 256,
+        "height": 256,
+        "format": "BGRA8888"
+      },
+      "surfaceprop": "glass"
     }
   },
   "props": [
     {
+      "name": "dm_core_rig_sealed",
+      "modelname": "gr/props/dm_core_rig/dm_core_rig_sealed.mdl",
+      "note": "installation sealed in the armoured-glass cell",
+      "bbox_units": [
+        336.4,
+        345.25,
+        476.5
+      ],
+      "bbox_cm": [
+        854.5,
+        876.9,
+        1210.3
+      ],
+      "triangles": 8600,
+      "parts": [
+        {
+          "material": "dm_steel",
+          "smd": "dm_core_rig_sealed_steel.smd",
+          "triangles": 1836
+        },
+        {
+          "material": "dm_hazard",
+          "smd": "dm_core_rig_sealed_hazard.smd",
+          "triangles": 140
+        },
+        {
+          "material": "dm_steel_light",
+          "smd": "dm_core_rig_sealed_steel_light.smd",
+          "triangles": 1420
+        },
+        {
+          "material": "dm_brass",
+          "smd": "dm_core_rig_sealed_brass.smd",
+          "triangles": 2408
+        },
+        {
+          "material": "dm_armor_glass",
+          "smd": "dm_core_rig_sealed_armor_glass.smd",
+          "triangles": 704
+        },
+        {
+          "material": "dm_galv",
+          "smd": "dm_core_rig_sealed_galv.smd",
+          "triangles": 704
+        },
+        {
+          "material": "dm_black",
+          "smd": "dm_core_rig_sealed_black.smd",
+          "triangles": 396
+        },
+        {
+          "material": "dm_lamp_red",
+          "smd": "dm_core_rig_sealed_lamp_red.smd",
+          "triangles": 160
+        },
+        {
+          "material": "dm_cable_black",
+          "smd": "dm_core_rig_sealed_cable_black.smd",
+          "triangles": 672
+        },
+        {
+          "material": "dm_lamp_green",
+          "smd": "dm_core_rig_sealed_lamp_green.smd",
+          "triangles": 160
+        }
+      ]
+    },
+    {
       "name": "dm_core_rig",
-      "qc": "/tmp/dm/gr_darkmatter_core/modelsrc/gr/props/dm_core_rig/dm_core_rig.qc",
       "modelname": "gr/props/dm_core_rig/dm_core_rig.mdl",
       "note": "dark-matter core installation",
+      "bbox_units": [
+        551.6,
+        507.2,
+        675.1
+      ],
+      "bbox_cm": [
+        1401.1,
+        1288.3,
+        1714.8
+      ],
+      "triangles": 127610,
       "parts": [
         {
           "material": "dm_concrete",
@@ -319,17 +426,17 @@
         {
           "material": "dm_hazard",
           "smd": "dm_core_rig_hazard.smd",
-          "triangles": 852
+          "triangles": 2070
         },
         {
           "material": "dm_steel",
           "smd": "dm_core_rig_steel.smd",
-          "triangles": 8288
+          "triangles": 13332
         },
         {
           "material": "dm_steel_light",
           "smd": "dm_core_rig_steel_light.smd",
-          "triangles": 13396
+          "triangles": 24616
         },
         {
           "material": "dm_grating",
@@ -339,62 +446,62 @@
         {
           "material": "dm_galv",
           "smd": "dm_core_rig_galv.smd",
-          "triangles": 3472
+          "triangles": 6348
         },
         {
           "material": "dm_cable_black",
           "smd": "dm_core_rig_cable_black.smd",
-          "triangles": 8516
+          "triangles": 9188
         },
         {
           "material": "dm_cable_red",
           "smd": "dm_core_rig_cable_red.smd",
-          "triangles": 5516
+          "triangles": 6188
         },
         {
           "material": "dm_cable_orange",
           "smd": "dm_core_rig_cable_orange.smd",
-          "triangles": 4084
+          "triangles": 4588
         },
         {
           "material": "dm_orange",
           "smd": "dm_core_rig_orange.smd",
-          "triangles": 1920
+          "triangles": 2272
         },
         {
           "material": "dm_black",
           "smd": "dm_core_rig_black.smd",
-          "triangles": 816
+          "triangles": 4236
         },
         {
           "material": "dm_label",
           "smd": "dm_core_rig_label.smd",
-          "triangles": 144
+          "triangles": 168
         },
         {
           "material": "dm_yellow",
           "smd": "dm_core_rig_yellow.smd",
-          "triangles": 48
-        },
-        {
-          "material": "dm_lamp_amber",
-          "smd": "dm_core_rig_lamp_amber.smd",
-          "triangles": 2016
+          "triangles": 368
         },
         {
           "material": "dm_brass",
           "smd": "dm_core_rig_brass.smd",
-          "triangles": 15236
+          "triangles": 23828
         },
         {
           "material": "dm_rust",
           "smd": "dm_core_rig_rust.smd",
-          "triangles": 1344
+          "triangles": 2626
+        },
+        {
+          "material": "dm_lamp_amber",
+          "smd": "dm_core_rig_lamp_amber.smd",
+          "triangles": 3392
         },
         {
           "material": "dm_energy_violet",
           "smd": "dm_core_rig_energy_violet.smd",
-          "triangles": 1664
+          "triangles": 1944
         },
         {
           "material": "dm_core_hot",
@@ -419,7 +526,7 @@
         {
           "material": "dm_energy",
           "smd": "dm_core_rig_energy.smd",
-          "triangles": 3192
+          "triangles": 4392
         },
         {
           "material": "dm_arc",
@@ -434,12 +541,12 @@
         {
           "material": "dm_lamp_green",
           "smd": "dm_core_rig_lamp_green.smd",
-          "triangles": 1432
+          "triangles": 2584
         },
         {
           "material": "dm_lamp_red",
           "smd": "dm_core_rig_lamp_red.smd",
-          "triangles": 1208
+          "triangles": 1992
         },
         {
           "material": "dm_copper",
@@ -454,51 +561,55 @@
         {
           "material": "dm_screen",
           "smd": "dm_core_rig_screen.smd",
-          "triangles": 60
+          "triangles": 308
         },
         {
           "material": "dm_keyboard",
           "smd": "dm_core_rig_keyboard.smd",
-          "triangles": 48
+          "triangles": 176
+        },
+        {
+          "material": "dm_gauge",
+          "smd": "dm_core_rig_gauge.smd",
+          "triangles": 192
         },
         {
           "material": "dm_glass",
           "smd": "dm_core_rig_glass.smd",
           "triangles": 256
         }
-      ],
-      "bbox_units": [
-        551.6,
-        507.2,
-        675.1
-      ],
-      "bbox_cm": [
-        1401.1,
-        1288.3,
-        1714.7
-      ],
-      "triangles": 86054
+      ]
     },
     {
       "name": "dm_emitter_pod",
-      "qc": "/tmp/dm/gr_darkmatter_core/modelsrc/gr/props/dm_emitter_pod/dm_emitter_pod.qc",
       "modelname": "gr/props/dm_emitter_pod/dm_emitter_pod.mdl",
       "note": "containment emitter",
+      "bbox_units": [
+        159.81,
+        86.42,
+        284.59
+      ],
+      "bbox_cm": [
+        405.9,
+        219.5,
+        722.9
+      ],
+      "triangles": 3904,
       "parts": [
         {
           "material": "dm_steel",
           "smd": "dm_emitter_pod_steel.smd",
-          "triangles": 352
+          "triangles": 416
         },
         {
           "material": "dm_hazard",
           "smd": "dm_emitter_pod_hazard.smd",
-          "triangles": 12
+          "triangles": 44
         },
         {
           "material": "dm_steel_light",
           "smd": "dm_emitter_pod_steel_light.smd",
-          "triangles": 696
+          "triangles": 792
         },
         {
           "material": "dm_brass",
@@ -560,49 +671,58 @@
           "smd": "dm_emitter_pod_yellow.smd",
           "triangles": 96
         }
-      ],
-      "bbox_units": [
-        159.81,
-        86.42,
-        284.59
-      ],
-      "bbox_cm": [
-        405.9,
-        219.5,
-        722.9
-      ],
-      "triangles": 3712
+      ]
     },
     {
       "name": "dm_console_main",
-      "qc": "/tmp/dm/gr_darkmatter_core/modelsrc/gr/props/dm_console_main/dm_console_main.qc",
       "modelname": "gr/props/dm_console_main/dm_console_main.mdl",
       "note": "operator console, 2 screens",
+      "bbox_units": [
+        101.89,
+        133.48,
+        147.45
+      ],
+      "bbox_cm": [
+        258.8,
+        339.0,
+        374.5
+      ],
+      "triangles": 6920,
       "parts": [
         {
           "material": "dm_steel_light",
           "smd": "dm_console_main_steel_light.smd",
-          "triangles": 292
+          "triangles": 844
         },
         {
           "material": "dm_hazard",
           "smd": "dm_console_main_hazard.smd",
-          "triangles": 12
+          "triangles": 100
         },
         {
           "material": "dm_steel",
           "smd": "dm_console_main_steel.smd",
-          "triangles": 48
+          "triangles": 132
         },
         {
-          "material": "dm_black",
-          "smd": "dm_console_main_black.smd",
-          "triangles": 180
+          "material": "dm_galv",
+          "smd": "dm_console_main_galv.smd",
+          "triangles": 524
+        },
+        {
+          "material": "dm_brass",
+          "smd": "dm_console_main_brass.smd",
+          "triangles": 2004
         },
         {
           "material": "dm_orange",
           "smd": "dm_console_main_orange.smd",
-          "triangles": 140
+          "triangles": 172
+        },
+        {
+          "material": "dm_black",
+          "smd": "dm_console_main_black.smd",
+          "triangles": 872
         },
         {
           "material": "dm_label",
@@ -612,101 +732,110 @@
         {
           "material": "dm_screen",
           "smd": "dm_console_main_screen.smd",
-          "triangles": 24
-        },
-        {
-          "material": "dm_keyboard",
-          "smd": "dm_console_main_keyboard.smd",
-          "triangles": 12
-        },
-        {
-          "material": "dm_lamp_green",
-          "smd": "dm_console_main_lamp_green.smd",
-          "triangles": 128
+          "triangles": 88
         },
         {
           "material": "dm_lamp_amber",
           "smd": "dm_console_main_lamp_amber.smd",
-          "triangles": 64
-        },
-        {
-          "material": "dm_lamp_red",
-          "smd": "dm_console_main_lamp_red.smd",
-          "triangles": 232
-        },
-        {
-          "material": "dm_galv",
-          "smd": "dm_console_main_galv.smd",
-          "triangles": 180
-        },
-        {
-          "material": "dm_brass",
-          "smd": "dm_console_main_brass.smd",
-          "triangles": 160
+          "triangles": 352
         },
         {
           "material": "dm_cable_black",
           "smd": "dm_console_main_cable_black.smd",
-          "triangles": 444
+          "triangles": 528
         },
         {
           "material": "dm_cable_red",
           "smd": "dm_console_main_cable_red.smd",
-          "triangles": 168
+          "triangles": 252
         },
         {
           "material": "dm_cable_orange",
           "smd": "dm_console_main_cable_orange.smd",
-          "triangles": 168
+          "triangles": 252
+        },
+        {
+          "material": "dm_lamp_red",
+          "smd": "dm_console_main_lamp_red.smd",
+          "triangles": 304
+        },
+        {
+          "material": "dm_lamp_green",
+          "smd": "dm_console_main_lamp_green.smd",
+          "triangles": 288
+        },
+        {
+          "material": "dm_keyboard",
+          "smd": "dm_console_main_keyboard.smd",
+          "triangles": 44
+        },
+        {
+          "material": "dm_yellow",
+          "smd": "dm_console_main_yellow.smd",
+          "triangles": 48
+        },
+        {
+          "material": "dm_gauge",
+          "smd": "dm_console_main_gauge.smd",
+          "triangles": 48
         },
         {
           "material": "dm_glow",
           "smd": "dm_console_main_glow.smd",
           "triangles": 56
         }
-      ],
-      "bbox_units": [
-        96.89,
-        119.48,
-        122.05
-      ],
-      "bbox_cm": [
-        246.1,
-        303.5,
-        310.0
-      ],
-      "triangles": 2320
+      ]
     },
     {
       "name": "dm_console_side",
-      "qc": "/tmp/dm/gr_darkmatter_core/modelsrc/gr/props/dm_console_side/dm_console_side.qc",
       "modelname": "gr/props/dm_console_side/dm_console_side.mdl",
       "note": "operator console, 1 screen",
+      "bbox_units": [
+        96.35,
+        115.59,
+        134.36
+      ],
+      "bbox_cm": [
+        244.7,
+        293.6,
+        341.3
+      ],
+      "triangles": 6616,
       "parts": [
         {
           "material": "dm_steel_light",
           "smd": "dm_console_side_steel_light.smd",
-          "triangles": 280
+          "triangles": 756
         },
         {
           "material": "dm_hazard",
           "smd": "dm_console_side_hazard.smd",
-          "triangles": 12
+          "triangles": 100
         },
         {
           "material": "dm_steel",
           "smd": "dm_console_side_steel.smd",
-          "triangles": 36
+          "triangles": 132
         },
         {
-          "material": "dm_black",
-          "smd": "dm_console_side_black.smd",
-          "triangles": 180
+          "material": "dm_galv",
+          "smd": "dm_console_side_galv.smd",
+          "triangles": 524
+        },
+        {
+          "material": "dm_brass",
+          "smd": "dm_console_side_brass.smd",
+          "triangles": 1908
         },
         {
           "material": "dm_orange",
           "smd": "dm_console_side_orange.smd",
-          "triangles": 140
+          "triangles": 172
+        },
+        {
+          "material": "dm_black",
+          "smd": "dm_console_side_black.smd",
+          "triangles": 828
         },
         {
           "material": "dm_label",
@@ -716,76 +845,75 @@
         {
           "material": "dm_screen",
           "smd": "dm_console_side_screen.smd",
-          "triangles": 12
-        },
-        {
-          "material": "dm_keyboard",
-          "smd": "dm_console_side_keyboard.smd",
-          "triangles": 12
-        },
-        {
-          "material": "dm_lamp_green",
-          "smd": "dm_console_side_lamp_green.smd",
-          "triangles": 128
+          "triangles": 44
         },
         {
           "material": "dm_lamp_amber",
           "smd": "dm_console_side_lamp_amber.smd",
-          "triangles": 64
-        },
-        {
-          "material": "dm_lamp_red",
-          "smd": "dm_console_side_lamp_red.smd",
-          "triangles": 232
-        },
-        {
-          "material": "dm_galv",
-          "smd": "dm_console_side_galv.smd",
-          "triangles": 180
-        },
-        {
-          "material": "dm_brass",
-          "smd": "dm_console_side_brass.smd",
-          "triangles": 160
+          "triangles": 320
         },
         {
           "material": "dm_cable_black",
           "smd": "dm_console_side_cable_black.smd",
-          "triangles": 444
+          "triangles": 528
         },
         {
           "material": "dm_cable_red",
           "smd": "dm_console_side_cable_red.smd",
-          "triangles": 168
+          "triangles": 252
         },
         {
           "material": "dm_cable_orange",
           "smd": "dm_console_side_cable_orange.smd",
-          "triangles": 168
+          "triangles": 252
+        },
+        {
+          "material": "dm_lamp_red",
+          "smd": "dm_console_side_lamp_red.smd",
+          "triangles": 304
+        },
+        {
+          "material": "dm_lamp_green",
+          "smd": "dm_console_side_lamp_green.smd",
+          "triangles": 288
+        },
+        {
+          "material": "dm_keyboard",
+          "smd": "dm_console_side_keyboard.smd",
+          "triangles": 44
+        },
+        {
+          "material": "dm_yellow",
+          "smd": "dm_console_side_yellow.smd",
+          "triangles": 48
+        },
+        {
+          "material": "dm_gauge",
+          "smd": "dm_console_side_gauge.smd",
+          "triangles": 48
         },
         {
           "material": "dm_glow",
           "smd": "dm_console_side_glow.smd",
           "triangles": 56
         }
-      ],
-      "bbox_units": [
-        88.89,
-        111.58,
-        112.05
-      ],
-      "bbox_cm": [
-        225.8,
-        283.4,
-        284.6
-      ],
-      "triangles": 2284
+      ]
     },
     {
       "name": "dm_cable_run",
-      "qc": "/tmp/dm/gr_darkmatter_core/modelsrc/gr/props/dm_cable_run/dm_cable_run.qc",
       "modelname": "gr/props/dm_cable_run/dm_cable_run.mdl",
       "note": "floor cable bundle, 96 units",
+      "bbox_units": [
+        96.31,
+        32.0,
+        5.7
+      ],
+      "bbox_cm": [
+        244.6,
+        81.3,
+        14.5
+      ],
+      "triangles": 588,
       "parts": [
         {
           "material": "dm_cable_black",
@@ -805,29 +933,102 @@
         {
           "material": "dm_steel",
           "smd": "dm_cable_run_steel.smd",
-          "triangles": 48
+          "triangles": 176
         },
         {
           "material": "dm_hazard",
           "smd": "dm_cable_run_hazard.smd",
           "triangles": 12
         }
-      ],
+      ]
+    },
+    {
+      "name": "dm_terminal",
+      "modelname": "gr/props/dm_terminal/dm_terminal.mdl",
+      "note": "standing operator terminal",
       "bbox_units": [
-        96.31,
-        32.0,
-        5.7
+        67.81,
+        53.14,
+        89.4
       ],
       "bbox_cm": [
-        244.6,
-        81.3,
-        14.5
+        172.2,
+        135.0,
+        227.1
       ],
-      "triangles": 460
+      "triangles": 2392,
+      "parts": [
+        {
+          "material": "dm_steel_light",
+          "smd": "dm_terminal_steel_light.smd",
+          "triangles": 212
+        },
+        {
+          "material": "dm_hazard",
+          "smd": "dm_terminal_hazard.smd",
+          "triangles": 44
+        },
+        {
+          "material": "dm_steel",
+          "smd": "dm_terminal_steel.smd",
+          "triangles": 132
+        },
+        {
+          "material": "dm_label",
+          "smd": "dm_terminal_label.smd",
+          "triangles": 12
+        },
+        {
+          "material": "dm_black",
+          "smd": "dm_terminal_black.smd",
+          "triangles": 392
+        },
+        {
+          "material": "dm_lamp_green",
+          "smd": "dm_terminal_lamp_green.smd",
+          "triangles": 256
+        },
+        {
+          "material": "dm_lamp_amber",
+          "smd": "dm_terminal_lamp_amber.smd",
+          "triangles": 160
+        },
+        {
+          "material": "dm_lamp_red",
+          "smd": "dm_terminal_lamp_red.smd",
+          "triangles": 248
+        },
+        {
+          "material": "dm_brass",
+          "smd": "dm_terminal_brass.smd",
+          "triangles": 360
+        },
+        {
+          "material": "dm_screen",
+          "smd": "dm_terminal_screen.smd",
+          "triangles": 44
+        },
+        {
+          "material": "dm_orange",
+          "smd": "dm_terminal_orange.smd",
+          "triangles": 112
+        },
+        {
+          "material": "dm_cable_black",
+          "smd": "dm_terminal_cable_black.smd",
+          "triangles": 168
+        },
+        {
+          "material": "dm_cable_red",
+          "smd": "dm_terminal_cable_red.smd",
+          "triangles": 168
+        },
+        {
+          "material": "dm_cable_orange",
+          "smd": "dm_terminal_cable_orange.smd",
+          "triangles": 84
+        }
+      ]
     }
-  ],
-  "renderer": "scripts/render_smd_preview.py (Blender/Cycles, emissive materials)",
-  "previews": "previews/darkmatter_2026-12-19/",
-  "report_ru": "reports/DARKMATTER_CORE_2026-12-19_RU.md",
-  "revision": "v2: слоистое ядро (dm_core_hot / dm_plasma / dm_void / dm_field), дуги разряда dm_arc, мотыльки dm_spark, 32 материала, 94 830 тр."
+  ]
 }
