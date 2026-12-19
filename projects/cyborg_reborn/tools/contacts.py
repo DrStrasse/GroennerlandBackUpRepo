@@ -114,6 +114,14 @@ def audit():
         pairs = contacts(mesh, main)
         assert pairs == adjacent, (key, [(names[i], names[j]) for i,j in pairs ^ adjacent])
         pose_data[key] = dict(adjacent=len(pairs), nonadjacent=0)
+    # Follow the larger pauldrons through lateral lifts and a forward reach.
+    # The expected contacts include both shoulder races, not just the elbows.
+    for degrees in range(0, 91, 5):
+        lift = posed_mesh({'L_arm':(0,-degrees,0), 'R_arm':(0,degrees,0)})
+        assert contacts(lift, main) == adjacent, ('lift',degrees)
+    for step in range(11):
+        reach = posed_mesh({k:np.array(a)*step/10 for k,a in poses['reach'].items()})
+        assert contacts(reach, main) == adjacent, ('reach',step)
     for degrees in [*range(0, 76, 5), 68]:
         squat = posed_mesh({'lumbar':(degrees*13/68,0,0),
                              'L_hip':(-degrees,0,0), 'R_hip':(-degrees,0,0)})
@@ -131,6 +139,7 @@ def audit():
     return dict(chassis_sha256=sha256((folder/'chassis.smd').read_bytes()).hexdigest(),
                 head_motion=check_head_motion(names), shell_counts=counts, mounted_groups=len(counts), mount_tolerance_cm=.025,
                 body_groups_excluding_digits=len(main), poses=pose_data,
+                shoulder_lift_samples=19, shoulder_lift_max_deg=90, reach_samples=11,
                 finger_curl_samples_per_hand=11, interdigit_contacts=0,
                 lumbar_hip_sweep_samples=17, lumbar_hip_sweep_max_deg=75,
                 limits='Surface contacts only. No palm depth, joint depth or VPhysics.')

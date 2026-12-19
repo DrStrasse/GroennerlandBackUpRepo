@@ -110,6 +110,37 @@ def verify_helmet():
 
 report['helmet']=verify_helmet()
 
+def verify_sightlines():
+    """Check openings in the exported head, not a simulated lens FOV."""
+    selected=idx==next(i for i,row in enumerate(nodes) if row[1]=='head')
+    local=Rotation.from_rotvec([-.115,0,0]).apply(
+        v[selected].reshape(-1,3)-pivots['head']).reshape(-1,3,3)
+    emitters=local[np.asarray(materials)[selected]=='signal'].reshape(-1,3)
+    slopes_x=list(range(-35,36,5))
+    slopes_z=list(range(-20,16,5))
+    origins=[]
+    for side in (-1,1):
+        points=emitters[side*emitters[:,0]>0]
+        origin=(points.min(0)+points.max(0))*.5
+        origin[1]=points[:,1].min()
+        origins.append(origin)
+        # Only geometry forward of the emitter can occlude a ray.
+        a,b,c=local[local[:,:,1].min(1)<origin[1]].transpose(1,0,2)
+        e=b-a;f=c-a;r=origin-a;q=np.cross(r,e)
+        for x in slopes_x:
+            for z in slopes_z:
+                direction=[np.tan(np.deg2rad(x)),-1,np.tan(np.deg2rad(z))]
+                h=np.cross(direction,f);det=(e*h).sum(1)
+                inv=np.divide(1.,det,out=np.zeros_like(det),where=abs(det)>1e-10)
+                u=(r*h).sum(1)*inv;w=(q*direction).sum(1)*inv;t=(q*f).sum(1)*inv
+                assert not np.any((u>=0)&(w>=0)&(u+w<=1)&(t>1e-5)),(side,x,z)
+    assert np.allclose(origins,[[-6.27,-16.66,6.22],[6.27,-16.66,6.22]],atol=.001)
+    return dict(emitter_tips_head_local_cm=np.round(origins,3).tolist(),
+                separation_cm=round(float(origins[1][0]-origins[0][0]),3),
+                clear_rays_per_eye=len(slopes_x)*len(slopes_z),
+                horizontal_slopes_deg=slopes_x,vertical_slopes_deg=slopes_z)
+
+
 def verify_glb():
     """Compare serialized GLB primitives with the corresponding SMD face streams."""
     data=(root/'GR07.glb').read_bytes()
@@ -182,6 +213,20 @@ for side in ('R','L'):
         assert np.isclose(pivots[side+'_'+suffix][2],z)
     feet=v[idx==next(i for i,row in enumerate(nodes) if row[1]==side+'_foot')]
     assert abs(feet[:,:,2].min())<1e-5
+# Horizontal envelope of painted armour in the exported bind pose; exclude
+# exposed pins, actuators and cables so the two revisions are comparable.
+def armour_width(*bones):
+    indices=[i for i,row in enumerate(nodes) if row[1] in bones]
+    mask=np.isin(idx,indices)&(np.asarray(materials)==skins[0])
+    return round(float(np.ptp(v[mask,:,0])),2)
+
+
+widths=dict(shoulders=armour_width('L_arm','R_arm'),thorax=armour_width('thorax'),
+            forearm=armour_width('L_elbow'))
+assert widths['forearm']==armour_width('R_elbow')
+assert widths['shoulders']>125 and widths['thorax']>60 and widths['forearm']>23
+report['painted_span_cm']=widths
+report['sightlines']=verify_sightlines()
 report['glb']=verify_glb()
 report['pivot_cm']={k:np.round(t,3).tolist() for k,t in pivots.items() if 'digit' not in k}
 

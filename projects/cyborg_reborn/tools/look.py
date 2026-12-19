@@ -18,7 +18,7 @@ if shell_only:
         for p,n,_ in faces:
             p[:]=unpitch.apply(p-[0,-2.45,213.75])+[0,-1.5,210]
             n[:]=unpitch.apply(n)
-if portrait or shell_only:height=width
+if portrait or shell_only or 'shoulders' in sys.argv[6:]:height=width
 if 'stance' in sys.argv[6:]:
     from stance import transforms
     rotations,offsets,shifts=transforms(bones)
@@ -61,6 +61,9 @@ if portrait:
     eye=[123*sin(a),-4-123*cos(a),195 if 'low' in sys.argv[6:] else 217]
     scene['camera'].update(fov=21.8,to_world=T.look_at(origin=eye,target=[0,-4,221 if 'center' in sys.argv[6:] else 218],up=[0,0,1]))
     scene['env']['radiance']['value']=[.21,.22,.23]
+if 'shoulders' in sys.argv[6:]:
+    eye=[235*sin(a),-235*cos(a),154]
+    scene['camera'].update(fov=37,to_world=T.look_at(origin=eye,target=[0,0,167],up=[0,0,1]))
 if 'studio' in sys.argv[6:]:
     # Grazing softboxes separate the dark cheek plates, shoulder bearings and
     # boot edges from the cyclorama. No lights or backdrops enter the asset.

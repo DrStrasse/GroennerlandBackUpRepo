@@ -123,12 +123,12 @@ def pivot(x,y,z,r,s):
     # Steel axle, two flanges and a dished outer inspection cap.
     def disc(mat,l,h,rad,n):
         tube(mat,(x+s*r*l,y,z),(x+s*r*h,y,z),r*rad,n)
-    disc(iron,-.95,.95,.91,18)
+    disc(iron,-.95,.95,.91,16)
     for a in (-.88,.62):
-        disc(gasket,a-.09,a+.31,1.04,16);disc(steel,a,a+.21,1.06,18)
-    disc(steel,.9,1.02,.85,20);disc(iron,1.02,1.07,.76,20)
-    disc(bronze,1.07,1.11,.55,18);disc(gasket,1.11,1.12,.48,16)
-    disc(steel,1.12,1.14,.42,14);disc(iron,1.14,1.16,.22,8)
+        disc(gasket,a-.09,a+.31,1.04,14);disc(steel,a,a+.21,1.06,16)
+    disc(steel,.9,1.02,.85,18);disc(iron,1.02,1.07,.76,18)
+    disc(bronze,1.07,1.11,.55,16);disc(gasket,1.11,1.12,.48,14)
+    disc(steel,1.12,1.14,.42,12);disc(iron,1.14,1.16,.22,8)
     for t in np.arange(6)*pi/3:
         p=(x+s*r*1.07,y+r*.655*cos(t),z+r*.655*sin(t))
         tube(gasket,p,(p[0]+s*.14,*p[1:]),r*.062,6)
@@ -142,8 +142,8 @@ def conduit(points,r=1.15):
 
 def stack(a,b,r,count):
     a=np.array(a);step=(np.array(b)-a)/count
-    tube(gasket,a,b,r*.84,10)
-    for i in range(count):tube(iron if i==0 else gasket,a+step*i,a+step*(i+.68),r,10)
+    tube(gasket,a,b,r*.84,8)
+    for i in range(count):tube(iron if i==0 else gasket,a+step*i,a+step*(i+.68),r,8)
 
 
 joint('pelvis',None,(0,0,110),((0,0,112),(33,22,16)))
@@ -175,7 +175,7 @@ joint('thorax','lumbar',(0,0,143),((0,0,163),(46,29,37)))
 form(iron,[(141,0,0,15,11),(150,0,0,21,14),(170,0,0,24,15),(181,0,0,17,12)])
 # Keel and upper cuirass. A sharp fold below the sternum rather than a barrel.
 for sections in [[(141,14,-14,1),(142,15,-15,1),(150,19,-18,1),(151,18,-17.5,1)],
-                 [(150.6,18,-17,1),(151.4,20,-18,1),(160,23,-22,1),(177,22,-18,0),(182,18,-15,-1),(183,15,-14,-1)]]:
+                 [(150.6,18,-17,1),(151.4,20,-18,1),(160,23.5,-22,1),(177,22.8,-18,0),(182,18.5,-15,-1),(183,15,-14,-1)]]:
     rings=[]
     for z,w,y,dip in sections:
         rings.append([(a*w,y+b,z+abs(a)*dip) for a,b in [(0,0),(.7,1.65),(.96,5),(1,11),(.76,16),(-.76,16),(-1,11),(-.96,5),(-.7,1.65)]])
@@ -194,27 +194,37 @@ for s in (-1,1):
             tube(mat,(s*x,y+1,z),(s*(x+dy*.32),y-dy,z),r,12)
     conduit([(s*18,1,148),(s*25,1,153),(s*26,0,164),(s*23,0,171)],1.4)
     for z,y,x in [(152,-16.7,14),(160,-19.85,16),(177,-16.6,15)]:bolt(s*x,y,z,.69)
-    # Exposed bearing between the cuirass and the floating shoulder cap.
-    for mat,a,b,r in [(gasket,18,33,8.3),(bronze,22,23.4,9),(steel,24,27,9.2),(iron,27,29,8.8)]:
+    # The chest carries the inner race, the upper arm the outboard half.
+    # An exposed steel flange and a short clevis bridge the two plates.
+    for mat,a,b,r in [(gasket,18,33,8.85),(bronze,22,23.6,9.85),
+                      (steel,23.5,26.8,10.1),(iron,26.8,29.4,9.65),
+                      (gasket,25.6,26.2,10.26)]:
         tube(mat,(s*a,0,172),(s*b,0,172),r,16)
-    shaft(iron,(s*12,0,182),(s*26,0,179),2.4,10)
+    shaft(iron,(s*12,0,182),(s*26,0,179),2.7,10)
     conduit([(s*19,-3,179),(s*22,-2,184),(s*26,0,184),(s*32,1,176)],1.65)
+    shaft(iron,(s*21,-4,181),(s*27,-3,187),2.22,10)
+    tube(steel,(s*26.7,-3,186.7),(s*28,-3,187.2),1.89,10)
+    tube(iron,(s*29.25,-9,187.2),(s*29.25,4,187.2),2.66,12)
+    tube(steel,(s*29.25,-8.9,187.2),(s*29.25,-9.5,187.2),1.66,10)
+    tube(gasket,(s*29.25,-9.45,187.2),(s*29.25,-9.8,187.2),.87,6)
     box(paint,s*14,2,181,10,12,5,.65)
     # Access port and diagonal brace under each shoulder bearing.
     form(iron,[(148,18*s,1,4,7),(155,21*s,1,5.8,10),(165,21*s,1,5.8,10),
                (172,20*s,1,4,8)],10)
     for z in (155,164):
         for mat,x,r in [(gasket,26,4.48),(steel,26.48,3.84),(iron,26.9,3.41),(bronze,27.16,2.23),(gasket,27.3,1.49)]:
-            tube(mat,((x-.8)*s,-3,z),(x*s,-3,z),r,12)
+            tube(mat,((x-.8)*s,-3,z),(x*s,-3,z),r,10)
     shaft(iron,(s*18,-8,147),(s*24,-11,165),1.34,8)
-    # Dorsal battery pair.
-    box(iron,s*10,16,162,19,8,39);box(paint,s*10,21,162,16,12,32,.54)
-    for z in [148,172,177]:box(iron,s*10,21,z,16.8,13,2)
-    for z in range(156,168,2):box(gasket,s*10,27,z,10,1,1)
-    box(steel,s*10,27.5,170,6,1,3);box(amber,s*10,28,170,4,.5,.6)
+    # Dorsal battery pair: taper the lower corner below the arm.
+    box(iron,s*10,14,163,19,8,33)
+    form(paint,[(147,s*10,16,6,3),(154,s*10,18,8,5.5),
+                (176,s*10,18,8,5.5),(178,s*10,17,7,5)],8,.58)
+    for z in [154,172,177]:box(iron,s*10,18,z,16.8,12,2)
+    for z in range(156,168,2):box(gasket,s*10,23.5,z,10,1,1)
+    box(steel,s*10,24,170,6,1,3);box(amber,s*10,24.5,170,4,.5,.6)
     conduit([(s*11,20,177),(s*11,16,183),(s*14,7,182)],2)
     conduit([(s*22,2,176),(s*25,11,165),(s*17,17,154)],1.4)
-for z in range(146,180,4):box(steel,0,21,z,4,4,2.5)
+for z in range(146,180,4):box(steel,0,18,z,4,4,2.5)
 for z in [166,169]:
     y=-22+(z-160)*4/17+1.36
     box(iron,12,y,z,2.64,1,3);box(amber,12,y-.6,z,1.14,.64,.91)
@@ -232,35 +242,51 @@ joint('head','neck',(0,0,186),((0,-.6,199),(26,32,31)))
 for s,side in [(-1,'R'),(1,'L')]:
     arm=side+'_arm';elbow=side+'_elbow';hand=side+'_hand'
     joint(arm,'thorax',(s*33,0,172),((s*36,0,156),(16,17,31)))
-    tube(iron,(s*28,0,172),(s*41,0,172),9.3,16)
-    stack((s*40,0,143),(s*33,0,170),8.4,10)
+    tube(iron,(s*28,0,172),(s*41,0,172),9.65,16)
+    stack((s*40,0,143),(s*33,0,170),9.22,8)
     # Asymmetric pauldron, rising inboard to clear the shoulder trunnion.
     def shoulder(profile,mat):
         rings=[]
         for z,x,w,d,rake in profile:
-            rings.append([(s*x+w*sin(t),-d*cos(t),z-rake*s*sin(t)+1.45*cos(2*t))
+            # Scoop the inboard edge so it clears the rotating race and
+            # leaves the cross-pin visible through the saddle.
+            rings.append([(s*x+w*sin(t)+s*min(3.05,.36*w)*max(0,-s*sin(t))**2,
+                           -d*cos(t),z-rake*s*sin(t)+1.45*cos(2*t))
                           for t in np.arange(20)*pi/10])
         add(mat,rings)
-    shoulder([(158,40,11,14.55,3.6),(159,40,11.3,14.8,3.6),(165,39,12,15.65,4.0)],paint)
-    shoulder([(164.6,39,11.8,15.56,4),(166,38.8,11.95,15.8,4.0)],iron)
-    shoulder([(165.6,38.9,12.05,15.85,4.0),(171,38.3,11.89,15.53,4.2),(177,36.5,10.3,13.58,3.65),
-              (181.7,34.5,8,10.19,2.5),(184,33.3,5,6.77,1.8),(185,33,3.4,4.55,1.1)],paint)
-    for x,y,z in [(38,-15.76,169),(41,-15.12,162),(35,-14.4,176)]:bolt(s*x,y,z,.57)
-    # Rolled underside, with a reinforced dark lip visible below the paint.
-    shoulder([(157.5,40,10.74,14.32,3.6),(158.4,40,11.11,14.58,3.6)],iron)
+    # Deep skirt over the biceps, with a separate lower band and a rounded
+    # upper shell. The cam rises to an inboard knuckle, not a pointed cap.
+    shoulder([(157.3,40.6,11.65,14.45,2.9),(158.2,40.6,12.1,14.97,2.9),
+              (165.1,40.1,12.73,15.93,3.25)],paint)
+    shoulder([(164.75,40.1,12.6,15.79,3.25),(166,40,12.68,15.93,3.25)],iron)
+    shoulder([(165.8,40,12.86,16.11,3.25),(172,39.1,12.7,15.83,3.1),
+              (177.5,38.1,11.83,14.73,2.65),(182.3,36.6,9.94,12.43,2.1),
+              (185,35.6,7.3,9.5,1.2),(186.5,35,4.1,5.96,.65)],paint)
+    for x,y,z in [(40,-15.96,169),(42,-15.34,162),(37,-14.71,178)]:bolt(s*x,y,z,.68)
+    shoulder([(156.65,40.65,11.49,14.27,2.9),(157.8,40.6,11.82,14.63,2.9)],iron)
+    # Upper yoke follows the arm; the pivot pin itself stays on the chest.
+    shaft(iron,(s*30,-3,181),(s*34,-6,179),3.41,10)
+    shaft(iron,(s*30.8,-4,186.5),(s*34.7,-5,182.1),2.18,10)
     for y in [-4,4]:shaft(bronze,(s*44,y,145),(s*43,y,159),1.15)
-    form(paint,[(136,41*s,0,7.4,8,-s),(138,41*s,0,8,8.7,-s),(149,38*s,0,9,9.8,-s),(150,38*s,0,8.7,9.4,-s)],12,.84)
+    form(paint,[(136,41*s,0,7.66,8.8,-s),(137.4,41*s,0,8.54,9.62,-s),
+                (147,39*s,-.4,9.52,10.59,-s),(151,38*s,0,9.12,10.17,-s),
+                (152,38*s,0,8.74,9.83,-s)],12,.8)
     shaft(iron,(s*41,0,130),(s*41,0,144),5.8)
-    for z in (139,147):bolt(s*42,-8.4,z,.58)
+    # Outboard split sleeve locks the paired upper-arm piston rods.
+    form(iron,[(138.5,s*48.1,0,1.32,4.93),(140,s*48.15,0,1.84,5.35),
+               (147.5,s*47.85,0,1.91,5.44),(149.4,s*47.42,0,1.46,5.07)],8,.69)
+    for z in (139,147):bolt(s*42,-10.08,z,.58)
     joint(elbow,arm,(s*42,-1,130),((s*44,-3,116),(14,15,29)))
-    pivot(s*42,-1,130,6.55,s)
+    pivot(s*42,-1,130,7.1,s)
     tube(iron,(s*42,-1,130),(s*46,-6,99),6.2)
-    form(paint,[(102,s*46,-7,6.7,7),(112,s*45,-6,8.2,8.4),(118,s*44,-5,9.1,9.6),
-                (123,s*43,-4,8,8.7),(125,s*43,-4,6,7)],10,.81)
+    form(paint,[(102,s*46,-7,6.85,7.4),(112,s*45,-6,8.63,8.91),(118,s*44,-5,9.31,9.72),
+                (123,s*43,-4,8.42,9.21),(126,s*43,-4,7.64,8.3)],10,.81)
+    # Stepped cuff retaining the twin actuators under the elbow.
+    form(iron,[(124,s*43,-4,7.96,8.65),(126.7,s*43,-4,7.39,8.09)],10,.81)
     for y in (-5,3):
         shaft(steel,(s*51,y-2,102),(s*50,y-1,121),1.15)
         shaft(iron,(s*51,y-2,108),(s*50,y-1,118),1.87)
-    for z in [106,120]:bolt(s*46,-14,z,.65)
+    for z in [106,120]:bolt(s*46,-14.15,z,.65)
     form(iron,[(98,s*46,-6,6.1,7),(102,s*46,-6,6.7,7.5)])
     form(paint,[(99,s*46,-6,6.8,7.8),(102,s*46,-6,7,8)])
     joint(hand,elbow,(s*46,-6,98),((s*46,-6,92),(9,13,12)))
@@ -273,7 +299,7 @@ for s,side in [(-1,'R'),(1,'L')]:
             finger=f'{side}_digit{j}_{k}';joint(finger,parent,start);parent=finger
             step=[(-.32,-4.25),(-2.05,-2.82),(-2.55,-.85)][k]
             end=start+np.array([s*step[0],0,step[1]])*[1,1,1.0-j*.045] if j<4 else start+[-s*2,-2+k,-3.2]
-            tube(iron,start+[0,-1.55,0],start+[0,1.55,0],1.5,8)
+            tube(iron,start+[0,-1.55,0],start+[0,1.55,0],1.5,6)
             # Chamfered digit housings, flexible joints, capped distal phalanges.
             axis=end-start
             shaft(iron,start+.08*axis,end,1.38-.09*k,6)
@@ -385,34 +411,51 @@ def reprofile(name, origin, target, scale, shear=0, yaw=0, pitch=0):
 
 
 reprofile('pelvis',(0,0,110),(0,0,130),(1,1,1))
-reprofile('lumbar',(0,0,120),(0,0,140),(.94,1,1))
-reprofile('thorax',(0,0,143),(0,0,163),(1.043,1.07,1))
+reprofile('lumbar',(0,0,120),(0,0,140),(1.008,1.07,1))
+reprofile('thorax',(0,0,143),(0,0,163),(1.216,1.19,1))
 reprofile('neck',(0,0,176),(0,-.3,201),(1,1,.90))
 reprofile('head',(0,0,186),(0,-1.5,210),(.91,.97,22.55/26),pitch=.252)
 for s,side in [(-1,'R'),(1,'L')]:
     reprofile(side+'_hip',(s*13,0,108),(s*13,0,128),(1.095,1.1,55/52),-s*.145)
     reprofile(side+'_knee',(s*17,-1,56),(s*24.92,-1,73),(1.13,1.15,57/42),-s*.142)
     reprofile(side+'_foot',(s*19,2,14),(s*33.144,2,16),(1.08,1.12,16/14),yaw=s*.49)
-    reprofile(side+'_arm',(s*33,0,172),(s*33,0,192),(1.06,1.16,43/42),-s*.156)
-    reprofile(side+'_elbow',(s*42,-1,130),(s*49.092,-1,149),(1.05,1.01,36/32))
+    reprofile(side+'_arm',(s*33,0,172),(s*39.1,0,192),(1.21,1.31,43/42),-s*.047)
+    reprofile(side+'_elbow',(s*42,-1,130),(s*51.964,-1.31,149),(1.265,1.28,36/32))
     for name in bones:
         if name==side+'_hand' or name.startswith(side+'_digit'):
-            reprofile(name,(s*46,-6,98),(s*53.292,-6,113),(1.08,1.1,1.14),s*.14)
+            reprofile(name,(s*46,-6,98),(s*57.024,-7.71,113),(1.18,1.21,1.18),s*.14)
 
 current='head'
-# R06: face plates in the same space as the formed steel brow.
-# The dark backing recedes behind both lenses; no glass prism across the nose.
+# R09. The optical bench sits behind the rolled upper edge of the mask.
 form(gasket,[(205,0,-6,5,6),(209,0,-6,9,9),(215,0,-6,10,10),
              (220,0,-5,9,9),(225,0,-4,7,8)],16)
-for mat,low,high,offset in [(gasket,213,218.9,0),(glass,213.05,218.1,-.12)]:
-    add(mat,[[(x,y+offset,z+.05*abs(x)) for x,y in
-              [(0,-18.7),(6.9,-18.45),(9.15,-14.9),(10,-7),(-10,-7),(-9.15,-14.9),(-6.9,-18.45)]]
+for mat,low,high,offset in [(gasket,213,218.9,0),(glass,213.15,218.23,-.17)]:
+    add(mat,[[(x,y+offset,z+.035*abs(x)) for x,y in
+              [(0,-17.38),(4,-17.29),(7.65,-16.89),(9.65,-13.09),(10,-7),
+               (-10,-7),(-9.65,-13.09),(-7.65,-16.89),(-4,-17.29)]]
              for z in (low,high)])
+
+
+def objective(side):
+    # Axially recessed emitter inside a turned socket. The two optical axes
+    # are parallel in head space; the whole bench moves with the head.
+    x=side*6.27
+    z=216.22
+    def barrel(mat, profile):
+        add(mat,[[(x+r*cos(t),y,z+r*sin(t)) for t in np.arange(12)*pi/6]
+                 for y,r in profile])
+    tube(gasket,(x,-16.25,z),(x,-17.62,z),1.56,12)
+    barrel(iron,[(-17.51,1.42),(-18.07,1.32),(-18.18,1.19),(-18.18,1.13),(-17.87,1.04)])
+    barrel(bronze,[(-17.8,1.12),(-18.06,1.08),(-18.11,.99),(-17.96,.61)])
+    tube(glass,(x,-17.93,z),(x,-17.99,z),.81,12)
+    barrel(amber,[(-17.97,.345),(-18.08,.29),(-18.16,.15)])
+
+
 # Folded trapezoidal jaw, broad top edge dipping under each eye.
 rows=[]
 for z,w,y,d in [(204.18,3.52,-15.35,1.15),(205.65,4.43,-17.68,1.65),
-                (212.72,7.48,-19.92,1.92),(213.38,7.64,-19.87,2.1)]:
-    half=[(.252*w,y+.06,z),(.79*w,y+1.42,z-.28),(w,y+2.18,z+.36),
+                (213.38,7.73,-19.92,2.08),(214.01,7.85,-19.87,2.19)]:
+    half=[(.252*w,y+.06,z),(.79*w,y+1.42,z-.32),(w,y+2.18,z+.47),
           (w+2,-11,z+d),(w+1,-6,z+d)]
     rows.append([(0,y,z+.14),*half,*[(-x,b,c) for x,b,c in reversed(half)]])
 add(iron,rows)
@@ -420,45 +463,40 @@ add(iron,rows)
 # jaw casting, leaving only the bevel and narrow front planes exposed.
 add(iron,[[(x*w,y+dy,z) for x,dy in
            [(0,-.16),(.84,0),(1,.13),(.95,.73),(-.95,.73),(-1,.13),(-.84,0)]]
-          for z,w,y in [(205.87,1.02,-17.76),(206.06,1.11,-18.04),
-                        (213.39,1.86,-20.11),(213.65,1.81,-19.92)]])
+          for z,w,y in [(205.87,1.13,-17.76),(206.06,1.24,-18.04),
+                        (214.02,2.05,-20.11),(214.28,2,-19.92)]])
 for s in (-1,1):
     hub(s*6.9,-5,212,4.35,s)
     # Socket-head retainers around the control bearing; these follow head yaw.
     for t in np.arange(5)*2*pi/5:
         y=-5+2.43*cos(t);z=212+2.43*sin(t)
         tube(gasket,(s*11.89,y,z),(s*12.23,y,z),.255,6)
-    # Deep bronze iris, dark socket and a small amber emitter.
-    for mat,r,y,end in [(gasket,1.63,-18.15,-18.78),(iron,1.35,-18.7,-18.97),
-                        (bronze,1.09,-18.9,-19.06),(glass,.86,-19,-19.14),(amber,.39,-19.09,-19.2)]:
-        tube(mat,(s*5.64,y,215.81),(s*5.64,end,215.81),r,16)
-    # Flanking brow covers and the two narrow folds of the central plate.
-    add(gasket,[[(s*(x+dz*.7),y,z+dz) for x,y in [(7.15,-18.43),(7.55,-18.14),
-              (10.12,-14.61),(10.4,-9),(9,-9),(6.82,-17.33)][::s]]
-              for z,dz in [(213.55,0),(217.65,.18)]])
-    tube(steel,(s*1.1,-17.97,206.06),(s*1.86,-20.02,213.39),.084,6)
-    # Recessed fasteners on the brow and folded jaw, not luminous sensors.
-    for z in (214.45,217.12):
-        tube(iron,(s*8.22,-16.5,z),(s*8.59,-16.98,z),.29,8)
-        tube(gasket,(s*8.55,-16.94,z),(s*8.63,-17.03,z),.14,6)
-    tube(iron,(s*1.81,-19.89,213.38),(s*6.06,-18.44,213.12),.095,8)
+    objective(s)
+    # Slim side clamp behind the cheek, set back from the optical face.
+    tube(iron,(s*7.96,-16.72,214.82),(s*8.06,-16.56,217.96),.32,8)
+    tube(steel,(s*1.24,-17.97,206.06),(s*2.05,-20.02,214.02),.084,6)
+    tube(iron,(s*2.04,-19.89,214.01),(s*6.16,-18.44,213.71),.095,8)
     # The cheek returns sweep up to the ear. Small edge bevels catch the key light.
     def cheek(z, outset):
-        t=(z-206.15)/7.25
-        x=4.01+2.31*t; y=-17.34-1.37*t
-        profile=[(x,y,z),(x+.38,y+.05,z+.04),(10.12,-12.73,z+1.65),
-                 (10.6,-8.8,z+2.63),(9.25,-7.8,z+2.54),(x-.4,y+2,z)]
+        t=(z-206.15)/7.78
+        x=4.33+2.15*t; y=-17.16-1.48*t
+        profile=[(x,y,z),(x+.38,y+.05,z+.04),
+                 (x+1.42,y+1.21,z+.36+.33*t),(10.49,-13.04,z+1.65+1.04*t),
+                 (10.64,-8.8,z+2.63+.85*t),(9.25,-7.8,z+2.54),(x-.4,y+2,z)]
         return [(s*(a+outset),b-outset,c) for a,b,c in profile[::s]]
-    for base,top in [(206.15,209.7),(209.92,213.37)]:
+    for base,top in [(206.15,209.55),(209.77,214.23)]:
         add(paint,[cheek(base,-.11),cheek(base+.14,0),cheek(top-.14,0),cheek(top,-.11)])
+    # Narrow turned rim along the upper cheek, below the outer lens edge.
+    tube(iron,(s*6.55,-18.56,214.19),(s*7.97,-17.43,214.89),.115,6)
+    tube(iron,(s*7.97,-17.43,214.89),(s*10.43,-13.09,216.92),.115,6)
     tube(gasket,(s*4.2,-16.5,205.92),(s*9.8,-10.75,207.5),.86,10)
     for j in range(6):
         t=j/6
         a=np.array([s*(4.32+5.58*t),-16.57+5.81*t,205.85+1.58*t])
         tube(iron,a,a+[s*.32,.34,.085],.94,10)
     # Flush dark nuts at the three folds of the jaw.
-    for x,y,z in [(9.28,-14.25,212.5),(9,-14.16,208.65),(3.11,-19.48,212.03),(2.28,-18.59,209.35),(.99,-19.98,212.41)]:
-        tube(gasket,(s*x,y+.39,z),(s*x,y-.09,z),.185,8)
+    for x,y,z in [(9.28,-14.77,213.15),(9,-14.39,208.65),(3.11,-19.57,212.68),(2.28,-18.59,209.35),(1.25,-20.16,213.06)]:
+        tube(gasket,(s*x,y+.39,z),(s*x,y-.09,z),.185,6)
     tube(steel,(s*2.02,-17.75,205.7),(s*3.38,-16.99,204.45),.19,8)
 # Inset impact shoe. A tapered casting, not a rectangular box on the chin.
 for mat,y,w,z,h in [(gasket,-17.76,2.65,204.03,2.13),(steel,-18.04,2.2,204.15,1.91),
@@ -475,7 +513,7 @@ for s in (-1,1):
 add(gasket,[[(x,y+shift,z-.042*abs(x)) for x,y in
              [(0,-20.43),(6.86,-19.53),(9.56,-15.75),(10.27,-10.8),
               (-10.27,-10.8),(-9.56,-15.75),(-6.86,-19.53)]]
-             for z,shift in [(217.75,.18),(217.98,0),(218.85,.35)]])
+             for z,shift in [(217.86,.18),(218.09,0),(218.85,.35)]])
 shell_start=len(parts[current])
 helmet.build(parts[current],charts,paint,iron,gasket,tube)
 # Tip shell, face and head proxy as one rigid unit. The neck remains free to turn.

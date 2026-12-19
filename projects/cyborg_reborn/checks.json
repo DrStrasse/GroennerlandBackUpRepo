@@ -1,5 +1,5 @@
 {
-  "triangles": 50818,
+  "triangles": 50074,
   "joints": 47,
   "hulls": 16,
   "hull_triangles": 960,
@@ -47,13 +47,61 @@
     "peak_above_nape_cm": 1.95,
     "optics_crossing": false
   },
+  "painted_span_cm": {
+    "shoulders": 127.58,
+    "thorax": 60.96,
+    "forearm": 24.1
+  },
+  "sightlines": {
+    "emitter_tips_head_local_cm": [
+      [
+        -6.27,
+        -16.66,
+        6.22
+      ],
+      [
+        6.27,
+        -16.66,
+        6.22
+      ]
+    ],
+    "separation_cm": 12.54,
+    "clear_rays_per_eye": 120,
+    "horizontal_slopes_deg": [
+      -35,
+      -30,
+      -25,
+      -20,
+      -15,
+      -10,
+      -5,
+      0,
+      5,
+      10,
+      15,
+      20,
+      25,
+      30,
+      35
+    ],
+    "vertical_slopes_deg": [
+      -20,
+      -15,
+      -10,
+      -5,
+      0,
+      5,
+      10,
+      15
+    ]
+  },
   "glb": {
     "art_pose_sole_error_cm": {
       "R_foot": 8.978235470635809e-07,
       "L_foot": 8.303491672023711e-07
     },
-    "vertices": 64877,
-    "matched_triangles": 50818,
+    "vertices": 64885,
+    "matched_triangles": 50074,
     "max_position_error_cm": 1.2038746604048356e-05
   },
   "pivot_cm": {
@@ -83,18 +131,18 @@
       213.75
     ],
     "R_arm": [
-      -33.0,
+      -39.1,
       0.0,
       192.0
     ],
     "R_elbow": [
-      -49.092,
-      -1.0,
+      -51.964,
+      -1.31,
       149.0
     ],
     "R_hand": [
-      -53.292,
-      -6.0,
+      -57.024,
+      -7.71,
       113.0
     ],
     "R_hip": [
@@ -113,18 +161,18 @@
       16.0
     ],
     "L_arm": [
-      33.0,
+      39.1,
       0.0,
       192.0
     ],
     "L_elbow": [
-      49.092,
-      -1.0,
+      51.964,
+      -1.31,
       149.0
     ],
     "L_hand": [
-      53.292,
-      -6.0,
+      57.024,
+      -7.71,
       113.0
     ],
     "L_hip": [

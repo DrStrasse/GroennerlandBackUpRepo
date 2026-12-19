@@ -1,5 +1,5 @@
 {
-  "chassis_sha256": "d9382032bdb2fa5cab7d3ba309072c6cf3b3a2400991ab76f518c88f137b1650",
+  "chassis_sha256": "daf263ef92b8533c4371b5ee14665ceb29c1a8dbf59a18d10dac41938777575c",
   "head_motion": {
     "limits_xyz_degrees": {
       "x": [
@@ -27,11 +27,11 @@
   "shell_counts": {
     "pelvis": 50,
     "lumbar": 101,
-    "thorax": 172,
+    "thorax": 184,
     "neck": 93,
-    "head": 102,
-    "R_arm": 42,
-    "R_elbow": 39,
+    "head": 98,
+    "R_arm": 43,
+    "R_elbow": 40,
     "R_hand": 12,
     "R_digit0_0": 4,
     "R_digit0_1": 4,
@@ -51,8 +51,8 @@
     "R_hip": 24,
     "R_knee": 51,
     "R_foot": 42,
-    "L_arm": 42,
-    "L_elbow": 39,
+    "L_arm": 43,
+    "L_elbow": 40,
     "L_hand": 12,
     "L_digit0_0": 4,
     "L_digit0_1": 4,
@@ -102,6 +102,9 @@
       "nonadjacent": 0
     }
   },
+  "shoulder_lift_samples": 19,
+  "shoulder_lift_max_deg": 90,
+  "reach_samples": 11,
   "finger_curl_samples_per_hand": 11,
   "interdigit_contacts": 0,
   "lumbar_hip_sweep_samples": 17,
