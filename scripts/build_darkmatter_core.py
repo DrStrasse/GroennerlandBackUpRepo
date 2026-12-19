@@ -58,6 +58,11 @@ CDMAT = f"models/gr/props/{LIBDIR}/"
 
 # ---- master dimensions (Source units, 1 unit = 1 inch, Z up, +X = front) --- #
 DECK_TOP = 34.0
+DECK_SURFACE = 36.0        # grating level: everything on the deck stands on this
+TRAY_AZIMUTHS = (90.0, 180.0, 270.0)   # radial cable trays, one per quadrant, never in front
+SERVICE_R = 205.0          # outer end of the trays (walkway 205…228 stays clear)
+CONSOLE_AZ = (-20.0, 20.0)
+CONSOLE_R = 190.0
 SPH_Z = 330.0
 SPH_R = 74.0
 CAGE_R = 108.0
@@ -71,6 +76,36 @@ POD_R = 186.0
 # --------------------------------------------------------------------------- #
 # assemblies
 # --------------------------------------------------------------------------- #
+
+
+# --------------------------------------------------------------------------- #
+# placement helpers: everything that stands on the deck is positioned by
+# azimuth + radius and turned so that its face points where it must.
+# --------------------------------------------------------------------------- #
+
+DECK_R = 252.0            # octagon vertex radius of the deck plate
+DECK_FACE_R = DECK_R * math.cos(math.radians(22.5))   # 232.9 — flats, not vertices
+CELL_CLEAR = 166.0        # nothing may stand inside the glass cell footprint (162)
+
+RING_R_RAIL = 240.0
+RING_R_WALK = 228.0       # inner edge of the walkway along the railing
+RING_R_SERVICE = 205.0    # service furniture (trays, boxes, tanks, posts)
+
+
+def _az_xy(az_deg, r):
+    a = math.radians(az_deg)
+    return (r * math.cos(a), r * math.sin(a))
+
+
+def place(asm, az_deg, r, face_inward=True, extra_yaw=0.0, z=0.0):
+    """Put an assembly (built at the origin facing +X) on the deck ring.
+
+    `face_inward=True` turns its +X face toward the core, which is how a console,
+    terminal or junction box is actually installed: the operator stands behind it,
+    looking at the installation."""
+    yaw = az_deg + (180.0 if face_inward else 0.0) + extra_yaw
+    x, y = _az_xy(az_deg, r)
+    return asm.xf(move=(x, y, z), rot=(0.0, 0.0, yaw))
 
 
 class Asm:
@@ -383,6 +418,118 @@ MATERIALS = {
 # --------------------------------------------------------------------------- #
 
 
+
+# --------------------------------------------------------------------------- #
+# access stair: a real staircase, not a pile of blocks.
+# The deck octagon has a *corner* at +X, so the stair needs a landing that bridges
+# the two diagonal faces; from the landing seven standard risers go down.
+# --------------------------------------------------------------------------- #
+
+STAIR_W = 100.0            # clear width, matches the railing gap
+STAIR_RISE = 6.0           # 15 cm — comfortable tread rise
+STAIR_RUN = 11.0           # 28 cm tread depth
+STAIR_STEPS = 6            # 6 × 6 = 36 = deck height
+STAIR_X0 = 262.0           # landing plate edge, outside the deck plinth (253.6)
+
+
+def _landing():
+    """Bolted landing plate over the deck corner + its two support legs."""
+    A = Asm()
+    half = STAIR_W / 2.0 + 2.0
+    x0 = DECK_R - 50.0                                  # 202 — on the diagonal faces
+    xc = (x0 + STAIR_X0) / 2.0
+    A.add("dm_steel", box((STAIR_X0 - x0, 2 * half, 6.0),
+                          (xc, 0.0, DECK_SURFACE - 3.0), scale=22.0))
+    A.add("dm_grating", box((STAIR_X0 - x0 - 8, 2 * half - 8, 1.6),
+                            (xc + 2, 0.0, DECK_SURFACE + 0.4), scale=24.0))
+    # hazard border along the outer edge and the two sides
+    A.add("dm_hazard", box((3.0, 2 * half, 1.2), (STAIR_X0 - 1.5, 0.0, DECK_SURFACE + 0.6), scale=26.0))
+    for sy in (-1, 1):
+        A.add("dm_hazard", box((STAIR_X0 - x0, 3.0, 1.2),
+                               (xc, sy * (half - 1.5), DECK_SURFACE + 0.6), scale=20.0))
+    # legs to the floor + anchor plates + braces back to the deck kerb
+    for sy in (-1, 1):
+        lx, ly = STAIR_X0 - 6.0, sy * (half - 6.0)
+        A.add("dm_steel_light", cylinder(5.0, DECK_SURFACE - 6.0,
+                                         (lx, ly, (DECK_SURFACE - 6.0) / 2.0), segments=12))
+        A.add("dm_steel_light", box((22, 22, 3.0), (lx, ly, 1.5), scale=12.0))
+        for bx in (-1, 1):
+            for by in (-1, 1):
+                A.add("dm_brass", bolt((lx + bx * 7.0, ly + by * 7.0, 3.4),
+                                       r=1.6, h=1.5, segments=6))
+        A.add("dm_steel", strut((lx, ly, 6.0), (lx - 26.0, ly * 0.82, DECK_SURFACE - 4.0),
+                                2.6, segments=8))
+    return A
+
+
+def stair():
+    """Landing + straight flight: treads, risers, nosings, stringers, handrails."""
+    A = Asm()
+    A.extend(_landing())
+    half = STAIR_W / 2.0
+    for i in range(STAIR_STEPS - 1):                   # 5 treads, the 6th is the floor
+        xs = STAIR_X0 + i * STAIR_RUN                  # riser line
+        zt = DECK_SURFACE - (i + 1) * STAIR_RISE       # tread top
+        xc = xs + STAIR_RUN / 2.0
+        A.add("dm_steel_light", box((STAIR_RUN + 1.6, STAIR_W, 1.8), (xc, 0.0, zt - 0.9), scale=20.0))
+        A.add("dm_steel", box((1.2, STAIR_W, STAIR_RISE), (xs + 0.6, 0.0, zt - STAIR_RISE / 2.0),
+                              scale=16.0))
+        A.add("dm_hazard", box((2.4, STAIR_W, 1.8), (xs + 1.2, 0.0, zt - 0.9), scale=28.0))
+        for sy in (-1, 1):                             # tread brackets onto the stringers
+            A.add("dm_steel_light", box((STAIR_RUN - 3.0, 2.6, 2.2),
+                                        (xc, sy * (half - 2.0), zt - 3.0), scale=10.0))
+    # stringers + bottom base plate with anchors
+    x_end = STAIR_X0 + STAIR_STEPS * STAIR_RUN
+    for sy in (-1, 1):                       # slim channel stringers under the nosings
+        A.add("dm_steel", beam((STAIR_X0, sy * (half + 2.5), DECK_SURFACE - 11.0),
+                               (x_end - STAIR_RUN, sy * (half + 2.5), 5.0), 3.5, 8.0))
+    A.add("dm_steel_light", box((18, 2 * half + 12, 3.0), (x_end - 6.0, 0.0, 1.5), scale=14.0))
+    for sy in (-1, 1):
+        for dx in (-4.0, 4.0):
+            A.add("dm_brass", bolt((x_end - 6.0 + dx, sy * (half + 1.0), 3.4),
+                                   r=1.5, h=1.4, segments=6))
+    # handrails on both sides: posts, top rail and mid rail following the slope
+    posts = ((STAIR_X0 + 3.0, DECK_SURFACE - 3.0),
+             (STAIR_X0 + 3.0 * STAIR_RUN, DECK_SURFACE - 3.0 * STAIR_RISE),
+             (x_end - 2.0, 1.5))
+    for sy in (-1, 1):
+        y = sy * (half + 3.5)
+        rail_pts = []
+        for (px, pz) in posts:
+            A.add("dm_steel_light", cylinder(2.2, 42.0, (px, y, pz + 21.0), segments=10))
+            A.add("dm_steel_light", box((9, 9, 2.0), (px, y, pz + 1.0), scale=8.0))
+            for bx in (-1, 1):
+                for by in (-1, 1):
+                    A.add("dm_brass", bolt((px + bx * 2.8, y + by * 2.8, pz + 2.2),
+                                           r=0.9, h=0.9, segments=6))
+            rail_pts.append((px, y, pz + 42.0))
+        for a, b in zip(rail_pts, rail_pts[1:]):
+            A.add("dm_orange", strut(a, b, 1.9, segments=8))
+            mid = ((a[0], a[1], a[2] - 20.0), (b[0], b[1], b[2] - 20.0))
+            A.add("dm_orange", strut(mid[0], mid[1], 1.5, segments=8))
+        # tie the stair rail into the deck railing so the guard is continuous
+        deck_end = (RING_R_RAIL * math.cos(math.radians(14.5)),
+                    sy * RING_R_RAIL * math.sin(math.radians(14.5)), 68.0)
+        A.add("dm_orange", strut(rail_pts[0], deck_end, 1.7, segments=8))
+    return A
+
+
+def junction_box():
+    """Floor junction box, bolted down, label and cable entry on the +X face."""
+    A = Asm()
+    A.add("dm_steel_light", box((26, 20, 16), (0.0, 0.0, 44.0), scale=14.0))
+    A.add("dm_black", box((22, 16, 1.0), (0.0, 0.0, 52.3), scale=10.0))
+    A.add("dm_label", plate((0.8, 18, 12), (13.4, 0.0, 44.0), scale=1.0))
+    A.add("dm_yellow", box((2, 21, 2), (0.0, 10.4, 52.0), scale=8.0))
+    for sx in (-1, 1):
+        for sy in (-1, 1):
+            A.add("dm_brass", bolt((sx * 11.0, sy * 8.0, 52.9), r=1.2, h=1.0, segments=6))
+    # cable entry: gland on the back, bundle to the floor
+    A.add("dm_brass", cylinder(2.6, 3.0, (-13.6, 6.0, 40.0), segments=10))
+    A.extend(bundle((-14.0, 6.0, 40.0), (-22.0, 6.0, 37.0), n=3, radius=1.0, sag=1.2))
+    return A
+
+
 def deck():
     A = Asm()
     # concrete plinth -> steel drum -> grating surface (octagonal, flat face to +X)
@@ -405,49 +552,36 @@ def deck():
         px, py = 130 * math.cos(a), 130 * math.sin(a)
         A.add("dm_steel", box((170, 2.0, 1.0), (px, py, 36.3), scale=12.0))
 
-    # cable trays between the pylons (four, on the diagonals between pods)
-    for ang in (67.5, 157.5, 247.5, 337.5):
-        c, s = math.cos(math.radians(ang)), math.sin(math.radians(ang))
-        p0 = (100 * c, 100 * s, 36.0)
-        p1 = (206 * c, 206 * s, 36.0)
-        A.add("dm_galv", beam(p0, p1, 26, 4))
-        A.add("dm_steel_light", beam((p0[0], p0[1] + 12, p0[2] + 3), (p1[0], p1[1] + 12, p1[2] + 3), 2, 8))
-        A.add("dm_steel_light", beam((p0[0], p0[1] - 12, p0[2] + 3), (p1[0], p1[1] - 12, p1[2] + 3), 2, 8))
-        A.extend(bundle((p0[0], p0[1] - 5, p0[2] + 4), (p1[0], p1[1] - 5, p1[2] + 4),
-                        n=3, radius=1.2, sag=3.0, spread=4.0))
+    # cable trays: three, radial, starting at the cell kerb and ending in a
+    # junction box.  Nothing here reaches inside the glass cell any more.
+    for ang in TRAY_AZIMUTHS:
+        c, sn = math.cos(math.radians(ang)), math.sin(math.radians(ang))
+        p0 = (CELL_CLEAR + 6, 0.0, 36.0)
+        p1 = (SERVICE_R, 0.0, 36.0)
+        tr = Asm()
+        tr.add("dm_galv", beam(p0, p1, 26, 4))
+        tr.add("dm_steel_light", beam((p0[0], 12, p0[2] + 3), (p1[0], 12, p1[2] + 3), 2, 8))
+        tr.add("dm_steel_light", beam((p0[0], -12, p0[2] + 3), (p1[0], -12, p1[2] + 3), 2, 8))
+        for x in (p0[0] + 4, (p0[0] + p1[0]) / 2, p1[0] - 4):
+            tr.add("dm_steel", box((6, 30, 2.2), (x, 0.0, 36.6), scale=8.0))
+            for sy in (-1, 1):
+                tr.add("dm_brass", bolt((x, sy * 12.0, 38.2), r=1.3, h=1.2, segments=6))
+        tr.extend(bundle((p0[0], -5, 40.0), (p1[0], -5, 40.0), n=3, radius=1.2,
+                         sag=2.0, spread=4.0))
+        A.extend(place(tr, ang, 0.0, face_inward=False))
 
-    # keep-clear hazard markings around the core footprint
-    for i in range(12):
-        a = math.tau * i / 12
-        x, y = 118 * math.cos(a), 118 * math.sin(a)
-        A.add("dm_hazard", box((16, 30, 0.8), (x, y, 36.4), scale=18.0))
+    # keep-clear hazard markings: a dashed ring just outside the cell kerb
+    for i in range(8):
+        a = math.radians(22.5 + 45.0 * i)
+        x, y = 176 * math.cos(a), 176 * math.sin(a)
+        A.add("dm_hazard", box((34, 4.0, 0.8), (x, y, 36.4), scale=18.0))
+        A.add("dm_hazard", box((4.0, 34, 0.8), (x, y, 36.4), scale=18.0))
 
-    # front stair: three block steps with hazard nosings and handrails
-    for i in range(3):
-        top = 25.5 - 8.5 * i
-        x = 259.5 + 15 * i
-        A.add("dm_steel", box((15, 72, top), (x, 0.0, top / 2), scale=18.0))
-        A.add("dm_hazard", box((2.2, 72, 1.6), (x + 7.4, 0.0, top - 0.8), scale=18.0))
-    for side in (-1, 1):
-        y = 36.0 * side
-        prev = None
-        for i, (px, pz) in enumerate(((259.5, 60.0), (274.5, 51.5), (289.5, 43.0))):
-            A.add("dm_steel_light", cylinder(2.2, pz - (25.5 - 8.5 * i) + 2.0,
-                                            (px, y, (pz + (25.5 - 8.5 * i)) / 2 + 1.0),
-                                            segments=8))
-            if prev:
-                A.add("dm_orange", strut(prev, (px, y, pz), 1.7, segments=8))
-            prev = (px, y, pz)
+    A.extend(stair())
 
-    # junction boxes on the deck floor
-    for i, ang in enumerate((20.0, 160.0, 200.0, 340.0)):
-        a = math.radians(ang)
-        x, y = 150 * math.cos(a), 150 * math.sin(a)
-        A.add("dm_steel_light", box((28, 20, 16), (x, y, 44), scale=14.0))
-        A.add("dm_black", box((24, 16, 1.0), (x, y, 52.3), scale=10.0))
-        A.add("dm_label", plate((0.8, 18, 12), (x + 14.4, y, 44), scale=1.0))
-        A.add("dm_yellow", box((2, 21, 2), (x, y + 10.4, 52.0), scale=8.0))
-        A.extend(bundle((x, y - 6, 50), (x, y - 40, 36.5), n=4, radius=1.0, sag=6.0, spread=3.0))
+    # one junction box at the outer end of every tray — the tray now ends in it
+    for ang in TRAY_AZIMUTHS:
+        A.extend(place(junction_box(), ang, SERVICE_R + 16.0, face_inward=True))
     return A
 
 
@@ -753,17 +887,26 @@ def glass_cell():
     a = math.radians(az)
     c, sn = math.cos(a), math.sin(a)
     door_z = 130.0
-    A.add("dm_steel_light", rot(box((9, 62, 148), (CELL_R - 2.0, 0, door_z), scale=20.0), az))
-    A.add("dm_steel", rot(box((5, 52, 136), (CELL_R - 6.0, 0, door_z), scale=18.0), az))
-    A.add("dm_hazard", rot(plate((0.8, 40, 11), (CELL_R - 8.8, 0, door_z + 52), scale=1.0), az))
-    A.add("dm_black", rot(box((3, 8, 8), (CELL_R - 9.2, 20, door_z), scale=8.0), az))
+    # the door hangs on the OUTSIDE of the pane in its own bolted frame, so it
+    # reads as a blast door instead of a plate sunk into the glass
+    A.add("dm_steel_light", rot(box((7, 74, 164), (CELL_R + 4.6, 0, door_z), scale=20.0), az))
+    A.add("dm_steel", rot(box((4, 62, 150), (CELL_R + 8.0, 0, door_z), scale=18.0), az))
+    for sy in (-1, 1):                                  # hinge stile, handle stile
+        A.add("dm_galv", rot(box((6, 6, 150), (CELL_R + 8.6, sy * 0.0, door_z), scale=8.0), az))
+    A.add("dm_hazard", rot(plate((0.8, 40, 11), (CELL_R + 10.4, 0, door_z + 56), scale=1.0), az))
+    A.add("dm_label", rot(plate((0.8, 22, 9), (CELL_R + 10.4, 0, door_z - 46), scale=1.0), az))
+    A.add("dm_black", rot(box((3, 8, 8), (CELL_R + 11.0, 22, door_z), scale=8.0), az))
     A.add("dm_brass", rot(transform(torus_arc(8.0, 1.6, seg_u=20, seg_v=6),
-                                    (CELL_R - 11.0, 0, door_z)), az))
-    A.add("dm_brass", rot(cylinder(2.4, 4.0, (CELL_R - 11.0, 0, door_z), segments=10), az))
+                                    (CELL_R + 13.0, 0, door_z)), az))
+    A.add("dm_brass", rot(cylinder(2.4, 4.0, (CELL_R + 13.0, 0, door_z), segments=10), az))
     for i in range(4):                                  # hand-wheel spokes
-        ang = math.radians(45 + 90 * i)
         A.add("dm_brass", rot(box((1.8, 15.0, 1.8),
-                                  (CELL_R - 11.0, 0.0, door_z), scale=6.0), az + 45 * i))
+                                  (CELL_R + 13.0, 0.0, door_z), scale=6.0), az + 45 * i))
+    # step up to the door and the deck marking in front of it
+    A.add("dm_grating", rot(box((16, 62, 3.0), (CELL_R + 20.0, 0, DECK_SURFACE + 1.5),
+                                scale=18.0), az))
+    A.add("dm_hazard", rot(box((16, 6, 1.2), (CELL_R + 20.0, 32, DECK_SURFACE + 0.8),
+                               scale=18.0), az))
     return A
 
 
@@ -907,10 +1050,12 @@ def upper_emitter(az_deg):
     A = Asm()
     a = math.radians(az_deg)
     c, s_ = math.cos(a), math.sin(a)
+    # all four hang above the cell coping (top plate reaches 476.5) and aim down
+    # at the lid — before, the arms went straight through the armoured glass
     root = (168.0 * c, 168.0 * s_, GANTRY_Z - 8)
-    elbow = (152.0 * c, 152.0 * s_, 458.0)
-    head = (130.0 * c, 130.0 * s_, 416.0)
-    tip = (101.0 * c, 101.0 * s_, 382.0)
+    elbow = (154.0 * c, 154.0 * s_, 488.0)
+    head = (136.0 * c, 136.0 * s_, 481.0)
+    tip = (116.0 * c, 116.0 * s_, 477.5)
     # mount under the gantry beams
     A.add("dm_steel", box((34, 30, 16), (root[0], root[1], root[2]), scale=14.0))
     A.add("dm_steel_light", box((26, 22, 6), (root[0], root[1], root[2] + 12), scale=10.0))
@@ -1476,11 +1621,11 @@ def terminal(at=(0.0, 0.0), az=0.0):
 # --------------------------------------------------------------------------- #
 
 
-def tank(angle):
+def tank(angle, R=206.0):
+    """Coolant tank on the service ring (r=150 put it inside the glass cell)."""
     A = Asm()
     a = math.radians(angle)
     c, s = math.cos(a), math.sin(a)
-    R = 150.0
     cx, cy = R * c, R * s
     z0 = DECK_TOP
     # body
@@ -1560,28 +1705,180 @@ def cable_run():
 
 
 
+
+# --------------------------------------------------------------------------- #
+# deck furniture: one operator station, one door terminal, one cable run.
+# Everything is placed by azimuth+radius, faces where it should face and is
+# bolted down; the service ring carries trays, boxes, tanks and beacons.
+# --------------------------------------------------------------------------- #
+
+def _bolt_square(cx, cy, z, half=9.0, n=4, r=1.6):
+    out = []
+    for bx in (-1, 1):
+        for by in (-1, 1):
+            out += bolt((cx + bx * half, cy + by * half, z), r=r, h=1.4, segments=6)
+    return out
+
+
+def operator_platform():
+    """The control console stands on its own bolted balcony off the deck rim.
+
+    Why not on the deck: the ring between the cell kerb (r=162) and the railing
+    (r=240) is only 2 m wide, while a console is 2.6 m deep — on the deck it hung
+    through the glass cell.  The balcony is a steel deck cantilevered off the rim
+    beam on four brackets, carried by two anchored legs, with its own railing tied
+    into the deck railing, a floor gland behind the desk and an under-slung cable
+    tray that lands in a junction box on the deck ring.
+    """
+    A = Asm()
+    inner, outer = 244.0, 404.0          # radial extent (244…404 = 4 m)
+    half_w = 110.0                       # tangential half width (220 = 5.6 m)
+    cx = (inner + outer) / 2.0
+    depth = outer - inner
+
+    # --- deck plate, grating, hazard border --------------------------------
+    A.add("dm_steel", box((depth, 2 * half_w, 6.0), (cx, 0.0, 30.0), scale=26.0))
+    A.add("dm_grating", box((depth - 8, 2 * half_w - 8, 1.6), (cx, 0.0, 33.6), scale=30.0))
+    A.add("dm_hazard", box((3.0, 2 * half_w, 1.4), (outer - 1.5, 0.0, 35.4), scale=34.0))
+    for sy in (-1, 1):
+        A.add("dm_hazard", box((depth - 4, 3.0, 1.4), (cx, sy * (half_w - 1.5), 35.4),
+                               scale=30.0))
+    # --- frame: two radial main beams and two cross beams ------------------
+    for sy in (-1, 1):
+        A.add("dm_steel", box((depth - 18, 10.0, 16.0), (cx, sy * (half_w - 20.0), 20.0),
+                              scale=22.0))
+    for x in (inner + 8.0, outer - 10.0):
+        A.add("dm_steel", box((9.0, 2 * half_w - 26.0, 11.0), (x, 0.0, 22.0), scale=16.0))
+    # --- two legs on anchor plates, with knee braces -----------------------
+    for sy in (-1, 1):
+        lx, ly = outer - 12.0, sy * (half_w - 18.0)
+        A.add("dm_steel_light", cylinder(6.5, 26.0, (lx, ly, 13.0), segments=12))
+        A.add("dm_steel_light", box((30, 30, 4.5), (lx, ly, 2.2), scale=14.0))
+        for bx in (-1, 1):
+            for by in (-1, 1):
+                A.add("dm_brass", bolt((lx + bx * 10.0, ly + by * 10.0, 4.4),
+                                       r=1.8, h=1.5, segments=6))
+        A.add("dm_steel", strut((lx, ly, 12.0), (lx - 40.0, ly, 28.0), 3.0, segments=8))
+        A.add("dm_steel", strut((lx, ly, 12.0), (lx, ly * 0.45, 28.0), 2.6, segments=8))
+    # --- four brackets bolting the inner edge to the deck rim beam ---------
+    for sy in (-1, 1):
+        for x in (inner + 4.0, inner + 46.0):
+            A.add("dm_steel_light", box((16.0, 11.0, 22.0), (x, sy * (half_w - 12.0), 21.0),
+                                        scale=12.0))
+            for by in (-1, 1):
+                A.add("dm_brass", bolt((x, sy * (half_w - 12.0) + by * 6.5, 32.4),
+                                       r=1.4, h=1.3, segments=6))
+    # --- railing: outer edge and both sides, opening toward the deck -------
+    posts = [(outer - 3.0, half_w - 6.0 - i * (2 * half_w - 12.0) / 4.0) for i in range(5)]
+    for sy in (-1, 1):
+        posts += [(x, sy * (half_w - 6.0)) for x in (inner + 8.0, inner + 52.0, outer - 3.0)]
+    for (px, py) in posts:
+        A.add("dm_steel_light", cylinder(2.2, 40.0, (px, py, 56.0), segments=8))
+        A.add("dm_steel_light", box((8, 8, 2.4), (px, py, 37.2), scale=8.0))
+        A.add("dm_brass", bolt((px, py, 38.8), r=1.3, h=1.2, segments=6))
+    ys = [half_w - 6.0 - i * (2 * half_w - 12.0) / 4.0 for i in range(5)]
+    xs = (inner + 8.0, inner + 52.0, outer - 3.0)
+    for z, rad in ((76.0, 1.8), (58.0, 1.5)):
+        for y0, y1 in zip(ys, ys[1:]):
+            A.add("dm_orange", strut((outer - 3.0, y0, z), (outer - 3.0, y1, z), rad,
+                                     segments=8))
+        for sy in (-1, 1):
+            for x0, x1 in zip(xs, xs[1:]):
+                A.add("dm_orange", strut((x0, sy * (half_w - 6.0), z),
+                                         (x1, sy * (half_w - 6.0), z), rad, segments=8))
+        # returns that tie the balcony rail into the deck railing ends
+        for sy in (-1, 1):
+            A.add("dm_orange", strut((inner + 8.0, sy * (half_w - 6.0), z),
+                                     (inner - 14.0, sy * 74.0, z - 2.0), rad, segments=8))
+    for sy in (-1, 1):
+        A.add("dm_hazard", box((depth - 26.0, 1.6, 8.0), (cx + 8.0, sy * (half_w - 6.0), 42.0),
+                               scale=26.0))
+    # --- threshold plate where the balcony meets the deck ------------------
+    A.add("dm_steel", box((24.0, 100.0, 5.0), (inner - 7.0, 0.0, 33.0), scale=18.0))
+    A.add("dm_hazard", box((3.0, 100.0, 1.2), (inner - 18.0, 0.0, 36.2), scale=24.0))
+
+    # --- the console itself: faces the core ---------------------------------
+    A.extend(console(main=True, at=(0.0, 0.0)).xf(rot=(0.0, 0.0, 180.0))
+             .xf(move=(300.0, 0.0, 0.0)))
+    for sy in (-1, 1):                       # anchor bolts beside the console plinth
+        for dx in (-24.0, 24.0):
+            A.add("dm_brass", bolt((300.0 + dx, sy * 62.0, 37.2), r=1.5, h=1.3, segments=6))
+    # floor gland and cable drop behind the desk
+    A.add("dm_steel_light", box((16, 16, 2.6), (366.0, 0.0, 37.0), scale=10.0))
+    for bx in (-1, 1):
+        for by in (-1, 1):
+            A.add("dm_brass", bolt((366.0 + bx * 5.5, by * 5.5, 38.6), r=1.2, h=1.1,
+                                   segments=6))
+    A.extend(bundle((366.0, 0.0, 38.0), (330.0, 0.0, 25.0), n=4, radius=1.2, sag=3.0,
+                    spread=3.0))
+    # --- under-slung cable tray landing at the deck rim --------------------
+    A.add("dm_galv", box((104.0, 8.0, 4.0), (308.0, 0.0, 24.0), scale=18.0))
+    for x in (268.0, 308.0, 348.0):
+        A.add("dm_steel_light", box((5.0, 18.0, 3.0), (x, 0.0, 26.8), scale=8.0))
+    A.extend(bundle((356.0, 0.0, 25.5), (302.0, 0.0, 25.5), n=3, radius=1.1, sag=1.2))
+    A.add("dm_rust", cylinder(4.6, 7.0, (246.0, 0.0, 24.0), segments=12))
+    return place(A, 290.0, 0.0, face_inward=False)
+
+
+def deck_service():
+    """Terminal at the service door, coolant tanks, beacons and a floor cable run."""
+    A = Asm()
+    # access-control terminal beside the cell door: it stands on the walkway with
+    # its screen across it, so the operator reads it while the door stays clear
+    term = Asm([(m, t) for m, t in terminal(at=(0.0, 0.0)).items])
+    for bx in (-1, 1):
+        for by in (-1, 1):
+            term.add("dm_brass", bolt((bx * 15.0, by * 12.0, 1.2), r=1.5, h=1.3, segments=6))
+    A.extend(place(term, 221.0, 205.0, face_inward=False, extra_yaw=90.0))
+    # its cable drops behind the desk and runs to the end of the nearest tray
+    A.extend(bundle(_az_xy(221.0, 214.0) + (40.0,), _az_xy(192.0, 206.0) + (38.0,),
+                    n=3, radius=1.1, sag=3.0, spread=3.0))
+    A.add("dm_steel", box((5, 14, 2.4), _az_xy(206.0, 210.0) + (DECK_SURFACE + 3.2,),
+                          scale=8.0))
+    # junction box where the platform cable lands on the deck ring
+    A.extend(place(junction_box(), 290.0, 222.0, face_inward=True))
+    # two coolant tanks on the service ring, clear of trays and pylons
+    for ang in (-110.0, 110.0):
+        A.extend(tank(ang))
+        x, y = _az_xy(ang, 206.0)
+        for bx in (-1, 1):
+            for by in (-1, 1):
+                A.add("dm_brass", bolt((x + bx * 30.0, y + by * 30.0, DECK_SURFACE + 1.2),
+                                       r=1.8, h=1.5, segments=6))
+    return A
+
+
 def deck_railing():
     """Pipe railing and a rusty service pipe around the deck rim (stair gap at +X)."""
     A = Asm()
-    R = 240.0
-    a0, a1 = 26.0, 334.0
-    n = 15
-    for i in range(n + 1):
-        a = math.radians(a0 + (a1 - a0) * i / n)
-        x, y = R * math.cos(a), R * math.sin(a)
-        A.add("dm_steel_light", cylinder(2.0, 34, (x, y, 36 + 17), segments=8))
-        A.add("dm_steel_light", box((7, 7, 2.4), (x, y, 36 + 1.2), scale=8.0))
-        A.add("dm_brass", bolt((x, y, 38.6), r=1.4, h=1.3, segments=6))
-    for z, minor in ((68.0, 1.7), (53.0, 1.4)):
-        A.add("dm_galv", torus_arc(R, minor, u0=a0, u1=a1, seg_u=48, seg_v=7,
-                                   center=(0, 0, z)))
-    A.add("dm_hazard", torus_arc(R, 1.0, u0=a0, u1=a1, seg_u=48, seg_v=5,
-                                 center=(0, 0, 44.0)))
+    R = RING_R_RAIL
+    # two openings: the stair landing at +X and the operator platform at -70 deg
+    arcs = ((14.5, 268.0), (312.0, 345.5))
+    for a0, a1 in arcs:
+        n = max(3, int(round((a1 - a0) / 18.0)))
+        for i in range(n + 1):
+            a = math.radians(a0 + (a1 - a0) * i / n)
+            x, y = R * math.cos(a), R * math.sin(a)
+            A.add("dm_steel_light", cylinder(2.0, 34, (x, y, 36 + 17), segments=8))
+            A.add("dm_steel_light", box((7, 7, 2.4), (x, y, 36 + 1.2), scale=8.0))
+            A.add("dm_brass", bolt((x, y, 38.6), r=1.4, h=1.3, segments=6))
+        for z, minor in ((68.0, 1.7), (53.0, 1.4)):
+            A.add("dm_galv", torus_arc(R, minor, u0=a0, u1=a1, seg_u=44, seg_v=7,
+                                       center=(0, 0, z)))
+        A.add("dm_hazard", torus_arc(R, 1.0, u0=a0, u1=a1, seg_u=44, seg_v=5,
+                                     center=(0, 0, 44.0)))
     # rusty service pipe hugging the rim, with hangers
-    A.add("dm_rust", torus_arc(R - 9, 4.2, u0=8.0, u1=352.0, seg_u=56, seg_v=9,
-                               center=(0, 0, 26.0)))
-    for i in range(10):
-        a = math.radians(18.0 + 32.4 * i)
+    # the service pipe stops at the stair gap instead of cutting across its mouth
+    for u0, u1 in ((15.5, 267.5), (312.5, 344.5)):
+        A.add("dm_rust", torus_arc(R - 9, 4.2, u0=u0, u1=u1, seg_u=44, seg_v=9,
+                                   center=(0, 0, 26.0)))
+        for u in (u0, u1):                        # flanged ends either side of a gap
+            a = math.radians(u)
+            x, y = (R - 9) * math.cos(a), (R - 9) * math.sin(a)
+            A.add("dm_rust", cylinder(5.4, 3.0, (x, y, 26.0), segments=12))
+            A.add("dm_steel", box((9, 4, 14), (x, y, 32.0), scale=8.0))
+    for i in range(8):
+        a = math.radians(30.0 + 42.0 * i)
         x, y = (R - 9) * math.cos(a), (R - 9) * math.sin(a)
         A.add("dm_steel", box((9, 4, 12), (x, y, 30.0), scale=8.0))
         A.add("dm_brass", cylinder(5.0, 3.0, (x, y, 26.0), segments=10))
@@ -1589,18 +1886,20 @@ def deck_railing():
 
 
 def warning_posts():
+    """Four beacons on the service ring — outside the cell, clear of the stair."""
     A = Asm()
-    for i in range(4):
-        a = math.tau * i / 4 + math.pi / 4 - 0.28
-        x, y = 118 * math.cos(a), 118 * math.sin(a)
+    for az in (65.0, 155.0, 245.0, 325.0):
+        a = math.radians(az)
+        x, y = RING_R_WALK * 0.95 * math.cos(a), RING_R_WALK * 0.95 * math.sin(a)
         A.add("dm_steel_light", cylinder(4.0, 46, (x, y, DECK_TOP + 23), segments=10))
         A.add("dm_hazard", cylinder(4.4, 10, (x, y, DECK_TOP + 34), segments=10, scale=22))
         A.add("dm_lamp_amber", sphere(4.2, (x, y, DECK_TOP + 50), segments=12, rings=6))
         A.add("dm_steel_light", ring_xf(5.6, 0.9, (x, y, DECK_TOP + 50), rot=(90, 0, 0),
                                         seg_u=14, seg_v=6))
         A.add("dm_steel_light", box((14, 14, 3), (x, y, DECK_TOP + 2), scale=10.0))
-        A.extend(bundle((x, y, DECK_TOP + 6), (x * 1.4, y * 1.4, DECK_TOP + 4), n=2,
-                        radius=1.1, sag=3))
+        A.extend(bundle((x, y, DECK_TOP + 6), (x * 0.93, y * 0.93, DECK_TOP + 3), n=2,
+                        radius=1.1, sag=2))
+        A.add("dm_steel", box((5, 12, 2.4), (x * 0.95, y * 0.95, DECK_SURFACE + 3.4), scale=8.0))
     return A
 
 
@@ -1628,20 +1927,8 @@ def build_props_spec():
         rig.extend(pylon().xf(rot=(0, 0, ang)))
     for ang in (22.5, 112.5, 202.5, 292.5):
         rig.extend(upper_emitter(ang))
-    rig.extend(console(main=True, at=(177.0, 0.0)).xf(rot=(0, 0, 24.0)))
-    for ang in (-34.0, 72.0, 186.0):
-        rig.extend(console(main=False, at=(181.0, 0.0)).xf(rot=(0, 0, ang)))
-    rig.extend(terminal(at=(212.0, 0.0), az=112.0))
-    rig.extend(terminal(at=(212.0, 0.0), az=262.0))
-    for ang in (-100.0, 100.0):
-        rig.extend(tank(ang))
-    rig.extend(cable_run().xf(move=(120, -60, 0), rot=(0, 0, 20)))
-    rig.extend(cable_run().xf(move=(-70, 120, 0), rot=(0, 0, 105)))
-    # long service cables snaking across the deck
-    for p0, p1, sag in (((150, 0, 40), (60, 120, 40), 26),
-                        ((-150, 0, 40), (-60, -120, 40), 26),
-                        ((0, -150, 40), (120, -60, 40), 22)):
-        rig.extend(bundle(p0, p1, n=3, radius=1.4, sag=sag, spread=3.0))
+    rig.extend(operator_platform())
+    rig.extend(deck_service())
     props.append({"name": "dm_core_rig", "asm": rig, "mass": 9000,
                   "surfaceprop": "metal", "note": "dark-matter core installation",
                   "variants": [{"name": "dm_core_rig_sealed", "asm": glass_cell(),

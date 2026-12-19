@@ -17,9 +17,20 @@
 
 ## Пак
 
-`sources/darkmatter_2026-12-19/packs/gr_darkmatter_core_v5.zip` —
-12 260 489 байт, 251 файл, sha256
-`1e105de7be2c67f36bdb202cc8f08eb172e1065a6c7919429beb2db6ae057963`.
+`sources/darkmatter_2026-12-19/packs/gr_darkmatter_core_v6.zip` —
+11 921 991 байт, 253 файл, sha256 `5799dad0db415a0b538ebae61cfe01b7897f82fe8338f6f688ec5b4e7d320932`.
+
+## Планировка (v6)
+
+Вся палуба пересобрана по правилам расстановки, а не «где влезло».
+
+| Что | Ключ / место | Действие |
+|---|---|---|
+| Постановка предмета | `place(asm, az, r, face_inward)` | один вызов задаёт азимут, радиус и поворот; ассамблея строится в нуле и поворачивается до переноса — двойного вращения (`at=` + `.xf(rot=)`) больше нет |
+| Лестница | `_landing()`, `stair()` | площадка на углу октагона, 6 подъёмов × 6, проступь 11, ширина 100, тетивы, поручни по маршу, анкерные плиты |
+| Балкон оператора | `operator_platform()` | 220×160 за ограждением, 4 болтовых кронштейна + 2 ноги на плитах с анкерами, лоток под балконом, ввод в коробку на палубе |
+| Зонирование | `TRAY_AZIMUTHS`, `SERVICE_R`, `CELL_CLEAR` | внутри 166 — камера (пусто), лотки 172…205 на 90/180/270, коробки на 221, баки ±110 на 206, маячки 65/155/245/325, проход 205…228 |
+| Ограждение | `deck_railing()` | два проёма (лестница ±14.5°, балкон 268…312°), служебная труба разорвана с фланцами |
 
 ## Реализм поверхности (v5)
 
@@ -49,7 +60,7 @@ StudioMDL читает имя материала перед **каждым** т�
 python3 scripts/build_darkmatter_art.py --out props/darkmatter/art
 python3 scripts/build_darkmatter_core.py --out /tmp/dm --report /tmp/dm/report.json --smooth-angle 40
 python3 scripts/check_smd_materials.py /tmp/dm/gr_darkmatter_core/modelsrc
-cd /tmp/dm && zip -9 -r gr_darkmatter_core_v5.zip gr_darkmatter_core
+cd /tmp/dm && zip -9 -r gr_darkmatter_core_v6.zip gr_darkmatter_core
 LD_LIBRARY_PATH=/tmp/xstubs /tmp/bvenv/bin/python scripts/render_darkmatter_previews.py \
         --pack /tmp/dm/gr_darkmatter_core --out previews/darkmatter_2026-12-19
 python3 scripts/build_darkmatter_sheets.py

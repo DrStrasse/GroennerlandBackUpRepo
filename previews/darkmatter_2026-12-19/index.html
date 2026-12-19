@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="ru">
 <meta charset="utf-8">
-<title>ДМ-4 — установка ядра на тёмной материи — gr_darkmatter_core_v5</title>
+<title>ДМ-4 — установка ядра на тёмной материи — gr_darkmatter_core_v6</title>
 <style>
   :root { color-scheme: dark; }
   body { margin: 0; padding: 32px; background: #14151a; color: #e8ecf0;
@@ -19,17 +19,17 @@
 </style>
 <h1>ДМ-4 — установка ядра на тёмной материи</h1>
 <p class="lead">
-  Пак <code>gr_darkmatter_core_v5</code> · 7 моделей · 34 материала (13 светящихся) ·
-  156 630 треугольников · гладкие нормали (40°) и фаска 45° на всех коробках ·
+  Пак <code>gr_darkmatter_core_v6</code> · 7 моделей · 34 материала (13 светящихся) ·
+  143 378 треугольников · новая лестница, пульт на болтовом балконе, зонирование палубы ·
   ядро за бронестеклянной камерой · всё <code>$staticprop</code> с бокс-халлом ·
-  <a href="../../sources/darkmatter_2026-12-19/packs/gr_darkmatter_core_v5.zip">скачать zip</a> ·
+  <a href="../../sources/darkmatter_2026-12-19/packs/gr_darkmatter_core_v6.zip">скачать zip</a> ·
   <a href="../../reports/DARKMATTER_CORE_2026-12-19_RU.md">отчёт по-русски</a> ·
   <a href="../../concept/">дизайн-листы</a>
 </p>
 
 <figure class="wide"><img src="sheet_all.png"><figcaption>Общий лист: установка за стеклом и узлы</figcaption></figure>
 
-<p class="lead">Ревизия v5: нормали усредняются по вершинам (порог 40°, как Shade Smooth + Auto Smooth), у всех ~700 коробок снята фаска 45°, рёбра клетки стали 12×25. Кольца, кабели, сопло и стойки перестали читаться гранёными, а на каждом ребре появился блик — металл выглядит как катаный профиль. Треугольников 156 630.</p>
+<p class="lead">Ревизия v6 — планировка. Лестница переделана целиком: переходная площадка 60×104 на углу октагона, шесть подъёмов по 15 см при проступи 28 см, ширина марша 2.5 м, тетивы, ступени из решётки, поручни ровно по маршу и сшитые с ограждением (было три блока, порог 22 см и поручни под 30°). Пульт переехал на болтовой балкон 220×160 за ограждением — на палубе шириной 2 м пульт глубиной 2.6 м не помещается, раньше он проходил сквозь стекло камеры. Баки, клеммные коробки, маячки и концы лотков вынесены из камеры наружу, излучатели подняты выше её крышки, дверь вынесена в собственную рамку. Постов стало два: пульт и терминал у двери. Треугольников 143 378.</p>
 
 <h2>Установка за бронестеклом</h2>
 <div class="grid">
@@ -42,7 +42,11 @@
 
 <h2>Узлы и отдельные пропы</h2>
 <div class="grid">
-  <figure><img src="rigdeck_front.png"><figcaption>Палуба: пульты, терминалы, баки, трубопровод, трап, ограждение по краю</figcaption></figure>
+  <figure><img src="rigdeck_front.png"><figcaption>Палуба: балкон с пультом за ограждением, лотки с клеммными коробками, терминал у двери, баки на сервисном кольце</figcaption></figure>
+  <figure><img src="rigstair_0.png"><figcaption>Лестница: площадка на углу палубы, шесть подъёмов, поручни по маршу, стойки на анкерных плитах</figcaption></figure>
+  <figure><img src="rigdeck2_70.png"><figcaption>Палуба, азимут 70: маячки, баки, радиальные лотки, свободный проход по кольцу</figcaption></figure>
+  <figure><img src="detail_stair.png"><figcaption>Лестница крупно (геометрия вынесена из установки): шесть подъёмов по 15 см при проступи 28 см, тетивы, анкерные плиты</figcaption></figure>
+  <figure><img src="detail_balcony.png"><figcaption>Балкон под пульт крупно: кронштейны к ригелю палубы, ноги на плитах с анкерами, ограждение</figcaption></figure>
   <figure><img src="console_front.png"><figcaption>dm_console_main — два ЭЛТ в козырьке, 4 прибора, лимбы, тумблеры, рычаг, СТОП</figcaption></figure>
   <figure><img src="console_threequarter.png"><figcaption>dm_console_main — 3/4, наклонная панель под 32°</figcaption></figure>
   <figure><img src="consoleside_threequarter.png"><figcaption>dm_console_side — один экран</figcaption></figure>

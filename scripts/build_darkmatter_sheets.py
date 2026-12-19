@@ -74,12 +74,18 @@ def main():
 
     rig = [
         (p("rig_front.png"), "dm_core_rig_sealed — фронт", "за бронестеклом · 21.7 × 22.3 × 30.7 м"),
-        (p("rigbare_threequarter.png"), "dm_core_rig — 3/4 без стекла", "127 610 треугольников"),
+        (p("rigbare_threequarter.png"), "dm_core_rig — 3/4 без стекла", "114 202 треугольника"),
         (p("rigcore_front.png"), "ядро за стеклом (макро)", "камера-октагон, 5 слоёв сферы, разряды"),
         (p("rigtop_front.png"), "корона и ферма", "сопло, катушки, излучатели"),
     ]
+    deck = [
+        (p("rigdeck_front.png"), "палуба", "балкон, лотки, терминал"),
+        (p("rigdeck2_70.png"), "палуба, азимут 70", "маячки, баки, лотки"),
+        (p("rigstair_0.png"), "лестница в установке", "площадка, марш, поручни"),
+        (p("detail_stair.png"), "лестница — узел", "ступени, тетивы, анкеры"),
+        (p("detail_balcony.png"), "балкон под пульт — узел", "кронштейны, ноги, ограждение"),
+    ]
     parts = [
-        (p("rigdeck_front.png"), "палуба", "пульты, терминалы, трап"),
         (p("console_front.png"), "dm_console_main", "2 ЭЛТ, приборы, рычаг"),
         (p("consoleside_threequarter.png"), "dm_console_side", "1 экран"),
         (p("terminal_front.png"), "dm_terminal", "стоечный пульт"),
@@ -87,14 +93,14 @@ def main():
         (p("cablerun_threequarter.png"), "dm_cable_run", "кабельная трасса 2.4 м"),
     ]
     sheet(p("sheet_rig.png"), "ДМ-4 — установка: общие виды",
-          "рендеры Blender по тем же SMD и текстурам, что в паке gr_darkmatter_core_v5",
+          "рендеры Blender по тем же SMD и текстурам, что в паке gr_darkmatter_core_v6",
           [(rig, 430)])
-    sheet(p("sheet_parts.png"), "ДМ-4 — узлы и отдельные пропы",
+    sheet(p("sheet_parts.png"), "ДМ-4 — палуба, узлы и отдельные пропы",
           "$staticprop, $contents \"solid\", коллизия — бокс-халл",
-          [(parts, 380)])
+          [(deck, 330), (parts, 330)])
     sheet(p("sheet_all.png"), "ДМ-4 — УСТАНОВКА ЯДРА НА ТЁМНОЙ МАТЕРИИ",
           "Blender-рендеры по SMD из пака · текстуры из пака · StudioMDL не запускался",
-          [(rig, 400), (parts, 320)])
+          [(rig, 380), (deck, 280), (parts, 280)])
 
 
 if __name__ == "__main__":

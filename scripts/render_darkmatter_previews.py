@@ -3,8 +3,9 @@
 
 Every image here is a Blender render of the very SMD files that go into the
 pack, using the materials from `materials/models/gr/props/darkmatter/`.  The
-aim is to show what changed in v5: shade-smooth normals, bevels on every box
-and rounder containment ribs.
+aim is to show what changed in v6: the rebuilt access stair, the bolted
+operator balcony, the deck zoning (nothing inside the glass cell) and the
+raised emitters.
 
 Usage:
   LD_LIBRARY_PATH=/tmp/xstubs /tmp/bvenv/bin/python \
@@ -27,7 +28,9 @@ JOBS = [
     ("dm_core_rig/dm_core_rig", "rigbare", "threequarter", "full", "900x1000", 32),
     ("dm_core_rig/dm_core_rig_sealed", "rigcore", "front", "240,430", "900x900", 32),
     ("dm_core_rig/dm_core_rig_sealed", "rigtop", "front", "400,680", "900x800", 32),
-    ("dm_core_rig/dm_core_rig_sealed", "rigdeck", "front", "0,120", "900x740", 32),
+    ("dm_core_rig/dm_core_rig_sealed", "rigdeck", "front", "30,190", "1200x760", 32),
+    ("dm_core_rig/dm_core_rig", "rigdeck2", "70", "30,150", "1200x720", 32),
+    ("dm_core_rig/dm_core_rig", "rigstair", "0", "0,110", "1100x620", 32),
     ("dm_console_main", "console", "front", "full", "780x800", 40),
     ("dm_console_main", "console", "threequarter", "full", "780x800", 40),
     ("dm_console_side", "consoleside", "threequarter", "full", "740x760", 40),
