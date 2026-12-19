@@ -19,6 +19,15 @@ if shell_only:
             p[:]=unpitch.apply(p-[0,-2.45,213.75])+[0,-1.5,210]
             n[:]=unpitch.apply(n)
 if portrait or shell_only or 'shoulders' in sys.argv[6:]:height=width
+if portrait and 'tilt' in sys.argv[6:]:
+    # Optional pose study: rotate only the head about its actual joint.
+    from scipy.spatial.transform import Rotation
+    tilt=Rotation.from_euler('y',4.5,degrees=True)
+    pivot=bones['head'][1]
+    for _,faces in parts['head']:
+        for p,n,_ in faces:
+            p[:]=tilt.apply(p-pivot)+pivot
+            n[:]=tilt.apply(n)
 if 'stance' in sys.argv[6:]:
     from stance import transforms
     rotations,offsets,shifts=transforms(bones)

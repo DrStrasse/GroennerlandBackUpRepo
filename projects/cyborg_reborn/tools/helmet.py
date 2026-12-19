@@ -4,18 +4,18 @@ import numpy as np
 
 def temple(c):
     # A single S-shaped rise from the ear to the peak, in side elevation.
-    u = np.clip((c - .09) / .56, 0, 1)
+    u = np.clip((c - .255) / .34, 0, 1)
     return u*u*(3-2*u)
 
 
 def edge_height(c):
-    return 212.7 + 6.04*temple(c) + .55*np.minimum(c,0) - .2*c*c
+    return 211.43 + (5.86 + 1.65*c*c)*temple(c) + .92*np.minimum(c,0)
 
 
 def edge_radii(c):
     # Unbroken oval in plan. The cutaway changes height, not the width
     # of the stamping: pinching both at the temple produces a corner.
-    return 17.76-.82*c-.55*c*c, 20.06-.12*c*(1-c)
+    return 18.58-.11*c-2.66*c*c-.41*c**3, 19.38-1.12*c
 
 
 def build(group, charts, paint, iron, gasket, tube):
@@ -31,18 +31,18 @@ def build(group, charts, paint, iron, gasket, tube):
         return np.stack((a*s, cy-b*c, z-rake*b*c), axis=1)
     # Draw the wall almost vertically at the ear, then turn it out.
     # Towards the forehead this becomes a short, near-horizontal peak.
-    waist = oval(221.88,14.38,16.73)
+    waist = oval(222.07,14.09,16.23)
     outer = [lip]
     for f in (.16,.36,.59,.8):
-        horizontal = f+(.22+.58*transition)*f*(1-f)
+        horizontal = f+(.36-.22*transition)*f*(1-f)
         ring = lip+(waist-lip)*horizontal[:,None]
-        vertical = f-.76*transition*f*(1-f)
+        vertical = f-.03*transition*f*(1-f)
         ring[:,2] = lip[:,2]+vertical*(waist[:,2]-lip[:,2])
         outer.append(ring)
     outer.append(waist)
     # The crown rolls over the shoulder of the pressing, with no seam.
-    for z,a,b in [(222.53,14.29,16.62),(224.05,14.24,16.54),
-                  (226,14.03,16.34),(228,13.32,15.66),(229.8,12.14,14.49),
+    for z,a,b in [(222.38,13.82,16.02),(224.05,13.62,15.84),
+                  (226,13.39,15.58),(228,12.93,15.08),(229.8,11.99,14.14),
                   (231.2,10.55,13.01),(232.22,8.58,10.87),(233,6.65,8.49),
                   (233.53,4.34,5.65),(233.84,2.11,2.8),(233.95,.5,.7)]:
         outer.append(oval(z,a,b))

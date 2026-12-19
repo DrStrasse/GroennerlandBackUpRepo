@@ -451,20 +451,21 @@ def objective(side):
     barrel(amber,[(-17.97,.345),(-18.08,.29),(-18.16,.15)])
 
 
-# Folded trapezoidal jaw, broad top edge dipping under each eye.
+# R10. A folded lower casting, not a recessed plug. In the local frame
+# forward is -Y. The front crease projects forward as it descends, then
+# returns underneath the impact pad to the dark lower bevel.
 rows=[]
-for z,w,y,d in [(204.18,3.52,-15.35,1.15),(205.65,4.43,-17.68,1.65),
-                (213.38,7.73,-19.92,2.08),(214.01,7.85,-19.87,2.19)]:
-    half=[(.252*w,y+.06,z),(.79*w,y+1.42,z-.32),(w,y+2.18,z+.47),
-          (w+2,-11,z+d),(w+1,-6,z+d)]
+for z,w,y,d in [(203.96,3.36,-17.2,1.95),(205.08,4.86,-19.76,1.61),
+                (206.92,5.28,-19.52,1.48),(213.51,8.02,-19.04,1.93),
+                (214.08,8.19,-19.08,2.14)]:
+    half=[(.27*w,y+.08,z),(.78*w,y+.82,z-.27),(w,y+1.76,z+.48),
+          (w+2.3,-11,z+d),(w+1,-6,z+d)]
     rows.append([(0,y,z+.14),*half,*[(-x,b,c) for x,b,c in reversed(half)]])
 add(iron,rows)
-# Ridged bridge over the seam of the two side folds. Its rear face enters the
-# jaw casting, leaving only the bevel and narrow front planes exposed.
 add(iron,[[(x*w,y+dy,z) for x,dy in
-           [(0,-.16),(.84,0),(1,.13),(.95,.73),(-.95,.73),(-1,.13),(-.84,0)]]
-          for z,w,y in [(205.87,1.13,-17.76),(206.06,1.24,-18.04),
-                        (214.02,2.05,-20.11),(214.28,2,-19.92)]])
+           [(0,-.16),(.84,0),(1,.13),(.95,.78),(-.95,.78),(-1,.13),(-.84,0)]]
+          for z,w,y in [(206.59,1.27,-19.71),(206.83,1.41,-19.85),
+                        (214.05,2.28,-19.25),(214.32,2.24,-19.16)]])
 for s in (-1,1):
     hub(s*6.9,-5,212,4.35,s)
     # Socket-head retainers around the control bearing; these follow head yaw.
@@ -474,40 +475,50 @@ for s in (-1,1):
     objective(s)
     # Slim side clamp behind the cheek, set back from the optical face.
     tube(iron,(s*7.96,-16.72,214.82),(s*8.06,-16.56,217.96),.32,8)
-    tube(steel,(s*1.24,-17.97,206.06),(s*2.05,-20.02,214.02),.084,6)
-    tube(iron,(s*2.04,-19.89,214.01),(s*6.16,-18.44,213.71),.095,8)
+    tube(steel,(s*1.4,-19.75,206.83),(s*2.26,-19.15,214.05),.084,6)
+    tube(iron,(s*2.24,-19.1,214.03),(s*6.32,-18.27,213.81),.095,8)
     # The cheek returns sweep up to the ear. Small edge bevels catch the key light.
     def cheek(z, outset):
-        t=(z-206.15)/7.78
-        x=4.33+2.15*t; y=-17.16-1.48*t
-        profile=[(x,y,z),(x+.38,y+.05,z+.04),
-                 (x+1.42,y+1.21,z+.36+.33*t),(10.49,-13.04,z+1.65+1.04*t),
-                 (10.64,-8.8,z+2.63+.85*t),(9.25,-7.8,z+2.54),(x-.4,y+2,z)]
+        t=(z-207.02)/7.21
+        x=5.47+1.9*t; y=-17.8-.46*t
+        profile=[(x,y,z),(x+.35,y+.12,z+.16),
+                 (x+1.42,y+1.21,z+.74-.05*t),(10.49,-13.04,z+1.8+.89*t),
+                 (10.64,-8.8,z+2.76+.72*t),(9.25,-7.8,z+2.54),(x-2.11,y+2.35,z)]
         return [(s*(a+outset),b-outset,c) for a,b,c in profile[::s]]
-    for base,top in [(206.15,209.55),(209.77,214.23)]:
+    for base,top in [(207.02,210.26),(210.45,214.23)]:
         add(paint,[cheek(base,-.11),cheek(base+.14,0),cheek(top-.14,0),cheek(top,-.11)])
-    # Narrow turned rim along the upper cheek, below the outer lens edge.
-    tube(iron,(s*6.55,-18.56,214.19),(s*7.97,-17.43,214.89),.115,6)
-    tube(iron,(s*7.97,-17.43,214.89),(s*10.43,-13.09,216.92),.115,6)
-    tube(gasket,(s*4.2,-16.5,205.92),(s*9.8,-10.75,207.5),.86,10)
-    for j in range(6):
-        t=j/6
-        a=np.array([s*(4.32+5.58*t),-16.57+5.81*t,205.85+1.58*t])
-        tube(iron,a,a+[s*.32,.34,.085],.94,10)
-    # Flush dark nuts at the three folds of the jaw.
-    for x,y,z in [(9.28,-14.77,213.15),(9,-14.39,208.65),(3.11,-19.57,212.68),(2.28,-18.59,209.35),(1.25,-20.16,213.06)]:
-        tube(gasket,(s*x,y+.39,z),(s*x,y-.09,z),.185,6)
-    tube(steel,(s*2.02,-17.75,205.7),(s*3.38,-16.99,204.45),.19,8)
-# Inset impact shoe. A tapered casting, not a rectangular box on the chin.
-for mat,y,w,z,h in [(gasket,-17.76,2.65,204.03,2.13),(steel,-18.04,2.2,204.15,1.91),
-                    (iron,-18.13,1.97,204.22,1.72)]:
+    tube(iron,(s*7.39,-18.24,214.19),(s*8.81,-17.04,214.89),.115,6)
+    tube(iron,(s*8.81,-17.04,214.89),(s*10.43,-13.09,216.92),.115,6)
+    # The exposed hinge runs diagonally up to the ear rather than across the chin.
+    a=np.array([s*5.38,-16.93,206.51]);b=np.array([s*9.8,-10.75,208.76])
+    tube(gasket,a,b,.92,10)
+    for k in range(6):
+        tube(iron,a+(b-a)*k/6,a+(b-a)*(k+.66)/6,1.,10)
+    for x,y,z in [(9.28,-15.04,213.15),(9,-14.75,209.59),(3.11,-19.03,212.68),
+                  (2.28,-19.38,209.35),(1.25,-19.43,213.06)]:
+        tube(gasket,(s*x,y+.65,z),(s*x,y-.16,z),.185,6)
+    # Twin sloped shoulders on the bumper continue the jaw folds. A small
+    # recessed bolt on each shoulder breaks up the bright bevel.
+    add(iron,[[(s*x,y,z) for x,y in row[::s]] for z,row in [
+        (204.84,[(2.11,-20.14),(3.61,-19.4),(4.28,-18.62),(3.38,-17.22),(1.96,-17.83)]),
+        (205.16,[(2.14,-20.48),(3.69,-19.81),(4.54,-18.82),(3.62,-17.01),(1.89,-17.83)]),
+        (206.81,[(1.89,-20.11),(2.53,-19.88),(3.39,-18.77),(2.97,-17.91),(1.59,-18.45)])]])
+    tube(steel,(s*2.27,-20.09,206.72),(s*3.87,-19.65,205.11),.145,8)
+    tube(gasket,(s*2.77,-19.32,205.63),(s*2.77,-20.34,205.63),.24,8)
+# Short bright bumper over a deep chamfered sole. The lower corners turn
+# under the mask instead of continuing the side plates to a flat crossbar.
+for mat,y,w,z,h in [(gasket,-20.22,2.85,204.96,2.21),(steel,-20.39,2.31,205.23,1.94),
+                    (iron,-20.47,2.04,205.35,1.71)]:
     add(mat,[[(x*width,front+dy,z+dz) for x,dy in
-              [(-.79,0),(.79,0),(1,.42),(.95,2.85),(-.95,2.85),(-1,.42)]]
-             for width,front,dz in [(w*.85,y+.66,0),(w,y+.22,.42),(w,y,h-.2),(w*.92,y+.12,h)]])
+              [(-.69,0),(.69,0),(1,.49),(.95,2.85),(-.95,2.85),(-1,.42)]]
+             for width,front,dz in [(w*.88,y+.41,0),(w,y,.29),(w,y+.07,h-.22),(w*.92,y+.32,h)]])
+add(gasket,[[(x*w,y+dy,z) for x,dy in
+             [(-.74,0),(.74,0),(1,1.3),(.9,5),(-.9,5),(-1,1.3)]]
+            for z,w,y in [(203.51,2.52,-18.1),(204.12,3.15,-19.36),(205.35,3.19,-20.18)]])
 # Hidden padded suspension. Side pads run from the skull into the inner sheet,
 # stopping short of the painted surface at the M35 ventilation bosses.
 for s in (-1,1):
-    tube(gasket,(s*7.7,-4.1,221.5),(s*14.22,-4.1,221.5),2.2,12,1.25)
+    tube(gasket,(s*7.7,-4.1,221.5),(s*13.62,-4.1,221.5),2.2,12,1.25)
     tube(iron,(s*8.5,-4.1,221.5),(s*11.9,-4.1,221.5),2.08,12)
 # Eyebrow return: a dark steel rim which casts a shadow over the lenses.
 add(gasket,[[(x,y+shift,z-.042*abs(x)) for x,y in

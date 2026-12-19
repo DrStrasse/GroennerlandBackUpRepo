@@ -71,10 +71,9 @@ def verify_helmet():
     peak=xyz[xyz[:,1].argmin(),2];guard=xyz[xyz[:,1].argmax(),2]
     # Check the exported stamping with the head at its actual mounting angle.
     sides=xyz[[xyz[:,0].argmin(),xyz[:,0].argmax()]]
-    assert 1.9 < peak-guard < 2.0 and 219.48 < peak < 219.57
-    assert np.allclose(abs(sides[:,0]),17.875,atol=.02)
-    assert np.allclose(sides[:,2],215.98,atol=.02)
-
+    assert 3.91 < peak-guard < 4 and 220.09 < peak < 220.16
+    assert np.allclose(abs(sides[:,0]),18.708,atol=.02)
+    assert np.allclose(sides[:,2],214.73,atol=.02)
     assert np.allclose(sides[0]*[-1,1,1],sides[1],atol=.001)
     # Recover the painted sheet / rolled metal boundary. Every point must
     # lie on the convex outline in plan; R07 pinched inward at the temples.
@@ -103,18 +102,41 @@ def verify_helmet():
     nearby=head[shell]
     nearby=nearby[((nearby.min(1)<=optics.max((0,1)))&(nearby.max(1)>=optics.min((0,1)))).all(1)]
     assert not crosses(optics,nearby) and not crosses(nearby,optics)
-    return dict(shell_triangles=int(shell.sum()),closed_edges=True,convex_rim_plan=True,
+    # Inner liner pads should touch the inner sheet, never pierce the paint.
+    pads=head[(~shell)&(labels=='bellows')]
+    skin=head[shell & (labels==skins[0])]
+    # Isolate the two side cushions by their footprint; exclude the
+    # through-fasteners and vent gaskets that straddle the sheet by design.
+    local=Rotation.from_rotvec([-.115,0,0]).apply(
+        pads.reshape(-1,3)-pivots['head']).reshape(-1,3,3)
+    pads=pads[(abs(local[:,:,1]+2.6).max(1)<2.25)&(local[:,:,2].min(1)>9.2)
+              &(local[:,:,2].max(1)<13.8)&(abs(local[:,:,0]).min(1)>7.6)]
+    liner=head[shell & (labels=='bellows')]
+    for side in (-1,1):
+        cushion=pads[pads[:,0,0]*side>0]
+        assert len(cushion)==44 and (crosses(cushion,liner) or crosses(liner,cushion))
+    assert not crosses(pads,skin) and not crosses(skin,pads)
+    return dict(pads_touch_inner_wall=True,liner_through_paint=False,shell_triangles=int(shell.sum()),closed_edges=True,convex_rim_plan=True,
                 extent_cm=np.ptp(xyz,axis=0).round(3).tolist(),
                 side_extrema_cm=sides.round(3).tolist(),
                 peak_above_nape_cm=round(float(peak-guard),3),optics_crossing=False)
 
-report['helmet']=verify_helmet()
 
 def verify_sightlines():
     """Check openings in the exported head, not a simulated lens FOV."""
     selected=idx==next(i for i,row in enumerate(nodes) if row[1]=='head')
     local=Rotation.from_rotvec([-.115,0,0]).apply(
         v[selected].reshape(-1,3)-pivots['head']).reshape(-1,3,3)
+    # Measure forward projection along the local -Y axis, independently
+    # of the helmet pitch, camera and material assigned to each plate.
+    points=local.reshape(-1,3)
+    def forward(low,high):
+        z=points[:,2]
+        return -float(points[(z>low-210)&(z<high-210),1].min())
+    chin=forward(203,207.5); upper=forward(207.5,214.5)
+    assert .85 < chin-upper < .95
+    report['jaw']=dict(chin_forward_cm=round(chin,3),upper_forward_cm=round(upper,3),
+                       chin_lead_cm=round(chin-upper,3))
     emitters=local[np.asarray(materials)[selected]=='signal'].reshape(-1,3)
     slopes_x=list(range(-35,36,5))
     slopes_z=list(range(-20,16,5))
@@ -226,6 +248,7 @@ widths=dict(shoulders=armour_width('L_arm','R_arm'),thorax=armour_width('thorax'
 assert widths['forearm']==armour_width('R_elbow')
 assert widths['shoulders']>125 and widths['thorax']>60 and widths['forearm']>23
 report['painted_span_cm']=widths
+report['helmet']=verify_helmet()
 report['sightlines']=verify_sightlines()
 report['glb']=verify_glb()
 report['pivot_cm']={k:np.round(t,3).tolist() for k,t in pivots.items() if 'digit' not in k}
