@@ -205,47 +205,6 @@ tube(iron,(0,0,174),(0,0,190),8);ribs(0,0,177,9,1.7,6)
 for s in [-1,1]:
     for y in [-4,3]:tube(steel,(s*10,y,175),(s*6,y,189),1.25)
 joint('head','neck',(0,0,186),((0,-.6,199),(26,32,31)))
-# R02: angular mandible tapering into a broad chin. No protruding binoculars.
-shell(iron,0,-1,[(183,6,8),(188,9,11),(194,10.45,11.5),(204,9,10),(210,6,7)],16)
-for mat,offset in [(gasket,.6),(iron,0)]:
-    sections=[]
-    for z,width,front,drop in [(183,5.6,-13.8,1),(184,6.4,-15.3,1),
-                               (190,9.4,-16,1.6),(194.8,10.6,-15.4,.7)]:
-        sections.append([(u*width,front+d+offset,z+drop*abs(u)-offset) for u,d in
-                         [(0,0),(.53,.85),(1,7),(.88,13),(-.88,13),(-1,7),(-.53,.85)]])
-    add(mat,sections)
-# Recessed wraparound smoke glass between a lower metal lip and helmet brow.
-for mat,z0,z1,dy in [(iron,194.5,195.3,-.5),(glass,195.25,199.3,0),(iron,199.28,199.8,-.25)]:
-    add(mat,[[(x,y+dy,z+.085*abs(x)) for x,y in [(0,-15.7),(7,-15),(10.35,-9.7),
-              (10,-6),(-10,-6),(-10.35,-9.7),(-7,-15)]] for z in (z0,z1)])
-for s in (-1,1):
-    hub(s*7.5,-1,195,4.7,s)
-    for material,r,depth in [(gasket,1.79,-15.16),(steel,1.48,-15.38),(iron,1.34,-15.56),(bronze,1.02,-15.69),(glass,.8,-15.87),(amber,.50,-16.04)]:
-        tube(material,(s*5.85,depth+.25,197.3),(s*5.85,depth-.18,197.3),r,12)
-    tube(iron,(s*4.7,-12,184),(s*10.4,-6,194),1.35,8)
-    tube(steel,(s*5.1,-12.9,184),(s*10.9,-6.9,194),.42,8)
-    tube(iron,(s*3.2,-15.05,184),(s*5.2,-15.55,194.8),.37,8)
-    # Narrow overlapping cheek guards straddle a recessed vent bank.
-    for upper in (False,True):
-        rings=[]
-        for t in (0,1):
-            z=(191.15+3.38*t) if upper else (186.9+3.84*t)
-            x=(6.2 if upper else 5.15)+.62*t
-            y=-15.45 if upper else -15.05
-            profile=[(x,y,z),(x+.84,y+.22,z+.06),(10.75,-9.5,z+2.03),
-                     (10.2,-6.4,z+2.33),(8.7,-7.4,z+2),(x-.4,y+1.8,z+.12)]
-            rings.append([(s*a,b,c) for a,b,c in profile[::s]])
-        add(paint,rings)
-    for j in range(4):
-        x=6.2+.68*j;y=-13.8+1.12*j;z=186.45+.37*j
-        tube(steel,(s*x,y,z),(s*(x-.75),y-.32,z-1.4),.26,6)
-    for x,y,z in [(6.99,-15.12,192.16),(5.94,-14.77,188.1)]:
-        tube(gasket,(s*x,y+.1,z),(s*(x+.2),y-.29,z),.31,8)
-    tube(steel,(s*2.65,-15.71,184.2),(s*3.11,-16.03,186.17),.26,6)
-    bolt(s*3.6,-14.97,192.8,.58)
-box(gasket,0,-15.25,184.6,6.1,2.15,2.1)
-box(steel,0,-16.03,184.65,4.62,1.18,1.57,.54)
-box(iron,0,-16.63,184.65,3.56,.29,1.15,.44)
 current='neck'
 for s in (-1,1):
     conduit([(s*11,-6,175),(s*10.5,-7,181),(s*9,-5,185),(s*8,-4,190)],.96)
@@ -415,6 +374,62 @@ for s,side in [(-1,'R'),(1,'L')]:
             reprofile(name,(s*46,-6,98),(s*53.292,-6,113),(1.08,1.1,1.14),s*.32)
 
 current='head'
+# R05: face plates in the same space as the formed steel brow.
+# The dark backing recedes behind both lenses; no glass prism across the nose.
+form(gasket,[(205,0,-6,5,6),(209,0,-6,9,9),(215,0,-6,10,10),
+             (220,0,-5,9,9),(225,0,-4,7,8)],16)
+for mat,low,high,offset in [(gasket,213,218.9,0),(glass,213.45,218.1,-.12)]:
+    add(mat,[[(x,y+offset,z+.05*abs(x)) for x,y in
+              [(0,-18.7),(6.9,-18.45),(9.15,-14.9),(10,-7),(-10,-7),(-9.15,-14.9),(-6.9,-18.45)]]
+             for z in (low,high)])
+# Folded trapezoidal jaw, broad top edge dipping under each eye.
+rows=[]
+for z,w,y,d in [(204.4,3.4,-15.8,.35),(205.45,4.7,-17.55,1.05),
+                (212.8,7.45,-19.6,1.15),(213.65,7.6,-19.55,1.15)]:
+    half=[(.255*w,y+.12,z),(.8*w,y+1.25,z-.23),(w,y+2.05,z+.1),
+          (w+2,-11,z+d),(w+1,-6,z+d)]
+    rows.append([(0,y,z+.28),*half,*[(-x,b,c) for x,b,c in reversed(half)]])
+add(iron,rows)
+for s in (-1,1):
+    hub(s*6.9,-5,212,4.35,s)
+    # Deep bronze iris, dark socket and a small amber emitter.
+    for mat,r,y,end in [(gasket,1.63,-18.15,-18.78),(iron,1.35,-18.7,-18.97),
+                        (bronze,1.06,-18.9,-19.06),(glass,.79,-19,-19.14),(amber,.45,-19.09,-19.2)]:
+        tube(mat,(s*5.42,y,215.78),(s*5.42,end,215.78),r,16)
+    # Flanking brow covers and the two narrow folds of the central plate.
+    add(gasket,[[(s*(x+dz*.7),y,z+dz) for x,y in [(7.15,-18.43),(7.55,-18.14),
+              (10.12,-14.61),(10.4,-9),(9,-9),(6.82,-17.33)][::s]]
+              for z,dz in [(213.55,0),(217.65,.18)]])
+    tube(steel,(s*1.19,-17.42,205.52),(s*1.94,-19.43,213.6),.074,6)
+    # Recessed fasteners on the brow and folded jaw, not luminous sensors.
+    for z in (214.45,217.12):
+        tube(iron,(s*8.22,-16.5,z),(s*8.59,-16.98,z),.29,8)
+        tube(gasket,(s*8.55,-16.94,z),(s*8.63,-17.03,z),.14,6)
+    tube(iron,(s*1.3,-18.7,213.48),(s*6.6,-17.97,213.29),.17,8)
+    # Swept cheek armour. The lower panel ends short of the jaw to reveal vents.
+    for base,top,inset in [(206.5,209.55,.22),(209.8,213.6,0)]:
+        rings=[]
+        for z in (base,top):
+            t=(z-206.5)/7.1
+            x=4.4+2*t; y=-17.7-.78*t+inset
+            profile=[(x,y,z),(x+.48,y+.08,z),(9.95-inset,-12.9,z+1.05),
+                     (10.25-inset,-8,z+1.86),(8.1,-7.5,z+1.8),(x-.34,y+2,z)]
+            rings.append([(s*a,b,c) for a,b,c in profile[::s]])
+        add(paint,rings)
+    tube(gasket,(s*4.5,-16.7,206.15),(s*9.53,-10,207.55),.82,10)
+    for j in range(6):
+        t=j/6
+        a=np.array([s*(4.6+5.2*t),-16.58+6.8*t,206.2+1.42*t])
+        tube(iron,a,a+[s*.21,.26,.06],.94,10)
+    for x,y,z in [(9.46,-13.82,212.7),(8.69,-14.36,209.17),(2.87,-19.18,212.27)]:
+        tube(gasket,(s*x,y+.37,z),(s*x,y-.18,z),.22,8)
+    tube(steel,(s*2.1,-17.53,205.4),(s*3.1,-17.09,204.68),.21,8)
+    tube(iron,(s*6.6,-8,199),(s*8.4,-7,209),1.08,12)
+    for j in range(6):
+        a=np.array([s*(6.75+j*.23),-7.9+j*.13,200+j*1.28]);tube(gasket,a,a+[s*.07,.05,.45],1.18,12)
+box(gasket,0,-16.4,205,5.45,2.6,2.26,.55)
+box(steel,0,-17.42,205.13,4.56,1.46,1.74,.62)
+box(iron,0,-18.01,205.13,3.87,.54,1.49,.62)
 helmet.build(parts[current],charts,paint,iron,gasket,tube)
 
 # Deterministic shelf packing; dimensions in cm until this final step.

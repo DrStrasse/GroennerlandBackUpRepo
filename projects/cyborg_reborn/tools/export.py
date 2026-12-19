@@ -125,7 +125,9 @@ def source():
         lines=header.copy()
         if records:
             lines.append('triangles')
-            for n,group in records.items():
+            for n in names:
+                if n not in records:continue
+                group=records[n]
                 j=names.index(n)
                 for i,fs in group:
                     for p,norm,t in fs:

@@ -90,7 +90,7 @@ def bake():
     # Exposed bead and the crease at the base of the pressed crown.
     c=np.clip(-(y+4.1)/19.6,-1,1)
     lip=edge_height(c)
-    radius=(x/15.65)**2+((y+4.1)/19.6)**2
+    radius=(x/16.5)**2+((y+4.1)/19.6)**2
     rim=(radius>.95)&head&(abs(z-lip)<.31)
     impacts[rim]+=1.65
     bare=np.maximum(np.clip((impacts-1.96)*2,0,1),scrape)
@@ -121,7 +121,7 @@ def bake():
         # Dark return under the front shield; leave adjacent arm plates alone.
         bevel=(abs(x)<23)&(y<-13)&(z>171)&(z<180+abs(x)/23)
         paint[bevel]*=.69
-        crease=head&(abs(z-220.7-.06*(y+4.1))<.088)
+        crease=head&(abs(z-221.8-.06*(y+4.1))<.088)
         paint[crease]*=.63
         paint+=logo[:,:,None]*(220-paint)
         paint+=wear*primer[:,:,None]*(np.array([95,78,61],dtype='f')-paint)

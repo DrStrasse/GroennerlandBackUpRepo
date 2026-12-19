@@ -41,7 +41,7 @@ for j,(pos,power,size,clr) in enumerate([((-210,-230,355),10,115,[1,.97,.94]),((
     scene['light'+str(j)]={'type':'rectangle','to_world':T.look_at(origin=pos,target=[0,0,120],up=[0,0,1])@T.scale([size*.63,size,1]),'emitter':{'type':'area','radiance':{'type':'rgb','value':list(power*np.array(clr))}}}
 scene['camera']={'type':'perspective','fov_axis':'y','fov':31.9,'to_world':T.look_at(origin=eye,target=[0,0,111 if 'stance' in sys.argv[6:] else 113],up=[0,0,1]),'film':{'type':'hdrfilm','width':width,'height':height,'rfilter':{'type':'gaussian'}}}
 if portrait:
-    eye=[123*sin(a),-4-123*cos(a),217]
+    eye=[123*sin(a),-4-123*cos(a),195 if 'low' in sys.argv[6:] else 217]
     scene['camera'].update(fov=21.8,to_world=T.look_at(origin=eye,target=[0,-4,218],up=[0,0,1]))
     scene['env']['radiance']['value']=[.21,.22,.23]
 from denoise import filter_image

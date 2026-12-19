@@ -157,7 +157,7 @@ def verify_glb():
 pivots={}
 for i,(_,name,parent) in enumerate(nodes):
     pivots[name]=bind[i,1:4]*2.54+(pivots[nodes[int(parent)][1]] if int(parent)>=0 else 0)
-assert np.isclose(report['height_cm'],235.122,atol=.01)
+assert np.isclose(report['height_cm'],234.001,atol=.01)
 for side in ('R','L'):
     for suffix,z in [('hip',128),('knee',73),('foot',16),('arm',192),('elbow',149),('hand',113)]:
         assert np.isclose(pivots[side+'_'+suffix][2],z)
