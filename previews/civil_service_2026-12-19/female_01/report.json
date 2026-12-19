@@ -1,0 +1,4452 @@
+[
+  {
+    "tag": "army_default",
+    "smd_files": [
+      "/tmp/gr/female_01/common/head.smd",
+      "/tmp/gr/female_01/army/native_f01_hair.smd",
+      "/tmp/gr/female_01/army/native_f_skirt_pumps.smd",
+      "/tmp/gr/female_01/army/project_f_rank_01.smd",
+      "/tmp/gr/female_01/army/native_f_ribbons_big_2.smd",
+      "/tmp/gr/female_01/army/native_f_collar_badges.smd",
+      "/tmp/gr/female_01/army/native_f_hands.smd",
+      "/tmp/gr/female_01/army/upper_long.smd"
+    ],
+    "bbox": {
+      "min": [
+        -23.34,
+        -10.25,
+        -0.23
+      ],
+      "max": [
+        23.83,
+        5.3,
+        70.36
+      ]
+    },
+    "triangles": 16823,
+    "materials": [
+      {
+        "name": "mouth",
+        "rgb": [
+          0.55,
+          0.28,
+          0.28
+        ]
+      },
+      {
+        "name": "eyeball_l_blue",
+        "rgb": [
+          0.86,
+          0.86,
+          0.88
+        ]
+      },
+      {
+        "name": "eyeball_r_blue",
+        "rgb": [
+          0.86,
+          0.86,
+          0.88
+        ]
+      },
+      {
+        "name": "joey_facemap",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "hair",
+        "rgb": [
+          0.2,
+          0.13,
+          0.09
+        ]
+      },
+      {
+        "name": "hair_trans",
+        "rgb": [
+          0.2,
+          0.13,
+          0.09
+        ]
+      },
+      {
+        "name": "u_9888d9e716ad91b7",
+        "rgb": [
+          0.16,
+          0.18,
+          0.16
+        ]
+      },
+      {
+        "name": "u_0888f7473714313c",
+        "rgb": [
+          0.16,
+          0.18,
+          0.16
+        ]
+      },
+      {
+        "name": "army_f_cloth_lower",
+        "rgb": [
+          0.16,
+          0.18,
+          0.16
+        ]
+      },
+      {
+        "name": "m04_army_s_pal",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "ribbons_2",
+        "rgb": [
+          0.72,
+          0.6,
+          0.26
+        ]
+      },
+      {
+        "name": "ribbons",
+        "rgb": [
+          0.72,
+          0.6,
+          0.26
+        ]
+      },
+      {
+        "name": "female_hands",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "army_f_cloth_upper",
+        "rgb": [
+          0.22,
+          0.25,
+          0.22
+        ]
+      },
+      {
+        "name": "u_cf19a7221eaafefa",
+        "rgb": [
+          0.22,
+          0.25,
+          0.22
+        ]
+      }
+    ],
+    "size": [
+      800,
+      1000
+    ],
+    "samples": 32,
+    "renders": [
+      {
+        "view": "front",
+        "path": "/tmp/prev_f01/army_default_front.png",
+        "seconds": 14.8
+      },
+      {
+        "view": "threequarter",
+        "path": "/tmp/prev_f01/army_default_threequarter.png",
+        "seconds": 14.9
+      }
+    ],
+    "qc": "/tmp/gr/female_01/army/civil_service_female_01_army.qc",
+    "kit": "default",
+    "bodygroups": {
+      "$model": "../common/head.smd",
+      "Hair": "native_f01_hair.smd",
+      "Headset": null,
+      "Pants": "native_f_skirt_pumps.smd",
+      "Epaulettes": "project_f_rank_01.smd",
+      "Ribbons": "native_f_ribbons_big_2.smd",
+      "Collar": "native_f_collar_badges.smd",
+      "hands": "native_f_hands.smd",
+      "Tunic": "upper_long.smd",
+      "headwear": null,
+      "glasses": null,
+      "belt": null,
+      "holster": null,
+      "armband": null
+    }
+  },
+  {
+    "tag": "army_full",
+    "smd_files": [
+      "/tmp/gr/female_01/common/head.smd",
+      "/tmp/gr/female_01/army/native_f01_hair.smd",
+      "/tmp/gr/female_01/army/native_f01_headset_in.smd",
+      "/tmp/gr/female_01/army/native_f_skirt_pumps.smd",
+      "/tmp/gr/female_01/army/project_f_rank_01.smd",
+      "/tmp/gr/female_01/army/native_f_ribbons_big_2.smd",
+      "/tmp/gr/female_01/army/native_f_collar_badges.smd",
+      "/tmp/gr/female_01/army/native_f_hands.smd",
+      "/tmp/gr/female_01/army/upper_long.smd",
+      "/tmp/gr/female_01/army/hat_peaked.smd",
+      "/tmp/gr/female_01/common/gl_oval.smd",
+      "/tmp/gr/female_01/army/belt.smd",
+      "/tmp/gr/female_01/common/holster_A.smd"
+    ],
+    "bbox": {
+      "min": [
+        -23.34,
+        -10.25,
+        -0.23
+      ],
+      "max": [
+        23.83,
+        6.1,
+        71.68
+      ]
+    },
+    "triangles": 59135,
+    "materials": [
+      {
+        "name": "mouth",
+        "rgb": [
+          0.55,
+          0.28,
+          0.28
+        ]
+      },
+      {
+        "name": "eyeball_l_blue",
+        "rgb": [
+          0.86,
+          0.86,
+          0.88
+        ]
+      },
+      {
+        "name": "eyeball_r_blue",
+        "rgb": [
+          0.86,
+          0.86,
+          0.88
+        ]
+      },
+      {
+        "name": "joey_facemap",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "hair",
+        "rgb": [
+          0.2,
+          0.13,
+          0.09
+        ]
+      },
+      {
+        "name": "hair_trans",
+        "rgb": [
+          0.2,
+          0.13,
+          0.09
+        ]
+      },
+      {
+        "name": "headset",
+        "rgb": [
+          0.14,
+          0.16,
+          0.22
+        ]
+      },
+      {
+        "name": "u_9888d9e716ad91b7",
+        "rgb": [
+          0.16,
+          0.18,
+          0.16
+        ]
+      },
+      {
+        "name": "u_0888f7473714313c",
+        "rgb": [
+          0.16,
+          0.18,
+          0.16
+        ]
+      },
+      {
+        "name": "army_f_cloth_lower",
+        "rgb": [
+          0.16,
+          0.18,
+          0.16
+        ]
+      },
+      {
+        "name": "m04_army_s_pal",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "ribbons_2",
+        "rgb": [
+          0.72,
+          0.6,
+          0.26
+        ]
+      },
+      {
+        "name": "ribbons",
+        "rgb": [
+          0.72,
+          0.6,
+          0.26
+        ]
+      },
+      {
+        "name": "female_hands",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "army_f_cloth_upper",
+        "rgb": [
+          0.22,
+          0.25,
+          0.22
+        ]
+      },
+      {
+        "name": "u_cf19a7221eaafefa",
+        "rgb": [
+          0.22,
+          0.25,
+          0.22
+        ]
+      },
+      {
+        "name": "army_f_cloth_upper",
+        "rgb": [
+          0.18,
+          0.2,
+          0.18
+        ]
+      },
+      {
+        "name": "u_0888f7473714313c",
+        "rgb": [
+          0.18,
+          0.2,
+          0.18
+        ]
+      },
+      {
+        "name": "u_7d178350948acaab",
+        "rgb": [
+          0.18,
+          0.2,
+          0.18
+        ]
+      },
+      {
+        "name": "gl_oval",
+        "rgb": [
+          0.12,
+          0.16,
+          0.2
+        ]
+      },
+      {
+        "name": "gl_lens",
+        "rgb": [
+          0.12,
+          0.16,
+          0.2
+        ]
+      },
+      {
+        "name": "m04_fg_s_pal",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "holster_a_straps",
+        "rgb": [
+          0.24,
+          0.155,
+          0.095
+        ]
+      },
+      {
+        "name": "holster_a_metal",
+        "rgb": [
+          0.42,
+          0.44,
+          0.47
+        ]
+      },
+      {
+        "name": "holster_a_flap",
+        "rgb": [
+          0.24,
+          0.155,
+          0.095
+        ]
+      },
+      {
+        "name": "holster_a_main",
+        "rgb": [
+          0.24,
+          0.155,
+          0.095
+        ]
+      }
+    ],
+    "size": [
+      800,
+      1000
+    ],
+    "samples": 32,
+    "renders": [
+      {
+        "view": "front",
+        "path": "/tmp/prev_f01/army_full_front.png",
+        "seconds": 15.3
+      },
+      {
+        "view": "threequarter",
+        "path": "/tmp/prev_f01/army_full_threequarter.png",
+        "seconds": 15.1
+      }
+    ],
+    "qc": "/tmp/gr/female_01/army/civil_service_female_01_army.qc",
+    "kit": "full",
+    "bodygroups": {
+      "$model": "../common/head.smd",
+      "Hair": "native_f01_hair.smd",
+      "Headset": "native_f01_headset_in.smd",
+      "Pants": "native_f_skirt_pumps.smd",
+      "Epaulettes": "project_f_rank_01.smd",
+      "Ribbons": "native_f_ribbons_big_2.smd",
+      "Collar": "native_f_collar_badges.smd",
+      "hands": "native_f_hands.smd",
+      "Tunic": "upper_long.smd",
+      "headwear": "hat_peaked.smd",
+      "glasses": "../common/gl_oval.smd",
+      "belt": "belt.smd",
+      "holster": "../common/holster_A.smd",
+      "armband": null
+    }
+  },
+  {
+    "tag": "fg_default",
+    "smd_files": [
+      "/tmp/gr/female_01/common/head.smd",
+      "/tmp/gr/female_01/fg/native_f01_hair.smd",
+      "/tmp/gr/female_01/fg/native_f_skirt_pumps.smd",
+      "/tmp/gr/female_01/fg/project_f_rank_01.smd",
+      "/tmp/gr/female_01/fg/native_f_ribbons_big_2.smd",
+      "/tmp/gr/female_01/fg/native_f_collar_badges.smd",
+      "/tmp/gr/female_01/fg/native_f_hands.smd",
+      "/tmp/gr/female_01/fg/upper_long.smd"
+    ],
+    "bbox": {
+      "min": [
+        -23.34,
+        -10.25,
+        -0.23
+      ],
+      "max": [
+        23.83,
+        5.3,
+        70.36
+      ]
+    },
+    "triangles": 16823,
+    "materials": [
+      {
+        "name": "mouth",
+        "rgb": [
+          0.55,
+          0.28,
+          0.28
+        ]
+      },
+      {
+        "name": "eyeball_l_blue",
+        "rgb": [
+          0.86,
+          0.86,
+          0.88
+        ]
+      },
+      {
+        "name": "eyeball_r_blue",
+        "rgb": [
+          0.86,
+          0.86,
+          0.88
+        ]
+      },
+      {
+        "name": "joey_facemap",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "hair",
+        "rgb": [
+          0.2,
+          0.13,
+          0.09
+        ]
+      },
+      {
+        "name": "hair_trans",
+        "rgb": [
+          0.2,
+          0.13,
+          0.09
+        ]
+      },
+      {
+        "name": "u_9888d9e716ad91b7",
+        "rgb": [
+          0.16,
+          0.18,
+          0.16
+        ]
+      },
+      {
+        "name": "u_0888f7473714313c",
+        "rgb": [
+          0.16,
+          0.18,
+          0.16
+        ]
+      },
+      {
+        "name": "u_2360baf81923da3e",
+        "rgb": [
+          0.16,
+          0.18,
+          0.16
+        ]
+      },
+      {
+        "name": "m04_fg_s_pal",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "ribbons_2",
+        "rgb": [
+          0.72,
+          0.6,
+          0.26
+        ]
+      },
+      {
+        "name": "ribbons",
+        "rgb": [
+          0.72,
+          0.6,
+          0.26
+        ]
+      },
+      {
+        "name": "female_hands",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "u_2360baf81923da3e",
+        "rgb": [
+          0.22,
+          0.25,
+          0.22
+        ]
+      },
+      {
+        "name": "u_cf19a7221eaafefa",
+        "rgb": [
+          0.22,
+          0.25,
+          0.22
+        ]
+      }
+    ],
+    "size": [
+      800,
+      1000
+    ],
+    "samples": 32,
+    "renders": [
+      {
+        "view": "front",
+        "path": "/tmp/prev_f01/fg_default_front.png",
+        "seconds": 14.9
+      },
+      {
+        "view": "threequarter",
+        "path": "/tmp/prev_f01/fg_default_threequarter.png",
+        "seconds": 14.7
+      }
+    ],
+    "qc": "/tmp/gr/female_01/fg/civil_service_female_01_fg.qc",
+    "kit": "default",
+    "bodygroups": {
+      "$model": "../common/head.smd",
+      "Hair": "native_f01_hair.smd",
+      "Headset": null,
+      "Pants": "native_f_skirt_pumps.smd",
+      "Epaulettes": "project_f_rank_01.smd",
+      "Ribbons": "native_f_ribbons_big_2.smd",
+      "Collar": "native_f_collar_badges.smd",
+      "hands": "native_f_hands.smd",
+      "Tunic": "upper_long.smd",
+      "headwear": null,
+      "glasses": null,
+      "belt": null,
+      "holster": null,
+      "armband": null
+    }
+  },
+  {
+    "tag": "fg_full",
+    "smd_files": [
+      "/tmp/gr/female_01/common/head.smd",
+      "/tmp/gr/female_01/fg/native_f01_hair.smd",
+      "/tmp/gr/female_01/fg/native_f01_headset_in.smd",
+      "/tmp/gr/female_01/fg/native_f_skirt_pumps.smd",
+      "/tmp/gr/female_01/fg/project_f_rank_01.smd",
+      "/tmp/gr/female_01/fg/native_f_ribbons_big_2.smd",
+      "/tmp/gr/female_01/fg/native_f_collar_badges.smd",
+      "/tmp/gr/female_01/fg/native_f_hands.smd",
+      "/tmp/gr/female_01/fg/upper_long.smd",
+      "/tmp/gr/female_01/fg/hat_peaked.smd",
+      "/tmp/gr/female_01/common/gl_oval.smd",
+      "/tmp/gr/female_01/fg/belt.smd",
+      "/tmp/gr/female_01/common/holster_A.smd",
+      "/tmp/gr/female_01/fg/armband.smd"
+    ],
+    "bbox": {
+      "min": [
+        -23.34,
+        -10.25,
+        -0.23
+      ],
+      "max": [
+        23.83,
+        6.1,
+        71.68
+      ]
+    },
+    "triangles": 80127,
+    "materials": [
+      {
+        "name": "mouth",
+        "rgb": [
+          0.55,
+          0.28,
+          0.28
+        ]
+      },
+      {
+        "name": "eyeball_l_blue",
+        "rgb": [
+          0.86,
+          0.86,
+          0.88
+        ]
+      },
+      {
+        "name": "eyeball_r_blue",
+        "rgb": [
+          0.86,
+          0.86,
+          0.88
+        ]
+      },
+      {
+        "name": "joey_facemap",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "hair",
+        "rgb": [
+          0.2,
+          0.13,
+          0.09
+        ]
+      },
+      {
+        "name": "hair_trans",
+        "rgb": [
+          0.2,
+          0.13,
+          0.09
+        ]
+      },
+      {
+        "name": "headset",
+        "rgb": [
+          0.14,
+          0.16,
+          0.22
+        ]
+      },
+      {
+        "name": "u_9888d9e716ad91b7",
+        "rgb": [
+          0.16,
+          0.18,
+          0.16
+        ]
+      },
+      {
+        "name": "u_0888f7473714313c",
+        "rgb": [
+          0.16,
+          0.18,
+          0.16
+        ]
+      },
+      {
+        "name": "u_2360baf81923da3e",
+        "rgb": [
+          0.16,
+          0.18,
+          0.16
+        ]
+      },
+      {
+        "name": "m04_fg_s_pal",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "ribbons_2",
+        "rgb": [
+          0.72,
+          0.6,
+          0.26
+        ]
+      },
+      {
+        "name": "ribbons",
+        "rgb": [
+          0.72,
+          0.6,
+          0.26
+        ]
+      },
+      {
+        "name": "female_hands",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "u_2360baf81923da3e",
+        "rgb": [
+          0.22,
+          0.25,
+          0.22
+        ]
+      },
+      {
+        "name": "u_cf19a7221eaafefa",
+        "rgb": [
+          0.22,
+          0.25,
+          0.22
+        ]
+      },
+      {
+        "name": "hat_fg_cloth",
+        "rgb": [
+          0.18,
+          0.2,
+          0.18
+        ]
+      },
+      {
+        "name": "u_0888f7473714313c",
+        "rgb": [
+          0.18,
+          0.2,
+          0.18
+        ]
+      },
+      {
+        "name": "u_7d178350948acaab",
+        "rgb": [
+          0.18,
+          0.2,
+          0.18
+        ]
+      },
+      {
+        "name": "gl_oval",
+        "rgb": [
+          0.12,
+          0.16,
+          0.2
+        ]
+      },
+      {
+        "name": "gl_lens",
+        "rgb": [
+          0.12,
+          0.16,
+          0.2
+        ]
+      },
+      {
+        "name": "holster_a_straps",
+        "rgb": [
+          0.24,
+          0.155,
+          0.095
+        ]
+      },
+      {
+        "name": "holster_a_metal",
+        "rgb": [
+          0.42,
+          0.44,
+          0.47
+        ]
+      },
+      {
+        "name": "holster_a_flap",
+        "rgb": [
+          0.24,
+          0.155,
+          0.095
+        ]
+      },
+      {
+        "name": "holster_a_main",
+        "rgb": [
+          0.24,
+          0.155,
+          0.095
+        ]
+      },
+      {
+        "name": "band_f_fg",
+        "rgb": [
+          0.45,
+          0.1,
+          0.1
+        ]
+      }
+    ],
+    "size": [
+      800,
+      1000
+    ],
+    "samples": 32,
+    "renders": [
+      {
+        "view": "front",
+        "path": "/tmp/prev_f01/fg_full_front.png",
+        "seconds": 15.6
+      },
+      {
+        "view": "threequarter",
+        "path": "/tmp/prev_f01/fg_full_threequarter.png",
+        "seconds": 14.9
+      }
+    ],
+    "qc": "/tmp/gr/female_01/fg/civil_service_female_01_fg.qc",
+    "kit": "full",
+    "bodygroups": {
+      "$model": "../common/head.smd",
+      "Hair": "native_f01_hair.smd",
+      "Headset": "native_f01_headset_in.smd",
+      "Pants": "native_f_skirt_pumps.smd",
+      "Epaulettes": "project_f_rank_01.smd",
+      "Ribbons": "native_f_ribbons_big_2.smd",
+      "Collar": "native_f_collar_badges.smd",
+      "hands": "native_f_hands.smd",
+      "Tunic": "upper_long.smd",
+      "headwear": "hat_peaked.smd",
+      "glasses": "../common/gl_oval.smd",
+      "belt": "belt.smd",
+      "holster": "../common/holster_A.smd",
+      "armband": "armband.smd"
+    }
+  },
+  {
+    "tag": "gestapo_default",
+    "smd_files": [
+      "/tmp/gr/female_01/common/head.smd",
+      "/tmp/gr/female_01/gestapo/native_f01_hair.smd",
+      "/tmp/gr/female_01/gestapo/native_f_skirt_pumps.smd",
+      "/tmp/gr/female_01/gestapo/project_f_rank_01.smd",
+      "/tmp/gr/female_01/gestapo/native_f_ribbons_big_2.smd",
+      "/tmp/gr/female_01/gestapo/native_f_collar_badges.smd",
+      "/tmp/gr/female_01/gestapo/native_f_hands.smd",
+      "/tmp/gr/female_01/gestapo/upper_long.smd"
+    ],
+    "bbox": {
+      "min": [
+        -23.34,
+        -10.25,
+        -0.23
+      ],
+      "max": [
+        23.83,
+        5.3,
+        70.36
+      ]
+    },
+    "triangles": 16823,
+    "materials": [
+      {
+        "name": "mouth",
+        "rgb": [
+          0.55,
+          0.28,
+          0.28
+        ]
+      },
+      {
+        "name": "eyeball_l_blue",
+        "rgb": [
+          0.86,
+          0.86,
+          0.88
+        ]
+      },
+      {
+        "name": "eyeball_r_blue",
+        "rgb": [
+          0.86,
+          0.86,
+          0.88
+        ]
+      },
+      {
+        "name": "joey_facemap",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "hair",
+        "rgb": [
+          0.2,
+          0.13,
+          0.09
+        ]
+      },
+      {
+        "name": "hair_trans",
+        "rgb": [
+          0.2,
+          0.13,
+          0.09
+        ]
+      },
+      {
+        "name": "u_9888d9e716ad91b7",
+        "rgb": [
+          0.16,
+          0.18,
+          0.16
+        ]
+      },
+      {
+        "name": "u_0888f7473714313c",
+        "rgb": [
+          0.16,
+          0.18,
+          0.16
+        ]
+      },
+      {
+        "name": "u_09f63fa6edf0ff62",
+        "rgb": [
+          0.16,
+          0.18,
+          0.16
+        ]
+      },
+      {
+        "name": "m04_sec_s_pal",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "ribbons_2",
+        "rgb": [
+          0.72,
+          0.6,
+          0.26
+        ]
+      },
+      {
+        "name": "ribbons",
+        "rgb": [
+          0.72,
+          0.6,
+          0.26
+        ]
+      },
+      {
+        "name": "female_hands",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "u_09f63fa6edf0ff62",
+        "rgb": [
+          0.22,
+          0.25,
+          0.22
+        ]
+      },
+      {
+        "name": "u_cf19a7221eaafefa",
+        "rgb": [
+          0.22,
+          0.25,
+          0.22
+        ]
+      }
+    ],
+    "size": [
+      800,
+      1000
+    ],
+    "samples": 32,
+    "renders": [
+      {
+        "view": "front",
+        "path": "/tmp/prev_f01/gestapo_default_front.png",
+        "seconds": 14.4
+      },
+      {
+        "view": "threequarter",
+        "path": "/tmp/prev_f01/gestapo_default_threequarter.png",
+        "seconds": 14.6
+      }
+    ],
+    "qc": "/tmp/gr/female_01/gestapo/civil_service_female_01_gestapo.qc",
+    "kit": "default",
+    "bodygroups": {
+      "$model": "../common/head.smd",
+      "Hair": "native_f01_hair.smd",
+      "Headset": null,
+      "Pants": "native_f_skirt_pumps.smd",
+      "Epaulettes": "project_f_rank_01.smd",
+      "Ribbons": "native_f_ribbons_big_2.smd",
+      "Collar": "native_f_collar_badges.smd",
+      "hands": "native_f_hands.smd",
+      "Tunic": "upper_long.smd",
+      "headwear": null,
+      "glasses": null,
+      "belt": null,
+      "holster": null,
+      "armband": null
+    }
+  },
+  {
+    "tag": "gestapo_full",
+    "smd_files": [
+      "/tmp/gr/female_01/common/head.smd",
+      "/tmp/gr/female_01/gestapo/native_f01_hair.smd",
+      "/tmp/gr/female_01/gestapo/native_f01_headset_in.smd",
+      "/tmp/gr/female_01/gestapo/native_f_skirt_pumps.smd",
+      "/tmp/gr/female_01/gestapo/project_f_rank_01.smd",
+      "/tmp/gr/female_01/gestapo/native_f_ribbons_big_2.smd",
+      "/tmp/gr/female_01/gestapo/native_f_collar_badges.smd",
+      "/tmp/gr/female_01/gestapo/native_f_hands.smd",
+      "/tmp/gr/female_01/gestapo/upper_long.smd",
+      "/tmp/gr/female_01/gestapo/hat_peaked.smd",
+      "/tmp/gr/female_01/common/gl_oval.smd",
+      "/tmp/gr/female_01/gestapo/belt.smd",
+      "/tmp/gr/female_01/common/holster_A.smd",
+      "/tmp/gr/female_01/gestapo/armband.smd"
+    ],
+    "bbox": {
+      "min": [
+        -23.34,
+        -10.25,
+        -0.23
+      ],
+      "max": [
+        23.83,
+        6.1,
+        71.68
+      ]
+    },
+    "triangles": 80127,
+    "materials": [
+      {
+        "name": "mouth",
+        "rgb": [
+          0.55,
+          0.28,
+          0.28
+        ]
+      },
+      {
+        "name": "eyeball_l_blue",
+        "rgb": [
+          0.86,
+          0.86,
+          0.88
+        ]
+      },
+      {
+        "name": "eyeball_r_blue",
+        "rgb": [
+          0.86,
+          0.86,
+          0.88
+        ]
+      },
+      {
+        "name": "joey_facemap",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "hair",
+        "rgb": [
+          0.2,
+          0.13,
+          0.09
+        ]
+      },
+      {
+        "name": "hair_trans",
+        "rgb": [
+          0.2,
+          0.13,
+          0.09
+        ]
+      },
+      {
+        "name": "headset",
+        "rgb": [
+          0.14,
+          0.16,
+          0.22
+        ]
+      },
+      {
+        "name": "u_9888d9e716ad91b7",
+        "rgb": [
+          0.16,
+          0.18,
+          0.16
+        ]
+      },
+      {
+        "name": "u_0888f7473714313c",
+        "rgb": [
+          0.16,
+          0.18,
+          0.16
+        ]
+      },
+      {
+        "name": "u_09f63fa6edf0ff62",
+        "rgb": [
+          0.16,
+          0.18,
+          0.16
+        ]
+      },
+      {
+        "name": "m04_sec_s_pal",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "ribbons_2",
+        "rgb": [
+          0.72,
+          0.6,
+          0.26
+        ]
+      },
+      {
+        "name": "ribbons",
+        "rgb": [
+          0.72,
+          0.6,
+          0.26
+        ]
+      },
+      {
+        "name": "female_hands",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "u_09f63fa6edf0ff62",
+        "rgb": [
+          0.22,
+          0.25,
+          0.22
+        ]
+      },
+      {
+        "name": "u_cf19a7221eaafefa",
+        "rgb": [
+          0.22,
+          0.25,
+          0.22
+        ]
+      },
+      {
+        "name": "hat_sec_cloth",
+        "rgb": [
+          0.18,
+          0.2,
+          0.18
+        ]
+      },
+      {
+        "name": "u_0888f7473714313c",
+        "rgb": [
+          0.18,
+          0.2,
+          0.18
+        ]
+      },
+      {
+        "name": "u_7d178350948acaab",
+        "rgb": [
+          0.18,
+          0.2,
+          0.18
+        ]
+      },
+      {
+        "name": "gl_oval",
+        "rgb": [
+          0.12,
+          0.16,
+          0.2
+        ]
+      },
+      {
+        "name": "gl_lens",
+        "rgb": [
+          0.12,
+          0.16,
+          0.2
+        ]
+      },
+      {
+        "name": "m04_fg_s_pal",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "holster_a_straps",
+        "rgb": [
+          0.24,
+          0.155,
+          0.095
+        ]
+      },
+      {
+        "name": "holster_a_metal",
+        "rgb": [
+          0.42,
+          0.44,
+          0.47
+        ]
+      },
+      {
+        "name": "holster_a_flap",
+        "rgb": [
+          0.24,
+          0.155,
+          0.095
+        ]
+      },
+      {
+        "name": "holster_a_main",
+        "rgb": [
+          0.24,
+          0.155,
+          0.095
+        ]
+      },
+      {
+        "name": "band_f_gestapo",
+        "rgb": [
+          0.45,
+          0.1,
+          0.1
+        ]
+      }
+    ],
+    "size": [
+      800,
+      1000
+    ],
+    "samples": 32,
+    "renders": [
+      {
+        "view": "front",
+        "path": "/tmp/prev_f01/gestapo_full_front.png",
+        "seconds": 14.9
+      },
+      {
+        "view": "threequarter",
+        "path": "/tmp/prev_f01/gestapo_full_threequarter.png",
+        "seconds": 14.9
+      }
+    ],
+    "qc": "/tmp/gr/female_01/gestapo/civil_service_female_01_gestapo.qc",
+    "kit": "full",
+    "bodygroups": {
+      "$model": "../common/head.smd",
+      "Hair": "native_f01_hair.smd",
+      "Headset": "native_f01_headset_in.smd",
+      "Pants": "native_f_skirt_pumps.smd",
+      "Epaulettes": "project_f_rank_01.smd",
+      "Ribbons": "native_f_ribbons_big_2.smd",
+      "Collar": "native_f_collar_badges.smd",
+      "hands": "native_f_hands.smd",
+      "Tunic": "upper_long.smd",
+      "headwear": "hat_peaked.smd",
+      "glasses": "../common/gl_oval.smd",
+      "belt": "belt.smd",
+      "holster": "../common/holster_A.smd",
+      "armband": "armband.smd"
+    }
+  },
+  {
+    "tag": "komitet_default",
+    "smd_files": [
+      "/tmp/gr/female_01/common/head.smd",
+      "/tmp/gr/female_01/komitet/native_f01_hair.smd",
+      "/tmp/gr/female_01/komitet/native_f_skirt_pumps.smd",
+      "/tmp/gr/female_01/komitet/project_f_rank_01.smd",
+      "/tmp/gr/female_01/komitet/native_f_ribbons_big_2.smd",
+      "/tmp/gr/female_01/komitet/native_f_collar_badges.smd",
+      "/tmp/gr/female_01/komitet/native_f_hands.smd",
+      "/tmp/gr/female_01/komitet/upper_long.smd"
+    ],
+    "bbox": {
+      "min": [
+        -23.34,
+        -10.25,
+        -0.23
+      ],
+      "max": [
+        23.83,
+        5.3,
+        70.36
+      ]
+    },
+    "triangles": 16823,
+    "materials": [
+      {
+        "name": "mouth",
+        "rgb": [
+          0.55,
+          0.28,
+          0.28
+        ]
+      },
+      {
+        "name": "eyeball_l_blue",
+        "rgb": [
+          0.86,
+          0.86,
+          0.88
+        ]
+      },
+      {
+        "name": "eyeball_r_blue",
+        "rgb": [
+          0.86,
+          0.86,
+          0.88
+        ]
+      },
+      {
+        "name": "joey_facemap",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "hair",
+        "rgb": [
+          0.2,
+          0.13,
+          0.09
+        ]
+      },
+      {
+        "name": "hair_trans",
+        "rgb": [
+          0.2,
+          0.13,
+          0.09
+        ]
+      },
+      {
+        "name": "u_9888d9e716ad91b7",
+        "rgb": [
+          0.16,
+          0.18,
+          0.16
+        ]
+      },
+      {
+        "name": "u_0888f7473714313c",
+        "rgb": [
+          0.16,
+          0.18,
+          0.16
+        ]
+      },
+      {
+        "name": "u_09f63fa6edf0ff62",
+        "rgb": [
+          0.16,
+          0.18,
+          0.16
+        ]
+      },
+      {
+        "name": "m04_sec_s_pal",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "ribbons_2",
+        "rgb": [
+          0.72,
+          0.6,
+          0.26
+        ]
+      },
+      {
+        "name": "ribbons",
+        "rgb": [
+          0.72,
+          0.6,
+          0.26
+        ]
+      },
+      {
+        "name": "female_hands",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "u_09f63fa6edf0ff62",
+        "rgb": [
+          0.22,
+          0.25,
+          0.22
+        ]
+      },
+      {
+        "name": "u_cf19a7221eaafefa",
+        "rgb": [
+          0.22,
+          0.25,
+          0.22
+        ]
+      }
+    ],
+    "size": [
+      800,
+      1000
+    ],
+    "samples": 32,
+    "renders": [
+      {
+        "view": "front",
+        "path": "/tmp/prev_f01/komitet_default_front.png",
+        "seconds": 14.7
+      },
+      {
+        "view": "threequarter",
+        "path": "/tmp/prev_f01/komitet_default_threequarter.png",
+        "seconds": 14.2
+      }
+    ],
+    "qc": "/tmp/gr/female_01/komitet/civil_service_female_01_komitet.qc",
+    "kit": "default",
+    "bodygroups": {
+      "$model": "../common/head.smd",
+      "Hair": "native_f01_hair.smd",
+      "Headset": null,
+      "Pants": "native_f_skirt_pumps.smd",
+      "Epaulettes": "project_f_rank_01.smd",
+      "Ribbons": "native_f_ribbons_big_2.smd",
+      "Collar": "native_f_collar_badges.smd",
+      "hands": "native_f_hands.smd",
+      "Tunic": "upper_long.smd",
+      "headwear": null,
+      "glasses": null,
+      "belt": null,
+      "holster": null,
+      "armband": null
+    }
+  },
+  {
+    "tag": "komitet_full",
+    "smd_files": [
+      "/tmp/gr/female_01/common/head.smd",
+      "/tmp/gr/female_01/komitet/native_f01_hair.smd",
+      "/tmp/gr/female_01/komitet/native_f01_headset_in.smd",
+      "/tmp/gr/female_01/komitet/native_f_skirt_pumps.smd",
+      "/tmp/gr/female_01/komitet/project_f_rank_01.smd",
+      "/tmp/gr/female_01/komitet/native_f_ribbons_big_2.smd",
+      "/tmp/gr/female_01/komitet/native_f_collar_badges.smd",
+      "/tmp/gr/female_01/komitet/native_f_hands.smd",
+      "/tmp/gr/female_01/komitet/upper_long.smd",
+      "/tmp/gr/female_01/komitet/hat_peaked.smd",
+      "/tmp/gr/female_01/common/gl_oval.smd",
+      "/tmp/gr/female_01/komitet/belt.smd",
+      "/tmp/gr/female_01/common/holster_A.smd",
+      "/tmp/gr/female_01/komitet/armband.smd"
+    ],
+    "bbox": {
+      "min": [
+        -23.34,
+        -10.25,
+        -0.23
+      ],
+      "max": [
+        23.83,
+        6.1,
+        71.68
+      ]
+    },
+    "triangles": 80127,
+    "materials": [
+      {
+        "name": "mouth",
+        "rgb": [
+          0.55,
+          0.28,
+          0.28
+        ]
+      },
+      {
+        "name": "eyeball_l_blue",
+        "rgb": [
+          0.86,
+          0.86,
+          0.88
+        ]
+      },
+      {
+        "name": "eyeball_r_blue",
+        "rgb": [
+          0.86,
+          0.86,
+          0.88
+        ]
+      },
+      {
+        "name": "joey_facemap",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "hair",
+        "rgb": [
+          0.2,
+          0.13,
+          0.09
+        ]
+      },
+      {
+        "name": "hair_trans",
+        "rgb": [
+          0.2,
+          0.13,
+          0.09
+        ]
+      },
+      {
+        "name": "headset",
+        "rgb": [
+          0.14,
+          0.16,
+          0.22
+        ]
+      },
+      {
+        "name": "u_9888d9e716ad91b7",
+        "rgb": [
+          0.16,
+          0.18,
+          0.16
+        ]
+      },
+      {
+        "name": "u_0888f7473714313c",
+        "rgb": [
+          0.16,
+          0.18,
+          0.16
+        ]
+      },
+      {
+        "name": "u_09f63fa6edf0ff62",
+        "rgb": [
+          0.16,
+          0.18,
+          0.16
+        ]
+      },
+      {
+        "name": "m04_sec_s_pal",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "ribbons_2",
+        "rgb": [
+          0.72,
+          0.6,
+          0.26
+        ]
+      },
+      {
+        "name": "ribbons",
+        "rgb": [
+          0.72,
+          0.6,
+          0.26
+        ]
+      },
+      {
+        "name": "female_hands",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "u_09f63fa6edf0ff62",
+        "rgb": [
+          0.22,
+          0.25,
+          0.22
+        ]
+      },
+      {
+        "name": "u_cf19a7221eaafefa",
+        "rgb": [
+          0.22,
+          0.25,
+          0.22
+        ]
+      },
+      {
+        "name": "hat_sec_cloth",
+        "rgb": [
+          0.18,
+          0.2,
+          0.18
+        ]
+      },
+      {
+        "name": "u_0888f7473714313c",
+        "rgb": [
+          0.18,
+          0.2,
+          0.18
+        ]
+      },
+      {
+        "name": "u_7d178350948acaab",
+        "rgb": [
+          0.18,
+          0.2,
+          0.18
+        ]
+      },
+      {
+        "name": "gl_oval",
+        "rgb": [
+          0.12,
+          0.16,
+          0.2
+        ]
+      },
+      {
+        "name": "gl_lens",
+        "rgb": [
+          0.12,
+          0.16,
+          0.2
+        ]
+      },
+      {
+        "name": "m04_fg_s_pal",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "holster_a_straps",
+        "rgb": [
+          0.24,
+          0.155,
+          0.095
+        ]
+      },
+      {
+        "name": "holster_a_metal",
+        "rgb": [
+          0.42,
+          0.44,
+          0.47
+        ]
+      },
+      {
+        "name": "holster_a_flap",
+        "rgb": [
+          0.24,
+          0.155,
+          0.095
+        ]
+      },
+      {
+        "name": "holster_a_main",
+        "rgb": [
+          0.24,
+          0.155,
+          0.095
+        ]
+      },
+      {
+        "name": "band_f_komitet",
+        "rgb": [
+          0.45,
+          0.1,
+          0.1
+        ]
+      }
+    ],
+    "size": [
+      800,
+      1000
+    ],
+    "samples": 32,
+    "renders": [
+      {
+        "view": "front",
+        "path": "/tmp/prev_f01/komitet_full_front.png",
+        "seconds": 14.9
+      },
+      {
+        "view": "threequarter",
+        "path": "/tmp/prev_f01/komitet_full_threequarter.png",
+        "seconds": 14.9
+      }
+    ],
+    "qc": "/tmp/gr/female_01/komitet/civil_service_female_01_komitet.qc",
+    "kit": "full",
+    "bodygroups": {
+      "$model": "../common/head.smd",
+      "Hair": "native_f01_hair.smd",
+      "Headset": "native_f01_headset_in.smd",
+      "Pants": "native_f_skirt_pumps.smd",
+      "Epaulettes": "project_f_rank_01.smd",
+      "Ribbons": "native_f_ribbons_big_2.smd",
+      "Collar": "native_f_collar_badges.smd",
+      "hands": "native_f_hands.smd",
+      "Tunic": "upper_long.smd",
+      "headwear": "hat_peaked.smd",
+      "glasses": "../common/gl_oval.smd",
+      "belt": "belt.smd",
+      "holster": "../common/holster_A.smd",
+      "armband": "armband.smd"
+    }
+  },
+  {
+    "tag": "orpo_default",
+    "smd_files": [
+      "/tmp/gr/female_01/common/head.smd",
+      "/tmp/gr/female_01/orpo/native_f01_hair.smd",
+      "/tmp/gr/female_01/orpo/native_f_skirt_pumps.smd",
+      "/tmp/gr/female_01/orpo/project_f_rank_01.smd",
+      "/tmp/gr/female_01/orpo/native_f_ribbons_big_2.smd",
+      "/tmp/gr/female_01/orpo/native_f_collar_badges.smd",
+      "/tmp/gr/female_01/orpo/native_f_hands.smd",
+      "/tmp/gr/female_01/orpo/upper_long.smd"
+    ],
+    "bbox": {
+      "min": [
+        -23.34,
+        -10.25,
+        -0.23
+      ],
+      "max": [
+        23.83,
+        5.3,
+        70.36
+      ]
+    },
+    "triangles": 16823,
+    "materials": [
+      {
+        "name": "mouth",
+        "rgb": [
+          0.55,
+          0.28,
+          0.28
+        ]
+      },
+      {
+        "name": "eyeball_l_blue",
+        "rgb": [
+          0.86,
+          0.86,
+          0.88
+        ]
+      },
+      {
+        "name": "eyeball_r_blue",
+        "rgb": [
+          0.86,
+          0.86,
+          0.88
+        ]
+      },
+      {
+        "name": "joey_facemap",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "hair",
+        "rgb": [
+          0.2,
+          0.13,
+          0.09
+        ]
+      },
+      {
+        "name": "hair_trans",
+        "rgb": [
+          0.2,
+          0.13,
+          0.09
+        ]
+      },
+      {
+        "name": "u_9888d9e716ad91b7",
+        "rgb": [
+          0.16,
+          0.18,
+          0.16
+        ]
+      },
+      {
+        "name": "u_0888f7473714313c",
+        "rgb": [
+          0.16,
+          0.18,
+          0.16
+        ]
+      },
+      {
+        "name": "u_d78975c84afb76b6",
+        "rgb": [
+          0.16,
+          0.18,
+          0.16
+        ]
+      },
+      {
+        "name": "m04_orpo_s_pal",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "ribbons_2",
+        "rgb": [
+          0.72,
+          0.6,
+          0.26
+        ]
+      },
+      {
+        "name": "ribbons",
+        "rgb": [
+          0.72,
+          0.6,
+          0.26
+        ]
+      },
+      {
+        "name": "female_hands",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "u_d78975c84afb76b6",
+        "rgb": [
+          0.22,
+          0.25,
+          0.22
+        ]
+      },
+      {
+        "name": "u_cf19a7221eaafefa",
+        "rgb": [
+          0.22,
+          0.25,
+          0.22
+        ]
+      }
+    ],
+    "size": [
+      800,
+      1000
+    ],
+    "samples": 32,
+    "renders": [
+      {
+        "view": "front",
+        "path": "/tmp/prev_f01/orpo_default_front.png",
+        "seconds": 14.6
+      },
+      {
+        "view": "threequarter",
+        "path": "/tmp/prev_f01/orpo_default_threequarter.png",
+        "seconds": 14.6
+      }
+    ],
+    "qc": "/tmp/gr/female_01/orpo/civil_service_female_01_orpo.qc",
+    "kit": "default",
+    "bodygroups": {
+      "$model": "../common/head.smd",
+      "Hair": "native_f01_hair.smd",
+      "Headset": null,
+      "Pants": "native_f_skirt_pumps.smd",
+      "Epaulettes": "project_f_rank_01.smd",
+      "Ribbons": "native_f_ribbons_big_2.smd",
+      "Collar": "native_f_collar_badges.smd",
+      "hands": "native_f_hands.smd",
+      "Tunic": "upper_long.smd",
+      "headwear": null,
+      "glasses": null,
+      "belt": null,
+      "holster": null,
+      "armband": null
+    }
+  },
+  {
+    "tag": "orpo_full",
+    "smd_files": [
+      "/tmp/gr/female_01/common/head.smd",
+      "/tmp/gr/female_01/orpo/native_f01_hair.smd",
+      "/tmp/gr/female_01/orpo/native_f01_headset_in.smd",
+      "/tmp/gr/female_01/orpo/native_f_skirt_pumps.smd",
+      "/tmp/gr/female_01/orpo/project_f_rank_01.smd",
+      "/tmp/gr/female_01/orpo/native_f_ribbons_big_2.smd",
+      "/tmp/gr/female_01/orpo/native_f_collar_badges.smd",
+      "/tmp/gr/female_01/orpo/native_f_hands.smd",
+      "/tmp/gr/female_01/orpo/upper_long.smd",
+      "/tmp/gr/female_01/orpo/hat_peaked.smd",
+      "/tmp/gr/female_01/common/gl_oval.smd",
+      "/tmp/gr/female_01/orpo/belt.smd",
+      "/tmp/gr/female_01/common/holster_A.smd",
+      "/tmp/gr/female_01/orpo/armband.smd"
+    ],
+    "bbox": {
+      "min": [
+        -23.34,
+        -10.25,
+        -0.23
+      ],
+      "max": [
+        23.83,
+        6.1,
+        71.68
+      ]
+    },
+    "triangles": 80127,
+    "materials": [
+      {
+        "name": "mouth",
+        "rgb": [
+          0.55,
+          0.28,
+          0.28
+        ]
+      },
+      {
+        "name": "eyeball_l_blue",
+        "rgb": [
+          0.86,
+          0.86,
+          0.88
+        ]
+      },
+      {
+        "name": "eyeball_r_blue",
+        "rgb": [
+          0.86,
+          0.86,
+          0.88
+        ]
+      },
+      {
+        "name": "joey_facemap",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "hair",
+        "rgb": [
+          0.2,
+          0.13,
+          0.09
+        ]
+      },
+      {
+        "name": "hair_trans",
+        "rgb": [
+          0.2,
+          0.13,
+          0.09
+        ]
+      },
+      {
+        "name": "headset",
+        "rgb": [
+          0.14,
+          0.16,
+          0.22
+        ]
+      },
+      {
+        "name": "u_9888d9e716ad91b7",
+        "rgb": [
+          0.16,
+          0.18,
+          0.16
+        ]
+      },
+      {
+        "name": "u_0888f7473714313c",
+        "rgb": [
+          0.16,
+          0.18,
+          0.16
+        ]
+      },
+      {
+        "name": "u_d78975c84afb76b6",
+        "rgb": [
+          0.16,
+          0.18,
+          0.16
+        ]
+      },
+      {
+        "name": "m04_orpo_s_pal",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "ribbons_2",
+        "rgb": [
+          0.72,
+          0.6,
+          0.26
+        ]
+      },
+      {
+        "name": "ribbons",
+        "rgb": [
+          0.72,
+          0.6,
+          0.26
+        ]
+      },
+      {
+        "name": "female_hands",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "u_d78975c84afb76b6",
+        "rgb": [
+          0.22,
+          0.25,
+          0.22
+        ]
+      },
+      {
+        "name": "u_cf19a7221eaafefa",
+        "rgb": [
+          0.22,
+          0.25,
+          0.22
+        ]
+      },
+      {
+        "name": "hat_orpo_cloth",
+        "rgb": [
+          0.18,
+          0.2,
+          0.18
+        ]
+      },
+      {
+        "name": "u_0888f7473714313c",
+        "rgb": [
+          0.18,
+          0.2,
+          0.18
+        ]
+      },
+      {
+        "name": "u_7d178350948acaab",
+        "rgb": [
+          0.18,
+          0.2,
+          0.18
+        ]
+      },
+      {
+        "name": "gl_oval",
+        "rgb": [
+          0.12,
+          0.16,
+          0.2
+        ]
+      },
+      {
+        "name": "gl_lens",
+        "rgb": [
+          0.12,
+          0.16,
+          0.2
+        ]
+      },
+      {
+        "name": "m04_fg_s_pal",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "holster_a_straps",
+        "rgb": [
+          0.24,
+          0.155,
+          0.095
+        ]
+      },
+      {
+        "name": "holster_a_metal",
+        "rgb": [
+          0.42,
+          0.44,
+          0.47
+        ]
+      },
+      {
+        "name": "holster_a_flap",
+        "rgb": [
+          0.24,
+          0.155,
+          0.095
+        ]
+      },
+      {
+        "name": "holster_a_main",
+        "rgb": [
+          0.24,
+          0.155,
+          0.095
+        ]
+      },
+      {
+        "name": "band_f_orpo",
+        "rgb": [
+          0.45,
+          0.1,
+          0.1
+        ]
+      }
+    ],
+    "size": [
+      800,
+      1000
+    ],
+    "samples": 32,
+    "renders": [
+      {
+        "view": "front",
+        "path": "/tmp/prev_f01/orpo_full_front.png",
+        "seconds": 15.2
+      },
+      {
+        "view": "threequarter",
+        "path": "/tmp/prev_f01/orpo_full_threequarter.png",
+        "seconds": 15.0
+      }
+    ],
+    "qc": "/tmp/gr/female_01/orpo/civil_service_female_01_orpo.qc",
+    "kit": "full",
+    "bodygroups": {
+      "$model": "../common/head.smd",
+      "Hair": "native_f01_hair.smd",
+      "Headset": "native_f01_headset_in.smd",
+      "Pants": "native_f_skirt_pumps.smd",
+      "Epaulettes": "project_f_rank_01.smd",
+      "Ribbons": "native_f_ribbons_big_2.smd",
+      "Collar": "native_f_collar_badges.smd",
+      "hands": "native_f_hands.smd",
+      "Tunic": "upper_long.smd",
+      "headwear": "hat_peaked.smd",
+      "glasses": "../common/gl_oval.smd",
+      "belt": "belt.smd",
+      "holster": "../common/holster_A.smd",
+      "armband": "armband.smd"
+    }
+  },
+  {
+    "tag": "party_default",
+    "smd_files": [
+      "/tmp/gr/female_01/common/head.smd",
+      "/tmp/gr/female_01/party/native_f01_hair.smd",
+      "/tmp/gr/female_01/party/native_f_skirt_pumps.smd",
+      "/tmp/gr/female_01/party/native_f_hands.smd",
+      "/tmp/gr/female_01/party/upper_long.smd",
+      "/tmp/gr/female_01/party/finish_A.smd",
+      "/tmp/gr/female_01/party/band2.smd"
+    ],
+    "bbox": {
+      "min": [
+        -23.34,
+        -10.25,
+        -0.23
+      ],
+      "max": [
+        23.83,
+        5.3,
+        70.36
+      ]
+    },
+    "triangles": 33465,
+    "materials": [
+      {
+        "name": "mouth",
+        "rgb": [
+          0.55,
+          0.28,
+          0.28
+        ]
+      },
+      {
+        "name": "eyeball_l_blue",
+        "rgb": [
+          0.86,
+          0.86,
+          0.88
+        ]
+      },
+      {
+        "name": "eyeball_r_blue",
+        "rgb": [
+          0.86,
+          0.86,
+          0.88
+        ]
+      },
+      {
+        "name": "joey_facemap",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "hair",
+        "rgb": [
+          0.2,
+          0.13,
+          0.09
+        ]
+      },
+      {
+        "name": "hair_trans",
+        "rgb": [
+          0.2,
+          0.13,
+          0.09
+        ]
+      },
+      {
+        "name": "u_9888d9e716ad91b7",
+        "rgb": [
+          0.16,
+          0.18,
+          0.16
+        ]
+      },
+      {
+        "name": "u_0888f7473714313c",
+        "rgb": [
+          0.16,
+          0.18,
+          0.16
+        ]
+      },
+      {
+        "name": "u_584fd7ffd1fa11a8",
+        "rgb": [
+          0.16,
+          0.18,
+          0.16
+        ]
+      },
+      {
+        "name": "female_hands",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "u_584fd7ffd1fa11a8",
+        "rgb": [
+          0.22,
+          0.25,
+          0.22
+        ]
+      },
+      {
+        "name": "u_751150f383930d87",
+        "rgb": [
+          0.3,
+          0.31,
+          0.33
+        ]
+      },
+      {
+        "name": "band_f_party",
+        "rgb": [
+          0.45,
+          0.1,
+          0.1
+        ]
+      }
+    ],
+    "size": [
+      800,
+      1000
+    ],
+    "samples": 32,
+    "renders": [
+      {
+        "view": "front",
+        "path": "/tmp/prev_f01/party_default_front.png",
+        "seconds": 14.9
+      },
+      {
+        "view": "threequarter",
+        "path": "/tmp/prev_f01/party_default_threequarter.png",
+        "seconds": 14.5
+      }
+    ],
+    "qc": "/tmp/gr/female_01/party/civil_service_female_01_party.qc",
+    "kit": "default",
+    "bodygroups": {
+      "$model": "../common/head.smd",
+      "Hair": "native_f01_hair.smd",
+      "Headset": null,
+      "Pants": "native_f_skirt_pumps.smd",
+      "Epaulettes": null,
+      "Ribbons": null,
+      "Collar": null,
+      "hands": "native_f_hands.smd",
+      "Tunic": "upper_long.smd",
+      "headwear": null,
+      "glasses": null,
+      "belt": null,
+      "holster": null,
+      "finish": "finish_A.smd",
+      "armband": "band2.smd"
+    }
+  },
+  {
+    "tag": "party_full",
+    "smd_files": [
+      "/tmp/gr/female_01/common/head.smd",
+      "/tmp/gr/female_01/party/native_f01_hair.smd",
+      "/tmp/gr/female_01/party/native_f01_headset_in.smd",
+      "/tmp/gr/female_01/party/native_f_skirt_pumps.smd",
+      "/tmp/gr/female_01/party/native_f_hands.smd",
+      "/tmp/gr/female_01/party/upper_long.smd",
+      "/tmp/gr/female_01/party/hat_peaked.smd",
+      "/tmp/gr/female_01/common/gl_oval.smd",
+      "/tmp/gr/female_01/party/belt.smd",
+      "/tmp/gr/female_01/common/holster_A.smd",
+      "/tmp/gr/female_01/party/finish_A.smd",
+      "/tmp/gr/female_01/party/band2.smd"
+    ],
+    "bbox": {
+      "min": [
+        -23.34,
+        -10.25,
+        -0.23
+      ],
+      "max": [
+        23.83,
+        6.1,
+        71.68
+      ]
+    },
+    "triangles": 84261,
+    "materials": [
+      {
+        "name": "mouth",
+        "rgb": [
+          0.55,
+          0.28,
+          0.28
+        ]
+      },
+      {
+        "name": "eyeball_l_blue",
+        "rgb": [
+          0.86,
+          0.86,
+          0.88
+        ]
+      },
+      {
+        "name": "eyeball_r_blue",
+        "rgb": [
+          0.86,
+          0.86,
+          0.88
+        ]
+      },
+      {
+        "name": "joey_facemap",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "hair",
+        "rgb": [
+          0.2,
+          0.13,
+          0.09
+        ]
+      },
+      {
+        "name": "hair_trans",
+        "rgb": [
+          0.2,
+          0.13,
+          0.09
+        ]
+      },
+      {
+        "name": "headset",
+        "rgb": [
+          0.14,
+          0.16,
+          0.22
+        ]
+      },
+      {
+        "name": "u_9888d9e716ad91b7",
+        "rgb": [
+          0.16,
+          0.18,
+          0.16
+        ]
+      },
+      {
+        "name": "u_0888f7473714313c",
+        "rgb": [
+          0.16,
+          0.18,
+          0.16
+        ]
+      },
+      {
+        "name": "u_584fd7ffd1fa11a8",
+        "rgb": [
+          0.16,
+          0.18,
+          0.16
+        ]
+      },
+      {
+        "name": "female_hands",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "u_584fd7ffd1fa11a8",
+        "rgb": [
+          0.22,
+          0.25,
+          0.22
+        ]
+      },
+      {
+        "name": "u_584fd7ffd1fa11a8",
+        "rgb": [
+          0.18,
+          0.2,
+          0.18
+        ]
+      },
+      {
+        "name": "u_0888f7473714313c",
+        "rgb": [
+          0.18,
+          0.2,
+          0.18
+        ]
+      },
+      {
+        "name": "u_d59495f55cb29c4b",
+        "rgb": [
+          0.18,
+          0.2,
+          0.18
+        ]
+      },
+      {
+        "name": "u_34adf244dd2c9347",
+        "rgb": [
+          0.18,
+          0.2,
+          0.18
+        ]
+      },
+      {
+        "name": "u_7d178350948acaab",
+        "rgb": [
+          0.18,
+          0.2,
+          0.18
+        ]
+      },
+      {
+        "name": "gl_oval",
+        "rgb": [
+          0.12,
+          0.16,
+          0.2
+        ]
+      },
+      {
+        "name": "gl_lens",
+        "rgb": [
+          0.12,
+          0.16,
+          0.2
+        ]
+      },
+      {
+        "name": "m04_fg_s_pal",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "holster_a_straps",
+        "rgb": [
+          0.24,
+          0.155,
+          0.095
+        ]
+      },
+      {
+        "name": "holster_a_metal",
+        "rgb": [
+          0.42,
+          0.44,
+          0.47
+        ]
+      },
+      {
+        "name": "holster_a_flap",
+        "rgb": [
+          0.24,
+          0.155,
+          0.095
+        ]
+      },
+      {
+        "name": "holster_a_main",
+        "rgb": [
+          0.24,
+          0.155,
+          0.095
+        ]
+      },
+      {
+        "name": "u_751150f383930d87",
+        "rgb": [
+          0.3,
+          0.31,
+          0.33
+        ]
+      },
+      {
+        "name": "band_f_party",
+        "rgb": [
+          0.45,
+          0.1,
+          0.1
+        ]
+      }
+    ],
+    "size": [
+      800,
+      1000
+    ],
+    "samples": 32,
+    "renders": [
+      {
+        "view": "front",
+        "path": "/tmp/prev_f01/party_full_front.png",
+        "seconds": 15.4
+      },
+      {
+        "view": "threequarter",
+        "path": "/tmp/prev_f01/party_full_threequarter.png",
+        "seconds": 15.0
+      }
+    ],
+    "qc": "/tmp/gr/female_01/party/civil_service_female_01_party.qc",
+    "kit": "full",
+    "bodygroups": {
+      "$model": "../common/head.smd",
+      "Hair": "native_f01_hair.smd",
+      "Headset": "native_f01_headset_in.smd",
+      "Pants": "native_f_skirt_pumps.smd",
+      "Epaulettes": null,
+      "Ribbons": null,
+      "Collar": null,
+      "hands": "native_f_hands.smd",
+      "Tunic": "upper_long.smd",
+      "headwear": "hat_peaked.smd",
+      "glasses": "../common/gl_oval.smd",
+      "belt": "belt.smd",
+      "holster": "../common/holster_A.smd",
+      "finish": "finish_A.smd",
+      "armband": "band2.smd"
+    }
+  },
+  {
+    "tag": "army_full",
+    "smd_files": [
+      "/tmp/gr/female_01/common/head.smd",
+      "/tmp/gr/female_01/army/native_f01_hair.smd",
+      "/tmp/gr/female_01/army/native_f01_headset_in.smd",
+      "/tmp/gr/female_01/army/native_f_skirt_pumps.smd",
+      "/tmp/gr/female_01/army/project_f_rank_01.smd",
+      "/tmp/gr/female_01/army/native_f_ribbons_big_2.smd",
+      "/tmp/gr/female_01/army/native_f_collar_badges.smd",
+      "/tmp/gr/female_01/army/native_f_hands.smd",
+      "/tmp/gr/female_01/army/upper_long.smd",
+      "/tmp/gr/female_01/army/hat_peaked.smd",
+      "/tmp/gr/female_01/common/gl_oval.smd",
+      "/tmp/gr/female_01/army/belt.smd",
+      "/tmp/gr/female_01/common/holster_A.smd"
+    ],
+    "bbox": {
+      "min": [
+        -23.34,
+        -10.25,
+        -0.23
+      ],
+      "max": [
+        23.83,
+        6.1,
+        71.68
+      ]
+    },
+    "triangles": 59135,
+    "materials": [
+      {
+        "name": "mouth",
+        "rgb": [
+          0.55,
+          0.28,
+          0.28
+        ]
+      },
+      {
+        "name": "eyeball_l_blue",
+        "rgb": [
+          0.86,
+          0.86,
+          0.88
+        ]
+      },
+      {
+        "name": "eyeball_r_blue",
+        "rgb": [
+          0.86,
+          0.86,
+          0.88
+        ]
+      },
+      {
+        "name": "joey_facemap",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "hair",
+        "rgb": [
+          0.2,
+          0.13,
+          0.09
+        ]
+      },
+      {
+        "name": "hair_trans",
+        "rgb": [
+          0.2,
+          0.13,
+          0.09
+        ]
+      },
+      {
+        "name": "headset",
+        "rgb": [
+          0.14,
+          0.16,
+          0.22
+        ]
+      },
+      {
+        "name": "u_9888d9e716ad91b7",
+        "rgb": [
+          0.16,
+          0.18,
+          0.16
+        ]
+      },
+      {
+        "name": "u_0888f7473714313c",
+        "rgb": [
+          0.16,
+          0.18,
+          0.16
+        ]
+      },
+      {
+        "name": "army_f_cloth_lower",
+        "rgb": [
+          0.16,
+          0.18,
+          0.16
+        ]
+      },
+      {
+        "name": "m04_army_s_pal",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "ribbons_2",
+        "rgb": [
+          0.72,
+          0.6,
+          0.26
+        ]
+      },
+      {
+        "name": "ribbons",
+        "rgb": [
+          0.72,
+          0.6,
+          0.26
+        ]
+      },
+      {
+        "name": "female_hands",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "army_f_cloth_upper",
+        "rgb": [
+          0.22,
+          0.25,
+          0.22
+        ]
+      },
+      {
+        "name": "u_cf19a7221eaafefa",
+        "rgb": [
+          0.22,
+          0.25,
+          0.22
+        ]
+      },
+      {
+        "name": "army_f_cloth_upper",
+        "rgb": [
+          0.18,
+          0.2,
+          0.18
+        ]
+      },
+      {
+        "name": "u_0888f7473714313c",
+        "rgb": [
+          0.18,
+          0.2,
+          0.18
+        ]
+      },
+      {
+        "name": "u_7d178350948acaab",
+        "rgb": [
+          0.18,
+          0.2,
+          0.18
+        ]
+      },
+      {
+        "name": "gl_oval",
+        "rgb": [
+          0.12,
+          0.16,
+          0.2
+        ]
+      },
+      {
+        "name": "gl_lens",
+        "rgb": [
+          0.12,
+          0.16,
+          0.2
+        ]
+      },
+      {
+        "name": "m04_fg_s_pal",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "holster_a_straps",
+        "rgb": [
+          0.24,
+          0.155,
+          0.095
+        ]
+      },
+      {
+        "name": "holster_a_metal",
+        "rgb": [
+          0.42,
+          0.44,
+          0.47
+        ]
+      },
+      {
+        "name": "holster_a_flap",
+        "rgb": [
+          0.24,
+          0.155,
+          0.095
+        ]
+      },
+      {
+        "name": "holster_a_main",
+        "rgb": [
+          0.24,
+          0.155,
+          0.095
+        ]
+      }
+    ],
+    "size": [
+      800,
+      1000
+    ],
+    "samples": 32,
+    "renders": [
+      {
+        "view": "side",
+        "path": "/tmp/prev_f01/army_full_side.png",
+        "seconds": 12.1
+      },
+      {
+        "view": "back",
+        "path": "/tmp/prev_f01/army_full_back.png",
+        "seconds": 15.0
+      }
+    ],
+    "qc": "/tmp/gr/female_01/army/civil_service_female_01_army.qc",
+    "kit": "full",
+    "bodygroups": {
+      "$model": "../common/head.smd",
+      "Hair": "native_f01_hair.smd",
+      "Headset": "native_f01_headset_in.smd",
+      "Pants": "native_f_skirt_pumps.smd",
+      "Epaulettes": "project_f_rank_01.smd",
+      "Ribbons": "native_f_ribbons_big_2.smd",
+      "Collar": "native_f_collar_badges.smd",
+      "hands": "native_f_hands.smd",
+      "Tunic": "upper_long.smd",
+      "headwear": "hat_peaked.smd",
+      "glasses": "../common/gl_oval.smd",
+      "belt": "belt.smd",
+      "holster": "../common/holster_A.smd",
+      "armband": null
+    }
+  },
+  {
+    "tag": "fg_full",
+    "smd_files": [
+      "/tmp/gr/female_01/common/head.smd",
+      "/tmp/gr/female_01/fg/native_f01_hair.smd",
+      "/tmp/gr/female_01/fg/native_f01_headset_in.smd",
+      "/tmp/gr/female_01/fg/native_f_skirt_pumps.smd",
+      "/tmp/gr/female_01/fg/project_f_rank_01.smd",
+      "/tmp/gr/female_01/fg/native_f_ribbons_big_2.smd",
+      "/tmp/gr/female_01/fg/native_f_collar_badges.smd",
+      "/tmp/gr/female_01/fg/native_f_hands.smd",
+      "/tmp/gr/female_01/fg/upper_long.smd",
+      "/tmp/gr/female_01/fg/hat_peaked.smd",
+      "/tmp/gr/female_01/common/gl_oval.smd",
+      "/tmp/gr/female_01/fg/belt.smd",
+      "/tmp/gr/female_01/common/holster_A.smd",
+      "/tmp/gr/female_01/fg/armband.smd"
+    ],
+    "bbox": {
+      "min": [
+        -23.34,
+        -10.25,
+        -0.23
+      ],
+      "max": [
+        23.83,
+        6.1,
+        71.68
+      ]
+    },
+    "triangles": 80127,
+    "materials": [
+      {
+        "name": "mouth",
+        "rgb": [
+          0.55,
+          0.28,
+          0.28
+        ]
+      },
+      {
+        "name": "eyeball_l_blue",
+        "rgb": [
+          0.86,
+          0.86,
+          0.88
+        ]
+      },
+      {
+        "name": "eyeball_r_blue",
+        "rgb": [
+          0.86,
+          0.86,
+          0.88
+        ]
+      },
+      {
+        "name": "joey_facemap",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "hair",
+        "rgb": [
+          0.2,
+          0.13,
+          0.09
+        ]
+      },
+      {
+        "name": "hair_trans",
+        "rgb": [
+          0.2,
+          0.13,
+          0.09
+        ]
+      },
+      {
+        "name": "headset",
+        "rgb": [
+          0.14,
+          0.16,
+          0.22
+        ]
+      },
+      {
+        "name": "u_9888d9e716ad91b7",
+        "rgb": [
+          0.16,
+          0.18,
+          0.16
+        ]
+      },
+      {
+        "name": "u_0888f7473714313c",
+        "rgb": [
+          0.16,
+          0.18,
+          0.16
+        ]
+      },
+      {
+        "name": "u_2360baf81923da3e",
+        "rgb": [
+          0.16,
+          0.18,
+          0.16
+        ]
+      },
+      {
+        "name": "m04_fg_s_pal",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "ribbons_2",
+        "rgb": [
+          0.72,
+          0.6,
+          0.26
+        ]
+      },
+      {
+        "name": "ribbons",
+        "rgb": [
+          0.72,
+          0.6,
+          0.26
+        ]
+      },
+      {
+        "name": "female_hands",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "u_2360baf81923da3e",
+        "rgb": [
+          0.22,
+          0.25,
+          0.22
+        ]
+      },
+      {
+        "name": "u_cf19a7221eaafefa",
+        "rgb": [
+          0.22,
+          0.25,
+          0.22
+        ]
+      },
+      {
+        "name": "hat_fg_cloth",
+        "rgb": [
+          0.18,
+          0.2,
+          0.18
+        ]
+      },
+      {
+        "name": "u_0888f7473714313c",
+        "rgb": [
+          0.18,
+          0.2,
+          0.18
+        ]
+      },
+      {
+        "name": "u_7d178350948acaab",
+        "rgb": [
+          0.18,
+          0.2,
+          0.18
+        ]
+      },
+      {
+        "name": "gl_oval",
+        "rgb": [
+          0.12,
+          0.16,
+          0.2
+        ]
+      },
+      {
+        "name": "gl_lens",
+        "rgb": [
+          0.12,
+          0.16,
+          0.2
+        ]
+      },
+      {
+        "name": "holster_a_straps",
+        "rgb": [
+          0.24,
+          0.155,
+          0.095
+        ]
+      },
+      {
+        "name": "holster_a_metal",
+        "rgb": [
+          0.42,
+          0.44,
+          0.47
+        ]
+      },
+      {
+        "name": "holster_a_flap",
+        "rgb": [
+          0.24,
+          0.155,
+          0.095
+        ]
+      },
+      {
+        "name": "holster_a_main",
+        "rgb": [
+          0.24,
+          0.155,
+          0.095
+        ]
+      },
+      {
+        "name": "band_f_fg",
+        "rgb": [
+          0.45,
+          0.1,
+          0.1
+        ]
+      }
+    ],
+    "size": [
+      800,
+      1000
+    ],
+    "samples": 32,
+    "renders": [
+      {
+        "view": "side",
+        "path": "/tmp/prev_f01/fg_full_side.png",
+        "seconds": 12.1
+      },
+      {
+        "view": "back",
+        "path": "/tmp/prev_f01/fg_full_back.png",
+        "seconds": 14.9
+      }
+    ],
+    "qc": "/tmp/gr/female_01/fg/civil_service_female_01_fg.qc",
+    "kit": "full",
+    "bodygroups": {
+      "$model": "../common/head.smd",
+      "Hair": "native_f01_hair.smd",
+      "Headset": "native_f01_headset_in.smd",
+      "Pants": "native_f_skirt_pumps.smd",
+      "Epaulettes": "project_f_rank_01.smd",
+      "Ribbons": "native_f_ribbons_big_2.smd",
+      "Collar": "native_f_collar_badges.smd",
+      "hands": "native_f_hands.smd",
+      "Tunic": "upper_long.smd",
+      "headwear": "hat_peaked.smd",
+      "glasses": "../common/gl_oval.smd",
+      "belt": "belt.smd",
+      "holster": "../common/holster_A.smd",
+      "armband": "armband.smd"
+    }
+  },
+  {
+    "tag": "gestapo_full",
+    "smd_files": [
+      "/tmp/gr/female_01/common/head.smd",
+      "/tmp/gr/female_01/gestapo/native_f01_hair.smd",
+      "/tmp/gr/female_01/gestapo/native_f01_headset_in.smd",
+      "/tmp/gr/female_01/gestapo/native_f_skirt_pumps.smd",
+      "/tmp/gr/female_01/gestapo/project_f_rank_01.smd",
+      "/tmp/gr/female_01/gestapo/native_f_ribbons_big_2.smd",
+      "/tmp/gr/female_01/gestapo/native_f_collar_badges.smd",
+      "/tmp/gr/female_01/gestapo/native_f_hands.smd",
+      "/tmp/gr/female_01/gestapo/upper_long.smd",
+      "/tmp/gr/female_01/gestapo/hat_peaked.smd",
+      "/tmp/gr/female_01/common/gl_oval.smd",
+      "/tmp/gr/female_01/gestapo/belt.smd",
+      "/tmp/gr/female_01/common/holster_A.smd",
+      "/tmp/gr/female_01/gestapo/armband.smd"
+    ],
+    "bbox": {
+      "min": [
+        -23.34,
+        -10.25,
+        -0.23
+      ],
+      "max": [
+        23.83,
+        6.1,
+        71.68
+      ]
+    },
+    "triangles": 80127,
+    "materials": [
+      {
+        "name": "mouth",
+        "rgb": [
+          0.55,
+          0.28,
+          0.28
+        ]
+      },
+      {
+        "name": "eyeball_l_blue",
+        "rgb": [
+          0.86,
+          0.86,
+          0.88
+        ]
+      },
+      {
+        "name": "eyeball_r_blue",
+        "rgb": [
+          0.86,
+          0.86,
+          0.88
+        ]
+      },
+      {
+        "name": "joey_facemap",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "hair",
+        "rgb": [
+          0.2,
+          0.13,
+          0.09
+        ]
+      },
+      {
+        "name": "hair_trans",
+        "rgb": [
+          0.2,
+          0.13,
+          0.09
+        ]
+      },
+      {
+        "name": "headset",
+        "rgb": [
+          0.14,
+          0.16,
+          0.22
+        ]
+      },
+      {
+        "name": "u_9888d9e716ad91b7",
+        "rgb": [
+          0.16,
+          0.18,
+          0.16
+        ]
+      },
+      {
+        "name": "u_0888f7473714313c",
+        "rgb": [
+          0.16,
+          0.18,
+          0.16
+        ]
+      },
+      {
+        "name": "u_09f63fa6edf0ff62",
+        "rgb": [
+          0.16,
+          0.18,
+          0.16
+        ]
+      },
+      {
+        "name": "m04_sec_s_pal",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "ribbons_2",
+        "rgb": [
+          0.72,
+          0.6,
+          0.26
+        ]
+      },
+      {
+        "name": "ribbons",
+        "rgb": [
+          0.72,
+          0.6,
+          0.26
+        ]
+      },
+      {
+        "name": "female_hands",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "u_09f63fa6edf0ff62",
+        "rgb": [
+          0.22,
+          0.25,
+          0.22
+        ]
+      },
+      {
+        "name": "u_cf19a7221eaafefa",
+        "rgb": [
+          0.22,
+          0.25,
+          0.22
+        ]
+      },
+      {
+        "name": "hat_sec_cloth",
+        "rgb": [
+          0.18,
+          0.2,
+          0.18
+        ]
+      },
+      {
+        "name": "u_0888f7473714313c",
+        "rgb": [
+          0.18,
+          0.2,
+          0.18
+        ]
+      },
+      {
+        "name": "u_7d178350948acaab",
+        "rgb": [
+          0.18,
+          0.2,
+          0.18
+        ]
+      },
+      {
+        "name": "gl_oval",
+        "rgb": [
+          0.12,
+          0.16,
+          0.2
+        ]
+      },
+      {
+        "name": "gl_lens",
+        "rgb": [
+          0.12,
+          0.16,
+          0.2
+        ]
+      },
+      {
+        "name": "m04_fg_s_pal",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "holster_a_straps",
+        "rgb": [
+          0.24,
+          0.155,
+          0.095
+        ]
+      },
+      {
+        "name": "holster_a_metal",
+        "rgb": [
+          0.42,
+          0.44,
+          0.47
+        ]
+      },
+      {
+        "name": "holster_a_flap",
+        "rgb": [
+          0.24,
+          0.155,
+          0.095
+        ]
+      },
+      {
+        "name": "holster_a_main",
+        "rgb": [
+          0.24,
+          0.155,
+          0.095
+        ]
+      },
+      {
+        "name": "band_f_gestapo",
+        "rgb": [
+          0.45,
+          0.1,
+          0.1
+        ]
+      }
+    ],
+    "size": [
+      800,
+      1000
+    ],
+    "samples": 32,
+    "renders": [
+      {
+        "view": "side",
+        "path": "/tmp/prev_f01/gestapo_full_side.png",
+        "seconds": 11.7
+      },
+      {
+        "view": "back",
+        "path": "/tmp/prev_f01/gestapo_full_back.png",
+        "seconds": 14.9
+      }
+    ],
+    "qc": "/tmp/gr/female_01/gestapo/civil_service_female_01_gestapo.qc",
+    "kit": "full",
+    "bodygroups": {
+      "$model": "../common/head.smd",
+      "Hair": "native_f01_hair.smd",
+      "Headset": "native_f01_headset_in.smd",
+      "Pants": "native_f_skirt_pumps.smd",
+      "Epaulettes": "project_f_rank_01.smd",
+      "Ribbons": "native_f_ribbons_big_2.smd",
+      "Collar": "native_f_collar_badges.smd",
+      "hands": "native_f_hands.smd",
+      "Tunic": "upper_long.smd",
+      "headwear": "hat_peaked.smd",
+      "glasses": "../common/gl_oval.smd",
+      "belt": "belt.smd",
+      "holster": "../common/holster_A.smd",
+      "armband": "armband.smd"
+    }
+  },
+  {
+    "tag": "komitet_full",
+    "smd_files": [
+      "/tmp/gr/female_01/common/head.smd",
+      "/tmp/gr/female_01/komitet/native_f01_hair.smd",
+      "/tmp/gr/female_01/komitet/native_f01_headset_in.smd",
+      "/tmp/gr/female_01/komitet/native_f_skirt_pumps.smd",
+      "/tmp/gr/female_01/komitet/project_f_rank_01.smd",
+      "/tmp/gr/female_01/komitet/native_f_ribbons_big_2.smd",
+      "/tmp/gr/female_01/komitet/native_f_collar_badges.smd",
+      "/tmp/gr/female_01/komitet/native_f_hands.smd",
+      "/tmp/gr/female_01/komitet/upper_long.smd",
+      "/tmp/gr/female_01/komitet/hat_peaked.smd",
+      "/tmp/gr/female_01/common/gl_oval.smd",
+      "/tmp/gr/female_01/komitet/belt.smd",
+      "/tmp/gr/female_01/common/holster_A.smd",
+      "/tmp/gr/female_01/komitet/armband.smd"
+    ],
+    "bbox": {
+      "min": [
+        -23.34,
+        -10.25,
+        -0.23
+      ],
+      "max": [
+        23.83,
+        6.1,
+        71.68
+      ]
+    },
+    "triangles": 80127,
+    "materials": [
+      {
+        "name": "mouth",
+        "rgb": [
+          0.55,
+          0.28,
+          0.28
+        ]
+      },
+      {
+        "name": "eyeball_l_blue",
+        "rgb": [
+          0.86,
+          0.86,
+          0.88
+        ]
+      },
+      {
+        "name": "eyeball_r_blue",
+        "rgb": [
+          0.86,
+          0.86,
+          0.88
+        ]
+      },
+      {
+        "name": "joey_facemap",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "hair",
+        "rgb": [
+          0.2,
+          0.13,
+          0.09
+        ]
+      },
+      {
+        "name": "hair_trans",
+        "rgb": [
+          0.2,
+          0.13,
+          0.09
+        ]
+      },
+      {
+        "name": "headset",
+        "rgb": [
+          0.14,
+          0.16,
+          0.22
+        ]
+      },
+      {
+        "name": "u_9888d9e716ad91b7",
+        "rgb": [
+          0.16,
+          0.18,
+          0.16
+        ]
+      },
+      {
+        "name": "u_0888f7473714313c",
+        "rgb": [
+          0.16,
+          0.18,
+          0.16
+        ]
+      },
+      {
+        "name": "u_09f63fa6edf0ff62",
+        "rgb": [
+          0.16,
+          0.18,
+          0.16
+        ]
+      },
+      {
+        "name": "m04_sec_s_pal",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "ribbons_2",
+        "rgb": [
+          0.72,
+          0.6,
+          0.26
+        ]
+      },
+      {
+        "name": "ribbons",
+        "rgb": [
+          0.72,
+          0.6,
+          0.26
+        ]
+      },
+      {
+        "name": "female_hands",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "u_09f63fa6edf0ff62",
+        "rgb": [
+          0.22,
+          0.25,
+          0.22
+        ]
+      },
+      {
+        "name": "u_cf19a7221eaafefa",
+        "rgb": [
+          0.22,
+          0.25,
+          0.22
+        ]
+      },
+      {
+        "name": "hat_sec_cloth",
+        "rgb": [
+          0.18,
+          0.2,
+          0.18
+        ]
+      },
+      {
+        "name": "u_0888f7473714313c",
+        "rgb": [
+          0.18,
+          0.2,
+          0.18
+        ]
+      },
+      {
+        "name": "u_7d178350948acaab",
+        "rgb": [
+          0.18,
+          0.2,
+          0.18
+        ]
+      },
+      {
+        "name": "gl_oval",
+        "rgb": [
+          0.12,
+          0.16,
+          0.2
+        ]
+      },
+      {
+        "name": "gl_lens",
+        "rgb": [
+          0.12,
+          0.16,
+          0.2
+        ]
+      },
+      {
+        "name": "m04_fg_s_pal",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "holster_a_straps",
+        "rgb": [
+          0.24,
+          0.155,
+          0.095
+        ]
+      },
+      {
+        "name": "holster_a_metal",
+        "rgb": [
+          0.42,
+          0.44,
+          0.47
+        ]
+      },
+      {
+        "name": "holster_a_flap",
+        "rgb": [
+          0.24,
+          0.155,
+          0.095
+        ]
+      },
+      {
+        "name": "holster_a_main",
+        "rgb": [
+          0.24,
+          0.155,
+          0.095
+        ]
+      },
+      {
+        "name": "band_f_komitet",
+        "rgb": [
+          0.45,
+          0.1,
+          0.1
+        ]
+      }
+    ],
+    "size": [
+      800,
+      1000
+    ],
+    "samples": 32,
+    "renders": [
+      {
+        "view": "side",
+        "path": "/tmp/prev_f01/komitet_full_side.png",
+        "seconds": 12.0
+      },
+      {
+        "view": "back",
+        "path": "/tmp/prev_f01/komitet_full_back.png",
+        "seconds": 15.0
+      }
+    ],
+    "qc": "/tmp/gr/female_01/komitet/civil_service_female_01_komitet.qc",
+    "kit": "full",
+    "bodygroups": {
+      "$model": "../common/head.smd",
+      "Hair": "native_f01_hair.smd",
+      "Headset": "native_f01_headset_in.smd",
+      "Pants": "native_f_skirt_pumps.smd",
+      "Epaulettes": "project_f_rank_01.smd",
+      "Ribbons": "native_f_ribbons_big_2.smd",
+      "Collar": "native_f_collar_badges.smd",
+      "hands": "native_f_hands.smd",
+      "Tunic": "upper_long.smd",
+      "headwear": "hat_peaked.smd",
+      "glasses": "../common/gl_oval.smd",
+      "belt": "belt.smd",
+      "holster": "../common/holster_A.smd",
+      "armband": "armband.smd"
+    }
+  },
+  {
+    "tag": "orpo_full",
+    "smd_files": [
+      "/tmp/gr/female_01/common/head.smd",
+      "/tmp/gr/female_01/orpo/native_f01_hair.smd",
+      "/tmp/gr/female_01/orpo/native_f01_headset_in.smd",
+      "/tmp/gr/female_01/orpo/native_f_skirt_pumps.smd",
+      "/tmp/gr/female_01/orpo/project_f_rank_01.smd",
+      "/tmp/gr/female_01/orpo/native_f_ribbons_big_2.smd",
+      "/tmp/gr/female_01/orpo/native_f_collar_badges.smd",
+      "/tmp/gr/female_01/orpo/native_f_hands.smd",
+      "/tmp/gr/female_01/orpo/upper_long.smd",
+      "/tmp/gr/female_01/orpo/hat_peaked.smd",
+      "/tmp/gr/female_01/common/gl_oval.smd",
+      "/tmp/gr/female_01/orpo/belt.smd",
+      "/tmp/gr/female_01/common/holster_A.smd",
+      "/tmp/gr/female_01/orpo/armband.smd"
+    ],
+    "bbox": {
+      "min": [
+        -23.34,
+        -10.25,
+        -0.23
+      ],
+      "max": [
+        23.83,
+        6.1,
+        71.68
+      ]
+    },
+    "triangles": 80127,
+    "materials": [
+      {
+        "name": "mouth",
+        "rgb": [
+          0.55,
+          0.28,
+          0.28
+        ]
+      },
+      {
+        "name": "eyeball_l_blue",
+        "rgb": [
+          0.86,
+          0.86,
+          0.88
+        ]
+      },
+      {
+        "name": "eyeball_r_blue",
+        "rgb": [
+          0.86,
+          0.86,
+          0.88
+        ]
+      },
+      {
+        "name": "joey_facemap",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "hair",
+        "rgb": [
+          0.2,
+          0.13,
+          0.09
+        ]
+      },
+      {
+        "name": "hair_trans",
+        "rgb": [
+          0.2,
+          0.13,
+          0.09
+        ]
+      },
+      {
+        "name": "headset",
+        "rgb": [
+          0.14,
+          0.16,
+          0.22
+        ]
+      },
+      {
+        "name": "u_9888d9e716ad91b7",
+        "rgb": [
+          0.16,
+          0.18,
+          0.16
+        ]
+      },
+      {
+        "name": "u_0888f7473714313c",
+        "rgb": [
+          0.16,
+          0.18,
+          0.16
+        ]
+      },
+      {
+        "name": "u_d78975c84afb76b6",
+        "rgb": [
+          0.16,
+          0.18,
+          0.16
+        ]
+      },
+      {
+        "name": "m04_orpo_s_pal",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "ribbons_2",
+        "rgb": [
+          0.72,
+          0.6,
+          0.26
+        ]
+      },
+      {
+        "name": "ribbons",
+        "rgb": [
+          0.72,
+          0.6,
+          0.26
+        ]
+      },
+      {
+        "name": "female_hands",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "u_d78975c84afb76b6",
+        "rgb": [
+          0.22,
+          0.25,
+          0.22
+        ]
+      },
+      {
+        "name": "u_cf19a7221eaafefa",
+        "rgb": [
+          0.22,
+          0.25,
+          0.22
+        ]
+      },
+      {
+        "name": "hat_orpo_cloth",
+        "rgb": [
+          0.18,
+          0.2,
+          0.18
+        ]
+      },
+      {
+        "name": "u_0888f7473714313c",
+        "rgb": [
+          0.18,
+          0.2,
+          0.18
+        ]
+      },
+      {
+        "name": "u_7d178350948acaab",
+        "rgb": [
+          0.18,
+          0.2,
+          0.18
+        ]
+      },
+      {
+        "name": "gl_oval",
+        "rgb": [
+          0.12,
+          0.16,
+          0.2
+        ]
+      },
+      {
+        "name": "gl_lens",
+        "rgb": [
+          0.12,
+          0.16,
+          0.2
+        ]
+      },
+      {
+        "name": "m04_fg_s_pal",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "holster_a_straps",
+        "rgb": [
+          0.24,
+          0.155,
+          0.095
+        ]
+      },
+      {
+        "name": "holster_a_metal",
+        "rgb": [
+          0.42,
+          0.44,
+          0.47
+        ]
+      },
+      {
+        "name": "holster_a_flap",
+        "rgb": [
+          0.24,
+          0.155,
+          0.095
+        ]
+      },
+      {
+        "name": "holster_a_main",
+        "rgb": [
+          0.24,
+          0.155,
+          0.095
+        ]
+      },
+      {
+        "name": "band_f_orpo",
+        "rgb": [
+          0.45,
+          0.1,
+          0.1
+        ]
+      }
+    ],
+    "size": [
+      800,
+      1000
+    ],
+    "samples": 32,
+    "renders": [
+      {
+        "view": "side",
+        "path": "/tmp/prev_f01/orpo_full_side.png",
+        "seconds": 12.0
+      },
+      {
+        "view": "back",
+        "path": "/tmp/prev_f01/orpo_full_back.png",
+        "seconds": 14.9
+      }
+    ],
+    "qc": "/tmp/gr/female_01/orpo/civil_service_female_01_orpo.qc",
+    "kit": "full",
+    "bodygroups": {
+      "$model": "../common/head.smd",
+      "Hair": "native_f01_hair.smd",
+      "Headset": "native_f01_headset_in.smd",
+      "Pants": "native_f_skirt_pumps.smd",
+      "Epaulettes": "project_f_rank_01.smd",
+      "Ribbons": "native_f_ribbons_big_2.smd",
+      "Collar": "native_f_collar_badges.smd",
+      "hands": "native_f_hands.smd",
+      "Tunic": "upper_long.smd",
+      "headwear": "hat_peaked.smd",
+      "glasses": "../common/gl_oval.smd",
+      "belt": "belt.smd",
+      "holster": "../common/holster_A.smd",
+      "armband": "armband.smd"
+    }
+  },
+  {
+    "tag": "party_full",
+    "smd_files": [
+      "/tmp/gr/female_01/common/head.smd",
+      "/tmp/gr/female_01/party/native_f01_hair.smd",
+      "/tmp/gr/female_01/party/native_f01_headset_in.smd",
+      "/tmp/gr/female_01/party/native_f_skirt_pumps.smd",
+      "/tmp/gr/female_01/party/native_f_hands.smd",
+      "/tmp/gr/female_01/party/upper_long.smd",
+      "/tmp/gr/female_01/party/hat_peaked.smd",
+      "/tmp/gr/female_01/common/gl_oval.smd",
+      "/tmp/gr/female_01/party/belt.smd",
+      "/tmp/gr/female_01/common/holster_A.smd",
+      "/tmp/gr/female_01/party/finish_A.smd",
+      "/tmp/gr/female_01/party/band2.smd"
+    ],
+    "bbox": {
+      "min": [
+        -23.34,
+        -10.25,
+        -0.23
+      ],
+      "max": [
+        23.83,
+        6.1,
+        71.68
+      ]
+    },
+    "triangles": 84261,
+    "materials": [
+      {
+        "name": "mouth",
+        "rgb": [
+          0.55,
+          0.28,
+          0.28
+        ]
+      },
+      {
+        "name": "eyeball_l_blue",
+        "rgb": [
+          0.86,
+          0.86,
+          0.88
+        ]
+      },
+      {
+        "name": "eyeball_r_blue",
+        "rgb": [
+          0.86,
+          0.86,
+          0.88
+        ]
+      },
+      {
+        "name": "joey_facemap",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "hair",
+        "rgb": [
+          0.2,
+          0.13,
+          0.09
+        ]
+      },
+      {
+        "name": "hair_trans",
+        "rgb": [
+          0.2,
+          0.13,
+          0.09
+        ]
+      },
+      {
+        "name": "headset",
+        "rgb": [
+          0.14,
+          0.16,
+          0.22
+        ]
+      },
+      {
+        "name": "u_9888d9e716ad91b7",
+        "rgb": [
+          0.16,
+          0.18,
+          0.16
+        ]
+      },
+      {
+        "name": "u_0888f7473714313c",
+        "rgb": [
+          0.16,
+          0.18,
+          0.16
+        ]
+      },
+      {
+        "name": "u_584fd7ffd1fa11a8",
+        "rgb": [
+          0.16,
+          0.18,
+          0.16
+        ]
+      },
+      {
+        "name": "female_hands",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "u_584fd7ffd1fa11a8",
+        "rgb": [
+          0.22,
+          0.25,
+          0.22
+        ]
+      },
+      {
+        "name": "u_584fd7ffd1fa11a8",
+        "rgb": [
+          0.18,
+          0.2,
+          0.18
+        ]
+      },
+      {
+        "name": "u_0888f7473714313c",
+        "rgb": [
+          0.18,
+          0.2,
+          0.18
+        ]
+      },
+      {
+        "name": "u_d59495f55cb29c4b",
+        "rgb": [
+          0.18,
+          0.2,
+          0.18
+        ]
+      },
+      {
+        "name": "u_34adf244dd2c9347",
+        "rgb": [
+          0.18,
+          0.2,
+          0.18
+        ]
+      },
+      {
+        "name": "u_7d178350948acaab",
+        "rgb": [
+          0.18,
+          0.2,
+          0.18
+        ]
+      },
+      {
+        "name": "gl_oval",
+        "rgb": [
+          0.12,
+          0.16,
+          0.2
+        ]
+      },
+      {
+        "name": "gl_lens",
+        "rgb": [
+          0.12,
+          0.16,
+          0.2
+        ]
+      },
+      {
+        "name": "m04_fg_s_pal",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "holster_a_straps",
+        "rgb": [
+          0.24,
+          0.155,
+          0.095
+        ]
+      },
+      {
+        "name": "holster_a_metal",
+        "rgb": [
+          0.42,
+          0.44,
+          0.47
+        ]
+      },
+      {
+        "name": "holster_a_flap",
+        "rgb": [
+          0.24,
+          0.155,
+          0.095
+        ]
+      },
+      {
+        "name": "holster_a_main",
+        "rgb": [
+          0.24,
+          0.155,
+          0.095
+        ]
+      },
+      {
+        "name": "u_751150f383930d87",
+        "rgb": [
+          0.3,
+          0.31,
+          0.33
+        ]
+      },
+      {
+        "name": "band_f_party",
+        "rgb": [
+          0.45,
+          0.1,
+          0.1
+        ]
+      }
+    ],
+    "size": [
+      800,
+      1000
+    ],
+    "samples": 32,
+    "renders": [
+      {
+        "view": "side",
+        "path": "/tmp/prev_f01/party_full_side.png",
+        "seconds": 12.1
+      },
+      {
+        "view": "back",
+        "path": "/tmp/prev_f01/party_full_back.png",
+        "seconds": 14.8
+      }
+    ],
+    "qc": "/tmp/gr/female_01/party/civil_service_female_01_party.qc",
+    "kit": "full",
+    "bodygroups": {
+      "$model": "../common/head.smd",
+      "Hair": "native_f01_hair.smd",
+      "Headset": "native_f01_headset_in.smd",
+      "Pants": "native_f_skirt_pumps.smd",
+      "Epaulettes": null,
+      "Ribbons": null,
+      "Collar": null,
+      "hands": "native_f_hands.smd",
+      "Tunic": "upper_long.smd",
+      "headwear": "hat_peaked.smd",
+      "glasses": "../common/gl_oval.smd",
+      "belt": "belt.smd",
+      "holster": "../common/holster_A.smd",
+      "finish": "finish_A.smd",
+      "armband": "band2.smd"
+    }
+  }
+]
