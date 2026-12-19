@@ -1,0 +1,576 @@
+[
+  {
+    "tag": "party_default",
+    "smd_files": [
+      "/tmp/gr/male_04/male_04/common/head.smd",
+      "/tmp/gr/male_04/male_04/party/hand_glove.smd",
+      "/tmp/gr/male_04/male_04/party/lo_sh_std.smd",
+      "/tmp/gr/male_04/male_04/party/upper_short.smd",
+      "/tmp/gr/male_04/male_04/party/finish_A.smd",
+      "/tmp/gr/male_04/male_04/party/band2.smd"
+    ],
+    "bbox": {
+      "min": [
+        -26.41,
+        -8.35,
+        -0.08
+      ],
+      "max": [
+        26.32,
+        6.07,
+        72.42
+      ]
+    },
+    "triangles": 9170,
+    "materials": [
+      {
+        "name": "eric_facemap",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "mouth",
+        "rgb": [
+          0.55,
+          0.28,
+          0.28
+        ]
+      },
+      {
+        "name": "eyeball_l_blue",
+        "rgb": [
+          0.86,
+          0.86,
+          0.88
+        ]
+      },
+      {
+        "name": "eyeball_r_blue",
+        "rgb": [
+          0.86,
+          0.86,
+          0.88
+        ]
+      },
+      {
+        "name": "u_0888f7473714313c",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "u_584fd7ffd1fa11a8",
+        "rgb": [
+          0.16,
+          0.18,
+          0.16
+        ]
+      },
+      {
+        "name": "u_0888f7473714313c",
+        "rgb": [
+          0.16,
+          0.18,
+          0.16
+        ]
+      },
+      {
+        "name": "u_584fd7ffd1fa11a8",
+        "rgb": [
+          0.22,
+          0.25,
+          0.22
+        ]
+      },
+      {
+        "name": "u_751150f383930d87",
+        "rgb": [
+          0.3,
+          0.31,
+          0.33
+        ]
+      },
+      {
+        "name": "u_26a0d5b390e83407",
+        "rgb": [
+          0.45,
+          0.1,
+          0.1
+        ]
+      },
+      {
+        "name": "u_2eaaf00a6d94f24c",
+        "rgb": [
+          0.45,
+          0.1,
+          0.1
+        ]
+      }
+    ],
+    "size": [
+      800,
+      1000
+    ],
+    "samples": 32,
+    "renders": [
+      {
+        "view": "front",
+        "path": "/tmp/prev_m04/party_default_front.png",
+        "seconds": 16.0
+      },
+      {
+        "view": "threequarter",
+        "path": "/tmp/prev_m04/party_default_threequarter.png",
+        "seconds": 15.9
+      }
+    ],
+    "qc": "/tmp/gr/male_04/male_04/party/civil_service_male_04_party.qc",
+    "kit": "default",
+    "bodygroups": {
+      "$model": "../common/head.smd",
+      "rank": null,
+      "hands": "hand_glove.smd",
+      "lowerbody": "lo_sh_std.smd",
+      "uniform": "upper_short.smd",
+      "cap": null,
+      "belt": null,
+      "holster": null,
+      "glasses": null,
+      "finish": "finish_A.smd",
+      "armband": "band2.smd"
+    }
+  },
+  {
+    "tag": "party_full",
+    "smd_files": [
+      "/tmp/gr/male_04/male_04/common/head.smd",
+      "/tmp/gr/male_04/male_04/party/hand_glove.smd",
+      "/tmp/gr/male_04/male_04/party/lo_sh_std.smd",
+      "/tmp/gr/male_04/male_04/party/upper_short.smd",
+      "/tmp/gr/male_04/male_04/party/hat_peaked.smd",
+      "/tmp/gr/male_04/male_04/party/belt.smd",
+      "/tmp/gr/male_04/male_04/party/holster.smd",
+      "/tmp/gr/male_04/male_04/common/gl_oval.smd",
+      "/tmp/gr/male_04/male_04/party/finish_A.smd",
+      "/tmp/gr/male_04/male_04/party/band2.smd"
+    ],
+    "bbox": {
+      "min": [
+        -26.41,
+        -8.35,
+        -0.08
+      ],
+      "max": [
+        26.32,
+        6.07,
+        74.56
+      ]
+    },
+    "triangles": 40404,
+    "materials": [
+      {
+        "name": "eric_facemap",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "mouth",
+        "rgb": [
+          0.55,
+          0.28,
+          0.28
+        ]
+      },
+      {
+        "name": "eyeball_l_blue",
+        "rgb": [
+          0.86,
+          0.86,
+          0.88
+        ]
+      },
+      {
+        "name": "eyeball_r_blue",
+        "rgb": [
+          0.86,
+          0.86,
+          0.88
+        ]
+      },
+      {
+        "name": "u_0888f7473714313c",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "u_584fd7ffd1fa11a8",
+        "rgb": [
+          0.16,
+          0.18,
+          0.16
+        ]
+      },
+      {
+        "name": "u_0888f7473714313c",
+        "rgb": [
+          0.16,
+          0.18,
+          0.16
+        ]
+      },
+      {
+        "name": "u_584fd7ffd1fa11a8",
+        "rgb": [
+          0.22,
+          0.25,
+          0.22
+        ]
+      },
+      {
+        "name": "u_584fd7ffd1fa11a8",
+        "rgb": [
+          0.18,
+          0.2,
+          0.18
+        ]
+      },
+      {
+        "name": "u_0888f7473714313c",
+        "rgb": [
+          0.18,
+          0.2,
+          0.18
+        ]
+      },
+      {
+        "name": "u_d59495f55cb29c4b",
+        "rgb": [
+          0.18,
+          0.2,
+          0.18
+        ]
+      },
+      {
+        "name": "u_34adf244dd2c9347",
+        "rgb": [
+          0.18,
+          0.2,
+          0.18
+        ]
+      },
+      {
+        "name": "u_7d178350948acaab",
+        "rgb": [
+          0.18,
+          0.2,
+          0.18
+        ]
+      },
+      {
+        "name": "m04_sec_s_pal",
+        "rgb": [
+          0.24,
+          0.155,
+          0.095
+        ]
+      },
+      {
+        "name": "gl_oval",
+        "rgb": [
+          0.12,
+          0.16,
+          0.2
+        ]
+      },
+      {
+        "name": "gl_lens",
+        "rgb": [
+          0.12,
+          0.16,
+          0.2
+        ]
+      },
+      {
+        "name": "u_751150f383930d87",
+        "rgb": [
+          0.3,
+          0.31,
+          0.33
+        ]
+      },
+      {
+        "name": "u_26a0d5b390e83407",
+        "rgb": [
+          0.45,
+          0.1,
+          0.1
+        ]
+      },
+      {
+        "name": "u_2eaaf00a6d94f24c",
+        "rgb": [
+          0.45,
+          0.1,
+          0.1
+        ]
+      }
+    ],
+    "size": [
+      800,
+      1000
+    ],
+    "samples": 32,
+    "renders": [
+      {
+        "view": "front",
+        "path": "/tmp/prev_m04/party_full_front.png",
+        "seconds": 15.9
+      },
+      {
+        "view": "threequarter",
+        "path": "/tmp/prev_m04/party_full_threequarter.png",
+        "seconds": 15.8
+      }
+    ],
+    "qc": "/tmp/gr/male_04/male_04/party/civil_service_male_04_party.qc",
+    "kit": "full",
+    "bodygroups": {
+      "$model": "../common/head.smd",
+      "rank": null,
+      "hands": "hand_glove.smd",
+      "lowerbody": "lo_sh_std.smd",
+      "uniform": "upper_short.smd",
+      "cap": "hat_peaked.smd",
+      "belt": "belt.smd",
+      "holster": "holster.smd",
+      "glasses": "../common/gl_oval.smd",
+      "finish": "finish_A.smd",
+      "armband": "band2.smd"
+    }
+  },
+  {
+    "tag": "party_full",
+    "smd_files": [
+      "/tmp/gr/male_04/male_04/common/head.smd",
+      "/tmp/gr/male_04/male_04/party/hand_glove.smd",
+      "/tmp/gr/male_04/male_04/party/lo_sh_std.smd",
+      "/tmp/gr/male_04/male_04/party/upper_short.smd",
+      "/tmp/gr/male_04/male_04/party/hat_peaked.smd",
+      "/tmp/gr/male_04/male_04/party/belt.smd",
+      "/tmp/gr/male_04/male_04/party/holster.smd",
+      "/tmp/gr/male_04/male_04/common/gl_oval.smd",
+      "/tmp/gr/male_04/male_04/party/finish_A.smd",
+      "/tmp/gr/male_04/male_04/party/band2.smd"
+    ],
+    "bbox": {
+      "min": [
+        -26.41,
+        -8.35,
+        -0.08
+      ],
+      "max": [
+        26.32,
+        6.07,
+        74.56
+      ]
+    },
+    "triangles": 40404,
+    "materials": [
+      {
+        "name": "eric_facemap",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "mouth",
+        "rgb": [
+          0.55,
+          0.28,
+          0.28
+        ]
+      },
+      {
+        "name": "eyeball_l_blue",
+        "rgb": [
+          0.86,
+          0.86,
+          0.88
+        ]
+      },
+      {
+        "name": "eyeball_r_blue",
+        "rgb": [
+          0.86,
+          0.86,
+          0.88
+        ]
+      },
+      {
+        "name": "u_0888f7473714313c",
+        "rgb": [
+          0.78,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "u_584fd7ffd1fa11a8",
+        "rgb": [
+          0.16,
+          0.18,
+          0.16
+        ]
+      },
+      {
+        "name": "u_0888f7473714313c",
+        "rgb": [
+          0.16,
+          0.18,
+          0.16
+        ]
+      },
+      {
+        "name": "u_584fd7ffd1fa11a8",
+        "rgb": [
+          0.22,
+          0.25,
+          0.22
+        ]
+      },
+      {
+        "name": "u_584fd7ffd1fa11a8",
+        "rgb": [
+          0.18,
+          0.2,
+          0.18
+        ]
+      },
+      {
+        "name": "u_0888f7473714313c",
+        "rgb": [
+          0.18,
+          0.2,
+          0.18
+        ]
+      },
+      {
+        "name": "u_d59495f55cb29c4b",
+        "rgb": [
+          0.18,
+          0.2,
+          0.18
+        ]
+      },
+      {
+        "name": "u_34adf244dd2c9347",
+        "rgb": [
+          0.18,
+          0.2,
+          0.18
+        ]
+      },
+      {
+        "name": "u_7d178350948acaab",
+        "rgb": [
+          0.18,
+          0.2,
+          0.18
+        ]
+      },
+      {
+        "name": "m04_sec_s_pal",
+        "rgb": [
+          0.24,
+          0.155,
+          0.095
+        ]
+      },
+      {
+        "name": "gl_oval",
+        "rgb": [
+          0.12,
+          0.16,
+          0.2
+        ]
+      },
+      {
+        "name": "gl_lens",
+        "rgb": [
+          0.12,
+          0.16,
+          0.2
+        ]
+      },
+      {
+        "name": "u_751150f383930d87",
+        "rgb": [
+          0.3,
+          0.31,
+          0.33
+        ]
+      },
+      {
+        "name": "u_26a0d5b390e83407",
+        "rgb": [
+          0.45,
+          0.1,
+          0.1
+        ]
+      },
+      {
+        "name": "u_2eaaf00a6d94f24c",
+        "rgb": [
+          0.45,
+          0.1,
+          0.1
+        ]
+      }
+    ],
+    "size": [
+      800,
+      1000
+    ],
+    "samples": 32,
+    "renders": [
+      {
+        "view": "side",
+        "path": "/tmp/prev_m04/party_full_side.png",
+        "seconds": 12.2
+      },
+      {
+        "view": "back",
+        "path": "/tmp/prev_m04/party_full_back.png",
+        "seconds": 15.9
+      }
+    ],
+    "qc": "/tmp/gr/male_04/male_04/party/civil_service_male_04_party.qc",
+    "kit": "full",
+    "bodygroups": {
+      "$model": "../common/head.smd",
+      "rank": null,
+      "hands": "hand_glove.smd",
+      "lowerbody": "lo_sh_std.smd",
+      "uniform": "upper_short.smd",
+      "cap": "hat_peaked.smd",
+      "belt": "belt.smd",
+      "holster": "holster.smd",
+      "glasses": "../common/gl_oval.smd",
+      "finish": "finish_A.smd",
+      "armband": "band2.smd"
+    }
+  }
+]
