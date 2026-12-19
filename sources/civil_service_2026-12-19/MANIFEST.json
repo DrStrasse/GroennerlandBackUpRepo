@@ -1,0 +1,98 @@
+{
+  "revision": "2026-12-19",
+  "note": "SMD+QC+VTA only; textures (.vtf/.vmt) were not part of the delivered archives.",
+  "source": "Google Drive, 10 archives uploaded by the user, re-packed after degenerate-triangle fix",
+  "characters_female": [
+    "female_01",
+    "female_02",
+    "female_03",
+    "female_04",
+    "female_06",
+    "female_zoey",
+    "female_wraith",
+    "female_rochelle"
+  ],
+  "characters_male": [
+    "male_04",
+    "male_07",
+    "male_09"
+  ],
+  "departments": [
+    "army",
+    "fg",
+    "gestapo",
+    "komitet",
+    "orpo",
+    "party"
+  ],
+  "degenerate_fix": {
+    "files_fixed": 207,
+    "triangles_removed": 12020,
+    "broken": 0,
+    "tool": "scripts/fix_degenerate_smd.py"
+  },
+  "preflight_after_fix": {
+    "qc": 51,
+    "smd": 1243,
+    "errors": 0,
+    "warnings": 42,
+    "notes": 468,
+    "by_code": {
+      "QC_BODYGROUP_BLANKS": 42,
+      "SMD_UV_RANGE": 373,
+      "SMD_SPLIT_VERTICES": 51,
+      "QC_MATERIAL_BUDGET_OLD": 44
+    }
+  },
+  "packs": {
+    "female_01": {
+      "zip": "packs/female_01.zip",
+      "bytes": 46526762,
+      "sha256": "2327dad5d11e72394a6fbb00dbc7b63e567396ecdc14902ed777e7b3ab1033b3",
+      "files": 218,
+      "smd": 205,
+      "qc": 6,
+      "vta": 1,
+      "bodygroups": 6
+    },
+    "male_04": {
+      "zip": "packs/male_04.zip",
+      "bytes": 7200045,
+      "sha256": "79dd3975cdfafc3fd359fdcb7bc9cd809110adb0bdc68077b4963da40f2ee1cb",
+      "files": 40,
+      "smd": 37,
+      "qc": 1,
+      "vta": 1,
+      "bodygroups": 1
+    },
+    "male_07": {
+      "zip": "packs/male_07.zip",
+      "bytes": 7173736,
+      "sha256": "0787d98a051bf8640a7509fe8dd3d80f2d9c61347532a9eef2a03d0eefc47e9d",
+      "files": 40,
+      "smd": 37,
+      "qc": 1,
+      "vta": 1,
+      "bodygroups": 1
+    },
+    "male_09": {
+      "zip": "packs/male_09.zip",
+      "bytes": 7299388,
+      "sha256": "30178df268b2408b6ee81e73bcf01244757265b57390df40609dc6413e9143e9",
+      "files": 40,
+      "smd": 37,
+      "qc": 1,
+      "vta": 1,
+      "bodygroups": 1
+    }
+  },
+  "pending_packs": [
+    "female_02",
+    "female_03",
+    "female_04",
+    "female_06",
+    "female_zoey",
+    "female_wraith",
+    "female_rochelle"
+  ]
+}
