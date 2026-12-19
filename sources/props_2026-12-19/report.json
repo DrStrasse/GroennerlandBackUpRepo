@@ -1,13 +1,13 @@
 {
   "pack": {
-    "file": "gr_congress_props_v2.zip",
-    "bytes": 931435,
-    "sha256": "485ee99d5e5fc34942dbdf63fbddffab69b248f6d8ed87646fc4906eea59e628",
-    "entries": 381,
-    "uncompressed_bytes": 13844561
+    "file": "gr_congress_props_v3.zip",
+    "bytes": 1143121,
+    "sha256": "665ac247110aa3be045d9ba84f6788a37502fba2c089bac858fe502038f2844b",
+    "entries": 392,
+    "uncompressed_bytes": 16764304
   },
   "created": "2026-12-19",
-  "revision_note": "v2 = v1 + переделанные микрофоны (сетка капсюля, купол, ярмо, накатка, литая база/ноги, кабель) + 5 новых материалов",
+  "revision_note": "v3 = v2 + точёные флагштоки (lathe: базы, наконечники, кольца, кронштейны, пьедестал мачты с болтами, фал с уткой) + детальная трибуна (пилястры, 3 филёнки, карниз, поручень, гнёзда микрофонов, ступени)",
   "authority": "scripts/build_props.py + scripts/build_prop_letters.py + scripts/build_prop_art.py",
   "compiled": false,
   "game_executed": false,
@@ -173,31 +173,46 @@
       "name": "flag_desk",
       "model": "gr/props/flag_desk/flag_desk.mdl",
       "bbox_units": [
-        6.8,
-        13.65,
-        17.05
+        6.76,
+        13.52,
+        17.66
       ],
       "bbox_cm": [
-        17.3,
-        34.7,
-        43.3
+        17.2,
+        34.3,
+        44.9
       ],
-      "triangles": 568,
+      "triangles": 2588,
       "parts": [
         {
-          "material": "gr_wood_dark",
-          "smd": "flag_desk_wood_dark.smd",
-          "triangles": 80
+          "material": "gr_black",
+          "smd": "flag_desk_black.smd",
+          "triangles": 112
+        },
+        {
+          "material": "gr_brass",
+          "smd": "flag_desk_brass.smd",
+          "triangles": 1360
+        },
+        {
+          "material": "gr_mic_knurl",
+          "smd": "flag_desk_mic_knurl.smd",
+          "triangles": 96
         },
         {
           "material": "gr_gold",
           "smd": "flag_desk_gold.smd",
-          "triangles": 168
+          "triangles": 672
+        },
+        {
+          "material": "gr_mic_cable",
+          "smd": "flag_desk_mic_cable.smd",
+          "triangles": 60
         },
         {
           "material": "gr_flag",
           "smd": "flag_desk_flag.smd",
-          "triangles": 320
+          "triangles": 288
         }
       ]
     },
@@ -205,16 +220,16 @@
       "name": "flag_wall",
       "model": "gr/props/flag_wall/flag_wall.mdl",
       "bbox_units": [
-        2.46,
-        101.6,
-        53.3
+        3.34,
+        106.66,
+        49.0
       ],
       "bbox_cm": [
-        6.2,
-        258.1,
-        135.4
+        8.5,
+        270.9,
+        124.5
       ],
-      "triangles": 776,
+      "triangles": 2520,
       "parts": [
         {
           "material": "gr_flag",
@@ -224,12 +239,17 @@
         {
           "material": "gr_gold",
           "smd": "flag_wall_gold.smd",
-          "triangles": 128
+          "triangles": 216
+        },
+        {
+          "material": "gr_brass",
+          "smd": "flag_wall_brass.smd",
+          "triangles": 1632
         },
         {
           "material": "gr_steel",
           "smd": "flag_wall_steel.smd",
-          "triangles": 24
+          "triangles": 48
         }
       ]
     },
@@ -237,26 +257,36 @@
       "name": "banner_wall",
       "model": "gr/props/banner_wall/banner_wall.mdl",
       "bbox_units": [
-        3.66,
-        72.0,
-        130.75
+        5.24,
+        74.88,
+        129.6
       ],
       "bbox_cm": [
-        9.3,
-        182.9,
-        332.1
+        13.3,
+        190.2,
+        329.2
       ],
-      "triangles": 1152,
+      "triangles": 2560,
       "parts": [
         {
           "material": "gr_banner_tall",
           "smd": "banner_wall_banner_tall.smd",
-          "triangles": 1056
+          "triangles": 968
         },
         {
           "material": "gr_gold",
           "smd": "banner_wall_gold.smd",
-          "triangles": 96
+          "triangles": 440
+        },
+        {
+          "material": "gr_brass",
+          "smd": "banner_wall_brass.smd",
+          "triangles": 1104
+        },
+        {
+          "material": "gr_steel",
+          "smd": "banner_wall_steel.smd",
+          "triangles": 48
         }
       ]
     },
@@ -265,15 +295,15 @@
       "model": "gr/props/banner_wide/banner_wide.mdl",
       "bbox_units": [
         2.78,
-        210.0,
-        52.2
+        214.24,
+        53.14
       ],
       "bbox_cm": [
         7.1,
-        533.4,
-        132.6
+        544.2,
+        135.0
       ],
-      "triangles": 896,
+      "triangles": 3200,
       "parts": [
         {
           "material": "gr_banner_wide",
@@ -283,7 +313,17 @@
         {
           "material": "gr_gold",
           "smd": "banner_wide_gold.smd",
-          "triangles": 96
+          "triangles": 916
+        },
+        {
+          "material": "gr_brass",
+          "smd": "banner_wide_brass.smd",
+          "triangles": 1448
+        },
+        {
+          "material": "gr_mic_cable",
+          "smd": "banner_wide_mic_cable.smd",
+          "triangles": 36
         }
       ]
     },
@@ -291,36 +331,46 @@
       "name": "tribune",
       "model": "gr/props/tribune/tribune.mdl",
       "bbox_units": [
-        52.0,
-        74.0,
-        47.6
+        67.7,
+        83.7,
+        48.24
       ],
       "bbox_cm": [
-        132.1,
-        188.0,
-        120.9
+        172.0,
+        212.6,
+        122.5
       ],
-      "triangles": 168,
+      "triangles": 1828,
       "parts": [
         {
           "material": "gr_wood_dark",
           "smd": "tribune_wood_dark.smd",
-          "triangles": 36
-        },
-        {
-          "material": "gr_wood_mid",
-          "smd": "tribune_wood_mid.smd",
-          "triangles": 36
+          "triangles": 108
         },
         {
           "material": "gr_gold",
           "smd": "tribune_gold.smd",
-          "triangles": 84
+          "triangles": 612
+        },
+        {
+          "material": "gr_wood_mid",
+          "smd": "tribune_wood_mid.smd",
+          "triangles": 216
         },
         {
           "material": "gr_emblem_panel",
           "smd": "tribune_emblem_panel.smd",
           "triangles": 12
+        },
+        {
+          "material": "gr_brass",
+          "smd": "tribune_brass.smd",
+          "triangles": 432
+        },
+        {
+          "material": "gr_steel",
+          "smd": "tribune_steel.smd",
+          "triangles": 448
         }
       ]
     },
@@ -422,31 +472,36 @@
       "name": "flag_mast",
       "model": "gr/props/flag_mast/flag_mast.mdl",
       "bbox_units": [
-        30.0,
-        143.0,
-        244.6
+        25.2,
+        140.6,
+        244.4
       ],
       "bbox_cm": [
-        76.2,
-        363.2,
-        621.3
+        64.0,
+        357.1,
+        620.8
       ],
-      "triangles": 1288,
+      "triangles": 4696,
       "parts": [
-        {
-          "material": "gr_wood_dark",
-          "smd": "flag_mast_wood_dark.smd",
-          "triangles": 96
-        },
         {
           "material": "gr_steel",
           "smd": "flag_mast_steel.smd",
-          "triangles": 160
+          "triangles": 1152
+        },
+        {
+          "material": "gr_brass",
+          "smd": "flag_mast_brass.smd",
+          "triangles": 2132
         },
         {
           "material": "gr_gold",
           "smd": "flag_mast_gold.smd",
-          "triangles": 136
+          "triangles": 384
+        },
+        {
+          "material": "gr_mic_cable",
+          "smd": "flag_mast_mic_cable.smd",
+          "triangles": 132
         },
         {
           "material": "gr_flag",

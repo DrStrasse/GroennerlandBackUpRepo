@@ -131,9 +131,9 @@ def main(argv=None):
         "cloth_red": (196, 18, 18),
         "deep_red": (138, 14, 14),
         "gold": (198, 166, 90),
-        "wood_dark": (72, 46, 30),
-        "wood_mid": (104, 70, 44),
-        "steel": (86, 90, 96),
+        "wood_dark": (86, 56, 36),
+        "wood_mid": (124, 86, 54),
+        "steel": (104, 108, 116),
         "black": (26, 26, 28),
         "brass": (150, 120, 62),
     }.items():

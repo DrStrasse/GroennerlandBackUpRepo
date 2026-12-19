@@ -1,5 +1,5 @@
 {
-  "pack": "gr_congress_props_v2",
+  "pack": "gr_congress_props_v3",
   "date": "2026-12-19",
   "kind": "static_props",
   "status": "published",
@@ -20,15 +20,15 @@
   "commands": [
     "python3 scripts/build_prop_art.py --out props/congress/art",
     "python3 scripts/build_props.py --spec props/congress/props.json --out <out> --report <out>/report.json",
-    "python3 scripts/build_prop_letters.py --out <out>/gr_congress_props_v2 --height 48 --depth 6 --demo \"ДА ЗДРАВСТВУЕТ XII СЪЕЗД\" --report <out>/letters_report.json"
+    "python3 scripts/build_prop_letters.py --out <out>/gr_congress_props_v3 --height 48 --depth 6 --demo \"ДА ЗДРАВСТВУЕТ XII СЪЕЗД\" --report <out>/letters_report.json"
   ],
   "packs": {
-    "gr_congress_props_v2": {
-      "file": "gr_congress_props_v2.zip",
-      "bytes": 931435,
-      "sha256": "485ee99d5e5fc34942dbdf63fbddffab69b248f6d8ed87646fc4906eea59e628",
-      "entries": 381,
-      "uncompressed_bytes": 13844561,
+    "gr_congress_props_v3": {
+      "file": "gr_congress_props_v3.zip",
+      "bytes": 1143121,
+      "sha256": "665ac247110aa3be045d9ba84f6788a37502fba2c089bac858fe502038f2844b",
+      "entries": 392,
+      "uncompressed_bytes": 16764304,
       "content": {
         "modelsrc_qc": 59,
         "materials_vmt": 18,
@@ -47,11 +47,12 @@
     "build_report": "sources/props_2026-12-19/report.json"
   },
   "notes": [
-    "Флаги/баннеры/трибуна/микрофоны — $staticprop, один бокс-халл каждый.",
-    "Микрофоны v2: отдельные материалы сетки (gr_mic_grille), накатки (gr_mic_knurl), корпуса, кабеля и стали; геометрия капсюля — цилиндр + купол (sphere), кабель — swept tube.",
+    "Флаги/транспаранты/трибуна/микрофоны — $staticprop, один бокс-халл каждый.",
+    "v3: точёные детали через новую примитиву lathe (профиль вращения) — базы, наконечники, кольца, бандажи, пьедестал с болтами; трибуна — 1828 треугольников, пилястры/филёнки/карниз/поручень/ступени.",
+    "Микрофоны v2: отдельные материалы сетки, накатки, корпуса, кабеля и стали; капсюль — цилиндр + купол (sphere), кабель — swept tube.",
     "Буквы и цифры — настоящая 3D-геометрия (экструзия TTF DejaVu Serif Bold), высота 48 юнитов.",
-    "VTF сконвертированы в BGRA8888 без внешних утилит (srctools), размеры текстур — степень двойки.",
+    "VTF — BGRA8888, степени двойки, без внешних утилит (srctools).",
     "Динамические флаги (качание на костях) не делались — по запросу нужны статические."
   ],
-  "revision_note": "v2 = v1 + переделанные микрофоны (сетка капсюля, купол, ярмо, накатка, литая база/ноги, кабель) + 5 новых материалов"
+  "revision_note": "v3 = v2 + точёные флагштоки (lathe: базы, наконечники, кольца, кронштейны, пьедестал мачты с болтами, фал с уткой) + детальная трибуна (пилястры, 3 филёнки, карниз, поручень, гнёзда микрофонов, ступени)"
 }

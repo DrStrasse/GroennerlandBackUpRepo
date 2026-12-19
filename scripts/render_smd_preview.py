@@ -460,8 +460,18 @@ def render_views(bpy, objs, outdir, views, size, samples, tag, focus=None,
             band = (maxb[2] - height * 0.58, maxb[2] - height * 0.34)
         else:
             band = focus
-        center = (center[0], center[1], (band[0] + band[1]) / 2.0)
-        extent = (max(extent[0], band[1] - band[0]) * 0.55, extent[1], band[1] - band[0])
+        # crop to the geometry that actually sits inside the band
+        sel = [obj.matrix_world @ v.co for obj in objs for v in obj.data.vertices
+               if band[0] <= (obj.matrix_world @ v.co).z <= band[1]]
+        if sel:
+            lo = tuple(min(v[i] for v in sel) for i in range(3))
+            hi = tuple(max(v[i] for v in sel) for i in range(3))
+            center = tuple((lo[i] + hi[i]) / 2.0 for i in range(3))
+            extent = tuple(hi[i] - lo[i] for i in range(3))
+        else:
+            center = (center[0], center[1], (band[0] + band[1]) / 2.0)
+            extent = (max(extent[0], band[1] - band[0]) * 0.55, extent[1],
+                      band[1] - band[0])
     sc = setup_scene(bpy, size, samples)
 
     cam_data = bpy.data.cameras.new("cam")
@@ -478,7 +488,7 @@ def render_views(bpy, objs, outdir, views, size, samples, tag, focus=None,
     cam.location = Vector(center) + direction * (max(extent) * 3.0 + 600.0)
     cam.rotation_euler = direction.to_track_quat("Z", "Y").to_euler()
     cam_data.type = "ORTHO"
-    cam_data.ortho_scale = max(extent) * ortho_pad
+    cam_data.ortho_scale = max(extent) * ortho_pad      # refined per view below
 
     # rotate about the bbox centre, not about each model's own origin
     pivot = bpy.data.objects.new("pivot", None)
@@ -503,8 +513,18 @@ def render_views(bpy, objs, outdir, views, size, samples, tag, focus=None,
                 angle = float(view)
             except ValueError:
                 angle = base
-        pivot.rotation_euler = (0.0, 0.0, math.radians(angle + view_offset - base))
+        theta = math.radians(angle + view_offset - base)
+        pivot.rotation_euler = (0.0, 0.0, theta)
         bpy.context.view_layer.update()
+        # the rotated model can be wider than its axis-aligned bbox: fit both axes
+        span_x = abs(extent[0] * math.cos(theta)) + abs(extent[1] * math.sin(theta))
+        span_z = extent[2]
+        img_w, img_h = size
+        if img_h >= img_w:
+            ortho = max(span_z, span_x * img_h / img_w)
+        else:
+            ortho = max(span_x, span_z * img_w / img_h)
+        cam_data.ortho_scale = ortho * ortho_pad
         path = os.path.join(outdir, f"{tag}_{view}.png")
         sc.render.filepath = path
         t0 = time.time()

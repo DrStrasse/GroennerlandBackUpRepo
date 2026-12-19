@@ -159,6 +159,81 @@ def sphere(radius, center=(0.0, 0.0, 0.0), segments=20, rings=10, scale=(1.0, 1.
     return tris
 
 
+def lathe(profile, segments=24, center=(0.0, 0.0, 0.0), caps=True, smooth=True):
+    """Revolve a (radius, z) profile around Z - turned finials, cast bases, mouldings.
+
+    The profile runs bottom to top; radius 0 collapses the ring into a point, which
+    is how a ball finial or a cone tip is closed. Vertex normals come from the
+    profile tangent, so turned parts shade smoothly instead of faceted.
+    """
+    cx, cy, cz = center
+    pts = [(float(r), float(z)) for r, z in profile]
+    if len(pts) < 2:
+        return []
+    seg_n = []
+    for i in range(len(pts) - 1):
+        (r0, z0), (r1, z1) = pts[i], pts[i + 1]
+        dr, dz = r1 - r0, z1 - z0
+        ln = math.hypot(dr, dz) or 1.0
+        seg_n.append((dz / ln, -dr / ln))          # outward in the (r, z) plane
+
+    def vert(i, a):
+        r, z = pts[i]
+        na = seg_n[min(i, len(seg_n) - 1)] if i == 0 else (
+             seg_n[i] if i < len(seg_n) else seg_n[-1])
+        if 0 < i < len(seg_n):
+            n0, n1 = seg_n[i - 1], seg_n[i]
+            n = ((n0[0] + n1[0]) / 2, (n0[1] + n1[1]) / 2)
+            ln = math.hypot(*n) or 1.0
+            na = (n[0] / ln, n[1] / ln)
+        ca, sa = math.cos(a), math.sin(a)
+        p = (cx + r * ca, cy + r * sa, cz + z)
+        n = (na[0] * ca, na[0] * sa, na[1]) if smooth else None
+        return p, n
+
+    tris = []
+    for i in range(len(pts) - 1):
+        (r0, z0), (r1, z1) = pts[i], pts[i + 1]
+        for si in range(segments):
+            a0 = 2 * math.pi * si / segments
+            a1 = 2 * math.pi * (si + 1) / segments
+            p0, n0 = vert(i, a0)
+            p1, n1 = vert(i, a1)
+            p2, n2 = vert(i + 1, a1)
+            p3, n3 = vert(i + 1, a0)
+            v0, v1 = z0 / 8.0, z1 / 8.0
+            u0, u1 = si / segments, (si + 1) / segments
+            uvs = ((u0, v0), (u1, v0), (u1, v1), (u0, v1))
+            if r0 < 1e-9 and r1 < 1e-9:
+                continue
+            if r0 < 1e-9:                          # bottom point -> fan
+                tris.append((p0, p2, p3, uvs[0], uvs[2], uvs[3], (n0, n2, n3)))
+            elif r1 < 1e-9:                        # top point -> fan
+                tris.append((p0, p1, p2, uvs[0], uvs[1], uvs[2], (n0, n1, n2)))
+            else:
+                tris.append((p0, p1, p2, uvs[0], uvs[1], uvs[2], (n0, n1, n2)))
+                tris.append((p0, p2, p3, uvs[0], uvs[2], uvs[3], (n0, n2, n3)))
+    if caps:
+        for idx, zz in ((0, pts[0][1]), (len(pts) - 1, pts[-1][1])):
+            r = pts[idx][0]
+            if r < 1e-9 or not (idx == 0 or idx == len(pts) - 1):
+                continue
+            sign = -1.0 if idx == 0 else 1.0
+            ctr = (cx, cy, cz + zz)
+            for si in range(segments):
+                a0 = 2 * math.pi * si / segments
+                a1 = 2 * math.pi * (si + 1) / segments
+                q0 = (cx + r * math.cos(a0), cy + r * math.sin(a0), cz + zz)
+                q1 = (cx + r * math.cos(a1), cy + r * math.sin(a1), cz + zz)
+                uvw = ((0.5, 0.5), (0.5, 0.5), (0.5, 0.5))
+                n = (0.0, 0.0, sign)
+                if sign > 0:
+                    tris.append((ctr, q0, q1, uvw[0], uvw[1], uvw[2], n))
+                else:
+                    tris.append((ctr, q1, q0, uvw[0], uvw[1], uvw[2], n))
+    return tris
+
+
 def tube(points, radius, segments=8, caps=True, taper=1.0):
     """Round tube swept along a polyline (cables, gooseneck, rim rods)."""
     pts = [tuple(p) for p in points]
@@ -212,6 +287,79 @@ def tube(points, radius, segments=8, caps=True, taper=1.0):
                     tris += tri((cx, cy, cz), b, a, uvw)
                 else:
                     tris += tri((cx, cy, cz), a, b, uvw)
+    return tris
+
+
+def lathe(profile, segments=24, center=(0.0, 0.0, 0.0), scale=1.0, uv_scale=12.0):
+    """Revolve a (radius, z) profile around Z — turned poles, bases, mouldings.
+
+    `profile` runs bottom to top; a first/last point with radius 0 closes the
+    surface into a point (ball finials, spikes).
+    """
+    cx, cy, cz = center
+    prof = [(float(r) * scale, float(z) * scale) for r, z in profile]
+    rings = []
+    for (r, z) in prof:
+        ring = []
+        for si in range(segments):
+            a = 2 * math.pi * si / segments
+            ring.append((cx + r * math.cos(a), cy + r * math.sin(a), cz + z))
+        rings.append(ring)
+
+    # cumulative profile length drives V, circumference drives U
+    lens = [0.0]
+    for i in range(1, len(prof)):
+        dr = prof[i][0] - prof[i - 1][0]
+        dz = prof[i][1] - prof[i - 1][1]
+        lens.append(lens[-1] + math.hypot(dr, dz))
+
+    tris = []
+    for i in range(len(prof) - 1):
+        r0, z0 = prof[i]
+        r1, z1 = prof[i + 1]
+        dr, dz = r1 - r0, z1 - z0
+        ln = math.hypot(dr, dz) or 1.0
+        nr, nz = dz / ln, -dr / ln             # outward normal in the (r, z) plane
+        if r0 == 0.0 and r1 == 0.0:
+            continue
+        for si in range(segments):
+            a0 = 2 * math.pi * si / segments
+            a1 = 2 * math.pi * (si + 1) / segments
+            p00 = (cx + r0 * math.cos(a0), cy + r0 * math.sin(a0), cz + z0)
+            p01 = (cx + r0 * math.cos(a1), cy + r0 * math.sin(a1), cz + z0)
+            p11 = (cx + r1 * math.cos(a1), cy + r1 * math.sin(a1), cz + z1)
+            p10 = (cx + r1 * math.cos(a0), cy + r1 * math.sin(a0), cz + z1)
+            n0 = (nr * math.cos(a0), nr * math.sin(a0), nz)
+            n1 = (nr * math.cos(a1), nr * math.sin(a1), nz)
+            u0 = 2 * math.pi * r0 * si / segments / uv_scale
+            u1 = 2 * math.pi * r1 * si / segments / uv_scale
+            u0b = 2 * math.pi * r0 * (si + 1) / segments / uv_scale
+            u1b = 2 * math.pi * r1 * (si + 1) / segments / uv_scale
+            v0, v1 = lens[i] / uv_scale, lens[i + 1] / uv_scale
+            if r0 == 0.0:
+                tris.append((p00, p11, p10, (0.0, v0), (u1b, v1), (u1, v1), (n0, n1, n1)))
+            elif r1 == 0.0:
+                tris.append((p00, p01, p10, (u0, v0), (u0b, v0), (0.0, v1), (n0, n0, n1)))
+            else:
+                tris.append((p00, p01, p11, (u0, v0), (u0b, v0), (u1b, v1), (n0, n0, n1)))
+                tris.append((p00, p11, p10, (u0, v0), (u1b, v1), (u1, v1), (n0, n1, n1)))
+    # flat caps when the profile starts/ends with a positive radius
+    for idx, flip in ((0, True), (len(prof) - 1, False)):
+        r, z = prof[idx]
+        if r <= 0.0:
+            continue
+        ctr = (cx, cy, cz + z)
+        n = (0.0, 0.0, -1.0 if flip else 1.0)
+        for si in range(segments):
+            a0 = 2 * math.pi * si / segments
+            a1 = 2 * math.pi * (si + 1) / segments
+            p0 = (cx + r * math.cos(a0), cy + r * math.sin(a0), cz + z)
+            p1 = (cx + r * math.cos(a1), cy + r * math.sin(a1), cz + z)
+            uvw = ((0.5, 0.5), (0.5, 0.5), (0.5, 0.5))
+            if flip:
+                tris += tri(ctr, p1, p0, uvw)
+            else:
+                tris += tri(ctr, p0, p1, uvw)
     return tris
 
 
@@ -315,7 +463,7 @@ def transform(tris, move=(0.0, 0.0, 0.0), rot=(0.0, 0.0, 0.0)):
 
 
 SHAPES = {"box": box, "plate": plate, "cylinder": cylinder, "frame": frame,
-          "cloth": cloth, "sphere": sphere, "tube": tube}
+          "cloth": cloth, "sphere": sphere, "tube": tube, "lathe": lathe}
 
 # --------------------------------------------------------------------------- #
 # writers

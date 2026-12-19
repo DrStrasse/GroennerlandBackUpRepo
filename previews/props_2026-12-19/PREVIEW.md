@@ -1,4 +1,4 @@
-# ПРЕДПОКАЗ — gr_congress_props_v2
+# ПРЕДПОКАЗ — gr_congress_props_v3
 
 Рендеры Blender по тем же SMD, что лежат в паке, с настоящими текстурами из
 `materials/models/gr/props/congress/`. Ничего не дорисовано.
@@ -7,12 +7,14 @@
 
 ---
 
-## Флаги
+## Флаги (v3 — точёные штоки)
+
+![Лист флагов](sheet_flags.png)
 
 | | |
 |---|---|
-| ![flag_desk](flag_desk_threequarter.png) **flag_desk** — настольный флажок, 43 см | ![flag_wall](flag_wall_threequarter.png) **flag_wall** — на штанге, 244 × 122 см |
-| ![flag_mast](flag_mast_threequarter.png) **flag_mast** — на мачте, 6.2 м | ![flag_wall фронт](flag_wall_front.png) **flag_wall** — фронт, видно герб без искажений |
+| ![flag_desk](flag_desk_threequarter.png) **flag_desk** — 45 см: литая база, конусный шток с кольцами, фал, наконечник | ![flag_wall](flag_wall_threequarter.png) **flag_wall** — 271 × 125 см: точёная штанга с наконечниками, кольца, L-кронштейны |
+| ![flag_mast](flag_mast_threequarter.png) **flag_mast** — 6.2 м | ![flag_mast base](flag_mast_base.png) **flag_mast** — пьедестал: литьё, 12 болтов, латунный стакан |
 
 ## Транспаранты
 
@@ -20,11 +22,11 @@
 |---|---|
 | ![banner_wall](banner_wall_threequarter.png) **banner_wall** — 163 × 325 см | ![banner_wide](banner_wide_front.png) **banner_wide** — 508 × 127 см |
 
-## Трибуна
+## Трибуна (v3 — детальная)
 
 | | |
 |---|---|
-| ![tribune](tribune_front.png) **tribune** — 188 × 132 × 121 см | ![tribune 3/4](tribune_threequarter.png) **tribune** — 3/4 |
+| ![tribune](tribune_front.png) **tribune** — 213 × 172 × 122 см, 3 филёнки, карниз, пилястры | ![tribune 3/4](tribune_threequarter.png) **tribune** — 3/4 |
 
 ## Микрофоны (новые, v2)
 
@@ -52,4 +54,4 @@
 
 ---
 
-**Пак:** [gr_congress_props_v2.zip](../../sources/props_2026-12-19/packs/gr_congress_props_v2.zip) · 931 435 байт · sha256 `485ee99d5e5fc349…`
+**Пак:** [gr_congress_props_v3.zip](../../sources/props_2026-12-19/packs/gr_congress_props_v3.zip) · 1 143 121 байт · sha256 `665ac247110aa3be…`

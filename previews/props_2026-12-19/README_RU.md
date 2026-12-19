@@ -1,4 +1,4 @@
-# Превью: пропы съезда v2 (2026-12-19)
+# Превью: пропы съезда v3 (2026-12-19)
 
 Рендеры Blender по тем же SMD, которые лежат в паке, с настоящими текстурами
 из `materials/models/gr/props/congress/` (не палитрой).
@@ -12,7 +12,7 @@
 
 | Файл | Что показано |
 |---|---|
-| `sheet_flags.png` | `flag_desk`, `flag_wall`, `flag_mast` |
+| `sheet_flags.png` | `flag_desk`, `flag_wall`, `flag_mast` — новые точёные штоки |
 | `sheet_banners.png` | `banner_wall` и `banner_wide` (3/4 и фронт) |
 | `sheet_mics.png` | микрофоны v2: общий вид + макро капсюлей |
 | `sheet_tribune.png` | `tribune` (3/4 и фронт), `mic_desk`, база `mic_floor` |
@@ -29,6 +29,6 @@
 `flag_desk`, `flag_wall`, `flag_mast`, `banner_wall`, `banner_wide`,
 `tribune`, `mic_desk`, `mic_floor`.
 
-Макро микрофонов: `mic_desk_head.png`, `mic_floor_head.png`, `mic_floor_base.png`.
+Макро: `mic_desk_head.png`, `mic_floor_head.png`, `mic_floor_base.png`, `flag_mast_base.png` (пьедестал мачты).
 
 Все пропы лицевой стороной в +X, поэтому «фронт» = вид со стороны +X.
