@@ -1,5 +1,5 @@
 {
-  "pack": "gr_congress_props_v4",
+  "pack": "gr_congress_props_v5",
   "date": "2026-12-19",
   "kind": "static_props",
   "status": "published",
@@ -20,7 +20,7 @@
   "commands": [
     "python3 scripts/build_prop_art.py --out props/congress/art",
     "python3 scripts/build_props.py --spec props/congress/props.json --out <out> --report <out>/report.json",
-    "python3 scripts/build_prop_letters.py --out <out>/gr_congress_props_v4 --height 48 --depth 6 --demo \"ДА ЗДРАВСТВУЕТ XII СЪЕЗД\" --report <out>/letters_report.json"
+    "python3 scripts/build_prop_letters.py --out <out>/gr_congress_props_v5 --height 48 --depth 6 --demo \"ДА ЗДРАВСТВУЕТ XII СЪЕЗД\" --report <out>/letters_report.json"
   ],
   "packs": {
     "gr_congress_props_v3": {
@@ -49,6 +49,27 @@
         "demo_models": 1
       },
       "notes": "v3 + исправление формата SMD (имя материала перед каждым треугольником); геометрия без изменений"
+    },
+    "gr_congress_props_v5": {
+      "file": "gr_congress_props_v5.zip",
+      "bytes": 1369238,
+      "sha256": "4f71e1d3c94a452b0c928a90028c8b620ca6cfabf601d832b7a6710379c1fe31",
+      "entries": 432,
+      "uncompressed_bytes": 19976726,
+      "content": {
+        "modelsrc_qc": 63,
+        "materials_vmt": 18,
+        "materials_vtf": 18,
+        "smd_files": 242,
+        "props": 12,
+        "mic_tilt_variants": 3,
+        "letters_cyrillic": 33,
+        "letters_digits": 10,
+        "letters_roman": 7,
+        "demo_models": 1,
+        "triangles": 50360
+      },
+      "notes": "v4 + гладкие нормали (авто-сглаживание 40°) и микрофоны с наклоном головки 0/40/60°: mic_desk, mic_desk_40, mic_desk_60, mic_floor, mic_floor_40, mic_floor_60"
     }
   },
   "docs": {
@@ -63,7 +84,9 @@
     "Буквы и цифры — настоящая 3D-геометрия (экструзия TTF DejaVu Serif Bold), высота 48 юнитов.",
     "VTF — BGRA8888, степени двойки, без внешних утилит (srctools).",
     "Динамические флаги (качание на костях) не делались — по запросу нужны статические.",
-    "SMD: имя материала перед КАЖДЫМ треугольником; проверка — scripts/check_smd_materials.py (все 59 моделей ok, максимум 2 материала на модель)."
+    "SMD: имя материала перед КАЖДЫМ треугольником; проверка — scripts/check_smd_materials.py (все 63 модели ok, максимум 2 материала на модель).",
+    "v5: в SMD пишутся нормали на вершину (усреднение соседних граней < 40°, как Blender Shade Smooth + Auto Smooth); геометрия не менялась.",
+    "v5: наклон головки микрофона — вокруг оси Y через шарнир (z=13.6 настольный, z=56.4 стоечный); mic_desk/mic_desk_40/mic_desk_60, mic_floor/mic_floor_40/mic_floor_60."
   ],
   "revision_note": "v3 = v2 + точёные флагштоки (lathe: базы, наконечники, кольца, кронштейны, пьедестал мачты с болтами, фал с уткой) + детальная трибуна (пилястры, 3 филёнки, карниз, поручень, гнёзда микрофонов, ступени)"
 }

@@ -1,7 +1,15 @@
-# Пропы Грённерланда — исходники и пак v4 (2026-12-19)
+# Пропы Грённерланда — исходники и пак v5 (2026-12-19)
 
-Здесь лежит всё, из чего собран пак `gr_congress_props_v4`: исходный логотип,
+Здесь лежит всё, из чего собран пак `gr_congress_props_v5`: исходный логотип,
 референс зала съезда, готовый архив и машинный отчёт.
+
+**В v5 — гладкие нормали и микрофоны с наклоном.** В SMD теперь пишутся нормали на
+вершину (усреднение соседних граней, порог 40°) — то же, что «Shade Smooth» +
+«Auto Smooth 40°» в Blender: цилиндры, точёные основания флагштоков и головки
+микрофонов перестали быть гранёными, а прямые углы остались острыми. Головка
+микрофона поворачивается в обойме, поэтому есть варианты 0° / 40° / 60°:
+`mic_desk`, `mic_desk_40`, `mic_desk_60`, `mic_floor`, `mic_floor_40`,
+`mic_floor_60`. У круглых частей микрофонов увеличены сегменты.
 
 В v4 исправлена ошибка компиляции «Too many materials used, max 64» (в v3 имя
 материала писалось один раз на блок `triangles`, StudioMDL читает строки вершин
@@ -16,8 +24,9 @@
 
 | Путь | Что это |
 |---|---|
-| `packs/gr_congress_props_v4.zip` | **актуальный** пак: `modelsrc/` (59 QC + 210 SMD) и `materials/` (18 VMT + VTF) |
-| `packs/gr_congress_props_v3.zip` | прошлая версия — **не компилируется** (формат SMD), оставлена для истории |
+| `packs/gr_congress_props_v5.zip` | **актуальный** пак: `modelsrc/` (63 QC + 242 SMD) и `materials/` (18 VMT + VTF) |
+| `packs/gr_congress_props_v4.zip` | предыдущая версия (формат SMD исправлен, без сглаживания), оставлена для истории |
+| `packs/gr_congress_props_v3.zip` | старая версия — **не компилируется** (формат SMD), оставлена для истории |
 | `art_src/groennerland_reich.jpg` | ваш логотип 700×1700 — источник всех текстуры флагов |
 | `art_src/congress_hall_reference.jpg` | референс зала (трибуна, транспаранты) |
 | `report.json` | полный отчёт сборки: габариты, треугольники, список букв с ширинами |
@@ -25,18 +34,19 @@
 
 ## Пак
 
-`gr_congress_props_v4.zip` — 1 188 381 байт, 392 файла, 16.3 МБ распакованного,
-sha256 `f5952e8ee5dcc28663e52a4b0a0e7fe4edf05bd96f547e0d28ea61f1dff20d4c`.
+`gr_congress_props_v5.zip` — 1 369 238 байт, 432 файла, 19.1 МБ распакованного,
+sha256 `4f71e1d3c94a452b0c928a90028c8b620ca6cfabf601d832b7a6710379c1fe31`.
 
 Внутри:
 
-* 8 статических пропов — `flag_desk`, `flag_wall`, `flag_mast`, `banner_wall`,
-  `banner_wide`, `tribune`, `mic_desk`, `mic_floor`;
+* 12 статических пропов — `flag_desk`, `flag_wall`, `flag_mast`, `banner_wall`,
+  `banner_wide`, `tribune`, `mic_desk` / `mic_desk_40` / `mic_desk_60`,
+  `mic_floor` / `mic_floor_40` / `mic_floor_60`;
 * 50 моделей букв/цифр — 33 заглавные русские, 10 арабских, 7 римских;
 * 1 демонстрационная растяжка `demo_slogan` («ДА ЗДРАВСТВУЕТ XII СЪЕЗД»);
 * 18 материалов в общей папке `models/gr/props/congress/` (5 из них — новые материалы микрофонов).
 
-Все модели — `$staticprop` с `$contents "solid"` и бокс-халлом.
+Всего 63 модели, 50 360 треугольников. Все — `$staticprop` с `$contents "solid"` и бокс-халлом.
 Компиляция StudioMDL в этом окружении не выполнялась (`"compiled": false`).
 
 ## Пересборка
@@ -44,7 +54,7 @@ sha256 `f5952e8ee5dcc28663e52a4b0a0e7fe4edf05bd96f547e0d28ea61f1dff20d4c`.
 ```
 python3 scripts/build_prop_art.py --out props/congress/art
 python3 scripts/build_props.py --spec props/congress/props.json --out /tmp/out
-python3 scripts/build_prop_letters.py --out /tmp/out/gr_congress_props_v4 \
+python3 scripts/build_prop_letters.py --out /tmp/out/gr_congress_props_v5 \
         --height 48 --depth 6 --demo "ДА ЗДРАВСТВУЕТ XII СЪЕЗД"
 ```
 

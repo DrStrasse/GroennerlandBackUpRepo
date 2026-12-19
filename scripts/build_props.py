@@ -53,6 +53,45 @@ def tri(a, b, c, uvs):
     return [(a, b, c, ua, ub, uc, n)]
 
 
+def _vkey(p, nd=5):
+    return (round(p[0], nd), round(p[1], nd), round(p[2], nd))
+
+
+def smooth_normals(tris, angle_deg=40.0):
+    """Average normals per vertex — Blender's "shade smooth" with auto-smooth.
+
+    Vertices on the same position share one normal, but only faces whose normals
+    are within `angle_deg` of each other are blended; anything sharper keeps its
+    own flat normal, so boxes and chamfers stay crisp while cylinders, spheres,
+    turned (lathe) profiles and tubes lose their facets.
+    """
+    if not tris:
+        return tris
+    cos_t = math.cos(math.radians(angle_deg))
+    fns = [_normal(t[0], t[1], t[2]) for t in tris]
+    shared = {}
+    for i, t in enumerate(tris):
+        for p in t[:3]:
+            shared.setdefault(_vkey(p), []).append(i)
+
+    out = []
+    for i, (a, b, c, ua, ub, uc, n) in enumerate(tris):
+        fn = fns[i]
+        corners = []
+        for p in (a, b, c):
+            acc = [0.0, 0.0, 0.0]
+            for j in shared[_vkey(p)]:
+                other = fns[j]
+                if other[0] * fn[0] + other[1] * fn[1] + other[2] * fn[2] >= cos_t - 1e-9:
+                    acc[0] += other[0]
+                    acc[1] += other[1]
+                    acc[2] += other[2]
+            ln = math.sqrt(acc[0] ** 2 + acc[1] ** 2 + acc[2] ** 2)
+            corners.append((acc[0] / ln, acc[1] / ln, acc[2] / ln) if ln > 1e-9 else fn)
+        out.append((a, b, c, ua, ub, uc, (corners[0], corners[1], corners[2])))
+    return out
+
+
 def _face_uvs(art, w, h, scale):
     if art:
         return ((0.0, 0.0), (1.0, 0.0), (1.0, 1.0), (0.0, 1.0))
@@ -641,8 +680,26 @@ def build_materials(lib, libdir, art_root, out_root):
     return matdir, info
 
 
+ROUND_KINDS = {"cylinder", "sphere", "lathe", "tube", "cloth"}
+
+
 def build_prop(spec, out_root, cdmaterials):
-    name = spec["name"]
+    """Build a prop, plus one model per entry of its `tilt_variants` list.
+
+    Returns a list of info dicts (one per emitted model)."""
+    base = spec["name"]
+    axis = spec.get("tilt_axis", "y")
+    variants = [{"suffix": "", "deg": 0.0, "axis": axis}]
+    for var in spec.get("tilt_variants", []):
+        deg = float(var["deg"])
+        variants.append({"suffix": var.get("suffix", "_%d" % int(deg)),
+                         "deg": deg, "axis": var.get("axis", axis)})
+    return [_build_model(spec, out_root, cdmaterials, name=base + var["suffix"],
+                         tilt_deg=var["deg"], tilt_axis=var["axis"])
+            for var in variants]
+
+
+def _build_model(spec, out_root, cdmaterials, name, tilt_deg=0.0, tilt_axis="y"):
     modelsrc = os.path.join(out_root, "modelsrc", "gr", "props", name)
     os.makedirs(modelsrc, exist_ok=True)
 
@@ -653,7 +710,8 @@ def build_prop(spec, out_root, cdmaterials):
             raise SystemExit(f"unknown part type {kind!r} in {name}")
         mat = part.get("mat") or spec.get("mat") or "gr_steel"
         kwargs = {k: v for k, v in part.items()
-                  if k not in ("type", "mat", "role", "move", "rot")}
+                  if k not in ("type", "mat", "role", "move", "rot",
+                               "smooth", "smooth_angle", "tilt")}
         kwargs.setdefault("center", (0.0, 0.0, 0.0))
         if kind in ("cloth", "tube"):
             kwargs.pop("center", None)
@@ -670,6 +728,15 @@ def build_prop(spec, out_root, cdmaterials):
             tris = SHAPES[kind](**kwargs)
             if any(abs(a) > 1e-9 for a in move):
                 tris = transform(tris, move, (0.0, 0.0, 0.0))
+        if tilt_deg and part.get("tilt"):
+            px, py, pz = spec.get("tilt_pivot", (0.0, 0.0, 0.0))
+            r3 = {"x": (tilt_deg, 0.0, 0.0), "y": (0.0, tilt_deg, 0.0),
+                  "z": (0.0, 0.0, tilt_deg)}[tilt_axis]
+            tris = transform(tris, (-px, -py, -pz))          # pivot -> origin
+            tris = transform(tris, (0.0, 0.0, 0.0), r3)       # rotate
+            tris = transform(tris, (px, py, pz))              # origin -> pivot
+        if part.get("smooth", kind in ROUND_KINDS):
+            tris = smooth_normals(tris, float(part.get("smooth_angle", 40.0)))
         groups.setdefault(mat, []).extend(tris)
 
     if spec.get("ground", True):
@@ -750,10 +817,10 @@ def main(argv=None):
         _, report["materials"] = build_materials(lib, libdir, art_root, out_root)
         print(f"[materials] {len(report['materials'])} vmt/vtf in {libdir}/")
     for prop in spec["props"]:
-        info = build_prop(prop, out_root, cdmaterials)
-        report["props"].append(info)
-        print(f"[prop] {info['name']}: {len(info['parts'])} smd, {info['triangles']} tris"
-              f", bbox {info['bbox_units']} in")
+        for info in build_prop(prop, out_root, cdmaterials):
+            report["props"].append(info)
+            print(f"[prop] {info['name']}: {len(info['parts'])} smd, "
+                  f"{info['triangles']} tris, bbox {info['bbox_units']} in")
 
     blob = json.dumps(report, indent=2, ensure_ascii=False)
     if args.report:

@@ -87,7 +87,7 @@ def main():
         (p("cablerun_threequarter.png"), "dm_cable_run", "кабельная трасса 2.4 м"),
     ]
     sheet(p("sheet_rig.png"), "ДМ-4 — установка: общие виды",
-          "рендеры Blender по тем же SMD и текстурам, что в паке gr_darkmatter_core_v3",
+          "рендеры Blender по тем же SMD и текстурам, что в паке gr_darkmatter_core_v4",
           [(rig, 430)])
     sheet(p("sheet_parts.png"), "ДМ-4 — узлы и отдельные пропы",
           "$staticprop, $contents \"solid\", коллизия — бокс-халл",

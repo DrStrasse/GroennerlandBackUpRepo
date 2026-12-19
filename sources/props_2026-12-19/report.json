@@ -1,13 +1,13 @@
 {
   "pack": {
-    "file": "gr_congress_props_v4.zip",
-    "bytes": 1188381,
-    "sha256": "f5952e8ee5dcc28663e52a4b0a0e7fe4edf05bd96f547e0d28ea61f1dff20d4c",
-    "entries": 392,
-    "uncompressed_bytes": 17123915
+    "file": "gr_congress_props_v5.zip",
+    "bytes": 1369238,
+    "sha256": "4f71e1d3c94a452b0c928a90028c8b620ca6cfabf601d832b7a6710379c1fe31",
+    "entries": 432,
+    "uncompressed_bytes": 19976726
   },
   "created": "2026-12-19",
-  "revision_note": "v4 = v3 + исправление формата SMD (имя материала перед каждым треугольником: StudioMDL падал с 'Too many materials used, max 64'). Геометрия и UV без изменений. v3 = точёные флагштоки (lathe) + детальная трибуна.",
+  "revision_note": "v5 = v4 + гладкие нормали (усреднение вершин, порог 40°) + микрофоны с наклоном головки 0/40/60° (mic_desk_40/60, mic_floor_40/60) + больше сегментов у круглых частей микрофонов. v4 = исправление формата SMD. Геометрия пропов не менялась.",
   "authority": "scripts/build_props.py + scripts/build_prop_letters.py + scripts/build_prop_art.py",
   "compiled": false,
   "game_executed": false,
