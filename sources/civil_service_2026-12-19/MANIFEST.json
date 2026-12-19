@@ -84,6 +84,19 @@
       "qc": 1,
       "vta": 1,
       "bodygroups": 1
+    },
+    "female_01_refit01": {
+      "zip": "packs/female_01_refit01.zip",
+      "bytes": 46636990,
+      "sha256": "eff627bef5f9b1a617bd840e2dad758a83f2b2c9a0568fca45f6dbff87ea7fc1",
+      "files": 218,
+      "smd": 205,
+      "qc": 6,
+      "vta": 1,
+      "bodygroups": 6,
+      "base": "female_01",
+      "change": "accessory refit 01: belt/holster hug the body, headwear seated on the skull",
+      "report": "refit/female_01_refit01_report.json"
     }
   },
   "pending_packs": [
@@ -94,5 +107,38 @@
     "female_zoey",
     "female_wraith",
     "female_rochelle"
-  ]
+  ],
+  "refit_01": {
+    "date": "2026-12-19",
+    "pack": "female_01_refit01",
+    "files_changed": 27,
+    "by_role": {
+      "belt": 6,
+      "holster": 3,
+      "headwear": 18
+    },
+    "recipe": {
+      "belt": "radial offset fit, one offset per 2 deg angle (smoothed x6), inner surface = body + 0.15 in",
+      "holster": "radial offset fit per (angle, 2 in z-slice), body + 0.10 in, reference = union of all tunics and skirts",
+      "headwear": "translate z -1.2 in, scale XY x0.96 about the hat centre"
+    },
+    "measured_before": {
+      "belt_gap_units": [
+        -1.33,
+        0.21
+      ],
+      "holster_gap_units": [
+        -2.78,
+        -0.79
+      ]
+    },
+    "tools": [
+      "scripts/refit_smd.py",
+      "scripts/refit_pack.py",
+      "scripts/check_fit.py"
+    ],
+    "report_ru": "reports/FEMALE_ACCESSORY_REFIT_2026-12-19_RU.md",
+    "previews": "previews/civil_service_2026-12-19/female_01_refit01/",
+    "qc_unchanged": true
+  }
 }

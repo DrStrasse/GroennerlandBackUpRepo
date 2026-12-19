@@ -17,6 +17,7 @@
 | Пак | Подразделений | Комплектов | Ракурсов | PNG | Галерея |
 |---|---|---|---|---|---|
 | `female_01` | 6 (army, fg, gestapo, komitet, orpo, party) | 2 (по умолчанию / полный) | спереди, 3/4; для полного комплекта ещё сбоку и сзади | 36 | [female_01/index.html](female_01/index.html) |
+| `female_01_refit01` — крупные планы посадки (ремень, кобура, шапки), до/после | 6 подразделений | — | пояс 3/4, голова 3/4 (3 убора, с причёской и лысая) | 29 | [female_01_refit01/index.html](female_01_refit01/index.html) |
 | `male_04` | 1 (party) | 2 | те же | 6 + 2 листа | [male_04/index.html](male_04/index.html) |
 | `male_07` | 1 (party) | 2 | те же | 6 + 2 листа | [male_07/index.html](male_07/index.html) |
 | `male_09` | 1 (party) | 2 | те же | 6 + 2 листа | [male_09/index.html](male_09/index.html) |

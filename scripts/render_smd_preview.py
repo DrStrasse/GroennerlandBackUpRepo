@@ -132,7 +132,7 @@ def resolve(base_dir, rel):
     return os.path.normpath(os.path.join(base_dir, rel))
 
 
-def select_kit(qc, qc_dir, kit):
+def select_kit(qc, qc_dir, kit, overrides=None):
     """Return (list of smd paths, description dict)."""
     picked = {}
     files = []
@@ -144,7 +144,10 @@ def select_kit(qc, qc_dir, kit):
     for name, entries in qc["bodygroups"].items():
         if not entries:
             continue
-        if kit == "full":
+        ov = {k.lower(): v for k, v in (overrides or {}).items()}
+        if ov and name.lower() in ov:
+            idx = ov[name.lower()]
+        elif kit == "full":
             idx = next((n for n, e in enumerate(entries) if e), 0)
         else:
             idx = 0
@@ -173,49 +176,54 @@ LEATHER = (0.24, 0.155, 0.095)
 GOLD = (0.72, 0.60, 0.26)
 METAL = (0.42, 0.44, 0.47)
 GLASS = (0.12, 0.16, 0.20)
+RED = (0.45, 0.10, 0.10)
 NEUTRAL = (0.30, 0.31, 0.33)
 
-# (substrings, rgb) – first match wins. The Source sources use mixed material
-# naming (some per-department names, some hashed `u_...` ids), so material names
-# are only trusted for clearly semantic parts; the rest is coloured by the file
-# the triangles come from (see `color_for_smd`).
-PALETTE = [
+# Material names are only trusted where they carry an unambiguous meaning
+# (the sources mix per-department names, hashed `u_...` ids and shared skin
+# shaders). Everything else is coloured by the SMD file the triangles come from.
+MATERIAL_RULES = [
     (("eyeball", "iris"), (0.86, 0.86, 0.88)),
     (("mouth",), (0.55, 0.28, 0.28)),
     (("hair",), (0.20, 0.13, 0.09)),
     (("glove",), (0.16, 0.15, 0.14)),
     (("gl_lens", "gl_dark", "gl_oval", "gl_round", "lens", "glasses"), GLASS),
     (("metal", "steel", "buckle"), METAL),
-    (("holster", "belt", "strap", "leather", "pouch"), LEATHER),
     (("epaulette", "rank", "ribbon", "badge", "collar", "insignia"), GOLD),
-    (("armband", "band_wear"), (0.45, 0.10, 0.10)),
-    (("_s_pal", "facemap", "skin"), SKIN),
-    (("hat_", "cap_cloth", "beret"), HAT),
     (("headset", "hologram", "holo"), (0.14, 0.16, 0.22)),
+    (("armband",), RED),
 ]
 
-# file-name → colour, used when the material name carries no semantics
-FILE_ROLES = [
-    (("armband", "band1", "band2"), (0.45, 0.10, 0.10)),
+# file-name → colour (checked after MATERIAL_RULES)
+FILE_RULES = [
+    (("armband", "band1", "band2"), RED),
     (("head",), SKIN),
-    (("cloth_upper", "upper_long", "tunic", "band_f_"), UNIFORM),
-    (("cloth_lower", "pants", "skirt"), UNIFORM_DARK),
-    (("hat", "beret", "cap_"), HAT),
-    (("holster", "belt"), LEATHER),
     (("hand",), SKIN),
-    (("epaulette", "rank", "ribbon", "collar", "badge"), GOLD),
-    (("armband",), (0.45, 0.10, 0.10)),
+    (("belt", "holster"), LEATHER),
+    (("hat", "cap_", "beret"), HAT),
+    (("upper", "tunic", "cloth_upper"), UNIFORM),
+    (("lo_", "cloth_lower", "pants", "skirt", "trouser"), UNIFORM_DARK),
+    (("gl_", "glasses"), GLASS),
+]
+
+# weak material hints, used only when the file name says nothing useful
+WEAK_MATERIAL_RULES = [
+    (("_s_pal", "facemap", "skin"), SKIN),
+    (("boot", "shoe", "pump"), (0.09, 0.09, 0.10)),
 ]
 
 
 def color_for_smd(smd_path, material):
     n = (material or "").lower()
-    for keys, rgb in PALETTE:
+    for keys, rgb in MATERIAL_RULES:
         if any(k in n for k in keys):
             return rgb
     base = os.path.basename(smd_path or "").lower()
-    for keys, rgb in FILE_ROLES:
+    for keys, rgb in FILE_RULES:
         if any(k in base for k in keys):
+            return rgb
+    for keys, rgb in WEAK_MATERIAL_RULES:
+        if any(k in n for k in keys):
             return rgb
     return NEUTRAL
 
@@ -378,7 +386,7 @@ def place_camera(bpy, sc, center, extent, angle_deg, ortho=True):
     return cam
 
 
-def render_views(bpy, objs, outdir, views, size, samples, tag):
+def render_views(bpy, objs, outdir, views, size, samples, tag, focus=None):
     """Render `views` by rotating the *model* in front of a fixed camera.
 
     Rotating the model instead of orbiting the camera keeps one identical
@@ -388,6 +396,16 @@ def render_views(bpy, objs, outdir, views, size, samples, tag):
     (minb, maxb) = bbox_of(objs)
     center = ((minb[0] + maxb[0]) / 2, (minb[1] + maxb[1]) / 2, (minb[2] + maxb[2]) / 2)
     extent = (maxb[0] - minb[0], maxb[1] - minb[1], maxb[2] - minb[2])
+    if focus:
+        height = maxb[2] - minb[2]
+        if focus == "head":
+            band = (maxb[2] - height * 0.20, maxb[2] + height * 0.02)
+        elif focus == "waist":
+            band = (maxb[2] - height * 0.58, maxb[2] - height * 0.34)
+        else:
+            band = focus
+        center = (center[0], center[1], (band[0] + band[1]) / 2.0)
+        extent = (max(extent[0], band[1] - band[0]) * 0.55, extent[1], band[1] - band[0])
     sc = setup_scene(bpy, size, samples)
 
     cam_data = bpy.data.cameras.new("cam")
@@ -425,7 +443,7 @@ def render_views(bpy, objs, outdir, views, size, samples, tag):
     return outputs
 
 
-def render_job(bpy, smd_files, outdir, views, size, samples, tag):
+def render_job(bpy, smd_files, outdir, views, size, samples, tag, focus=None):
     """Reset the scene, build all SMDs into one mesh, render the requested views."""
     bpy.ops.wm.read_factory_settings(use_empty=True)
     obj, mats, colors = build_mesh(bpy, "model", smd_files)
@@ -434,7 +452,7 @@ def render_job(bpy, smd_files, outdir, views, size, samples, tag):
     (minb, maxb) = bbox_of([obj])
     obj.location = (-(minb[0] + maxb[0]) / 2, -(minb[1] + maxb[1]) / 2, -minb[2])
     bpy.context.view_layer.update()
-    outputs = render_views(bpy, [obj], outdir, views, size, samples, tag)
+    outputs = render_views(bpy, [obj], outdir, views, size, samples, tag, focus)
     return {
         "tag": tag,
         "smd_files": smd_files,
@@ -457,16 +475,35 @@ def main(argv=None):
     ap.add_argument("--out", required=True, help="output directory")
     ap.add_argument("--tag", help="filename prefix (default: derived from qc/kit)")
     ap.add_argument("--views", default="front,threequarter")
+    ap.add_argument("--focus", default="full",
+                    help="full | head | waist | z0,z1 — crop the framing to a height band")
     ap.add_argument("--size", default="800x1000", help="WxH")
     ap.add_argument("--samples", type=int, default=40)
     ap.add_argument("--json", action="store_true", help="print a JSON report to stdout")
     ap.add_argument("--report", help="write the JSON report to this file (clean, no log noise)")
+    ap.add_argument("--set", action="append", default=[], metavar="BODYGROUP=INDEX",
+                    help="force a bodygroup index, e.g. --set Hair=1 (repeatable)")
     args = ap.parse_args(argv)
 
     os.makedirs(args.out, exist_ok=True)
     width, height = (int(x) for x in args.size.lower().split("x"))
     views = [v.strip() for v in args.views.split(",") if v.strip()]
+    if args.focus not in ("full", "head", "waist"):
+        try:
+            lo, hi = (float(x) for x in args.focus.split(","))
+            args.focus = (lo, hi)
+        except ValueError:
+            args.focus = "full"
     kits = [args.kit] if args.kit else [k.strip() for k in args.kits.split(",") if k.strip()]
+
+    overrides = {}
+    for item in args.set:
+        if "=" in item:
+            k, v = item.split("=", 1)
+            try:
+                overrides[k.strip()] = int(v)
+            except ValueError:
+                pass
 
     jobs = []          # (tag, list of smd files, picked bodygroups, qc path, kit)
     if args.pack:
@@ -480,14 +517,15 @@ def main(argv=None):
             qc = parse_qc(qcpath)
             dept = os.path.basename(os.path.dirname(qcpath)) or "root"
             for kit in kits:
-                files, picked = select_kit(qc, os.path.dirname(qcpath), kit)
+                files, picked = select_kit(qc, os.path.dirname(qcpath), kit, overrides)
                 if not files:
                     continue
                 jobs.append((f"{dept}_{kit}", files, picked, qcpath, kit))
     elif args.qc:
         qc = parse_qc(args.qc)
         for kit in kits:
-            files, picked = select_kit(qc, os.path.dirname(os.path.abspath(args.qc)), kit)
+            files, picked = select_kit(qc, os.path.dirname(os.path.abspath(args.qc)), kit,
+                                       overrides)
             dept = os.path.basename(os.path.dirname(os.path.abspath(args.qc)))
             tag = args.tag or f"{dept}_{kit}"
             jobs.append((tag, files, picked, os.path.abspath(args.qc), kit))
@@ -505,7 +543,8 @@ def main(argv=None):
     reports = []
     for tag, files, picked, qcpath, kit in jobs:
         print(f"[job] {tag}: {len(files)} smd", flush=True)
-        rep = render_job(bpy, files, args.out, views, (width, height), args.samples, tag)
+        rep = render_job(bpy, files, args.out, views, (width, height), args.samples, tag,
+                         args.focus if args.focus != "full" else None)
         if rep is None:
             print(f"[job] {tag}: no triangles, skipped", file=sys.stderr)
             continue
