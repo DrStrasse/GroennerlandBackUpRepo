@@ -3,10 +3,11 @@ import numpy as np
 from math import pi, sin, cos
 from collections import defaultdict
 
+charts = []
 bones = {}
 parts = defaultdict(list)
 hulls = {}
-paint, iron, gasket, steel, bronze, glass, amber, ivory, stamp = range(9)
+paint, iron, gasket, steel, bronze, glass, amber = range(7)
 
 def joint(name, parent, position, hull=None):
     global current
@@ -18,6 +19,8 @@ def joint(name, parent, position, hull=None):
 def add(mat, rings, smooth=False):
     # Ring seams have separate UVs. Cap fans share the same surface boundary.
     p=np.array(rings); m,n,_=p.shape
+    if mat==paint:
+        p=np.roll(p,n//2,axis=1)
     center=p.mean(1)
     length=np.linalg.norm(np.diff(center,axis=0),axis=1).sum()
     circumference=np.linalg.norm(p-np.roll(p,1,axis=1),axis=2).sum(1).max()
@@ -46,6 +49,17 @@ def add(mat, rings, smooth=False):
         for k in range(1,n-1):
             ks=(0,k+1,k) if r==0 else (0,k,k+1)
             tri([(r,j) for j in ks],[uv(.5+.48*cos(2*pi*j/n),.5+.48*sin(2*pi*j/n)) for j in ks])
+    if mat==paint:
+        # Circumference by mean edge arc; caps projected in the XY plane.
+        perimeter=np.r_[0,np.cumsum(np.linalg.norm(p-np.roll(p,-1,axis=1),axis=2).mean(0))]
+        side_count=2*n*(m-1)
+        for i,(_,_,uvs) in enumerate(faces[:side_count]):
+            row,k=divmod(i//2,n)
+            corners=[(row,k),(row,k+1),(row+1,k+1),(row+1,k)]
+            for j,c in enumerate((0,1,2) if i%2==0 else (0,2,3)):
+                r,col=corners[c];uvs[j]=[perimeter[col],levels[r]*length]
+        for pos,_,uvs in faces[side_count:]:uvs[:]=pos[:,:2]
+        charts.extend([faces[:side_count],faces[side_count:side_count+n-2],faces[side_count+n-2:]])
     parts[current].append((mat,faces))
 
 def shell(mat,x,y,profile,n=10,phase=.5,round=False):
@@ -60,7 +74,7 @@ def shell(mat,x,y,profile,n=10,phase=.5,round=False):
 def tube(mat,a,b,r,n=12,end=None):
     a,b=map(lambda v:np.asarray(v,float),(a,b));w=b-a;w/=np.linalg.norm(w)
     u=np.cross(w,[0,0,1] if abs(w[2])<.9 else [0,1,0]);u/=np.linalg.norm(u);v=np.cross(w,u)
-    circle=np.array([u*cos(t)+v*sin(t) for t in np.arange(n)*2*pi/n]);add(mat,[a+r*circle,b+(end or r)*circle],end is None and n>=10)
+    circle=np.array([u*cos(t)+v*sin(t) for t in np.arange(n)*2*pi/n]);add(mat,[a+r*circle,b+(end or r)*circle],end is None and n>=6)
 
 def box(mat,x,y,z,w,d,h,cut=.16):
     a,b=w/2,d/2;k=min(a,b)*cut
@@ -78,55 +92,113 @@ def hub(x,y,z,r,s):
 def ribs(x,y,z,r,step,count):
     for i in range(count):tube(gasket,(x,y,z+i*step),(x,y,z+i*step+step*.73),r,16)
 
-joint('pelvis',None,(0,0,105),((0,0,108),(33,22,17)))
-shell(iron,0,0,[(97,9,9),(103,17,12),(113,18,12),(117,14,10)])
-shell(paint,0,-8,[(96,4,4),(98,6,6),(112,14,7),(116,13,6)],8)
-shell(paint,0,0,[(111,17,13),(112,20,15),(117,19,15),(118,17,13)],12)
-box(iron,0,-14.8,114.5,10,2,5);box(steel,0,-16,114.5,6,1,3)
-for s in [-1,1]:
-    tube(gasket,(s*9,0,104),(s*20,0,104),9);hub(s*12,0,105,7,s)
-    shell(paint,s*18,0,[(102,2.5,8,s*2,0),(104,3,9,s*2,0),(113,3.6,9),(117,2,7,-s*2,0)],8);bolt(s*12,-11.5,114)
-joint('lumbar','pelvis',(0,0,116),((0,0,127),(24,18,19)))
-tube(gasket,(0,0,115),(0,0,142),12,16)
-for i in range(4):
-    z=117+i*5.3;a=14+i*1.3
-    shell(paint,0,0,[(z,a-1,12+i*.7),(z+1,a,13+i*.7),(z+4.5,a+.6,13+i*.7),(z+5.1,a,12+i*.7)],10)
-    box(iron,0,12+i*.6,z+2,9,4,4)
-    for s in [-1,1]:bolt(s*(a*.7),-9-i*.55,z+2.6,.52)
-for s in [-1,1]:
-    for y in [-4,4]:
-        tube(steel,(s*14,y,115),(s*19,y,142),1.4);tube(iron,(s*16,y,124),(s*19,y,142),2.3)
-    tube(bronze,(s*14,-6,116),(s*19,-7,142),.83)
-joint('thorax','lumbar',(0,0,137),((0,0,157),(48,30,38)))
-shell(iron,0,0,[(135,15,12),(145,24,16),(165,29,17),(174,24,14),(178,14,12)],14)
-for i in range(3):
-    z=138+8*i
-    shell(paint,0,0,[(z,20+i*3,14),(z+1,22+i*3,15),(z+7,24+i*3,16),(z+7.6,22+i*3,14)],12)
-# Bent breastplate, with a central ridge, angled sides and inset waist.
-for mat,dy,k in [(iron,1.4,1.04),(paint,0,1)]:
+# R03 hard surface construction. Sections are centred on the actual joint axes.
+def form(mat, rows, n=12, power=.77, slope=0):
     rings=[]
-    for z,w,y,dip in [(138,13,-16,3),(141,17,-18,2),(150,23,-21,2),(158,25,-22,1),(172,23,-17,0),(175,18,-15,0)]:
-        rings.append([(a*w*k,y+b*k+dy,z+abs(a)*dip) for a,b in [(0,0),(.73,2),(1,8),(.9,13),(-.9,13),(-1,8),(-.73,2)]])
+    for z,x,y,w,d,*tilt in rows:
+        ring=[]
+        for i in range(n):
+            a=(i+.5)*2*pi/n
+            u,v=[np.sign(q)*abs(q)**power for q in (sin(a),-cos(a))]
+            ring.append((x+w*u,y+d*v,z+slope*v+(tilt[0] if tilt else 0)*u))
+        rings.append(ring)
     add(mat,rings)
-for s in [-1,1]:
-    for z,y,x in [(148,-16,18),(166,-15.5,18),(171,-14,18)]:bolt(s*x,y,z,.86)
-    tube(iron,(s*10,0,175),(s*28,0,167),6)
-    box(paint,s*18,1,174,14,18,5)
-    for i in range(3):box(gasket,s*16,1+i*3,176.6,7,1.4,.7)
-    # Twin replaceable dorsal cells with rails, caps and lock straps.
-    box(iron,s*10,16,156,19,8,39);box(paint,s*10,21,156,16,12,32,.54)
-    for z in [142,166,171]:box(iron,s*10,21,z,16.8,13,2)
-    for z in range(150,162,2):box(gasket,s*10,27,z,10,1,1)
-    box(steel,s*10,27.5,164,6,1,3);box(amber,s*10,28,164,4,.5,.6)
-    tube(iron,(s*11,20,171),(s*11,16,177),2);tube(iron,(s*11,16,177),(s*14,7,176),2)
-    for j in range(2):
-        a=(s*(18+j*3),2,173);b=(s*(22+j*3),10,164);c=(s*(16+j*3),17,148)
-        tube(bronze,a,b,1.15);tube(bronze,b,c,1.15)
-for z in range(140,174,4):box(steel,0,21,z,4,4,2.5)
-for z in (153,156,159):box(amber,10,-21.3,z,1.8,.7,.86)
-# White diamond unit marking on the left chest
-for s in [-1,1]:
-    for j in [-1,1]:tube(ivory,(-10,-18.75+j*.84,165+j*2.3),(-10+s*1.9,-18.75+s*.23,165),.35,6)
+
+
+def shaft(mat,a,b,r,n=10):
+    # Two short bevels keep the cylinder end from reading as a flat sticker.
+    a,b=np.array(a,float),np.array(b,float);w=b-a;length=np.linalg.norm(w);w/=length
+    u=np.cross(w,[0,0,1] if abs(w[2])<.9 else [0,1,0]);u/=np.linalg.norm(u);v=np.cross(w,u)
+    circle=np.array([u*cos(t)+v*sin(t) for t in np.arange(n)*2*pi/n]);e=min(length*.26,.32,r*.18)
+    add(mat,[a+(r-e)*circle,a+w*e+r*circle,b-w*e+r*circle,b+(r-e)*circle])
+
+
+def pivot(x,y,z,r,s):
+    # Steel axle, two flanges and a dished outer inspection cap.
+    def disc(mat,l,h,rad,n):
+        tube(mat,(x+s*r*l,y,z),(x+s*r*h,y,z),r*rad,n)
+    disc(iron,-.95,.95,.91,18)
+    for a in (-.88,.62):
+        disc(gasket,a-.09,a+.31,1.04,16);disc(steel,a,a+.21,1.06,18)
+    disc(steel,.9,1.02,.85,20);disc(iron,1.02,1.07,.76,20)
+    disc(bronze,1.07,1.11,.55,18);disc(gasket,1.11,1.12,.48,16)
+    disc(steel,1.12,1.14,.42,14);disc(iron,1.14,1.16,.22,8)
+    for t in np.arange(6)*pi/3:
+        p=(x+s*r*1.07,y+r*.655*cos(t),z+r*.655*sin(t))
+        tube(gasket,p,(p[0]+s*.14,*p[1:]),r*.062,6)
+
+
+def conduit(points,r=1.15):
+    for a,b in zip(points,points[1:]):tube(bronze,a,b,r,8)
+    for a,b in [(points[0],points[1]),(points[-1],points[-2])]:
+        tube(steel,a,.5*(np.array(a)+b),r*1.48,8)
+
+
+def stack(a,b,r,count):
+    a=np.array(a);step=(np.array(b)-a)/count
+    tube(gasket,a,b,r*.84,10)
+    for i in range(count):tube(iron if i==0 else gasket,a+step*i,a+step*(i+.68),r,10)
+
+
+joint('pelvis',None,(0,0,110),((0,0,112),(33,22,16)))
+form(iron,[(99,0,0,10,9),(106,0,0,17,12),(116,0,0,17,12),(120,0,0,13,10)])
+# Tapered pelvic shield; exposed hips instead of a square belt buckle.
+form(paint,[(97,0,-10,4,4),(99,0,-11,5,5),(111,0,-11,11,6),(118,0,-10,13,5),(119,0,-10,12,4)],8,.83)
+for s in (-1,1):
+    pivot(13*s,0,110,7.5,s)
+    form(paint,[(111,s*12,-9,4,4,2*s),(117,s*14,-8,6,5,3*s),(121,s*14,-7,5,4,3*s)],8)
+    bolt(s*13,-13,117,.8)
+    form(paint,[(102,s*24,1,1.7,8),(106,s*24,1,2,10),(117,s*21,0,2.5,8),(119,s*20,0,2,7)],8)
+    tube(steel,(s*15,0,115),(s*22,0,116),2,8)
+    box(iron,s*7,10,111,13,5,14,.6)
+joint('lumbar','pelvis',(0,0,120),((0,0,132),(23,18,21)))
+stack((0,0,116),(0,0,149),11.8,10)
+for i in range(4):
+    z=119+i*5.9;a=9+i*1.1
+    form(paint,[(z,0,-6,a-1,7),(z+.55,0,-6,a,7.8),(z+5.15,0,-6,a+1,8.3),(z+5.65,0,-6,a+.6,8)],10,.75,-.85)
+    box(iron,0,11,z+2,9,4,4)
+    for s in (-1,1):
+        bolt(s*(a*.82),-11.9,z+3.4,.55)
+        tube(steel,(s*(a-.6),-7,z+3),(s*(a+1.2),-7,z+3),1.46,8)
+for s in (-1,1):
+    for y in [-1,5]:
+        tube(steel,(s*12,y,116),(s*17,y,147),1.45);shaft(iron,(s*13.7,y,126),(s*17,y,147),2.35)
+    conduit([(s*13,-5,118),(s*17,-5,125),(s*17.4,-5,138),(s*20,-4,146)])
+    pivot(s*12,0,126,4.8,s)
+joint('thorax','lumbar',(0,0,143),((0,0,163),(46,29,37)))
+form(iron,[(141,0,0,15,11),(150,0,0,21,14),(170,0,0,24,15),(181,0,0,17,12)])
+# Keel and upper cuirass. A sharp fold below the sternum rather than a barrel.
+for sections in [[(141,14,-14,1),(142,15,-15,1),(150,19,-18,1),(151,18,-17.5,1)],
+                 [(150.6,18,-17,1),(151.4,20,-18,1),(160,23,-22,1),(177,22,-18,0),(182,18,-15,-1),(183,15,-14,-1)]]:
+    rings=[]
+    for z,w,y,dip in sections:
+        rings.append([(a*w,y+b,z+abs(a)*dip) for a,b in [(0,0),(.7,1.65),(.96,5),(1,11),(.76,16),(-.76,16),(-1,11),(-.96,5),(-.7,1.65)]])
+    add(paint,rings)
+for s in (-1,1):
+    for i in range(3):
+        x=s*(18+i*1.9);z=148+6*i
+        shaft(iron,(s*11,-4,z+1),(x,-4,z+1),4.4)
+        tube(steel,(x,-4,z+1),(x+s*1.2,-4,z+1),3.1,10)
+        tube(gasket,(x+s*1.2,-4,z+1),(x+s*1.44,-4,z+1),1.85,8)
+    conduit([(s*18,1,148),(s*25,1,153),(s*26,0,164),(s*23,0,171)],1.4)
+    for z,y,x in [(152,-16.7,14),(160,-19.85,16),(177,-16.6,15)]:bolt(s*x,y,z,.69)
+    # Exposed bearing between the cuirass and the floating shoulder cap.
+    for mat,a,b,r in [(gasket,18,33,8.3),(bronze,22,23.4,9),(steel,24,27,9.2),(iron,27,29,8.8)]:
+        tube(mat,(s*a,0,172),(s*b,0,172),r,16)
+    shaft(iron,(s*12,0,182),(s*26,0,179),2.4,10)
+    conduit([(s*19,-3,179),(s*22,-2,184),(s*26,0,184),(s*32,1,176)],1.65)
+    box(paint,s*14,2,181,10,12,5,.65)
+    # Dorsal battery pair.
+    box(iron,s*10,16,162,19,8,39);box(paint,s*10,21,162,16,12,32,.54)
+    for z in [148,172,177]:box(iron,s*10,21,z,16.8,13,2)
+    for z in range(156,168,2):box(gasket,s*10,27,z,10,1,1)
+    box(steel,s*10,27.5,170,6,1,3);box(amber,s*10,28,170,4,.5,.6)
+    conduit([(s*11,20,177),(s*11,16,183),(s*14,7,182)],2)
+    conduit([(s*22,2,176),(s*25,11,165),(s*17,17,154)],1.4)
+for z in range(146,180,4):box(steel,0,21,z,4,4,2.5)
+for z in [166,169]:
+    y=-22+(z-160)*4/17+1.36
+    box(iron,12,y,z,2.64,1,3);box(amber,12,y-.6,z,1.14,.64,.91)
 joint('neck','thorax',(0,0,176))
 tube(iron,(0,0,174),(0,0,190),8);ribs(0,0,177,9,1.7,6)
 for s in [-1,1]:
@@ -134,7 +206,7 @@ for s in [-1,1]:
 joint('head','neck',(0,0,186),((0,-1,197),(21,24,23)))
 # R02: angular mandible tapering into a broad chin. No protruding binoculars.
 shell(iron,0,-1,[(183,6,8),(188,9,11),(194,11,12),(204,10,11),(210,6,7)],16)
-for mat,offset in [(gasket,.6),(paint,0)]:
+for mat,offset in [(gasket,.6),(iron,0)]:
     sections=[]
     for z,width,front,drop in [(183,5.6,-13.8,1),(184,6.4,-15.3,1),
                                (190,9.4,-16,1.6),(194.8,10.6,-15.4,.7)]:
@@ -147,12 +219,11 @@ for mat,z0,z1,dy in [(iron,194.5,195.3,-.5),(glass,195.25,199.4,0),(iron,199,200
               (10,-6),(-10,-6),(-11,-10),(-7,-15)]] for z in (z0,z1)])
 for s in (-1,1):
     hub(s*7.5,-1,195,4.7,s)
-    for material,r,depth in [(iron,1.25,-15.2),(bronze,1,-15.48),(glass,.8,-15.67),(amber,.37,-15.88)]:
+    for material,r,depth in [(iron,1.25,-15.2),(bronze,1,-15.48),(glass,.8,-15.67),(amber,.46,-15.88)]:
         tube(material,(s*5.7,depth+.25,197.3),(s*5.7,depth-.18,197.3),r,12)
-    tube(amber,(s*4.8,-16.02,197.15),(s*6.65,-15.96,197.48),.21,8)
     tube(iron,(s*4.7,-12,184),(s*10.4,-6,194),1.35,8)
     tube(steel,(s*5.1,-12.9,184),(s*10.9,-6.9,194),.42,8)
-    tube(iron,(s*3.2,-15.05,184),(s*5.2,-15.15,194.8),.37,8)
+    tube(iron,(s*3.2,-15.05,184),(s*5.2,-15.55,194.8),.37,8)
     for j in range(3):
         tube(gasket,(s*(5.5+j*.25),-13.3,189+j*1.5),(s*9,-8,191+j*1.5),.44,6)
     bolt(s*3.6,-14.97,192.8,.58)
@@ -160,101 +231,135 @@ box(iron,0,-15.25,184.3,5.6,1.6,1.5)
 # Flared skirt, low sloping rim, nearly flat crown.
 helmet=[]
 for z,a,b,rise in [(194,15.8,18,5.2),(194.7,15.8,18,5.2),(198,13.7,16.2,3.5),
-                   (205.8,12.3,14.3,.2),(209,10.5,12.4,0),(211,7.6,9,0),(212,4,6,0)]:
+                   (205.8,12.7,14.3,.2),(209,11.6,13,0),(211,9.7,11,0),(212,4,6,0)]:
     helmet.append([(a*sin(t),-b*cos(t),z+rise*cos(t)+1.5*max(0,cos(t))**2*(rise/5.2))
                    for t in np.arange(32)*pi/16])
 add(paint,helmet)
 add(iron,[[(x*1.005,y*1.005,z-.65) for x,y,z in helmet[0]],helmet[0]])
 for s in (-1,1):
     for i in range(3):box(iron,s*(13.3-i*.22),1,200+i*1.5,1.65,5,.72)
+current='neck'
+for s in (-1,1):
+    conduit([(s*11,-6,175),(s*10.5,-7,181),(s*9,-5,185),(s*8,-4,190)],.96)
+    shaft(steel,(s*6,-8,174),(s*4.7,-8,185),.94,8)
 for s,side in [(-1,'R'),(1,'L')]:
     arm=side+'_arm';elbow=side+'_elbow';hand=side+'_hand'
-    joint(arm,'thorax',(s*32,0,165),((s*36,0,149),(16,17,30)))
-    tube(gasket,(s*25,0,165),(s*38,0,165),11,18)
-    tube(iron,(s*32,0,165),(s*41,-1,130),8,14)
-    for i in range(4):ribs(s*(36-i*.5),0,146+i*2.4,9.5,1,1)
-    shell(paint,s*32,0,[(151,10.8,12,s*6,0),(153,11.4,12.6,s*6,0),(161,12.7,14,s*4,0),(167,12,13.7,s*2,0),(172,10,12),(175,7,9,-s*2,0),(176,4,6,-s*4,0)],16)
-    shell(iron,s*32,0,[(151,11,12.3,s*6,0),(152,11.4,12.6,s*6,0)],16)
-    shell(paint,s*39,-1,[(132,7,8,s*2,0),(135,9,10,s*1,0),(146,10,11,-s*2,0),(147,9,10,-s*2,0)],10)
-    for z in (158,163):bolt(s*39,-12.9,z,.77)
-    for z in [136,139,142]:box(gasket,s*39,-11,z,8,1,.87)
-    joint(elbow,arm,(s*41,-1,130),((s*44,-4,116),(14,15,28)))
-    hub(s*41,-1,130,7.5,s);tube(iron,(s*41,-1,130),(s*47,-7,100),6.8)
-    shell(paint,s*44,-4,[(101,6,7,s*3,-3),(104,7,8,s*3,-3),(118,10,11),(124,9,10,-s*2,2),(126,7,8,-s*2,2)],10)
-    tube(steel,(s*49,-5,104),(s*51,-3,121),2.4)
-    box(iron,s*45,-14,115,6,2,10);bolt(s*45,-15,117);bolt(s*45,-15,112)
-    ribs(s*47,-7,98,6.8,1.6,3)
-    joint(hand,elbow,(s*47,-7,99),((s*47,-7,92),(8,12,12)))
-    box(iron,s*47,-7,93,8,13,11,.55);box(paint,s*50,-7,94,4,13,10,.65)
+    joint(arm,'thorax',(s*33,0,172),((s*36,0,156),(16,17,31)))
+    tube(iron,(s*28,0,172),(s*41,0,172),9.3,16)
+    stack((s*40,0,143),(s*33,0,170),8.4,10)
+    # Asymmetric pauldron, rising inboard to clear the shoulder trunnion.
+    def shoulder(profile,mat):
+        rings=[]
+        for z,x,w,d,rake in profile:
+            rings.append([(s*x+w*sin(t),-d*cos(t),z-rake*s*sin(t)+1.45*cos(2*t))
+                          for t in np.arange(20)*pi/10])
+        add(mat,rings)
+    shoulder([(158,40,11,13.7,3.6),(159,40,11.3,13.9,3.6),(165,39,12,14.8,4.0)],paint)
+    shoulder([(164.6,39,11.8,14.65,4),(166,38.8,11.95,14.92,4.0)],iron)
+    shoulder([(165.6,38.9,12.05,15,4.0),(170,38.5,11.7,14.5,4.0),(176,37,10,12.3,3.2),
+              (180.2,35,8,9.4,1.8),(182,34,5,5.9,1)],paint)
+    for x,y,z in [(38,-14.46,169),(41,-14.22,162),(35,-12.8,176)]:bolt(s*x,y,z,.57)
+    for y in [-4,4]:shaft(bronze,(s*44,y,145),(s*43,y,159),1.15)
+    form(paint,[(136,41*s,0,7.4,8,-s),(138,41*s,0,8,8.7,-s),(149,38*s,0,9,9.8,-s),(150,38*s,0,8.7,9.4,-s)],12,.84)
+    shaft(iron,(s*41,0,130),(s*41,0,144),5.8)
+    for z in (139,147):bolt(s*42,-8.4,z,.58)
+    joint(elbow,arm,(s*42,-1,130),((s*44,-3,116),(14,15,29)))
+    pivot(s*42,-1,130,6.55,s)
+    tube(iron,(s*42,-1,130),(s*46,-6,99),6.2)
+    form(paint,[(102,s*46,-7,6.7,7),(112,s*45,-6,8.2,8.4),(118,s*44,-5,9.1,9.6),
+                (123,s*43,-4,8,8.7),(125,s*43,-4,6,7)],10,.81)
+    for y in (-5,3):
+        shaft(steel,(s*51,y-2,102),(s*50,y-1,121),1.15)
+        shaft(iron,(s*51,y-2,108),(s*50,y-1,118),1.87)
+    for z in [106,120]:bolt(s*46,-14,z,.65)
+    form(iron,[(98,s*46,-6,6.1,7),(102,s*46,-6,6.7,7.5)])
+    form(paint,[(99,s*46,-6,6.8,7.8),(102,s*46,-6,7,8)])
+    joint(hand,elbow,(s*46,-6,98),((s*46,-6,92),(9,13,12)))
+    stack((s*46,-6,94),(s*46,-6,99),5.35,3)
+    form(iron,[(86,s*46,-6,4,7),(92,s*46,-6,4.2,7.3),(96,s*46,-6,3.6,5.9)],10)
+    form(paint,[(86,s*49,-6,2.1,7),(93,s*49,-6,2.4,7),(96,s*49,-6,1.7,5.4)],8)
     for j in range(5):
-        parent=hand;start=np.array([s*47,-11.5+j*3,88.6]) if j<4 else np.array([s*46,-12,95])
+        parent=hand;start=np.array([s*46,-10.8+j*3.25,87.]) if j<4 else np.array([s*45,-12,94])
         for k in range(3):
             finger=f'{side}_digit{j}_{k}';joint(finger,parent,start);parent=finger
-            end=start+np.array([-s*(.4+.88*k),0,-(3.9-k*.75)*[1,1.06,1,.82][j]]) if j<4 else start+[-s*1.9,-2+k,-2.7]
-            tube(gasket,start+[0,-1.35,0],start+[0,1.35,0],1.4,8);tube(steel,start,end,1.24,8);start=end
+            step=[(-.32,-4.25),(-2.05,-2.82),(-2.55,-.85)][k]
+            end=start+np.array([s*step[0],0,step[1]])*[1,1,1.0-j*.045] if j<4 else start+[-s*2,-2+k,-3.2]
+            tube(iron,start+[0,-1.55,0],start+[0,1.55,0],1.5,8)
+            tube(steel,start,end,1.34,8);tube(gasket,start,.65*start+.35*end,1.41,8);start=end
     hip=side+'_hip';knee=side+'_knee';foot=side+'_foot'
-    joint(hip,'pelvis',(s*13,0,103),((s*15,0,82),(19,20,40)))
-    tube(gasket,(s*13,0,104),(s*17,-1,57),10,14)
-    shell(paint,s*15,0,[(62,9,11,s*2,-1),(65,11,12,s*2,-1),(86,13,14),(96,11,12,-s*2,0),(99,8,10,-s*2,0)],10)
-    shell(iron,s*25,0,[(68,2,5),(74,3,7),(90,3,8),(94,1.5,5)],8)
-    shell(paint,s*27,0,[(71,1,3),(78,2,6),(89,2,7),(92,1,5)],8)
-    for z in (70,86):bolt(s*20,-11.5,z,.8)
-    ribs(s*17,-1,58,10,1.5,4)
+    joint(hip,'pelvis',(s*13,0,108),((s*15,0,85),(19,20,44)))
+    stack((s*17,-1,61),(s*13,0,109),9.55,11)
+    # High-cut thighs leave a clear gap around the pelvis and the knee wheel.
+    form(paint,[(63.8,s*17,-1,9.5,10.3,-2*s),(68,s*17,-1,11,11.7,-2*s),
+                (87,s*15,0,12.9,13.2),(98,s*14,0,11.8,12,3*s),(102,s*14,0,9,10,3*s)],12,.86)
+    form(iron,[(69,s*26,0,1,5),(75,s*26,0,2.7,8),(98,s*24,0,2.4,8)],8)
+    form(paint,[(71,s*27,0,1,4),(78,s*28,0,1.5,6),(96,s*26,0,1.8,7),(98,s*25,0,1,6)],8)
+    for z in (72,92):bolt(s*20,-11.65,z,.64)
+    for z in (63.15,64.35,65.55):
+        form(gasket,[(z,s*17,-1,9.75,10.7,-2*s),(z+.68,s*17,-1,9.8,10.9,-2*s)],12,.86)
     joint(knee,hip,(s*17,-1,56),((s*18,1,37),(17,18,40)))
-    hub(s*17,-1,56,9,s);tube(iron,(s*17,-1,56),(s*19,2,14),7.9,14)
-    box(iron,s*17,-9,56,13,7,13,.6)
-    shell(paint,s*18,0,[(16,7,8,s,2),(19,8,10,s,2),(35,11,12),(46,12,13,-s,-1),(50,10,12,-s,-2)],10)
-    shell(iron,s*18,0,[(17,8.1,10.3,s,2),(19,8.5,10.6,s,2)],10)
-    for j in [-1,1]:tube(steel,(s*18+6*j,7,16),(s*17+7*j,9,44),1.6)
-    for z in (27,43):bolt(s*18,-(z*.17+5.8),z)
-    joint(foot,knee,(s*19,2,14),((s*19,-6,8),(19,32,14)))
-    hub(s*19,1,13,7.6,s)
-    box(gasket,s*19,-6,3,20,36,5,.5);box(iron,s*19,-6,6,20,36,4,.6)
-    for y in range(-21,12,5):box(gasket,s*19,y,1,20.5,3.8,2)
-    shell(paint,s*19,-4,[(6,10,16),(10,10,15),(15,9,11,0,3),(18,8,9,0,5)],12)
-    shell(paint,s*19,-17,[(6,10,7.5),(9,9.8,7),(12,8,5,0,2)],10)
-    for y in [-13,-9]:box(steel,s*19,y,13,18,2,3)
-# Service seams, blanking plates, conduits, visor cage and wear strips.
-current='thorax'
-for s in [-1,1]:
-    tube(iron,(s*18,-20.25,158),(s*16.8,-15.2,172),.51,8)
-    tube(iron,(s*18,-20.25,158),(s*16.6,-19.1,150),.51,8)
-    tube(steel,(s*16.6,-19.1,150),(s*12.4,-16.15,141),.34,8)
-    for x,y,z in [(16,-20,157),(14,-16.9,169),(12,-16.8,144)]:bolt(s*x,y,z,1.01)
-    for j in range(3):
-        tube(gasket,(s*20,-9,143+j*4),(s*24,-3,145+j*4),1.68)
-        tube(steel,(s*22,-6,144+j*4),(s*23,-4.5,144.5+j*4),1.93)
-    tube(iron,(s*12,-6,174),(s*17,-4,179),2)
-    tube(iron,(s*17,-4,179),(s*22,7,175),2)
-box(iron,10,-20.9,156,4,1.4,10);box(gasket,10,-21.6,156,3,1,8)
-for z in (153.5,156,158.5):box(amber,10,-22.2,z,1.7,.6,.8)
-# Raised stencil strokes on the angled chest plane.
-for col,letter in enumerate(['111/100/101/101/111','110/101/110/101/101','111/101/101/101/111','111/001/010/010/010']):
-    for row,line in enumerate(letter.split('/')):
-        for j,b in enumerate(line):
-            if b=='1':
-                x=4+col*2.25+j*.51+(col>=2)*.9;z=169-row*.72
-                y=-22+(z-158)*5/14+x*.117-.25
-                tube(ivory,(x,y-.14,z-.37),(x,y+.14,z+.37),.29,4)
-for s,side in [(-1,'R'),(1,'L')]:
-    current=side+'_arm'
-    shell(iron,s*36,0,[(160,12.95,14.2),(161,13,14.3)],16)
-    for z in [154,165]:bolt(s*38,-13.3,z,.88)
-    for y in [-5,5]:tube(steel,(s*45,y,131),(s*45,y,150),1.6)
-    current=side+'_elbow'
-    tube(gasket,(s*43,-10,130),(s*43,-9,127),3.5)
-    for z in [106,120]:bolt(s*46,-13.8,z,.85)
-    current=side+'_hip'
-    tube(iron,(s*23,-8,68),(s*23,-8,94),1.04)
-    for z in [71,75,79]:box(iron,s*15,-12.8,z,10,1,1.22)
-    current=side+'_knee'
-    shell(iron,s*17,-10,[(50,6,3),(56,9,5),(62,6,3)],8)
-    shell(paint,s*17,-12,[(51,5,2),(55,7,4),(59,7,4),(61,5,3)],8)
-    for z in [40,43,46]:box(iron,s*18,-13,z,9,1,1.25)
-    tube(iron,(s*25,0,23),(s*29,0,41),2.2)
-    current=side+'_foot'
-    for j in [-1,0,1]:box(iron,s*19+j*5.6,-22+abs(j),7,5,7,4,.72)
+    # Compensate for the shin length change: keep bearing faces round.
+    start=len(parts[knee])
+    pivot(s*17,-1,56,8.94,s)
+    for mat,offset,r in [(steel,8.6,6.8),(iron,9,5.7),(bronze,9.35,4.6),(gasket,9.56,4),(iron,9.85,2.8)]:
+        tube(mat,(s*(17-offset+.6),-1,56),(s*(17-offset),-1,56),r,16)
+    for _,faces in parts[knee][start:]:
+        for vertices,normals,_ in faces:
+            vertices[:,2]=56+(vertices[:,2]-56)*1.15*42/57
+            normals[:,2]*=57/(42*1.15)
 
+    tube(iron,(s*17,-1,56),(s*19,2,14),6.9,16)
+    for j in [-1,1]:
+        shaft(steel,(s*18+6*j,7,16),(s*17+7*j,9,44),1.4)
+        shaft(iron,(s*18+6*j,7,30),(s*17+7*j,9,44),2.13)
+    form(paint,[(17,19*s,1,7,8),(19,19*s,1,7.6,9),(28,19*s,0,7.4,9.5),
+                (38,18*s,-1,10.9,12.5),(45,17*s,-1,10.5,12),(49,17*s,-1,9.6,11)],10,.82)
+    form(iron,[(45,17*s,-1,9.3,11),(50,17*s,-1,8.2,10)])
+    shaft(steel,(s*24,0,17),(s*28,0,38),1.36)
+    shaft(iron,(s*26,0,27),(s*28,0,38),2.06)
+    for z in (20,43):bolt(s*22,-(7.35 if z==20 else 12.1),z,.72)
+    form(iron,[(16.3,19*s,1,7.3,8.4),(17.6,19*s,1,7.36,8.6)],10,.82)
+    joint(foot,knee,(s*19,2,14),((s*19,-6,8),(19,32,14)))
+    pivot(s*19,1,13,7,s)
+    form(gasket,[(.9,19*s,-6,9.4,18),(2,19*s,-6,10,18.5),(5,19*s,-6,10,18)],12,.56)
+    for y in range(-21,12,5):box(iron,s*19,y,1.6,19.7 if y>-20 else 17,4,3.2,.6)
+    form(iron,[(4,s*19,-6,10,18),(7,s*19,-6,9.6,17),(13,s*19,0,8.2,12)],12,.62)
+    for y,z,w in [(-17,7,9.1),(-10,10,9.4),(-4,14,9.6)]:
+        form(paint,[(z-2,19*s,y,w,7),(z+2,19*s,y,w-.3,6.4),(z+4,19*s,y+1,w-2,5.7)],12,.72,2.1)
+        form(iron,[(z-2.45,19*s,y,w+.05,7.15),(z-1.63,19*s,y,w+.08,7.15)],12,.72,2.1)
+    for j in [-1,0,1]:box(iron,s*19+j*5.6,-22+abs(j),4.5,5,5,4.8,.66)
+    # Guard plates on the forward faces of the knee and elbow. Only the
+    # moving half receives the shroud; the axle is not bound across the joint.
+    current=knee
+    form(iron,[(49,17*s,-6.1,4,2.2),(52,17*s,-7.9,5.4,2.45),
+                (59,17*s,-7.9,5.4,2.45),(62,17*s,-6.3,4.6,2)],8,.68)
+    for j in [-1,1]:
+        bolt(s*17+3.6*j,-10.1,58.7,.54)
+        tube(iron,(s*17+5.1*j,-8,49),(s*17+5.1*j,-8,61),.51,8)
+    for z in (25,38):
+        tube(gasket,(s*26.1,2,z),(s*29,2,z),2.45,10)
+        tube(steel,(s*28.1,2,z),(s*29.3,2,z),1.38,8)
+    current=foot
+    for j in (-1,1):
+        tube(iron,(s*19+6*j,-21,3),(s*19+6*j,-9,13.4),.58,8)
+    box(iron,19*s,-20,9.8,5,5.6,2.4,.65)
+    box(steel,19*s,-21,10.5,3,2,1.65)
+    current=elbow
+    for j in (-1,1):
+        conduit([(42*s+j*3,-4,136),(42*s+j*3,-7.7,132),(42*s+j*3,-7.8,128),(42*s+j*3,-6,123)],.85)
+    shaft(iron,(s*50,-7,103),(s*50,-8,116),1.42,8)
+    tube(steel,(s*50,-7,103),(s*50,-6,99),.88,8)
+    current=arm
+    for j in (-1,1):
+        shaft(iron,(s*46,j*5,141),(s*46,j*5,157),1.1,8)
+        tube(steel,(s*46,j*5,147),(s*46,j*5,153),1.45,8)
+    for z in (154,157,160):
+        tube(iron,(s*37,0,z),(s*43,0,z),3.45,10)
+    current=hand
+    for j in range(4):
+        tube(steel,(s*49,-10.5+j*3,86.7),(s*49,-10.5+j*3,84.8),1.26,8)
+    for j in (-1,1):
+        tube(iron,(s*51.2,j*4-6,88),(s*51.2,j*4-6,94),.38,6)
 
 def reprofile(name, origin, target, scale, shear=0, yaw=0, pitch=0):
     """Move meshes, pivots and collision proxies together in cm, before export.
@@ -281,19 +386,39 @@ def reprofile(name, origin, target, scale, shear=0, yaw=0, pitch=0):
             normals /= np.linalg.norm(normals,axis=1,keepdims=True)
 
 
-# Proportion pass: increase inseam by 18 cm, rib cage and waist by 6 cm.
-# Joint-to-joint distances set the scale, so all successive pivots coincide.
-reprofile('pelvis',(0,0,105),(0,0,123),(.96,1,1))
-reprofile('lumbar',(0,0,116),(0,0,134),(.96,1,24/21))
-reprofile('thorax',(0,0,137),(0,0,158),(1.03,1.04,42/39))
-reprofile('neck',(0,0,176),(0,-.3,200),(1,1,1))
-reprofile('head',(0,0,186),(0,-1.5,210),(.91,.96,23/26),pitch=.145)
+reprofile('pelvis',(0,0,110),(0,0,130),(1,1,1))
+reprofile('lumbar',(0,0,120),(0,0,140),(.94,1,1))
+reprofile('thorax',(0,0,143),(0,0,163),(1,1,1))
+reprofile('neck',(0,0,176),(0,-.3,201),(1,1,.90))
+reprofile('head',(0,0,186),(0,-1.5,210),(.91,.97,22.55/26),pitch=.252)
 for s,side in [(-1,'R'),(1,'L')]:
-    reprofile(side+'_hip',(s*13,0,103),(s*12.5,0,121),(.93,.96,56/47),-s*.044)
-    reprofile(side+'_knee',(s*17,-1,56),(s*18.288,-1,65),(.95,.97,51/42),-s*.083)
-    reprofile(side+'_foot',(s*19,2,14),(s*23.674,2,14),(.95,1.04,1),yaw=s*.12)
-    reprofile(side+'_arm',(s*32,0,165),(s*32,0,188),(.96,.97,40/35),-s*.017)
-    reprofile(side+'_elbow',(s*41,-1,130),(s*41.235,-1,148),(.93,.96,35/31),s*.065)
+    reprofile(side+'_hip',(s*13,0,108),(s*13,0,128),(1.095,1.1,55/52),-s*.145)
+    reprofile(side+'_knee',(s*17,-1,56),(s*24.92,-1,73),(1.13,1.15,57/42),-s*.142)
+    reprofile(side+'_foot',(s*19,2,14),(s*33.144,2,16),(1.08,1.12,16/14),yaw=s*.49)
+    reprofile(side+'_arm',(s*33,0,172),(s*33,0,192),(1.06,1.16,43/42),-s*.156)
+    reprofile(side+'_elbow',(s*42,-1,130),(s*49.092,-1,149),(1.05,1.01,36/32))
     for name in bones:
         if name==side+'_hand' or name.startswith(side+'_digit'):
-            reprofile(name,(s*47,-7,99),(s*44.8,-7,113),(1.04,1.05,1.16),s*.10)
+            reprofile(name,(s*46,-6,98),(s*53.292,-6,113),(1.08,1.1,1.14),s*.32)
+
+# Deterministic shelf packing; dimensions in cm until this final step.
+def unwrap(groups):
+    bounds=[]
+    for group in groups:
+        coords=np.vstack([t for _,_,t in group]);extent=np.ptp(coords,axis=0)
+        bounds.append((coords.min(0),extent))
+    order=sorted(range(len(groups)),key=lambda i:-bounds[i][1][1])
+    for density in np.arange(12,1,-.1):
+        x=y=height=0;tiles={}
+        for i in order:
+            w,h=np.ceil(bounds[i][1]*density).astype(int)+14
+            if x+w>2048:y+=height;x=height=0
+            if y+h>2048 or w>2048:break
+            tiles[i]=np.array([x+7,y+7]);x+=w;height=max(height,h)
+        else:
+            for i,fs in enumerate(groups):
+                for _,_,uv in fs:uv[:]=((uv-bounds[i][0])*density+tiles[i])/2048
+            return density
+    raise ValueError('atlas overflow')
+
+texels_per_cm=unwrap(charts)

@@ -1,33 +1,44 @@
-"""Optional CPU lookdev render of the exact bind mesh. Requires mitsuba 3.9."""
+"""Optional CPU lookdev render of the rigged mesh. Requires mitsuba 3.9."""
 import mitsuba as mi
 mi.set_variant('scalar_rgb')
 from frame import *
 from finish import *
 import sys,tempfile
 T=mi.ScalarTransform4f
-key=sys.argv[1];angle=float(sys.argv[2]);width=int(sys.argv[3]);spp=int(sys.argv[4]);height=int(width*1.45)
+key=sys.argv[1];angle=float(sys.argv[2]);width=int(sys.argv[3]);spp=int(sys.argv[4]);height=int(width*1.5)
+if 'stance' in sys.argv[6:]:
+    from stance import transforms
+    rotations,offsets,shifts=transforms(bones)
+    assert np.ptp(list(shifts.values()))<1e-5
+    for name,group in parts.items():
+        for _,faces in group:
+            for p,n,t in faces:
+                p[:]=rotations[name].apply(p)+offsets[name]-[0,0,min(shifts.values())]
+                n[:]=rotations[name].apply(n)
 folder=tempfile.TemporaryDirectory();dest=Path(folder.name)
-scene={'type':'scene','integrator':{'type':'path','max_depth':3,'hide_emitters':False},'env':{'type':'constant','radiance':{'type':'rgb','value':[.22,.24,.28]}}}
+scene={'type':'scene','integrator':{'type':'path','max_depth':3,'hide_emitters':False},'env':{'type':'constant','radiance':{'type':'rgb','value':[.125,.12,.12]}}}
 for i,name in enumerate(materials):
     faces=[f for group in parts.values() for j,fs in group if i==j for f in fs];p=dest/(name+'.obj')
+    if not faces:continue
     with p.open('w') as fh:
         for k,(pos,norm,tx) in enumerate(faces):
             for a,b,c in zip(pos,norm,tx):
                 fh.write('v %f %f %f\nvn %f %f %f\nvt %f %f\n'%(*a,*b,c[0],1-c[1]))
             fh.write('f '+' '.join(f'{v}/{v}/{v}' for v in range(3*k+1,3*k+4))+'\n')
     color={'type':'rgb','value':list((np.array(rgb(colors[i]))/255)**2.2)} if i else {'type':'bitmap','filename':str(out/(key+'.png'))}
+    if i in textured_metals:color={'type':'bitmap','filename':str(out/(name+'.png'))}
     bs={'type':'principled','base_color':color,'roughness':rough[i],'metallic':metal[i]}
     if not i:bs={'type':'normalmap','normalmap':{'type':'bitmap','raw':True,'filename':str(out/'normal_gl.png')},'bsdf':bs}
     scene[name]={'type':'obj','filename':str(p),'bsdf':bs}
     if i==amber:scene[name]['emitter']={'type':'area','sampling_weight':.0002,'radiance':{'type':'rgb','value':[4,.68,.04]}}
-scene['ground']={'type':'rectangle','to_world':T.scale([5000,5000,1]),'bsdf':{'type':'diffuse','reflectance':{'type':'rgb','value':[.085,.098,.12]}}}
-a=angle*pi/180;eye=[594*sin(a),-594*cos(a),119]
-scene['wall']={'type':'rectangle','to_world':T.look_at(origin=[-340*sin(a),340*cos(a),10],target=[0,0,10],up=[0,0,1])@T.scale([1200,1200,1]),'bsdf':{'type':'diffuse','reflectance':{'type':'rgb','value':[.056,.068,.085]}}}
-for j,(pos,power,size,clr) in enumerate([((-210,-230,355),12,140,[1,.93,.8]),((240,130,285),17,92,[.75,.87,1]),((175,-145,130),4,90,[.83,.89,1]),((-225,80,220),6,85,[1,.93,.8])]):
+scene['ground']={'type':'rectangle','to_world':T.scale([5000,5000,1]),'bsdf':{'type':'diffuse','reflectance':{'type':'rgb','value':[.125,.124,.123]}}}
+a=angle*pi/180;eye=[448*sin(a),-448*cos(a),114]
+scene['wall']={'type':'rectangle','to_world':T.look_at(origin=[-340*sin(a),340*cos(a),10],target=[0,0,10],up=[0,0,1])@T.scale([1200,1200,1]),'bsdf':{'type':'diffuse','reflectance':{'type':'rgb','value':[.092,.098,.106]}}}
+for j,(pos,power,size,clr) in enumerate([((-210,-230,355),10,115,[1,.97,.94]),((240,130,285),25,80,[.94,.96,1]),((175,-145,130),6.4,90,[1,.94,.85]),((-225,80,220),11,85,[1,.97,.94])]):
     x,y,z=pos;pos=(cos(a)*x-sin(a)*y,sin(a)*x+cos(a)*y,z)
     scene['light'+str(j)]={'type':'rectangle','to_world':T.look_at(origin=pos,target=[0,0,120],up=[0,0,1])@T.scale([size*.63,size,1]),'emitter':{'type':'area','radiance':{'type':'rgb','value':list(power*np.array(clr))}}}
-scene['camera']={'type':'perspective','fov_axis':'y','fov':25.4,'to_world':T.look_at(origin=eye,target=[0,0,116],up=[0,0,1]),'film':{'type':'hdrfilm','width':width,'height':height,'rfilter':{'type':'gaussian'}}}
+scene['camera']={'type':'perspective','fov_axis':'y','fov':31.9,'to_world':T.look_at(origin=eye,target=[0,0,111 if 'stance' in sys.argv[6:] else 113],up=[0,0,1]),'film':{'type':'hdrfilm','width':width,'height':height,'rfilter':{'type':'gaussian'}}}
 from denoise import filter_image
-img=mi.render(mi.load_dict(scene),spp=spp);c=filter_image(np.array(img))*.67
+img=mi.render(mi.load_dict(scene),spp=spp);c=filter_image(np.array(img))*.74
 c=np.clip((c*(2.51*c+.03))/(c*(2.43*c+.59)+.14),0,1)**(1/2.2)
 Image.fromarray(np.uint8(c*255)).save(sys.argv[5],quality=96)
