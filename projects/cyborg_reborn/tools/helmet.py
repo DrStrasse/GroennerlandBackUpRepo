@@ -3,21 +3,19 @@ import numpy as np
 
 
 def temple(c):
-    # Ease from the open ear guard into the original peak over the temple.
-    u = np.clip((c - .275) / .31, 0, 1)
+    # A single S-shaped rise from the ear to the peak, in side elevation.
+    u = np.clip((c - .09) / .56, 0, 1)
     return u*u*(3-2*u)
 
 
 def edge_height(c):
-    # R07: lift the ear by 2.55 cm and the rear tip by 1.45 cm, leaving
-    # the front seat untouched. The neck guard retains its downward rake.
-    return (213.45 + 5.28*temple(c) - .58*c
-            - 4.43*np.maximum(-c,0)**1.24 + .28*np.maximum(c,0)**5)
+    return 212.7 + 6.04*temple(c) + .55*np.minimum(c,0) - .2*c*c
 
 
 def edge_radii(c):
-    t = temple(c)
-    return 18.15-2.93*t, 19.6+1.65*np.maximum(-c,0)-1.01*t
+    # Unbroken oval in plan. The cutaway changes height, not the width
+    # of the stamping: pinching both at the temple produces a corner.
+    return 17.76-.82*c-.55*c*c, 20.06-.12*c*(1-c)
 
 
 def build(group, charts, paint, iron, gasket, tube):
@@ -31,21 +29,22 @@ def build(group, charts, paint, iron, gasket, tube):
     lip = np.stack((rx*s, -4.1-ry*c, edge_height(c)), axis=1)
     def oval(z, a, b, cy=-4.1, rake=.06):
         return np.stack((a*s, cy-b*c, z-rake*b*c), axis=1)
-    waist = oval(222.54,13.41,16.36)
-    # Short projecting front peak; longer, steeper side and neck walls.
+    # Draw the wall almost vertically at the ear, then turn it out.
+    # Towards the forehead this becomes a short, near-horizontal peak.
+    waist = oval(221.88,14.38,16.73)
     outer = [lip]
-    for f in (.22,.5,.74,.9):
-        # Sweep the last centimetres of the skirt outward, not straight
-        # down the side of the head. Preserve the original peak curvature.
-        horizontal = f+(.24+.31*(1-transition))*f*(1-f)
+    for f in (.16,.36,.59,.8):
+        horizontal = f+(.22+.58*transition)*f*(1-f)
         ring = lip+(waist-lip)*horizontal[:,None]
-        ring[:,2] = lip[:,2]+f*(waist[:,2]-lip[:,2])
+        vertical = f-.76*transition*f*(1-f)
+        ring[:,2] = lip[:,2]+vertical*(waist[:,2]-lip[:,2])
         outer.append(ring)
     outer.append(waist)
-    for z,a,b in [(222.85,13.21,16.13),(224.05,13.06,15.91),
-                  (226,12.76,15.52),(228,12.28,14.99),(229.8,11.62,14.43),
-                  (231.2,10.51,13.2),(232.16,8.41,10.9),(232.95,6.36,8.5),
-                  (233.49,4.2,5.76),(233.83,2.04,2.85),(233.95,.5,.7)]:
+    # The crown rolls over the shoulder of the pressing, with no seam.
+    for z,a,b in [(222.53,14.29,16.62),(224.05,14.24,16.54),
+                  (226,14.03,16.34),(228,13.32,15.66),(229.8,12.14,14.49),
+                  (231.2,10.55,13.01),(232.22,8.58,10.87),(233,6.65,8.49),
+                  (233.53,4.34,5.65),(233.84,2.11,2.8),(233.95,.5,.7)]:
         outer.append(oval(z,a,b))
     outer = np.array(outer)
     def unit(v):
@@ -93,7 +92,7 @@ def build(group, charts, paint, iron, gasket, tube):
         if mat==paint:charts.append(faces)
     # Liner split pins and two pressed ventilation bosses sit on actual
     # surface samples; no free-floating decals or extruded slots.
-    for row,index,vent in [(7,22,False),(7,42,False),(7,0,False),(9,16,True),(9,48,True)]:
+    for row,index,vent in [(7,23,False),(7,41,False),(7,0,False),(9,16,True),(9,48,True)]:
         p=outer[row,index];axis=normals[row,index]
         def disc(mat,start,end,radius,tip):
             tube(mat,p+start*axis,p+end*axis,radius,16,tip)

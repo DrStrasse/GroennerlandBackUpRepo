@@ -69,12 +69,21 @@ def verify_helmet():
     assert len(directed)==len(pairs) and all((j,i) in directed for i,j in directed)
     xyz=head[shell].reshape(-1,3)
     peak=xyz[xyz[:,1].argmin(),2];guard=xyz[xyz[:,1].argmax(),2]
-    # Check the raised flare on the exported geometry, not the input rings.
-    # R06 extrema were +/-17.155 cm at z=214.1. The peak must not move.
+    # Check the exported stamping with the head at its actual mounting angle.
     sides=xyz[[xyz[:,0].argmin(),xyz[:,0].argmax()]]
-    assert 4 < peak-guard < 4.6 and 219.54 < peak < 219.58
-    assert np.all(abs(sides[:,0])>18.2) and np.all(sides[:,2]>216.6)
+    assert 1.9 < peak-guard < 2.0 and 219.48 < peak < 219.57
+    assert np.allclose(abs(sides[:,0]),17.875,atol=.02)
+    assert np.allclose(sides[:,2],215.98,atol=.02)
+
     assert np.allclose(sides[0]*[-1,1,1],sides[1],atol=.001)
+    # Recover the painted sheet / rolled metal boundary. Every point must
+    # lie on the convex outline in plan; R07 pinched inward at the temples.
+    labels=np.array(materials)[selected]
+    def vertices(label):
+        return set(map(tuple,head[shell & (labels==label)].reshape(-1,3)))
+    lip=np.array(sorted(vertices(skins[0]) & vertices('gunmetal')))
+    plan=Rotation.from_rotvec([-.115,0,0]).apply(lip)[:,:2]
+    assert len(plan)==64 and len(ConvexHull(plan).vertices)==len(plan)
     # Test the lens and glass mesh against the shell in both directions.
     optics=head[np.isin(np.array(materials)[selected],['optics','signal'])]
     assert len(optics)>0
@@ -94,7 +103,7 @@ def verify_helmet():
     nearby=head[shell]
     nearby=nearby[((nearby.min(1)<=optics.max((0,1)))&(nearby.max(1)>=optics.min((0,1)))).all(1)]
     assert not crosses(optics,nearby) and not crosses(nearby,optics)
-    return dict(shell_triangles=int(shell.sum()),closed_edges=True,
+    return dict(shell_triangles=int(shell.sum()),closed_edges=True,convex_rim_plan=True,
                 extent_cm=np.ptp(xyz,axis=0).round(3).tolist(),
                 side_extrema_cm=sides.round(3).tolist(),
                 peak_above_nape_cm=round(float(peak-guard),3),optics_crossing=False)
@@ -167,7 +176,7 @@ def verify_glb():
 pivots={}
 for i,(_,name,parent) in enumerate(nodes):
     pivots[name]=bind[i,1:4]*2.54+(pivots[nodes[int(parent)][1]] if int(parent)>=0 else 0)
-assert np.isclose(report['height_cm'],237.791,atol=.01)
+assert np.isclose(report['height_cm'],237.811,atol=.01)
 for side in ('R','L'):
     for suffix,z in [('hip',128),('knee',73),('foot',16),('arm',192),('elbow',149),('hand',113)]:
         assert np.isclose(pivots[side+'_'+suffix][2],z)

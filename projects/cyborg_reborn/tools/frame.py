@@ -469,13 +469,14 @@ for mat,y,w,z,h in [(gasket,-17.76,2.65,204.03,2.13),(steel,-18.04,2.2,204.15,1.
 # Hidden padded suspension. Side pads run from the skull into the inner sheet,
 # stopping short of the painted surface at the M35 ventilation bosses.
 for s in (-1,1):
-    tube(gasket,(s*7.7,-4.1,221.5),(s*13.25,-4.1,221.5),2.2,12,1.25)
+    tube(gasket,(s*7.7,-4.1,221.5),(s*14.22,-4.1,221.5),2.2,12,1.25)
     tube(iron,(s*8.5,-4.1,221.5),(s*11.9,-4.1,221.5),2.08,12)
 # Eyebrow return: a dark steel rim which casts a shadow over the lenses.
 add(gasket,[[(x,y+shift,z-.042*abs(x)) for x,y in
              [(0,-20.43),(6.86,-19.53),(9.56,-15.75),(10.27,-10.8),
               (-10.27,-10.8),(-9.56,-15.75),(-6.86,-19.53)]]
              for z,shift in [(217.75,.18),(217.98,0),(218.85,.35)]])
+shell_start=len(parts[current])
 helmet.build(parts[current],charts,paint,iron,gasket,tube)
 # Tip shell, face and head proxy as one rigid unit. The neck remains free to turn.
 reprofile('head',(0,-1.5,210),(0,-2.45,213.75),(1,1,1),pitch=.115)

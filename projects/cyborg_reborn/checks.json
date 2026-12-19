@@ -3,7 +3,7 @@
   "joints": 47,
   "hulls": 16,
   "hull_triangles": 960,
-  "height_cm": 237.7908,
+  "height_cm": 237.8113,
   "materials": 12,
   "skins": [
     "woodland",
@@ -26,24 +26,25 @@
   "helmet": {
     "shell_triangles": 5244,
     "closed_edges": true,
+    "convex_rim_plan": true,
     "extent_cm": [
-      36.594,
-      40.869,
-      22.673
+      35.75,
+      41.221,
+      22.252
     ],
     "side_extrema_cm": [
       [
-        -18.297,
-        -5.414,
-        216.755
+        -17.875,
+        -5.326,
+        215.98
       ],
       [
-        18.297,
-        -5.414,
-        216.755
+        17.875,
+        -5.326,
+        215.98
       ]
     ],
-    "peak_above_nape_cm": 4.201,
+    "peak_above_nape_cm": 1.95,
     "optics_crossing": false
   },
   "glb": {

@@ -7,7 +7,18 @@ import sys,tempfile
 T=mi.ScalarTransform4f
 key=sys.argv[1];angle=float(sys.argv[2]);width=int(sys.argv[3]);spp=int(sys.argv[4]);height=int(width*1.5)
 portrait='helmet' in sys.argv[6:]
-if portrait:height=width
+shell_only='shell' in sys.argv[6:]
+if shell_only:
+    # Render the actual head mesh without the face or supports. Undo the
+    # mounting pitch so the camera is level with the helmet's own axes.
+    from scipy.spatial.transform import Rotation
+    parts={'head':parts['head'][shell_start:]}
+    unpitch=Rotation.from_rotvec([-.115,0,0])
+    for _,faces in parts['head']:
+        for p,n,_ in faces:
+            p[:]=unpitch.apply(p-[0,-2.45,213.75])+[0,-1.5,210]
+            n[:]=unpitch.apply(n)
+if portrait or shell_only:height=width
 if 'stance' in sys.argv[6:]:
     from stance import transforms
     rotations,offsets,shifts=transforms(bones)
@@ -31,6 +42,9 @@ for i,name in enumerate(materials):
     if i in textured_metals:color={'type':'bitmap','filename':str(out/(name+'.png'))}
     bs={'type':'principled','base_color':color,'roughness':rough[i],'metallic':metal[i]}
     if not i:bs={'type':'normalmap','normalmap':{'type':'bitmap','raw':True,'filename':str(out/'normal_gl.png')},'bsdf':bs}
+    if shell_only:
+        shade=.32 if i==paint else .14 if i==iron else .065
+        bs={'type':'principled','base_color':{'type':'rgb','value':[shade]*3},'roughness':.44,'metallic':.38}
     scene[name]={'type':'obj','filename':str(p),'bsdf':bs}
     if i==amber:scene[name]['emitter']={'type':'area','sampling_weight':.0002,'radiance':{'type':'rgb','value':[4,.68,.04]}}
 scene['ground']={'type':'rectangle','to_world':T.scale([5000,5000,1]),'bsdf':{'type':'diffuse','reflectance':{'type':'rgb','value':[.125,.124,.123]}}}
@@ -62,6 +76,17 @@ if 'studio' in sys.argv[6:]:
         panel=scene['light'+str(j)]
         panel['to_world']=T.look_at(origin=pos,target=[0,0,140],up=[0,0,1])@T.scale([w,h,1])
         panel['emitter']['radiance']['value']=list(power*np.array(tint))
+if shell_only:
+    elevation=float(sys.argv[7])*pi/180
+    target=np.array([0.,-3.4,222.7])
+    eye=target+160*np.array([sin(a)*cos(elevation),-cos(a)*cos(elevation),sin(elevation)])
+    scene['camera'].pop('fov_axis');scene['camera'].pop('fov')
+    scene['camera'].update(type='orthographic',to_world=T.look_at(origin=eye,target=target,up=[0,0,1])@T.scale([23,23,1]))
+    scene['env']['radiance']['value']=[.22,.23,.24]
+    if elevation < -pi/3:
+        # Light the inner wall from below without occluding the camera.
+        scene['light2']['to_world']=T.look_at(origin=[76,-30,132],target=target,up=[0,0,1])@T.scale([25,45,1])
+        scene['light2']['emitter']['radiance']['value']=[24,23,22]
 from denoise import filter_image
 img=mi.render(mi.load_dict(scene),spp=spp);c=filter_image(np.array(img))*.74
 c=np.clip((c*(2.51*c+.03))/(c*(2.43*c+.59)+.14),0,1)**(1/2.2)

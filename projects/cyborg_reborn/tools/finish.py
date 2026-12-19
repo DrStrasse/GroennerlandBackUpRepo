@@ -90,7 +90,7 @@ def bake():
         draw.line((sx,sy,sx+np.cos(a)*k,sy+np.sin(a)*k),int(rng.uniform(48,214)))
     scrape=np.array(scratch,dtype='f')/255
     impacts=chips+edge*1.62+np.clip((32-z)/41,0,.39)
-    # Exposed bead and the crease at the base of the pressed crown.
+    # Exposed bead; the shoulder is shaded by its geometry.
     c=np.clip(-(hy+4.1)/19.6,-1,1)
     # Recover the same elliptical rim parameter used by helmet.build.
     for _ in range(5):
@@ -128,8 +128,6 @@ def bake():
         # Dark return under the front shield; leave adjacent arm plates alone.
         bevel=(abs(x)<23)&(y<-13)&(z>171)&(z<180+abs(x)/23)
         paint[bevel]*=.69
-        crease=head&(abs(hz-222.54-.06*(hy+4.1))<.125)
-        paint[crease]*=.49
         paint+=logo[:,:,None]*(220-paint)
         paint+=wear*primer[:,:,None]*(np.array([95,78,61],dtype='f')-paint)
         paint+=wear*bare[:,:,None]*((153+15*grain)[:,:,None]-paint)
