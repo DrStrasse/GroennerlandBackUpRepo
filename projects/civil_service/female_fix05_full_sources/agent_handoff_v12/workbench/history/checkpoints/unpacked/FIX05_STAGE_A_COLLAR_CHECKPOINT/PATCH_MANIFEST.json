@@ -1,0 +1,753 @@
+{
+  "status": "STAGE_A_COLLAR_ONLY_NOT_FINISHED_FIX05",
+  "baseline_full_women_archive_sha256": "3394460f3b04fb9f081ef1b31d875e38283a198b5bc8aaf0b54b88a0e5838404",
+  "files": [
+    {
+      "file": "BODYGROUPS_ALL.csv",
+      "sha256": "a66065a16f506c871b98ad8668c190080b285d6c759d181a37015c87d7c72d4e",
+      "baseline_sha256": "affd1b67944bc744a33ca9c0b720390f29144f44c9b8a8d03eecbbe59bef39f5",
+      "payload": "payload/a66065a16f506c871b98ad8668c190080b285d6c759d181a37015c87d7c72d4e"
+    },
+    {
+      "file": "MODELS.json",
+      "sha256": "35aeedd13a1c131bef48910528f804390add49d889bcb13dd82723e49ea62aaf",
+      "baseline_sha256": "73b20cd3af0f0d2c70da31d156af89f8ba061d0e3f7913da8e9d6c5d3e03d523",
+      "payload": "payload/35aeedd13a1c131bef48910528f804390add49d889bcb13dd82723e49ea62aaf"
+    },
+    {
+      "file": "README.md",
+      "sha256": "39bc9a6878f6c7a239d978751017a7129c737269e480adc45bfbe287d779b4bb",
+      "baseline_sha256": "6d8b27a491e87361527dd5d1472f18601b0568307c879c338d772b5369338581",
+      "payload": "payload/39bc9a6878f6c7a239d978751017a7129c737269e480adc45bfbe287d779b4bb"
+    },
+    {
+      "file": "modelsrc/female_01/army/BODYGROUPS.json",
+      "sha256": "8d81da2e66dcd4ec7919f704720835ff0be34d2e7a2f037a877c639494ce81d0",
+      "baseline_sha256": "3730a459bcd8d94194c443e2eb5250fea8f60ce75499f7d87f869cb6736a1d1f",
+      "payload": "payload/8d81da2e66dcd4ec7919f704720835ff0be34d2e7a2f037a877c639494ce81d0"
+    },
+    {
+      "file": "modelsrc/female_01/army/civil_service_female_01_army.qc",
+      "sha256": "a3c682682489dab0868f308c7de4416c13fe5455622d7a5d49479b25b6d39106",
+      "baseline_sha256": "1bd3292f98c1d7705091c47d64d04219e80c0b238b92289e00656a89c67bfb84",
+      "payload": "payload/a3c682682489dab0868f308c7de4416c13fe5455622d7a5d49479b25b6d39106"
+    },
+    {
+      "file": "modelsrc/female_01/fg/BODYGROUPS.json",
+      "sha256": "e8a2c3270c5ddfba1c25e2f4a3d6551fa56ed4fb2e3782c8d5fd94cdd1fea7b8",
+      "baseline_sha256": "53ea1db40a10627d398cdf58b77b3f2f2525e8be2d340584d52584297cc5ca6e",
+      "payload": "payload/e8a2c3270c5ddfba1c25e2f4a3d6551fa56ed4fb2e3782c8d5fd94cdd1fea7b8"
+    },
+    {
+      "file": "modelsrc/female_01/fg/civil_service_female_01_fg.qc",
+      "sha256": "c02ba3bc82d0bc405c02f6227aad13408c9f0887d156f0687e587be0b516274e",
+      "baseline_sha256": "dd342bb20102499814dceb3d773e6c8f3eb7b76ed0e8cc954a475b20758008bd",
+      "payload": "payload/c02ba3bc82d0bc405c02f6227aad13408c9f0887d156f0687e587be0b516274e"
+    },
+    {
+      "file": "modelsrc/female_01/gestapo/BODYGROUPS.json",
+      "sha256": "37a39493cbf22d9e333e524cdbdfa4c5be8b844aa5a5f97ab85ad5c597d00c3f",
+      "baseline_sha256": "ef2656e49a6987939e47ca8741901c0a3d09baa3dcd1b098f384bdce4a4b970a",
+      "payload": "payload/37a39493cbf22d9e333e524cdbdfa4c5be8b844aa5a5f97ab85ad5c597d00c3f"
+    },
+    {
+      "file": "modelsrc/female_01/gestapo/civil_service_female_01_gestapo.qc",
+      "sha256": "c4325da12b50b4e968eaab560d2efa89f5bec07e5772479c179cad716f5db803",
+      "baseline_sha256": "52af22db6703d19d4c2510d6abac83d12792c041f952735b9ec4e599a1e77b94",
+      "payload": "payload/c4325da12b50b4e968eaab560d2efa89f5bec07e5772479c179cad716f5db803"
+    },
+    {
+      "file": "modelsrc/female_01/komitet/BODYGROUPS.json",
+      "sha256": "a96acc0b786e20cc7b5d338ae62b6225d16cdffc0da1ac9f98dec56328730d72",
+      "baseline_sha256": "d7e4f951598e8a7f7546ea132d4d19d8e3fe83eeaf7b5ea305625fa23e020ebd",
+      "payload": "payload/a96acc0b786e20cc7b5d338ae62b6225d16cdffc0da1ac9f98dec56328730d72"
+    },
+    {
+      "file": "modelsrc/female_01/komitet/civil_service_female_01_komitet.qc",
+      "sha256": "9817c4a1cf8b347a24a35bbc0182cbdca84ab57eaa0b0d63dda12199a787fdeb",
+      "baseline_sha256": "0fd37db664bd213a87d0e10440e0d919b0dc54cd28eb91ba568cff49ca313f98",
+      "payload": "payload/9817c4a1cf8b347a24a35bbc0182cbdca84ab57eaa0b0d63dda12199a787fdeb"
+    },
+    {
+      "file": "modelsrc/female_01/orpo/BODYGROUPS.json",
+      "sha256": "56bb52e175145b912818e97fd745b3eb7610f94f4f0c613144cb178c16d280c2",
+      "baseline_sha256": "78d49b92634a8a88de18146e3a93d1df347536610bf17b8db98204aec1d82c69",
+      "payload": "payload/56bb52e175145b912818e97fd745b3eb7610f94f4f0c613144cb178c16d280c2"
+    },
+    {
+      "file": "modelsrc/female_01/orpo/civil_service_female_01_orpo.qc",
+      "sha256": "55c69979981a168afc95b3eed4505057a1882bde3fbeebebae2d3bae4e63f452",
+      "baseline_sha256": "928679ad9398f6b68fdcd60bedbd5aa0c4ae44c189e6d46bbf946e2012ea47a2",
+      "payload": "payload/55c69979981a168afc95b3eed4505057a1882bde3fbeebebae2d3bae4e63f452"
+    },
+    {
+      "file": "modelsrc/female_02/army/BODYGROUPS.json",
+      "sha256": "c159b32ca8d3429d5798a152c356c95ddbc9c7e2f0d5799e1b2cea8b354bb973",
+      "baseline_sha256": "7d029a1f0af08dd3037fd1cd3035527d96b2a8d7635256a182c642fb3b318ba0",
+      "payload": "payload/c159b32ca8d3429d5798a152c356c95ddbc9c7e2f0d5799e1b2cea8b354bb973"
+    },
+    {
+      "file": "modelsrc/female_02/army/civil_service_female_02_army.qc",
+      "sha256": "f3af491a4d6b0c8b06f56db439ce104fdb19020c0883aded728dd40c7bf0b989",
+      "baseline_sha256": "10a18705f42fb080fff18be7cd180b402fe4eac3e8740a10b67989b31edf13c2",
+      "payload": "payload/f3af491a4d6b0c8b06f56db439ce104fdb19020c0883aded728dd40c7bf0b989"
+    },
+    {
+      "file": "modelsrc/female_02/fg/BODYGROUPS.json",
+      "sha256": "9edc3dbfe9f0b491681264dae065e27e4bf2a4770f4302ff998307dbaf440a6d",
+      "baseline_sha256": "16a25b02d939d63eb2dc03487729069f0720704acba71cee819f68bad8c423c1",
+      "payload": "payload/9edc3dbfe9f0b491681264dae065e27e4bf2a4770f4302ff998307dbaf440a6d"
+    },
+    {
+      "file": "modelsrc/female_02/fg/civil_service_female_02_fg.qc",
+      "sha256": "532535d8bf055e6717f31b559ace15b8a3568dc92f59a1c67f27d9f669c4976d",
+      "baseline_sha256": "93d8c6dcffc6fca0ffc11f9d1f1d4c087bdfeab3c9cab60cbbb83e5207b058cb",
+      "payload": "payload/532535d8bf055e6717f31b559ace15b8a3568dc92f59a1c67f27d9f669c4976d"
+    },
+    {
+      "file": "modelsrc/female_02/gestapo/BODYGROUPS.json",
+      "sha256": "1231b2d384e70654325fe98fc2027907e0058c6bb8278587f7983781a6cf2797",
+      "baseline_sha256": "dff0fb180a6a8b383cdc791e27a0132b8d2fe555daccb289f7002c72531f4a8d",
+      "payload": "payload/1231b2d384e70654325fe98fc2027907e0058c6bb8278587f7983781a6cf2797"
+    },
+    {
+      "file": "modelsrc/female_02/gestapo/civil_service_female_02_gestapo.qc",
+      "sha256": "1dcad284b23ba00620746dce9b7f004a8938a8bea87ea64bb1624d3e126e92ec",
+      "baseline_sha256": "8ca38d004862828fde26943260eb234f63cd9266e07817a1d2263cd7914b1c43",
+      "payload": "payload/1dcad284b23ba00620746dce9b7f004a8938a8bea87ea64bb1624d3e126e92ec"
+    },
+    {
+      "file": "modelsrc/female_02/komitet/BODYGROUPS.json",
+      "sha256": "bd938baaf92d8c3d18969acf98f6c9d501f79163cc1e8765c6b2ed88cd208b44",
+      "baseline_sha256": "7135f5984dc9d329b1421f96d9cc0c86b5bd5ca0ce85631717b9ec4d2c1eb185",
+      "payload": "payload/bd938baaf92d8c3d18969acf98f6c9d501f79163cc1e8765c6b2ed88cd208b44"
+    },
+    {
+      "file": "modelsrc/female_02/komitet/civil_service_female_02_komitet.qc",
+      "sha256": "c086fbf5dfb9899a4ebb2cd1943d07b0ba6e2352c02ddb81cd5de51d6c879b9b",
+      "baseline_sha256": "a256033b4b1bab0e9a536ba30e4d0310f6f6f9c34269de996231198374c7747a",
+      "payload": "payload/c086fbf5dfb9899a4ebb2cd1943d07b0ba6e2352c02ddb81cd5de51d6c879b9b"
+    },
+    {
+      "file": "modelsrc/female_02/orpo/BODYGROUPS.json",
+      "sha256": "310edafd7dba1f430e12247fa0af7758076cef2d556ddda890d2e44b96374193",
+      "baseline_sha256": "69cde736294db2cc9d211078cde9e0dcf2b7941075b33d38f238e81e30fbd1ad",
+      "payload": "payload/310edafd7dba1f430e12247fa0af7758076cef2d556ddda890d2e44b96374193"
+    },
+    {
+      "file": "modelsrc/female_02/orpo/civil_service_female_02_orpo.qc",
+      "sha256": "da79cf7b8cc84236fb63c33637382b739dc52983325483dbb98609fc441ac273",
+      "baseline_sha256": "a83004cf13da2ae90063cd6cd60558de26fb5cce371924a9486f7e91410ccfee",
+      "payload": "payload/da79cf7b8cc84236fb63c33637382b739dc52983325483dbb98609fc441ac273"
+    },
+    {
+      "file": "modelsrc/female_03/army/BODYGROUPS.json",
+      "sha256": "13c4c7de08180109a1072300bd786910606dff851028151218fc1360db19de55",
+      "baseline_sha256": "5b0bd48dd9fb2c6292c42d875401cb9929709e942fca5d56d84915000cbbd5aa",
+      "payload": "payload/13c4c7de08180109a1072300bd786910606dff851028151218fc1360db19de55"
+    },
+    {
+      "file": "modelsrc/female_03/army/civil_service_female_03_army.qc",
+      "sha256": "f4284302e919565109ec547acf952915211b9f453e298626d1310a5083d5d35d",
+      "baseline_sha256": "afe7530287fa05c3a7c04dac18b3495ec8e03444873dccbbcaa032c49f462569",
+      "payload": "payload/f4284302e919565109ec547acf952915211b9f453e298626d1310a5083d5d35d"
+    },
+    {
+      "file": "modelsrc/female_03/fg/BODYGROUPS.json",
+      "sha256": "e693cdd33f10629baaf09aecdb115b53cf38b8441a1974cfc1eea92675356499",
+      "baseline_sha256": "e7d9300d1eaca1d7b8692fe05478e3caf1e5a474f7acb05ad25a3e4222356dff",
+      "payload": "payload/e693cdd33f10629baaf09aecdb115b53cf38b8441a1974cfc1eea92675356499"
+    },
+    {
+      "file": "modelsrc/female_03/fg/civil_service_female_03_fg.qc",
+      "sha256": "4488e90eefbddc1e4303874b3b8c33dfff8c934f7cb9af6b10a084d1bc1a2f50",
+      "baseline_sha256": "0f7e71d0cbc778d927dc7f5392f24ec6404c2b36ba6d641bb5391ac99016845d",
+      "payload": "payload/4488e90eefbddc1e4303874b3b8c33dfff8c934f7cb9af6b10a084d1bc1a2f50"
+    },
+    {
+      "file": "modelsrc/female_03/gestapo/BODYGROUPS.json",
+      "sha256": "bf459ffaf5b70551b8e6343c195193764481da5de65be25255f9d29d4a2ab4b7",
+      "baseline_sha256": "84e8ebaad33a3e04c94e4ce56cf4a704ac384bbc0df65700d02a5ec114ca9063",
+      "payload": "payload/bf459ffaf5b70551b8e6343c195193764481da5de65be25255f9d29d4a2ab4b7"
+    },
+    {
+      "file": "modelsrc/female_03/gestapo/civil_service_female_03_gestapo.qc",
+      "sha256": "2fff55c18db5e697d2522c0b80cb5365c47975111f6d637dcf7418976a3bfd43",
+      "baseline_sha256": "0c2ae407693492272fec5c0c5469e47918c0d12da745d53bce3a040fc3afd5a2",
+      "payload": "payload/2fff55c18db5e697d2522c0b80cb5365c47975111f6d637dcf7418976a3bfd43"
+    },
+    {
+      "file": "modelsrc/female_03/komitet/BODYGROUPS.json",
+      "sha256": "115f86a634493af4037809e751523c784ba8dfa28ec87f564b087aaff08a6d0d",
+      "baseline_sha256": "d9fcc7416f269ee5c937b7efce2a4f37c17d2865575467579756604ccadb0cca",
+      "payload": "payload/115f86a634493af4037809e751523c784ba8dfa28ec87f564b087aaff08a6d0d"
+    },
+    {
+      "file": "modelsrc/female_03/komitet/civil_service_female_03_komitet.qc",
+      "sha256": "98cf4a1dd7c1dc276d8d8ec12b5db46e19880708d66c9fc429959413fcc46940",
+      "baseline_sha256": "8bdb5621ba1ccfc824a664d145943717a08c4311c7ca24e7d8c551f8fbe246fa",
+      "payload": "payload/98cf4a1dd7c1dc276d8d8ec12b5db46e19880708d66c9fc429959413fcc46940"
+    },
+    {
+      "file": "modelsrc/female_03/orpo/BODYGROUPS.json",
+      "sha256": "0efc833638b5229d0fa36f7a9189275bb6389b79458bda9e22c00587d506eb6a",
+      "baseline_sha256": "b10374701ce5ee76d0c16e1a59fd1603ba52c8484e1cd7516d2584dddd4ddd48",
+      "payload": "payload/0efc833638b5229d0fa36f7a9189275bb6389b79458bda9e22c00587d506eb6a"
+    },
+    {
+      "file": "modelsrc/female_03/orpo/civil_service_female_03_orpo.qc",
+      "sha256": "c6078060a1a612b686767bc94317cbaf5c0a3f564b996bb9149580d2c918e25a",
+      "baseline_sha256": "61cd802616a9b307ad4ec89137aedc85a40bcbc0cf95ccfec30156de2c9a4915",
+      "payload": "payload/c6078060a1a612b686767bc94317cbaf5c0a3f564b996bb9149580d2c918e25a"
+    },
+    {
+      "file": "modelsrc/female_04/army/BODYGROUPS.json",
+      "sha256": "5c54cde07b4f76cd5289a1feb10fb8598aa36011699d33ec9ebb57421eb9d24c",
+      "baseline_sha256": "2253caf0980870815582d2690e97eeabefae4b4c9caedab298ac3eb7949a2cc5",
+      "payload": "payload/5c54cde07b4f76cd5289a1feb10fb8598aa36011699d33ec9ebb57421eb9d24c"
+    },
+    {
+      "file": "modelsrc/female_04/army/civil_service_female_04_army.qc",
+      "sha256": "5f255130c4c01c03477588ff45d336d667236e13a00e9527dacb09c450753de7",
+      "baseline_sha256": "f4d1b01e255f400397a203258cbaa08386f7bd19674f10df0faf09c614ccc1c3",
+      "payload": "payload/5f255130c4c01c03477588ff45d336d667236e13a00e9527dacb09c450753de7"
+    },
+    {
+      "file": "modelsrc/female_04/fg/BODYGROUPS.json",
+      "sha256": "262f19e6283b3a7f01c8250c829287d5b8c4327e63affdb69084a77ae57dc73a",
+      "baseline_sha256": "20ba1f7b3c9a302b93c79e07dc4b0f8a68d95cb66456d1abd34c9c6ef5bf56b8",
+      "payload": "payload/262f19e6283b3a7f01c8250c829287d5b8c4327e63affdb69084a77ae57dc73a"
+    },
+    {
+      "file": "modelsrc/female_04/fg/civil_service_female_04_fg.qc",
+      "sha256": "a6bffef56bada462ffcefe0dc45ced9c8b8778fd89a1be980d48e5812e02d41e",
+      "baseline_sha256": "97e9865cad09cc314bbbeca30d696fbdfccebc149fc4828ec8f97c7f142e6258",
+      "payload": "payload/a6bffef56bada462ffcefe0dc45ced9c8b8778fd89a1be980d48e5812e02d41e"
+    },
+    {
+      "file": "modelsrc/female_04/gestapo/BODYGROUPS.json",
+      "sha256": "c902b87942933658b5977152e7ba4c51f390da3a9a8e52fc16fa602f39bc516e",
+      "baseline_sha256": "da1130e674cecd761cb3c12b54f1c902a203b95ee3c230e7a7d494be92c08f2b",
+      "payload": "payload/c902b87942933658b5977152e7ba4c51f390da3a9a8e52fc16fa602f39bc516e"
+    },
+    {
+      "file": "modelsrc/female_04/gestapo/civil_service_female_04_gestapo.qc",
+      "sha256": "38ebef83b2eeba0fc99c3f7ef310d7df1eefbf38ee6cd95e198aeae749260aa9",
+      "baseline_sha256": "9439acda67f7f057745176fd67c5714413170e30c2909f623b4551281b62b1dd",
+      "payload": "payload/38ebef83b2eeba0fc99c3f7ef310d7df1eefbf38ee6cd95e198aeae749260aa9"
+    },
+    {
+      "file": "modelsrc/female_04/komitet/BODYGROUPS.json",
+      "sha256": "0336415d7c332d83443c4e0d5d97b230f6c412a026ab559a43f68ee2a79dec31",
+      "baseline_sha256": "907ab89f1a983e7d5ea768cf7795cc335b5ed3fd95b4e548238f2817b9688199",
+      "payload": "payload/0336415d7c332d83443c4e0d5d97b230f6c412a026ab559a43f68ee2a79dec31"
+    },
+    {
+      "file": "modelsrc/female_04/komitet/civil_service_female_04_komitet.qc",
+      "sha256": "6b0187bc06b096e2b32ecda6b835ccc867fff2837a51430160a7a3b7cededa33",
+      "baseline_sha256": "9100de5b04b07ca196e36868480d92db7f738be9a8172bc8dddb17f64e429d42",
+      "payload": "payload/6b0187bc06b096e2b32ecda6b835ccc867fff2837a51430160a7a3b7cededa33"
+    },
+    {
+      "file": "modelsrc/female_04/orpo/BODYGROUPS.json",
+      "sha256": "137028f574c5352d62aadb7beca4719b2391c4841c9620e21a00a816f5b59e3b",
+      "baseline_sha256": "09226461cc7cbb338d957ea001a0b317ad9b125869c2565759d20641f1376b6d",
+      "payload": "payload/137028f574c5352d62aadb7beca4719b2391c4841c9620e21a00a816f5b59e3b"
+    },
+    {
+      "file": "modelsrc/female_04/orpo/civil_service_female_04_orpo.qc",
+      "sha256": "042e9ae66f349c3bf4b693abceab082d18e0254c8aa53959dc5bb810c8a13e96",
+      "baseline_sha256": "a34040bda98ceb15c186e5978efac9de0134994768ef0e57703c5f6db4041482",
+      "payload": "payload/042e9ae66f349c3bf4b693abceab082d18e0254c8aa53959dc5bb810c8a13e96"
+    },
+    {
+      "file": "modelsrc/female_06/army/BODYGROUPS.json",
+      "sha256": "5d780b578a61a0888c1abb18acd7a6e5389867691a30009af48f39fd74941e71",
+      "baseline_sha256": "2a70d1cfe08918772ac4cbd7e0136f7ee31830d168de89e489e34f27a31d604b",
+      "payload": "payload/5d780b578a61a0888c1abb18acd7a6e5389867691a30009af48f39fd74941e71"
+    },
+    {
+      "file": "modelsrc/female_06/army/civil_service_female_06_army.qc",
+      "sha256": "abf9fbd6b1ecf24d150cb9e6c57c272096032b38d2f27cf8d3ffcda9c78673cc",
+      "baseline_sha256": "8d5620cb2c17253f835a5e68778b07bcd368f05a4d08ec3886621d916801f55e",
+      "payload": "payload/abf9fbd6b1ecf24d150cb9e6c57c272096032b38d2f27cf8d3ffcda9c78673cc"
+    },
+    {
+      "file": "modelsrc/female_06/fg/BODYGROUPS.json",
+      "sha256": "e0e2bd9e1d5fdee9cd2020bb0f5027897a65bdc9305671681d7a02a6eb30a454",
+      "baseline_sha256": "d2feda54d5dfad07ad7fb84522f8a2c656c99a924efe4d8b11af97a457cbe204",
+      "payload": "payload/e0e2bd9e1d5fdee9cd2020bb0f5027897a65bdc9305671681d7a02a6eb30a454"
+    },
+    {
+      "file": "modelsrc/female_06/fg/civil_service_female_06_fg.qc",
+      "sha256": "5c31b6a26c295b9c8b5d8756dfe317898ee5bf4a7fe45ce490c08472b1688eca",
+      "baseline_sha256": "91adef6ce6f5ea52aded293d4f4bb9115c7d19ae3f3565b4943cebdfcf565ea7",
+      "payload": "payload/5c31b6a26c295b9c8b5d8756dfe317898ee5bf4a7fe45ce490c08472b1688eca"
+    },
+    {
+      "file": "modelsrc/female_06/gestapo/BODYGROUPS.json",
+      "sha256": "1a4dc85cf13789af2c9c80becaebcfd63e4ac9c9a3702cd61b4c2e92af373bef",
+      "baseline_sha256": "ebd5c17798027e39d32862d1ed10ba2b35d5b802a7e9091538f06240c0218dc6",
+      "payload": "payload/1a4dc85cf13789af2c9c80becaebcfd63e4ac9c9a3702cd61b4c2e92af373bef"
+    },
+    {
+      "file": "modelsrc/female_06/gestapo/civil_service_female_06_gestapo.qc",
+      "sha256": "f3ca16e04328e403e2c7224a4f9bb4ad850444f628c16175227733d63cfa9394",
+      "baseline_sha256": "8da205e4f04face4c5e90555048da006fea9bf954720578bd8559df9a6a25c9f",
+      "payload": "payload/f3ca16e04328e403e2c7224a4f9bb4ad850444f628c16175227733d63cfa9394"
+    },
+    {
+      "file": "modelsrc/female_06/komitet/BODYGROUPS.json",
+      "sha256": "16aa2d1c1f1c809dbcc58a039e91105557cbfb1691c6fc55d3afc62b1874b093",
+      "baseline_sha256": "65d70dc8c4a781d348d40ad44da003095c7a05bc03a6799c464a0876c536c50f",
+      "payload": "payload/16aa2d1c1f1c809dbcc58a039e91105557cbfb1691c6fc55d3afc62b1874b093"
+    },
+    {
+      "file": "modelsrc/female_06/komitet/civil_service_female_06_komitet.qc",
+      "sha256": "6bc9f25f807c3d11913ee5145531ba45cee7671046fe2210b0fe9914b6998638",
+      "baseline_sha256": "789cfa37a627678133f07ce31d763a5cdd5618cc6a9f1604d7684f2d71fd9fa6",
+      "payload": "payload/6bc9f25f807c3d11913ee5145531ba45cee7671046fe2210b0fe9914b6998638"
+    },
+    {
+      "file": "modelsrc/female_06/orpo/BODYGROUPS.json",
+      "sha256": "e3f93b5394e7a382dfc35e21eecd1f8b8d77a7c2f8b8a15480ddec99490b9055",
+      "baseline_sha256": "6179a27c9fe4e98a04e5753f315effd86a30e15fb6ec4a21e144a94365ac5092",
+      "payload": "payload/e3f93b5394e7a382dfc35e21eecd1f8b8d77a7c2f8b8a15480ddec99490b9055"
+    },
+    {
+      "file": "modelsrc/female_06/orpo/civil_service_female_06_orpo.qc",
+      "sha256": "d177193903d30735df1d7e2e71094a3da870b498103e68e12c10d0127a736bf1",
+      "baseline_sha256": "f8e98fdfcfcc50b90eb21533173f04393632ca03c3f26dc181982e11b6358e54",
+      "payload": "payload/d177193903d30735df1d7e2e71094a3da870b498103e68e12c10d0127a736bf1"
+    },
+    {
+      "file": "modelsrc/female_07/army/BODYGROUPS.json",
+      "sha256": "36e79b9e611b097e644aa8965aeaa1502558c1ae627d62d3a566e48e9eb4f60b",
+      "baseline_sha256": "65a5e0585b11c17cd2367ab2d9102af33a5147af4d5fce0125b5c8c5d4dde9cc",
+      "payload": "payload/36e79b9e611b097e644aa8965aeaa1502558c1ae627d62d3a566e48e9eb4f60b"
+    },
+    {
+      "file": "modelsrc/female_07/army/civil_service_female_07_army.qc",
+      "sha256": "50ac4b10c4ad30d325bac1f903dc1954876b08cc5d782abce1fe64a117ae6fda",
+      "baseline_sha256": "76dfa09d257e1d00a7a476da5f487cc47826e20478ab651f0aa7bd6b6182724b",
+      "payload": "payload/50ac4b10c4ad30d325bac1f903dc1954876b08cc5d782abce1fe64a117ae6fda"
+    },
+    {
+      "file": "modelsrc/female_07/fg/BODYGROUPS.json",
+      "sha256": "9293dfd7f7015e9362b035e12bb75485fa884dc943b1ab961653c597c5c06b47",
+      "baseline_sha256": "4f798f03877b35438e83c0e23ebcf78396659f74cb4e499b5a6ec89633b22f7f",
+      "payload": "payload/9293dfd7f7015e9362b035e12bb75485fa884dc943b1ab961653c597c5c06b47"
+    },
+    {
+      "file": "modelsrc/female_07/fg/civil_service_female_07_fg.qc",
+      "sha256": "62ab2ac58f74719eec8a82c8e2f51fbc65f6c1593ab5268cb67ecf98a1ca4ca5",
+      "baseline_sha256": "7c70d6be5b04026161fd38c550551ac0d174b6a9a3a397c9504235ad71bbc990",
+      "payload": "payload/62ab2ac58f74719eec8a82c8e2f51fbc65f6c1593ab5268cb67ecf98a1ca4ca5"
+    },
+    {
+      "file": "modelsrc/female_07/gestapo/BODYGROUPS.json",
+      "sha256": "b6b481e17e7044bf63b2d7ed407a198bb7f2c9eba18d8682ef37e04dbca2660c",
+      "baseline_sha256": "e7808aa66e53e34c4d5c16f11a503ed51ce9a8ab132519b7ab6815bd45e6d41a",
+      "payload": "payload/b6b481e17e7044bf63b2d7ed407a198bb7f2c9eba18d8682ef37e04dbca2660c"
+    },
+    {
+      "file": "modelsrc/female_07/gestapo/civil_service_female_07_gestapo.qc",
+      "sha256": "889d7511a8786f2c82cd173540855f87b4826efb84f4bdcf7ca7a77ead52262f",
+      "baseline_sha256": "a1da03d077e089c994f0413339338a7a91099c53e5b40b5bbb54afcaeb48581c",
+      "payload": "payload/889d7511a8786f2c82cd173540855f87b4826efb84f4bdcf7ca7a77ead52262f"
+    },
+    {
+      "file": "modelsrc/female_07/komitet/BODYGROUPS.json",
+      "sha256": "3d7e2660183fa54fc3f4dd1fbbe81958ab567c211001c4322a19a0a7b80a2dea",
+      "baseline_sha256": "9145e46c8ba32418c437a33a54feccef135b62f062b05df2e6c8f7079cdbecd8",
+      "payload": "payload/3d7e2660183fa54fc3f4dd1fbbe81958ab567c211001c4322a19a0a7b80a2dea"
+    },
+    {
+      "file": "modelsrc/female_07/komitet/civil_service_female_07_komitet.qc",
+      "sha256": "d733ab373f17662079bdb7a3b947cb54ea5b9af8376c2ec244560b46058073d8",
+      "baseline_sha256": "6bf9f38ebeb05b6510dad38e531490fbce5b1b9a30ad9e77158b6a3d0f23c8f2",
+      "payload": "payload/d733ab373f17662079bdb7a3b947cb54ea5b9af8376c2ec244560b46058073d8"
+    },
+    {
+      "file": "modelsrc/female_07/orpo/BODYGROUPS.json",
+      "sha256": "77822abda6c5c73a00f3dcc1ed472120a93aaf644d656c9c3cefb7de01c22707",
+      "baseline_sha256": "7d54116e4ecca69238aee9c8f744fb1e2e284e9ff3ca46be47713e5af6837906",
+      "payload": "payload/77822abda6c5c73a00f3dcc1ed472120a93aaf644d656c9c3cefb7de01c22707"
+    },
+    {
+      "file": "modelsrc/female_07/orpo/civil_service_female_07_orpo.qc",
+      "sha256": "ee0e5a6e39021a9ae5855875b08de58ebbf5f39a2e53369f9dafa7e888d184bc",
+      "baseline_sha256": "b08f036432af86bd4cad330995e01890e107c45bbe6773ba9f5a1173347c3254",
+      "payload": "payload/ee0e5a6e39021a9ae5855875b08de58ebbf5f39a2e53369f9dafa7e888d184bc"
+    },
+    {
+      "file": "modelsrc/female_fang/army/BODYGROUPS.json",
+      "sha256": "1ecb052002433f38348dd35cc4d16cb3141ff1adc8f14bcfaf2581167b03f4f3",
+      "baseline_sha256": "5f8f94ef015080a23e06118c5937797c6a7f63bc87ca1dc1699a18e666ab8dd3",
+      "payload": "payload/1ecb052002433f38348dd35cc4d16cb3141ff1adc8f14bcfaf2581167b03f4f3"
+    },
+    {
+      "file": "modelsrc/female_fang/army/civil_service_female_fang_army.qc",
+      "sha256": "b8721a92a31c4687e5736bf4b13273e01a6f3f477d69024f0cc572ebfd302c07",
+      "baseline_sha256": "2ba5b8874f130bef59e1f2a5f4b6fe0401f605809561975aedff6e280c6b6024",
+      "payload": "payload/b8721a92a31c4687e5736bf4b13273e01a6f3f477d69024f0cc572ebfd302c07"
+    },
+    {
+      "file": "modelsrc/female_fang/fg/BODYGROUPS.json",
+      "sha256": "4984aa01764d4cba41ea55cb3a670306d7f8c80b1b3f84be5a88d61eb9815c68",
+      "baseline_sha256": "43bd9ce3d81a6468e18a949bf434bdb8616d6d9c14f7275296a3d8747e9b358a",
+      "payload": "payload/4984aa01764d4cba41ea55cb3a670306d7f8c80b1b3f84be5a88d61eb9815c68"
+    },
+    {
+      "file": "modelsrc/female_fang/fg/civil_service_female_fang_fg.qc",
+      "sha256": "18e449f89d7b1242090440f6482a8cd74e533c01b5763e4743d55765da172987",
+      "baseline_sha256": "87770734fe20a01842441b450d2d04fc69f7b524c1f3bf7b7870bd5d0f2cde07",
+      "payload": "payload/18e449f89d7b1242090440f6482a8cd74e533c01b5763e4743d55765da172987"
+    },
+    {
+      "file": "modelsrc/female_fang/gestapo/BODYGROUPS.json",
+      "sha256": "903a395cd07b7506e25fcec767d76ef058e7f736cc53fadabce644c0cd0d69a6",
+      "baseline_sha256": "16d464d026766eba2f0b5fbbf5205b95e743583088474a86710fc5957d6c99c0",
+      "payload": "payload/903a395cd07b7506e25fcec767d76ef058e7f736cc53fadabce644c0cd0d69a6"
+    },
+    {
+      "file": "modelsrc/female_fang/gestapo/civil_service_female_fang_gestapo.qc",
+      "sha256": "36603c69a8ac06981c9663c25efed22f1a599bdf3440dace5389ff97574308e9",
+      "baseline_sha256": "8185fba366ca3ae2281222c795c4d9824717a10c201322bb754ee6b978b4b7e6",
+      "payload": "payload/36603c69a8ac06981c9663c25efed22f1a599bdf3440dace5389ff97574308e9"
+    },
+    {
+      "file": "modelsrc/female_fang/komitet/BODYGROUPS.json",
+      "sha256": "075ae23a7176b3cd33733e08f51c94c9bdffbc34f068f6649278e0276ace8648",
+      "baseline_sha256": "c3ae6b602aae7d4a86253d0c5c6fb497dbf0fd051009de9d8344c29d7a681576",
+      "payload": "payload/075ae23a7176b3cd33733e08f51c94c9bdffbc34f068f6649278e0276ace8648"
+    },
+    {
+      "file": "modelsrc/female_fang/komitet/civil_service_female_fang_komitet.qc",
+      "sha256": "84db0ba8f3804c0922cf1ee4f87a96c2ddae36ed4b1b0ea69f3e4c3e6d14c6eb",
+      "baseline_sha256": "80fec1e1c010ff933bcaf1dabf48c9de98b5b0b6fd0925df9b0312bc77db1114",
+      "payload": "payload/84db0ba8f3804c0922cf1ee4f87a96c2ddae36ed4b1b0ea69f3e4c3e6d14c6eb"
+    },
+    {
+      "file": "modelsrc/female_fang/orpo/BODYGROUPS.json",
+      "sha256": "f791337285b55cff42109e13550f54c3be033ab8bc091b8627a497e786b6b2f1",
+      "baseline_sha256": "d24ade71cc4f1316816dbe20891bb79b7b71cd554da6c2e3c4802ded9373477e",
+      "payload": "payload/f791337285b55cff42109e13550f54c3be033ab8bc091b8627a497e786b6b2f1"
+    },
+    {
+      "file": "modelsrc/female_fang/orpo/civil_service_female_fang_orpo.qc",
+      "sha256": "bfe4e0b757048cb3c2672391ac60d646927adbe7a8c724c25620952f1421123a",
+      "baseline_sha256": "95977f4b19dddbbdfa6434ad7540dd76d5ce687b5c0245bc90f4bba545a572e4",
+      "payload": "payload/bfe4e0b757048cb3c2672391ac60d646927adbe7a8c724c25620952f1421123a"
+    },
+    {
+      "file": "modelsrc/female_hawke/army/BODYGROUPS.json",
+      "sha256": "e358126199177047098ea1f88ed388ccd6b7bd6e9f6239aa758147cb22562308",
+      "baseline_sha256": "1ea8be25b5f8fe3fad7420e4eb1c79e644d868d64ef1d317437140ec3f1eb0b3",
+      "payload": "payload/e358126199177047098ea1f88ed388ccd6b7bd6e9f6239aa758147cb22562308"
+    },
+    {
+      "file": "modelsrc/female_hawke/army/civil_service_female_hawke_army.qc",
+      "sha256": "4ce191a4cf0e4f866ec00747c9e9a38f283e0039c75f9edef435a02b8ac6f7f8",
+      "baseline_sha256": "d690fcc7676eaff0517530d52c9a44f13b3e1f3b96c5cdf53ef0506dba94cdbb",
+      "payload": "payload/4ce191a4cf0e4f866ec00747c9e9a38f283e0039c75f9edef435a02b8ac6f7f8"
+    },
+    {
+      "file": "modelsrc/female_hawke/fg/BODYGROUPS.json",
+      "sha256": "b3a41cff2af1d2c37258ab6aea627121f66636ebae2f6a898279037eab357015",
+      "baseline_sha256": "bcf97048f59f348f37bb370ccd7fc78a36e2f8ce8ae948d1c92faab9d3c49073",
+      "payload": "payload/b3a41cff2af1d2c37258ab6aea627121f66636ebae2f6a898279037eab357015"
+    },
+    {
+      "file": "modelsrc/female_hawke/fg/civil_service_female_hawke_fg.qc",
+      "sha256": "cc1c668ca13d580219f3aed07ca5960700295ac2b52ad087cb61f2664aeb88ac",
+      "baseline_sha256": "2c27694a128401dbaff97bc5eca8e9aa9c3385c4c72550437661c56a0dff3862",
+      "payload": "payload/cc1c668ca13d580219f3aed07ca5960700295ac2b52ad087cb61f2664aeb88ac"
+    },
+    {
+      "file": "modelsrc/female_hawke/gestapo/BODYGROUPS.json",
+      "sha256": "41d77ff26d4b344d51a5d2c8a7cd57bc5e4e54dad3e5dc626d4eccfd9c8b2c80",
+      "baseline_sha256": "d0ab4117418bec67d5140099b375cfaa7bfdc2766961c774efcd4cc2ad5754c3",
+      "payload": "payload/41d77ff26d4b344d51a5d2c8a7cd57bc5e4e54dad3e5dc626d4eccfd9c8b2c80"
+    },
+    {
+      "file": "modelsrc/female_hawke/gestapo/civil_service_female_hawke_gestapo.qc",
+      "sha256": "77ca66f4590950c4919eaf3f3cc8d2e3a9e65cb024e5cd6e51bc4bcfcf74d222",
+      "baseline_sha256": "6eb1aa45c5d5bad78f98aafb9589d1c194ddd738bceb5749578643cf37bc1bbf",
+      "payload": "payload/77ca66f4590950c4919eaf3f3cc8d2e3a9e65cb024e5cd6e51bc4bcfcf74d222"
+    },
+    {
+      "file": "modelsrc/female_hawke/komitet/BODYGROUPS.json",
+      "sha256": "a0086f877b37a5fc124182e24fa277b840dd55ccede680f68b407ef08fe930bf",
+      "baseline_sha256": "fae6c9d37060b5422208d305cc1af1d7657619b0b054fd21173db3b611133a27",
+      "payload": "payload/a0086f877b37a5fc124182e24fa277b840dd55ccede680f68b407ef08fe930bf"
+    },
+    {
+      "file": "modelsrc/female_hawke/komitet/civil_service_female_hawke_komitet.qc",
+      "sha256": "3af351a9ebfebe0e93e67c5298ecf740e08e7c9ee18d846626bc38a73f04065e",
+      "baseline_sha256": "2d21dbb66a90702c70d2029ac674434d5c4f018fa0db414881998582348bb196",
+      "payload": "payload/3af351a9ebfebe0e93e67c5298ecf740e08e7c9ee18d846626bc38a73f04065e"
+    },
+    {
+      "file": "modelsrc/female_hawke/orpo/BODYGROUPS.json",
+      "sha256": "3c83f5566eb35e86745f124dcbd539b4f6100baa4cf235a037d4350993b582e1",
+      "baseline_sha256": "39bc9021c8c415f8724f3e1140df72503bd6bffde6e3f13498ec290b0960fab2",
+      "payload": "payload/3c83f5566eb35e86745f124dcbd539b4f6100baa4cf235a037d4350993b582e1"
+    },
+    {
+      "file": "modelsrc/female_hawke/orpo/civil_service_female_hawke_orpo.qc",
+      "sha256": "2dc05f822489009a963e3da342ed760faba02f5ca9126a12dced9f34d84a6460",
+      "baseline_sha256": "3283bcce694d67d3b317cafbacf2322334897a7cb9ac8e9f2ea2c3067bf533a0",
+      "payload": "payload/2dc05f822489009a963e3da342ed760faba02f5ca9126a12dced9f34d84a6460"
+    },
+    {
+      "file": "modelsrc/female_rochelle/army/BODYGROUPS.json",
+      "sha256": "6ce79d3b70555d9bc4d685d34af2cde61091d3603a98b4e9c659e0c895b530b4",
+      "baseline_sha256": "03ff5cef77b969dabbec1220ae157a05f9760c57e465b03e2fa50b413efe489f",
+      "payload": "payload/6ce79d3b70555d9bc4d685d34af2cde61091d3603a98b4e9c659e0c895b530b4"
+    },
+    {
+      "file": "modelsrc/female_rochelle/army/civil_service_female_rochelle_army.qc",
+      "sha256": "6058bb1c4348842ef9e924395142870e9ae66ab0974b4597f7b99153afeb0742",
+      "baseline_sha256": "2bb94343a5a61813689f91bd4153ef8fd613f831cfa9cf684557d7b9e5b3629d",
+      "payload": "payload/6058bb1c4348842ef9e924395142870e9ae66ab0974b4597f7b99153afeb0742"
+    },
+    {
+      "file": "modelsrc/female_rochelle/fg/BODYGROUPS.json",
+      "sha256": "dfde0b96034f015a393b739a7804a414a846a73ee902e0b3a236f950f7e7a240",
+      "baseline_sha256": "dc9ca958df3058bc921b05d184bba7b58e2716e0778295ac96ef479d6d63fab8",
+      "payload": "payload/dfde0b96034f015a393b739a7804a414a846a73ee902e0b3a236f950f7e7a240"
+    },
+    {
+      "file": "modelsrc/female_rochelle/fg/civil_service_female_rochelle_fg.qc",
+      "sha256": "bebe7a20586606d6f347402a67e5c0add0cd769839dd8d1f5109824e7210f967",
+      "baseline_sha256": "8725b3c305d88c46b133da5a505b830bafb5ebe79882817dd205b2eebca90ad4",
+      "payload": "payload/bebe7a20586606d6f347402a67e5c0add0cd769839dd8d1f5109824e7210f967"
+    },
+    {
+      "file": "modelsrc/female_rochelle/gestapo/BODYGROUPS.json",
+      "sha256": "c1dacb394a9d6b418eb8170e1b08a534d13321fca73fd57101d694ead6a99564",
+      "baseline_sha256": "ba0ca5c462e4b2d6b30b34f1cc8e5e7d975701bc4ecc1cf0e86a22b5c2adef6b",
+      "payload": "payload/c1dacb394a9d6b418eb8170e1b08a534d13321fca73fd57101d694ead6a99564"
+    },
+    {
+      "file": "modelsrc/female_rochelle/gestapo/civil_service_female_rochelle_gestapo.qc",
+      "sha256": "229c5cbd3647da490d6821e26c31bf282a57a0f5f0edcaf85173d79cc422eab9",
+      "baseline_sha256": "54daa076cfb0c3ac2aca2ee23a3608605f86f34f982a4057468c40e66db089f9",
+      "payload": "payload/229c5cbd3647da490d6821e26c31bf282a57a0f5f0edcaf85173d79cc422eab9"
+    },
+    {
+      "file": "modelsrc/female_rochelle/komitet/BODYGROUPS.json",
+      "sha256": "56b9fccc7f29d5300cc28916158320eb15376969729ab801d42265158caac9f7",
+      "baseline_sha256": "075f85fb9bb606e5e138689b94936f5f7d04384feadfdb9d92ca46c25e60fa1d",
+      "payload": "payload/56b9fccc7f29d5300cc28916158320eb15376969729ab801d42265158caac9f7"
+    },
+    {
+      "file": "modelsrc/female_rochelle/komitet/civil_service_female_rochelle_komitet.qc",
+      "sha256": "ca1fef460e571d30536dc999aadb467844d4088f56d5d24f740c968e5c7979ce",
+      "baseline_sha256": "5a7bf6a9b66e6f3eecaf5bdb5cafc2f392ee8b2cd249ac34e9a5e73d2cb29201",
+      "payload": "payload/ca1fef460e571d30536dc999aadb467844d4088f56d5d24f740c968e5c7979ce"
+    },
+    {
+      "file": "modelsrc/female_rochelle/orpo/BODYGROUPS.json",
+      "sha256": "d8e9a1c2c0ce053ff26ac9c625ccf78b650768a6ac5c211ba9f9049404534069",
+      "baseline_sha256": "f0a652f089aa47f7612fb5da5e557b9f44d43d9c97bb75ac3a45d1710d69cfb9",
+      "payload": "payload/d8e9a1c2c0ce053ff26ac9c625ccf78b650768a6ac5c211ba9f9049404534069"
+    },
+    {
+      "file": "modelsrc/female_rochelle/orpo/civil_service_female_rochelle_orpo.qc",
+      "sha256": "f14d7ae423eebedddbae006b0da5f083f371c864715f934c27bc745f456828d5",
+      "baseline_sha256": "da135373508ca62cb9b8ce495c99b2d70242b0a05aa8d7f36619e9f8ec6cdf5b",
+      "payload": "payload/f14d7ae423eebedddbae006b0da5f083f371c864715f934c27bc745f456828d5"
+    },
+    {
+      "file": "modelsrc/female_wraith/army/BODYGROUPS.json",
+      "sha256": "3bc91f3c01f0641c4eb25ef12b6e157620229dc1b491eeeca01d02b9cc490bbf",
+      "baseline_sha256": "89e0edd2b3aca56673ef892186a7a2ad9845c212fa4496c2070fa2d3310f9c09",
+      "payload": "payload/3bc91f3c01f0641c4eb25ef12b6e157620229dc1b491eeeca01d02b9cc490bbf"
+    },
+    {
+      "file": "modelsrc/female_wraith/army/civil_service_female_wraith_army.qc",
+      "sha256": "63580e8481f0933391de2d751a6b845c123bdbda1c1f88277ab02cefcf8724ef",
+      "baseline_sha256": "15f099fb4ed8fe262ed56a5853e3cbec188cd5e99ac23e61a348782531021c75",
+      "payload": "payload/63580e8481f0933391de2d751a6b845c123bdbda1c1f88277ab02cefcf8724ef"
+    },
+    {
+      "file": "modelsrc/female_wraith/fg/BODYGROUPS.json",
+      "sha256": "09a7ef990bf088a0ba2d4ca6737d69c7a1b87d4fef3d8de7a0faa3dc763b234c",
+      "baseline_sha256": "b6ebd8dad6b00ac824724439e9e8653516867f278a5bbbd602dfc801e1f93811",
+      "payload": "payload/09a7ef990bf088a0ba2d4ca6737d69c7a1b87d4fef3d8de7a0faa3dc763b234c"
+    },
+    {
+      "file": "modelsrc/female_wraith/fg/civil_service_female_wraith_fg.qc",
+      "sha256": "be2e78f760532b5f41561fb71bb241f059ce778981186c123ee5031de0d5ea8f",
+      "baseline_sha256": "38c24c27f841db6a25a3837eb6c4d693563b13aabc1bed0730af829c60bf68f4",
+      "payload": "payload/be2e78f760532b5f41561fb71bb241f059ce778981186c123ee5031de0d5ea8f"
+    },
+    {
+      "file": "modelsrc/female_wraith/gestapo/BODYGROUPS.json",
+      "sha256": "462ffe891548d5b7282be4d4f7f17064052fc5e9d858eba6ae727d7feffe5ac2",
+      "baseline_sha256": "225736eac0e864764b67d758b6c74061957e9e07f0e8fc2fab40731392b52d11",
+      "payload": "payload/462ffe891548d5b7282be4d4f7f17064052fc5e9d858eba6ae727d7feffe5ac2"
+    },
+    {
+      "file": "modelsrc/female_wraith/gestapo/civil_service_female_wraith_gestapo.qc",
+      "sha256": "d3ca5cd0c916c7c6a24caa7de306496a1a146be8f8977e268f6f58d7c90bd237",
+      "baseline_sha256": "6b0abe109fe99d369cf692912fee6bce732fbb5ce9a5ccd1a5fd9ccdaf04f5a2",
+      "payload": "payload/d3ca5cd0c916c7c6a24caa7de306496a1a146be8f8977e268f6f58d7c90bd237"
+    },
+    {
+      "file": "modelsrc/female_wraith/komitet/BODYGROUPS.json",
+      "sha256": "cc0b00d9bff07ea83ab290ba7095b3abac752082649b475f397e6ceffb010dfb",
+      "baseline_sha256": "e7ab4dc830e1a1854f76e23e83d3b30cf6fb67f32612298bb47dd143b1d1812a",
+      "payload": "payload/cc0b00d9bff07ea83ab290ba7095b3abac752082649b475f397e6ceffb010dfb"
+    },
+    {
+      "file": "modelsrc/female_wraith/komitet/civil_service_female_wraith_komitet.qc",
+      "sha256": "9b91f16cf405e4e0fbbd95e86cc3c1da8ebb0861658a4e3ae3a741a70b2f0bca",
+      "baseline_sha256": "313f37adc319d4e54272024e518a283699d2c02b9fea80948599b1bca2a7d42d",
+      "payload": "payload/9b91f16cf405e4e0fbbd95e86cc3c1da8ebb0861658a4e3ae3a741a70b2f0bca"
+    },
+    {
+      "file": "modelsrc/female_wraith/orpo/BODYGROUPS.json",
+      "sha256": "2ca99e32fab5662f464316cdc564687bc405e0a461e7e57ff2d856c0c9c4282b",
+      "baseline_sha256": "49dce25516c655e87f560e443e0218409dcef3595b6f423296c570415860d43b",
+      "payload": "payload/2ca99e32fab5662f464316cdc564687bc405e0a461e7e57ff2d856c0c9c4282b"
+    },
+    {
+      "file": "modelsrc/female_wraith/orpo/civil_service_female_wraith_orpo.qc",
+      "sha256": "08e1944db2d873ab913e809bf5a841da2a93bb5d49883c6348f220557f1a55d8",
+      "baseline_sha256": "5186217a2d703c859c828d8c9138414b03f38f54f49ebcc0df94d9dc59d9fe93",
+      "payload": "payload/08e1944db2d873ab913e809bf5a841da2a93bb5d49883c6348f220557f1a55d8"
+    },
+    {
+      "file": "modelsrc/female_zoey/army/BODYGROUPS.json",
+      "sha256": "f84d6b0ffb99cadbdcab52f6d87f4cdc693842f061f424f15951996c039b6cac",
+      "baseline_sha256": "4583844034d897d1e639640aca0eaddd1df4d5b2cc3fa6a5f60ad603094783ea",
+      "payload": "payload/f84d6b0ffb99cadbdcab52f6d87f4cdc693842f061f424f15951996c039b6cac"
+    },
+    {
+      "file": "modelsrc/female_zoey/army/civil_service_female_zoey_army.qc",
+      "sha256": "78a27d8d3d8b98f9045c6fdf1e151572770e7f95bf444f7615b002bec3352577",
+      "baseline_sha256": "32dd16f05a03d7a15a6e1b0d0fd4e2170862126d3f92fdf8ffb226f044c91119",
+      "payload": "payload/78a27d8d3d8b98f9045c6fdf1e151572770e7f95bf444f7615b002bec3352577"
+    },
+    {
+      "file": "modelsrc/female_zoey/fg/BODYGROUPS.json",
+      "sha256": "0b16b207e75cfa69196ebde39f256d4c3df91804645b096dde9b0b3e807e9f2e",
+      "baseline_sha256": "204923c3d56806aa2f58f9ad07c454c01fb76e890882e34b1a9945da74f5e201",
+      "payload": "payload/0b16b207e75cfa69196ebde39f256d4c3df91804645b096dde9b0b3e807e9f2e"
+    },
+    {
+      "file": "modelsrc/female_zoey/fg/civil_service_female_zoey_fg.qc",
+      "sha256": "be752cd12c02856d5d339461964c6ca53ac2cfcc19bd6f5651b6260ca2a36670",
+      "baseline_sha256": "0fd42dd5319c1cba1514cdd49fb2a0ef172d7aa8d8183599f38feefe7c9a76b5",
+      "payload": "payload/be752cd12c02856d5d339461964c6ca53ac2cfcc19bd6f5651b6260ca2a36670"
+    },
+    {
+      "file": "modelsrc/female_zoey/gestapo/BODYGROUPS.json",
+      "sha256": "1fdc43780055c7e136e39f1ff76ac49804fa83d261952fd2edf6a3ee2a3ca088",
+      "baseline_sha256": "1e27661374ced9600fdb6e8e9ec015b285eca3d074ee6711784ec8820730366e",
+      "payload": "payload/1fdc43780055c7e136e39f1ff76ac49804fa83d261952fd2edf6a3ee2a3ca088"
+    },
+    {
+      "file": "modelsrc/female_zoey/gestapo/civil_service_female_zoey_gestapo.qc",
+      "sha256": "638d6e898510ce553b0215b0a8f81d247f05c9abd57cbfcec2ea9577c4978a68",
+      "baseline_sha256": "201e02ca62f6377406683bf77d1db0f37536aa0a0660c2de4fcb3f1737fd18e1",
+      "payload": "payload/638d6e898510ce553b0215b0a8f81d247f05c9abd57cbfcec2ea9577c4978a68"
+    },
+    {
+      "file": "modelsrc/female_zoey/komitet/BODYGROUPS.json",
+      "sha256": "f85991f37f23459feb5674983f6330ce59e9abbe96c661e3e2c60db564bb88ad",
+      "baseline_sha256": "5ce27a3ad39e70b407080affae363d24164e7bd0ec1de82369d090b709c1fec5",
+      "payload": "payload/f85991f37f23459feb5674983f6330ce59e9abbe96c661e3e2c60db564bb88ad"
+    },
+    {
+      "file": "modelsrc/female_zoey/komitet/civil_service_female_zoey_komitet.qc",
+      "sha256": "b750e1eff2b29d672f6f236f8dc102dae11ead620d465a07ff67a6e70d9b3a36",
+      "baseline_sha256": "39a8fab7e94f4fca4006245e0d5161818026f8b8e8c3c06eae343e9ec7f27ab2",
+      "payload": "payload/b750e1eff2b29d672f6f236f8dc102dae11ead620d465a07ff67a6e70d9b3a36"
+    },
+    {
+      "file": "modelsrc/female_zoey/orpo/BODYGROUPS.json",
+      "sha256": "dbd58711767c1c304a6d572197a7f68e384b26319dd34ec5ccfb04f229cfddb9",
+      "baseline_sha256": "35dd34fd6a56e80209058a9334ecdfd00501537d354fed71d93488d053f37327",
+      "payload": "payload/dbd58711767c1c304a6d572197a7f68e384b26319dd34ec5ccfb04f229cfddb9"
+    },
+    {
+      "file": "modelsrc/female_zoey/orpo/civil_service_female_zoey_orpo.qc",
+      "sha256": "5d929f7bc72fd2397e838ec28b65d0c4a6b03ffc0b7966d1c85cb839c21ccb35",
+      "baseline_sha256": "8bf6289e3eb8016ce1286ecce7dca3c814c8a70258d30771d0f8a003ee1003d3",
+      "payload": "payload/5d929f7bc72fd2397e838ec28b65d0c4a6b03ffc0b7966d1c85cb839c21ccb35"
+    },
+    {
+      "file": "reference/FIX04_README.md",
+      "sha256": "6d8b27a491e87361527dd5d1472f18601b0568307c879c338d772b5369338581",
+      "baseline_sha256": null,
+      "payload": "payload/6d8b27a491e87361527dd5d1472f18601b0568307c879c338d772b5369338581"
+    },
+    {
+      "file": "FILES_SHA256.json",
+      "sha256": "db9abce03bd3cafebd99c37f565ce2b05723a40e7849180a99f737955814560c",
+      "baseline_sha256": "e9f964d3c746e90b847a077b47c51500c87a9a0f3b77958253f6666d2fc63472",
+      "payload": "payload/db9abce03bd3cafebd99c37f565ce2b05723a40e7849180a99f737955814560c"
+    }
+  ],
+  "delete": [
+    "modelsrc/female_01/army/native_f_collar_badges.smd",
+    "modelsrc/female_01/fg/native_f_collar_badges.smd",
+    "modelsrc/female_01/gestapo/native_f_collar_badges.smd",
+    "modelsrc/female_01/komitet/native_f_collar_badges.smd",
+    "modelsrc/female_01/orpo/native_f_collar_badges.smd",
+    "modelsrc/female_02/army/native_f_collar_badges.smd",
+    "modelsrc/female_02/fg/native_f_collar_badges.smd",
+    "modelsrc/female_02/gestapo/native_f_collar_badges.smd",
+    "modelsrc/female_02/komitet/native_f_collar_badges.smd",
+    "modelsrc/female_02/orpo/native_f_collar_badges.smd",
+    "modelsrc/female_03/army/native_f_collar_badges.smd",
+    "modelsrc/female_03/fg/native_f_collar_badges.smd",
+    "modelsrc/female_03/gestapo/native_f_collar_badges.smd",
+    "modelsrc/female_03/komitet/native_f_collar_badges.smd",
+    "modelsrc/female_03/orpo/native_f_collar_badges.smd",
+    "modelsrc/female_04/army/native_f_collar_badges.smd",
+    "modelsrc/female_04/fg/native_f_collar_badges.smd",
+    "modelsrc/female_04/gestapo/native_f_collar_badges.smd",
+    "modelsrc/female_04/komitet/native_f_collar_badges.smd",
+    "modelsrc/female_04/orpo/native_f_collar_badges.smd",
+    "modelsrc/female_06/army/native_f_collar_badges.smd",
+    "modelsrc/female_06/fg/native_f_collar_badges.smd",
+    "modelsrc/female_06/gestapo/native_f_collar_badges.smd",
+    "modelsrc/female_06/komitet/native_f_collar_badges.smd",
+    "modelsrc/female_06/orpo/native_f_collar_badges.smd",
+    "modelsrc/female_07/army/native_f_collar_badges.smd",
+    "modelsrc/female_07/fg/native_f_collar_badges.smd",
+    "modelsrc/female_07/gestapo/native_f_collar_badges.smd",
+    "modelsrc/female_07/komitet/native_f_collar_badges.smd",
+    "modelsrc/female_07/orpo/native_f_collar_badges.smd",
+    "modelsrc/female_fang/army/native_f_collar_badges.smd",
+    "modelsrc/female_fang/fg/native_f_collar_badges.smd",
+    "modelsrc/female_fang/gestapo/native_f_collar_badges.smd",
+    "modelsrc/female_fang/komitet/native_f_collar_badges.smd",
+    "modelsrc/female_fang/orpo/native_f_collar_badges.smd",
+    "modelsrc/female_hawke/army/native_f_collar_badges.smd",
+    "modelsrc/female_hawke/fg/native_f_collar_badges.smd",
+    "modelsrc/female_hawke/gestapo/native_f_collar_badges.smd",
+    "modelsrc/female_hawke/komitet/native_f_collar_badges.smd",
+    "modelsrc/female_hawke/orpo/native_f_collar_badges.smd",
+    "modelsrc/female_rochelle/army/native_f_collar_badges.smd",
+    "modelsrc/female_rochelle/fg/native_f_collar_badges.smd",
+    "modelsrc/female_rochelle/gestapo/native_f_collar_badges.smd",
+    "modelsrc/female_rochelle/komitet/native_f_collar_badges.smd",
+    "modelsrc/female_rochelle/orpo/native_f_collar_badges.smd",
+    "modelsrc/female_wraith/army/native_f_collar_badges.smd",
+    "modelsrc/female_wraith/fg/native_f_collar_badges.smd",
+    "modelsrc/female_wraith/gestapo/native_f_collar_badges.smd",
+    "modelsrc/female_wraith/komitet/native_f_collar_badges.smd",
+    "modelsrc/female_wraith/orpo/native_f_collar_badges.smd",
+    "modelsrc/female_zoey/army/native_f_collar_badges.smd",
+    "modelsrc/female_zoey/fg/native_f_collar_badges.smd",
+    "modelsrc/female_zoey/gestapo/native_f_collar_badges.smd",
+    "modelsrc/female_zoey/komitet/native_f_collar_badges.smd",
+    "modelsrc/female_zoey/orpo/native_f_collar_badges.smd"
+  ]
+}

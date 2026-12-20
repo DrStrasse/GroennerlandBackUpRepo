@@ -1,0 +1,299 @@
+{
+  "model": "female_04",
+  "department": "army",
+  "qc": "modelsrc/female_04/army/civil_service_female_04_army.qc",
+  "mdl": "gr/uniform_fix02/army/female_04.mdl",
+  "bodygroups": [
+    {
+      "name": "Hair",
+      "states": [
+        {
+          "index": 0,
+          "file": "native_f04_hair.smd",
+          "label": "native_f04_hair.smd"
+        },
+        {
+          "index": 1,
+          "file": null,
+          "label": null
+        },
+        {
+          "index": 2,
+          "file": null,
+          "label": null
+        },
+        {
+          "index": 3,
+          "file": null,
+          "label": null
+        }
+      ]
+    },
+    {
+      "name": "Headset",
+      "states": [
+        {
+          "index": 0,
+          "file": null,
+          "label": null
+        },
+        {
+          "index": 1,
+          "file": "native_f04_headset_in.smd",
+          "label": "native_f04_headset_in.smd"
+        },
+        {
+          "index": 2,
+          "file": "native_f04_headset_out.smd",
+          "label": "native_f04_headset_out.smd"
+        },
+        {
+          "index": 3,
+          "file": "native_f04_headset_holo.smd",
+          "label": "native_f04_headset_holo.smd"
+        }
+      ]
+    },
+    {
+      "name": "Pants",
+      "states": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps.smd",
+          "label": "native_f_skirt_pumps.smd"
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots.smd",
+          "label": "native_f_skirt_boots.smd"
+        },
+        {
+          "index": 2,
+          "file": "native_f_pants_in_boots.smd",
+          "label": "native_f_pants_in_boots.smd"
+        },
+        {
+          "index": 3,
+          "file": "native_f_pants.smd",
+          "label": "native_f_pants.smd"
+        }
+      ]
+    },
+    {
+      "name": "Epaulettes",
+      "states": [
+        {
+          "index": 0,
+          "file": "project_f_rank_01.smd",
+          "label": "project_geometry_grade_01_retained_female_slot_0"
+        },
+        {
+          "index": 1,
+          "file": "project_f_rank_02.smd",
+          "label": "project_geometry_grade_02_retained_female_slot_1"
+        },
+        {
+          "index": 2,
+          "file": "project_f_rank_00.smd",
+          "label": "project_geometry_grade_00_retained_female_slot_2"
+        },
+        {
+          "index": 3,
+          "file": null,
+          "label": null
+        },
+        {
+          "index": 4,
+          "file": "project_f_rank_00.smd",
+          "label": "project_geometry_grade_00_retained_female_slot_4"
+        }
+      ]
+    },
+    {
+      "name": "Ribbons",
+      "states": [
+        {
+          "index": 0,
+          "file": "native_f_ribbons_2.smd",
+          "label": "native_f_ribbons_2.smd"
+        },
+        {
+          "index": 1,
+          "file": "native_f_ribbons_big_2.smd",
+          "label": "native_f_ribbons_big_2.smd"
+        },
+        {
+          "index": 2,
+          "file": null,
+          "label": null
+        }
+      ]
+    },
+    {
+      "name": "Collar",
+      "states": [
+        {
+          "index": 0,
+          "file": null,
+          "label": "none_collar_badges_removed_FIX05"
+        }
+      ]
+    },
+    {
+      "name": "hands",
+      "states": [
+        {
+          "index": 0,
+          "file": "native_f_hands.smd",
+          "label": "native_f_hands.smd"
+        },
+        {
+          "index": 1,
+          "file": "native_f_hands_gloves.smd",
+          "label": "native_f_hands_gloves.smd"
+        },
+        {
+          "index": 2,
+          "file": "hands_approved_V04_gloves.smd",
+          "label": "approved_V04_gloves"
+        }
+      ]
+    },
+    {
+      "name": "Tunic",
+      "states": [
+        {
+          "index": 0,
+          "file": "upper_long.smd",
+          "label": "upper_long.smd"
+        }
+      ]
+    },
+    {
+      "name": "headwear",
+      "states": [
+        {
+          "index": 0,
+          "file": null,
+          "label": "none"
+        },
+        {
+          "index": 1,
+          "file": "hat_peaked.smd",
+          "label": "peaked_V04"
+        },
+        {
+          "index": 2,
+          "file": "hat_cap.smd",
+          "label": "cap_C_V04"
+        },
+        {
+          "index": 3,
+          "file": "hat_beret.smd",
+          "label": "beret_V04"
+        }
+      ]
+    },
+    {
+      "name": "glasses",
+      "states": [
+        {
+          "index": 0,
+          "file": null,
+          "label": "none"
+        },
+        {
+          "index": 1,
+          "file": "../common/gl_oval.smd",
+          "label": "oval_fitted_Head1"
+        },
+        {
+          "index": 2,
+          "file": "../common/gl_round.smd",
+          "label": "round_fitted_Head1"
+        },
+        {
+          "index": 3,
+          "file": "../common/gl_dark.smd",
+          "label": "dark_fitted_Head1"
+        }
+      ]
+    },
+    {
+      "name": "belt",
+      "states": [
+        {
+          "index": 0,
+          "file": null,
+          "label": null
+        },
+        {
+          "index": 1,
+          "file": "belt.smd",
+          "label": "belt.smd"
+        }
+      ]
+    },
+    {
+      "name": "holster",
+      "states": [
+        {
+          "index": 0,
+          "file": null,
+          "label": null
+        },
+        {
+          "index": 1,
+          "file": "../common/holster_A.smd",
+          "label": "../common/holster_A.smd"
+        },
+        {
+          "index": 2,
+          "file": "../common/holster_B.smd",
+          "label": "../common/holster_B.smd"
+        },
+        {
+          "index": 3,
+          "file": "../common/holster_C.smd",
+          "label": "../common/holster_C.smd"
+        }
+      ]
+    },
+    {
+      "name": "armband",
+      "states": [
+        {
+          "index": 0,
+          "file": null,
+          "label": "none_army_no_government_band"
+        }
+      ]
+    }
+  ],
+  "default_recommended": {
+    "Hair": 1,
+    "Headset": 0,
+    "Pants": 3,
+    "Epaulettes": 4,
+    "Ribbons": 2,
+    "Collar": 0,
+    "hands": 2,
+    "Tunic": 0,
+    "headwear": 0,
+    "glasses": 0,
+    "belt": 0,
+    "holster": 0,
+    "armband": 0
+  },
+  "department_hat_skin": 0,
+  "raw_independent_combinations": 368640,
+  "notes": [
+    "Separate female army service module, not an FG modelname alias.",
+    "Clean V04 female tailoring and all four original lowerbody options retained; no pockets/slits redesign.",
+    "Actual army donor palette and project army rank materials; approved V04 shared governmental headwear geometry retained, cloth military-coloured.",
+    "No FG or PARTY armband is compiled in this army module.",
+    "Original female grade state matrix and native optional ribbon/collar states retained; optional native collar/ribbons blank by recommended default. Not new bespoke army collar/ribbon geometry.",
+    "Native StudioMDL/GMod test pending."
+  ],
+  "native_compiled": false
+}
