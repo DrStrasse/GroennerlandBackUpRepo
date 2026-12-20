@@ -1,0 +1,45 @@
+{
+  "status": "SOURCE_MODELS_CREATED_COLOURS_APPROVED_NATIVE_TEST_PENDING",
+  "models": 3,
+  "approved_colours": [
+    "A",
+    "B",
+    "C"
+  ],
+  "canonical_holster_sha256": "7db494838d05a92353e1707d845828ddb8ff3c99d5e2e83b98eea1ef010bf9c8",
+  "canonical_original_modified": false,
+  "character_models_cloned": false,
+  "standalone_translation_origin_su": [
+    -6.75,
+    -0.5,
+    43.0
+  ],
+  "original_smd_retained": true,
+  "models_qa": [
+    {
+      "model": "gr_service_holster_a_cognac",
+      "max_inverse_translation_error_su": 7.105427357601002e-15,
+      "normals_uv_triangle_order_exact": true,
+      "character_attachment_header_and_vertex_tokens_exact": true,
+      "standalone_root_weights_valid": true
+    },
+    {
+      "model": "gr_service_holster_b_dark_brown",
+      "max_inverse_translation_error_su": 7.105427357601002e-15,
+      "normals_uv_triangle_order_exact": true,
+      "character_attachment_header_and_vertex_tokens_exact": true,
+      "standalone_root_weights_valid": true
+    },
+    {
+      "model": "gr_service_holster_c_grey_green_graphite",
+      "max_inverse_translation_error_su": 7.105427357601002e-15,
+      "normals_uv_triangle_order_exact": true,
+      "character_attachment_header_and_vertex_tokens_exact": true,
+      "standalone_root_weights_valid": true
+    }
+  ],
+  "vtf_files": 13,
+  "vmt_files": 12,
+  "native_compiler_executed": false,
+  "game_executed": false
+}
