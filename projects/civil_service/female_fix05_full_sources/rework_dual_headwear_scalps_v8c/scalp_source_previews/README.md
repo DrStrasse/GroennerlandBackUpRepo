@@ -1,0 +1,3 @@
+# Current removable scalp source previews
+
+Hawke and Wraith, four identical-camera directions. Columns: original native head with missing cranium / same original head plus removable scalp / original unedited hairstyle. Source Blender previews; eyes/hair shaders are approximations and no face textures were edited. These are NOT game screenshots or full headwear acceptance. The prior source head-turn/tilt review and all11+7 headwear reviews are recorded in the current per-owner QA status. Old published91-page PDF is retained ONLY under ../history_published_FIX05_before_dual_headwear and does not represent these new hats.
