@@ -1,0 +1,60 @@
+{
+  "status": "INTERNAL_EDITABLE_LOCAL_WRAITH_ONLY_NOT_FINAL_NOT_PUBLISHED",
+  "starting_publication": "0c44005207d101de1de6a559f5b7bbd6c4be337c",
+  "files": [
+    {
+      "file": "modelsrc/female_wraith/common/fix05_short_hair_base.smd",
+      "bytes": 3808258,
+      "sha256": "3be816c3265e87b015345ee05ca6e4b55411a24acf4f037552a5b04938ef0019"
+    },
+    {
+      "file": "female_wraith_v11_short_crop_diffuse.png",
+      "bytes": 2511129,
+      "sha256": "f80d2850ee92a8e45c6a02936fb2507706458c47a01160bf2767927b9f5b9571"
+    },
+    {
+      "file": "female_wraith_v11_short_crop_normal.png",
+      "bytes": 211745,
+      "sha256": "d48466aab2c36b16a78d4ebddb8c14205e35602551f0ffbef7ba3e5c88d16cf5"
+    },
+    {
+      "file": "addon/materials/models/gr/female_fix05/wraith_short_crop_v11/female_wraith_v11_short_crop.vmt",
+      "bytes": 341,
+      "sha256": "62825edf734345fe63aa86153b40842f2f814d714349bb14eb41eff2bff18b8e"
+    },
+    {
+      "file": "crop_surface_v11.npz",
+      "bytes": 140021,
+      "sha256": "4df58dcc9abb4ef7e033bd49eda450c63746d8c78659b38a30fdd71d0099a753"
+    },
+    {
+      "file": "crop_alpha_support_v11.npz",
+      "bytes": 21528,
+      "sha256": "a77c22296a517a8fcb3a9ed9421a3f8afc6b6750f6df3f9850cf83b14c0b8cb9"
+    },
+    {
+      "file": "cranial_closure_v11.smd",
+      "bytes": 646972,
+      "sha256": "848a27ab0a53c7daa3af0ebd04bbf45a83cbaed38272ef1e43d8eccc932fc415"
+    },
+    {
+      "file": "art/short_blond_fibre_albedo.webp",
+      "bytes": 1497082,
+      "sha256": "1e2afaf464f3bb589b00b233bd26e68cc6a22fea19ca646560ea086260a880ac"
+    }
+  ],
+  "derived_VTFs": [
+    {
+      "file": "addon/materials/models/gr/female_fix05/wraith_short_crop_v11/female_wraith_v11_short_crop.vtf",
+      "bytes": 11184892,
+      "sha256": "92b7c3a1c8cf95c9d91ec2dedbd890e42d7d50b1b21fa67b497bf2b712056760"
+    },
+    {
+      "file": "addon/materials/models/gr/female_fix05/wraith_short_crop_v11/female_wraith_v11_short_crop_n.vtf",
+      "bytes": 2796284,
+      "sha256": "82517e78ff369d57fbd4e708b07a95218f38d909f8d2cf1042d8ade903b08818"
+    }
+  ],
+  "material_source_note": "Art swatch is AI-generated; lossless WebP pixels verified identical to original generated PNG. The source face/head/eye assets are NOT generated or edited.",
+  "model_note": "Only additive Wraith Hair7 changed; all Hawke files and accepted belts/holsters preserved."
+}
