@@ -1,0 +1,82 @@
+{
+  "status": "CONSTANT_LEG_MATERIAL_CONFIRMED_NOT_JUST_FILENAME_HYPOTHESIS",
+  "actual_texture": "addon/materials/models/gr/uniform_v04_compile/t_9888d9e716ad91b7.vtf",
+  "decoded_size": [
+    16,
+    16
+  ],
+  "all_pixels_RGB": [
+    189,
+    161,
+    140
+  ],
+  "hex": "#BDA18C",
+  "material_binding_audit": "LEG_MATERIAL_AUDIT.json",
+  "models_audited": 11,
+  "departments_sampled": [
+    "fg",
+    "party",
+    "army"
+  ],
+  "same_leg_material_used_even_in_black_named_skirts": true,
+  "example_geometry_file": "modelsrc/female_03/fg/native_f_skirt_pumps_black.smd",
+  "example_material_geometry_bounds": [
+    {
+      "material": "u_0888f7473714313c",
+      "triangles": 354,
+      "xyz_bounds": [
+        [
+          -4.887599,
+          4.886503
+        ],
+        [
+          -6.44521,
+          3.351902
+        ],
+        [
+          -0.22562,
+          4.049502
+        ]
+      ]
+    },
+    {
+      "material": "u_2360baf81923da3e",
+      "triangles": 434,
+      "xyz_bounds": [
+        [
+          -7.098001,
+          7.033702
+        ],
+        [
+          -4.403799,
+          5.0289
+        ],
+        [
+          18.197252,
+          36.92662
+        ]
+      ]
+    },
+    {
+      "material": "u_9888d9e716ad91b7",
+      "triangles": 769,
+      "xyz_bounds": [
+        [
+          -6.2326,
+          6.227803
+        ],
+        [
+          -3.707,
+          3.9097
+        ],
+        [
+          1.581082,
+          37.3442
+        ]
+      ]
+    }
+  ],
+  "no_texture_or_mesh_edits_yet": true,
+  "correction": "The constant #BDA18C was confirmed for PUMPS legs (Pants0). BOOTS legs (Pants1) use actual skirt/skirt_black material, not this same constant VTF. Prior blanket statement about all22 skirts was too broad; see LEG_MATERIAL_AUDIT.json.",
+  "constant_color_scope": "Pants0 pumps only"
+}

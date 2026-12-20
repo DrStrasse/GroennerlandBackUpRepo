@@ -1,0 +1,80 @@
+[
+  {
+    "model": "female_hawke",
+    "native_strand_source_resolution": [
+      2048,
+      1024
+    ],
+    "v9_diffuse_resolution": [
+      1024,
+      512
+    ],
+    "v10_packed_diffuse_resolution": [
+      2048,
+      1024
+    ],
+    "v10_normal_resolution": [
+      1024,
+      512
+    ],
+    "native_hair_strand_detail_retained_not_flat_repaint": true,
+    "transparent_pixel_RGB_bleed": "nearest actual opaque hair colour",
+    "alpha_mip_coverage_preserved": true,
+    "separate_padded_skin_UV_rectangle": [
+      32,
+      944,
+      224,
+      1008
+    ],
+    "combined_material_slots": 1,
+    "shared_original_materials_changed": false,
+    "skin_and_hair_graphics_status": "REQUIRES_RENDERED_REVIEW",
+    "UV_seam_colour_equalization": {
+      "paired_UV_edges": 72,
+      "matched_colour_samples": 4073,
+      "mean_paired_RGB_distance_before": 12.583915293078439,
+      "mean_paired_RGB_distance_after": 8.265382705348664,
+      "correction_band_sigma_pixels": 8.0,
+      "full_atlas_blur_applied": false
+    }
+  },
+  {
+    "model": "female_wraith",
+    "native_strand_source_resolution": [
+      1024,
+      512
+    ],
+    "v9_diffuse_resolution": [
+      1024,
+      512
+    ],
+    "v10_packed_diffuse_resolution": [
+      2048,
+      1024
+    ],
+    "v10_normal_resolution": [
+      1024,
+      512
+    ],
+    "native_hair_strand_detail_retained_not_flat_repaint": true,
+    "transparent_pixel_RGB_bleed": "nearest actual opaque hair colour",
+    "alpha_mip_coverage_preserved": true,
+    "separate_padded_skin_UV_rectangle": [
+      32,
+      944,
+      224,
+      1008
+    ],
+    "combined_material_slots": 1,
+    "shared_original_materials_changed": false,
+    "skin_and_hair_graphics_status": "REQUIRES_RENDERED_REVIEW",
+    "UV_seam_colour_equalization": {
+      "paired_UV_edges": 83,
+      "matched_colour_samples": 2180,
+      "mean_paired_RGB_distance_before": 17.300818268600672,
+      "mean_paired_RGB_distance_after": 12.729862820161674,
+      "correction_band_sigma_pixels": 4.0,
+      "full_atlas_blur_applied": false
+    }
+  }
+]

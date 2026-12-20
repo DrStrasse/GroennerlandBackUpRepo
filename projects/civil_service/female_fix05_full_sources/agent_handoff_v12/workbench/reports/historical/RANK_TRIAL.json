@@ -1,0 +1,42 @@
+{
+  "status": "TRIAL_ASSETS_ONLY_QC_NOT_EXPANDED_PENDING_VISUAL_REVIEW",
+  "models": [
+    "female_01"
+  ],
+  "source": "exact male04 FG ranks00..16 FIX02, local frame per shoulder from clean00, no mirrored artwork",
+  "grades": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "relief_height_scale": 1.0,
+  "target_offset_su": 0.065,
+  "max_weights": 3,
+  "fit": {
+    "-1": {
+      "rays_missed": 0,
+      "samples": 10284,
+      "max_device_height": 0.41689588016905615
+    },
+    "1": {
+      "rays_missed": 0,
+      "samples": 10285,
+      "max_device_height": 0.4266078694966184
+    }
+  },
+  "native_tested": false
+}

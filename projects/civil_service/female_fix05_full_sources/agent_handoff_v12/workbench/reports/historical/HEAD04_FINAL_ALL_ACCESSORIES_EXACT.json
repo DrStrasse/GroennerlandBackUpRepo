@@ -1,0 +1,40 @@
+{
+  "model": "female_04",
+  "hat": "hat_beret.smd",
+  "FG_PARTY_beret_positions_exact_equal": true,
+  "all_six_departments_same_geometry": true,
+  "results": [
+    {
+      "group": "Headset",
+      "state": 1,
+      "exact_triangle_intersections": 0
+    },
+    {
+      "group": "Headset",
+      "state": 2,
+      "exact_triangle_intersections": 0
+    },
+    {
+      "group": "Headset",
+      "state": 3,
+      "exact_triangle_intersections": 0
+    },
+    {
+      "group": "glasses",
+      "state": 1,
+      "exact_triangle_intersections": 0
+    },
+    {
+      "group": "glasses",
+      "state": 2,
+      "exact_triangle_intersections": 0
+    },
+    {
+      "group": "glasses",
+      "state": 3,
+      "exact_triangle_intersections": 0
+    }
+  ],
+  "method": "exact edge-segment/triangle tests on AABB candidates; non-coplanar surface intersections",
+  "native_acceptance": false
+}

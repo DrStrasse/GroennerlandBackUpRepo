@@ -1,0 +1,21 @@
+{
+  "status": "66_QC_DUAL_ROLES_INSTALLED_FULL_VISUAL_REVIEW_IN_PROGRESS",
+  "published_candidate_commit": "88e526936eefaeaa80762a15493addb528401e80",
+  "belts": "USER_ACCEPTED_LOCKED_NO_FURTHER_CHANGES",
+  "instructions": {
+    "headwear_states_1_3": "Original filenames: fit to native head WITHOUT external hair; keep integrated hair intact",
+    "headwear_states_4_6": "Separate physical hat SMD copies fitted to external hair; never substitute a Hair-only file for a hat",
+    "integrated_hair_models": "female_06,female_07,female_rochelle,female_zoey: originals fitted to complete native head, no scalp cutting; no invented external hairstyle",
+    "shape": "Restore from FIX04 source, not previously expanded FIX05 meshes. Individually correct elongated crown silhouette. Preserve visor attachments, real symbols, UV and layers; use local opening corrections, not head-hull expansion of entire hat",
+    "review": "Each model, both actual modes, front/side/back/top before installation; source checks and native acceptance remain separate",
+    "publication": "Do not silently replace published archive or call current headwear accepted"
+  },
+  "new_blocker": {
+    "models": [
+      "female_hawke",
+      "female_wraith"
+    ],
+    "finding": "Native head meshes are incomplete at upper/rear cranium and require external Hair to close the silhouette. Bare original heads have large open regions, visible from side/back even with no hat. The rework did NOT cut any head. Need a separate removable scalp component or explicit acceptance of a hair-only restriction for these two models.",
+    "native_heads_modified": false
+  }
+}

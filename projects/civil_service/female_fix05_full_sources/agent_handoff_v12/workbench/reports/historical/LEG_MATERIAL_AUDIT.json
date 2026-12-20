@@ -1,0 +1,3628 @@
+[
+  {
+    "model": "female_01",
+    "department": "fg",
+    "roles": {
+      "skirt_0": {
+        "file": "modelsrc/female_01/fg/native_f_skirt_pumps.smd",
+        "material_chains": [
+          {
+            "material": "u_9888d9e716ad91b7",
+            "triangles": 769,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_9888d9e716ad91b7.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_9888d9e716ad91b7"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 354,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_2360baf81923da3e",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_2360baf81923da3e.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_2360baf81923da3e"
+            ],
+            "color2": []
+          }
+        ]
+      },
+      "skirt_1": {
+        "file": "modelsrc/female_01/fg/native_f_skirt_boots.smd",
+        "material_chains": [
+          {
+            "material": "skirt",
+            "triangles": 350,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/female/skirt.vmt",
+            "basetextures": [
+              "Models\\LT_C\\sci_fi\\humans\\female/skirt"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_2360baf81923da3e",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_2360baf81923da3e.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_2360baf81923da3e"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 1476,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          }
+        ]
+      },
+      "head": {
+        "file": "modelsrc/female_01/common/head.smd",
+        "material_chains": [
+          {
+            "material": "mouth",
+            "triangles": 193,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/shared/mouth.vmt",
+            "basetextures": [
+              "Models\\LT_C\\sci_fi\\humans\\Shared\\mouth"
+            ],
+            "color2": []
+          },
+          {
+            "material": "eyeball_l_blue",
+            "triangles": 15,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/shared/eyeball_l_blue.vmt",
+            "basetextures": [],
+            "color2": []
+          },
+          {
+            "material": "eyeball_r_blue",
+            "triangles": 15,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/shared/eyeball_r_blue.vmt",
+            "basetextures": [],
+            "color2": []
+          },
+          {
+            "material": "joey_facemap",
+            "triangles": 1389,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/citizens/joey_facemap.vmt",
+            "basetextures": [
+              "Models\\LT_C\\sci_fi\\humans\\citizens\\joey_facemap"
+            ],
+            "color2": []
+          }
+        ]
+      }
+    }
+  },
+  {
+    "model": "female_01",
+    "department": "party",
+    "roles": {
+      "skirt_0": {
+        "file": "modelsrc/female_01/party/native_f_skirt_pumps.smd",
+        "material_chains": [
+          {
+            "material": "u_9888d9e716ad91b7",
+            "triangles": 769,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_9888d9e716ad91b7.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_9888d9e716ad91b7"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 354,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_584fd7ffd1fa11a8",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_584fd7ffd1fa11a8.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_584fd7ffd1fa11a8"
+            ],
+            "color2": [
+              "[0.88 0.88 0.88]"
+            ]
+          }
+        ]
+      },
+      "skirt_1": {
+        "file": "modelsrc/female_01/party/native_f_skirt_boots.smd",
+        "material_chains": [
+          {
+            "material": "skirt",
+            "triangles": 350,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/female/skirt.vmt",
+            "basetextures": [
+              "Models\\LT_C\\sci_fi\\humans\\female/skirt"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_584fd7ffd1fa11a8",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_584fd7ffd1fa11a8.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_584fd7ffd1fa11a8"
+            ],
+            "color2": [
+              "[0.88 0.88 0.88]"
+            ]
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 1476,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          }
+        ]
+      },
+      "head": {
+        "file": "modelsrc/female_01/common/head.smd",
+        "material_chains": [
+          {
+            "material": "mouth",
+            "triangles": 193,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/shared/mouth.vmt",
+            "basetextures": [
+              "Models\\LT_C\\sci_fi\\humans\\Shared\\mouth"
+            ],
+            "color2": []
+          },
+          {
+            "material": "eyeball_l_blue",
+            "triangles": 15,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/shared/eyeball_l_blue.vmt",
+            "basetextures": [],
+            "color2": []
+          },
+          {
+            "material": "eyeball_r_blue",
+            "triangles": 15,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/shared/eyeball_r_blue.vmt",
+            "basetextures": [],
+            "color2": []
+          },
+          {
+            "material": "joey_facemap",
+            "triangles": 1389,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/citizens/joey_facemap.vmt",
+            "basetextures": [
+              "Models\\LT_C\\sci_fi\\humans\\citizens\\joey_facemap"
+            ],
+            "color2": []
+          }
+        ]
+      }
+    }
+  },
+  {
+    "model": "female_02",
+    "department": "fg",
+    "roles": {
+      "skirt_0": {
+        "file": "modelsrc/female_02/fg/native_f_skirt_pumps.smd",
+        "material_chains": [
+          {
+            "material": "u_9888d9e716ad91b7",
+            "triangles": 769,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_9888d9e716ad91b7.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_9888d9e716ad91b7"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 354,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_2360baf81923da3e",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_2360baf81923da3e.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_2360baf81923da3e"
+            ],
+            "color2": []
+          }
+        ]
+      },
+      "skirt_1": {
+        "file": "modelsrc/female_02/fg/native_f_skirt_boots.smd",
+        "material_chains": [
+          {
+            "material": "skirt",
+            "triangles": 350,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/female/skirt.vmt",
+            "basetextures": [
+              "Models\\LT_C\\sci_fi\\humans\\female/skirt"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_2360baf81923da3e",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_2360baf81923da3e.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_2360baf81923da3e"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 1476,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          }
+        ]
+      },
+      "head": {
+        "file": "modelsrc/female_02/common/head.smd",
+        "material_chains": [
+          {
+            "material": "eyeball_l",
+            "triangles": 16,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/shared/eyeball_l.vmt",
+            "basetextures": [],
+            "color2": []
+          },
+          {
+            "material": "mouth",
+            "triangles": 208,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/shared/mouth.vmt",
+            "basetextures": [
+              "Models\\LT_C\\sci_fi\\humans\\Shared\\mouth"
+            ],
+            "color2": []
+          },
+          {
+            "material": "fmouth",
+            "triangles": 1,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/shared/fmouth.vmt",
+            "basetextures": [
+              "models/lt_c/sci_fi/humans/shared\\fmouth"
+            ],
+            "color2": []
+          },
+          {
+            "material": "kanisha_cylmap",
+            "triangles": 1265,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/citizens/kanisha_cylmap.vmt",
+            "basetextures": [
+              "models\\lt_c\\sci_fi\\humans\\citizens/kanisha_cylmap"
+            ],
+            "color2": []
+          },
+          {
+            "material": "eyeball_r",
+            "triangles": 16,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/shared/eyeball_r.vmt",
+            "basetextures": [],
+            "color2": []
+          }
+        ]
+      }
+    }
+  },
+  {
+    "model": "female_02",
+    "department": "party",
+    "roles": {
+      "skirt_0": {
+        "file": "modelsrc/female_02/party/native_f_skirt_pumps.smd",
+        "material_chains": [
+          {
+            "material": "u_9888d9e716ad91b7",
+            "triangles": 769,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_9888d9e716ad91b7.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_9888d9e716ad91b7"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 354,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_584fd7ffd1fa11a8",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_584fd7ffd1fa11a8.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_584fd7ffd1fa11a8"
+            ],
+            "color2": [
+              "[0.88 0.88 0.88]"
+            ]
+          }
+        ]
+      },
+      "skirt_1": {
+        "file": "modelsrc/female_02/party/native_f_skirt_boots.smd",
+        "material_chains": [
+          {
+            "material": "skirt",
+            "triangles": 350,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/female/skirt.vmt",
+            "basetextures": [
+              "Models\\LT_C\\sci_fi\\humans\\female/skirt"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_584fd7ffd1fa11a8",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_584fd7ffd1fa11a8.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_584fd7ffd1fa11a8"
+            ],
+            "color2": [
+              "[0.88 0.88 0.88]"
+            ]
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 1476,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          }
+        ]
+      },
+      "head": {
+        "file": "modelsrc/female_02/common/head.smd",
+        "material_chains": [
+          {
+            "material": "eyeball_l",
+            "triangles": 16,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/shared/eyeball_l.vmt",
+            "basetextures": [],
+            "color2": []
+          },
+          {
+            "material": "mouth",
+            "triangles": 208,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/shared/mouth.vmt",
+            "basetextures": [
+              "Models\\LT_C\\sci_fi\\humans\\Shared\\mouth"
+            ],
+            "color2": []
+          },
+          {
+            "material": "fmouth",
+            "triangles": 1,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/shared/fmouth.vmt",
+            "basetextures": [
+              "models/lt_c/sci_fi/humans/shared\\fmouth"
+            ],
+            "color2": []
+          },
+          {
+            "material": "kanisha_cylmap",
+            "triangles": 1265,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/citizens/kanisha_cylmap.vmt",
+            "basetextures": [
+              "models\\lt_c\\sci_fi\\humans\\citizens/kanisha_cylmap"
+            ],
+            "color2": []
+          },
+          {
+            "material": "eyeball_r",
+            "triangles": 16,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/shared/eyeball_r.vmt",
+            "basetextures": [],
+            "color2": []
+          }
+        ]
+      }
+    }
+  },
+  {
+    "model": "female_03",
+    "department": "fg",
+    "roles": {
+      "skirt_0": {
+        "file": "modelsrc/female_03/fg/native_f_skirt_pumps_black.smd",
+        "material_chains": [
+          {
+            "material": "u_9888d9e716ad91b7",
+            "triangles": 769,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_9888d9e716ad91b7.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_9888d9e716ad91b7"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 354,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_2360baf81923da3e",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_2360baf81923da3e.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_2360baf81923da3e"
+            ],
+            "color2": []
+          }
+        ]
+      },
+      "skirt_1": {
+        "file": "modelsrc/female_03/fg/native_f_skirt_boots_black.smd",
+        "material_chains": [
+          {
+            "material": "skirt_black",
+            "triangles": 350,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/female/skirt_black.vmt",
+            "basetextures": [
+              "Models\\LT_C\\sci_fi\\humans\\female/skirt_black"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_2360baf81923da3e",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_2360baf81923da3e.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_2360baf81923da3e"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 1476,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          }
+        ]
+      },
+      "head": {
+        "file": "modelsrc/female_03/common/head.smd",
+        "material_chains": [
+          {
+            "material": "kim_facemap",
+            "triangles": 1358,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/citizens/kim_facemap.vmt",
+            "basetextures": [
+              "models\\lt_c\\sci_fi\\humans\\citizens\\kim_facemap"
+            ],
+            "color2": []
+          },
+          {
+            "material": "mouth",
+            "triangles": 195,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/shared/mouth.vmt",
+            "basetextures": [
+              "Models\\LT_C\\sci_fi\\humans\\Shared\\mouth"
+            ],
+            "color2": []
+          },
+          {
+            "material": "eyeball_l_black",
+            "triangles": 15,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/shared/eyeball_l_black.vmt",
+            "basetextures": [],
+            "color2": []
+          },
+          {
+            "material": "eyeball_r_black",
+            "triangles": 15,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/shared/eyeball_r_black.vmt",
+            "basetextures": [],
+            "color2": []
+          }
+        ]
+      }
+    }
+  },
+  {
+    "model": "female_03",
+    "department": "party",
+    "roles": {
+      "skirt_0": {
+        "file": "modelsrc/female_03/party/native_f_skirt_pumps_black.smd",
+        "material_chains": [
+          {
+            "material": "u_9888d9e716ad91b7",
+            "triangles": 769,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_9888d9e716ad91b7.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_9888d9e716ad91b7"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 354,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_584fd7ffd1fa11a8",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_584fd7ffd1fa11a8.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_584fd7ffd1fa11a8"
+            ],
+            "color2": [
+              "[0.88 0.88 0.88]"
+            ]
+          }
+        ]
+      },
+      "skirt_1": {
+        "file": "modelsrc/female_03/party/native_f_skirt_boots_black.smd",
+        "material_chains": [
+          {
+            "material": "skirt_black",
+            "triangles": 350,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/female/skirt_black.vmt",
+            "basetextures": [
+              "Models\\LT_C\\sci_fi\\humans\\female/skirt_black"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_584fd7ffd1fa11a8",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_584fd7ffd1fa11a8.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_584fd7ffd1fa11a8"
+            ],
+            "color2": [
+              "[0.88 0.88 0.88]"
+            ]
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 1476,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          }
+        ]
+      },
+      "head": {
+        "file": "modelsrc/female_03/common/head.smd",
+        "material_chains": [
+          {
+            "material": "kim_facemap",
+            "triangles": 1358,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/citizens/kim_facemap.vmt",
+            "basetextures": [
+              "models\\lt_c\\sci_fi\\humans\\citizens\\kim_facemap"
+            ],
+            "color2": []
+          },
+          {
+            "material": "mouth",
+            "triangles": 195,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/shared/mouth.vmt",
+            "basetextures": [
+              "Models\\LT_C\\sci_fi\\humans\\Shared\\mouth"
+            ],
+            "color2": []
+          },
+          {
+            "material": "eyeball_l_black",
+            "triangles": 15,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/shared/eyeball_l_black.vmt",
+            "basetextures": [],
+            "color2": []
+          },
+          {
+            "material": "eyeball_r_black",
+            "triangles": 15,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/shared/eyeball_r_black.vmt",
+            "basetextures": [],
+            "color2": []
+          }
+        ]
+      }
+    }
+  },
+  {
+    "model": "female_04",
+    "department": "fg",
+    "roles": {
+      "skirt_0": {
+        "file": "modelsrc/female_04/fg/native_f_skirt_pumps.smd",
+        "material_chains": [
+          {
+            "material": "u_9888d9e716ad91b7",
+            "triangles": 769,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_9888d9e716ad91b7.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_9888d9e716ad91b7"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 354,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_2360baf81923da3e",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_2360baf81923da3e.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_2360baf81923da3e"
+            ],
+            "color2": []
+          }
+        ]
+      },
+      "skirt_1": {
+        "file": "modelsrc/female_04/fg/native_f_skirt_boots.smd",
+        "material_chains": [
+          {
+            "material": "skirt",
+            "triangles": 350,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/female/skirt.vmt",
+            "basetextures": [
+              "Models\\LT_C\\sci_fi\\humans\\female/skirt"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_2360baf81923da3e",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_2360baf81923da3e.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_2360baf81923da3e"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 1476,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          }
+        ]
+      },
+      "head": {
+        "file": "modelsrc/female_04/common/head.smd",
+        "material_chains": [
+          {
+            "material": "eyeball_l",
+            "triangles": 13,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/shared/eyeball_l.vmt",
+            "basetextures": [],
+            "color2": []
+          },
+          {
+            "material": "chau_facemap",
+            "triangles": 1705,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/citizens/chau_facemap.vmt",
+            "basetextures": [
+              "models\\lt_c\\sci_fi\\humans\\citizens\\chau_facemap"
+            ],
+            "color2": []
+          },
+          {
+            "material": "eyeball_r",
+            "triangles": 13,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/shared/eyeball_r.vmt",
+            "basetextures": [],
+            "color2": []
+          },
+          {
+            "material": "fmouth",
+            "triangles": 188,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/shared/fmouth.vmt",
+            "basetextures": [
+              "models/lt_c/sci_fi/humans/shared\\fmouth"
+            ],
+            "color2": []
+          }
+        ]
+      }
+    }
+  },
+  {
+    "model": "female_04",
+    "department": "party",
+    "roles": {
+      "skirt_0": {
+        "file": "modelsrc/female_04/party/native_f_skirt_pumps.smd",
+        "material_chains": [
+          {
+            "material": "u_9888d9e716ad91b7",
+            "triangles": 769,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_9888d9e716ad91b7.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_9888d9e716ad91b7"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 354,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_584fd7ffd1fa11a8",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_584fd7ffd1fa11a8.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_584fd7ffd1fa11a8"
+            ],
+            "color2": [
+              "[0.88 0.88 0.88]"
+            ]
+          }
+        ]
+      },
+      "skirt_1": {
+        "file": "modelsrc/female_04/party/native_f_skirt_boots.smd",
+        "material_chains": [
+          {
+            "material": "skirt",
+            "triangles": 350,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/female/skirt.vmt",
+            "basetextures": [
+              "Models\\LT_C\\sci_fi\\humans\\female/skirt"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_584fd7ffd1fa11a8",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_584fd7ffd1fa11a8.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_584fd7ffd1fa11a8"
+            ],
+            "color2": [
+              "[0.88 0.88 0.88]"
+            ]
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 1476,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          }
+        ]
+      },
+      "head": {
+        "file": "modelsrc/female_04/common/head.smd",
+        "material_chains": [
+          {
+            "material": "eyeball_l",
+            "triangles": 13,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/shared/eyeball_l.vmt",
+            "basetextures": [],
+            "color2": []
+          },
+          {
+            "material": "chau_facemap",
+            "triangles": 1705,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/citizens/chau_facemap.vmt",
+            "basetextures": [
+              "models\\lt_c\\sci_fi\\humans\\citizens\\chau_facemap"
+            ],
+            "color2": []
+          },
+          {
+            "material": "eyeball_r",
+            "triangles": 13,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/shared/eyeball_r.vmt",
+            "basetextures": [],
+            "color2": []
+          },
+          {
+            "material": "fmouth",
+            "triangles": 188,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/shared/fmouth.vmt",
+            "basetextures": [
+              "models/lt_c/sci_fi/humans/shared\\fmouth"
+            ],
+            "color2": []
+          }
+        ]
+      }
+    }
+  },
+  {
+    "model": "female_06",
+    "department": "fg",
+    "roles": {
+      "skirt_0": {
+        "file": "modelsrc/female_06/fg/native_f_skirt_pumps.smd",
+        "material_chains": [
+          {
+            "material": "u_9888d9e716ad91b7",
+            "triangles": 769,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_9888d9e716ad91b7.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_9888d9e716ad91b7"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 354,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_2360baf81923da3e",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_2360baf81923da3e.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_2360baf81923da3e"
+            ],
+            "color2": []
+          }
+        ]
+      },
+      "skirt_1": {
+        "file": "modelsrc/female_06/fg/native_f_skirt_boots.smd",
+        "material_chains": [
+          {
+            "material": "skirt",
+            "triangles": 350,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/female/skirt.vmt",
+            "basetextures": [
+              "Models\\LT_C\\sci_fi\\humans\\female/skirt"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_2360baf81923da3e",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_2360baf81923da3e.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_2360baf81923da3e"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 1476,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          }
+        ]
+      },
+      "head": {
+        "file": "modelsrc/female_06/common/head.smd",
+        "material_chains": [
+          {
+            "material": "fmouth",
+            "triangles": 192,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/shared/fmouth.vmt",
+            "basetextures": [
+              "models/lt_c/sci_fi/humans/shared\\fmouth"
+            ],
+            "color2": []
+          },
+          {
+            "material": "eyeball_r",
+            "triangles": 9,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/shared/eyeball_r.vmt",
+            "basetextures": [],
+            "color2": []
+          },
+          {
+            "material": "eyeball_l",
+            "triangles": 9,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/shared/eyeball_l.vmt",
+            "basetextures": [],
+            "color2": []
+          },
+          {
+            "material": "naomi_facemap",
+            "triangles": 1350,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/citizens/naomi_facemap.vmt",
+            "basetextures": [
+              "models\\lt_c\\sci_fi\\humans\\citizens\\naomi_facemap"
+            ],
+            "color2": []
+          }
+        ]
+      }
+    }
+  },
+  {
+    "model": "female_06",
+    "department": "party",
+    "roles": {
+      "skirt_0": {
+        "file": "modelsrc/female_06/party/native_f_skirt_pumps.smd",
+        "material_chains": [
+          {
+            "material": "u_9888d9e716ad91b7",
+            "triangles": 769,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_9888d9e716ad91b7.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_9888d9e716ad91b7"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 354,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_584fd7ffd1fa11a8",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_584fd7ffd1fa11a8.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_584fd7ffd1fa11a8"
+            ],
+            "color2": [
+              "[0.88 0.88 0.88]"
+            ]
+          }
+        ]
+      },
+      "skirt_1": {
+        "file": "modelsrc/female_06/party/native_f_skirt_boots.smd",
+        "material_chains": [
+          {
+            "material": "skirt",
+            "triangles": 350,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/female/skirt.vmt",
+            "basetextures": [
+              "Models\\LT_C\\sci_fi\\humans\\female/skirt"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_584fd7ffd1fa11a8",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_584fd7ffd1fa11a8.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_584fd7ffd1fa11a8"
+            ],
+            "color2": [
+              "[0.88 0.88 0.88]"
+            ]
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 1476,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          }
+        ]
+      },
+      "head": {
+        "file": "modelsrc/female_06/common/head.smd",
+        "material_chains": [
+          {
+            "material": "fmouth",
+            "triangles": 192,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/shared/fmouth.vmt",
+            "basetextures": [
+              "models/lt_c/sci_fi/humans/shared\\fmouth"
+            ],
+            "color2": []
+          },
+          {
+            "material": "eyeball_r",
+            "triangles": 9,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/shared/eyeball_r.vmt",
+            "basetextures": [],
+            "color2": []
+          },
+          {
+            "material": "eyeball_l",
+            "triangles": 9,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/shared/eyeball_l.vmt",
+            "basetextures": [],
+            "color2": []
+          },
+          {
+            "material": "naomi_facemap",
+            "triangles": 1350,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/citizens/naomi_facemap.vmt",
+            "basetextures": [
+              "models\\lt_c\\sci_fi\\humans\\citizens\\naomi_facemap"
+            ],
+            "color2": []
+          }
+        ]
+      }
+    }
+  },
+  {
+    "model": "female_07",
+    "department": "fg",
+    "roles": {
+      "skirt_0": {
+        "file": "modelsrc/female_07/fg/native_f_skirt_pumps_black.smd",
+        "material_chains": [
+          {
+            "material": "u_9888d9e716ad91b7",
+            "triangles": 769,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_9888d9e716ad91b7.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_9888d9e716ad91b7"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 354,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_2360baf81923da3e",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_2360baf81923da3e.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_2360baf81923da3e"
+            ],
+            "color2": []
+          }
+        ]
+      },
+      "skirt_1": {
+        "file": "modelsrc/female_07/fg/native_f_skirt_boots_black.smd",
+        "material_chains": [
+          {
+            "material": "skirt_black",
+            "triangles": 350,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/female/skirt_black.vmt",
+            "basetextures": [
+              "Models\\LT_C\\sci_fi\\humans\\female/skirt_black"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_2360baf81923da3e",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_2360baf81923da3e.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_2360baf81923da3e"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 1476,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          }
+        ]
+      },
+      "head": {
+        "file": "modelsrc/female_07/common/head.smd",
+        "material_chains": [
+          {
+            "material": "fmouth",
+            "triangles": 193,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/shared/fmouth.vmt",
+            "basetextures": [
+              "models/lt_c/sci_fi/humans/shared\\fmouth"
+            ],
+            "color2": []
+          },
+          {
+            "material": "eyeball_r_black",
+            "triangles": 8,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/shared/eyeball_r_black.vmt",
+            "basetextures": [],
+            "color2": []
+          },
+          {
+            "material": "eyeball_l_black",
+            "triangles": 8,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/shared/eyeball_l_black.vmt",
+            "basetextures": [],
+            "color2": []
+          },
+          {
+            "material": "lakeetra_facemap",
+            "triangles": 1310,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/citizens/lakeetra_facemap.vmt",
+            "basetextures": [
+              "models\\lt_c\\sci_fi\\humans\\citizens\\lakeetra_facemap"
+            ],
+            "color2": []
+          }
+        ]
+      }
+    }
+  },
+  {
+    "model": "female_07",
+    "department": "party",
+    "roles": {
+      "skirt_0": {
+        "file": "modelsrc/female_07/party/native_f_skirt_pumps_black.smd",
+        "material_chains": [
+          {
+            "material": "u_9888d9e716ad91b7",
+            "triangles": 769,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_9888d9e716ad91b7.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_9888d9e716ad91b7"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 354,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_584fd7ffd1fa11a8",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_584fd7ffd1fa11a8.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_584fd7ffd1fa11a8"
+            ],
+            "color2": [
+              "[0.88 0.88 0.88]"
+            ]
+          }
+        ]
+      },
+      "skirt_1": {
+        "file": "modelsrc/female_07/party/native_f_skirt_boots_black.smd",
+        "material_chains": [
+          {
+            "material": "skirt_black",
+            "triangles": 350,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/female/skirt_black.vmt",
+            "basetextures": [
+              "Models\\LT_C\\sci_fi\\humans\\female/skirt_black"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_584fd7ffd1fa11a8",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_584fd7ffd1fa11a8.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_584fd7ffd1fa11a8"
+            ],
+            "color2": [
+              "[0.88 0.88 0.88]"
+            ]
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 1476,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          }
+        ]
+      },
+      "head": {
+        "file": "modelsrc/female_07/common/head.smd",
+        "material_chains": [
+          {
+            "material": "fmouth",
+            "triangles": 193,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/shared/fmouth.vmt",
+            "basetextures": [
+              "models/lt_c/sci_fi/humans/shared\\fmouth"
+            ],
+            "color2": []
+          },
+          {
+            "material": "eyeball_r_black",
+            "triangles": 8,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/shared/eyeball_r_black.vmt",
+            "basetextures": [],
+            "color2": []
+          },
+          {
+            "material": "eyeball_l_black",
+            "triangles": 8,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/shared/eyeball_l_black.vmt",
+            "basetextures": [],
+            "color2": []
+          },
+          {
+            "material": "lakeetra_facemap",
+            "triangles": 1310,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/citizens/lakeetra_facemap.vmt",
+            "basetextures": [
+              "models\\lt_c\\sci_fi\\humans\\citizens\\lakeetra_facemap"
+            ],
+            "color2": []
+          }
+        ]
+      }
+    }
+  },
+  {
+    "model": "female_fang",
+    "department": "fg",
+    "roles": {
+      "skirt_0": {
+        "file": "modelsrc/female_fang/fg/native_f_skirt_pumps.smd",
+        "material_chains": [
+          {
+            "material": "u_9888d9e716ad91b7",
+            "triangles": 769,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_9888d9e716ad91b7.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_9888d9e716ad91b7"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 354,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_2360baf81923da3e",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_2360baf81923da3e.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_2360baf81923da3e"
+            ],
+            "color2": []
+          }
+        ]
+      },
+      "skirt_1": {
+        "file": "modelsrc/female_fang/fg/native_f_skirt_boots.smd",
+        "material_chains": [
+          {
+            "material": "skirt",
+            "triangles": 350,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/female/skirt.vmt",
+            "basetextures": [
+              "Models\\LT_C\\sci_fi\\humans\\female/skirt"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_2360baf81923da3e",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_2360baf81923da3e.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_2360baf81923da3e"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 1476,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          }
+        ]
+      },
+      "head": {
+        "file": "modelsrc/female_fang/common/head.smd",
+        "material_chains": [
+          {
+            "material": "fang_skin",
+            "triangles": 4877,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/fang/fang_skin.vmt",
+            "basetextures": [
+              "Models\\LT_C\\sci_fi\\humans\\Fang\\fang_skin"
+            ],
+            "color2": []
+          },
+          {
+            "material": "fang_eyelashes",
+            "triangles": 1014,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/fang/fang_eyelashes.vmt",
+            "basetextures": [
+              "Models\\LT_C\\sci_fi\\humans\\Fang\\fang_hair"
+            ],
+            "color2": []
+          },
+          {
+            "material": "fang_eyeball_l",
+            "triangles": 144,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/fang/fang_eyeball_l.vmt",
+            "basetextures": [],
+            "color2": []
+          },
+          {
+            "material": "fang_eyeball_r",
+            "triangles": 144,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/fang/fang_eyeball_r.vmt",
+            "basetextures": [],
+            "color2": []
+          }
+        ]
+      }
+    }
+  },
+  {
+    "model": "female_fang",
+    "department": "party",
+    "roles": {
+      "skirt_0": {
+        "file": "modelsrc/female_fang/party/native_f_skirt_pumps.smd",
+        "material_chains": [
+          {
+            "material": "u_9888d9e716ad91b7",
+            "triangles": 769,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_9888d9e716ad91b7.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_9888d9e716ad91b7"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 354,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_584fd7ffd1fa11a8",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_584fd7ffd1fa11a8.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_584fd7ffd1fa11a8"
+            ],
+            "color2": [
+              "[0.88 0.88 0.88]"
+            ]
+          }
+        ]
+      },
+      "skirt_1": {
+        "file": "modelsrc/female_fang/party/native_f_skirt_boots.smd",
+        "material_chains": [
+          {
+            "material": "skirt",
+            "triangles": 350,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/female/skirt.vmt",
+            "basetextures": [
+              "Models\\LT_C\\sci_fi\\humans\\female/skirt"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_584fd7ffd1fa11a8",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_584fd7ffd1fa11a8.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_584fd7ffd1fa11a8"
+            ],
+            "color2": [
+              "[0.88 0.88 0.88]"
+            ]
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 1476,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          }
+        ]
+      },
+      "head": {
+        "file": "modelsrc/female_fang/common/head.smd",
+        "material_chains": [
+          {
+            "material": "fang_skin",
+            "triangles": 4877,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/fang/fang_skin.vmt",
+            "basetextures": [
+              "Models\\LT_C\\sci_fi\\humans\\Fang\\fang_skin"
+            ],
+            "color2": []
+          },
+          {
+            "material": "fang_eyelashes",
+            "triangles": 1014,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/fang/fang_eyelashes.vmt",
+            "basetextures": [
+              "Models\\LT_C\\sci_fi\\humans\\Fang\\fang_hair"
+            ],
+            "color2": []
+          },
+          {
+            "material": "fang_eyeball_l",
+            "triangles": 144,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/fang/fang_eyeball_l.vmt",
+            "basetextures": [],
+            "color2": []
+          },
+          {
+            "material": "fang_eyeball_r",
+            "triangles": 144,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/fang/fang_eyeball_r.vmt",
+            "basetextures": [],
+            "color2": []
+          }
+        ]
+      }
+    }
+  },
+  {
+    "model": "female_hawke",
+    "department": "fg",
+    "roles": {
+      "skirt_0": {
+        "file": "modelsrc/female_hawke/fg/native_f_skirt_pumps.smd",
+        "material_chains": [
+          {
+            "material": "u_9888d9e716ad91b7",
+            "triangles": 769,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_9888d9e716ad91b7.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_9888d9e716ad91b7"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 354,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_2360baf81923da3e",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_2360baf81923da3e.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_2360baf81923da3e"
+            ],
+            "color2": []
+          }
+        ]
+      },
+      "skirt_1": {
+        "file": "modelsrc/female_hawke/fg/native_f_skirt_boots.smd",
+        "material_chains": [
+          {
+            "material": "skirt",
+            "triangles": 350,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/female/skirt.vmt",
+            "basetextures": [
+              "Models\\LT_C\\sci_fi\\humans\\female/skirt"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_2360baf81923da3e",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_2360baf81923da3e.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_2360baf81923da3e"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 1476,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          }
+        ]
+      },
+      "head": {
+        "file": "modelsrc/female_hawke/common/head.smd",
+        "material_chains": [
+          {
+            "material": "hawke_face",
+            "triangles": 3857,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/hawke/hawke_face.vmt",
+            "basetextures": [
+              "models\\lt_c\\sci_fi\\humans\\hawke\\hawke_face"
+            ],
+            "color2": []
+          },
+          {
+            "material": "hawke_eyelashes",
+            "triangles": 240,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/hawke/hawke_eyelashes.vmt",
+            "basetextures": [
+              "models\\lt_c\\sci_fi\\humans\\hawke\\hawke_eyelashes"
+            ],
+            "color2": []
+          },
+          {
+            "material": "hawke_eyeball_l",
+            "triangles": 136,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/hawke/hawke_eyeball_l.vmt",
+            "basetextures": [
+              "models/characters\\Security_Suit_Fem\\shared\\eyeball_base"
+            ],
+            "color2": []
+          },
+          {
+            "material": "hawke_eyeball_r",
+            "triangles": 136,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/hawke/hawke_eyeball_r.vmt",
+            "basetextures": [
+              "models/characters\\Security_Suit_Fem\\shared\\eyeball_base"
+            ],
+            "color2": []
+          }
+        ]
+      }
+    }
+  },
+  {
+    "model": "female_hawke",
+    "department": "party",
+    "roles": {
+      "skirt_0": {
+        "file": "modelsrc/female_hawke/party/native_f_skirt_pumps.smd",
+        "material_chains": [
+          {
+            "material": "u_9888d9e716ad91b7",
+            "triangles": 769,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_9888d9e716ad91b7.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_9888d9e716ad91b7"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 354,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_584fd7ffd1fa11a8",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_584fd7ffd1fa11a8.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_584fd7ffd1fa11a8"
+            ],
+            "color2": [
+              "[0.88 0.88 0.88]"
+            ]
+          }
+        ]
+      },
+      "skirt_1": {
+        "file": "modelsrc/female_hawke/party/native_f_skirt_boots.smd",
+        "material_chains": [
+          {
+            "material": "skirt",
+            "triangles": 350,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/female/skirt.vmt",
+            "basetextures": [
+              "Models\\LT_C\\sci_fi\\humans\\female/skirt"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_584fd7ffd1fa11a8",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_584fd7ffd1fa11a8.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_584fd7ffd1fa11a8"
+            ],
+            "color2": [
+              "[0.88 0.88 0.88]"
+            ]
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 1476,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          }
+        ]
+      },
+      "head": {
+        "file": "modelsrc/female_hawke/common/head.smd",
+        "material_chains": [
+          {
+            "material": "hawke_face",
+            "triangles": 3857,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/hawke/hawke_face.vmt",
+            "basetextures": [
+              "models\\lt_c\\sci_fi\\humans\\hawke\\hawke_face"
+            ],
+            "color2": []
+          },
+          {
+            "material": "hawke_eyelashes",
+            "triangles": 240,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/hawke/hawke_eyelashes.vmt",
+            "basetextures": [
+              "models\\lt_c\\sci_fi\\humans\\hawke\\hawke_eyelashes"
+            ],
+            "color2": []
+          },
+          {
+            "material": "hawke_eyeball_l",
+            "triangles": 136,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/hawke/hawke_eyeball_l.vmt",
+            "basetextures": [
+              "models/characters\\Security_Suit_Fem\\shared\\eyeball_base"
+            ],
+            "color2": []
+          },
+          {
+            "material": "hawke_eyeball_r",
+            "triangles": 136,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/hawke/hawke_eyeball_r.vmt",
+            "basetextures": [
+              "models/characters\\Security_Suit_Fem\\shared\\eyeball_base"
+            ],
+            "color2": []
+          }
+        ]
+      }
+    }
+  },
+  {
+    "model": "female_rochelle",
+    "department": "fg",
+    "roles": {
+      "skirt_0": {
+        "file": "modelsrc/female_rochelle/fg/native_f_skirt_pumps_black.smd",
+        "material_chains": [
+          {
+            "material": "u_9888d9e716ad91b7",
+            "triangles": 769,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_9888d9e716ad91b7.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_9888d9e716ad91b7"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 354,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_2360baf81923da3e",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_2360baf81923da3e.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_2360baf81923da3e"
+            ],
+            "color2": []
+          }
+        ]
+      },
+      "skirt_1": {
+        "file": "modelsrc/female_rochelle/fg/native_f_skirt_boots_black.smd",
+        "material_chains": [
+          {
+            "material": "skirt_black",
+            "triangles": 350,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/female/skirt_black.vmt",
+            "basetextures": [
+              "Models\\LT_C\\sci_fi\\humans\\female/skirt_black"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_2360baf81923da3e",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_2360baf81923da3e.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_2360baf81923da3e"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 1476,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          }
+        ]
+      },
+      "head": {
+        "file": "modelsrc/female_rochelle/common/head.smd",
+        "material_chains": [
+          {
+            "material": "producer_eyeball_r",
+            "triangles": 26,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/l4d/producer_eyeball_r.vmt",
+            "basetextures": [],
+            "color2": []
+          },
+          {
+            "material": "producer_eyeball_l",
+            "triangles": 26,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/l4d/producer_eyeball_l.vmt",
+            "basetextures": [],
+            "color2": []
+          },
+          {
+            "material": "producer_hair",
+            "triangles": 30,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/l4d/producer_hair.vmt",
+            "basetextures": [
+              "models\\lt_c\\sci_fi\\humans\\l4d\\producer_hair_color"
+            ],
+            "color2": []
+          },
+          {
+            "material": "producer_head",
+            "triangles": 6910,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/l4d/producer_head.vmt",
+            "basetextures": [
+              "models\\lt_c\\sci_fi\\humans\\l4d\\producer_head_color"
+            ],
+            "color2": []
+          }
+        ]
+      }
+    }
+  },
+  {
+    "model": "female_rochelle",
+    "department": "party",
+    "roles": {
+      "skirt_0": {
+        "file": "modelsrc/female_rochelle/party/native_f_skirt_pumps_black.smd",
+        "material_chains": [
+          {
+            "material": "u_9888d9e716ad91b7",
+            "triangles": 769,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_9888d9e716ad91b7.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_9888d9e716ad91b7"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 354,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_584fd7ffd1fa11a8",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_584fd7ffd1fa11a8.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_584fd7ffd1fa11a8"
+            ],
+            "color2": [
+              "[0.88 0.88 0.88]"
+            ]
+          }
+        ]
+      },
+      "skirt_1": {
+        "file": "modelsrc/female_rochelle/party/native_f_skirt_boots_black.smd",
+        "material_chains": [
+          {
+            "material": "skirt_black",
+            "triangles": 350,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/female/skirt_black.vmt",
+            "basetextures": [
+              "Models\\LT_C\\sci_fi\\humans\\female/skirt_black"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_584fd7ffd1fa11a8",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_584fd7ffd1fa11a8.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_584fd7ffd1fa11a8"
+            ],
+            "color2": [
+              "[0.88 0.88 0.88]"
+            ]
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 1476,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          }
+        ]
+      },
+      "head": {
+        "file": "modelsrc/female_rochelle/common/head.smd",
+        "material_chains": [
+          {
+            "material": "producer_eyeball_r",
+            "triangles": 26,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/l4d/producer_eyeball_r.vmt",
+            "basetextures": [],
+            "color2": []
+          },
+          {
+            "material": "producer_eyeball_l",
+            "triangles": 26,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/l4d/producer_eyeball_l.vmt",
+            "basetextures": [],
+            "color2": []
+          },
+          {
+            "material": "producer_hair",
+            "triangles": 30,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/l4d/producer_hair.vmt",
+            "basetextures": [
+              "models\\lt_c\\sci_fi\\humans\\l4d\\producer_hair_color"
+            ],
+            "color2": []
+          },
+          {
+            "material": "producer_head",
+            "triangles": 6910,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/l4d/producer_head.vmt",
+            "basetextures": [
+              "models\\lt_c\\sci_fi\\humans\\l4d\\producer_head_color"
+            ],
+            "color2": []
+          }
+        ]
+      }
+    }
+  },
+  {
+    "model": "female_wraith",
+    "department": "fg",
+    "roles": {
+      "skirt_0": {
+        "file": "modelsrc/female_wraith/fg/native_f_skirt_pumps.smd",
+        "material_chains": [
+          {
+            "material": "u_9888d9e716ad91b7",
+            "triangles": 769,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_9888d9e716ad91b7.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_9888d9e716ad91b7"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 354,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_2360baf81923da3e",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_2360baf81923da3e.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_2360baf81923da3e"
+            ],
+            "color2": []
+          }
+        ]
+      },
+      "skirt_1": {
+        "file": "modelsrc/female_wraith/fg/native_f_skirt_boots.smd",
+        "material_chains": [
+          {
+            "material": "skirt",
+            "triangles": 350,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/female/skirt.vmt",
+            "basetextures": [
+              "Models\\LT_C\\sci_fi\\humans\\female/skirt"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_2360baf81923da3e",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_2360baf81923da3e.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_2360baf81923da3e"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 1476,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          }
+        ]
+      },
+      "head": {
+        "file": "modelsrc/female_wraith/common/head.smd",
+        "material_chains": [
+          {
+            "material": "fmouth",
+            "triangles": 316,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/wraith/fmouth.vmt",
+            "basetextures": [
+              "Models\\LT_C\\sci_fi\\humans\\wraith/fmouth"
+            ],
+            "color2": []
+          },
+          {
+            "material": "eyeball_r_blue",
+            "triangles": 13,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/shared/eyeball_r_blue.vmt",
+            "basetextures": [],
+            "color2": []
+          },
+          {
+            "material": "eyeball_l_blue",
+            "triangles": 13,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/shared/eyeball_l_blue.vmt",
+            "basetextures": [],
+            "color2": []
+          },
+          {
+            "material": "kit_facemap_diff",
+            "triangles": 1383,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/wraith/kit_facemap_diff.vmt",
+            "basetextures": [
+              "Models\\LT_C\\sci_fi\\humans\\wraith/kit_facemap_diff"
+            ],
+            "color2": []
+          }
+        ]
+      }
+    }
+  },
+  {
+    "model": "female_wraith",
+    "department": "party",
+    "roles": {
+      "skirt_0": {
+        "file": "modelsrc/female_wraith/party/native_f_skirt_pumps.smd",
+        "material_chains": [
+          {
+            "material": "u_9888d9e716ad91b7",
+            "triangles": 769,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_9888d9e716ad91b7.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_9888d9e716ad91b7"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 354,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_584fd7ffd1fa11a8",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_584fd7ffd1fa11a8.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_584fd7ffd1fa11a8"
+            ],
+            "color2": [
+              "[0.88 0.88 0.88]"
+            ]
+          }
+        ]
+      },
+      "skirt_1": {
+        "file": "modelsrc/female_wraith/party/native_f_skirt_boots.smd",
+        "material_chains": [
+          {
+            "material": "skirt",
+            "triangles": 350,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/female/skirt.vmt",
+            "basetextures": [
+              "Models\\LT_C\\sci_fi\\humans\\female/skirt"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_584fd7ffd1fa11a8",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_584fd7ffd1fa11a8.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_584fd7ffd1fa11a8"
+            ],
+            "color2": [
+              "[0.88 0.88 0.88]"
+            ]
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 1476,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          }
+        ]
+      },
+      "head": {
+        "file": "modelsrc/female_wraith/common/head.smd",
+        "material_chains": [
+          {
+            "material": "fmouth",
+            "triangles": 316,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/wraith/fmouth.vmt",
+            "basetextures": [
+              "Models\\LT_C\\sci_fi\\humans\\wraith/fmouth"
+            ],
+            "color2": []
+          },
+          {
+            "material": "eyeball_r_blue",
+            "triangles": 13,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/shared/eyeball_r_blue.vmt",
+            "basetextures": [],
+            "color2": []
+          },
+          {
+            "material": "eyeball_l_blue",
+            "triangles": 13,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/shared/eyeball_l_blue.vmt",
+            "basetextures": [],
+            "color2": []
+          },
+          {
+            "material": "kit_facemap_diff",
+            "triangles": 1383,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/wraith/kit_facemap_diff.vmt",
+            "basetextures": [
+              "Models\\LT_C\\sci_fi\\humans\\wraith/kit_facemap_diff"
+            ],
+            "color2": []
+          }
+        ]
+      }
+    }
+  },
+  {
+    "model": "female_zoey",
+    "department": "fg",
+    "roles": {
+      "skirt_0": {
+        "file": "modelsrc/female_zoey/fg/native_f_skirt_pumps.smd",
+        "material_chains": [
+          {
+            "material": "u_9888d9e716ad91b7",
+            "triangles": 769,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_9888d9e716ad91b7.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_9888d9e716ad91b7"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 354,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_2360baf81923da3e",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_2360baf81923da3e.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_2360baf81923da3e"
+            ],
+            "color2": []
+          }
+        ]
+      },
+      "skirt_1": {
+        "file": "modelsrc/female_zoey/fg/native_f_skirt_boots.smd",
+        "material_chains": [
+          {
+            "material": "skirt",
+            "triangles": 350,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/female/skirt.vmt",
+            "basetextures": [
+              "Models\\LT_C\\sci_fi\\humans\\female/skirt"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_2360baf81923da3e",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_2360baf81923da3e.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_2360baf81923da3e"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 1476,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          }
+        ]
+      },
+      "head": {
+        "file": "modelsrc/female_zoey/common/head.smd",
+        "material_chains": [
+          {
+            "material": "teenangst_eyeball_r",
+            "triangles": 36,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/l4d/teenangst_eyeball_r.vmt",
+            "basetextures": [
+              "models/Humans/Male/eyeball_r"
+            ],
+            "color2": []
+          },
+          {
+            "material": "teenangst_eyeball_l",
+            "triangles": 44,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/l4d/teenangst_eyeball_l.vmt",
+            "basetextures": [
+              "models/Humans/Male/eyeball_r"
+            ],
+            "color2": []
+          },
+          {
+            "material": "zoey_hair",
+            "triangles": 868,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/l4d/zoey_hair.vmt",
+            "basetextures": [
+              "models\\lt_c\\sci_fi\\humans\\l4d\\zoey_hair_blonde"
+            ],
+            "color2": []
+          },
+          {
+            "material": "zoey_head",
+            "triangles": 4020,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/l4d/zoey_head.vmt",
+            "basetextures": [
+              "models\\lt_c\\sci_fi\\humans\\l4d\\zoey_head_blonde"
+            ],
+            "color2": []
+          }
+        ]
+      }
+    }
+  },
+  {
+    "model": "female_zoey",
+    "department": "party",
+    "roles": {
+      "skirt_0": {
+        "file": "modelsrc/female_zoey/party/native_f_skirt_pumps.smd",
+        "material_chains": [
+          {
+            "material": "u_9888d9e716ad91b7",
+            "triangles": 769,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_9888d9e716ad91b7.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_9888d9e716ad91b7"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 354,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_584fd7ffd1fa11a8",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_584fd7ffd1fa11a8.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_584fd7ffd1fa11a8"
+            ],
+            "color2": [
+              "[0.88 0.88 0.88]"
+            ]
+          }
+        ]
+      },
+      "skirt_1": {
+        "file": "modelsrc/female_zoey/party/native_f_skirt_boots.smd",
+        "material_chains": [
+          {
+            "material": "skirt",
+            "triangles": 350,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/female/skirt.vmt",
+            "basetextures": [
+              "Models\\LT_C\\sci_fi\\humans\\female/skirt"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_584fd7ffd1fa11a8",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_584fd7ffd1fa11a8.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_584fd7ffd1fa11a8"
+            ],
+            "color2": [
+              "[0.88 0.88 0.88]"
+            ]
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 1476,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          }
+        ]
+      },
+      "head": {
+        "file": "modelsrc/female_zoey/common/head.smd",
+        "material_chains": [
+          {
+            "material": "teenangst_eyeball_r",
+            "triangles": 36,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/l4d/teenangst_eyeball_r.vmt",
+            "basetextures": [
+              "models/Humans/Male/eyeball_r"
+            ],
+            "color2": []
+          },
+          {
+            "material": "teenangst_eyeball_l",
+            "triangles": 44,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/l4d/teenangst_eyeball_l.vmt",
+            "basetextures": [
+              "models/Humans/Male/eyeball_r"
+            ],
+            "color2": []
+          },
+          {
+            "material": "zoey_hair",
+            "triangles": 868,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/l4d/zoey_hair.vmt",
+            "basetextures": [
+              "models\\lt_c\\sci_fi\\humans\\l4d\\zoey_hair_blonde"
+            ],
+            "color2": []
+          },
+          {
+            "material": "zoey_head",
+            "triangles": 4020,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/l4d/zoey_head.vmt",
+            "basetextures": [
+              "models\\lt_c\\sci_fi\\humans\\l4d\\zoey_head_blonde"
+            ],
+            "color2": []
+          }
+        ]
+      }
+    }
+  },
+  {
+    "model": "female_01",
+    "department": "army",
+    "roles": {
+      "skirt_0": {
+        "file": "modelsrc/female_01/army/native_f_skirt_pumps.smd",
+        "material_chains": [
+          {
+            "material": "u_9888d9e716ad91b7",
+            "triangles": 769,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_9888d9e716ad91b7.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_9888d9e716ad91b7"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 354,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          },
+          {
+            "material": "army_f_cloth_lower",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_fix02/army/army_f_cloth_lower.vmt",
+            "basetextures": [
+              "models/gr/uniform_fix02/army/army_f_cloth_lower"
+            ],
+            "color2": []
+          }
+        ]
+      },
+      "skirt_1": {
+        "file": "modelsrc/female_01/army/native_f_skirt_boots.smd",
+        "material_chains": [
+          {
+            "material": "skirt",
+            "triangles": 350,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/female/skirt.vmt",
+            "basetextures": [
+              "Models\\LT_C\\sci_fi\\humans\\female/skirt"
+            ],
+            "color2": []
+          },
+          {
+            "material": "army_f_cloth_lower",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_fix02/army/army_f_cloth_lower.vmt",
+            "basetextures": [
+              "models/gr/uniform_fix02/army/army_f_cloth_lower"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 1476,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          }
+        ]
+      },
+      "head": {
+        "file": "modelsrc/female_01/common/head.smd",
+        "material_chains": [
+          {
+            "material": "mouth",
+            "triangles": 193,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/shared/mouth.vmt",
+            "basetextures": [
+              "Models\\LT_C\\sci_fi\\humans\\Shared\\mouth"
+            ],
+            "color2": []
+          },
+          {
+            "material": "eyeball_l_blue",
+            "triangles": 15,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/shared/eyeball_l_blue.vmt",
+            "basetextures": [],
+            "color2": []
+          },
+          {
+            "material": "eyeball_r_blue",
+            "triangles": 15,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/shared/eyeball_r_blue.vmt",
+            "basetextures": [],
+            "color2": []
+          },
+          {
+            "material": "joey_facemap",
+            "triangles": 1389,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/citizens/joey_facemap.vmt",
+            "basetextures": [
+              "Models\\LT_C\\sci_fi\\humans\\citizens\\joey_facemap"
+            ],
+            "color2": []
+          }
+        ]
+      }
+    }
+  },
+  {
+    "model": "female_02",
+    "department": "army",
+    "roles": {
+      "skirt_0": {
+        "file": "modelsrc/female_02/army/native_f_skirt_pumps.smd",
+        "material_chains": [
+          {
+            "material": "u_9888d9e716ad91b7",
+            "triangles": 769,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_9888d9e716ad91b7.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_9888d9e716ad91b7"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 354,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          },
+          {
+            "material": "army_f_cloth_lower",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_fix02/army/army_f_cloth_lower.vmt",
+            "basetextures": [
+              "models/gr/uniform_fix02/army/army_f_cloth_lower"
+            ],
+            "color2": []
+          }
+        ]
+      },
+      "skirt_1": {
+        "file": "modelsrc/female_02/army/native_f_skirt_boots.smd",
+        "material_chains": [
+          {
+            "material": "skirt",
+            "triangles": 350,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/female/skirt.vmt",
+            "basetextures": [
+              "Models\\LT_C\\sci_fi\\humans\\female/skirt"
+            ],
+            "color2": []
+          },
+          {
+            "material": "army_f_cloth_lower",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_fix02/army/army_f_cloth_lower.vmt",
+            "basetextures": [
+              "models/gr/uniform_fix02/army/army_f_cloth_lower"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 1476,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          }
+        ]
+      },
+      "head": {
+        "file": "modelsrc/female_02/common/head.smd",
+        "material_chains": [
+          {
+            "material": "eyeball_l",
+            "triangles": 16,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/shared/eyeball_l.vmt",
+            "basetextures": [],
+            "color2": []
+          },
+          {
+            "material": "mouth",
+            "triangles": 208,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/shared/mouth.vmt",
+            "basetextures": [
+              "Models\\LT_C\\sci_fi\\humans\\Shared\\mouth"
+            ],
+            "color2": []
+          },
+          {
+            "material": "fmouth",
+            "triangles": 1,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/shared/fmouth.vmt",
+            "basetextures": [
+              "models/lt_c/sci_fi/humans/shared\\fmouth"
+            ],
+            "color2": []
+          },
+          {
+            "material": "kanisha_cylmap",
+            "triangles": 1265,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/citizens/kanisha_cylmap.vmt",
+            "basetextures": [
+              "models\\lt_c\\sci_fi\\humans\\citizens/kanisha_cylmap"
+            ],
+            "color2": []
+          },
+          {
+            "material": "eyeball_r",
+            "triangles": 16,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/shared/eyeball_r.vmt",
+            "basetextures": [],
+            "color2": []
+          }
+        ]
+      }
+    }
+  },
+  {
+    "model": "female_03",
+    "department": "army",
+    "roles": {
+      "skirt_0": {
+        "file": "modelsrc/female_03/army/native_f_skirt_pumps_black.smd",
+        "material_chains": [
+          {
+            "material": "u_9888d9e716ad91b7",
+            "triangles": 769,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_9888d9e716ad91b7.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_9888d9e716ad91b7"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 354,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          },
+          {
+            "material": "army_f_cloth_lower",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_fix02/army/army_f_cloth_lower.vmt",
+            "basetextures": [
+              "models/gr/uniform_fix02/army/army_f_cloth_lower"
+            ],
+            "color2": []
+          }
+        ]
+      },
+      "skirt_1": {
+        "file": "modelsrc/female_03/army/native_f_skirt_boots_black.smd",
+        "material_chains": [
+          {
+            "material": "skirt_black",
+            "triangles": 350,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/female/skirt_black.vmt",
+            "basetextures": [
+              "Models\\LT_C\\sci_fi\\humans\\female/skirt_black"
+            ],
+            "color2": []
+          },
+          {
+            "material": "army_f_cloth_lower",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_fix02/army/army_f_cloth_lower.vmt",
+            "basetextures": [
+              "models/gr/uniform_fix02/army/army_f_cloth_lower"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 1476,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          }
+        ]
+      },
+      "head": {
+        "file": "modelsrc/female_03/common/head.smd",
+        "material_chains": [
+          {
+            "material": "kim_facemap",
+            "triangles": 1358,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/citizens/kim_facemap.vmt",
+            "basetextures": [
+              "models\\lt_c\\sci_fi\\humans\\citizens\\kim_facemap"
+            ],
+            "color2": []
+          },
+          {
+            "material": "mouth",
+            "triangles": 195,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/shared/mouth.vmt",
+            "basetextures": [
+              "Models\\LT_C\\sci_fi\\humans\\Shared\\mouth"
+            ],
+            "color2": []
+          },
+          {
+            "material": "eyeball_l_black",
+            "triangles": 15,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/shared/eyeball_l_black.vmt",
+            "basetextures": [],
+            "color2": []
+          },
+          {
+            "material": "eyeball_r_black",
+            "triangles": 15,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/shared/eyeball_r_black.vmt",
+            "basetextures": [],
+            "color2": []
+          }
+        ]
+      }
+    }
+  },
+  {
+    "model": "female_04",
+    "department": "army",
+    "roles": {
+      "skirt_0": {
+        "file": "modelsrc/female_04/army/native_f_skirt_pumps.smd",
+        "material_chains": [
+          {
+            "material": "u_9888d9e716ad91b7",
+            "triangles": 769,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_9888d9e716ad91b7.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_9888d9e716ad91b7"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 354,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          },
+          {
+            "material": "army_f_cloth_lower",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_fix02/army/army_f_cloth_lower.vmt",
+            "basetextures": [
+              "models/gr/uniform_fix02/army/army_f_cloth_lower"
+            ],
+            "color2": []
+          }
+        ]
+      },
+      "skirt_1": {
+        "file": "modelsrc/female_04/army/native_f_skirt_boots.smd",
+        "material_chains": [
+          {
+            "material": "skirt",
+            "triangles": 350,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/female/skirt.vmt",
+            "basetextures": [
+              "Models\\LT_C\\sci_fi\\humans\\female/skirt"
+            ],
+            "color2": []
+          },
+          {
+            "material": "army_f_cloth_lower",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_fix02/army/army_f_cloth_lower.vmt",
+            "basetextures": [
+              "models/gr/uniform_fix02/army/army_f_cloth_lower"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 1476,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          }
+        ]
+      },
+      "head": {
+        "file": "modelsrc/female_04/common/head.smd",
+        "material_chains": [
+          {
+            "material": "eyeball_l",
+            "triangles": 13,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/shared/eyeball_l.vmt",
+            "basetextures": [],
+            "color2": []
+          },
+          {
+            "material": "chau_facemap",
+            "triangles": 1705,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/citizens/chau_facemap.vmt",
+            "basetextures": [
+              "models\\lt_c\\sci_fi\\humans\\citizens\\chau_facemap"
+            ],
+            "color2": []
+          },
+          {
+            "material": "eyeball_r",
+            "triangles": 13,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/shared/eyeball_r.vmt",
+            "basetextures": [],
+            "color2": []
+          },
+          {
+            "material": "fmouth",
+            "triangles": 188,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/shared/fmouth.vmt",
+            "basetextures": [
+              "models/lt_c/sci_fi/humans/shared\\fmouth"
+            ],
+            "color2": []
+          }
+        ]
+      }
+    }
+  },
+  {
+    "model": "female_06",
+    "department": "army",
+    "roles": {
+      "skirt_0": {
+        "file": "modelsrc/female_06/army/native_f_skirt_pumps.smd",
+        "material_chains": [
+          {
+            "material": "u_9888d9e716ad91b7",
+            "triangles": 769,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_9888d9e716ad91b7.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_9888d9e716ad91b7"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 354,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          },
+          {
+            "material": "army_f_cloth_lower",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_fix02/army/army_f_cloth_lower.vmt",
+            "basetextures": [
+              "models/gr/uniform_fix02/army/army_f_cloth_lower"
+            ],
+            "color2": []
+          }
+        ]
+      },
+      "skirt_1": {
+        "file": "modelsrc/female_06/army/native_f_skirt_boots.smd",
+        "material_chains": [
+          {
+            "material": "skirt",
+            "triangles": 350,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/female/skirt.vmt",
+            "basetextures": [
+              "Models\\LT_C\\sci_fi\\humans\\female/skirt"
+            ],
+            "color2": []
+          },
+          {
+            "material": "army_f_cloth_lower",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_fix02/army/army_f_cloth_lower.vmt",
+            "basetextures": [
+              "models/gr/uniform_fix02/army/army_f_cloth_lower"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 1476,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          }
+        ]
+      },
+      "head": {
+        "file": "modelsrc/female_06/common/head.smd",
+        "material_chains": [
+          {
+            "material": "fmouth",
+            "triangles": 192,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/shared/fmouth.vmt",
+            "basetextures": [
+              "models/lt_c/sci_fi/humans/shared\\fmouth"
+            ],
+            "color2": []
+          },
+          {
+            "material": "eyeball_r",
+            "triangles": 9,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/shared/eyeball_r.vmt",
+            "basetextures": [],
+            "color2": []
+          },
+          {
+            "material": "eyeball_l",
+            "triangles": 9,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/shared/eyeball_l.vmt",
+            "basetextures": [],
+            "color2": []
+          },
+          {
+            "material": "naomi_facemap",
+            "triangles": 1350,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/citizens/naomi_facemap.vmt",
+            "basetextures": [
+              "models\\lt_c\\sci_fi\\humans\\citizens\\naomi_facemap"
+            ],
+            "color2": []
+          }
+        ]
+      }
+    }
+  },
+  {
+    "model": "female_07",
+    "department": "army",
+    "roles": {
+      "skirt_0": {
+        "file": "modelsrc/female_07/army/native_f_skirt_pumps_black.smd",
+        "material_chains": [
+          {
+            "material": "u_9888d9e716ad91b7",
+            "triangles": 769,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_9888d9e716ad91b7.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_9888d9e716ad91b7"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 354,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          },
+          {
+            "material": "army_f_cloth_lower",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_fix02/army/army_f_cloth_lower.vmt",
+            "basetextures": [
+              "models/gr/uniform_fix02/army/army_f_cloth_lower"
+            ],
+            "color2": []
+          }
+        ]
+      },
+      "skirt_1": {
+        "file": "modelsrc/female_07/army/native_f_skirt_boots_black.smd",
+        "material_chains": [
+          {
+            "material": "skirt_black",
+            "triangles": 350,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/female/skirt_black.vmt",
+            "basetextures": [
+              "Models\\LT_C\\sci_fi\\humans\\female/skirt_black"
+            ],
+            "color2": []
+          },
+          {
+            "material": "army_f_cloth_lower",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_fix02/army/army_f_cloth_lower.vmt",
+            "basetextures": [
+              "models/gr/uniform_fix02/army/army_f_cloth_lower"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 1476,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          }
+        ]
+      },
+      "head": {
+        "file": "modelsrc/female_07/common/head.smd",
+        "material_chains": [
+          {
+            "material": "fmouth",
+            "triangles": 193,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/shared/fmouth.vmt",
+            "basetextures": [
+              "models/lt_c/sci_fi/humans/shared\\fmouth"
+            ],
+            "color2": []
+          },
+          {
+            "material": "eyeball_r_black",
+            "triangles": 8,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/shared/eyeball_r_black.vmt",
+            "basetextures": [],
+            "color2": []
+          },
+          {
+            "material": "eyeball_l_black",
+            "triangles": 8,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/shared/eyeball_l_black.vmt",
+            "basetextures": [],
+            "color2": []
+          },
+          {
+            "material": "lakeetra_facemap",
+            "triangles": 1310,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/citizens/lakeetra_facemap.vmt",
+            "basetextures": [
+              "models\\lt_c\\sci_fi\\humans\\citizens\\lakeetra_facemap"
+            ],
+            "color2": []
+          }
+        ]
+      }
+    }
+  },
+  {
+    "model": "female_fang",
+    "department": "army",
+    "roles": {
+      "skirt_0": {
+        "file": "modelsrc/female_fang/army/native_f_skirt_pumps.smd",
+        "material_chains": [
+          {
+            "material": "u_9888d9e716ad91b7",
+            "triangles": 769,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_9888d9e716ad91b7.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_9888d9e716ad91b7"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 354,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          },
+          {
+            "material": "army_f_cloth_lower",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_fix02/army/army_f_cloth_lower.vmt",
+            "basetextures": [
+              "models/gr/uniform_fix02/army/army_f_cloth_lower"
+            ],
+            "color2": []
+          }
+        ]
+      },
+      "skirt_1": {
+        "file": "modelsrc/female_fang/army/native_f_skirt_boots.smd",
+        "material_chains": [
+          {
+            "material": "skirt",
+            "triangles": 350,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/female/skirt.vmt",
+            "basetextures": [
+              "Models\\LT_C\\sci_fi\\humans\\female/skirt"
+            ],
+            "color2": []
+          },
+          {
+            "material": "army_f_cloth_lower",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_fix02/army/army_f_cloth_lower.vmt",
+            "basetextures": [
+              "models/gr/uniform_fix02/army/army_f_cloth_lower"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 1476,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          }
+        ]
+      },
+      "head": {
+        "file": "modelsrc/female_fang/common/head.smd",
+        "material_chains": [
+          {
+            "material": "fang_skin",
+            "triangles": 4877,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/fang/fang_skin.vmt",
+            "basetextures": [
+              "Models\\LT_C\\sci_fi\\humans\\Fang\\fang_skin"
+            ],
+            "color2": []
+          },
+          {
+            "material": "fang_eyelashes",
+            "triangles": 1014,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/fang/fang_eyelashes.vmt",
+            "basetextures": [
+              "Models\\LT_C\\sci_fi\\humans\\Fang\\fang_hair"
+            ],
+            "color2": []
+          },
+          {
+            "material": "fang_eyeball_l",
+            "triangles": 144,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/fang/fang_eyeball_l.vmt",
+            "basetextures": [],
+            "color2": []
+          },
+          {
+            "material": "fang_eyeball_r",
+            "triangles": 144,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/fang/fang_eyeball_r.vmt",
+            "basetextures": [],
+            "color2": []
+          }
+        ]
+      }
+    }
+  },
+  {
+    "model": "female_hawke",
+    "department": "army",
+    "roles": {
+      "skirt_0": {
+        "file": "modelsrc/female_hawke/army/native_f_skirt_pumps.smd",
+        "material_chains": [
+          {
+            "material": "u_9888d9e716ad91b7",
+            "triangles": 769,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_9888d9e716ad91b7.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_9888d9e716ad91b7"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 354,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          },
+          {
+            "material": "army_f_cloth_lower",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_fix02/army/army_f_cloth_lower.vmt",
+            "basetextures": [
+              "models/gr/uniform_fix02/army/army_f_cloth_lower"
+            ],
+            "color2": []
+          }
+        ]
+      },
+      "skirt_1": {
+        "file": "modelsrc/female_hawke/army/native_f_skirt_boots.smd",
+        "material_chains": [
+          {
+            "material": "skirt",
+            "triangles": 350,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/female/skirt.vmt",
+            "basetextures": [
+              "Models\\LT_C\\sci_fi\\humans\\female/skirt"
+            ],
+            "color2": []
+          },
+          {
+            "material": "army_f_cloth_lower",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_fix02/army/army_f_cloth_lower.vmt",
+            "basetextures": [
+              "models/gr/uniform_fix02/army/army_f_cloth_lower"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 1476,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          }
+        ]
+      },
+      "head": {
+        "file": "modelsrc/female_hawke/common/head.smd",
+        "material_chains": [
+          {
+            "material": "hawke_face",
+            "triangles": 3857,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/hawke/hawke_face.vmt",
+            "basetextures": [
+              "models\\lt_c\\sci_fi\\humans\\hawke\\hawke_face"
+            ],
+            "color2": []
+          },
+          {
+            "material": "hawke_eyelashes",
+            "triangles": 240,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/hawke/hawke_eyelashes.vmt",
+            "basetextures": [
+              "models\\lt_c\\sci_fi\\humans\\hawke\\hawke_eyelashes"
+            ],
+            "color2": []
+          },
+          {
+            "material": "hawke_eyeball_l",
+            "triangles": 136,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/hawke/hawke_eyeball_l.vmt",
+            "basetextures": [
+              "models/characters\\Security_Suit_Fem\\shared\\eyeball_base"
+            ],
+            "color2": []
+          },
+          {
+            "material": "hawke_eyeball_r",
+            "triangles": 136,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/hawke/hawke_eyeball_r.vmt",
+            "basetextures": [
+              "models/characters\\Security_Suit_Fem\\shared\\eyeball_base"
+            ],
+            "color2": []
+          }
+        ]
+      }
+    }
+  },
+  {
+    "model": "female_rochelle",
+    "department": "army",
+    "roles": {
+      "skirt_0": {
+        "file": "modelsrc/female_rochelle/army/native_f_skirt_pumps_black.smd",
+        "material_chains": [
+          {
+            "material": "u_9888d9e716ad91b7",
+            "triangles": 769,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_9888d9e716ad91b7.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_9888d9e716ad91b7"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 354,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          },
+          {
+            "material": "army_f_cloth_lower",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_fix02/army/army_f_cloth_lower.vmt",
+            "basetextures": [
+              "models/gr/uniform_fix02/army/army_f_cloth_lower"
+            ],
+            "color2": []
+          }
+        ]
+      },
+      "skirt_1": {
+        "file": "modelsrc/female_rochelle/army/native_f_skirt_boots_black.smd",
+        "material_chains": [
+          {
+            "material": "skirt_black",
+            "triangles": 350,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/female/skirt_black.vmt",
+            "basetextures": [
+              "Models\\LT_C\\sci_fi\\humans\\female/skirt_black"
+            ],
+            "color2": []
+          },
+          {
+            "material": "army_f_cloth_lower",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_fix02/army/army_f_cloth_lower.vmt",
+            "basetextures": [
+              "models/gr/uniform_fix02/army/army_f_cloth_lower"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 1476,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          }
+        ]
+      },
+      "head": {
+        "file": "modelsrc/female_rochelle/common/head.smd",
+        "material_chains": [
+          {
+            "material": "producer_eyeball_r",
+            "triangles": 26,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/l4d/producer_eyeball_r.vmt",
+            "basetextures": [],
+            "color2": []
+          },
+          {
+            "material": "producer_eyeball_l",
+            "triangles": 26,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/l4d/producer_eyeball_l.vmt",
+            "basetextures": [],
+            "color2": []
+          },
+          {
+            "material": "producer_hair",
+            "triangles": 30,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/l4d/producer_hair.vmt",
+            "basetextures": [
+              "models\\lt_c\\sci_fi\\humans\\l4d\\producer_hair_color"
+            ],
+            "color2": []
+          },
+          {
+            "material": "producer_head",
+            "triangles": 6910,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/l4d/producer_head.vmt",
+            "basetextures": [
+              "models\\lt_c\\sci_fi\\humans\\l4d\\producer_head_color"
+            ],
+            "color2": []
+          }
+        ]
+      }
+    }
+  },
+  {
+    "model": "female_wraith",
+    "department": "army",
+    "roles": {
+      "skirt_0": {
+        "file": "modelsrc/female_wraith/army/native_f_skirt_pumps.smd",
+        "material_chains": [
+          {
+            "material": "u_9888d9e716ad91b7",
+            "triangles": 769,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_9888d9e716ad91b7.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_9888d9e716ad91b7"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 354,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          },
+          {
+            "material": "army_f_cloth_lower",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_fix02/army/army_f_cloth_lower.vmt",
+            "basetextures": [
+              "models/gr/uniform_fix02/army/army_f_cloth_lower"
+            ],
+            "color2": []
+          }
+        ]
+      },
+      "skirt_1": {
+        "file": "modelsrc/female_wraith/army/native_f_skirt_boots.smd",
+        "material_chains": [
+          {
+            "material": "skirt",
+            "triangles": 350,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/female/skirt.vmt",
+            "basetextures": [
+              "Models\\LT_C\\sci_fi\\humans\\female/skirt"
+            ],
+            "color2": []
+          },
+          {
+            "material": "army_f_cloth_lower",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_fix02/army/army_f_cloth_lower.vmt",
+            "basetextures": [
+              "models/gr/uniform_fix02/army/army_f_cloth_lower"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 1476,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          }
+        ]
+      },
+      "head": {
+        "file": "modelsrc/female_wraith/common/head.smd",
+        "material_chains": [
+          {
+            "material": "fmouth",
+            "triangles": 316,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/wraith/fmouth.vmt",
+            "basetextures": [
+              "Models\\LT_C\\sci_fi\\humans\\wraith/fmouth"
+            ],
+            "color2": []
+          },
+          {
+            "material": "eyeball_r_blue",
+            "triangles": 13,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/shared/eyeball_r_blue.vmt",
+            "basetextures": [],
+            "color2": []
+          },
+          {
+            "material": "eyeball_l_blue",
+            "triangles": 13,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/shared/eyeball_l_blue.vmt",
+            "basetextures": [],
+            "color2": []
+          },
+          {
+            "material": "kit_facemap_diff",
+            "triangles": 1383,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/wraith/kit_facemap_diff.vmt",
+            "basetextures": [
+              "Models\\LT_C\\sci_fi\\humans\\wraith/kit_facemap_diff"
+            ],
+            "color2": []
+          }
+        ]
+      }
+    }
+  },
+  {
+    "model": "female_zoey",
+    "department": "army",
+    "roles": {
+      "skirt_0": {
+        "file": "modelsrc/female_zoey/army/native_f_skirt_pumps.smd",
+        "material_chains": [
+          {
+            "material": "u_9888d9e716ad91b7",
+            "triangles": 769,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_9888d9e716ad91b7.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_9888d9e716ad91b7"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 354,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          },
+          {
+            "material": "army_f_cloth_lower",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_fix02/army/army_f_cloth_lower.vmt",
+            "basetextures": [
+              "models/gr/uniform_fix02/army/army_f_cloth_lower"
+            ],
+            "color2": []
+          }
+        ]
+      },
+      "skirt_1": {
+        "file": "modelsrc/female_zoey/army/native_f_skirt_boots.smd",
+        "material_chains": [
+          {
+            "material": "skirt",
+            "triangles": 350,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/female/skirt.vmt",
+            "basetextures": [
+              "Models\\LT_C\\sci_fi\\humans\\female/skirt"
+            ],
+            "color2": []
+          },
+          {
+            "material": "army_f_cloth_lower",
+            "triangles": 434,
+            "VMT": "addon/materials/models/gr/uniform_fix02/army/army_f_cloth_lower.vmt",
+            "basetextures": [
+              "models/gr/uniform_fix02/army/army_f_cloth_lower"
+            ],
+            "color2": []
+          },
+          {
+            "material": "u_0888f7473714313c",
+            "triangles": 1476,
+            "VMT": "addon/materials/models/gr/uniform_v04_compile/u_0888f7473714313c.vmt",
+            "basetextures": [
+              "models/gr/uniform_v04_compile/t_0888f7473714313c"
+            ],
+            "color2": []
+          }
+        ]
+      },
+      "head": {
+        "file": "modelsrc/female_zoey/common/head.smd",
+        "material_chains": [
+          {
+            "material": "teenangst_eyeball_r",
+            "triangles": 36,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/l4d/teenangst_eyeball_r.vmt",
+            "basetextures": [
+              "models/Humans/Male/eyeball_r"
+            ],
+            "color2": []
+          },
+          {
+            "material": "teenangst_eyeball_l",
+            "triangles": 44,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/l4d/teenangst_eyeball_l.vmt",
+            "basetextures": [
+              "models/Humans/Male/eyeball_r"
+            ],
+            "color2": []
+          },
+          {
+            "material": "zoey_hair",
+            "triangles": 868,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/l4d/zoey_hair.vmt",
+            "basetextures": [
+              "models\\lt_c\\sci_fi\\humans\\l4d\\zoey_hair_blonde"
+            ],
+            "color2": []
+          },
+          {
+            "material": "zoey_head",
+            "triangles": 4020,
+            "VMT": "addon/materials/models/lt_c/sci_fi/humans/l4d/zoey_head.vmt",
+            "basetextures": [
+              "models\\lt_c\\sci_fi\\humans\\l4d\\zoey_head_blonde"
+            ],
+            "color2": []
+          }
+        ]
+      }
+    }
+  }
+]

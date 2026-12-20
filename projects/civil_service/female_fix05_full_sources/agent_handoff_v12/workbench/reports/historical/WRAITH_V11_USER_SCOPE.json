@@ -1,0 +1,28 @@
+{
+  "request": "User rejected Wraith (the second model) as ugly and approved rebuilding only her removable short-hair base: remove heavy comb/part, natural short strands, modest crown and rounded nape.",
+  "approved_models": [
+    "female_wraith"
+  ],
+  "preserve_unchanged": [
+    "all Hawke files including her existing published V10 short base (not a new acceptance claim)",
+    "Wraith original head/face/eyes and textures",
+    "Wraith original Hair0-6 and integrated/native accessories",
+    "all hat meshes and separate external-hair copies",
+    "all 66 accepted belts",
+    "owner holsters",
+    "references female01/02/04/06/07",
+    "all other models, FIX04 and men"
+  ],
+  "starting_publication": "0c44005207d101de1de6a559f5b7bbd6c4be337c",
+  "selected_direction": "Compact unparted forward short crop built from actual curved tapered strand bundles over a thin close base; no big swept fringe or pointed nape wedge.",
+  "discarded_trials": [
+    "uniform flat close-crop shell without enough visible strands",
+    "native fringe retarget and short alpha chips"
+  ],
+  "preview_eye_note": "The renderer now approximates the ORIGINAL EyeRefract iris using original native eye-iris-blue and original QC eye centres for both old and new. Eye/face geometry and files are not edited. This corrects previous white-eye rendering only.",
+  "status": "LOCAL_INSTALLED_WORKING_NOT_USER_ACCEPTED_NOT_PUBLISHED",
+  "native_compilation_and_game": "NOT_RUN",
+  "selected_variant": "V11d: lower rounded copied closure + 1320 actual thin tapered strand bundles, including 120 extra crown bundles; first cap/alpha-chip trials rejected",
+  "review": "WRAITH_SHORT_CROP_V11_REVIEW.jpg",
+  "editable_inputs": "WRAITH_V11_EDITABLE_INPUTS.tar.xz"
+}

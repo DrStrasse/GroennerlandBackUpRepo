@@ -1,0 +1,66 @@
+{
+  "status": "WORKING_NOT_FINISHED_NOT_PUBLISHED",
+  "geometry": "head_dual_v8 after V8b and V8c patches",
+  "per_model": {
+    "female_01": {
+      "native": "V8c: cap front-band kink removed with coherent compact seating and local rear allowance. Beret rear improved; tiny native-hair edge near rear needs close verification, not acceptance.",
+      "external": "V8c: individual four views read; irregular rim/hair exits still require final alpha-material/native check."
+    },
+    "female_02": {
+      "native": "V8 four views read; no obvious major protrusion or excessive elongation in these source previews.",
+      "external": "V8 four views read; no obvious major clipping, Party/motion/native review still open."
+    },
+    "female_03": {
+      "native": "V8c four views read. Tiny dark native-scalp/hair patch remains on left beret wall; UNRESOLVED. Original head unchanged.",
+      "external": "V8c four views read. Tiny same beret-wall patch remains; copied hair itself much smoother after adaptive subdivision."
+    },
+    "female_04": {
+      "native": "V8 four views read; no obvious large native-head clipping.",
+      "external": "V8 four views read: rear tuft/kink at cap/beret transition still visible. Needs local copied-hair conformation, NOT base-hair cut or whole-beret lift."
+    },
+    "female_06": {
+      "native": "V8 four views read with integrated original hair. Compact peaked profile, no obvious major elongation in current source views; native acceptance pending.",
+      "external": "No separate external Hair group. Physical duplicate hats intentionally same native integrated-head fit."
+    },
+    "female_07": {
+      "native": "V8 four views read with integrated original hair; no obvious large clipping in those views.",
+      "external": "No separate external Hair group; physical hat duplicates only."
+    },
+    "female_fang": {
+      "native": "V8b four views read; localized beret-rear extension removed the prominent rear scalp intrusion in source previews.",
+      "external": "V8b four views read. Hair exits at rim still require alpha-material/native and pose review; no overall pass asserted."
+    },
+    "female_hawke": {
+      "native": "V8: separately removable V5 scalp now closes actual native cranial hole. All four views plus turn/tilt front/side read. No original head/face/hair edit.",
+      "external": "V8 four views read: cap/beret rear hair-card flares/tufts still require individual conformation. No scalp used in this role."
+    },
+    "female_rochelle": {
+      "native": "V8 four views read; original integrated ponytail left intact, hat proportions compact. Ponytail overlaps adjacent render columns, not another mesh edit.",
+      "external": "No separate external Hair group; physical hat duplicates only."
+    },
+    "female_wraith": {
+      "native": "V8: additive V5 scalp closes missing native cranium. Four views plus turn/tilt front/side read. Dark pre-existing face/neck atlas areas deliberately untouched.",
+      "external": "V8 four views read. Needs final close cap/beret hair-rim and native-material review, no overall acceptance."
+    },
+    "female_zoey": {
+      "native": "V8 four views read with integrated hairstyle; no obvious major clipping in these source previews.",
+      "external": "No separate external Hair group; physical hat duplicates only."
+    }
+  },
+  "source_preflight": "PASS66_QC_55_DISTINCT_RANK_FAMILIES_MAX48_MATERIALS_PROTECTED2835",
+  "accessory_surface_audits": {
+    "base_rows": 66,
+    "hair_rows": 66,
+    "accessory_overlap_candidates": 0,
+    "scope": "V8C actual hat meshes, native glasses and all Headset states; no game acceptance"
+  },
+  "accepted_belts_66_sha_pass": true,
+  "open_global": [
+    "Party final visual review not yet rerun for V8c",
+    "Headwear/hair pose review beyond two scalp owners incomplete",
+    "Tiny03 beret wall and external04/Hawke rear hair transitions unresolved",
+    "Rank motion remains FAILED and untouched",
+    "StudioMDL/GMod native acceptance NOT_RUN",
+    "Working archive manifests/docs stale; do not package as final"
+  ]
+}

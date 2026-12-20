@@ -1,0 +1,17 @@
+{
+  "status": "NOT_FINAL_ACCEPTANCE",
+  "model": "female_01",
+  "generated_departments": ["fg", "orpo", "gestapo", "komitet", "army"],
+  "generated_grades_per_department": 17,
+  "actual_donor_positions_UV_and_insignia_preserved_except_documented_fit_and_relief_lift": true,
+  "closeups": "8 source-left / fitted-female-right renders, grades09..16 in /var/tmp/gr_female_fix05/rank_closeup_v2",
+  "inspected_full_resolution": [9, 13, 16],
+  "grade13": "Original actual diamond relief stands above braid after small outward lift. Promising static result, not posed acceptance.",
+  "grade16": "Original actual sword/planet/gear assembly is legible above braid after small outward lift. No invented replacement symbol. Need both shoulders and posed checks.",
+  "grades09_12": "4,800-triangle actual donor meshes have heavily simplified small stars. Connectivity/UV-based lift does not yet establish an acceptably readable star silhouette. Grade09 closeup still insufficient. Do not present these as visually approved merely because17 source geometry hashes differ.",
+  "selection_diagnostic": "For09..12 actual silver-star palette UV (.34375,.09375) and outboard x>5 selects the same triangles as isolated components. UV validation did NOT magically recover missing detailed star geometry. Underlying source simplification must be addressed carefully without fictitious grades or silently replacing the specified donor.",
+  "all55_models_installed": false,
+  "Epaulettes_QC_expanded": false,
+  "native_or_animation_acceptance": false,
+  "FIX05_complete": false
+}

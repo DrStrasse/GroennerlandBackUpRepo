@@ -1,0 +1,17 @@
+{
+  "status": "ADDITIVE_WORKING_IMPLEMENTATION_COMPLETE_REVIEW_NOT_NATIVE_ACCEPTANCE",
+  "models": [
+    "female_hawke",
+    "female_wraith"
+  ],
+  "qc_count": 12,
+  "scalp_state": "Hair7 only (exclusive hair-off state, no external hairstyle)",
+  "original_Hair_0_3_and_native_head_unchanged": true,
+  "legacy_blank_states": "Preserved for source history; new complete-bare presets explicitly select Hair7, not legacy open-head blanks.",
+  "source_files_persisted": "SCALP_WORKING_INPUTS (6 SMD/VMT/VTF files, current V5)",
+  "visual_review": "All eight rest four-view scalp/head/hairstyle panels rendered; key rest views read. Native-role hat four views for both read, plus all eight front/side head-turn/tilt panels read.",
+  "analytic_seam_pose_max_difference_su": 4.987699736098499e-06,
+  "analytic_test_scope": "Six synthetic source LBS poses per owner, not native animations or flex validation",
+  "native_flex_and_game_acceptance": false,
+  "body_multipliers": "Recomputed; headwear4->7 for66 QC, Hair7->8 for12 QC. Published4-headwear migration provenance verified."
+}

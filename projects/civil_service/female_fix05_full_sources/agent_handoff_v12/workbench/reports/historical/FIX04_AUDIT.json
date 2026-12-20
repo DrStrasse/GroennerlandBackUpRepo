@@ -1,0 +1,7369 @@
+{
+  "status": "READ_ONLY_BASELINE_AUDIT",
+  "models": 66,
+  "departments": {
+    "fg": 11,
+    "orpo": 11,
+    "gestapo": 11,
+    "komitet": 11,
+    "party": 11,
+    "army": 11
+  },
+  "nonparty_distinct_rank_distribution": {
+    "3": 40,
+    "4": 10,
+    "5": 5
+  },
+  "models_inventory": [
+    {
+      "model": "female_01",
+      "department": "fg",
+      "qc": "modelsrc/female_01/fg/civil_service_female_01_fg.qc",
+      "group_order": [
+        "Hair",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "group_sizes": {
+        "Hair": 4,
+        "Headset": 4,
+        "Pants": 4,
+        "Epaulettes": 5,
+        "Ribbons": 3,
+        "Collar": 2,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "armband": 2
+      },
+      "collar_file_exists": true,
+      "epaulettes_distinct_project_files": [
+        "project_f_rank_00.smd",
+        "project_f_rank_01.smd",
+        "project_f_rank_02.smd"
+      ],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": "native_f_ribbons_big_2.smd",
+            "label": "native_f_ribbons_big_2.smd"
+          },
+          {
+            "index": 1,
+            "file": "native_f_ribbons_2.smd",
+            "label": "native_f_ribbons_2.smd"
+          },
+          {
+            "index": 2,
+            "file": null,
+            "label": null
+          }
+        ]
+      },
+      "default_recommended": {
+        "Hair": 1,
+        "Headset": 0,
+        "Pants": 3,
+        "Epaulettes": 4,
+        "Ribbons": 2,
+        "Collar": 1,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "armband": 1
+      },
+      "upper_long_sha256": "8719b46c3bac05ed488f9e9c156e5ec5353ddccee075f328156614c4be3c067c",
+      "band_sha256": "adf294550852e365b77f448441828caa47efd5397e4008140932b283901e79fc",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps.smd",
+          "sha256": "cbecd4ea8c8199cf9efa63c35dad0c3f2a109ab262826150b0c983a37c0b4689",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_2360baf81923da3e",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots.smd",
+          "sha256": "4c40671f44dbccc019b38e7ea6ee106697f57182a2093f61425b3bad366587f3",
+          "materials": [
+            "skirt",
+            "u_0888f7473714313c",
+            "u_2360baf81923da3e"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_01",
+      "department": "orpo",
+      "qc": "modelsrc/female_01/orpo/civil_service_female_01_orpo.qc",
+      "group_order": [
+        "Hair",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "group_sizes": {
+        "Hair": 4,
+        "Headset": 4,
+        "Pants": 4,
+        "Epaulettes": 5,
+        "Ribbons": 3,
+        "Collar": 2,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "armband": 2
+      },
+      "collar_file_exists": true,
+      "epaulettes_distinct_project_files": [
+        "project_f_rank_00.smd",
+        "project_f_rank_01.smd",
+        "project_f_rank_02.smd"
+      ],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": "native_f_ribbons_big_2.smd",
+            "label": "native_f_ribbons_big_2.smd"
+          },
+          {
+            "index": 1,
+            "file": "native_f_ribbons_2.smd",
+            "label": "native_f_ribbons_2.smd"
+          },
+          {
+            "index": 2,
+            "file": null,
+            "label": null
+          }
+        ]
+      },
+      "default_recommended": {
+        "Hair": 1,
+        "Headset": 0,
+        "Pants": 3,
+        "Epaulettes": 4,
+        "Ribbons": 2,
+        "Collar": 1,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "armband": 1
+      },
+      "upper_long_sha256": "3c440cc50c9a1b3e689d78806725da9cad6813a9f7992bafad27a492488c54b4",
+      "band_sha256": "d752285201c25041b89874c7bc9671ab5d4ec28eec04929a2f3c2ce3aebaf2ed",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps.smd",
+          "sha256": "13a57117324af3aa43688343cae3d733bb224d6c7f99d1dd9505d57c975bcc5f",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_9888d9e716ad91b7",
+            "u_d78975c84afb76b6"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots.smd",
+          "sha256": "82f41ca9ce90ba46b1c758730094a28409584ec4161e2d06e3f108a1f7bb4da4",
+          "materials": [
+            "skirt",
+            "u_0888f7473714313c",
+            "u_d78975c84afb76b6"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_01",
+      "department": "gestapo",
+      "qc": "modelsrc/female_01/gestapo/civil_service_female_01_gestapo.qc",
+      "group_order": [
+        "Hair",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "group_sizes": {
+        "Hair": 4,
+        "Headset": 4,
+        "Pants": 4,
+        "Epaulettes": 5,
+        "Ribbons": 3,
+        "Collar": 2,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "armband": 2
+      },
+      "collar_file_exists": true,
+      "epaulettes_distinct_project_files": [
+        "project_f_rank_00.smd",
+        "project_f_rank_01.smd",
+        "project_f_rank_02.smd"
+      ],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": "native_f_ribbons_big_2.smd",
+            "label": "native_f_ribbons_big_2.smd"
+          },
+          {
+            "index": 1,
+            "file": "native_f_ribbons_2.smd",
+            "label": "native_f_ribbons_2.smd"
+          },
+          {
+            "index": 2,
+            "file": null,
+            "label": null
+          }
+        ]
+      },
+      "default_recommended": {
+        "Hair": 1,
+        "Headset": 0,
+        "Pants": 3,
+        "Epaulettes": 4,
+        "Ribbons": 2,
+        "Collar": 1,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "armband": 1
+      },
+      "upper_long_sha256": "35ce7b3145a6d63654df9b858fdefece4ade0860be6e15f0ebff75ff21403e6d",
+      "band_sha256": "2640004f1f2f4db6427e4bb871a8bcb78f7b37e534a633949f0393b3e7785340",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps.smd",
+          "sha256": "ed1aea8e1311e8039b4378c33c5718d7f0f03eedb005c66cc6ad276fd75f1719",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_09f63fa6edf0ff62",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots.smd",
+          "sha256": "477d4a752c26659aee321281f2ee3d95656bc482484abbd99f0c74f76d77ecf4",
+          "materials": [
+            "skirt",
+            "u_0888f7473714313c",
+            "u_09f63fa6edf0ff62"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_01",
+      "department": "komitet",
+      "qc": "modelsrc/female_01/komitet/civil_service_female_01_komitet.qc",
+      "group_order": [
+        "Hair",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "group_sizes": {
+        "Hair": 4,
+        "Headset": 4,
+        "Pants": 4,
+        "Epaulettes": 5,
+        "Ribbons": 3,
+        "Collar": 2,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "armband": 2
+      },
+      "collar_file_exists": true,
+      "epaulettes_distinct_project_files": [
+        "project_f_rank_00.smd",
+        "project_f_rank_01.smd",
+        "project_f_rank_02.smd"
+      ],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": "native_f_ribbons_big_2.smd",
+            "label": "native_f_ribbons_big_2.smd"
+          },
+          {
+            "index": 1,
+            "file": "native_f_ribbons_2.smd",
+            "label": "native_f_ribbons_2.smd"
+          },
+          {
+            "index": 2,
+            "file": null,
+            "label": null
+          }
+        ]
+      },
+      "default_recommended": {
+        "Hair": 1,
+        "Headset": 0,
+        "Pants": 3,
+        "Epaulettes": 4,
+        "Ribbons": 2,
+        "Collar": 1,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "armband": 1
+      },
+      "upper_long_sha256": "35ce7b3145a6d63654df9b858fdefece4ade0860be6e15f0ebff75ff21403e6d",
+      "band_sha256": "fd6f27b5f45044448fa305b4422a819323536e50892bc1a379dcf7c6f590070a",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps.smd",
+          "sha256": "ed1aea8e1311e8039b4378c33c5718d7f0f03eedb005c66cc6ad276fd75f1719",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_09f63fa6edf0ff62",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots.smd",
+          "sha256": "477d4a752c26659aee321281f2ee3d95656bc482484abbd99f0c74f76d77ecf4",
+          "materials": [
+            "skirt",
+            "u_0888f7473714313c",
+            "u_09f63fa6edf0ff62"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_01",
+      "department": "party",
+      "qc": "modelsrc/female_01/party/civil_service_female_01_party.qc",
+      "group_order": [
+        "Hair",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "finish",
+        "armband"
+      ],
+      "group_sizes": {
+        "Hair": 4,
+        "Headset": 4,
+        "Pants": 4,
+        "Epaulettes": 1,
+        "Ribbons": 1,
+        "Collar": 1,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "finish": 2,
+        "armband": 3
+      },
+      "collar_file_exists": false,
+      "epaulettes_distinct_project_files": [],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": "none_PARTY"
+          }
+        ]
+      },
+      "default_recommended": {
+        "Hair": 1,
+        "Headset": 0,
+        "Pants": 3,
+        "Epaulettes": 0,
+        "Ribbons": 0,
+        "Collar": 0,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "finish": 0,
+        "armband": 0
+      },
+      "upper_long_sha256": "26aa8d7a20fe79a3271c3f09583acd50eb8089ea9e93fc9e9345baeb1171af63",
+      "band_sha256": "42d2cdf79ca300948e4f1ed409d00db1ac40916afad26dcef60d5f169aff62e2",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps.smd",
+          "sha256": "6ccc76a3320a7681bba25d1a2d9960e7b6a866679d437a3c16a3c4b97a8a2371",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_584fd7ffd1fa11a8",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots.smd",
+          "sha256": "e991e5f385c54d184fbbf9d2a4134320cbc5648813d9233cd5d59aa332c1081e",
+          "materials": [
+            "skirt",
+            "u_0888f7473714313c",
+            "u_584fd7ffd1fa11a8"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_02",
+      "department": "fg",
+      "qc": "modelsrc/female_02/fg/civil_service_female_02_fg.qc",
+      "group_order": [
+        "Hair",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "group_sizes": {
+        "Hair": 4,
+        "Headset": 4,
+        "Pants": 4,
+        "Epaulettes": 5,
+        "Ribbons": 3,
+        "Collar": 2,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "armband": 2
+      },
+      "collar_file_exists": true,
+      "epaulettes_distinct_project_files": [
+        "project_f_rank_00.smd",
+        "project_f_rank_05.smd",
+        "project_f_rank_06.smd"
+      ],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": "native_f_ribbons_big.smd",
+            "label": "native_f_ribbons_big.smd"
+          },
+          {
+            "index": 1,
+            "file": "native_f_ribbons.smd",
+            "label": "native_f_ribbons.smd"
+          },
+          {
+            "index": 2,
+            "file": null,
+            "label": null
+          }
+        ]
+      },
+      "default_recommended": {
+        "Hair": 1,
+        "Headset": 0,
+        "Pants": 3,
+        "Epaulettes": 4,
+        "Ribbons": 2,
+        "Collar": 1,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "armband": 1
+      },
+      "upper_long_sha256": "aec69ba546cf73c7e2ad179bc6a46bc2d5d9ceb0f0c67e42c37b888348e9171b",
+      "band_sha256": "a22652b8b3e80b5d307dee78a120aaec0e1db38c0cbdb55af8743cdbace70d3f",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps.smd",
+          "sha256": "d5ca462a8af7874938439afde46fdef6401b37ff94e57f0107b742daad7518f0",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_2360baf81923da3e",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots.smd",
+          "sha256": "edd0ecefd7ac56463b33a14e8353137e17c17073766be02f79d8960b7d9348d9",
+          "materials": [
+            "skirt",
+            "u_0888f7473714313c",
+            "u_2360baf81923da3e"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_02",
+      "department": "orpo",
+      "qc": "modelsrc/female_02/orpo/civil_service_female_02_orpo.qc",
+      "group_order": [
+        "Hair",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "group_sizes": {
+        "Hair": 4,
+        "Headset": 4,
+        "Pants": 4,
+        "Epaulettes": 5,
+        "Ribbons": 3,
+        "Collar": 2,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "armband": 2
+      },
+      "collar_file_exists": true,
+      "epaulettes_distinct_project_files": [
+        "project_f_rank_00.smd",
+        "project_f_rank_05.smd",
+        "project_f_rank_06.smd"
+      ],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": "native_f_ribbons_big.smd",
+            "label": "native_f_ribbons_big.smd"
+          },
+          {
+            "index": 1,
+            "file": "native_f_ribbons.smd",
+            "label": "native_f_ribbons.smd"
+          },
+          {
+            "index": 2,
+            "file": null,
+            "label": null
+          }
+        ]
+      },
+      "default_recommended": {
+        "Hair": 1,
+        "Headset": 0,
+        "Pants": 3,
+        "Epaulettes": 4,
+        "Ribbons": 2,
+        "Collar": 1,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "armband": 1
+      },
+      "upper_long_sha256": "232fccc4eb9c22a9440cabe049aa06f4771c9d83d380c74a8d28c554c922e640",
+      "band_sha256": "6809fa44b131661dbd1f7fafe0156432dfa42e8a286e3f5ec11aa997e8d4491f",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps.smd",
+          "sha256": "bc4f41b7784aec343a4da4c9cb0f37774b32fa9564dac795811b806f59bb609e",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_9888d9e716ad91b7",
+            "u_d78975c84afb76b6"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots.smd",
+          "sha256": "a07830aa06846be28fc92204ca675b8d7bf4635e278bf32700bc26ba11d05dcd",
+          "materials": [
+            "skirt",
+            "u_0888f7473714313c",
+            "u_d78975c84afb76b6"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_02",
+      "department": "gestapo",
+      "qc": "modelsrc/female_02/gestapo/civil_service_female_02_gestapo.qc",
+      "group_order": [
+        "Hair",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "group_sizes": {
+        "Hair": 4,
+        "Headset": 4,
+        "Pants": 4,
+        "Epaulettes": 5,
+        "Ribbons": 3,
+        "Collar": 2,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "armband": 2
+      },
+      "collar_file_exists": true,
+      "epaulettes_distinct_project_files": [
+        "project_f_rank_00.smd",
+        "project_f_rank_05.smd",
+        "project_f_rank_06.smd"
+      ],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": "native_f_ribbons_big.smd",
+            "label": "native_f_ribbons_big.smd"
+          },
+          {
+            "index": 1,
+            "file": "native_f_ribbons.smd",
+            "label": "native_f_ribbons.smd"
+          },
+          {
+            "index": 2,
+            "file": null,
+            "label": null
+          }
+        ]
+      },
+      "default_recommended": {
+        "Hair": 1,
+        "Headset": 0,
+        "Pants": 3,
+        "Epaulettes": 4,
+        "Ribbons": 2,
+        "Collar": 1,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "armband": 1
+      },
+      "upper_long_sha256": "eefd829a686fb1a653c3522efa1e3b61ab00f7e352ad822bae5ae158753f5cb0",
+      "band_sha256": "12686a43102bb60f4a33627c4aeb3cb197dac43c3472986dec1bf9156fd330fa",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps.smd",
+          "sha256": "ec1ba812672e3bc7a8ce2f9d293b39052755a3e84f3b29f059f693f275e13efb",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_09f63fa6edf0ff62",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots.smd",
+          "sha256": "902e5d0c416a40ef15c86d4cad838c6b08034db660995e531623e329682bee12",
+          "materials": [
+            "skirt",
+            "u_0888f7473714313c",
+            "u_09f63fa6edf0ff62"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_02",
+      "department": "komitet",
+      "qc": "modelsrc/female_02/komitet/civil_service_female_02_komitet.qc",
+      "group_order": [
+        "Hair",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "group_sizes": {
+        "Hair": 4,
+        "Headset": 4,
+        "Pants": 4,
+        "Epaulettes": 5,
+        "Ribbons": 3,
+        "Collar": 2,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "armband": 2
+      },
+      "collar_file_exists": true,
+      "epaulettes_distinct_project_files": [
+        "project_f_rank_00.smd",
+        "project_f_rank_05.smd",
+        "project_f_rank_06.smd"
+      ],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": "native_f_ribbons_big.smd",
+            "label": "native_f_ribbons_big.smd"
+          },
+          {
+            "index": 1,
+            "file": "native_f_ribbons.smd",
+            "label": "native_f_ribbons.smd"
+          },
+          {
+            "index": 2,
+            "file": null,
+            "label": null
+          }
+        ]
+      },
+      "default_recommended": {
+        "Hair": 1,
+        "Headset": 0,
+        "Pants": 3,
+        "Epaulettes": 4,
+        "Ribbons": 2,
+        "Collar": 1,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "armband": 1
+      },
+      "upper_long_sha256": "eefd829a686fb1a653c3522efa1e3b61ab00f7e352ad822bae5ae158753f5cb0",
+      "band_sha256": "75a5d282893230033a568c533654d02369f23986863dc446b2229436af86eb4a",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps.smd",
+          "sha256": "ec1ba812672e3bc7a8ce2f9d293b39052755a3e84f3b29f059f693f275e13efb",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_09f63fa6edf0ff62",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots.smd",
+          "sha256": "902e5d0c416a40ef15c86d4cad838c6b08034db660995e531623e329682bee12",
+          "materials": [
+            "skirt",
+            "u_0888f7473714313c",
+            "u_09f63fa6edf0ff62"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_02",
+      "department": "party",
+      "qc": "modelsrc/female_02/party/civil_service_female_02_party.qc",
+      "group_order": [
+        "Hair",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "finish",
+        "armband"
+      ],
+      "group_sizes": {
+        "Hair": 4,
+        "Headset": 4,
+        "Pants": 4,
+        "Epaulettes": 1,
+        "Ribbons": 1,
+        "Collar": 1,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "finish": 2,
+        "armband": 3
+      },
+      "collar_file_exists": false,
+      "epaulettes_distinct_project_files": [],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": "none_PARTY"
+          }
+        ]
+      },
+      "default_recommended": {
+        "Hair": 1,
+        "Headset": 0,
+        "Pants": 3,
+        "Epaulettes": 0,
+        "Ribbons": 0,
+        "Collar": 0,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "finish": 0,
+        "armband": 0
+      },
+      "upper_long_sha256": "2b6f27d806b01b90be14b07cce007ff87899a4e378c763ced6068ecd068c03ed",
+      "band_sha256": "7c91644760db5ab0d51d4c83b58613733e5194e669f6d55580f4b2a7a1d0a7ad",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps.smd",
+          "sha256": "d5604aa96df4a87b607e84de62e03c3803633cf435cd78b22cb405745fcd6243",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_584fd7ffd1fa11a8",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots.smd",
+          "sha256": "888724413c2dac4172e5de45002ff3b981b86888136cbc08aa752ebe3cd41589",
+          "materials": [
+            "skirt",
+            "u_0888f7473714313c",
+            "u_584fd7ffd1fa11a8"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_03",
+      "department": "fg",
+      "qc": "modelsrc/female_03/fg/civil_service_female_03_fg.qc",
+      "group_order": [
+        "Hair",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "group_sizes": {
+        "Hair": 4,
+        "Headset": 4,
+        "Pants": 4,
+        "Epaulettes": 5,
+        "Ribbons": 3,
+        "Collar": 2,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "armband": 2
+      },
+      "collar_file_exists": true,
+      "epaulettes_distinct_project_files": [
+        "project_f_rank_00.smd",
+        "project_f_rank_02.smd",
+        "project_f_rank_03.smd"
+      ],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": "native_f_ribbons_big.smd",
+            "label": "native_f_ribbons_big.smd"
+          },
+          {
+            "index": 1,
+            "file": "native_f_ribbons.smd",
+            "label": "native_f_ribbons.smd"
+          },
+          {
+            "index": 2,
+            "file": null,
+            "label": null
+          }
+        ]
+      },
+      "default_recommended": {
+        "Hair": 1,
+        "Headset": 0,
+        "Pants": 3,
+        "Epaulettes": 4,
+        "Ribbons": 2,
+        "Collar": 1,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "armband": 1
+      },
+      "upper_long_sha256": "b972b707d255a93d313c2bbdfdb4627172a871bb23eae4c73d38676ecda5f2e8",
+      "band_sha256": "265339483c2ec6b61663d43154f34491f64bc0d31f3ecae913ed5fe54fb00a0f",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps_black.smd",
+          "sha256": "20a3a444bb79289af9471638412c420bbb22a595d625188b9cba469b1f1d118a",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_2360baf81923da3e",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots_black.smd",
+          "sha256": "99919e9a00391cb9fb57acdb15a3e8ce7894e97ded73964e88ac30deb1ab061b",
+          "materials": [
+            "skirt_black",
+            "u_0888f7473714313c",
+            "u_2360baf81923da3e"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_03",
+      "department": "orpo",
+      "qc": "modelsrc/female_03/orpo/civil_service_female_03_orpo.qc",
+      "group_order": [
+        "Hair",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "group_sizes": {
+        "Hair": 4,
+        "Headset": 4,
+        "Pants": 4,
+        "Epaulettes": 5,
+        "Ribbons": 3,
+        "Collar": 2,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "armband": 2
+      },
+      "collar_file_exists": true,
+      "epaulettes_distinct_project_files": [
+        "project_f_rank_00.smd",
+        "project_f_rank_02.smd",
+        "project_f_rank_03.smd"
+      ],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": "native_f_ribbons_big.smd",
+            "label": "native_f_ribbons_big.smd"
+          },
+          {
+            "index": 1,
+            "file": "native_f_ribbons.smd",
+            "label": "native_f_ribbons.smd"
+          },
+          {
+            "index": 2,
+            "file": null,
+            "label": null
+          }
+        ]
+      },
+      "default_recommended": {
+        "Hair": 1,
+        "Headset": 0,
+        "Pants": 3,
+        "Epaulettes": 4,
+        "Ribbons": 2,
+        "Collar": 1,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "armband": 1
+      },
+      "upper_long_sha256": "0641e8a50892f1d391d1f0fd9726d7e8ddb7fd1c2a645c7386f950f3f4690feb",
+      "band_sha256": "c21caafe2858c821158fa7aa9d715abc325e51268ca7771a8031a067a8d90b4a",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps_black.smd",
+          "sha256": "e50c2506f337e3e73be5ef66c4c1e7f69abfb769a6fea040994550a276b55ff2",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_9888d9e716ad91b7",
+            "u_d78975c84afb76b6"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots_black.smd",
+          "sha256": "134622c429b0f46873d27afa91de02121e90319ec23efa67e67201e9ec3ac4a7",
+          "materials": [
+            "skirt_black",
+            "u_0888f7473714313c",
+            "u_d78975c84afb76b6"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_03",
+      "department": "gestapo",
+      "qc": "modelsrc/female_03/gestapo/civil_service_female_03_gestapo.qc",
+      "group_order": [
+        "Hair",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "group_sizes": {
+        "Hair": 4,
+        "Headset": 4,
+        "Pants": 4,
+        "Epaulettes": 5,
+        "Ribbons": 3,
+        "Collar": 2,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "armband": 2
+      },
+      "collar_file_exists": true,
+      "epaulettes_distinct_project_files": [
+        "project_f_rank_00.smd",
+        "project_f_rank_02.smd",
+        "project_f_rank_03.smd"
+      ],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": "native_f_ribbons_big.smd",
+            "label": "native_f_ribbons_big.smd"
+          },
+          {
+            "index": 1,
+            "file": "native_f_ribbons.smd",
+            "label": "native_f_ribbons.smd"
+          },
+          {
+            "index": 2,
+            "file": null,
+            "label": null
+          }
+        ]
+      },
+      "default_recommended": {
+        "Hair": 1,
+        "Headset": 0,
+        "Pants": 3,
+        "Epaulettes": 4,
+        "Ribbons": 2,
+        "Collar": 1,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "armband": 1
+      },
+      "upper_long_sha256": "3c05203f3b6eb29e6a29e451af7eabce8b77485cee08bc796219213b3579c454",
+      "band_sha256": "d78b32d9a196775962f1f1fc04e417931be864ce21b3895acb820767616ba05f",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps_black.smd",
+          "sha256": "86e52629c023312e6f8af57b5961c98cd6338b21b3a5be258fed3c14217165ff",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_09f63fa6edf0ff62",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots_black.smd",
+          "sha256": "728343203745bb7ddee8ad5c839ac10ff59f143bf609199d826a93c0d63f6780",
+          "materials": [
+            "skirt_black",
+            "u_0888f7473714313c",
+            "u_09f63fa6edf0ff62"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_03",
+      "department": "komitet",
+      "qc": "modelsrc/female_03/komitet/civil_service_female_03_komitet.qc",
+      "group_order": [
+        "Hair",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "group_sizes": {
+        "Hair": 4,
+        "Headset": 4,
+        "Pants": 4,
+        "Epaulettes": 5,
+        "Ribbons": 3,
+        "Collar": 2,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "armband": 2
+      },
+      "collar_file_exists": true,
+      "epaulettes_distinct_project_files": [
+        "project_f_rank_00.smd",
+        "project_f_rank_02.smd",
+        "project_f_rank_03.smd"
+      ],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": "native_f_ribbons_big.smd",
+            "label": "native_f_ribbons_big.smd"
+          },
+          {
+            "index": 1,
+            "file": "native_f_ribbons.smd",
+            "label": "native_f_ribbons.smd"
+          },
+          {
+            "index": 2,
+            "file": null,
+            "label": null
+          }
+        ]
+      },
+      "default_recommended": {
+        "Hair": 1,
+        "Headset": 0,
+        "Pants": 3,
+        "Epaulettes": 4,
+        "Ribbons": 2,
+        "Collar": 1,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "armband": 1
+      },
+      "upper_long_sha256": "3c05203f3b6eb29e6a29e451af7eabce8b77485cee08bc796219213b3579c454",
+      "band_sha256": "00cf765b1b492e5775f8dd04f5d44781bc6455617826bebd6e05d8010dca90d7",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps_black.smd",
+          "sha256": "86e52629c023312e6f8af57b5961c98cd6338b21b3a5be258fed3c14217165ff",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_09f63fa6edf0ff62",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots_black.smd",
+          "sha256": "728343203745bb7ddee8ad5c839ac10ff59f143bf609199d826a93c0d63f6780",
+          "materials": [
+            "skirt_black",
+            "u_0888f7473714313c",
+            "u_09f63fa6edf0ff62"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_03",
+      "department": "party",
+      "qc": "modelsrc/female_03/party/civil_service_female_03_party.qc",
+      "group_order": [
+        "Hair",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "finish",
+        "armband"
+      ],
+      "group_sizes": {
+        "Hair": 4,
+        "Headset": 4,
+        "Pants": 4,
+        "Epaulettes": 1,
+        "Ribbons": 1,
+        "Collar": 1,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "finish": 2,
+        "armband": 3
+      },
+      "collar_file_exists": false,
+      "epaulettes_distinct_project_files": [],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": "none_PARTY"
+          }
+        ]
+      },
+      "default_recommended": {
+        "Hair": 1,
+        "Headset": 0,
+        "Pants": 3,
+        "Epaulettes": 0,
+        "Ribbons": 0,
+        "Collar": 0,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "finish": 0,
+        "armband": 0
+      },
+      "upper_long_sha256": "0aa298cf57fa2f3de8e39307c63d4fec32327679968296b17a0d35f731d08487",
+      "band_sha256": "3a625c9bf0493df1394ed3566ac271249fef4d1d7baadce9f55d71ce511b3bf1",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps_black.smd",
+          "sha256": "e73bde6d56dcabea797e353635eed6ad9c8009d920da241183afa7466e9f9402",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_584fd7ffd1fa11a8",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots_black.smd",
+          "sha256": "e523d9bc45b72cc18b2d2d7ed640ea3d388d3e61b9050fae59f28c09d8b47580",
+          "materials": [
+            "skirt_black",
+            "u_0888f7473714313c",
+            "u_584fd7ffd1fa11a8"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_04",
+      "department": "fg",
+      "qc": "modelsrc/female_04/fg/civil_service_female_04_fg.qc",
+      "group_order": [
+        "Hair",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "group_sizes": {
+        "Hair": 4,
+        "Headset": 4,
+        "Pants": 4,
+        "Epaulettes": 5,
+        "Ribbons": 3,
+        "Collar": 2,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "armband": 2
+      },
+      "collar_file_exists": true,
+      "epaulettes_distinct_project_files": [
+        "project_f_rank_00.smd",
+        "project_f_rank_01.smd",
+        "project_f_rank_02.smd"
+      ],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": "native_f_ribbons_2.smd",
+            "label": "native_f_ribbons_2.smd"
+          },
+          {
+            "index": 1,
+            "file": "native_f_ribbons_big_2.smd",
+            "label": "native_f_ribbons_big_2.smd"
+          },
+          {
+            "index": 2,
+            "file": null,
+            "label": null
+          }
+        ]
+      },
+      "default_recommended": {
+        "Hair": 1,
+        "Headset": 0,
+        "Pants": 3,
+        "Epaulettes": 4,
+        "Ribbons": 2,
+        "Collar": 1,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "armband": 1
+      },
+      "upper_long_sha256": "531e6ebfc149cc100fde511f42a6dfdf5fa4ee995af91eff5b3dab5412c0c0aa",
+      "band_sha256": "1081fc58867e882de1f5124027916773240a7235edff1681897ec13a41c3243b",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps.smd",
+          "sha256": "3098514de11c96b6b48a5e0600cc203b71b82726989c22262991ca7f2d7299b7",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_2360baf81923da3e",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots.smd",
+          "sha256": "e4ee50f959806d63b02c44359b0df9bbea0b1a879be76bb7f59b479b0b2fe34f",
+          "materials": [
+            "skirt",
+            "u_0888f7473714313c",
+            "u_2360baf81923da3e"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_04",
+      "department": "orpo",
+      "qc": "modelsrc/female_04/orpo/civil_service_female_04_orpo.qc",
+      "group_order": [
+        "Hair",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "group_sizes": {
+        "Hair": 4,
+        "Headset": 4,
+        "Pants": 4,
+        "Epaulettes": 5,
+        "Ribbons": 3,
+        "Collar": 2,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "armband": 2
+      },
+      "collar_file_exists": true,
+      "epaulettes_distinct_project_files": [
+        "project_f_rank_00.smd",
+        "project_f_rank_01.smd",
+        "project_f_rank_02.smd"
+      ],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": "native_f_ribbons_2.smd",
+            "label": "native_f_ribbons_2.smd"
+          },
+          {
+            "index": 1,
+            "file": "native_f_ribbons_big_2.smd",
+            "label": "native_f_ribbons_big_2.smd"
+          },
+          {
+            "index": 2,
+            "file": null,
+            "label": null
+          }
+        ]
+      },
+      "default_recommended": {
+        "Hair": 1,
+        "Headset": 0,
+        "Pants": 3,
+        "Epaulettes": 4,
+        "Ribbons": 2,
+        "Collar": 1,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "armband": 1
+      },
+      "upper_long_sha256": "329396c05404aab8f808cf14c9ca1f59f19a89b2e36f88914d70dc69c35db445",
+      "band_sha256": "dceab9ebe8f2e034f55aecc1165a9beb553b0fd8d4ddf8cb0ee5170ff94211c0",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps.smd",
+          "sha256": "9f61135206e442616eb8da642ade396780480b42dc90f3409ae813f0d326ec97",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_9888d9e716ad91b7",
+            "u_d78975c84afb76b6"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots.smd",
+          "sha256": "f40a0103051e96dc785b21c12c4b5728d1638bb0940ec1c03eca7944fb443a5a",
+          "materials": [
+            "skirt",
+            "u_0888f7473714313c",
+            "u_d78975c84afb76b6"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_04",
+      "department": "gestapo",
+      "qc": "modelsrc/female_04/gestapo/civil_service_female_04_gestapo.qc",
+      "group_order": [
+        "Hair",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "group_sizes": {
+        "Hair": 4,
+        "Headset": 4,
+        "Pants": 4,
+        "Epaulettes": 5,
+        "Ribbons": 3,
+        "Collar": 2,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "armband": 2
+      },
+      "collar_file_exists": true,
+      "epaulettes_distinct_project_files": [
+        "project_f_rank_00.smd",
+        "project_f_rank_01.smd",
+        "project_f_rank_02.smd"
+      ],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": "native_f_ribbons_2.smd",
+            "label": "native_f_ribbons_2.smd"
+          },
+          {
+            "index": 1,
+            "file": "native_f_ribbons_big_2.smd",
+            "label": "native_f_ribbons_big_2.smd"
+          },
+          {
+            "index": 2,
+            "file": null,
+            "label": null
+          }
+        ]
+      },
+      "default_recommended": {
+        "Hair": 1,
+        "Headset": 0,
+        "Pants": 3,
+        "Epaulettes": 4,
+        "Ribbons": 2,
+        "Collar": 1,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "armband": 1
+      },
+      "upper_long_sha256": "3df5757c07b8cabad090675bc296f015ab4c52e81b87c1a8e2ec1269aae4d652",
+      "band_sha256": "aa77135bded1f45af5901a47b396de348f2b208e99dfff4fce29157a8a130199",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps.smd",
+          "sha256": "5d20b80b40592ed48cc3781c6010f726275e3d16bc67ffc8892c7a85538d3d12",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_09f63fa6edf0ff62",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots.smd",
+          "sha256": "003a42984fbe53d2671768049418614bc5537058031705103de803adca82cc25",
+          "materials": [
+            "skirt",
+            "u_0888f7473714313c",
+            "u_09f63fa6edf0ff62"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_04",
+      "department": "komitet",
+      "qc": "modelsrc/female_04/komitet/civil_service_female_04_komitet.qc",
+      "group_order": [
+        "Hair",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "group_sizes": {
+        "Hair": 4,
+        "Headset": 4,
+        "Pants": 4,
+        "Epaulettes": 5,
+        "Ribbons": 3,
+        "Collar": 2,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "armband": 2
+      },
+      "collar_file_exists": true,
+      "epaulettes_distinct_project_files": [
+        "project_f_rank_00.smd",
+        "project_f_rank_01.smd",
+        "project_f_rank_02.smd"
+      ],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": "native_f_ribbons_2.smd",
+            "label": "native_f_ribbons_2.smd"
+          },
+          {
+            "index": 1,
+            "file": "native_f_ribbons_big_2.smd",
+            "label": "native_f_ribbons_big_2.smd"
+          },
+          {
+            "index": 2,
+            "file": null,
+            "label": null
+          }
+        ]
+      },
+      "default_recommended": {
+        "Hair": 1,
+        "Headset": 0,
+        "Pants": 3,
+        "Epaulettes": 4,
+        "Ribbons": 2,
+        "Collar": 1,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "armband": 1
+      },
+      "upper_long_sha256": "3df5757c07b8cabad090675bc296f015ab4c52e81b87c1a8e2ec1269aae4d652",
+      "band_sha256": "c4cdb22c92be4a8196330d732d91a70fbcd7230474c0d906329931b45abf8cb1",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps.smd",
+          "sha256": "5d20b80b40592ed48cc3781c6010f726275e3d16bc67ffc8892c7a85538d3d12",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_09f63fa6edf0ff62",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots.smd",
+          "sha256": "003a42984fbe53d2671768049418614bc5537058031705103de803adca82cc25",
+          "materials": [
+            "skirt",
+            "u_0888f7473714313c",
+            "u_09f63fa6edf0ff62"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_04",
+      "department": "party",
+      "qc": "modelsrc/female_04/party/civil_service_female_04_party.qc",
+      "group_order": [
+        "Hair",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "finish",
+        "armband"
+      ],
+      "group_sizes": {
+        "Hair": 4,
+        "Headset": 4,
+        "Pants": 4,
+        "Epaulettes": 1,
+        "Ribbons": 1,
+        "Collar": 1,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "finish": 2,
+        "armband": 3
+      },
+      "collar_file_exists": false,
+      "epaulettes_distinct_project_files": [],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": "none_PARTY"
+          }
+        ]
+      },
+      "default_recommended": {
+        "Hair": 1,
+        "Headset": 0,
+        "Pants": 3,
+        "Epaulettes": 0,
+        "Ribbons": 0,
+        "Collar": 0,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "finish": 0,
+        "armband": 0
+      },
+      "upper_long_sha256": "d5fbbef65867a9b1cd7fe0263cf0fb99980664e8d9e41afa4587efc467c15eb6",
+      "band_sha256": "f3d35bdcbde74c2bd35b34f9f341020421b1c1f8b9699c2bfce376bbba999842",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps.smd",
+          "sha256": "19f132a8aca5eea58ab4504a771a27cd08180ff1f7eb5af2e5299332c19af261",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_584fd7ffd1fa11a8",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots.smd",
+          "sha256": "0467e5874b8eb3a1b2f415efaf253e9a53466206b33b7c5ef2103d2085109ef1",
+          "materials": [
+            "skirt",
+            "u_0888f7473714313c",
+            "u_584fd7ffd1fa11a8"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_06",
+      "department": "fg",
+      "qc": "modelsrc/female_06/fg/civil_service_female_06_fg.qc",
+      "group_order": [
+        "Beret",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "group_sizes": {
+        "Beret": 3,
+        "Headset": 4,
+        "Pants": 4,
+        "Epaulettes": 6,
+        "Ribbons": 3,
+        "Collar": 2,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "armband": 2
+      },
+      "collar_file_exists": true,
+      "epaulettes_distinct_project_files": [
+        "project_f_rank_00.smd",
+        "project_f_rank_01.smd",
+        "project_f_rank_02.smd",
+        "project_f_rank_03.smd"
+      ],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": "native_f_ribbons_2.smd",
+            "label": "native_f_ribbons_2.smd"
+          },
+          {
+            "index": 1,
+            "file": "native_f_ribbons_big_2.smd",
+            "label": "native_f_ribbons_big_2.smd"
+          },
+          {
+            "index": 2,
+            "file": null,
+            "label": null
+          }
+        ]
+      },
+      "default_recommended": {
+        "Beret": 0,
+        "Headset": 0,
+        "Pants": 3,
+        "Epaulettes": 5,
+        "Ribbons": 2,
+        "Collar": 1,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "armband": 1
+      },
+      "upper_long_sha256": "ae9c433fa9779016865b8d1cf7d0be2440ff1514e4b62de81f57038d45cb3563",
+      "band_sha256": "c4993ccc89a48f122bb3baf801c29aee179cd8e2eb4215dff0705b75d5c9a267",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps.smd",
+          "sha256": "0dc5d60d58d9f21f5a1a60608539242837e0e607966bb30f26c22bd7e3ee7593",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_2360baf81923da3e",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots.smd",
+          "sha256": "71efb6609c46af8ccbf7c1df00e3df0ea22977d5e36376a5f0cfda6735d5166c",
+          "materials": [
+            "skirt",
+            "u_0888f7473714313c",
+            "u_2360baf81923da3e"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_06",
+      "department": "orpo",
+      "qc": "modelsrc/female_06/orpo/civil_service_female_06_orpo.qc",
+      "group_order": [
+        "Beret",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "group_sizes": {
+        "Beret": 3,
+        "Headset": 4,
+        "Pants": 4,
+        "Epaulettes": 6,
+        "Ribbons": 3,
+        "Collar": 2,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "armband": 2
+      },
+      "collar_file_exists": true,
+      "epaulettes_distinct_project_files": [
+        "project_f_rank_00.smd",
+        "project_f_rank_01.smd",
+        "project_f_rank_02.smd",
+        "project_f_rank_03.smd"
+      ],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": "native_f_ribbons_2.smd",
+            "label": "native_f_ribbons_2.smd"
+          },
+          {
+            "index": 1,
+            "file": "native_f_ribbons_big_2.smd",
+            "label": "native_f_ribbons_big_2.smd"
+          },
+          {
+            "index": 2,
+            "file": null,
+            "label": null
+          }
+        ]
+      },
+      "default_recommended": {
+        "Beret": 0,
+        "Headset": 0,
+        "Pants": 3,
+        "Epaulettes": 5,
+        "Ribbons": 2,
+        "Collar": 1,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "armband": 1
+      },
+      "upper_long_sha256": "2b5db1c2179a4c1c49b423bfd6dc28f4b7bd6b81d760a1efea028a86ed358d75",
+      "band_sha256": "dc0613915f00c6863475b44f1f4e1a72a007d5f3b41e2592dec659e0186b2567",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps.smd",
+          "sha256": "8a3066e7676f4c9470431a90f1c6737d79bbc330520b042c02bab88220f5f162",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_9888d9e716ad91b7",
+            "u_d78975c84afb76b6"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots.smd",
+          "sha256": "600ceff1c8e3feae7d0745bb1529b94ee8844f17316fd833bf0e4b47c1786ca2",
+          "materials": [
+            "skirt",
+            "u_0888f7473714313c",
+            "u_d78975c84afb76b6"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_06",
+      "department": "gestapo",
+      "qc": "modelsrc/female_06/gestapo/civil_service_female_06_gestapo.qc",
+      "group_order": [
+        "Beret",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "group_sizes": {
+        "Beret": 3,
+        "Headset": 4,
+        "Pants": 4,
+        "Epaulettes": 6,
+        "Ribbons": 3,
+        "Collar": 2,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "armband": 2
+      },
+      "collar_file_exists": true,
+      "epaulettes_distinct_project_files": [
+        "project_f_rank_00.smd",
+        "project_f_rank_01.smd",
+        "project_f_rank_02.smd",
+        "project_f_rank_03.smd"
+      ],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": "native_f_ribbons_2.smd",
+            "label": "native_f_ribbons_2.smd"
+          },
+          {
+            "index": 1,
+            "file": "native_f_ribbons_big_2.smd",
+            "label": "native_f_ribbons_big_2.smd"
+          },
+          {
+            "index": 2,
+            "file": null,
+            "label": null
+          }
+        ]
+      },
+      "default_recommended": {
+        "Beret": 0,
+        "Headset": 0,
+        "Pants": 3,
+        "Epaulettes": 5,
+        "Ribbons": 2,
+        "Collar": 1,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "armband": 1
+      },
+      "upper_long_sha256": "54997c30c1c285d860464a888be27a91900dbba4c12d73cf36cf30443b1fe7a4",
+      "band_sha256": "b2edc621444f599a3cd8525e6f255a92245d56db36e5df4967e845a39785b7d5",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps.smd",
+          "sha256": "ffba343b997cf9f4a80c426facadedb952e03cb638300ce5693d7bf111fbb97f",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_09f63fa6edf0ff62",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots.smd",
+          "sha256": "07a25dba8493e6f0b1a8769cf44c4b230719e7236f7d30d4cd3ac258d5ee1d3f",
+          "materials": [
+            "skirt",
+            "u_0888f7473714313c",
+            "u_09f63fa6edf0ff62"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_06",
+      "department": "komitet",
+      "qc": "modelsrc/female_06/komitet/civil_service_female_06_komitet.qc",
+      "group_order": [
+        "Beret",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "group_sizes": {
+        "Beret": 3,
+        "Headset": 4,
+        "Pants": 4,
+        "Epaulettes": 6,
+        "Ribbons": 3,
+        "Collar": 2,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "armband": 2
+      },
+      "collar_file_exists": true,
+      "epaulettes_distinct_project_files": [
+        "project_f_rank_00.smd",
+        "project_f_rank_01.smd",
+        "project_f_rank_02.smd",
+        "project_f_rank_03.smd"
+      ],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": "native_f_ribbons_2.smd",
+            "label": "native_f_ribbons_2.smd"
+          },
+          {
+            "index": 1,
+            "file": "native_f_ribbons_big_2.smd",
+            "label": "native_f_ribbons_big_2.smd"
+          },
+          {
+            "index": 2,
+            "file": null,
+            "label": null
+          }
+        ]
+      },
+      "default_recommended": {
+        "Beret": 0,
+        "Headset": 0,
+        "Pants": 3,
+        "Epaulettes": 5,
+        "Ribbons": 2,
+        "Collar": 1,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "armband": 1
+      },
+      "upper_long_sha256": "54997c30c1c285d860464a888be27a91900dbba4c12d73cf36cf30443b1fe7a4",
+      "band_sha256": "a9a60193bfc1a454db25dc074531c219f269914c5fe786f79d3462e6870ced5a",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps.smd",
+          "sha256": "ffba343b997cf9f4a80c426facadedb952e03cb638300ce5693d7bf111fbb97f",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_09f63fa6edf0ff62",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots.smd",
+          "sha256": "07a25dba8493e6f0b1a8769cf44c4b230719e7236f7d30d4cd3ac258d5ee1d3f",
+          "materials": [
+            "skirt",
+            "u_0888f7473714313c",
+            "u_09f63fa6edf0ff62"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_06",
+      "department": "party",
+      "qc": "modelsrc/female_06/party/civil_service_female_06_party.qc",
+      "group_order": [
+        "Beret",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "finish",
+        "armband"
+      ],
+      "group_sizes": {
+        "Beret": 3,
+        "Headset": 4,
+        "Pants": 4,
+        "Epaulettes": 1,
+        "Ribbons": 1,
+        "Collar": 1,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "finish": 2,
+        "armband": 3
+      },
+      "collar_file_exists": false,
+      "epaulettes_distinct_project_files": [],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": "none_PARTY"
+          }
+        ]
+      },
+      "default_recommended": {
+        "Beret": 0,
+        "Headset": 0,
+        "Pants": 3,
+        "Epaulettes": 0,
+        "Ribbons": 0,
+        "Collar": 0,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "finish": 0,
+        "armband": 0
+      },
+      "upper_long_sha256": "8c0e6712c81c2365430c46608e6e63e5129a535428473bfe917ab5fe77602678",
+      "band_sha256": "a7fddd821e5081aa9d84627469da1d14d942e4c654b0ed1292e297c43917e3f4",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps.smd",
+          "sha256": "e5f3e5c63e0ea05199965de52f357fbd3e9430af8474535d74474edc5f345b92",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_584fd7ffd1fa11a8",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots.smd",
+          "sha256": "46ce44398913247ba2feb410e26903104f98db5f8b8d14b2ae7e47dbd2b82c40",
+          "materials": [
+            "skirt",
+            "u_0888f7473714313c",
+            "u_584fd7ffd1fa11a8"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_07",
+      "department": "fg",
+      "qc": "modelsrc/female_07/fg/civil_service_female_07_fg.qc",
+      "group_order": [
+        "Hair",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "group_sizes": {
+        "Hair": 1,
+        "Headset": 4,
+        "Pants": 4,
+        "Epaulettes": 7,
+        "Ribbons": 3,
+        "Collar": 2,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "armband": 2
+      },
+      "collar_file_exists": true,
+      "epaulettes_distinct_project_files": [
+        "project_f_rank_00.smd",
+        "project_f_rank_02.smd",
+        "project_f_rank_03.smd",
+        "project_f_rank_04.smd",
+        "project_f_rank_06.smd"
+      ],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": "native_f_ribbons_big.smd",
+            "label": "native_f_ribbons_big.smd"
+          },
+          {
+            "index": 1,
+            "file": "native_f_ribbons.smd",
+            "label": "native_f_ribbons.smd"
+          },
+          {
+            "index": 2,
+            "file": null,
+            "label": null
+          }
+        ]
+      },
+      "default_recommended": {
+        "Hair": 0,
+        "Headset": 0,
+        "Pants": 3,
+        "Epaulettes": 6,
+        "Ribbons": 2,
+        "Collar": 1,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "armband": 1
+      },
+      "upper_long_sha256": "ae9c433fa9779016865b8d1cf7d0be2440ff1514e4b62de81f57038d45cb3563",
+      "band_sha256": "c4993ccc89a48f122bb3baf801c29aee179cd8e2eb4215dff0705b75d5c9a267",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps_black.smd",
+          "sha256": "0dc5d60d58d9f21f5a1a60608539242837e0e607966bb30f26c22bd7e3ee7593",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_2360baf81923da3e",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots_black.smd",
+          "sha256": "ef1a4c802099d8a0bde326c11432014012f0ff1435672101eb4207cd172f93bb",
+          "materials": [
+            "skirt_black",
+            "u_0888f7473714313c",
+            "u_2360baf81923da3e"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_07",
+      "department": "orpo",
+      "qc": "modelsrc/female_07/orpo/civil_service_female_07_orpo.qc",
+      "group_order": [
+        "Hair",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "group_sizes": {
+        "Hair": 1,
+        "Headset": 4,
+        "Pants": 4,
+        "Epaulettes": 7,
+        "Ribbons": 3,
+        "Collar": 2,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "armband": 2
+      },
+      "collar_file_exists": true,
+      "epaulettes_distinct_project_files": [
+        "project_f_rank_00.smd",
+        "project_f_rank_02.smd",
+        "project_f_rank_03.smd",
+        "project_f_rank_04.smd",
+        "project_f_rank_06.smd"
+      ],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": "native_f_ribbons_big.smd",
+            "label": "native_f_ribbons_big.smd"
+          },
+          {
+            "index": 1,
+            "file": "native_f_ribbons.smd",
+            "label": "native_f_ribbons.smd"
+          },
+          {
+            "index": 2,
+            "file": null,
+            "label": null
+          }
+        ]
+      },
+      "default_recommended": {
+        "Hair": 0,
+        "Headset": 0,
+        "Pants": 3,
+        "Epaulettes": 6,
+        "Ribbons": 2,
+        "Collar": 1,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "armband": 1
+      },
+      "upper_long_sha256": "2b5db1c2179a4c1c49b423bfd6dc28f4b7bd6b81d760a1efea028a86ed358d75",
+      "band_sha256": "dc0613915f00c6863475b44f1f4e1a72a007d5f3b41e2592dec659e0186b2567",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps_black.smd",
+          "sha256": "8a3066e7676f4c9470431a90f1c6737d79bbc330520b042c02bab88220f5f162",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_9888d9e716ad91b7",
+            "u_d78975c84afb76b6"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots_black.smd",
+          "sha256": "57403e77b0cc90b9df41d9c1253d4a2bfe606d613e5b4c96b38211978105faa2",
+          "materials": [
+            "skirt_black",
+            "u_0888f7473714313c",
+            "u_d78975c84afb76b6"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_07",
+      "department": "gestapo",
+      "qc": "modelsrc/female_07/gestapo/civil_service_female_07_gestapo.qc",
+      "group_order": [
+        "Hair",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "group_sizes": {
+        "Hair": 1,
+        "Headset": 4,
+        "Pants": 4,
+        "Epaulettes": 7,
+        "Ribbons": 3,
+        "Collar": 2,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "armband": 2
+      },
+      "collar_file_exists": true,
+      "epaulettes_distinct_project_files": [
+        "project_f_rank_00.smd",
+        "project_f_rank_02.smd",
+        "project_f_rank_03.smd",
+        "project_f_rank_04.smd",
+        "project_f_rank_06.smd"
+      ],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": "native_f_ribbons_big.smd",
+            "label": "native_f_ribbons_big.smd"
+          },
+          {
+            "index": 1,
+            "file": "native_f_ribbons.smd",
+            "label": "native_f_ribbons.smd"
+          },
+          {
+            "index": 2,
+            "file": null,
+            "label": null
+          }
+        ]
+      },
+      "default_recommended": {
+        "Hair": 0,
+        "Headset": 0,
+        "Pants": 3,
+        "Epaulettes": 6,
+        "Ribbons": 2,
+        "Collar": 1,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "armband": 1
+      },
+      "upper_long_sha256": "54997c30c1c285d860464a888be27a91900dbba4c12d73cf36cf30443b1fe7a4",
+      "band_sha256": "b2edc621444f599a3cd8525e6f255a92245d56db36e5df4967e845a39785b7d5",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps_black.smd",
+          "sha256": "ffba343b997cf9f4a80c426facadedb952e03cb638300ce5693d7bf111fbb97f",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_09f63fa6edf0ff62",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots_black.smd",
+          "sha256": "2a20a515fda7bc435566f1ede43760e0893d314bc8219c140865d4ed811ed94d",
+          "materials": [
+            "skirt_black",
+            "u_0888f7473714313c",
+            "u_09f63fa6edf0ff62"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_07",
+      "department": "komitet",
+      "qc": "modelsrc/female_07/komitet/civil_service_female_07_komitet.qc",
+      "group_order": [
+        "Hair",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "group_sizes": {
+        "Hair": 1,
+        "Headset": 4,
+        "Pants": 4,
+        "Epaulettes": 7,
+        "Ribbons": 3,
+        "Collar": 2,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "armband": 2
+      },
+      "collar_file_exists": true,
+      "epaulettes_distinct_project_files": [
+        "project_f_rank_00.smd",
+        "project_f_rank_02.smd",
+        "project_f_rank_03.smd",
+        "project_f_rank_04.smd",
+        "project_f_rank_06.smd"
+      ],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": "native_f_ribbons_big.smd",
+            "label": "native_f_ribbons_big.smd"
+          },
+          {
+            "index": 1,
+            "file": "native_f_ribbons.smd",
+            "label": "native_f_ribbons.smd"
+          },
+          {
+            "index": 2,
+            "file": null,
+            "label": null
+          }
+        ]
+      },
+      "default_recommended": {
+        "Hair": 0,
+        "Headset": 0,
+        "Pants": 3,
+        "Epaulettes": 6,
+        "Ribbons": 2,
+        "Collar": 1,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "armband": 1
+      },
+      "upper_long_sha256": "54997c30c1c285d860464a888be27a91900dbba4c12d73cf36cf30443b1fe7a4",
+      "band_sha256": "a9a60193bfc1a454db25dc074531c219f269914c5fe786f79d3462e6870ced5a",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps_black.smd",
+          "sha256": "ffba343b997cf9f4a80c426facadedb952e03cb638300ce5693d7bf111fbb97f",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_09f63fa6edf0ff62",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots_black.smd",
+          "sha256": "2a20a515fda7bc435566f1ede43760e0893d314bc8219c140865d4ed811ed94d",
+          "materials": [
+            "skirt_black",
+            "u_0888f7473714313c",
+            "u_09f63fa6edf0ff62"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_07",
+      "department": "party",
+      "qc": "modelsrc/female_07/party/civil_service_female_07_party.qc",
+      "group_order": [
+        "Hair",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "finish",
+        "armband"
+      ],
+      "group_sizes": {
+        "Hair": 1,
+        "Headset": 4,
+        "Pants": 4,
+        "Epaulettes": 1,
+        "Ribbons": 1,
+        "Collar": 1,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "finish": 2,
+        "armband": 3
+      },
+      "collar_file_exists": false,
+      "epaulettes_distinct_project_files": [],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": "none_PARTY"
+          }
+        ]
+      },
+      "default_recommended": {
+        "Hair": 0,
+        "Headset": 0,
+        "Pants": 3,
+        "Epaulettes": 0,
+        "Ribbons": 0,
+        "Collar": 0,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "finish": 0,
+        "armband": 0
+      },
+      "upper_long_sha256": "8c0e6712c81c2365430c46608e6e63e5129a535428473bfe917ab5fe77602678",
+      "band_sha256": "a7fddd821e5081aa9d84627469da1d14d942e4c654b0ed1292e297c43917e3f4",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps_black.smd",
+          "sha256": "e5f3e5c63e0ea05199965de52f357fbd3e9430af8474535d74474edc5f345b92",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_584fd7ffd1fa11a8",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots_black.smd",
+          "sha256": "36f322be04520d4a2133885d868e02ea949544c9caaa620b614528250fdb197f",
+          "materials": [
+            "skirt_black",
+            "u_0888f7473714313c",
+            "u_584fd7ffd1fa11a8"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_fang",
+      "department": "fg",
+      "qc": "modelsrc/female_fang/fg/civil_service_female_fang_fg.qc",
+      "group_order": [
+        "Hair",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "group_sizes": {
+        "Hair": 4,
+        "Headset": 5,
+        "Pants": 4,
+        "Epaulettes": 5,
+        "Ribbons": 3,
+        "Collar": 2,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "armband": 2
+      },
+      "collar_file_exists": true,
+      "epaulettes_distinct_project_files": [
+        "project_f_rank_00.smd",
+        "project_f_rank_01.smd",
+        "project_f_rank_02.smd"
+      ],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": "native_f_ribbons.smd",
+            "label": "native_f_ribbons.smd"
+          },
+          {
+            "index": 1,
+            "file": "native_f_ribbons_big.smd",
+            "label": "native_f_ribbons_big.smd"
+          },
+          {
+            "index": 2,
+            "file": null,
+            "label": null
+          }
+        ]
+      },
+      "default_recommended": {
+        "Hair": 3,
+        "Headset": 0,
+        "Pants": 3,
+        "Epaulettes": 4,
+        "Ribbons": 2,
+        "Collar": 1,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "armband": 1
+      },
+      "upper_long_sha256": "ae9c433fa9779016865b8d1cf7d0be2440ff1514e4b62de81f57038d45cb3563",
+      "band_sha256": "c4993ccc89a48f122bb3baf801c29aee179cd8e2eb4215dff0705b75d5c9a267",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps.smd",
+          "sha256": "0dc5d60d58d9f21f5a1a60608539242837e0e607966bb30f26c22bd7e3ee7593",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_2360baf81923da3e",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots.smd",
+          "sha256": "71efb6609c46af8ccbf7c1df00e3df0ea22977d5e36376a5f0cfda6735d5166c",
+          "materials": [
+            "skirt",
+            "u_0888f7473714313c",
+            "u_2360baf81923da3e"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_fang",
+      "department": "orpo",
+      "qc": "modelsrc/female_fang/orpo/civil_service_female_fang_orpo.qc",
+      "group_order": [
+        "Hair",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "group_sizes": {
+        "Hair": 4,
+        "Headset": 5,
+        "Pants": 4,
+        "Epaulettes": 5,
+        "Ribbons": 3,
+        "Collar": 2,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "armband": 2
+      },
+      "collar_file_exists": true,
+      "epaulettes_distinct_project_files": [
+        "project_f_rank_00.smd",
+        "project_f_rank_01.smd",
+        "project_f_rank_02.smd"
+      ],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": "native_f_ribbons.smd",
+            "label": "native_f_ribbons.smd"
+          },
+          {
+            "index": 1,
+            "file": "native_f_ribbons_big.smd",
+            "label": "native_f_ribbons_big.smd"
+          },
+          {
+            "index": 2,
+            "file": null,
+            "label": null
+          }
+        ]
+      },
+      "default_recommended": {
+        "Hair": 3,
+        "Headset": 0,
+        "Pants": 3,
+        "Epaulettes": 4,
+        "Ribbons": 2,
+        "Collar": 1,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "armband": 1
+      },
+      "upper_long_sha256": "2b5db1c2179a4c1c49b423bfd6dc28f4b7bd6b81d760a1efea028a86ed358d75",
+      "band_sha256": "dc0613915f00c6863475b44f1f4e1a72a007d5f3b41e2592dec659e0186b2567",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps.smd",
+          "sha256": "8a3066e7676f4c9470431a90f1c6737d79bbc330520b042c02bab88220f5f162",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_9888d9e716ad91b7",
+            "u_d78975c84afb76b6"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots.smd",
+          "sha256": "600ceff1c8e3feae7d0745bb1529b94ee8844f17316fd833bf0e4b47c1786ca2",
+          "materials": [
+            "skirt",
+            "u_0888f7473714313c",
+            "u_d78975c84afb76b6"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_fang",
+      "department": "gestapo",
+      "qc": "modelsrc/female_fang/gestapo/civil_service_female_fang_gestapo.qc",
+      "group_order": [
+        "Hair",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "group_sizes": {
+        "Hair": 4,
+        "Headset": 5,
+        "Pants": 4,
+        "Epaulettes": 5,
+        "Ribbons": 3,
+        "Collar": 2,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "armband": 2
+      },
+      "collar_file_exists": true,
+      "epaulettes_distinct_project_files": [
+        "project_f_rank_00.smd",
+        "project_f_rank_01.smd",
+        "project_f_rank_02.smd"
+      ],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": "native_f_ribbons.smd",
+            "label": "native_f_ribbons.smd"
+          },
+          {
+            "index": 1,
+            "file": "native_f_ribbons_big.smd",
+            "label": "native_f_ribbons_big.smd"
+          },
+          {
+            "index": 2,
+            "file": null,
+            "label": null
+          }
+        ]
+      },
+      "default_recommended": {
+        "Hair": 3,
+        "Headset": 0,
+        "Pants": 3,
+        "Epaulettes": 4,
+        "Ribbons": 2,
+        "Collar": 1,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "armband": 1
+      },
+      "upper_long_sha256": "54997c30c1c285d860464a888be27a91900dbba4c12d73cf36cf30443b1fe7a4",
+      "band_sha256": "b2edc621444f599a3cd8525e6f255a92245d56db36e5df4967e845a39785b7d5",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps.smd",
+          "sha256": "ffba343b997cf9f4a80c426facadedb952e03cb638300ce5693d7bf111fbb97f",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_09f63fa6edf0ff62",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots.smd",
+          "sha256": "07a25dba8493e6f0b1a8769cf44c4b230719e7236f7d30d4cd3ac258d5ee1d3f",
+          "materials": [
+            "skirt",
+            "u_0888f7473714313c",
+            "u_09f63fa6edf0ff62"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_fang",
+      "department": "komitet",
+      "qc": "modelsrc/female_fang/komitet/civil_service_female_fang_komitet.qc",
+      "group_order": [
+        "Hair",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "group_sizes": {
+        "Hair": 4,
+        "Headset": 5,
+        "Pants": 4,
+        "Epaulettes": 5,
+        "Ribbons": 3,
+        "Collar": 2,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "armband": 2
+      },
+      "collar_file_exists": true,
+      "epaulettes_distinct_project_files": [
+        "project_f_rank_00.smd",
+        "project_f_rank_01.smd",
+        "project_f_rank_02.smd"
+      ],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": "native_f_ribbons.smd",
+            "label": "native_f_ribbons.smd"
+          },
+          {
+            "index": 1,
+            "file": "native_f_ribbons_big.smd",
+            "label": "native_f_ribbons_big.smd"
+          },
+          {
+            "index": 2,
+            "file": null,
+            "label": null
+          }
+        ]
+      },
+      "default_recommended": {
+        "Hair": 3,
+        "Headset": 0,
+        "Pants": 3,
+        "Epaulettes": 4,
+        "Ribbons": 2,
+        "Collar": 1,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "armband": 1
+      },
+      "upper_long_sha256": "54997c30c1c285d860464a888be27a91900dbba4c12d73cf36cf30443b1fe7a4",
+      "band_sha256": "a9a60193bfc1a454db25dc074531c219f269914c5fe786f79d3462e6870ced5a",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps.smd",
+          "sha256": "ffba343b997cf9f4a80c426facadedb952e03cb638300ce5693d7bf111fbb97f",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_09f63fa6edf0ff62",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots.smd",
+          "sha256": "07a25dba8493e6f0b1a8769cf44c4b230719e7236f7d30d4cd3ac258d5ee1d3f",
+          "materials": [
+            "skirt",
+            "u_0888f7473714313c",
+            "u_09f63fa6edf0ff62"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_fang",
+      "department": "party",
+      "qc": "modelsrc/female_fang/party/civil_service_female_fang_party.qc",
+      "group_order": [
+        "Hair",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "finish",
+        "armband"
+      ],
+      "group_sizes": {
+        "Hair": 4,
+        "Headset": 5,
+        "Pants": 4,
+        "Epaulettes": 1,
+        "Ribbons": 1,
+        "Collar": 1,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "finish": 2,
+        "armband": 3
+      },
+      "collar_file_exists": false,
+      "epaulettes_distinct_project_files": [],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": "none_PARTY"
+          }
+        ]
+      },
+      "default_recommended": {
+        "Hair": 3,
+        "Headset": 0,
+        "Pants": 3,
+        "Epaulettes": 0,
+        "Ribbons": 0,
+        "Collar": 0,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "finish": 0,
+        "armband": 0
+      },
+      "upper_long_sha256": "8c0e6712c81c2365430c46608e6e63e5129a535428473bfe917ab5fe77602678",
+      "band_sha256": "a7fddd821e5081aa9d84627469da1d14d942e4c654b0ed1292e297c43917e3f4",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps.smd",
+          "sha256": "e5f3e5c63e0ea05199965de52f357fbd3e9430af8474535d74474edc5f345b92",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_584fd7ffd1fa11a8",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots.smd",
+          "sha256": "46ce44398913247ba2feb410e26903104f98db5f8b8d14b2ae7e47dbd2b82c40",
+          "materials": [
+            "skirt",
+            "u_0888f7473714313c",
+            "u_584fd7ffd1fa11a8"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_hawke",
+      "department": "fg",
+      "qc": "modelsrc/female_hawke/fg/civil_service_female_hawke_fg.qc",
+      "group_order": [
+        "Hair",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "group_sizes": {
+        "Hair": 4,
+        "Headset": 5,
+        "Pants": 4,
+        "Epaulettes": 5,
+        "Ribbons": 3,
+        "Collar": 2,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "armband": 2
+      },
+      "collar_file_exists": true,
+      "epaulettes_distinct_project_files": [
+        "project_f_rank_00.smd",
+        "project_f_rank_03.smd",
+        "project_f_rank_05.smd"
+      ],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": "native_f_ribbons_big.smd",
+            "label": "native_f_ribbons_big.smd"
+          },
+          {
+            "index": 1,
+            "file": "native_f_ribbons.smd",
+            "label": "native_f_ribbons.smd"
+          },
+          {
+            "index": 2,
+            "file": null,
+            "label": null
+          }
+        ]
+      },
+      "default_recommended": {
+        "Hair": 3,
+        "Headset": 0,
+        "Pants": 3,
+        "Epaulettes": 4,
+        "Ribbons": 2,
+        "Collar": 1,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "armband": 1
+      },
+      "upper_long_sha256": "ae9c433fa9779016865b8d1cf7d0be2440ff1514e4b62de81f57038d45cb3563",
+      "band_sha256": "c4993ccc89a48f122bb3baf801c29aee179cd8e2eb4215dff0705b75d5c9a267",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps.smd",
+          "sha256": "0dc5d60d58d9f21f5a1a60608539242837e0e607966bb30f26c22bd7e3ee7593",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_2360baf81923da3e",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots.smd",
+          "sha256": "71efb6609c46af8ccbf7c1df00e3df0ea22977d5e36376a5f0cfda6735d5166c",
+          "materials": [
+            "skirt",
+            "u_0888f7473714313c",
+            "u_2360baf81923da3e"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_hawke",
+      "department": "orpo",
+      "qc": "modelsrc/female_hawke/orpo/civil_service_female_hawke_orpo.qc",
+      "group_order": [
+        "Hair",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "group_sizes": {
+        "Hair": 4,
+        "Headset": 5,
+        "Pants": 4,
+        "Epaulettes": 5,
+        "Ribbons": 3,
+        "Collar": 2,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "armband": 2
+      },
+      "collar_file_exists": true,
+      "epaulettes_distinct_project_files": [
+        "project_f_rank_00.smd",
+        "project_f_rank_03.smd",
+        "project_f_rank_05.smd"
+      ],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": "native_f_ribbons_big.smd",
+            "label": "native_f_ribbons_big.smd"
+          },
+          {
+            "index": 1,
+            "file": "native_f_ribbons.smd",
+            "label": "native_f_ribbons.smd"
+          },
+          {
+            "index": 2,
+            "file": null,
+            "label": null
+          }
+        ]
+      },
+      "default_recommended": {
+        "Hair": 3,
+        "Headset": 0,
+        "Pants": 3,
+        "Epaulettes": 4,
+        "Ribbons": 2,
+        "Collar": 1,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "armband": 1
+      },
+      "upper_long_sha256": "2b5db1c2179a4c1c49b423bfd6dc28f4b7bd6b81d760a1efea028a86ed358d75",
+      "band_sha256": "dc0613915f00c6863475b44f1f4e1a72a007d5f3b41e2592dec659e0186b2567",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps.smd",
+          "sha256": "8a3066e7676f4c9470431a90f1c6737d79bbc330520b042c02bab88220f5f162",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_9888d9e716ad91b7",
+            "u_d78975c84afb76b6"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots.smd",
+          "sha256": "600ceff1c8e3feae7d0745bb1529b94ee8844f17316fd833bf0e4b47c1786ca2",
+          "materials": [
+            "skirt",
+            "u_0888f7473714313c",
+            "u_d78975c84afb76b6"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_hawke",
+      "department": "gestapo",
+      "qc": "modelsrc/female_hawke/gestapo/civil_service_female_hawke_gestapo.qc",
+      "group_order": [
+        "Hair",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "group_sizes": {
+        "Hair": 4,
+        "Headset": 5,
+        "Pants": 4,
+        "Epaulettes": 5,
+        "Ribbons": 3,
+        "Collar": 2,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "armband": 2
+      },
+      "collar_file_exists": true,
+      "epaulettes_distinct_project_files": [
+        "project_f_rank_00.smd",
+        "project_f_rank_03.smd",
+        "project_f_rank_05.smd"
+      ],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": "native_f_ribbons_big.smd",
+            "label": "native_f_ribbons_big.smd"
+          },
+          {
+            "index": 1,
+            "file": "native_f_ribbons.smd",
+            "label": "native_f_ribbons.smd"
+          },
+          {
+            "index": 2,
+            "file": null,
+            "label": null
+          }
+        ]
+      },
+      "default_recommended": {
+        "Hair": 3,
+        "Headset": 0,
+        "Pants": 3,
+        "Epaulettes": 4,
+        "Ribbons": 2,
+        "Collar": 1,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "armband": 1
+      },
+      "upper_long_sha256": "54997c30c1c285d860464a888be27a91900dbba4c12d73cf36cf30443b1fe7a4",
+      "band_sha256": "b2edc621444f599a3cd8525e6f255a92245d56db36e5df4967e845a39785b7d5",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps.smd",
+          "sha256": "ffba343b997cf9f4a80c426facadedb952e03cb638300ce5693d7bf111fbb97f",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_09f63fa6edf0ff62",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots.smd",
+          "sha256": "07a25dba8493e6f0b1a8769cf44c4b230719e7236f7d30d4cd3ac258d5ee1d3f",
+          "materials": [
+            "skirt",
+            "u_0888f7473714313c",
+            "u_09f63fa6edf0ff62"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_hawke",
+      "department": "komitet",
+      "qc": "modelsrc/female_hawke/komitet/civil_service_female_hawke_komitet.qc",
+      "group_order": [
+        "Hair",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "group_sizes": {
+        "Hair": 4,
+        "Headset": 5,
+        "Pants": 4,
+        "Epaulettes": 5,
+        "Ribbons": 3,
+        "Collar": 2,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "armband": 2
+      },
+      "collar_file_exists": true,
+      "epaulettes_distinct_project_files": [
+        "project_f_rank_00.smd",
+        "project_f_rank_03.smd",
+        "project_f_rank_05.smd"
+      ],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": "native_f_ribbons_big.smd",
+            "label": "native_f_ribbons_big.smd"
+          },
+          {
+            "index": 1,
+            "file": "native_f_ribbons.smd",
+            "label": "native_f_ribbons.smd"
+          },
+          {
+            "index": 2,
+            "file": null,
+            "label": null
+          }
+        ]
+      },
+      "default_recommended": {
+        "Hair": 3,
+        "Headset": 0,
+        "Pants": 3,
+        "Epaulettes": 4,
+        "Ribbons": 2,
+        "Collar": 1,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "armband": 1
+      },
+      "upper_long_sha256": "54997c30c1c285d860464a888be27a91900dbba4c12d73cf36cf30443b1fe7a4",
+      "band_sha256": "a9a60193bfc1a454db25dc074531c219f269914c5fe786f79d3462e6870ced5a",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps.smd",
+          "sha256": "ffba343b997cf9f4a80c426facadedb952e03cb638300ce5693d7bf111fbb97f",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_09f63fa6edf0ff62",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots.smd",
+          "sha256": "07a25dba8493e6f0b1a8769cf44c4b230719e7236f7d30d4cd3ac258d5ee1d3f",
+          "materials": [
+            "skirt",
+            "u_0888f7473714313c",
+            "u_09f63fa6edf0ff62"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_hawke",
+      "department": "party",
+      "qc": "modelsrc/female_hawke/party/civil_service_female_hawke_party.qc",
+      "group_order": [
+        "Hair",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "finish",
+        "armband"
+      ],
+      "group_sizes": {
+        "Hair": 4,
+        "Headset": 5,
+        "Pants": 4,
+        "Epaulettes": 1,
+        "Ribbons": 1,
+        "Collar": 1,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "finish": 2,
+        "armband": 3
+      },
+      "collar_file_exists": false,
+      "epaulettes_distinct_project_files": [],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": "none_PARTY"
+          }
+        ]
+      },
+      "default_recommended": {
+        "Hair": 3,
+        "Headset": 0,
+        "Pants": 3,
+        "Epaulettes": 0,
+        "Ribbons": 0,
+        "Collar": 0,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "finish": 0,
+        "armband": 0
+      },
+      "upper_long_sha256": "8c0e6712c81c2365430c46608e6e63e5129a535428473bfe917ab5fe77602678",
+      "band_sha256": "a7fddd821e5081aa9d84627469da1d14d942e4c654b0ed1292e297c43917e3f4",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps.smd",
+          "sha256": "e5f3e5c63e0ea05199965de52f357fbd3e9430af8474535d74474edc5f345b92",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_584fd7ffd1fa11a8",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots.smd",
+          "sha256": "46ce44398913247ba2feb410e26903104f98db5f8b8d14b2ae7e47dbd2b82c40",
+          "materials": [
+            "skirt",
+            "u_0888f7473714313c",
+            "u_584fd7ffd1fa11a8"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_rochelle",
+      "department": "fg",
+      "qc": "modelsrc/female_rochelle/fg/civil_service_female_rochelle_fg.qc",
+      "group_order": [
+        "beret",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "group_sizes": {
+        "beret": 3,
+        "Headset": 4,
+        "Pants": 4,
+        "Epaulettes": 5,
+        "Ribbons": 3,
+        "Collar": 2,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "armband": 2
+      },
+      "collar_file_exists": true,
+      "epaulettes_distinct_project_files": [
+        "project_f_rank_00.smd",
+        "project_f_rank_02.smd",
+        "project_f_rank_03.smd"
+      ],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": "native_f_ribbons.smd",
+            "label": "native_f_ribbons.smd"
+          },
+          {
+            "index": 1,
+            "file": "native_f_ribbons_big.smd",
+            "label": "native_f_ribbons_big.smd"
+          },
+          {
+            "index": 2,
+            "file": null,
+            "label": null
+          }
+        ]
+      },
+      "default_recommended": {
+        "beret": 0,
+        "Headset": 0,
+        "Pants": 3,
+        "Epaulettes": 4,
+        "Ribbons": 2,
+        "Collar": 1,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "armband": 1
+      },
+      "upper_long_sha256": "ae9c433fa9779016865b8d1cf7d0be2440ff1514e4b62de81f57038d45cb3563",
+      "band_sha256": "c4993ccc89a48f122bb3baf801c29aee179cd8e2eb4215dff0705b75d5c9a267",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps_black.smd",
+          "sha256": "0dc5d60d58d9f21f5a1a60608539242837e0e607966bb30f26c22bd7e3ee7593",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_2360baf81923da3e",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots_black.smd",
+          "sha256": "ef1a4c802099d8a0bde326c11432014012f0ff1435672101eb4207cd172f93bb",
+          "materials": [
+            "skirt_black",
+            "u_0888f7473714313c",
+            "u_2360baf81923da3e"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_rochelle",
+      "department": "orpo",
+      "qc": "modelsrc/female_rochelle/orpo/civil_service_female_rochelle_orpo.qc",
+      "group_order": [
+        "beret",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "group_sizes": {
+        "beret": 3,
+        "Headset": 4,
+        "Pants": 4,
+        "Epaulettes": 5,
+        "Ribbons": 3,
+        "Collar": 2,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "armband": 2
+      },
+      "collar_file_exists": true,
+      "epaulettes_distinct_project_files": [
+        "project_f_rank_00.smd",
+        "project_f_rank_02.smd",
+        "project_f_rank_03.smd"
+      ],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": "native_f_ribbons.smd",
+            "label": "native_f_ribbons.smd"
+          },
+          {
+            "index": 1,
+            "file": "native_f_ribbons_big.smd",
+            "label": "native_f_ribbons_big.smd"
+          },
+          {
+            "index": 2,
+            "file": null,
+            "label": null
+          }
+        ]
+      },
+      "default_recommended": {
+        "beret": 0,
+        "Headset": 0,
+        "Pants": 3,
+        "Epaulettes": 4,
+        "Ribbons": 2,
+        "Collar": 1,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "armband": 1
+      },
+      "upper_long_sha256": "2b5db1c2179a4c1c49b423bfd6dc28f4b7bd6b81d760a1efea028a86ed358d75",
+      "band_sha256": "dc0613915f00c6863475b44f1f4e1a72a007d5f3b41e2592dec659e0186b2567",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps_black.smd",
+          "sha256": "8a3066e7676f4c9470431a90f1c6737d79bbc330520b042c02bab88220f5f162",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_9888d9e716ad91b7",
+            "u_d78975c84afb76b6"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots_black.smd",
+          "sha256": "57403e77b0cc90b9df41d9c1253d4a2bfe606d613e5b4c96b38211978105faa2",
+          "materials": [
+            "skirt_black",
+            "u_0888f7473714313c",
+            "u_d78975c84afb76b6"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_rochelle",
+      "department": "gestapo",
+      "qc": "modelsrc/female_rochelle/gestapo/civil_service_female_rochelle_gestapo.qc",
+      "group_order": [
+        "beret",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "group_sizes": {
+        "beret": 3,
+        "Headset": 4,
+        "Pants": 4,
+        "Epaulettes": 5,
+        "Ribbons": 3,
+        "Collar": 2,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "armband": 2
+      },
+      "collar_file_exists": true,
+      "epaulettes_distinct_project_files": [
+        "project_f_rank_00.smd",
+        "project_f_rank_02.smd",
+        "project_f_rank_03.smd"
+      ],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": "native_f_ribbons.smd",
+            "label": "native_f_ribbons.smd"
+          },
+          {
+            "index": 1,
+            "file": "native_f_ribbons_big.smd",
+            "label": "native_f_ribbons_big.smd"
+          },
+          {
+            "index": 2,
+            "file": null,
+            "label": null
+          }
+        ]
+      },
+      "default_recommended": {
+        "beret": 0,
+        "Headset": 0,
+        "Pants": 3,
+        "Epaulettes": 4,
+        "Ribbons": 2,
+        "Collar": 1,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "armband": 1
+      },
+      "upper_long_sha256": "54997c30c1c285d860464a888be27a91900dbba4c12d73cf36cf30443b1fe7a4",
+      "band_sha256": "b2edc621444f599a3cd8525e6f255a92245d56db36e5df4967e845a39785b7d5",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps_black.smd",
+          "sha256": "ffba343b997cf9f4a80c426facadedb952e03cb638300ce5693d7bf111fbb97f",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_09f63fa6edf0ff62",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots_black.smd",
+          "sha256": "2a20a515fda7bc435566f1ede43760e0893d314bc8219c140865d4ed811ed94d",
+          "materials": [
+            "skirt_black",
+            "u_0888f7473714313c",
+            "u_09f63fa6edf0ff62"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_rochelle",
+      "department": "komitet",
+      "qc": "modelsrc/female_rochelle/komitet/civil_service_female_rochelle_komitet.qc",
+      "group_order": [
+        "beret",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "group_sizes": {
+        "beret": 3,
+        "Headset": 4,
+        "Pants": 4,
+        "Epaulettes": 5,
+        "Ribbons": 3,
+        "Collar": 2,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "armband": 2
+      },
+      "collar_file_exists": true,
+      "epaulettes_distinct_project_files": [
+        "project_f_rank_00.smd",
+        "project_f_rank_02.smd",
+        "project_f_rank_03.smd"
+      ],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": "native_f_ribbons.smd",
+            "label": "native_f_ribbons.smd"
+          },
+          {
+            "index": 1,
+            "file": "native_f_ribbons_big.smd",
+            "label": "native_f_ribbons_big.smd"
+          },
+          {
+            "index": 2,
+            "file": null,
+            "label": null
+          }
+        ]
+      },
+      "default_recommended": {
+        "beret": 0,
+        "Headset": 0,
+        "Pants": 3,
+        "Epaulettes": 4,
+        "Ribbons": 2,
+        "Collar": 1,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "armband": 1
+      },
+      "upper_long_sha256": "54997c30c1c285d860464a888be27a91900dbba4c12d73cf36cf30443b1fe7a4",
+      "band_sha256": "a9a60193bfc1a454db25dc074531c219f269914c5fe786f79d3462e6870ced5a",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps_black.smd",
+          "sha256": "ffba343b997cf9f4a80c426facadedb952e03cb638300ce5693d7bf111fbb97f",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_09f63fa6edf0ff62",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots_black.smd",
+          "sha256": "2a20a515fda7bc435566f1ede43760e0893d314bc8219c140865d4ed811ed94d",
+          "materials": [
+            "skirt_black",
+            "u_0888f7473714313c",
+            "u_09f63fa6edf0ff62"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_rochelle",
+      "department": "party",
+      "qc": "modelsrc/female_rochelle/party/civil_service_female_rochelle_party.qc",
+      "group_order": [
+        "beret",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "finish",
+        "armband"
+      ],
+      "group_sizes": {
+        "beret": 3,
+        "Headset": 4,
+        "Pants": 4,
+        "Epaulettes": 1,
+        "Ribbons": 1,
+        "Collar": 1,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "finish": 2,
+        "armband": 3
+      },
+      "collar_file_exists": false,
+      "epaulettes_distinct_project_files": [],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": "none_PARTY"
+          }
+        ]
+      },
+      "default_recommended": {
+        "beret": 0,
+        "Headset": 0,
+        "Pants": 3,
+        "Epaulettes": 0,
+        "Ribbons": 0,
+        "Collar": 0,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "finish": 0,
+        "armband": 0
+      },
+      "upper_long_sha256": "8c0e6712c81c2365430c46608e6e63e5129a535428473bfe917ab5fe77602678",
+      "band_sha256": "a7fddd821e5081aa9d84627469da1d14d942e4c654b0ed1292e297c43917e3f4",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps_black.smd",
+          "sha256": "e5f3e5c63e0ea05199965de52f357fbd3e9430af8474535d74474edc5f345b92",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_584fd7ffd1fa11a8",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots_black.smd",
+          "sha256": "36f322be04520d4a2133885d868e02ea949544c9caaa620b614528250fdb197f",
+          "materials": [
+            "skirt_black",
+            "u_0888f7473714313c",
+            "u_584fd7ffd1fa11a8"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_wraith",
+      "department": "fg",
+      "qc": "modelsrc/female_wraith/fg/civil_service_female_wraith_fg.qc",
+      "group_order": [
+        "Hair",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Headset",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "group_sizes": {
+        "Hair": 4,
+        "Pants": 4,
+        "Epaulettes": 5,
+        "Ribbons": 3,
+        "Headset": 5,
+        "Collar": 2,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "armband": 2
+      },
+      "collar_file_exists": true,
+      "epaulettes_distinct_project_files": [
+        "project_f_rank_00.smd",
+        "project_f_rank_02.smd",
+        "project_f_rank_03.smd"
+      ],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": "native_f_ribbons_2.smd",
+            "label": "native_f_ribbons_2.smd"
+          },
+          {
+            "index": 1,
+            "file": "native_f_ribbons_big_2.smd",
+            "label": "native_f_ribbons_big_2.smd"
+          },
+          {
+            "index": 2,
+            "file": null,
+            "label": null
+          }
+        ]
+      },
+      "default_recommended": {
+        "Hair": 3,
+        "Pants": 3,
+        "Epaulettes": 4,
+        "Ribbons": 2,
+        "Headset": 0,
+        "Collar": 1,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "armband": 1
+      },
+      "upper_long_sha256": "1400dfe38db822a1ea0a5b9406876be80e53eb99a87be40cfd0b791478512c93",
+      "band_sha256": "1a31eec55420a76adce678bada081d19132ac01329ee79a388be9fa51ee5be9d",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps.smd",
+          "sha256": "645b63eec889bd12c62aa636ebf69406f11ef41d2682f67ab895afa8ec02d904",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_2360baf81923da3e",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots.smd",
+          "sha256": "b1b54d6f7976d7cd82078034c6331cf8f579d52ffed3d783a66a66accc68ce70",
+          "materials": [
+            "skirt",
+            "u_0888f7473714313c",
+            "u_2360baf81923da3e"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_wraith",
+      "department": "orpo",
+      "qc": "modelsrc/female_wraith/orpo/civil_service_female_wraith_orpo.qc",
+      "group_order": [
+        "Hair",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Headset",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "group_sizes": {
+        "Hair": 4,
+        "Pants": 4,
+        "Epaulettes": 5,
+        "Ribbons": 3,
+        "Headset": 5,
+        "Collar": 2,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "armband": 2
+      },
+      "collar_file_exists": true,
+      "epaulettes_distinct_project_files": [
+        "project_f_rank_00.smd",
+        "project_f_rank_02.smd",
+        "project_f_rank_03.smd"
+      ],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": "native_f_ribbons_2.smd",
+            "label": "native_f_ribbons_2.smd"
+          },
+          {
+            "index": 1,
+            "file": "native_f_ribbons_big_2.smd",
+            "label": "native_f_ribbons_big_2.smd"
+          },
+          {
+            "index": 2,
+            "file": null,
+            "label": null
+          }
+        ]
+      },
+      "default_recommended": {
+        "Hair": 3,
+        "Pants": 3,
+        "Epaulettes": 4,
+        "Ribbons": 2,
+        "Headset": 0,
+        "Collar": 1,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "armband": 1
+      },
+      "upper_long_sha256": "9a94ad40bdfa1ab3d0a2935aeebf4aba99f1d188139083dd9b0970aeaab132c8",
+      "band_sha256": "8f6e7aade5f858e261bd92dd82bced6489f1a139633f9851adb047308de225a8",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps.smd",
+          "sha256": "b46afc21977f9fad69ef786916194e18e374a2e5757c8f843bb728070cc6eaae",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_9888d9e716ad91b7",
+            "u_d78975c84afb76b6"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots.smd",
+          "sha256": "4472476ce22a4e314027657b5725bf75a4538e7e97df2d000d6070e37f2e6ea7",
+          "materials": [
+            "skirt",
+            "u_0888f7473714313c",
+            "u_d78975c84afb76b6"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_wraith",
+      "department": "gestapo",
+      "qc": "modelsrc/female_wraith/gestapo/civil_service_female_wraith_gestapo.qc",
+      "group_order": [
+        "Hair",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Headset",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "group_sizes": {
+        "Hair": 4,
+        "Pants": 4,
+        "Epaulettes": 5,
+        "Ribbons": 3,
+        "Headset": 5,
+        "Collar": 2,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "armband": 2
+      },
+      "collar_file_exists": true,
+      "epaulettes_distinct_project_files": [
+        "project_f_rank_00.smd",
+        "project_f_rank_02.smd",
+        "project_f_rank_03.smd"
+      ],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": "native_f_ribbons_2.smd",
+            "label": "native_f_ribbons_2.smd"
+          },
+          {
+            "index": 1,
+            "file": "native_f_ribbons_big_2.smd",
+            "label": "native_f_ribbons_big_2.smd"
+          },
+          {
+            "index": 2,
+            "file": null,
+            "label": null
+          }
+        ]
+      },
+      "default_recommended": {
+        "Hair": 3,
+        "Pants": 3,
+        "Epaulettes": 4,
+        "Ribbons": 2,
+        "Headset": 0,
+        "Collar": 1,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "armband": 1
+      },
+      "upper_long_sha256": "6ce78d024246877127e1f7db25b541561f10a7cb8814a60d8d5f7f247a739da2",
+      "band_sha256": "facfbf79e97be189c5e7ff52d21ee6a0abc77431f62583947a43a805dbf92251",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps.smd",
+          "sha256": "c33c72ef9de81671e8741716e50d32339addc702c7674694ffb1a9389273b98a",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_09f63fa6edf0ff62",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots.smd",
+          "sha256": "3aec4e8b0e388fc7187a2cf700bd90ae21c8b03b665d4e8c31ddf9818602a3a6",
+          "materials": [
+            "skirt",
+            "u_0888f7473714313c",
+            "u_09f63fa6edf0ff62"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_wraith",
+      "department": "komitet",
+      "qc": "modelsrc/female_wraith/komitet/civil_service_female_wraith_komitet.qc",
+      "group_order": [
+        "Hair",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Headset",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "group_sizes": {
+        "Hair": 4,
+        "Pants": 4,
+        "Epaulettes": 5,
+        "Ribbons": 3,
+        "Headset": 5,
+        "Collar": 2,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "armband": 2
+      },
+      "collar_file_exists": true,
+      "epaulettes_distinct_project_files": [
+        "project_f_rank_00.smd",
+        "project_f_rank_02.smd",
+        "project_f_rank_03.smd"
+      ],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": "native_f_ribbons_2.smd",
+            "label": "native_f_ribbons_2.smd"
+          },
+          {
+            "index": 1,
+            "file": "native_f_ribbons_big_2.smd",
+            "label": "native_f_ribbons_big_2.smd"
+          },
+          {
+            "index": 2,
+            "file": null,
+            "label": null
+          }
+        ]
+      },
+      "default_recommended": {
+        "Hair": 3,
+        "Pants": 3,
+        "Epaulettes": 4,
+        "Ribbons": 2,
+        "Headset": 0,
+        "Collar": 1,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "armband": 1
+      },
+      "upper_long_sha256": "6ce78d024246877127e1f7db25b541561f10a7cb8814a60d8d5f7f247a739da2",
+      "band_sha256": "6f4e82f2bd09e0629bf8bfbea79ec62400e1e8376e847eeb32688cab3d9b6dc0",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps.smd",
+          "sha256": "c33c72ef9de81671e8741716e50d32339addc702c7674694ffb1a9389273b98a",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_09f63fa6edf0ff62",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots.smd",
+          "sha256": "3aec4e8b0e388fc7187a2cf700bd90ae21c8b03b665d4e8c31ddf9818602a3a6",
+          "materials": [
+            "skirt",
+            "u_0888f7473714313c",
+            "u_09f63fa6edf0ff62"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_wraith",
+      "department": "party",
+      "qc": "modelsrc/female_wraith/party/civil_service_female_wraith_party.qc",
+      "group_order": [
+        "Hair",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Headset",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "finish",
+        "armband"
+      ],
+      "group_sizes": {
+        "Hair": 4,
+        "Pants": 4,
+        "Epaulettes": 1,
+        "Ribbons": 1,
+        "Headset": 5,
+        "Collar": 1,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "finish": 2,
+        "armband": 3
+      },
+      "collar_file_exists": false,
+      "epaulettes_distinct_project_files": [],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": "none_PARTY"
+          }
+        ]
+      },
+      "default_recommended": {
+        "Hair": 3,
+        "Pants": 3,
+        "Epaulettes": 0,
+        "Ribbons": 0,
+        "Headset": 0,
+        "Collar": 0,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "finish": 0,
+        "armband": 0
+      },
+      "upper_long_sha256": "b86ec4dcdf4fcb05d38d71f2fba09746db7e4400cc00605805a7f7eb9093a686",
+      "band_sha256": "9e4c557e4a8c8ea98186c7e11e34e256c71e3e57b4fc039254dc0baaf2965ecf",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps.smd",
+          "sha256": "076ef3f2a8bde2170301e9d08d7f78bf5587005596f522000e8d84e0d1b94d9a",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_584fd7ffd1fa11a8",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots.smd",
+          "sha256": "f0ebd30656b25a2dcd9b44fb313399e19db51151c2b7684908d3cb1df934c73b",
+          "materials": [
+            "skirt",
+            "u_0888f7473714313c",
+            "u_584fd7ffd1fa11a8"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_zoey",
+      "department": "fg",
+      "qc": "modelsrc/female_zoey/fg/civil_service_female_zoey_fg.qc",
+      "group_order": [
+        "Beret",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "group_sizes": {
+        "Beret": 3,
+        "Headset": 4,
+        "Pants": 4,
+        "Epaulettes": 6,
+        "Ribbons": 3,
+        "Collar": 2,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "armband": 2
+      },
+      "collar_file_exists": true,
+      "epaulettes_distinct_project_files": [
+        "project_f_rank_00.smd",
+        "project_f_rank_01.smd",
+        "project_f_rank_02.smd",
+        "project_f_rank_03.smd"
+      ],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": "native_f_ribbons_big.smd",
+            "label": "native_f_ribbons_big.smd"
+          },
+          {
+            "index": 1,
+            "file": "native_f_ribbons.smd",
+            "label": "native_f_ribbons.smd"
+          },
+          {
+            "index": 2,
+            "file": null,
+            "label": null
+          }
+        ]
+      },
+      "default_recommended": {
+        "Beret": 0,
+        "Headset": 0,
+        "Pants": 3,
+        "Epaulettes": 5,
+        "Ribbons": 2,
+        "Collar": 1,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "armband": 1
+      },
+      "upper_long_sha256": "94c12918a46ccb354e187fe8321f43c00fcdb0b6c0a6babf017cd47563b6c8f3",
+      "band_sha256": "a76b0aff040bb7402e6c0857aabb2dc6a51bcfa923b38b0ef29722675dd80191",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps.smd",
+          "sha256": "708013e0cb4bb19d88ea2c624a7a565604f983b3c980100da4528b518b967b0e",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_2360baf81923da3e",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots.smd",
+          "sha256": "0c20cfbee06bb60585bd40efccb7217146d0c23fe28dd432bc286f86098674d5",
+          "materials": [
+            "skirt",
+            "u_0888f7473714313c",
+            "u_2360baf81923da3e"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_zoey",
+      "department": "orpo",
+      "qc": "modelsrc/female_zoey/orpo/civil_service_female_zoey_orpo.qc",
+      "group_order": [
+        "Beret",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "group_sizes": {
+        "Beret": 3,
+        "Headset": 4,
+        "Pants": 4,
+        "Epaulettes": 6,
+        "Ribbons": 3,
+        "Collar": 2,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "armband": 2
+      },
+      "collar_file_exists": true,
+      "epaulettes_distinct_project_files": [
+        "project_f_rank_00.smd",
+        "project_f_rank_01.smd",
+        "project_f_rank_02.smd",
+        "project_f_rank_03.smd"
+      ],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": "native_f_ribbons_big.smd",
+            "label": "native_f_ribbons_big.smd"
+          },
+          {
+            "index": 1,
+            "file": "native_f_ribbons.smd",
+            "label": "native_f_ribbons.smd"
+          },
+          {
+            "index": 2,
+            "file": null,
+            "label": null
+          }
+        ]
+      },
+      "default_recommended": {
+        "Beret": 0,
+        "Headset": 0,
+        "Pants": 3,
+        "Epaulettes": 5,
+        "Ribbons": 2,
+        "Collar": 1,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "armband": 1
+      },
+      "upper_long_sha256": "20c596b9820f9ec340007dfee344b904b394775b6e70bbe3c85af609a1d51d4c",
+      "band_sha256": "2f52879fc376f7026e22b1dc50da57a95f18bcc3e173af84fa5e8b7e1941728d",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps.smd",
+          "sha256": "f179fbe49068ad79564afe6e5348608adeb1d70eba6902df7a074a23d6f28d03",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_9888d9e716ad91b7",
+            "u_d78975c84afb76b6"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots.smd",
+          "sha256": "c0524a99a5c7dacc79a2a16dd22047244242b851f9179563f80c589a5960d9d9",
+          "materials": [
+            "skirt",
+            "u_0888f7473714313c",
+            "u_d78975c84afb76b6"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_zoey",
+      "department": "gestapo",
+      "qc": "modelsrc/female_zoey/gestapo/civil_service_female_zoey_gestapo.qc",
+      "group_order": [
+        "Beret",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "group_sizes": {
+        "Beret": 3,
+        "Headset": 4,
+        "Pants": 4,
+        "Epaulettes": 6,
+        "Ribbons": 3,
+        "Collar": 2,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "armband": 2
+      },
+      "collar_file_exists": true,
+      "epaulettes_distinct_project_files": [
+        "project_f_rank_00.smd",
+        "project_f_rank_01.smd",
+        "project_f_rank_02.smd",
+        "project_f_rank_03.smd"
+      ],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": "native_f_ribbons_big.smd",
+            "label": "native_f_ribbons_big.smd"
+          },
+          {
+            "index": 1,
+            "file": "native_f_ribbons.smd",
+            "label": "native_f_ribbons.smd"
+          },
+          {
+            "index": 2,
+            "file": null,
+            "label": null
+          }
+        ]
+      },
+      "default_recommended": {
+        "Beret": 0,
+        "Headset": 0,
+        "Pants": 3,
+        "Epaulettes": 5,
+        "Ribbons": 2,
+        "Collar": 1,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "armband": 1
+      },
+      "upper_long_sha256": "1cf59c55340a6413b962d0f165ef6e247455c7623ec2a5fef41e420ec7e2fa2d",
+      "band_sha256": "3f344369f5903c0fb8f5caf7b3ab8461afe49d143aaa1f97c3ba7262ff02a2e3",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps.smd",
+          "sha256": "b5a421c00c20ae32192906365a172e119c9b6138265e8782e47146ff30a28723",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_09f63fa6edf0ff62",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots.smd",
+          "sha256": "f5674362434e4b38392305ffa02d6403ea52fc05338863a2329fcc21e4742439",
+          "materials": [
+            "skirt",
+            "u_0888f7473714313c",
+            "u_09f63fa6edf0ff62"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_zoey",
+      "department": "komitet",
+      "qc": "modelsrc/female_zoey/komitet/civil_service_female_zoey_komitet.qc",
+      "group_order": [
+        "Beret",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "group_sizes": {
+        "Beret": 3,
+        "Headset": 4,
+        "Pants": 4,
+        "Epaulettes": 6,
+        "Ribbons": 3,
+        "Collar": 2,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "armband": 2
+      },
+      "collar_file_exists": true,
+      "epaulettes_distinct_project_files": [
+        "project_f_rank_00.smd",
+        "project_f_rank_01.smd",
+        "project_f_rank_02.smd",
+        "project_f_rank_03.smd"
+      ],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": "native_f_ribbons_big.smd",
+            "label": "native_f_ribbons_big.smd"
+          },
+          {
+            "index": 1,
+            "file": "native_f_ribbons.smd",
+            "label": "native_f_ribbons.smd"
+          },
+          {
+            "index": 2,
+            "file": null,
+            "label": null
+          }
+        ]
+      },
+      "default_recommended": {
+        "Beret": 0,
+        "Headset": 0,
+        "Pants": 3,
+        "Epaulettes": 5,
+        "Ribbons": 2,
+        "Collar": 1,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "armband": 1
+      },
+      "upper_long_sha256": "1cf59c55340a6413b962d0f165ef6e247455c7623ec2a5fef41e420ec7e2fa2d",
+      "band_sha256": "a133328b9aee11bdad45ca39e6398982d31d62e1ca1da08d8005598397d6a35d",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps.smd",
+          "sha256": "b5a421c00c20ae32192906365a172e119c9b6138265e8782e47146ff30a28723",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_09f63fa6edf0ff62",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots.smd",
+          "sha256": "f5674362434e4b38392305ffa02d6403ea52fc05338863a2329fcc21e4742439",
+          "materials": [
+            "skirt",
+            "u_0888f7473714313c",
+            "u_09f63fa6edf0ff62"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_zoey",
+      "department": "party",
+      "qc": "modelsrc/female_zoey/party/civil_service_female_zoey_party.qc",
+      "group_order": [
+        "Beret",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "finish",
+        "armband"
+      ],
+      "group_sizes": {
+        "Beret": 3,
+        "Headset": 4,
+        "Pants": 4,
+        "Epaulettes": 1,
+        "Ribbons": 1,
+        "Collar": 1,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "finish": 2,
+        "armband": 3
+      },
+      "collar_file_exists": false,
+      "epaulettes_distinct_project_files": [],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": "none_PARTY"
+          }
+        ]
+      },
+      "default_recommended": {
+        "Beret": 0,
+        "Headset": 0,
+        "Pants": 3,
+        "Epaulettes": 0,
+        "Ribbons": 0,
+        "Collar": 0,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "finish": 0,
+        "armband": 0
+      },
+      "upper_long_sha256": "6fd04346a8a8ca7022885f8ae31df2ec4a95311fd027ce0491e296729ede36a5",
+      "band_sha256": "1c16bb1fe0604fa725e1e444812eedfc13272afa402549f329da7548d3a6a23b",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps.smd",
+          "sha256": "17ab38d639803afe860498deae59755bf92832367c01773e1ddf9cb833b1ff93",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_584fd7ffd1fa11a8",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots.smd",
+          "sha256": "abf7a2086f01a4f115d580acbfb1955acbffdc281b8001b9e9c286c3cac43d02",
+          "materials": [
+            "skirt",
+            "u_0888f7473714313c",
+            "u_584fd7ffd1fa11a8"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_01",
+      "department": "army",
+      "qc": "modelsrc/female_01/army/civil_service_female_01_army.qc",
+      "group_order": [
+        "Hair",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "group_sizes": {
+        "Hair": 4,
+        "Headset": 4,
+        "Pants": 4,
+        "Epaulettes": 5,
+        "Ribbons": 3,
+        "Collar": 2,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "armband": 1
+      },
+      "collar_file_exists": true,
+      "epaulettes_distinct_project_files": [
+        "project_f_rank_00.smd",
+        "project_f_rank_01.smd",
+        "project_f_rank_02.smd"
+      ],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": "native_f_ribbons_big_2.smd",
+            "label": "native_f_ribbons_big_2.smd"
+          },
+          {
+            "index": 1,
+            "file": "native_f_ribbons_2.smd",
+            "label": "native_f_ribbons_2.smd"
+          },
+          {
+            "index": 2,
+            "file": null,
+            "label": null
+          }
+        ]
+      },
+      "default_recommended": {
+        "Hair": 1,
+        "Headset": 0,
+        "Pants": 3,
+        "Epaulettes": 4,
+        "Ribbons": 2,
+        "Collar": 1,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "armband": 0
+      },
+      "upper_long_sha256": "1f686ed73410d7af1bf75da8f1e0638af7a0bab6b55f23b69d6f777221d5517f",
+      "band_sha256": null,
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps.smd",
+          "sha256": "bd277a408cc15a71b30f17bf4c0a189864b72d9f182a656b87335f9227e245b8",
+          "materials": [
+            "army_f_cloth_lower",
+            "u_0888f7473714313c",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots.smd",
+          "sha256": "78948ad3c01c3e9a16a089eda20af51ce3a90c1750b1622bca55ab8f97252dd4",
+          "materials": [
+            "army_f_cloth_lower",
+            "skirt",
+            "u_0888f7473714313c"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_02",
+      "department": "army",
+      "qc": "modelsrc/female_02/army/civil_service_female_02_army.qc",
+      "group_order": [
+        "Hair",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "group_sizes": {
+        "Hair": 4,
+        "Headset": 4,
+        "Pants": 4,
+        "Epaulettes": 5,
+        "Ribbons": 3,
+        "Collar": 2,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "armband": 1
+      },
+      "collar_file_exists": true,
+      "epaulettes_distinct_project_files": [
+        "project_f_rank_00.smd",
+        "project_f_rank_05.smd",
+        "project_f_rank_06.smd"
+      ],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": "native_f_ribbons_big.smd",
+            "label": "native_f_ribbons_big.smd"
+          },
+          {
+            "index": 1,
+            "file": "native_f_ribbons.smd",
+            "label": "native_f_ribbons.smd"
+          },
+          {
+            "index": 2,
+            "file": null,
+            "label": null
+          }
+        ]
+      },
+      "default_recommended": {
+        "Hair": 1,
+        "Headset": 0,
+        "Pants": 3,
+        "Epaulettes": 4,
+        "Ribbons": 2,
+        "Collar": 1,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "armband": 0
+      },
+      "upper_long_sha256": "1370e945db4c637e247fc5bdb4378bfd03b64d98658c8c348f74673a3895eb53",
+      "band_sha256": null,
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps.smd",
+          "sha256": "84357f531af4c3b8c34b973a1c11bf21ed85ef1c02e8a34ef30e851281d9f9b8",
+          "materials": [
+            "army_f_cloth_lower",
+            "u_0888f7473714313c",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots.smd",
+          "sha256": "e09eb1fb3d81e7848e03467ce53f97c41b2d830400e7c94f9e858ecb9fcd82e2",
+          "materials": [
+            "army_f_cloth_lower",
+            "skirt",
+            "u_0888f7473714313c"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_03",
+      "department": "army",
+      "qc": "modelsrc/female_03/army/civil_service_female_03_army.qc",
+      "group_order": [
+        "Hair",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "group_sizes": {
+        "Hair": 4,
+        "Headset": 4,
+        "Pants": 4,
+        "Epaulettes": 5,
+        "Ribbons": 3,
+        "Collar": 2,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "armband": 1
+      },
+      "collar_file_exists": true,
+      "epaulettes_distinct_project_files": [
+        "project_f_rank_00.smd",
+        "project_f_rank_02.smd",
+        "project_f_rank_03.smd"
+      ],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": "native_f_ribbons_big.smd",
+            "label": "native_f_ribbons_big.smd"
+          },
+          {
+            "index": 1,
+            "file": "native_f_ribbons.smd",
+            "label": "native_f_ribbons.smd"
+          },
+          {
+            "index": 2,
+            "file": null,
+            "label": null
+          }
+        ]
+      },
+      "default_recommended": {
+        "Hair": 1,
+        "Headset": 0,
+        "Pants": 3,
+        "Epaulettes": 4,
+        "Ribbons": 2,
+        "Collar": 1,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "armband": 0
+      },
+      "upper_long_sha256": "35731f401cb18df9bf8f284ad133d6f51db4879bd9796a4b27a59173cefd5fb8",
+      "band_sha256": null,
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps_black.smd",
+          "sha256": "b598ecd55041cb9242f412a2803ca487295eaf6fa53787356accf2ff6c54d5b9",
+          "materials": [
+            "army_f_cloth_lower",
+            "u_0888f7473714313c",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots_black.smd",
+          "sha256": "54061cf4f0f5ca335940afab804d62daf35000f2a701ba38f702554f0ca28a78",
+          "materials": [
+            "army_f_cloth_lower",
+            "skirt_black",
+            "u_0888f7473714313c"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_04",
+      "department": "army",
+      "qc": "modelsrc/female_04/army/civil_service_female_04_army.qc",
+      "group_order": [
+        "Hair",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "group_sizes": {
+        "Hair": 4,
+        "Headset": 4,
+        "Pants": 4,
+        "Epaulettes": 5,
+        "Ribbons": 3,
+        "Collar": 2,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "armband": 1
+      },
+      "collar_file_exists": true,
+      "epaulettes_distinct_project_files": [
+        "project_f_rank_00.smd",
+        "project_f_rank_01.smd",
+        "project_f_rank_02.smd"
+      ],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": "native_f_ribbons_2.smd",
+            "label": "native_f_ribbons_2.smd"
+          },
+          {
+            "index": 1,
+            "file": "native_f_ribbons_big_2.smd",
+            "label": "native_f_ribbons_big_2.smd"
+          },
+          {
+            "index": 2,
+            "file": null,
+            "label": null
+          }
+        ]
+      },
+      "default_recommended": {
+        "Hair": 1,
+        "Headset": 0,
+        "Pants": 3,
+        "Epaulettes": 4,
+        "Ribbons": 2,
+        "Collar": 1,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "armband": 0
+      },
+      "upper_long_sha256": "23900aae3b8b27d4404b543be5f41da63646f494ec9e4a09a14e8967ad800db9",
+      "band_sha256": null,
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps.smd",
+          "sha256": "58a6a4b0e090cb39f7507a40e2229afab8f9451052453190ba8485c8ab902357",
+          "materials": [
+            "army_f_cloth_lower",
+            "u_0888f7473714313c",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots.smd",
+          "sha256": "dca84950ea5a1159df8c0a681b36d47cf16b4719c48f29948d5c7a2d36109de4",
+          "materials": [
+            "army_f_cloth_lower",
+            "skirt",
+            "u_0888f7473714313c"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_06",
+      "department": "army",
+      "qc": "modelsrc/female_06/army/civil_service_female_06_army.qc",
+      "group_order": [
+        "Beret",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "group_sizes": {
+        "Beret": 3,
+        "Headset": 4,
+        "Pants": 4,
+        "Epaulettes": 6,
+        "Ribbons": 3,
+        "Collar": 2,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "armband": 1
+      },
+      "collar_file_exists": true,
+      "epaulettes_distinct_project_files": [
+        "project_f_rank_00.smd",
+        "project_f_rank_01.smd",
+        "project_f_rank_02.smd",
+        "project_f_rank_03.smd"
+      ],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": "native_f_ribbons_2.smd",
+            "label": "native_f_ribbons_2.smd"
+          },
+          {
+            "index": 1,
+            "file": "native_f_ribbons_big_2.smd",
+            "label": "native_f_ribbons_big_2.smd"
+          },
+          {
+            "index": 2,
+            "file": null,
+            "label": null
+          }
+        ]
+      },
+      "default_recommended": {
+        "Beret": 0,
+        "Headset": 0,
+        "Pants": 3,
+        "Epaulettes": 5,
+        "Ribbons": 2,
+        "Collar": 1,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "armband": 0
+      },
+      "upper_long_sha256": "282b2f99e4fce22cf36649bc2d3d914b8a0ea0ab17be32efc69dd027d78378a1",
+      "band_sha256": null,
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps.smd",
+          "sha256": "27b6aa552dbf9f3726d7f297140d8f6a75da8c852b43e57bc0009fab44f17cbb",
+          "materials": [
+            "army_f_cloth_lower",
+            "u_0888f7473714313c",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots.smd",
+          "sha256": "770cc69238c09f52a3a96ff1675fef5fafa376b69956f3c3fed0f9730fef2ed7",
+          "materials": [
+            "army_f_cloth_lower",
+            "skirt",
+            "u_0888f7473714313c"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_07",
+      "department": "army",
+      "qc": "modelsrc/female_07/army/civil_service_female_07_army.qc",
+      "group_order": [
+        "Hair",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "group_sizes": {
+        "Hair": 1,
+        "Headset": 4,
+        "Pants": 4,
+        "Epaulettes": 7,
+        "Ribbons": 3,
+        "Collar": 2,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "armband": 1
+      },
+      "collar_file_exists": true,
+      "epaulettes_distinct_project_files": [
+        "project_f_rank_00.smd",
+        "project_f_rank_02.smd",
+        "project_f_rank_03.smd",
+        "project_f_rank_04.smd",
+        "project_f_rank_06.smd"
+      ],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": "native_f_ribbons_big.smd",
+            "label": "native_f_ribbons_big.smd"
+          },
+          {
+            "index": 1,
+            "file": "native_f_ribbons.smd",
+            "label": "native_f_ribbons.smd"
+          },
+          {
+            "index": 2,
+            "file": null,
+            "label": null
+          }
+        ]
+      },
+      "default_recommended": {
+        "Hair": 0,
+        "Headset": 0,
+        "Pants": 3,
+        "Epaulettes": 6,
+        "Ribbons": 2,
+        "Collar": 1,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "armband": 0
+      },
+      "upper_long_sha256": "282b2f99e4fce22cf36649bc2d3d914b8a0ea0ab17be32efc69dd027d78378a1",
+      "band_sha256": null,
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps_black.smd",
+          "sha256": "27b6aa552dbf9f3726d7f297140d8f6a75da8c852b43e57bc0009fab44f17cbb",
+          "materials": [
+            "army_f_cloth_lower",
+            "u_0888f7473714313c",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots_black.smd",
+          "sha256": "73d917d4dea5e55a6b529b61851734ce67e2da481ce8f7a0da11de34933d4435",
+          "materials": [
+            "army_f_cloth_lower",
+            "skirt_black",
+            "u_0888f7473714313c"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_fang",
+      "department": "army",
+      "qc": "modelsrc/female_fang/army/civil_service_female_fang_army.qc",
+      "group_order": [
+        "Hair",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "group_sizes": {
+        "Hair": 4,
+        "Headset": 5,
+        "Pants": 4,
+        "Epaulettes": 5,
+        "Ribbons": 3,
+        "Collar": 2,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "armband": 1
+      },
+      "collar_file_exists": true,
+      "epaulettes_distinct_project_files": [
+        "project_f_rank_00.smd",
+        "project_f_rank_01.smd",
+        "project_f_rank_02.smd"
+      ],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": "native_f_ribbons.smd",
+            "label": "native_f_ribbons.smd"
+          },
+          {
+            "index": 1,
+            "file": "native_f_ribbons_big.smd",
+            "label": "native_f_ribbons_big.smd"
+          },
+          {
+            "index": 2,
+            "file": null,
+            "label": null
+          }
+        ]
+      },
+      "default_recommended": {
+        "Hair": 3,
+        "Headset": 0,
+        "Pants": 3,
+        "Epaulettes": 4,
+        "Ribbons": 2,
+        "Collar": 1,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "armband": 0
+      },
+      "upper_long_sha256": "282b2f99e4fce22cf36649bc2d3d914b8a0ea0ab17be32efc69dd027d78378a1",
+      "band_sha256": null,
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps.smd",
+          "sha256": "27b6aa552dbf9f3726d7f297140d8f6a75da8c852b43e57bc0009fab44f17cbb",
+          "materials": [
+            "army_f_cloth_lower",
+            "u_0888f7473714313c",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots.smd",
+          "sha256": "770cc69238c09f52a3a96ff1675fef5fafa376b69956f3c3fed0f9730fef2ed7",
+          "materials": [
+            "army_f_cloth_lower",
+            "skirt",
+            "u_0888f7473714313c"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_hawke",
+      "department": "army",
+      "qc": "modelsrc/female_hawke/army/civil_service_female_hawke_army.qc",
+      "group_order": [
+        "Hair",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "group_sizes": {
+        "Hair": 4,
+        "Headset": 5,
+        "Pants": 4,
+        "Epaulettes": 5,
+        "Ribbons": 3,
+        "Collar": 2,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "armband": 1
+      },
+      "collar_file_exists": true,
+      "epaulettes_distinct_project_files": [
+        "project_f_rank_00.smd",
+        "project_f_rank_03.smd",
+        "project_f_rank_05.smd"
+      ],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": "native_f_ribbons_big.smd",
+            "label": "native_f_ribbons_big.smd"
+          },
+          {
+            "index": 1,
+            "file": "native_f_ribbons.smd",
+            "label": "native_f_ribbons.smd"
+          },
+          {
+            "index": 2,
+            "file": null,
+            "label": null
+          }
+        ]
+      },
+      "default_recommended": {
+        "Hair": 3,
+        "Headset": 0,
+        "Pants": 3,
+        "Epaulettes": 4,
+        "Ribbons": 2,
+        "Collar": 1,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "armband": 0
+      },
+      "upper_long_sha256": "282b2f99e4fce22cf36649bc2d3d914b8a0ea0ab17be32efc69dd027d78378a1",
+      "band_sha256": null,
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps.smd",
+          "sha256": "27b6aa552dbf9f3726d7f297140d8f6a75da8c852b43e57bc0009fab44f17cbb",
+          "materials": [
+            "army_f_cloth_lower",
+            "u_0888f7473714313c",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots.smd",
+          "sha256": "770cc69238c09f52a3a96ff1675fef5fafa376b69956f3c3fed0f9730fef2ed7",
+          "materials": [
+            "army_f_cloth_lower",
+            "skirt",
+            "u_0888f7473714313c"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_rochelle",
+      "department": "army",
+      "qc": "modelsrc/female_rochelle/army/civil_service_female_rochelle_army.qc",
+      "group_order": [
+        "beret",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "group_sizes": {
+        "beret": 3,
+        "Headset": 4,
+        "Pants": 4,
+        "Epaulettes": 5,
+        "Ribbons": 3,
+        "Collar": 2,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "armband": 1
+      },
+      "collar_file_exists": true,
+      "epaulettes_distinct_project_files": [
+        "project_f_rank_00.smd",
+        "project_f_rank_02.smd",
+        "project_f_rank_03.smd"
+      ],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": "native_f_ribbons.smd",
+            "label": "native_f_ribbons.smd"
+          },
+          {
+            "index": 1,
+            "file": "native_f_ribbons_big.smd",
+            "label": "native_f_ribbons_big.smd"
+          },
+          {
+            "index": 2,
+            "file": null,
+            "label": null
+          }
+        ]
+      },
+      "default_recommended": {
+        "beret": 0,
+        "Headset": 0,
+        "Pants": 3,
+        "Epaulettes": 4,
+        "Ribbons": 2,
+        "Collar": 1,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "armband": 0
+      },
+      "upper_long_sha256": "282b2f99e4fce22cf36649bc2d3d914b8a0ea0ab17be32efc69dd027d78378a1",
+      "band_sha256": null,
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps_black.smd",
+          "sha256": "27b6aa552dbf9f3726d7f297140d8f6a75da8c852b43e57bc0009fab44f17cbb",
+          "materials": [
+            "army_f_cloth_lower",
+            "u_0888f7473714313c",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots_black.smd",
+          "sha256": "73d917d4dea5e55a6b529b61851734ce67e2da481ce8f7a0da11de34933d4435",
+          "materials": [
+            "army_f_cloth_lower",
+            "skirt_black",
+            "u_0888f7473714313c"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_wraith",
+      "department": "army",
+      "qc": "modelsrc/female_wraith/army/civil_service_female_wraith_army.qc",
+      "group_order": [
+        "Hair",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Headset",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "group_sizes": {
+        "Hair": 4,
+        "Pants": 4,
+        "Epaulettes": 5,
+        "Ribbons": 3,
+        "Headset": 5,
+        "Collar": 2,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "armband": 1
+      },
+      "collar_file_exists": true,
+      "epaulettes_distinct_project_files": [
+        "project_f_rank_00.smd",
+        "project_f_rank_02.smd",
+        "project_f_rank_03.smd"
+      ],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": "native_f_ribbons_2.smd",
+            "label": "native_f_ribbons_2.smd"
+          },
+          {
+            "index": 1,
+            "file": "native_f_ribbons_big_2.smd",
+            "label": "native_f_ribbons_big_2.smd"
+          },
+          {
+            "index": 2,
+            "file": null,
+            "label": null
+          }
+        ]
+      },
+      "default_recommended": {
+        "Hair": 3,
+        "Pants": 3,
+        "Epaulettes": 4,
+        "Ribbons": 2,
+        "Headset": 0,
+        "Collar": 1,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "armband": 0
+      },
+      "upper_long_sha256": "19c1761740d8f7481f85936fa71806385950bef1979fc910611f26ce58156902",
+      "band_sha256": null,
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps.smd",
+          "sha256": "d629bca2f004b745aae64e9292b3f7594288956d8dc094fec39bbe20ed9c2156",
+          "materials": [
+            "army_f_cloth_lower",
+            "u_0888f7473714313c",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots.smd",
+          "sha256": "eb05e391c0ec8f393f17d603d3d0d804ddb275a2ad8bd70b9a5f8a1cdb5a2fbb",
+          "materials": [
+            "army_f_cloth_lower",
+            "skirt",
+            "u_0888f7473714313c"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "female_zoey",
+      "department": "army",
+      "qc": "modelsrc/female_zoey/army/civil_service_female_zoey_army.qc",
+      "group_order": [
+        "Beret",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "group_sizes": {
+        "Beret": 3,
+        "Headset": 4,
+        "Pants": 4,
+        "Epaulettes": 6,
+        "Ribbons": 3,
+        "Collar": 2,
+        "hands": 3,
+        "Tunic": 1,
+        "headwear": 4,
+        "glasses": 4,
+        "belt": 2,
+        "holster": 4,
+        "armband": 1
+      },
+      "collar_file_exists": true,
+      "epaulettes_distinct_project_files": [
+        "project_f_rank_00.smd",
+        "project_f_rank_01.smd",
+        "project_f_rank_02.smd",
+        "project_f_rank_03.smd"
+      ],
+      "Ribbons": {
+        "name": "Ribbons",
+        "states": [
+          {
+            "index": 0,
+            "file": "native_f_ribbons_big.smd",
+            "label": "native_f_ribbons_big.smd"
+          },
+          {
+            "index": 1,
+            "file": "native_f_ribbons.smd",
+            "label": "native_f_ribbons.smd"
+          },
+          {
+            "index": 2,
+            "file": null,
+            "label": null
+          }
+        ]
+      },
+      "default_recommended": {
+        "Beret": 0,
+        "Headset": 0,
+        "Pants": 3,
+        "Epaulettes": 5,
+        "Ribbons": 2,
+        "Collar": 1,
+        "hands": 2,
+        "Tunic": 0,
+        "headwear": 0,
+        "glasses": 0,
+        "belt": 0,
+        "holster": 0,
+        "armband": 0
+      },
+      "upper_long_sha256": "ca8eb2da01c4bd5bcafa34155d7b6cf6be47d2ce5caf4aac6cc298b91ec6473c",
+      "band_sha256": null,
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps.smd",
+          "sha256": "02ab8d4de84f7b0ae7606bda128af140eb5621ddf80e3f2316244091aa39f297",
+          "materials": [
+            "army_f_cloth_lower",
+            "u_0888f7473714313c",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots.smd",
+          "sha256": "f5f8280dd4e93ce84afede7e5e18f28d85cad70c93a18cfa8bdafb927c4659df",
+          "materials": [
+            "army_f_cloth_lower",
+            "skirt",
+            "u_0888f7473714313c"
+          ]
+        }
+      ]
+    }
+  ],
+  "heads_and_hair": {
+    "female_01": {
+      "group_order": [
+        "Hair",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "hair_states": [
+        {
+          "index": 0,
+          "file": "native_f01_hair.smd",
+          "label": "native_f01_hair.smd"
+        },
+        {
+          "index": 1,
+          "file": null,
+          "label": null
+        },
+        {
+          "index": 2,
+          "file": null,
+          "label": null
+        },
+        {
+          "index": 3,
+          "file": null,
+          "label": null
+        }
+      ],
+      "headwear_states": [
+        {
+          "index": 0,
+          "file": null,
+          "label": "none"
+        },
+        {
+          "index": 1,
+          "file": "hat_peaked.smd",
+          "label": "peaked_V04"
+        },
+        {
+          "index": 2,
+          "file": "hat_cap.smd",
+          "label": "cap_C_V04"
+        },
+        {
+          "index": 3,
+          "file": "hat_beret.smd",
+          "label": "beret_V04"
+        }
+      ],
+      "head_sha256": "312df13ff12437616cd18f8b73241c57654d0925544f7c5a4b6929794aa9425f",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps.smd",
+          "sha256": "cbecd4ea8c8199cf9efa63c35dad0c3f2a109ab262826150b0c983a37c0b4689",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_2360baf81923da3e",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots.smd",
+          "sha256": "4c40671f44dbccc019b38e7ea6ee106697f57182a2093f61425b3bad366587f3",
+          "materials": [
+            "skirt",
+            "u_0888f7473714313c",
+            "u_2360baf81923da3e"
+          ]
+        }
+      ]
+    },
+    "female_02": {
+      "group_order": [
+        "Hair",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "hair_states": [
+        {
+          "index": 0,
+          "file": "native_f02_hair.smd",
+          "label": "native_f02_hair.smd"
+        },
+        {
+          "index": 1,
+          "file": null,
+          "label": null
+        },
+        {
+          "index": 2,
+          "file": null,
+          "label": null
+        },
+        {
+          "index": 3,
+          "file": null,
+          "label": null
+        }
+      ],
+      "headwear_states": [
+        {
+          "index": 0,
+          "file": null,
+          "label": "none"
+        },
+        {
+          "index": 1,
+          "file": "hat_peaked.smd",
+          "label": "peaked_V04"
+        },
+        {
+          "index": 2,
+          "file": "hat_cap.smd",
+          "label": "cap_C_V04"
+        },
+        {
+          "index": 3,
+          "file": "hat_beret.smd",
+          "label": "beret_V04"
+        }
+      ],
+      "head_sha256": "d9bb7210e9a4a98a5a47ea022fb165f7a20d7c56b4570fdb1be338110bb0c85f",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps.smd",
+          "sha256": "d5ca462a8af7874938439afde46fdef6401b37ff94e57f0107b742daad7518f0",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_2360baf81923da3e",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots.smd",
+          "sha256": "edd0ecefd7ac56463b33a14e8353137e17c17073766be02f79d8960b7d9348d9",
+          "materials": [
+            "skirt",
+            "u_0888f7473714313c",
+            "u_2360baf81923da3e"
+          ]
+        }
+      ]
+    },
+    "female_03": {
+      "group_order": [
+        "Hair",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "hair_states": [
+        {
+          "index": 0,
+          "file": "native_f03_hair.smd",
+          "label": "native_f03_hair.smd"
+        },
+        {
+          "index": 1,
+          "file": null,
+          "label": null
+        },
+        {
+          "index": 2,
+          "file": null,
+          "label": null
+        },
+        {
+          "index": 3,
+          "file": null,
+          "label": null
+        }
+      ],
+      "headwear_states": [
+        {
+          "index": 0,
+          "file": null,
+          "label": "none"
+        },
+        {
+          "index": 1,
+          "file": "hat_peaked.smd",
+          "label": "peaked_V04"
+        },
+        {
+          "index": 2,
+          "file": "hat_cap.smd",
+          "label": "cap_C_V04"
+        },
+        {
+          "index": 3,
+          "file": "hat_beret.smd",
+          "label": "beret_V04"
+        }
+      ],
+      "head_sha256": "1084a7de0a148842a90815c9d72b93b2b49477df6c254db7f4ad2d898943277b",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps_black.smd",
+          "sha256": "20a3a444bb79289af9471638412c420bbb22a595d625188b9cba469b1f1d118a",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_2360baf81923da3e",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots_black.smd",
+          "sha256": "99919e9a00391cb9fb57acdb15a3e8ce7894e97ded73964e88ac30deb1ab061b",
+          "materials": [
+            "skirt_black",
+            "u_0888f7473714313c",
+            "u_2360baf81923da3e"
+          ]
+        }
+      ]
+    },
+    "female_04": {
+      "group_order": [
+        "Hair",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "hair_states": [
+        {
+          "index": 0,
+          "file": "native_f04_hair.smd",
+          "label": "native_f04_hair.smd"
+        },
+        {
+          "index": 1,
+          "file": null,
+          "label": null
+        },
+        {
+          "index": 2,
+          "file": null,
+          "label": null
+        },
+        {
+          "index": 3,
+          "file": null,
+          "label": null
+        }
+      ],
+      "headwear_states": [
+        {
+          "index": 0,
+          "file": null,
+          "label": "none"
+        },
+        {
+          "index": 1,
+          "file": "hat_peaked.smd",
+          "label": "peaked_V04"
+        },
+        {
+          "index": 2,
+          "file": "hat_cap.smd",
+          "label": "cap_C_V04"
+        },
+        {
+          "index": 3,
+          "file": "hat_beret.smd",
+          "label": "beret_V04"
+        }
+      ],
+      "head_sha256": "27ced3b1ed3fda6ce38e424de201b31672ecc37e9fe2951e65397b4c0eb8544a",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps.smd",
+          "sha256": "3098514de11c96b6b48a5e0600cc203b71b82726989c22262991ca7f2d7299b7",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_2360baf81923da3e",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots.smd",
+          "sha256": "e4ee50f959806d63b02c44359b0df9bbea0b1a879be76bb7f59b479b0b2fe34f",
+          "materials": [
+            "skirt",
+            "u_0888f7473714313c",
+            "u_2360baf81923da3e"
+          ]
+        }
+      ]
+    },
+    "female_06": {
+      "group_order": [
+        "Beret",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "hair_states": [],
+      "headwear_states": [
+        {
+          "index": 0,
+          "file": null,
+          "label": "none"
+        },
+        {
+          "index": 1,
+          "file": "hat_peaked.smd",
+          "label": "peaked_V04"
+        },
+        {
+          "index": 2,
+          "file": "hat_cap.smd",
+          "label": "cap_C_V04"
+        },
+        {
+          "index": 3,
+          "file": "hat_beret.smd",
+          "label": "beret_V04"
+        }
+      ],
+      "head_sha256": "b92c47eea4d5b90760aaa99ee990a4e4040e1913522829864d7192d473903c3e",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps.smd",
+          "sha256": "0dc5d60d58d9f21f5a1a60608539242837e0e607966bb30f26c22bd7e3ee7593",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_2360baf81923da3e",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots.smd",
+          "sha256": "71efb6609c46af8ccbf7c1df00e3df0ea22977d5e36376a5f0cfda6735d5166c",
+          "materials": [
+            "skirt",
+            "u_0888f7473714313c",
+            "u_2360baf81923da3e"
+          ]
+        }
+      ]
+    },
+    "female_07": {
+      "group_order": [
+        "Hair",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "hair_states": [
+        {
+          "index": 0,
+          "file": null,
+          "label": null
+        }
+      ],
+      "headwear_states": [
+        {
+          "index": 0,
+          "file": null,
+          "label": "none"
+        },
+        {
+          "index": 1,
+          "file": "hat_peaked.smd",
+          "label": "peaked_V04"
+        },
+        {
+          "index": 2,
+          "file": "hat_cap.smd",
+          "label": "cap_C_V04"
+        },
+        {
+          "index": 3,
+          "file": "hat_beret.smd",
+          "label": "beret_V04"
+        }
+      ],
+      "head_sha256": "c053fb28968ae358e60f0335b7161ad439158eb469d870ab74a6c986b73ae461",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps_black.smd",
+          "sha256": "0dc5d60d58d9f21f5a1a60608539242837e0e607966bb30f26c22bd7e3ee7593",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_2360baf81923da3e",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots_black.smd",
+          "sha256": "ef1a4c802099d8a0bde326c11432014012f0ff1435672101eb4207cd172f93bb",
+          "materials": [
+            "skirt_black",
+            "u_0888f7473714313c",
+            "u_2360baf81923da3e"
+          ]
+        }
+      ]
+    },
+    "female_fang": {
+      "group_order": [
+        "Hair",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "hair_states": [
+        {
+          "index": 0,
+          "file": "native_fang_hair.smd",
+          "label": "native_fang_hair.smd"
+        },
+        {
+          "index": 1,
+          "file": "native_fang_beret.smd",
+          "label": "native_fang_beret.smd"
+        },
+        {
+          "index": 2,
+          "file": "native_fang_beret_badge.smd",
+          "label": "native_fang_beret_badge.smd"
+        },
+        {
+          "index": 3,
+          "file": null,
+          "label": "none_added_no_old_indices_changed"
+        }
+      ],
+      "headwear_states": [
+        {
+          "index": 0,
+          "file": null,
+          "label": "none"
+        },
+        {
+          "index": 1,
+          "file": "hat_peaked.smd",
+          "label": "peaked_V04"
+        },
+        {
+          "index": 2,
+          "file": "hat_cap.smd",
+          "label": "cap_C_V04"
+        },
+        {
+          "index": 3,
+          "file": "hat_beret.smd",
+          "label": "beret_V04"
+        }
+      ],
+      "head_sha256": "e84408c1f6ca29df8c1c5c171178a1e5d36270d89475eba7b65d2d3a45f9a7b5",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps.smd",
+          "sha256": "0dc5d60d58d9f21f5a1a60608539242837e0e607966bb30f26c22bd7e3ee7593",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_2360baf81923da3e",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots.smd",
+          "sha256": "71efb6609c46af8ccbf7c1df00e3df0ea22977d5e36376a5f0cfda6735d5166c",
+          "materials": [
+            "skirt",
+            "u_0888f7473714313c",
+            "u_2360baf81923da3e"
+          ]
+        }
+      ]
+    },
+    "female_hawke": {
+      "group_order": [
+        "Hair",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "hair_states": [
+        {
+          "index": 0,
+          "file": "native_hawke_hair.smd",
+          "label": "native_hawke_hair.smd"
+        },
+        {
+          "index": 1,
+          "file": "native_hawke_beret.smd",
+          "label": "native_hawke_beret.smd"
+        },
+        {
+          "index": 2,
+          "file": "native_hawke_beret_badge.smd",
+          "label": "native_hawke_beret_badge.smd"
+        },
+        {
+          "index": 3,
+          "file": null,
+          "label": "none_added_no_old_indices_changed"
+        }
+      ],
+      "headwear_states": [
+        {
+          "index": 0,
+          "file": null,
+          "label": "none"
+        },
+        {
+          "index": 1,
+          "file": "hat_peaked.smd",
+          "label": "peaked_V04"
+        },
+        {
+          "index": 2,
+          "file": "hat_cap.smd",
+          "label": "cap_C_V04"
+        },
+        {
+          "index": 3,
+          "file": "hat_beret.smd",
+          "label": "beret_V04"
+        }
+      ],
+      "head_sha256": "930ed04f6ab15d173e652ff4b9e7d2c2b40fc9f5d5f7f4b45945f0559d22140a",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps.smd",
+          "sha256": "0dc5d60d58d9f21f5a1a60608539242837e0e607966bb30f26c22bd7e3ee7593",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_2360baf81923da3e",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots.smd",
+          "sha256": "71efb6609c46af8ccbf7c1df00e3df0ea22977d5e36376a5f0cfda6735d5166c",
+          "materials": [
+            "skirt",
+            "u_0888f7473714313c",
+            "u_2360baf81923da3e"
+          ]
+        }
+      ]
+    },
+    "female_rochelle": {
+      "group_order": [
+        "beret",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "hair_states": [],
+      "headwear_states": [
+        {
+          "index": 0,
+          "file": null,
+          "label": "none"
+        },
+        {
+          "index": 1,
+          "file": "hat_peaked.smd",
+          "label": "peaked_V04"
+        },
+        {
+          "index": 2,
+          "file": "hat_cap.smd",
+          "label": "cap_C_V04"
+        },
+        {
+          "index": 3,
+          "file": "hat_beret.smd",
+          "label": "beret_V04"
+        }
+      ],
+      "head_sha256": "97c42b4e1bed3b6a45fb69b6ffb9fe050e0c61bf569fa6b100a090a0dc12185a",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps_black.smd",
+          "sha256": "0dc5d60d58d9f21f5a1a60608539242837e0e607966bb30f26c22bd7e3ee7593",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_2360baf81923da3e",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots_black.smd",
+          "sha256": "ef1a4c802099d8a0bde326c11432014012f0ff1435672101eb4207cd172f93bb",
+          "materials": [
+            "skirt_black",
+            "u_0888f7473714313c",
+            "u_2360baf81923da3e"
+          ]
+        }
+      ]
+    },
+    "female_wraith": {
+      "group_order": [
+        "Hair",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Headset",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "hair_states": [
+        {
+          "index": 0,
+          "file": "native_wraith_hair.smd",
+          "label": "native_wraith_hair.smd"
+        },
+        {
+          "index": 1,
+          "file": "native_wraith_beret.smd",
+          "label": "native_wraith_beret.smd"
+        },
+        {
+          "index": 2,
+          "file": "native_wraith_beret_badge.smd",
+          "label": "native_wraith_beret_badge.smd"
+        },
+        {
+          "index": 3,
+          "file": null,
+          "label": "none_added_no_old_indices_changed"
+        }
+      ],
+      "headwear_states": [
+        {
+          "index": 0,
+          "file": null,
+          "label": "none"
+        },
+        {
+          "index": 1,
+          "file": "hat_peaked.smd",
+          "label": "peaked_V04"
+        },
+        {
+          "index": 2,
+          "file": "hat_cap.smd",
+          "label": "cap_C_V04"
+        },
+        {
+          "index": 3,
+          "file": "hat_beret.smd",
+          "label": "beret_V04"
+        }
+      ],
+      "head_sha256": "39c45313ff9b8cb1ca8b79ae5cb6cb3c94d1602398313ff2a8e17e1f52201309",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps.smd",
+          "sha256": "645b63eec889bd12c62aa636ebf69406f11ef41d2682f67ab895afa8ec02d904",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_2360baf81923da3e",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots.smd",
+          "sha256": "b1b54d6f7976d7cd82078034c6331cf8f579d52ffed3d783a66a66accc68ce70",
+          "materials": [
+            "skirt",
+            "u_0888f7473714313c",
+            "u_2360baf81923da3e"
+          ]
+        }
+      ]
+    },
+    "female_zoey": {
+      "group_order": [
+        "Beret",
+        "Headset",
+        "Pants",
+        "Epaulettes",
+        "Ribbons",
+        "Collar",
+        "hands",
+        "Tunic",
+        "headwear",
+        "glasses",
+        "belt",
+        "holster",
+        "armband"
+      ],
+      "hair_states": [],
+      "headwear_states": [
+        {
+          "index": 0,
+          "file": null,
+          "label": "none"
+        },
+        {
+          "index": 1,
+          "file": "hat_peaked.smd",
+          "label": "peaked_V04"
+        },
+        {
+          "index": 2,
+          "file": "hat_cap.smd",
+          "label": "cap_C_V04"
+        },
+        {
+          "index": 3,
+          "file": "hat_beret.smd",
+          "label": "beret_V04"
+        }
+      ],
+      "head_sha256": "1061738441044caaf0306803461f2b235d16e2de221b3b483fa6dc67f2c6161c",
+      "skirts": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps.smd",
+          "sha256": "708013e0cb4bb19d88ea2c624a7a565604f983b3c980100da4528b518b967b0e",
+          "materials": [
+            "u_0888f7473714313c",
+            "u_2360baf81923da3e",
+            "u_9888d9e716ad91b7"
+          ]
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots.smd",
+          "sha256": "0c20cfbee06bb60585bd40efccb7217146d0c23fe28dd432bc286f86098674d5",
+          "materials": [
+            "skirt",
+            "u_0888f7473714313c",
+            "u_2360baf81923da3e"
+          ]
+        }
+      ]
+    }
+  },
+  "source_FIX04_unchanged": true,
+  "specification_commit": "52f6995f060fe23907c302bf9a1b67b4ceeaef0e",
+  "no_native_test": true
+}

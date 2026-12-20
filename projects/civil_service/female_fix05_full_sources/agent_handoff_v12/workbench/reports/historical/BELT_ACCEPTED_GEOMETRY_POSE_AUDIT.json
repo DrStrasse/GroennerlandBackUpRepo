@@ -1,0 +1,3280 @@
+[
+  {
+    "model": "female_01",
+    "department": "fg",
+    "geometry_weight_equivalent_departments": [
+      "fg",
+      "orpo",
+      "gestapo",
+      "komitet",
+      "army"
+    ],
+    "UV_materials_topology_preserved": true,
+    "weights_unchanged": false,
+    "owner_holsters_read_only_sha256": {
+      "holster_A.smd": "6add978b88cedd2f88e3b78ec009d65da506700cd988ed9aab5fa063e6a960f0",
+      "holster_B.smd": "3450a6bfb6e5490007be762a1dc86d346d70762c73283681941538a0fcf132a6",
+      "holster_C.smd": "4572a816f2084e6b898a7ac14918aa0fb2eaccf48a5d1b8ad3f293c2d63a57e9"
+    },
+    "poses": {
+      "rest": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.3396422969585533,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.43924417676223054,
+            0.582709698106382,
+            1.4738506799786748,
+            2.478916866958599,
+            2.6458299548857163
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.1199999586424596,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.12194396743285756,
+            0.1259397513590669,
+            0.257348349485222,
+            0.8796766682531382,
+            1.0481040979823313
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "forward25": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.5033220990559863,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.6248021548204753,
+            0.7850404101282409,
+            1.3464678651109945,
+            2.0551417175976288,
+            2.165187651668477
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05522084673034211,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.058747729647589446,
+            0.0649936909988913,
+            0.23591155261300356,
+            0.6731716149068976,
+            1.0052079787261983
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "back15": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.09883687938191521,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.2967223650221028,
+            0.4285085728588698,
+            1.4818181641832102,
+            2.6070016242040124,
+            2.8373324072398214
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05688967486736196,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06499980883971906,
+            0.07589870881064709,
+            0.2497763537143305,
+            0.9704732055205546,
+            1.0876577163695305
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "side20": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.19119540795257794,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.3785831977291002,
+            0.538443718377956,
+            1.4775277154887352,
+            2.4813268717450496,
+            2.645862930033627
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05684079205267345,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06500367709299332,
+            0.09613860177766162,
+            0.25923870740798005,
+            0.8868864663295576,
+            1.0468158356999835
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "twist25": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.17904989624097656,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.35179134781346794,
+            0.5313543095822335,
+            1.4390366133599173,
+            2.616718340350261,
+            2.745701322332227
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05521420493705165,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06499885359625912,
+            0.09679761923131923,
+            0.2511969206907967,
+            0.8724004344103853,
+            1.0080498567826857
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      }
+    },
+    "native_acceptance": false
+  },
+  {
+    "model": "female_01",
+    "department": "party",
+    "geometry_weight_equivalent_departments": [
+      "party"
+    ],
+    "UV_materials_topology_preserved": true,
+    "weights_unchanged": false,
+    "owner_holsters_read_only_sha256": {
+      "holster_A.smd": "6add978b88cedd2f88e3b78ec009d65da506700cd988ed9aab5fa063e6a960f0",
+      "holster_B.smd": "3450a6bfb6e5490007be762a1dc86d346d70762c73283681941538a0fcf132a6",
+      "holster_C.smd": "4572a816f2084e6b898a7ac14918aa0fb2eaccf48a5d1b8ad3f293c2d63a57e9"
+    },
+    "poses": {
+      "rest": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.3396422969585533,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.43924417676223054,
+            0.582709698106382,
+            1.4738506799786748,
+            2.478916866958599,
+            2.6458299548857163
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.12037827533073298,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.12177773728120769,
+            0.1258205658752903,
+            0.25711758287970854,
+            0.8807324439466784,
+            1.0491590514765208
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "forward25": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.5033220990559863,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.6248021548204753,
+            0.7850404101282409,
+            1.3464678651109945,
+            2.0551417175976288,
+            2.165187651668477
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05522084673034211,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.058747729647589446,
+            0.0649936909988913,
+            0.23552100151011324,
+            0.674117726311633,
+            1.0062241179944995
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "back15": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.09883687938191521,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.2967223650221028,
+            0.4285085728588698,
+            1.4818181641832102,
+            2.6070016242040124,
+            2.8373324072398214
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05688967486736196,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06499980883971906,
+            0.07589870881064709,
+            0.247540200983265,
+            0.9715120361390331,
+            1.0887483281293284
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "side20": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.19119540795257794,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.3785831977291002,
+            0.538443718377956,
+            1.4775277154887352,
+            2.4813268717450496,
+            2.645862930033627
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05684079205267345,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06500367709299332,
+            0.09613860177766162,
+            0.25893102879600916,
+            0.8879423990163424,
+            1.0478684475673063
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "twist25": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.17904989624097656,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.35179134781346794,
+            0.5313543095822335,
+            1.4390366133599173,
+            2.616718340350261,
+            2.745701322332227
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05521420493705165,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06499885359625912,
+            0.09679761923131923,
+            0.25105497617147066,
+            0.8734065054443624,
+            1.009073532575706
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      }
+    },
+    "native_acceptance": false
+  },
+  {
+    "model": "female_02",
+    "department": "fg",
+    "geometry_weight_equivalent_departments": [
+      "fg",
+      "orpo",
+      "gestapo",
+      "komitet",
+      "army"
+    ],
+    "UV_materials_topology_preserved": true,
+    "weights_unchanged": false,
+    "owner_holsters_read_only_sha256": {
+      "holster_A.smd": "c165c9836c2b3b38f07935c3b7ccdbf01fd2dfe4d807643a2908203d2bea2e23",
+      "holster_B.smd": "ce7ba3a1f83ca7fe7e3371ee80f75cc6fb58439163cc3f7fa025370b92e8f5e2",
+      "holster_C.smd": "66c36896a52fddcaa019fc90cc9562819ecb347dc5c6d08554410a8c74ac1003"
+    },
+    "poses": {
+      "rest": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.3396422969585533,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.4392453283239676,
+            0.5827114981666541,
+            1.473850918397254,
+            2.478917789526742,
+            2.6458304317228745
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.12000004853031676,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.12194378623473744,
+            0.12594005222175522,
+            0.2572910190638944,
+            0.8796771745200898,
+            1.0481039167842112
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "forward25": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.503322944588132,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.6248029299967603,
+            0.7850406665217333,
+            1.346466706926714,
+            2.0551379839899626,
+            2.165188457523274
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05522024214776966,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.05874750433808642,
+            0.06499370831363023,
+            0.2355212153587174,
+            0.6729583154003118,
+            1.0052083652601023
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "back15": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.09883687938191521,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.29672221720258374,
+            0.4285081537162524,
+            1.4818177219485205,
+            2.6070023633016075,
+            2.8373333275355366
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.056890132223654355,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.0649996351346404,
+            0.07589994715514972,
+            0.2493627349682379,
+            0.9704717780251574,
+            1.0876578114798372
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "side20": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.19119493111541974,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.37858172781761973,
+            0.5384398580990677,
+            1.4775289826885079,
+            2.481327955338865,
+            2.645862930033627
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05683897543514238,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06500339693435583,
+            0.09613887788645803,
+            0.2591082913793725,
+            0.8868866738282272,
+            1.0468161647176226
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "twist25": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.17905084991529296,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.35179200584874626,
+            0.5313557400937081,
+            1.439036675401021,
+            2.616718602610698,
+            2.7457011372598052
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05521404473253444,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06499872994226484,
+            0.09595540184516349,
+            0.25117101410880727,
+            0.8724000059417638,
+            1.0080480218656915
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      }
+    },
+    "native_acceptance": false
+  },
+  {
+    "model": "female_02",
+    "department": "party",
+    "geometry_weight_equivalent_departments": [
+      "party"
+    ],
+    "UV_materials_topology_preserved": true,
+    "weights_unchanged": false,
+    "owner_holsters_read_only_sha256": {
+      "holster_A.smd": "c165c9836c2b3b38f07935c3b7ccdbf01fd2dfe4d807643a2908203d2bea2e23",
+      "holster_B.smd": "ce7ba3a1f83ca7fe7e3371ee80f75cc6fb58439163cc3f7fa025370b92e8f5e2",
+      "holster_C.smd": "66c36896a52fddcaa019fc90cc9562819ecb347dc5c6d08554410a8c74ac1003"
+    },
+    "poses": {
+      "rest": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.3396422969585533,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.4392453283239676,
+            0.5827114981666541,
+            1.473850918397254,
+            2.478917789526742,
+            2.6458304317228745
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.1203783179027349,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.12177758946168865,
+            0.12581951683354226,
+            0.25707444462776396,
+            0.8807319596688248,
+            1.0491587261361137
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "forward25": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.503322944588132,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.6248029299967603,
+            0.7850406665217333,
+            1.346466706926714,
+            2.0551379839899626,
+            2.165188457523274
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05522024214776966,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.05874750433808642,
+            0.06499370831363023,
+            0.2352590659840197,
+            0.6739029178811281,
+            1.0062236956789847
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "back15": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.09883687938191521,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.29672221720258374,
+            0.4285081537162524,
+            1.4818177219485205,
+            2.6070023633016075,
+            2.8373333275355366
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.056890132223654355,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.0649996351346404,
+            0.07589994715514972,
+            0.2473284567875873,
+            0.971510394066324,
+            1.0887483247279532
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "side20": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.19119493111541974,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.37858172781761973,
+            0.5384398580990677,
+            1.4775289826885079,
+            2.481327955338865,
+            2.645862930033627
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05683897543514238,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06500339693435583,
+            0.09613887788645803,
+            0.2585330151919414,
+            0.8879420940101612,
+            1.0478676486374872
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "twist25": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.17905084991529296,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.35179200584874626,
+            0.5313557400937081,
+            1.439036675401021,
+            2.616718602610698,
+            2.7457011372598052
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05521404473253444,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06499872994226484,
+            0.09595540184516349,
+            0.25081985589225697,
+            0.8734041189079913,
+            1.0090724457359896
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      }
+    },
+    "native_acceptance": false
+  },
+  {
+    "model": "female_03",
+    "department": "fg",
+    "geometry_weight_equivalent_departments": [
+      "fg",
+      "orpo",
+      "gestapo",
+      "komitet",
+      "army"
+    ],
+    "UV_materials_topology_preserved": true,
+    "weights_unchanged": false,
+    "owner_holsters_read_only_sha256": {
+      "holster_A.smd": "cac549292744cb4dd8de4fe73886fa892601993c43502451409d71515b20df5f",
+      "holster_B.smd": "4e379806d5c72cbe1fc30100b728331ca9ae24b7613d8077bd7a6364737e2a9c",
+      "holster_C.smd": "fd42e0ce614fd45f326bb3f8994b8f9b66aa80d976ae4731b25bafc4da6614a1"
+    },
+    "poses": {
+      "rest": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.3396422969585533,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.4392453283239676,
+            0.5827114981666541,
+            1.473850918397254,
+            2.478917789526742,
+            2.6458304317228745
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.12000004853031676,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.12194378623473744,
+            0.12594005222175522,
+            0.2572910190638944,
+            0.8796771745200898,
+            1.0481039167842112
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "forward25": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.503322944588132,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.6248029299967603,
+            0.7850406665217333,
+            1.346466706926714,
+            2.0551379839899626,
+            2.165188457523274
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05522024214776966,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.05874750433808642,
+            0.06499370831363023,
+            0.2355212153587174,
+            0.6729583154003118,
+            1.0052083652601023
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "back15": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.09883687938191521,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.29672221720258374,
+            0.4285081537162524,
+            1.4818177219485205,
+            2.6070023633016075,
+            2.8373333275355366
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.056890132223654355,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.0649996351346404,
+            0.07589994715514972,
+            0.2493627349682379,
+            0.9704717780251574,
+            1.0876578114798372
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "side20": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.19119493111541974,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.37858172781761973,
+            0.5384398580990677,
+            1.4775289826885079,
+            2.481327955338865,
+            2.645862930033627
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05683897543514238,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06500339693435583,
+            0.09613887788645803,
+            0.2591082913793725,
+            0.8868866738282272,
+            1.0468161647176226
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "twist25": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.17905084991529296,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.35179200584874626,
+            0.5313557400937081,
+            1.439036675401021,
+            2.616718602610698,
+            2.7457011372598052
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05521404473253444,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06499872994226484,
+            0.09595540184516349,
+            0.25117101410880727,
+            0.8724000059417638,
+            1.0080480218656915
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      }
+    },
+    "native_acceptance": false
+  },
+  {
+    "model": "female_03",
+    "department": "party",
+    "geometry_weight_equivalent_departments": [
+      "party"
+    ],
+    "UV_materials_topology_preserved": true,
+    "weights_unchanged": false,
+    "owner_holsters_read_only_sha256": {
+      "holster_A.smd": "cac549292744cb4dd8de4fe73886fa892601993c43502451409d71515b20df5f",
+      "holster_B.smd": "4e379806d5c72cbe1fc30100b728331ca9ae24b7613d8077bd7a6364737e2a9c",
+      "holster_C.smd": "fd42e0ce614fd45f326bb3f8994b8f9b66aa80d976ae4731b25bafc4da6614a1"
+    },
+    "poses": {
+      "rest": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.3396422969585533,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.4392453283239676,
+            0.5827114981666541,
+            1.473850918397254,
+            2.478917789526742,
+            2.6458304317228745
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.1203783179027349,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.12177758946168865,
+            0.12581951683354226,
+            0.25707444462776396,
+            0.8807319596688248,
+            1.0491587261361137
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "forward25": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.503322944588132,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.6248029299967603,
+            0.7850406665217333,
+            1.346466706926714,
+            2.0551379839899626,
+            2.165188457523274
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05522024214776966,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.05874750433808642,
+            0.06499370831363023,
+            0.2352590659840197,
+            0.6739029178811281,
+            1.0062236956789847
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "back15": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.09883687938191521,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.29672221720258374,
+            0.4285081537162524,
+            1.4818177219485205,
+            2.6070023633016075,
+            2.8373333275355366
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.056890132223654355,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.0649996351346404,
+            0.07589994715514972,
+            0.2473284567875873,
+            0.971510394066324,
+            1.0887483247279532
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "side20": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.19119493111541974,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.37858172781761973,
+            0.5384398580990677,
+            1.4775289826885079,
+            2.481327955338865,
+            2.645862930033627
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05683897543514238,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06500339693435583,
+            0.09613887788645803,
+            0.2585330151919414,
+            0.8879420940101612,
+            1.0478676486374872
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "twist25": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.17905084991529296,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.35179200584874626,
+            0.5313557400937081,
+            1.439036675401021,
+            2.616718602610698,
+            2.7457011372598052
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05521404473253444,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06499872994226484,
+            0.09595540184516349,
+            0.25081985589225697,
+            0.8734041189079913,
+            1.0090724457359896
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      }
+    },
+    "native_acceptance": false
+  },
+  {
+    "model": "female_04",
+    "department": "fg",
+    "geometry_weight_equivalent_departments": [
+      "fg",
+      "orpo",
+      "gestapo",
+      "komitet",
+      "army"
+    ],
+    "UV_materials_topology_preserved": true,
+    "weights_unchanged": false,
+    "owner_holsters_read_only_sha256": {
+      "holster_A.smd": "50f2f4a6e42cc6a19e3d6cdfe25b5ad6c06dd4b64d9406072383110671e6c882",
+      "holster_B.smd": "bfd39151f35e93c097f0d88c00a1403a381e17bbbc8fbed5e2fd58b93d4c3ddd",
+      "holster_C.smd": "e431c95010fb22966da49a85e45944f614907693c2d4680771110c129a6ddedc"
+    },
+    "poses": {
+      "rest": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.3396422969585533,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.43924417676223054,
+            0.582709698106382,
+            1.4738506799786748,
+            2.478916866958599,
+            2.6458299548857163
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.1199999586424596,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.12047508825878654,
+            0.12494276432603106,
+            0.2577375583705801,
+            0.8725629841459125,
+            1.0409918860936929
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "forward25": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.5033220990559863,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.6248021548204753,
+            0.7850404101282409,
+            1.3464678651109945,
+            2.0551417175976288,
+            2.165187651668477
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05522084673034211,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06106611698746902,
+            0.06499505268481749,
+            0.23552100151011324,
+            0.6668890398144899,
+            0.9983790842113489
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "back15": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.09883687938191521,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.2967223650221028,
+            0.4285085728588698,
+            1.4818181641832102,
+            2.6070016242040124,
+            2.8373324072398214
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05688967486736196,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06499980883971906,
+            0.07589870881064709,
+            0.2503618889689392,
+            0.9634855410102817,
+            1.0802821044889093
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "side20": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.19119540795257794,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.3785831977291002,
+            0.538443718377956,
+            1.4775277154887352,
+            2.481326927903801,
+            2.645862930033627
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05684079205267345,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06500367709299332,
+            0.09613860177766162,
+            0.26096521372257575,
+            0.8797666567344596,
+            1.0397127295726258
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "twist25": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.17904989624097656,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.35179134781346794,
+            0.5313543095822335,
+            1.4390366133599173,
+            2.616718340350261,
+            2.745701287631148
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05521420493705165,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06499885359625912,
+            0.09679761923131923,
+            0.2519300130835376,
+            0.865583287053415,
+            1.0011074312103154
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      }
+    },
+    "native_acceptance": false
+  },
+  {
+    "model": "female_04",
+    "department": "party",
+    "geometry_weight_equivalent_departments": [
+      "party"
+    ],
+    "UV_materials_topology_preserved": true,
+    "weights_unchanged": false,
+    "owner_holsters_read_only_sha256": {
+      "holster_A.smd": "50f2f4a6e42cc6a19e3d6cdfe25b5ad6c06dd4b64d9406072383110671e6c882",
+      "holster_B.smd": "bfd39151f35e93c097f0d88c00a1403a381e17bbbc8fbed5e2fd58b93d4c3ddd",
+      "holster_C.smd": "e431c95010fb22966da49a85e45944f614907693c2d4680771110c129a6ddedc"
+    },
+    "poses": {
+      "rest": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.3396422969585533,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.43924417676223054,
+            0.582709698106382,
+            1.4738506799786748,
+            2.478916866958599,
+            2.6458299548857163
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.12037827533073298,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.12194396743285756,
+            0.1259397513590669,
+            0.25762060304398116,
+            0.8660338840880597,
+            1.034465008536467
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "forward25": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.5033220990559863,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.6248021548204753,
+            0.7850404101282409,
+            1.3464678651109945,
+            2.0551417175976288,
+            2.165187651668477
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05522084673034211,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06106611698746902,
+            0.06499498035789682,
+            0.23526010389933072,
+            0.6609903706797361,
+            0.9917018883157872
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "back15": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.09883687938191521,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.2967223650221028,
+            0.4285085728588698,
+            1.4818181641832102,
+            2.6070016242040124,
+            2.8373324072398214
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05688967486736196,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06499980883971906,
+            0.07589870881064709,
+            0.2506212349779804,
+            0.9570504725034471,
+            1.0735352994723235
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "side20": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.19119540795257794,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.3785831977291002,
+            0.538443718377956,
+            1.4775277154887352,
+            2.481326927903801,
+            2.645862930033627
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05684079205267345,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06500367709299332,
+            0.09613860177766162,
+            0.2607628924232679,
+            0.8732327286780659,
+            1.0331941501479158
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "twist25": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.17904989624097656,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.35179134781346794,
+            0.5313543095822335,
+            1.4390366133599173,
+            2.616718340350261,
+            2.745701287631148
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05521420493705165,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06499885359625912,
+            0.09679761923131923,
+            0.25174984025905056,
+            0.8593836939717734,
+            0.9947449300958989
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      }
+    },
+    "native_acceptance": false
+  },
+  {
+    "model": "female_06",
+    "department": "fg",
+    "geometry_weight_equivalent_departments": [
+      "fg",
+      "orpo",
+      "gestapo",
+      "komitet",
+      "army"
+    ],
+    "UV_materials_topology_preserved": true,
+    "weights_unchanged": false,
+    "owner_holsters_read_only_sha256": {
+      "holster_A.smd": "6253d580e85e7d11fbc6f6f1d921c1f11ea1086f60d2c61489565b17dc4b6f69",
+      "holster_B.smd": "83bec1644b6e271d663a51430c5e4f292427fea3ce18fc5e0eab2f522e0c5cbe",
+      "holster_C.smd": "43296300772a4c97398663e2e21bf79e9fbc539af84f010cc11b80f7cb536a58"
+    },
+    "poses": {
+      "rest": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.3396422969585533,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.43924417676223054,
+            0.582709698106382,
+            1.4738506799786748,
+            2.478916866958599,
+            2.6458299548857163
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.1199999586424596,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.12047508825878654,
+            0.12494276432603106,
+            0.2577377770763749,
+            0.8725629841459125,
+            1.0409918860936929
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "forward25": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.5033220990559863,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.6248021548204753,
+            0.7850404101282409,
+            1.3464678651109945,
+            2.0551417175976288,
+            2.165187651668477
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05522084673034211,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06106611698746902,
+            0.06499505268481749,
+            0.23552076309153414,
+            0.6668890398144899,
+            0.9983790842113489
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "back15": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.09883687938191521,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.2967223650221028,
+            0.4285085728588698,
+            1.4818181641832102,
+            2.6070016242040124,
+            2.8373324072398214
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05688967486736196,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06499980883971906,
+            0.07589870881064709,
+            0.2503618889689392,
+            0.9634855410102817,
+            1.0802821044889093
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "side20": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.19119540795257794,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.3785831977291002,
+            0.538443718377956,
+            1.4775277154887352,
+            2.481326927903801,
+            2.645862930033627
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05684079205267345,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06500367709299332,
+            0.09613860177766162,
+            0.26096521372257575,
+            0.8797666567344596,
+            1.0397127295726258
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "twist25": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.17904989624097656,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.35179134781346794,
+            0.5313543095822335,
+            1.4390366133599173,
+            2.616718340350261,
+            2.745701287631148
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05521420493705165,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06499885359625912,
+            0.09679761923131923,
+            0.2519300130835376,
+            0.865583287053415,
+            1.0011075790298345
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      }
+    },
+    "native_acceptance": false
+  },
+  {
+    "model": "female_06",
+    "department": "party",
+    "geometry_weight_equivalent_departments": [
+      "party"
+    ],
+    "UV_materials_topology_preserved": true,
+    "weights_unchanged": false,
+    "owner_holsters_read_only_sha256": {
+      "holster_A.smd": "6253d580e85e7d11fbc6f6f1d921c1f11ea1086f60d2c61489565b17dc4b6f69",
+      "holster_B.smd": "83bec1644b6e271d663a51430c5e4f292427fea3ce18fc5e0eab2f522e0c5cbe",
+      "holster_C.smd": "43296300772a4c97398663e2e21bf79e9fbc539af84f010cc11b80f7cb536a58"
+    },
+    "poses": {
+      "rest": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.3396422969585533,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.43924417676223054,
+            0.582709698106382,
+            1.4738506799786748,
+            2.478916866958599,
+            2.6458299548857163
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.12037827533073298,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.12194396743285756,
+            0.1259400136195039,
+            0.25762060304398116,
+            0.8660338840880597,
+            1.034465008536467
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "forward25": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.5033220990559863,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.6248021548204753,
+            0.7850404101282409,
+            1.3464678651109945,
+            2.0551417175976288,
+            2.165187651668477
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05522084673034211,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06106611698746902,
+            0.06499498035789682,
+            0.23525986548075162,
+            0.6609903706797361,
+            0.9917018883157872
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "back15": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.09883687938191521,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.2967223650221028,
+            0.4285085728588698,
+            1.4818181641832102,
+            2.6070016242040124,
+            2.8373324072398214
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05688967486736196,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06499980883971906,
+            0.07589870881064709,
+            0.2506212349779804,
+            0.9570504725034471,
+            1.0735352994723235
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "side20": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.19119540795257794,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.3785831977291002,
+            0.538443718377956,
+            1.4775277154887352,
+            2.481326927903801,
+            2.645862930033627
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05684079205267345,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06500367709299332,
+            0.09613860177766162,
+            0.2607628924232679,
+            0.8732327286780659,
+            1.0331941501479158
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "twist25": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.17904989624097656,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.35179134781346794,
+            0.5313543095822335,
+            1.4390366133599173,
+            2.616718340350261,
+            2.745701287631148
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05521420493705165,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06499885359625912,
+            0.09679761923131923,
+            0.25174984025905056,
+            0.8593836939717734,
+            0.9947449300958989
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      }
+    },
+    "native_acceptance": false
+  },
+  {
+    "model": "female_07",
+    "department": "fg",
+    "geometry_weight_equivalent_departments": [
+      "fg",
+      "orpo",
+      "gestapo",
+      "komitet",
+      "army"
+    ],
+    "UV_materials_topology_preserved": true,
+    "weights_unchanged": false,
+    "owner_holsters_read_only_sha256": {
+      "holster_A.smd": "6253d580e85e7d11fbc6f6f1d921c1f11ea1086f60d2c61489565b17dc4b6f69",
+      "holster_B.smd": "83bec1644b6e271d663a51430c5e4f292427fea3ce18fc5e0eab2f522e0c5cbe",
+      "holster_C.smd": "43296300772a4c97398663e2e21bf79e9fbc539af84f010cc11b80f7cb536a58"
+    },
+    "poses": {
+      "rest": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.3396422969585533,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.43924417676223054,
+            0.582709698106382,
+            1.4738506799786748,
+            2.478916866958599,
+            2.6458299548857163
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.1199999586424596,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.12047508825878654,
+            0.12494276432603106,
+            0.2577377770763749,
+            0.8725629841459125,
+            1.0409918860936929
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "forward25": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.5033220990559863,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.6248021548204753,
+            0.7850404101282409,
+            1.3464678651109945,
+            2.0551417175976288,
+            2.165187651668477
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05522084673034211,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06106611698746902,
+            0.06499505268481749,
+            0.23552076309153414,
+            0.6668890398144899,
+            0.9983790842113489
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "back15": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.09883687938191521,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.2967223650221028,
+            0.4285085728588698,
+            1.4818181641832102,
+            2.6070016242040124,
+            2.8373324072398214
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05688967486736196,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06499980883971906,
+            0.07589870881064709,
+            0.2503618889689392,
+            0.9634855410102817,
+            1.0802821044889093
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "side20": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.19119540795257794,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.3785831977291002,
+            0.538443718377956,
+            1.4775277154887352,
+            2.481326927903801,
+            2.645862930033627
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05684079205267345,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06500367709299332,
+            0.09613860177766162,
+            0.26096521372257575,
+            0.8797666567344596,
+            1.0397127295726258
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "twist25": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.17904989624097656,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.35179134781346794,
+            0.5313543095822335,
+            1.4390366133599173,
+            2.616718340350261,
+            2.745701287631148
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05521420493705165,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06499885359625912,
+            0.09679761923131923,
+            0.2519300130835376,
+            0.865583287053415,
+            1.0011075790298345
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      }
+    },
+    "native_acceptance": false
+  },
+  {
+    "model": "female_07",
+    "department": "party",
+    "geometry_weight_equivalent_departments": [
+      "party"
+    ],
+    "UV_materials_topology_preserved": true,
+    "weights_unchanged": false,
+    "owner_holsters_read_only_sha256": {
+      "holster_A.smd": "6253d580e85e7d11fbc6f6f1d921c1f11ea1086f60d2c61489565b17dc4b6f69",
+      "holster_B.smd": "83bec1644b6e271d663a51430c5e4f292427fea3ce18fc5e0eab2f522e0c5cbe",
+      "holster_C.smd": "43296300772a4c97398663e2e21bf79e9fbc539af84f010cc11b80f7cb536a58"
+    },
+    "poses": {
+      "rest": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.3396422969585533,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.43924417676223054,
+            0.582709698106382,
+            1.4738506799786748,
+            2.478916866958599,
+            2.6458299548857163
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.12037827533073298,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.12194396743285756,
+            0.1259400136195039,
+            0.25762060304398116,
+            0.8660338840880597,
+            1.034465008536467
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "forward25": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.5033220990559863,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.6248021548204753,
+            0.7850404101282409,
+            1.3464678651109945,
+            2.0551417175976288,
+            2.165187651668477
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05522084673034211,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06106611698746902,
+            0.06499498035789682,
+            0.23525986548075162,
+            0.6609903706797361,
+            0.9917018883157872
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "back15": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.09883687938191521,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.2967223650221028,
+            0.4285085728588698,
+            1.4818181641832102,
+            2.6070016242040124,
+            2.8373324072398214
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05688967486736196,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06499980883971906,
+            0.07589870881064709,
+            0.2506212349779804,
+            0.9570504725034471,
+            1.0735352994723235
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "side20": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.19119540795257794,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.3785831977291002,
+            0.538443718377956,
+            1.4775277154887352,
+            2.481326927903801,
+            2.645862930033627
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05684079205267345,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06500367709299332,
+            0.09613860177766162,
+            0.2607628924232679,
+            0.8732327286780659,
+            1.0331941501479158
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "twist25": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.17904989624097656,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.35179134781346794,
+            0.5313543095822335,
+            1.4390366133599173,
+            2.616718340350261,
+            2.745701287631148
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05521420493705165,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06499885359625912,
+            0.09679761923131923,
+            0.25174984025905056,
+            0.8593836939717734,
+            0.9947449300958989
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      }
+    },
+    "native_acceptance": false
+  },
+  {
+    "model": "female_fang",
+    "department": "fg",
+    "geometry_weight_equivalent_departments": [
+      "fg",
+      "orpo",
+      "gestapo",
+      "komitet",
+      "army"
+    ],
+    "UV_materials_topology_preserved": true,
+    "weights_unchanged": false,
+    "owner_holsters_read_only_sha256": {
+      "holster_A.smd": "6253d580e85e7d11fbc6f6f1d921c1f11ea1086f60d2c61489565b17dc4b6f69",
+      "holster_B.smd": "83bec1644b6e271d663a51430c5e4f292427fea3ce18fc5e0eab2f522e0c5cbe",
+      "holster_C.smd": "43296300772a4c97398663e2e21bf79e9fbc539af84f010cc11b80f7cb536a58"
+    },
+    "poses": {
+      "rest": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.3396422969585533,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.43924417676223054,
+            0.582709698106382,
+            1.4738506799786748,
+            2.478916866958599,
+            2.6458299548857163
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.1199999586424596,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.12047508825878654,
+            0.12494276432603106,
+            0.2577377770763749,
+            0.8725629841459125,
+            1.0409918860936929
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "forward25": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.5033220990559863,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.6248021548204753,
+            0.7850404101282409,
+            1.3464678651109945,
+            2.0551417175976288,
+            2.165187651668477
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05522084673034211,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06106611698746902,
+            0.06499505268481749,
+            0.23552076309153414,
+            0.6668890398144899,
+            0.9983790842113489
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "back15": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.09883687938191521,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.2967223650221028,
+            0.4285085728588698,
+            1.4818181641832102,
+            2.6070016242040124,
+            2.8373324072398214
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05688967486736196,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06499980883971906,
+            0.07589870881064709,
+            0.2503618889689392,
+            0.9634855410102817,
+            1.0802821044889093
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "side20": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.19119540795257794,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.3785831977291002,
+            0.538443718377956,
+            1.4775277154887352,
+            2.481326927903801,
+            2.645862930033627
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05684079205267345,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06500367709299332,
+            0.09613860177766162,
+            0.26096521372257575,
+            0.8797666567344596,
+            1.0397127295726258
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "twist25": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.17904989624097656,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.35179134781346794,
+            0.5313543095822335,
+            1.4390366133599173,
+            2.616718340350261,
+            2.745701287631148
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05521420493705165,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06499885359625912,
+            0.09679761923131923,
+            0.2519300130835376,
+            0.865583287053415,
+            1.0011075790298345
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      }
+    },
+    "native_acceptance": false
+  },
+  {
+    "model": "female_fang",
+    "department": "party",
+    "geometry_weight_equivalent_departments": [
+      "party"
+    ],
+    "UV_materials_topology_preserved": true,
+    "weights_unchanged": false,
+    "owner_holsters_read_only_sha256": {
+      "holster_A.smd": "6253d580e85e7d11fbc6f6f1d921c1f11ea1086f60d2c61489565b17dc4b6f69",
+      "holster_B.smd": "83bec1644b6e271d663a51430c5e4f292427fea3ce18fc5e0eab2f522e0c5cbe",
+      "holster_C.smd": "43296300772a4c97398663e2e21bf79e9fbc539af84f010cc11b80f7cb536a58"
+    },
+    "poses": {
+      "rest": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.3396422969585533,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.43924417676223054,
+            0.582709698106382,
+            1.4738506799786748,
+            2.478916866958599,
+            2.6458299548857163
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.12037827533073298,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.12194396743285756,
+            0.1259400136195039,
+            0.25762060304398116,
+            0.8660338840880597,
+            1.034465008536467
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "forward25": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.5033220990559863,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.6248021548204753,
+            0.7850404101282409,
+            1.3464678651109945,
+            2.0551417175976288,
+            2.165187651668477
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05522084673034211,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06106611698746902,
+            0.06499498035789682,
+            0.23525986548075162,
+            0.6609903706797361,
+            0.9917018883157872
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "back15": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.09883687938191521,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.2967223650221028,
+            0.4285085728588698,
+            1.4818181641832102,
+            2.6070016242040124,
+            2.8373324072398214
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05688967486736196,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06499980883971906,
+            0.07589870881064709,
+            0.2506212349779804,
+            0.9570504725034471,
+            1.0735352994723235
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "side20": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.19119540795257794,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.3785831977291002,
+            0.538443718377956,
+            1.4775277154887352,
+            2.481326927903801,
+            2.645862930033627
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05684079205267345,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06500367709299332,
+            0.09613860177766162,
+            0.2607628924232679,
+            0.8732327286780659,
+            1.0331941501479158
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "twist25": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.17904989624097656,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.35179134781346794,
+            0.5313543095822335,
+            1.4390366133599173,
+            2.616718340350261,
+            2.745701287631148
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05521420493705165,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06499885359625912,
+            0.09679761923131923,
+            0.25174984025905056,
+            0.8593836939717734,
+            0.9947449300958989
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      }
+    },
+    "native_acceptance": false
+  },
+  {
+    "model": "female_hawke",
+    "department": "fg",
+    "geometry_weight_equivalent_departments": [
+      "fg",
+      "orpo",
+      "gestapo",
+      "komitet",
+      "army"
+    ],
+    "UV_materials_topology_preserved": true,
+    "weights_unchanged": false,
+    "owner_holsters_read_only_sha256": {
+      "holster_A.smd": "6253d580e85e7d11fbc6f6f1d921c1f11ea1086f60d2c61489565b17dc4b6f69",
+      "holster_B.smd": "83bec1644b6e271d663a51430c5e4f292427fea3ce18fc5e0eab2f522e0c5cbe",
+      "holster_C.smd": "43296300772a4c97398663e2e21bf79e9fbc539af84f010cc11b80f7cb536a58"
+    },
+    "poses": {
+      "rest": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.3396422969585533,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.43924417676223054,
+            0.582709698106382,
+            1.4738506799786748,
+            2.478916866958599,
+            2.6458299548857163
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.1199999586424596,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.12047508825878654,
+            0.12494276432603106,
+            0.2577377770763749,
+            0.8725629841459125,
+            1.0409918860936929
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "forward25": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.5033220990559863,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.6248021548204753,
+            0.7850404101282409,
+            1.3464678651109945,
+            2.0551417175976288,
+            2.165187651668477
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05522084673034211,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06106611698746902,
+            0.06499505268481749,
+            0.23552076309153414,
+            0.6668890398144899,
+            0.9983790842113489
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "back15": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.09883687938191521,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.2967223650221028,
+            0.4285085728588698,
+            1.4818181641832102,
+            2.6070016242040124,
+            2.8373324072398214
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05688967486736196,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06499980883971906,
+            0.07589870881064709,
+            0.2503618889689392,
+            0.9634855410102817,
+            1.0802821044889093
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "side20": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.19119540795257794,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.3785831977291002,
+            0.538443718377956,
+            1.4775277154887352,
+            2.481326927903801,
+            2.645862930033627
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05684079205267345,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06500367709299332,
+            0.09613860177766162,
+            0.26096521372257575,
+            0.8797666567344596,
+            1.0397127295726258
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "twist25": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.17904989624097656,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.35179134781346794,
+            0.5313543095822335,
+            1.4390366133599173,
+            2.616718340350261,
+            2.745701287631148
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05521420493705165,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06499885359625912,
+            0.09679761923131923,
+            0.2519300130835376,
+            0.865583287053415,
+            1.0011075790298345
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      }
+    },
+    "native_acceptance": false
+  },
+  {
+    "model": "female_hawke",
+    "department": "party",
+    "geometry_weight_equivalent_departments": [
+      "party"
+    ],
+    "UV_materials_topology_preserved": true,
+    "weights_unchanged": false,
+    "owner_holsters_read_only_sha256": {
+      "holster_A.smd": "6253d580e85e7d11fbc6f6f1d921c1f11ea1086f60d2c61489565b17dc4b6f69",
+      "holster_B.smd": "83bec1644b6e271d663a51430c5e4f292427fea3ce18fc5e0eab2f522e0c5cbe",
+      "holster_C.smd": "43296300772a4c97398663e2e21bf79e9fbc539af84f010cc11b80f7cb536a58"
+    },
+    "poses": {
+      "rest": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.3396422969585533,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.43924417676223054,
+            0.582709698106382,
+            1.4738506799786748,
+            2.478916866958599,
+            2.6458299548857163
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.12037827533073298,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.12194396743285756,
+            0.1259400136195039,
+            0.25762060304398116,
+            0.8660338840880597,
+            1.034465008536467
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "forward25": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.5033220990559863,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.6248021548204753,
+            0.7850404101282409,
+            1.3464678651109945,
+            2.0551417175976288,
+            2.165187651668477
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05522084673034211,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06106611698746902,
+            0.06499498035789682,
+            0.23525986548075162,
+            0.6609903706797361,
+            0.9917018883157872
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "back15": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.09883687938191521,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.2967223650221028,
+            0.4285085728588698,
+            1.4818181641832102,
+            2.6070016242040124,
+            2.8373324072398214
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05688967486736196,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06499980883971906,
+            0.07589870881064709,
+            0.2506212349779804,
+            0.9570504725034471,
+            1.0735352994723235
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "side20": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.19119540795257794,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.3785831977291002,
+            0.538443718377956,
+            1.4775277154887352,
+            2.481326927903801,
+            2.645862930033627
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05684079205267345,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06500367709299332,
+            0.09613860177766162,
+            0.2607628924232679,
+            0.8732327286780659,
+            1.0331941501479158
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "twist25": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.17904989624097656,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.35179134781346794,
+            0.5313543095822335,
+            1.4390366133599173,
+            2.616718340350261,
+            2.745701287631148
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05521420493705165,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06499885359625912,
+            0.09679761923131923,
+            0.25174984025905056,
+            0.8593836939717734,
+            0.9947449300958989
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      }
+    },
+    "native_acceptance": false
+  },
+  {
+    "model": "female_rochelle",
+    "department": "fg",
+    "geometry_weight_equivalent_departments": [
+      "fg",
+      "orpo",
+      "gestapo",
+      "komitet",
+      "army"
+    ],
+    "UV_materials_topology_preserved": true,
+    "weights_unchanged": false,
+    "owner_holsters_read_only_sha256": {
+      "holster_A.smd": "6253d580e85e7d11fbc6f6f1d921c1f11ea1086f60d2c61489565b17dc4b6f69",
+      "holster_B.smd": "83bec1644b6e271d663a51430c5e4f292427fea3ce18fc5e0eab2f522e0c5cbe",
+      "holster_C.smd": "43296300772a4c97398663e2e21bf79e9fbc539af84f010cc11b80f7cb536a58"
+    },
+    "poses": {
+      "rest": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.3396422969585533,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.43924417676223054,
+            0.582709698106382,
+            1.4738506799786748,
+            2.478916866958599,
+            2.6458299548857163
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.1199999586424596,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.12047508825878654,
+            0.12494276432603106,
+            0.2577377770763749,
+            0.8725629841459125,
+            1.0409918860936929
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "forward25": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.5033220990559863,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.6248021548204753,
+            0.7850404101282409,
+            1.3464678651109945,
+            2.0551417175976288,
+            2.165187651668477
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05522084673034211,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06106611698746902,
+            0.06499505268481749,
+            0.23552076309153414,
+            0.6668890398144899,
+            0.9983790842113489
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "back15": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.09883687938191521,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.2967223650221028,
+            0.4285085728588698,
+            1.4818181641832102,
+            2.6070016242040124,
+            2.8373324072398214
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05688967486736196,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06499980883971906,
+            0.07589870881064709,
+            0.2503618889689392,
+            0.9634855410102817,
+            1.0802821044889093
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "side20": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.19119540795257794,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.3785831977291002,
+            0.538443718377956,
+            1.4775277154887352,
+            2.481326927903801,
+            2.645862930033627
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05684079205267345,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06500367709299332,
+            0.09613860177766162,
+            0.26096521372257575,
+            0.8797666567344596,
+            1.0397127295726258
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "twist25": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.17904989624097656,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.35179134781346794,
+            0.5313543095822335,
+            1.4390366133599173,
+            2.616718340350261,
+            2.745701287631148
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05521420493705165,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06499885359625912,
+            0.09679761923131923,
+            0.2519300130835376,
+            0.865583287053415,
+            1.0011075790298345
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      }
+    },
+    "native_acceptance": false
+  },
+  {
+    "model": "female_rochelle",
+    "department": "party",
+    "geometry_weight_equivalent_departments": [
+      "party"
+    ],
+    "UV_materials_topology_preserved": true,
+    "weights_unchanged": false,
+    "owner_holsters_read_only_sha256": {
+      "holster_A.smd": "6253d580e85e7d11fbc6f6f1d921c1f11ea1086f60d2c61489565b17dc4b6f69",
+      "holster_B.smd": "83bec1644b6e271d663a51430c5e4f292427fea3ce18fc5e0eab2f522e0c5cbe",
+      "holster_C.smd": "43296300772a4c97398663e2e21bf79e9fbc539af84f010cc11b80f7cb536a58"
+    },
+    "poses": {
+      "rest": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.3396422969585533,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.43924417676223054,
+            0.582709698106382,
+            1.4738506799786748,
+            2.478916866958599,
+            2.6458299548857163
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.12037827533073298,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.12194396743285756,
+            0.1259400136195039,
+            0.25762060304398116,
+            0.8660338840880597,
+            1.034465008536467
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "forward25": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.5033220990559863,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.6248021548204753,
+            0.7850404101282409,
+            1.3464678651109945,
+            2.0551417175976288,
+            2.165187651668477
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05522084673034211,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06106611698746902,
+            0.06499498035789682,
+            0.23525986548075162,
+            0.6609903706797361,
+            0.9917018883157872
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "back15": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.09883687938191521,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.2967223650221028,
+            0.4285085728588698,
+            1.4818181641832102,
+            2.6070016242040124,
+            2.8373324072398214
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05688967486736196,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06499980883971906,
+            0.07589870881064709,
+            0.2506212349779804,
+            0.9570504725034471,
+            1.0735352994723235
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "side20": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.19119540795257794,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.3785831977291002,
+            0.538443718377956,
+            1.4775277154887352,
+            2.481326927903801,
+            2.645862930033627
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05684079205267345,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06500367709299332,
+            0.09613860177766162,
+            0.2607628924232679,
+            0.8732327286780659,
+            1.0331941501479158
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "twist25": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.17904989624097656,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.35179134781346794,
+            0.5313543095822335,
+            1.4390366133599173,
+            2.616718340350261,
+            2.745701287631148
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05521420493705165,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06499885359625912,
+            0.09679761923131923,
+            0.25174984025905056,
+            0.8593836939717734,
+            0.9947449300958989
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      }
+    },
+    "native_acceptance": false
+  },
+  {
+    "model": "female_wraith",
+    "department": "fg",
+    "geometry_weight_equivalent_departments": [
+      "fg",
+      "orpo",
+      "gestapo",
+      "komitet",
+      "army"
+    ],
+    "UV_materials_topology_preserved": true,
+    "weights_unchanged": false,
+    "owner_holsters_read_only_sha256": {
+      "holster_A.smd": "99ab8a34c9a6b98213e9cfe55d8afd200c6a35d098423da4ed752bb41e224c58",
+      "holster_B.smd": "09900502aea463cb8de2f32f3cf57703a5caf8c0932b44ae659cec9b3eb83480",
+      "holster_C.smd": "fbbba9836ac51cd44d8616924b79db841da2caa9bc2a927c0f1690fd2bfe234d"
+    },
+    "poses": {
+      "rest": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.3396422969585533,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.4392448514868094,
+            0.5827105325714088,
+            1.4738506799786748,
+            2.4789169247937313,
+            2.6458301027052356
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.11999995584849188,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.12194411414924926,
+            0.12593978996131822,
+            0.25733838545881893,
+            0.8796759399720981,
+            1.0481031146123583
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "forward25": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.5033216222188281,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.6248044439547377,
+            0.7850403565775805,
+            1.3464663996372406,
+            2.055138526723209,
+            2.165187651668477
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05521942836796612,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.058747017707059986,
+            0.06499407149232961,
+            0.23552197314801004,
+            0.6731701197221966,
+            1.0052064343654257
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "back15": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.09883830989338982,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.29672078669110913,
+            0.4285086782371264,
+            1.4818179603670996,
+            2.60700119505057,
+            2.8373328506983784
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05688967486736196,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06499993626863897,
+            0.07589839571348533,
+            0.24977622325650062,
+            0.9704715187808004,
+            1.0876549557843846
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "side20": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.19119493111541974,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.37858172781761973,
+            0.5384407307395195,
+            1.477528928661184,
+            2.481327179267764,
+            2.645862930033627
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05683849859798418,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06500141537835714,
+            0.09613965468248083,
+            0.259153999831208,
+            0.8868854708438306,
+            1.0468130960496929
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "twist25": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.17905084991529296,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.35179075653539177,
+            0.5313543095822335,
+            1.4390357217267047,
+            2.616718554926982,
+            2.7457009958477854
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.055215322686074764,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06499923440694447,
+            0.09615947568471843,
+            0.2511737685578317,
+            0.8723992984893182,
+            1.008048782422888
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      }
+    },
+    "native_acceptance": false
+  },
+  {
+    "model": "female_wraith",
+    "department": "party",
+    "geometry_weight_equivalent_departments": [
+      "party"
+    ],
+    "UV_materials_topology_preserved": true,
+    "weights_unchanged": false,
+    "owner_holsters_read_only_sha256": {
+      "holster_A.smd": "99ab8a34c9a6b98213e9cfe55d8afd200c6a35d098423da4ed752bb41e224c58",
+      "holster_B.smd": "09900502aea463cb8de2f32f3cf57703a5caf8c0932b44ae659cec9b3eb83480",
+      "holster_C.smd": "fbbba9836ac51cd44d8616924b79db841da2caa9bc2a927c0f1690fd2bfe234d"
+    },
+    "poses": {
+      "rest": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.3396422969585533,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.4392448514868094,
+            0.5827105325714088,
+            1.4738506799786748,
+            2.4789169247937313,
+            2.6458301027052356
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.12037853068308557,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.12177758946168865,
+            0.12582023687646315,
+            0.2570933386725316,
+            0.8807314534018732,
+            1.0491582159203545
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "forward25": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.5033216222188281,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.6248044439547377,
+            0.7850403565775805,
+            1.3464663996372406,
+            2.055138526723209,
+            2.165187651668477
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05521942836796612,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.058747017707059986,
+            0.06499386439358576,
+            0.23525981829699294,
+            0.6741165134470914,
+            1.0062241318908083
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "back15": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.09883830989338982,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.29672078669110913,
+            0.4285086782371264,
+            1.4818179603670996,
+            2.60700119505057,
+            2.8373328506983784
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05688967486736196,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06499993626863897,
+            0.07589839571348533,
+            0.2475404421291727,
+            0.9715108232197665,
+            1.0887484812699437
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "side20": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.19119493111541974,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.37858172781761973,
+            0.5384407307395195,
+            1.477528928661184,
+            2.481327179267764,
+            2.645862930033627
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05683849859798418,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06500141537835714,
+            0.09613965468248083,
+            0.258693021587483,
+            0.8879414076254237,
+            1.0478678298356072
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "twist25": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.17905084991529296,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.35179075653539177,
+            0.5313543095822335,
+            1.4390357217267047,
+            2.616718554926982,
+            2.7457009958477854
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.055215322686074764,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06499923440694447,
+            0.09615947568471843,
+            0.2509097628643664,
+            0.8734049824955327,
+            1.0090725760937083
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      }
+    },
+    "native_acceptance": false
+  },
+  {
+    "model": "female_zoey",
+    "department": "fg",
+    "geometry_weight_equivalent_departments": [
+      "fg",
+      "orpo",
+      "gestapo",
+      "komitet",
+      "army"
+    ],
+    "UV_materials_topology_preserved": true,
+    "weights_unchanged": false,
+    "owner_holsters_read_only_sha256": {
+      "holster_A.smd": "6496fd21423c379414cb23c9f61feace187e99d158ac6bce57426df722469691",
+      "holster_B.smd": "a2184542acda939b17cb7dcf5a2f7c17e27617d9eb4c5d2baf5fad1276139005",
+      "holster_C.smd": "cb47b9451634d82bffc35a0d1b8d203a59ffa06f589ae9a491dbea41e53f9dbb"
+    },
+    "poses": {
+      "rest": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.3396422969585533,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.43924379052413237,
+            0.5827105802551246,
+            1.4738506799786748,
+            2.478916866958599,
+            2.6458294446699573
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.11999981428746054,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.12047358560612158,
+            0.12494259072501697,
+            0.2577370815334219,
+            0.8725629841459125,
+            1.0409915570760537
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "forward25": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.5033197148701953,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.6248024025991062,
+            0.7850403565775805,
+            1.3464661677473,
+            2.0551399638704444,
+            2.165187651668477
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05521976531061146,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06106737562785159,
+            0.06499430424077839,
+            0.23552151426370527,
+            0.6668890398144899,
+            0.9983787551937098
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "back15": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.09883687938191521,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.2967219815048836,
+            0.4285085728588698,
+            1.4818174835299414,
+            2.607001838780733,
+            2.8373325550593407
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05688967486736196,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06499977427231561,
+            0.07589892338736828,
+            0.25049056385821533,
+            0.9634857555870029,
+            1.0802817754712701
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "side20": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.19119493111541974,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.37858260645102404,
+            0.5384402946586552,
+            1.4775284518240257,
+            2.4813271884878576,
+            2.645862930033627
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.056838021760825974,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.0650032195766266,
+            0.09613739731209088,
+            0.260966057661959,
+            0.8797666557100048,
+            1.039713206409784
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "twist25": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.17904989624097656,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.35179134781346794,
+            0.5313543095822335,
+            1.4390373906567584,
+            2.616718554926982,
+            2.7456998365746976
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.055214840090450856,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06499832467978203,
+            0.09679814499125597,
+            0.25192243409889414,
+            0.8655832393696993,
+            1.0011075790298345
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      }
+    },
+    "native_acceptance": false
+  },
+  {
+    "model": "female_zoey",
+    "department": "party",
+    "geometry_weight_equivalent_departments": [
+      "party"
+    ],
+    "UV_materials_topology_preserved": true,
+    "weights_unchanged": false,
+    "owner_holsters_read_only_sha256": {
+      "holster_A.smd": "6496fd21423c379414cb23c9f61feace187e99d158ac6bce57426df722469691",
+      "holster_B.smd": "a2184542acda939b17cb7dcf5a2f7c17e27617d9eb4c5d2baf5fad1276139005",
+      "holster_C.smd": "cb47b9451634d82bffc35a0d1b8d203a59ffa06f589ae9a491dbea41e53f9dbb"
+    },
+    "poses": {
+      "rest": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.3396422969585533,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.43924379052413237,
+            0.5827105802551246,
+            1.4738506799786748,
+            2.478916866958599,
+            2.6458294446699573
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.12037789162583223,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.12194459098640746,
+            0.12594079571996195,
+            0.25761988778824385,
+            0.8660338840880597,
+            1.0344656665717453
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "forward25": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.5033197148701953,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.6248024025991062,
+            0.7850403565775805,
+            1.3464661677473,
+            2.0551399638704444,
+            2.165187651668477
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05521976531061146,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06106737562785159,
+            0.06499430424077839,
+            0.2352599712377308,
+            0.6609906053131716,
+            0.9917018883157872
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "back15": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.09883687938191521,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.2967219815048836,
+            0.4285085728588698,
+            1.4818174835299414,
+            2.607001838780733,
+            2.8373325550593407
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.05688967486736196,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06499977427231561,
+            0.07589892338736828,
+            0.2507482894440356,
+            0.9570504725034471,
+            1.0735359241290008
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "side20": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.19119493111541974,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.37858260645102404,
+            0.5384402946586552,
+            1.4775284518240257,
+            2.4813271884878576,
+            2.645862930033627
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.056838021760825974,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.0650032195766266,
+            0.09613739731209088,
+            0.2607582466202052,
+            0.873232727653611,
+            1.0331952516417513
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      },
+      "twist25": {
+        "before": {
+          "signed_outermost_radial_gap_min_su": 0.17904989624097656,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.35179134781346794,
+            0.5313543095822335,
+            1.4390373906567584,
+            2.616718554926982,
+            2.7456998365746976
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        },
+        "after": {
+          "signed_outermost_radial_gap_min_su": 0.055214840090450856,
+          "signed_outermost_radial_gap_percentiles_su": [
+            0.06499832467978203,
+            0.09679814499125597,
+            0.2517472738864499,
+            0.8593839669327429,
+            0.9947452719276425
+          ],
+          "vertices_below_minus_001": 0,
+          "vertices": 1970
+        }
+      }
+    },
+    "native_acceptance": false
+  }
+]

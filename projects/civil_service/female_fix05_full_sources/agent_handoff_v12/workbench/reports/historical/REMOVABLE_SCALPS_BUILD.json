@@ -1,0 +1,42 @@
+[
+  {
+    "model": "female_hawke",
+    "original_head_sha256": "930ed04f6ab15d173e652ff4b9e7d2c2b40fc9f5d5f7f4b45945f0559d22140a",
+    "original_cranial_boundary_vertices": 50,
+    "new_refined_seam_vertices": 130,
+    "triangles": 4550,
+    "new_apex_z_su": 69.35,
+    "boundary_positions_exact_to_original_edges": true,
+    "surface_topology": "single disk with only the intended native cranial seam boundary",
+    "original_head_face_hair_unchanged": true,
+    "source_boundary_weights_transferred_then_smoothly_blended_to_native_Head1": true,
+    "texture": "separate owner-specific skin material: actual source seam UV colours fading to upper-forehead seam median; original face texture unchanged",
+    "crown_diffuse_RGB": [
+      198.66666666666669,
+      175.33333333333334,
+      148.0
+    ],
+    "native_flex_and_game_seam_acceptance": false,
+    "file": "/var/tmp/gr_female_fix05/scalp_sources/modelsrc/female_hawke/common/fix05_bare_scalp.smd"
+  },
+  {
+    "model": "female_wraith",
+    "original_head_sha256": "39c45313ff9b8cb1ca8b79ae5cb6cb3c94d1602398313ff2a8e17e1f52201309",
+    "original_cranial_boundary_vertices": 34,
+    "new_refined_seam_vertices": 129,
+    "triangles": 4515,
+    "new_apex_z_su": 69.1,
+    "boundary_positions_exact_to_original_edges": true,
+    "surface_topology": "single disk with only the intended native cranial seam boundary",
+    "original_head_face_hair_unchanged": true,
+    "source_boundary_weights_transferred_then_smoothly_blended_to_native_Head1": true,
+    "texture": "separate owner-specific skin material: actual source seam UV colours fading to upper-forehead seam median; original face texture unchanged",
+    "crown_diffuse_RGB": [
+      150.75,
+      115.25,
+      85.83333333333334
+    ],
+    "native_flex_and_game_seam_acceptance": false,
+    "file": "/var/tmp/gr_female_fix05/scalp_sources/modelsrc/female_wraith/common/fix05_bare_scalp.smd"
+  }
+]

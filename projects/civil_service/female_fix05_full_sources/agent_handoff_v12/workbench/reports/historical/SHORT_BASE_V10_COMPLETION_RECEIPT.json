@@ -1,0 +1,78 @@
+{
+  "status": "LOCAL_WORKING_REFINEMENT_NOT_FINAL_NOT_PUBLISHED",
+  "approved_models": [
+    "female_hawke",
+    "female_wraith"
+  ],
+  "latest_GitHub_commit_still": "9db453fe8fd081ba97299338f5aee3564ca919cd",
+  "artifacts": [
+    {
+      "file": "HAWKE_WRAITH_SHORT_HAIR_V10_REVIEW.jpg",
+      "bytes": 262478,
+      "sha256": "c3a9bdac18aa0a8b493f229c87a85167ab1af6a5ccfbe0868a6388ce456a5580"
+    },
+    {
+      "file": "HAWKE_WRAITH_SHORT_HAIR_V10_REVIEW.pdf",
+      "bytes": 1616557,
+      "sha256": "05cbfe94906e9ff2b962a3ad8b1cac04fed74bccb9cb7a036e92d363267c287c"
+    },
+    {
+      "file": "SHORT_BASE_V10_PERSISTENT_INPUTS.tar.xz",
+      "bytes": 2992076,
+      "sha256": "29cc6e15d335c70b2935a209e0b9586447231ab5bff367ec7ff0c4c7ee5cece9"
+    }
+  ],
+  "final_geometry": [
+    {
+      "model": "female_hawke",
+      "v9_total_triangles": 17498,
+      "v10_continuous_total_triangles": 6076,
+      "v10_skin_triangles": 1950,
+      "v10_continuous_hair_triangles": 4126,
+      "polygon_reduction_percent": 65.27603154646245,
+      "regular_longitudes": 96,
+      "latitude_rings": 36,
+      "missing_surface_rays": 156,
+      "retained_hair_faces_touching_fallback": 0,
+      "opaque_fallback_vertex_count": 0,
+      "new_hair_surface": "one radial sheet, no overlapping native atlas islands",
+      "native_cap_seam_and_weights": "unchanged from numerically checked V10b cap",
+      "material_slots": 1,
+      "new_lower_occipital_transition_max_move_su": 0.05050817683566965,
+      "status": "REQUIRES_CLOSE_VIEW_AND_HAT_FIT_REVIEW"
+    },
+    {
+      "model": "female_wraith",
+      "v9_total_triangles": 16502,
+      "v10_continuous_total_triangles": 6114,
+      "v10_skin_triangles": 1935,
+      "v10_continuous_hair_triangles": 4179,
+      "polygon_reduction_percent": 62.94994546115622,
+      "regular_longitudes": 96,
+      "latitude_rings": 36,
+      "missing_surface_rays": 139,
+      "retained_hair_faces_touching_fallback": 0,
+      "opaque_fallback_vertex_count": 0,
+      "new_hair_surface": "one radial sheet, no overlapping native atlas islands",
+      "native_cap_seam_and_weights": "unchanged from numerically checked V10b cap",
+      "material_slots": 1,
+      "new_lower_occipital_transition_max_move_su": 0.05142645926060701,
+      "status": "REQUIRES_CLOSE_VIEW_AND_HAT_FIT_REVIEW"
+    }
+  ],
+  "seam_diagnostic_cases": 12,
+  "max_seam_LBS_difference_su": 7.044349196174811e-08,
+  "source_preflight_models": 66,
+  "max_material_slots_per_full_model": 48,
+  "native_compiler_material_limit_compatibility": "UNVERIFIED",
+  "accepted_belts_SHA_verified": 66,
+  "unchanged_published_files_SHA_verified": 4960,
+  "PNG_to_VTF_exact_rebuilds_verified": 4,
+  "final_comparison_views": 8,
+  "hat_static_views_FG_Army_Party": 24,
+  "hat_diagnostic_head_pose_views": 8,
+  "wire_source_views": 2,
+  "original_reference_heads_faces_hair_and_holsters_unchanged": true,
+  "native_compilation_GMod": "NOT_RUN",
+  "other_FIX05_rank_motion_and_visual_blockers": "REMAIN_OPEN"
+}

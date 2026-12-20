@@ -1,0 +1,46 @@
+[
+  {
+    "model": "female_hawke",
+    "only_additive_base_option_changed": true,
+    "source_head_sha256": "930ed04f6ab15d173e652ff4b9e7d2c2b40fc9f5d5f7f4b45945f0559d22140a",
+    "reference_native_head": "female_01",
+    "reference_head_sha256": "312df13ff12437616cd18f8b73241c57654d0925544f7c5a4b6929794aa9425f",
+    "donor_to_owner_scale_xyz": [
+      0.96,
+      0.79,
+      0.94
+    ],
+    "native_surface_guided_cranium_not_analytic_ellipsoid": true,
+    "skin_closure_triangles": 6630,
+    "thin_short_hair_shell_triangles": 10868,
+    "new_top_z_su": 68.8688205,
+    "old_rejected_scalp_top_z": 69.35,
+    "max_hair_conformation_to_owner_original_su": 1.0890939974317462,
+    "texture": "real read-only native01/02 hair strand atlas, isolated alpha excluding donor face; owner-appropriate charcoal/blond colour grade, original UVs and normal map",
+    "owner_head_face_original_hairstyles_and_reference_heads_unchanged": true,
+    "status": "TRIAL_REQUIRES_FOUR_VIEW_REVIEW",
+    "file": "/var/tmp/gr_female_fix05/short_base_v9/modelsrc/female_hawke/common/fix05_short_hair_base.smd"
+  },
+  {
+    "model": "female_wraith",
+    "only_additive_base_option_changed": true,
+    "source_head_sha256": "39c45313ff9b8cb1ca8b79ae5cb6cb3c94d1602398313ff2a8e17e1f52201309",
+    "reference_native_head": "female_02",
+    "reference_head_sha256": "d9bb7210e9a4a98a5a47ea022fb165f7a20d7c56b4570fdb1be338110bb0c85f",
+    "donor_to_owner_scale_xyz": [
+      0.93,
+      0.89,
+      0.9
+    ],
+    "native_surface_guided_cranium_not_analytic_ellipsoid": true,
+    "skin_closure_triangles": 6579,
+    "thin_short_hair_shell_triangles": 9923,
+    "new_top_z_su": 68.8022279,
+    "old_rejected_scalp_top_z": 69.1,
+    "max_hair_conformation_to_owner_original_su": 0.9251543238354875,
+    "texture": "real read-only native01/02 hair strand atlas, isolated alpha excluding donor face; owner-appropriate charcoal/blond colour grade, original UVs and normal map",
+    "owner_head_face_original_hairstyles_and_reference_heads_unchanged": true,
+    "status": "TRIAL_REQUIRES_FOUR_VIEW_REVIEW",
+    "file": "/var/tmp/gr_female_fix05/short_base_v9/modelsrc/female_wraith/common/fix05_short_hair_base.smd"
+  }
+]

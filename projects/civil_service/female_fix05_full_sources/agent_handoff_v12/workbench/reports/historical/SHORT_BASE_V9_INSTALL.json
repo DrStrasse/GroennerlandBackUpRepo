@@ -1,0 +1,178 @@
+{
+  "status": "INSTALLED_WORKING_NOT_USER_ACCEPTED_NOT_PUBLISHED",
+  "publication_base": "9db453fe8fd081ba97299338f5aee3564ca919cd",
+  "models": [
+    "female_hawke",
+    "female_wraith"
+  ],
+  "references_read_only": [
+    "female_01",
+    "female_02",
+    "female_04",
+    "female_06",
+    "female_07"
+  ],
+  "changed_published_files": [
+    "BODYGROUPS_ALL.csv",
+    "MODELS.json",
+    "modelsrc/female_hawke/army/civil_service_female_hawke_army.qc",
+    "modelsrc/female_hawke/army/hat_beret.smd",
+    "modelsrc/female_hawke/army/hat_cap.smd",
+    "modelsrc/female_hawke/army/hat_peaked.smd",
+    "modelsrc/female_hawke/common/fix05_bare_scalp.smd",
+    "modelsrc/female_hawke/fg/civil_service_female_hawke_fg.qc",
+    "modelsrc/female_hawke/fg/hat_beret.smd",
+    "modelsrc/female_hawke/fg/hat_cap.smd",
+    "modelsrc/female_hawke/fg/hat_peaked.smd",
+    "modelsrc/female_hawke/gestapo/civil_service_female_hawke_gestapo.qc",
+    "modelsrc/female_hawke/gestapo/hat_beret.smd",
+    "modelsrc/female_hawke/gestapo/hat_cap.smd",
+    "modelsrc/female_hawke/gestapo/hat_peaked.smd",
+    "modelsrc/female_hawke/komitet/civil_service_female_hawke_komitet.qc",
+    "modelsrc/female_hawke/komitet/hat_beret.smd",
+    "modelsrc/female_hawke/komitet/hat_cap.smd",
+    "modelsrc/female_hawke/komitet/hat_peaked.smd",
+    "modelsrc/female_hawke/orpo/civil_service_female_hawke_orpo.qc",
+    "modelsrc/female_hawke/orpo/hat_beret.smd",
+    "modelsrc/female_hawke/orpo/hat_cap.smd",
+    "modelsrc/female_hawke/orpo/hat_peaked.smd",
+    "modelsrc/female_hawke/party/civil_service_female_hawke_party.qc",
+    "modelsrc/female_hawke/party/hat_beret.smd",
+    "modelsrc/female_hawke/party/hat_cap.smd",
+    "modelsrc/female_hawke/party/hat_peaked.smd",
+    "modelsrc/female_wraith/army/civil_service_female_wraith_army.qc",
+    "modelsrc/female_wraith/army/hat_beret.smd",
+    "modelsrc/female_wraith/army/hat_cap.smd",
+    "modelsrc/female_wraith/army/hat_peaked.smd",
+    "modelsrc/female_wraith/common/fix05_bare_scalp.smd",
+    "modelsrc/female_wraith/fg/civil_service_female_wraith_fg.qc",
+    "modelsrc/female_wraith/fg/hat_beret.smd",
+    "modelsrc/female_wraith/fg/hat_cap.smd",
+    "modelsrc/female_wraith/fg/hat_peaked.smd",
+    "modelsrc/female_wraith/gestapo/civil_service_female_wraith_gestapo.qc",
+    "modelsrc/female_wraith/gestapo/hat_beret.smd",
+    "modelsrc/female_wraith/gestapo/hat_cap.smd",
+    "modelsrc/female_wraith/gestapo/hat_peaked.smd",
+    "modelsrc/female_wraith/komitet/civil_service_female_wraith_komitet.qc",
+    "modelsrc/female_wraith/komitet/hat_beret.smd",
+    "modelsrc/female_wraith/komitet/hat_cap.smd",
+    "modelsrc/female_wraith/komitet/hat_peaked.smd",
+    "modelsrc/female_wraith/orpo/civil_service_female_wraith_orpo.qc",
+    "modelsrc/female_wraith/orpo/hat_beret.smd",
+    "modelsrc/female_wraith/orpo/hat_cap.smd",
+    "modelsrc/female_wraith/orpo/hat_peaked.smd",
+    "modelsrc/female_wraith/party/civil_service_female_wraith_party.qc",
+    "modelsrc/female_wraith/party/hat_beret.smd",
+    "modelsrc/female_wraith/party/hat_cap.smd",
+    "modelsrc/female_wraith/party/hat_peaked.smd"
+  ],
+  "new_material_files": [
+    "addon/materials/models/gr/female_fix05/short_base_v9/female_hawke_v9_short_hair.vmt",
+    "addon/materials/models/gr/female_fix05/short_base_v9/female_hawke_v9_short_hair.vtf",
+    "addon/materials/models/gr/female_fix05/short_base_v9/female_hawke_v9_skull_skin.vmt",
+    "addon/materials/models/gr/female_fix05/short_base_v9/female_hawke_v9_skull_skin.vtf",
+    "addon/materials/models/gr/female_fix05/short_base_v9/female_wraith_v9_short_hair.vmt",
+    "addon/materials/models/gr/female_fix05/short_base_v9/female_wraith_v9_short_hair.vtf",
+    "addon/materials/models/gr/female_fix05/short_base_v9/female_wraith_v9_skull_skin.vmt",
+    "addon/materials/models/gr/female_fix05/short_base_v9/female_wraith_v9_skull_skin.vtf"
+  ],
+  "unchanged_published_files_sha256_verified": 4960,
+  "accepted_belts_sha256_verified": 66,
+  "all_original_heads_faces_hairstyles_external_hair_hat_copies_holsters_bands_unchanged": true,
+  "only_two_owners_native_role_hats_locally_seated_without_whole_hat_lift_or_scale": true,
+  "QC_rows": [
+    {
+      "model": "female_hawke",
+      "department": "fg",
+      "Hair_state": 7,
+      "state_count_unchanged": true,
+      "numeric_body_multipliers_unchanged_from_9db453f": true
+    },
+    {
+      "model": "female_hawke",
+      "department": "orpo",
+      "Hair_state": 7,
+      "state_count_unchanged": true,
+      "numeric_body_multipliers_unchanged_from_9db453f": true
+    },
+    {
+      "model": "female_hawke",
+      "department": "gestapo",
+      "Hair_state": 7,
+      "state_count_unchanged": true,
+      "numeric_body_multipliers_unchanged_from_9db453f": true
+    },
+    {
+      "model": "female_hawke",
+      "department": "komitet",
+      "Hair_state": 7,
+      "state_count_unchanged": true,
+      "numeric_body_multipliers_unchanged_from_9db453f": true
+    },
+    {
+      "model": "female_hawke",
+      "department": "party",
+      "Hair_state": 7,
+      "state_count_unchanged": true,
+      "numeric_body_multipliers_unchanged_from_9db453f": true
+    },
+    {
+      "model": "female_wraith",
+      "department": "fg",
+      "Hair_state": 7,
+      "state_count_unchanged": true,
+      "numeric_body_multipliers_unchanged_from_9db453f": true
+    },
+    {
+      "model": "female_wraith",
+      "department": "orpo",
+      "Hair_state": 7,
+      "state_count_unchanged": true,
+      "numeric_body_multipliers_unchanged_from_9db453f": true
+    },
+    {
+      "model": "female_wraith",
+      "department": "gestapo",
+      "Hair_state": 7,
+      "state_count_unchanged": true,
+      "numeric_body_multipliers_unchanged_from_9db453f": true
+    },
+    {
+      "model": "female_wraith",
+      "department": "komitet",
+      "Hair_state": 7,
+      "state_count_unchanged": true,
+      "numeric_body_multipliers_unchanged_from_9db453f": true
+    },
+    {
+      "model": "female_wraith",
+      "department": "party",
+      "Hair_state": 7,
+      "state_count_unchanged": true,
+      "numeric_body_multipliers_unchanged_from_9db453f": true
+    },
+    {
+      "model": "female_hawke",
+      "department": "army",
+      "Hair_state": 7,
+      "state_count_unchanged": true,
+      "numeric_body_multipliers_unchanged_from_9db453f": true
+    },
+    {
+      "model": "female_wraith",
+      "department": "army",
+      "Hair_state": 7,
+      "state_count_unchanged": true,
+      "numeric_body_multipliers_unchanged_from_9db453f": true
+    }
+  ],
+  "native_compilation_and_game_tests": "NOT_RUN",
+  "open_other_FIX05_limitations_preserved": true,
+  "final_hair_build": "V9g natural hair shape; rejected V9e/f hat-envelope shrink trials NOT installed",
+  "final_hat_fit": "V9h FG/ORPO/Gestapo/Komitet/Army + V9i Party material-alias correction",
+  "review": "HAWKE_WRAITH_SHORT_BASE_V9_REVIEW.pdf",
+  "material_slot_max": 49,
+  "old_compiler_material_limit_compatibility": "UNVERIFIED",
+  "persistent_hat_reconstruction_sha256_verified": 36,
+  "persistent_inputs": "SHORT_BASE_V9_PERSISTENT_INPUTS.tar.xz"
+}

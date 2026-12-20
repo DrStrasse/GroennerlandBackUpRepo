@@ -1,0 +1,26 @@
+{
+  "status": "ALL_11_NATIVE_HEADS_AND_7_EXTERNAL_HAIR_ROLES_INSPECTED_FOUR_VIEWS_NOT_FINAL_ACCEPTANCE",
+  "working_geometry": "/var/tmp/gr_female_fix05/head_dual_v7",
+  "installed_in_working_candidate": true,
+  "QC_count": 66,
+  "headwear_states": {"0": "none", "1_3": "original real hats for native bare-or-integrated head", "4_6": "separate real hat SMD copies for external hair"},
+  "new_hat_files": 198,
+  "belts": "USER_ACCEPTED_LOCKED_HASHES_UNCHANGED",
+  "source_preflight": "PASS_66_QC_55_REAL_RANK_FAMILIES_2835_PROTECTED_FILES_NATIVE_UNPASSED",
+  "rank_motion": "FAILED_OPEN_BLOCKER_UNCHANGED",
+  "native_StudioMDL_GMod": "NOT_RUN",
+  "per_model": [
+    {"model":"female_01","native_head_review":"Compact proportions; local front cap scalp contact was corrected after first V7 review, updated views pending inspection","external_hair_review":"Real separate hat copies installed; residual hair-card/beret rim fitting remains to refine"},
+    {"model":"female_02","native_head_review":"Four views read; compact proportions, no large visible crown scalp patch in inspected views","external_hair_review":"Four views read; larger rear hairstyle preserved below rim; no full motion/native acceptance"},
+    {"model":"female_03","native_head_review":"Residual beret crown spot and native Headset3 rim contact patched locally; updated views/audit pending","external_hair_review":"Real separate copies inspected; some beret hair-card contacts still require refinement"},
+    {"model":"female_04","native_head_review":"Four views read; large roof scalp patch removed, tiny residual spot requires close verification","external_hair_review":"Rear/side beret hair-card/rim intersections still visible; not accepted"},
+    {"model":"female_06","native_head_review":"Four views read; posterior peaked projection shortened, cap shortened, local beret crown contact corrected; native bun intact","external_hair_review":"No separate Hair group. Copy files intentionally fit the SAME integrated-hair head, no invented different hairstyle"},
+    {"model":"female_07","native_head_review":"Four views read; compact crown/visor proportions, native integrated hair untouched","external_hair_review":"No separate Hair group. Copy files intentionally fit the SAME integrated-hair head"},
+    {"model":"female_fang","native_head_review":"Four views read; original head/scalp untouched; compact three hats","external_hair_review":"Hair cards at beret opening require more local conformation, not larger whole hat"},
+    {"model":"female_hawke","native_head_review":"BLOCKED: original native head lacks upper/rear cranium. With external Hair hidden, large holes remain even without a hat. Need a separate removable scalp or an explicit restriction; do not silently edit source head","external_hair_review":"Separate hat meshes fit real original hairstyle; beret/hair-card rim contacts remain to refine"},
+    {"model":"female_rochelle","native_head_review":"Four views read; original integrated ponytail intact, compact peaked rear crown and front-pivot seating, no haircut","external_hair_review":"No separate Hair group. Same integrated-hair head for physical duplicate files"},
+    {"model":"female_wraith","native_head_review":"BLOCKED: original native head lacks upper/rear cranium. Hair-off mode exposes missing geometry, not damage caused by hat fitting","external_hair_review":"Four views read; native tied hairstyle retained, separate copies installed; source diagnostics/native acceptance remain open"},
+    {"model":"female_zoey","native_head_review":"Four views read; compact hats, original integrated fringe and ponytail intact","external_hair_review":"No separate Hair group. Same native integrated head for physical duplicate files"}
+  ],
+  "publication": "Published archive at 88e526936eefaeaa80762a15493addb528401e80 is unchanged. New working hats are NOT published or claimed accepted."
+}
