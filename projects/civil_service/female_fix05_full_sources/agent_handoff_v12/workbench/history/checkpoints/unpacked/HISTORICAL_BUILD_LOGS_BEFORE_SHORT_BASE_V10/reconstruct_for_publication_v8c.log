@@ -1,0 +1,22 @@
+RUN rebuild_dual_headwear_singlepass.py
+PASS rebuild_dual_headwear_singlepass.py
+RUN patch_v8_visual_findings.py
+PASS patch_v8_visual_findings.py
+RUN patch_v8c_rear_seating.py
+PASS patch_v8c_rear_seating.py
+RUN refit_subdivided_hair_copies.py
+PASS refit_subdivided_hair_copies.py
+EXACT_REVIEWED_174_HATS_HAIR_SHA256_RECONSTRUCTION_PASS
+RUN install_dual_headwear.py
+PASS install_dual_headwear.py
+RUN preflight_dual_sources.py
+PASS preflight_dual_sources.py
+RUN audit_removable_scalp_seams.py
+PASS audit_removable_scalp_seams.py
+RUN audit_final_headwear_accessories.py
+PASS audit_final_headwear_accessories.py
+RUN audit_final_headwear_accessories.py
+PASS audit_final_headwear_accessories.py
+RUN render_removable_scalps.py
+PASS render_removable_scalps.py
+READY_TO_PACKAGE_EXACT_V8C_WORKING_SOURCES
