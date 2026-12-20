@@ -1,0 +1,18 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "Models\LT_C\sci_fi\humans\female/eve_skirt_3"
+	"$bumpmap" 	"Models\LT_C\sci_fi\humans\female/eve_skirt_n"
+	"$halflambert" "1"
+	"$nocull" "1" 
+
+	"$basetexturealphaenvmapmask" 1
+	"$envmap" "env_cubemap"
+	"$envmaptint" "[ 0.5 0.4 0 ]"
+
+	"$phong" "1"
+	"$phongexponent" 1
+	"$phongboost" ".8"
+	"$phongfresnelranges"	"[ .3 1.2 8]"
+//	"$PhongAlbedoTint" "1"
+
+}
