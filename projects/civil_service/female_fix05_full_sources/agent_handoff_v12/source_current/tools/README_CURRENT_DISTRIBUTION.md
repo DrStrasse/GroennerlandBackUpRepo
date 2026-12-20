@@ -1,0 +1,2 @@
+# Current distribution tools
+compile_all.py and MODELS.json at the root are authoritative for the60 current character QC. verify_sources.py checks the current integrity manifest. tools/smd_io_v26.py is generic source I/O. The retained tools/fix05 helpers are historical workspace utilities, not a certified portable regeneration pipeline or roster definition. Obsolete mixed-owner reference generators are not shipped; previous complete publications retain them as history.
