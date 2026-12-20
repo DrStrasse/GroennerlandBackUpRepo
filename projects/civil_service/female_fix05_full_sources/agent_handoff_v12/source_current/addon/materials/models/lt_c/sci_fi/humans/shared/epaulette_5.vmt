@@ -1,0 +1,20 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/lt_c/sci_fi/humans/shared/epaulette_5"
+	"$bumpmap" 	"models/lt_c/sci_fi/humans/shared/epaulette_n"
+	"$halflambert" "1"
+
+	"$normalmapalphaenvmapmask" 1
+	"$envmap" "env_cubemap"
+	"$envmaptint" "[ 1 1 1 ]"
+	"$envmapsaturation" ".01"
+	"$envmapFresnel" "1"
+
+	"$phong" "1"
+//	"$phongexponenttexture" "models/lt_c/sci_fi/humans/shared/ribbons_exp"
+	"$phongexponent" 30
+	"$phongboost" 5
+	"$phongfresnelranges"	"[ .3 1.2 8]"
+	"$PhongAlbedoTint" "1"
+
+}
