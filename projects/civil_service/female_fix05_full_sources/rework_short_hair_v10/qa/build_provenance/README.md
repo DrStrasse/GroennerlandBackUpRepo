@@ -1,0 +1,2 @@
+# Build-time provenance
+Local-build receipts preserve their original NOT_PUBLISHED status as a historical event before the user requested publication. The current published artifact status is root README/NATIVE_ACCEPTANCE and the external GitHub publication receipt. Trial texture/QEM reports are provenance only; final selected geometry is SHORT_BASE_V10_CONTINUOUS_MESH and SHORT_BASE_V10_FINAL_GEOMETRY_AUDIT.

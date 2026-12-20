@@ -1,0 +1,2 @@
+# Browser-friendly focused extract
+Only the two new editable base SMDs, PNG masters and VMT definitions are repeated here for inspection. This subset is NOT a standalone model package. The complete ZIP at the parent directory contains all66 models, all SMD/QC/VTA/VMT/VTF, the36 previous local two-owner native-role hat fits, the unchanged external-hair copies and all metadata. No previous archive is required.

@@ -1,0 +1,2 @@
+# Current V10 source QA
+See CURRENT_SNAPSHOT_STATUS.json. Build-time provenance reports retain their original event statuses, including local NOT_PUBLISHED. They do not override the external GitHub publication receipt. Final selected mesh: SHORT_BASE_V10_CONTINUOUS_MESH; zero-degeneracy/topology checks: SHORT_BASE_V10_FINAL_GEOMETRY_AUDIT; source seam poses: SHORT_BASE_V10_SEAM_POSE_DIAGNOSTIC. Do not substitute earlier QEM trial reports for final geometry evidence. No native/game acceptance.

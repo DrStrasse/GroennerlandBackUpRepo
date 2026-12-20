@@ -1,0 +1,37 @@
+{
+  "user_request": "Дорабатывай прическу, стыки текстур, мешей, графику текстур и уровень полигонов коротких волос.",
+  "approved_models": [
+    "female_hawke",
+    "female_wraith"
+  ],
+  "references_only": [
+    "female_01",
+    "female_02",
+    "female_04",
+    "female_06",
+    "female_07"
+  ],
+  "preserve": [
+    "native heads and faces",
+    "original Hair0-6 hairstyles",
+    "separate external-hair hat copies",
+    "accepted 66 belts",
+    "owner holsters",
+    "FIX04 and men",
+    "department bands and Army no-band"
+  ],
+  "starting_local_revision": "V9g bases, V9h owner native-role hats with V9i Party alias correction",
+  "latest_published_revision": "9db453fe8fd081ba97299338f5aee3564ca919cd",
+  "goals": [
+    "UV seam colour continuity",
+    "native weighted boundary preserved",
+    "remove redundant short-base polygons without losing silhouette",
+    "restore real strand detail and improve alpha/mipmap edge handling",
+    "pack skin underlayer and hair into one own material slot"
+  ],
+  "status": "INSTALLED_LOCAL_WORKING_NOT_USER_ACCEPTED_NOT_PUBLISHED",
+  "native_compilation_and_game_acceptance": "NOT_RUN",
+  "selected_variant": "V10c continuous radial sheet + fine fibre finish + local lower-occipital smoothing",
+  "persistent_inputs": "SHORT_BASE_V10_PERSISTENT_INPUTS.tar.xz",
+  "review": "HAWKE_WRAITH_SHORT_HAIR_V10_REVIEW.pdf"
+}

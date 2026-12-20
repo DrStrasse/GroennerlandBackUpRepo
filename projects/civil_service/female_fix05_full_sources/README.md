@@ -1,9 +1,17 @@
-# Women-only FIX05 full editable sources
+# Women FIX05 — full editable sources
 
-## Latest: dual headwear + removable Hawke/Wraith scalps, V8c
+## Latest: short-hair refinement V10
 
-[Open the new complete source archive and current status](./rework_dual_headwear_scalps_v8c/README.md).
+[Open the latest complete source archive, review and status](./rework_short_hair_v10/README.md).
 
-**WORKING SOURCE SNAPSHOT, NOT FINAL VISUAL/NATIVE ACCEPTANCE.** Remaining03 beret contact,04/Hawke hair-rim details, Party/pose checks and rank-motion failures are explicitly documented. StudioMDL/GMod NOT RUN. Accepted66 waist belts and original owner holsters/heads/hairstyles unchanged.
+**FULL WORKING SOURCE SNAPSHOT — NOT FINAL VISUAL OR GAME ACCEPTANCE.** All66 independent QC and their SMD/VTA/VMT/VTF inputs, editable PNG texture masters, new Hawke/Wraith short bases, inherited V9 native-role hat seating,11-page review and42 individual review views are in the new standalone full-source ZIP. It is not a patch or a compiled addon.
 
-This update adds a separate standalone full-source ZIP; it does not replace or rewrite the earlier archived ZIP/PDF. The ZIP and91-page PDF at this parent directory are the OLDER pre-dual FIX05 publication from88e526936eefaeaa80762a15493addb528401e80 and are retained as history, not current headwear evidence. FIX04 and men unchanged.
+Hawke6076 and Wraith6114 triangles including underlayer; one material per base. Native faces/heads, original hairstyles, separate external-hair hat copies,66 accepted belts and owner holsters preserved. References01/02/04/06/07 unchanged.
+
+Remaining per-owner headwear/Party/all-pose checks and rank-motion FAILED status remain disclosed. StudioMDL/GMod NOT RUN;48 material slots, old compiler limit compatibility unverified. V10 does not change numeric state counts/multipliers since9db453f.
+
+## Preserved history
+- [Previous published V8c snapshot](./rework_dual_headwear_scalps_v8c/README.md): old smooth Hawke/Wraith caps later rejected; not current short-hair evidence.
+- Earlier ZIP/PDF at this parent directory are retained unchanged as pre-dual history.
+
+No FIX04, male models, unrelated branches or old archive files were overwritten.
