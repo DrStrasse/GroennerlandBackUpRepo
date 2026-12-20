@@ -1,0 +1,62 @@
+{
+  "model": "female_wraith",
+  "total_triangles": 11537,
+  "material_names": [
+    "female_wraith_v11_short_crop"
+  ],
+  "zero_area_triangles": 0,
+  "duplicate_geometric_triangles": 0,
+  "normal_length_max_error": 7.990085826303783e-08,
+  "max_weight_sum_error": 0.0,
+  "new_base_bounds_min": [
+    -3.3802949,
+    -4.205229,
+    61.7714
+  ],
+  "new_base_bounds_max": [
+    3.4286922,
+    3.1660882,
+    68.5063675
+  ],
+  "pose_rows": [
+    {
+      "pose": "rest",
+      "boundary_samples": 129,
+      "max_error_su": 7.044348205148779e-08,
+      "scope": "Analytic source skeleton LBS only; flex and game not tested"
+    },
+    {
+      "pose": "head_turn",
+      "boundary_samples": 129,
+      "max_error_su": 7.04434818831171e-08,
+      "scope": "Analytic source skeleton LBS only; flex and game not tested"
+    },
+    {
+      "pose": "head_tilt",
+      "boundary_samples": 129,
+      "max_error_su": 7.044348467460143e-08,
+      "scope": "Analytic source skeleton LBS only; flex and game not tested"
+    },
+    {
+      "pose": "arms_forward",
+      "boundary_samples": 129,
+      "max_error_su": 7.044348205148779e-08,
+      "scope": "Analytic source skeleton LBS only; flex and game not tested"
+    },
+    {
+      "pose": "arms_up",
+      "boundary_samples": 129,
+      "max_error_su": 7.044348205148779e-08,
+      "scope": "Analytic source skeleton LBS only; flex and game not tested"
+    },
+    {
+      "pose": "crouch",
+      "boundary_samples": 129,
+      "max_error_su": 7.044349196174811e-08,
+      "scope": "Analytic source skeleton LBS only; flex and game not tested"
+    }
+  ],
+  "native_head_file_sha256": "39c45313ff9b8cb1ca8b79ae5cb6cb3c94d1602398313ff2a8e17e1f52201309",
+  "native_head_face_eyes_original_hairstyle_edits": false,
+  "native_compilation_game_and_flex": "NOT_RUN"
+}

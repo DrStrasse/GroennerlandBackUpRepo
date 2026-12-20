@@ -1,17 +1,20 @@
 # Women FIX05 — full editable sources
 
-## Latest: short-hair refinement V10
+## Latest: Wraith short crop V11
 
-[Open the latest complete source archive, review and status](./rework_short_hair_v10/README.md).
+[Open the latest complete source archive, review and status](./rework_wraith_short_crop_v11/README.md).
 
-**FULL WORKING SOURCE SNAPSHOT — NOT FINAL VISUAL OR GAME ACCEPTANCE.** All66 independent QC and their SMD/VTA/VMT/VTF inputs, editable PNG texture masters, new Hawke/Wraith short bases, inherited V9 native-role hat seating,11-page review and42 individual review views are in the new standalone full-source ZIP. It is not a patch or a compiled addon.
+**FULL WORKING SOURCE SNAPSHOT — NOT FINAL VISUAL OR GAME ACCEPTANCE.** All66 independent QC with SMD/VTA/VMT/VTF inputs, editable PNG masters, tools and QA are in the complete standalone ZIP, not a patch or compiled addon.
 
-Hawke6076 and Wraith6114 triangles including underlayer; one material per base. Native faces/heads, original hairstyles, separate external-hair hat copies,66 accepted belts and owner holsters preserved. References01/02/04/06/07 unchanged.
+Only Wraith removable Hair7 was rebuilt after V10: short forward strands, compact crown, no long parted comb.11537 triangles including underlayer and1320 real short strand bundles, one material. Hawke V10, native heads/faces/eyes, original hairstyles, all source hats/external-hair copies,66 accepted belts and owner holsters unchanged. Bodygroup counts and numeric multipliers unchanged since V10.
 
-Remaining per-owner headwear/Party/all-pose checks and rank-motion FAILED status remain disclosed. StudioMDL/GMod NOT RUN;48 material slots, old compiler limit compatibility unverified. V10 does not change numeric state counts/multipliers since9db453f.
+The current5-page PDF and14 individual renders include four comparisons, original-uniform portraits, hat seating and source head-pose diagnostics. Original EyeRefract blue iris is approximated in Blender only; original eye/face assets were not edited.
+
+All prior per-owner headwear/Party/all-combination pose limitations and rank-motion FAILED status remain open. StudioMDL/GMod/native flex NOT_RUN;48 material slots, old compiler compatibility unverified.
 
 ## Preserved history
-- [Previous published V8c snapshot](./rework_dual_headwear_scalps_v8c/README.md): old smooth Hawke/Wraith caps later rejected; not current short-hair evidence.
-- Earlier ZIP/PDF at this parent directory are retained unchanged as pre-dual history.
+- [V10](./rework_short_hair_v10/README.md): preserved unchanged; its Wraith hairstyle was rejected, Hawke remains current.
+- [V8c](./rework_dual_headwear_scalps_v8c/README.md): earlier rejected smooth-cap history.
+- Older ZIP/PDF at this parent directory are retained unchanged.
 
-No FIX04, male models, unrelated branches or old archive files were overwritten.
+No FIX04, men, cyborgs, unrelated branches or old archive files were overwritten.

@@ -1,0 +1,2 @@
+# Wraith V11 editable texture export
+Python3.11+ with NumPy/Pillow. From the source root: `python tools/wraith_v11/rebuild_texture_masters.py --verify-only`. Default export without --verify-only supports intentional PNG edits; refresh your integrity manifest afterwards. Original working PNG->VTF output was checked byte-for-byte, without model compilation or network access. Existing Hawke/V10 exporter remains unchanged.
