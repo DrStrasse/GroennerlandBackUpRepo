@@ -1,0 +1,73 @@
+{
+  "status": "PROJECT_EXPORT_SANITIZED",
+  "private_key_files_or_auth_directories_included": false,
+  "redacted_file_paths": [
+    "workbench/code/package_short_hair_v10_publication.py",
+    "workbench/code/package_without_wraith_v12.py",
+    "workbench/code/package_wraith_v11_publication.py",
+    "workbench/code/prepare_agent_handoff_v12.py",
+    "workbench/code/publish_dual_v8c_github.py",
+    "workbench/code/publish_github.py",
+    "workbench/code/publish_short_hair_v10_github.py",
+    "workbench/code/publish_without_wraith_v12_github.py",
+    "workbench/code/publish_wraith_v11_github.py",
+    "workbench/code/restore_current_v12_for_agent_handoff.py",
+    "workbench/code/restore_inputs.py",
+    "workbench/code/restore_published_v10_for_wraith_v11.py",
+    "workbench/code/restore_women_only.py",
+    "workbench/code/publish_agent_handoff_v12.py"
+  ],
+  "excluded_unsafe_paths": [],
+  "archives": [
+    {
+      "archive": "workbench/history/checkpoints/archives/FIX05_FITTING_INPUTS_CHECKPOINT.zip",
+      "expanded_directory": "workbench/history/checkpoints/unpacked/FIX05_FITTING_INPUTS_CHECKPOINT",
+      "members": 139,
+      "public_sha256": "d55a2f7a2d7b3639ae2b5932e60f05f686bee5b69469f57a7aea6b2c6415d93a",
+      "private_configuration_redacted": false
+    },
+    {
+      "archive": "workbench/history/checkpoints/archives/FIX05_STAGE_A_COLLAR_CHECKPOINT.zip",
+      "expanded_directory": "workbench/history/checkpoints/unpacked/FIX05_STAGE_A_COLLAR_CHECKPOINT",
+      "members": 118,
+      "public_sha256": "56107314331c72ed24fe08203cfb75f9a6ce60305cf38aeb6abda1f196498670",
+      "private_configuration_redacted": false
+    },
+    {
+      "archive": "workbench/history/checkpoints/archives/HISTORICAL_BUILD_LOGS_BEFORE_SHORT_BASE_V10.tar.xz",
+      "expanded_directory": "workbench/history/checkpoints/unpacked/HISTORICAL_BUILD_LOGS_BEFORE_SHORT_BASE_V10",
+      "members": 158,
+      "public_sha256": "5786a6406fb80bf47e4ea2dc218d1edb1f93dc320548ed796433b3c19ea5a78c",
+      "private_configuration_redacted": false
+    },
+    {
+      "archive": "workbench/history/checkpoints/archives/HISTORICAL_REJECTED_SMOOTH_SCALP_V5_INPUTS.tar.xz",
+      "expanded_directory": "workbench/history/checkpoints/unpacked/HISTORICAL_REJECTED_SMOOTH_SCALP_V5_INPUTS",
+      "members": 6,
+      "public_sha256": "d59fcfc001ba8a314cb9d109b00e5e2622acc4f225e28c6a9bb1765c34829ad7",
+      "private_configuration_redacted": false
+    },
+    {
+      "archive": "workbench/history/checkpoints/archives/SHORT_BASE_V10_PERSISTENT_INPUTS.tar.xz",
+      "expanded_directory": "workbench/history/checkpoints/unpacked/SHORT_BASE_V10_PERSISTENT_INPUTS",
+      "members": 10,
+      "public_sha256": "29cc6e15d335c70b2935a209e0b9586447231ab5bff367ec7ff0c4c7ee5cece9",
+      "private_configuration_redacted": false
+    },
+    {
+      "archive": "workbench/history/checkpoints/archives/SHORT_BASE_V9_PERSISTENT_INPUTS.tar.xz",
+      "expanded_directory": "workbench/history/checkpoints/unpacked/SHORT_BASE_V9_PERSISTENT_INPUTS",
+      "members": 11,
+      "public_sha256": "5c98ebe2de161af6b948c9b49e57886f81fd9b4c7edcb2401bdef0ecb679d4d8",
+      "private_configuration_redacted": false
+    },
+    {
+      "archive": "workbench/history/checkpoints/archives/WRAITH_V11_EDITABLE_INPUTS.tar.xz",
+      "expanded_directory": "workbench/history/checkpoints/unpacked/WRAITH_V11_EDITABLE_INPUTS",
+      "members": 9,
+      "public_sha256": "83e5c49325b416cae3d6062c75467b3b5f89a3b47dc954f7a8aa0e118e59b1d1",
+      "private_configuration_redacted": false
+    }
+  ],
+  "note": "Raw saved project artifacts only; no hidden conversation/system prompts, auth files or environment dumps exported. Historical redacted file hashes can differ from original historical receipts; export inventory records both."
+}

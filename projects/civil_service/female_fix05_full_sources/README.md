@@ -1,18 +1,13 @@
-# Women FIX05 — current full editable sources
+# Women FIX05 — current pack and agent handoff
 
-## Latest: V12,10 characters /60 QC — Wraith excluded
+## Current model pack: V12,10 characters /60 QC, WITHOUT Wraith
 
-[Open the current COMPLETE source archive and status](./without_wraith_v12/README.md). [Current roster](./without_wraith_v12/CURRENT_ROSTER.csv).
+[Current complete pack and status](./without_wraith_v12/README.md). Existing V12 source archive is unchanged.
 
-At the user explicit request Wraith is completely removed from the ACTIVE pack across all six departments: model QC/meshes/animations, unique materials/textures, editable art, active catalogs/presets/migrations and default compile list. Mixed old reviews and owner-specific generators are not part of this distribution.
+## Expanded source and saved work for future agents
 
-Retained: female01/02/03/04/06/07,Fang,Hawke,Rochelle,Zoey — ten characters, six departments each. Their geometry, UVs, weights, materials, textures, original hairstyles, hats,60 accepted belts, owner holsters and bands are unchanged. No retained body counts/multipliers or IDs were renumbered. Full ZIP is standalone, not a patch or compiled addon.
+[START HERE — Markdown handoff](./agent_handoff_v12/00_START_HERE.md) · [AGENTS.md](./agent_handoff_v12/AGENTS.md) · [Current state](./agent_handoff_v12/CURRENT_STATE.md) · [Known issues](./agent_handoff_v12/KNOWN_ISSUES.md).
 
-**WORKING SOURCE SNAPSHOT, NOT FINAL VISUAL/GAME ACCEPTANCE.** Existing headwear/Party/pose limitations and rank-motion FAILED status remain open. StudioMDL/GMod/native flex NOT_RUN; compiler old32-material compatibility unverified. Removing a character does not uninstall old game files; see migration notes.
+source_current contains the exact expanded V12 files, grouped by character/common/department and shared resources. workbench contains sanitized scripts, reports, notes, logs, all saved reviews/checkpoints and safely expanded historical editable inputs. **History is not the active pack. Wraith stays excluded.** Check PUBLICATION_VERIFICATION.json for completed upload, PUBLICATION_CHUNKS.md for folder-sized commits.
 
-## Previous complete publications — HISTORY ONLY
-- [V11 with the now-excluded character](./rework_wraith_short_crop_v11/README.md): preserved unchanged for history, NOT current pack membership.
-- [V10](./rework_short_hair_v10/README.md) and [V8c](./rework_dual_headwear_scalps_v8c/README.md) remain historical.
-- Earlier archived ZIP/PDF files are not current roster evidence.
-
-No Git history rewrite, no forced push, no FIX04/men/cyborg edits or unrelated branch changes.
+No new model edits, no native/game acceptance.60 accepted belts and retained original models remain unchanged. Rank motion FAILED, StudioMDL/GMod/flex NOT_RUN; old material-limit compatibility unverified. Older V11/V10/V8c releases remain history only.
