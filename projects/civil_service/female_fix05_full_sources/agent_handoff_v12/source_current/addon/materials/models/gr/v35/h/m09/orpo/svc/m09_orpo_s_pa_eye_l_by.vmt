@@ -1,0 +1,23 @@
+"EyeRefract"
+{
+	"$Iris" "models/gr/v35/h/m09/fg/par/iris_by"		  
+	"$AmbientOcclTexture" "models/gr/v35/h/m09/fg/par/eye_l_ao"				  
+	"$Envmap" "models/gr/v35/h/m09/fg/par/eye_cube"    
+	"$CorneaTexture"      "Engine/eye-cornea"                 
+
+	"$EyeballRadius" "0.5"				
+	"$AmbientOcclColor" "[0.36 0.25 0.2]"	
+	"$Dilation" "0.5"					
+	"$ParallaxStrength" "0.25"          
+	"$CorneaBumpStrength" "1.0"			
+	"$AmbientOcclusion" "1"
+
+	"$halflambert" "1"
+	"$nodecal" "1"
+
+	
+	"$RaytraceSphere" "1"				
+	"$SphereTexkillCombo" "0"			
+
+
+}
