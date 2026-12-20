@@ -1,0 +1,9 @@
+{"status": "failed", "error": "OSError [Errno 18] Invalid cross-device link: '/home/user/projects/civil_service/female_fix05/SHORT_BASE_V10_PERSISTENT_INPUTS.tar.xz' -> '/var/tmp/gr_female_fix05_v10_github/repo/projects/civil_service/female_fix05_full_sources/rework_short_hair_v10/FOCUSED_EDITABLE_INPUTS_SHORT_HAIR_V10.tar.xz'"}
+Traceback (most recent call last):
+  File "/home/user/projects/civil_service/female_fix05/publish_short_hair_v10_github.py", line 43, in <module>
+    cp(P/'SHORT_BASE_V10_PERSISTENT_INPUTS.tar.xz',dest/'FOCUSED_EDITABLE_INPUTS_SHORT_HAIR_V10.tar.xz');(dest/'.gitattributes').write_text('*.zip filter=lfs diff=lfs merge=lfs -text\n*.jpg filter=lfs diff=lfs merge=lfs -text\n*.jpeg filter=lfs diff=lfs merge=lfs -text\n*.pdf filter=lfs diff=lfs merge=lfs -text\n*.png filter=lfs diff=lfs merge=lfs -text\n*.xz filter=lfs diff=lfs merge=lfs -text\n')
+    ~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/projects/civil_service/female_fix05/publish_short_hair_v10_github.py", line 21, in cp
+    if src.suffix.lower() in BIN_SUFFIX:os.link(src,dst)
+                                        ~~~~~~~^^^^^^^^^
+OSError: [Errno 18] Invalid cross-device link: '/home/user/projects/civil_service/female_fix05/SHORT_BASE_V10_PERSISTENT_INPUTS.tar.xz' -> '/var/tmp/gr_female_fix05_v10_github/repo/projects/civil_service/female_fix05_full_sources/rework_short_hair_v10/FOCUSED_EDITABLE_INPUTS_SHORT_HAIR_V10.tar.xz'
