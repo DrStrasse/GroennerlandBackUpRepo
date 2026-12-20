@@ -1,0 +1,80 @@
+{
+  "status": "FOCUSED_EDITABLE_INPUTS_NOT_FINAL_USER_ADDON_DELIVERY",
+  "approved_models": [
+    "female_hawke",
+    "female_wraith"
+  ],
+  "base_publication": "9db453fe8fd081ba97299338f5aee3564ca919cd",
+  "files": [
+    {
+      "file": "modelsrc/female_hawke/common/fix05_short_hair_base.smd",
+      "bytes": 2005002,
+      "sha256": "3d03052934f659f97464fc671cc6432e21cd258173ec4423e3fd955073a30ded"
+    },
+    {
+      "file": "female_hawke_v10_short_base_diffuse.png",
+      "bytes": 1096263,
+      "sha256": "694386685f5e451f489dc78d60e8858339c7e34cfd6d427c7459a132c9505bc3"
+    },
+    {
+      "file": "female_hawke_v10_short_base_normal.png",
+      "bytes": 240282,
+      "sha256": "392ffeed0e90c9814a74ecb26a2c7a820d7efe4d639e53986f9ebc84fae7ff40"
+    },
+    {
+      "file": "addon/materials/models/gr/female_fix05/short_base_v10/female_hawke_v10_short_base.vmt",
+      "bytes": 310,
+      "sha256": "ea06edd9e0ff20936018658f89eeca701000d7d65a16982ad476d35591df3f08"
+    },
+    {
+      "file": "modelsrc/female_wraith/common/fix05_short_hair_base.smd",
+      "bytes": 2022604,
+      "sha256": "6264864ad5f1193abecb0ee8bca8ac7cd6b280b8fdc1827a08b1c5e9eccef808"
+    },
+    {
+      "file": "female_wraith_v10_short_base_diffuse.png",
+      "bytes": 1236049,
+      "sha256": "4915be1fe7486a48ac3243f4a7c17020fb2b300f3fc61b554a52aeaa0c311811"
+    },
+    {
+      "file": "female_wraith_v10_short_base_normal.png",
+      "bytes": 148238,
+      "sha256": "810dbf1a41a64976439a38270e13da221005ba97bdd21f681ec4a135f8b20c0d"
+    },
+    {
+      "file": "addon/materials/models/gr/female_fix05/short_base_v10/female_wraith_v10_short_base.vmt",
+      "bytes": 312,
+      "sha256": "75903ed543180776e2ea359a2e1e819135444c570df53e421b1a4f98c505f4e7"
+    },
+    {
+      "file": "native_hat_sparse_point_patches.json",
+      "sha256": "10eb012a5d2087af5afbe36fd811097627f06632fcc2b571112a460b5bf8ecf8",
+      "bytes": 1024885
+    }
+  ],
+  "derived_VTF_files": [
+    {
+      "file": "addon/materials/models/gr/female_fix05/short_base_v10/female_hawke_v10_short_base.vtf",
+      "bytes": 11184892,
+      "sha256": "afe5afd1410ad9f04b0ef03574d76ec5be031c083e8fa0f1afec0a0c86f50bfd"
+    },
+    {
+      "file": "addon/materials/models/gr/female_fix05/short_base_v10/female_hawke_v10_short_base_n.vtf",
+      "bytes": 2796284,
+      "sha256": "d0f976e2f222706a170304dac22b65e9d0fe2b065573d14799d97b40bce85f9d"
+    },
+    {
+      "file": "addon/materials/models/gr/female_fix05/short_base_v10/female_wraith_v10_short_base.vtf",
+      "bytes": 11184892,
+      "sha256": "095bcb14074e14a3f4f4372e03d139a7687f4fe58354cc478359e7c5d02c3cd3"
+    },
+    {
+      "file": "addon/materials/models/gr/female_fix05/short_base_v10/female_wraith_v10_short_base_n.vtf",
+      "bytes": 2796284,
+      "sha256": "86f9ff858d3147ba6cc78bb0ad2a084a5a53f885db5f1891d1a0e7d6bf22dba3"
+    }
+  ],
+  "source_geometry": "V10c continuous radial sheet + preserved weighted lower-density cranial closure",
+  "normal_bake": "Native strand normals transformed into the new spherical tangent frames; subtle micro-fibre finish",
+  "originals_belts_holsters_external_hair_unchanged": true
+}

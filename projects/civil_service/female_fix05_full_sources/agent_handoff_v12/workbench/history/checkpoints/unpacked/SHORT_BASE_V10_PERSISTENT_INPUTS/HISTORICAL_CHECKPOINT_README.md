@@ -1,0 +1,2 @@
+# Historical checkpoint — NOT CURRENT PACK
+These editable inputs are retained for development/recovery only. Some include rejected Wraith or smooth-cap work. Wraith is EXCLUDED from the current roster. Never copy this tree over source_current or run its old installers blindly. Root AGENTS.md and CURRENT_STATE.md take precedence for current project membership. Private auth configuration, if present in original logs, has been redacted.
