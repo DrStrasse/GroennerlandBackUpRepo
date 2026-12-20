@@ -1,0 +1,400 @@
+{
+  "model": "female_04",
+  "department": "gestapo",
+  "qc": "modelsrc/female_04/gestapo/civil_service_female_04_gestapo.qc",
+  "mdl": "gr/uniform_fix05/gestapo/female_04.mdl",
+  "bodygroups": [
+    {
+      "name": "Hair",
+      "states": [
+        {
+          "index": 0,
+          "file": "native_f04_hair.smd",
+          "label": "native_f04_hair.smd"
+        },
+        {
+          "index": 1,
+          "file": null,
+          "label": null
+        },
+        {
+          "index": 2,
+          "file": null,
+          "label": null
+        },
+        {
+          "index": 3,
+          "file": null,
+          "label": null
+        },
+        {
+          "index": 4,
+          "file": "fix05_hair_hat1.smd",
+          "label": "Original hairstyle fitted for separate headwear copy 4"
+        },
+        {
+          "index": 5,
+          "file": "fix05_hair_hat2.smd",
+          "label": "Original hairstyle fitted for separate headwear copy 5"
+        },
+        {
+          "index": 6,
+          "file": "fix05_hair_hat3.smd",
+          "label": "Original hairstyle fitted for separate headwear copy 6"
+        }
+      ]
+    },
+    {
+      "name": "Headset",
+      "states": [
+        {
+          "index": 0,
+          "file": null,
+          "label": null
+        },
+        {
+          "index": 1,
+          "file": "native_f04_headset_in.smd",
+          "label": "native_f04_headset_in.smd"
+        },
+        {
+          "index": 2,
+          "file": "native_f04_headset_out.smd",
+          "label": "native_f04_headset_out.smd"
+        },
+        {
+          "index": 3,
+          "file": "native_f04_headset_holo.smd",
+          "label": "native_f04_headset_holo.smd"
+        }
+      ]
+    },
+    {
+      "name": "Pants",
+      "states": [
+        {
+          "index": 0,
+          "file": "native_f_skirt_pumps.smd",
+          "label": "native_f_skirt_pumps.smd"
+        },
+        {
+          "index": 1,
+          "file": "native_f_skirt_boots.smd",
+          "label": "native_f_skirt_boots.smd"
+        },
+        {
+          "index": 2,
+          "file": "native_f_pants_in_boots.smd",
+          "label": "native_f_pants_in_boots.smd"
+        },
+        {
+          "index": 3,
+          "file": "native_f_pants.smd",
+          "label": "native_f_pants.smd"
+        }
+      ]
+    },
+    {
+      "name": "Epaulettes",
+      "states": [
+        {
+          "index": 0,
+          "file": "project_f_rank_00.smd",
+          "label": "actual_project_grade_00"
+        },
+        {
+          "index": 1,
+          "file": "project_f_rank_01.smd",
+          "label": "actual_project_grade_01"
+        },
+        {
+          "index": 2,
+          "file": "project_f_rank_02.smd",
+          "label": "actual_project_grade_02"
+        },
+        {
+          "index": 3,
+          "file": "project_f_rank_03.smd",
+          "label": "actual_project_grade_03"
+        },
+        {
+          "index": 4,
+          "file": "project_f_rank_04.smd",
+          "label": "actual_project_grade_04"
+        },
+        {
+          "index": 5,
+          "file": "project_f_rank_05.smd",
+          "label": "actual_project_grade_05"
+        },
+        {
+          "index": 6,
+          "file": "project_f_rank_06.smd",
+          "label": "actual_project_grade_06"
+        },
+        {
+          "index": 7,
+          "file": "project_f_rank_07.smd",
+          "label": "actual_project_grade_07"
+        },
+        {
+          "index": 8,
+          "file": "project_f_rank_08.smd",
+          "label": "actual_project_grade_08"
+        },
+        {
+          "index": 9,
+          "file": "project_f_rank_09.smd",
+          "label": "actual_project_grade_09_same_project_star_detail_restored"
+        },
+        {
+          "index": 10,
+          "file": "project_f_rank_10.smd",
+          "label": "actual_project_grade_10_same_project_star_detail_restored"
+        },
+        {
+          "index": 11,
+          "file": "project_f_rank_11.smd",
+          "label": "actual_project_grade_11_same_project_star_detail_restored"
+        },
+        {
+          "index": 12,
+          "file": "project_f_rank_12.smd",
+          "label": "actual_project_grade_12_same_project_star_detail_restored"
+        },
+        {
+          "index": 13,
+          "file": "project_f_rank_13.smd",
+          "label": "actual_project_grade_13"
+        },
+        {
+          "index": 14,
+          "file": "project_f_rank_14.smd",
+          "label": "actual_project_grade_14"
+        },
+        {
+          "index": 15,
+          "file": "project_f_rank_15.smd",
+          "label": "actual_project_grade_15"
+        },
+        {
+          "index": 16,
+          "file": "project_f_rank_16.smd",
+          "label": "actual_project_grade_16"
+        },
+        {
+          "index": 17,
+          "file": null,
+          "label": "none"
+        },
+        {
+          "index": 18,
+          "file": "rank_approved_V04_blank.smd",
+          "label": "approved clean blank"
+        }
+      ]
+    },
+    {
+      "name": "Ribbons",
+      "states": [
+        {
+          "index": 0,
+          "file": "native_f_ribbons_2.smd",
+          "label": "native_f_ribbons_2.smd"
+        },
+        {
+          "index": 1,
+          "file": "native_f_ribbons_big_2.smd",
+          "label": "native_f_ribbons_big_2.smd"
+        },
+        {
+          "index": 2,
+          "file": null,
+          "label": null
+        }
+      ]
+    },
+    {
+      "name": "Collar",
+      "states": [
+        {
+          "index": 0,
+          "file": null,
+          "label": "none_collar_badges_removed_FIX05"
+        }
+      ]
+    },
+    {
+      "name": "hands",
+      "states": [
+        {
+          "index": 0,
+          "file": "native_f_hands.smd",
+          "label": "native_f_hands.smd"
+        },
+        {
+          "index": 1,
+          "file": "native_f_hands_gloves.smd",
+          "label": "native_f_hands_gloves.smd"
+        },
+        {
+          "index": 2,
+          "file": "hands_approved_V04_gloves.smd",
+          "label": "approved_V04_gloves"
+        }
+      ]
+    },
+    {
+      "name": "Tunic",
+      "states": [
+        {
+          "index": 0,
+          "file": "upper_long.smd",
+          "label": "upper_long.smd"
+        }
+      ]
+    },
+    {
+      "name": "headwear",
+      "states": [
+        {
+          "index": 0,
+          "file": null,
+          "label": "none"
+        },
+        {
+          "index": 1,
+          "file": "hat_peaked.smd",
+          "label": "hat_peaked / native bare-or-integrated head"
+        },
+        {
+          "index": 2,
+          "file": "hat_cap.smd",
+          "label": "hat_cap / native bare-or-integrated head"
+        },
+        {
+          "index": 3,
+          "file": "hat_beret.smd",
+          "label": "hat_beret / native bare-or-integrated head"
+        },
+        {
+          "index": 4,
+          "file": "hat_peaked_hair.smd",
+          "label": "hat_peaked / external-hair copy"
+        },
+        {
+          "index": 5,
+          "file": "hat_cap_hair.smd",
+          "label": "hat_cap / external-hair copy"
+        },
+        {
+          "index": 6,
+          "file": "hat_beret_hair.smd",
+          "label": "hat_beret / external-hair copy"
+        }
+      ]
+    },
+    {
+      "name": "glasses",
+      "states": [
+        {
+          "index": 0,
+          "file": null,
+          "label": "none"
+        },
+        {
+          "index": 1,
+          "file": "../common/gl_oval.smd",
+          "label": "oval_fitted_Head1"
+        },
+        {
+          "index": 2,
+          "file": "../common/gl_round.smd",
+          "label": "round_fitted_Head1"
+        },
+        {
+          "index": 3,
+          "file": "../common/gl_dark.smd",
+          "label": "dark_fitted_Head1"
+        }
+      ]
+    },
+    {
+      "name": "belt",
+      "states": [
+        {
+          "index": 0,
+          "file": null,
+          "label": null
+        },
+        {
+          "index": 1,
+          "file": "belt.smd",
+          "label": "belt.smd"
+        }
+      ]
+    },
+    {
+      "name": "holster",
+      "states": [
+        {
+          "index": 0,
+          "file": null,
+          "label": null
+        },
+        {
+          "index": 1,
+          "file": "../common/holster_A.smd",
+          "label": "../common/holster_A.smd"
+        },
+        {
+          "index": 2,
+          "file": "../common/holster_B.smd",
+          "label": "../common/holster_B.smd"
+        },
+        {
+          "index": 3,
+          "file": "../common/holster_C.smd",
+          "label": "../common/holster_C.smd"
+        }
+      ]
+    },
+    {
+      "name": "armband",
+      "states": [
+        {
+          "index": 0,
+          "file": null,
+          "label": "none"
+        },
+        {
+          "index": 1,
+          "file": "armband.smd",
+          "label": "gestapo_original_tall"
+        }
+      ]
+    }
+  ],
+  "default_recommended": {
+    "Hair": 0,
+    "Headset": 0,
+    "Pants": 3,
+    "Epaulettes": 0,
+    "Ribbons": 2,
+    "Collar": 0,
+    "hands": 2,
+    "Tunic": 0,
+    "headwear": 0,
+    "glasses": 0,
+    "belt": 0,
+    "holster": 0,
+    "armband": 1
+  },
+  "department_hat_skin": 0,
+  "raw_independent_combinations": 8580096,
+  "notes": [
+    "Female group names/order and native 4-state Pants/variable Epaulettes retained. Hair states retain hair only; approved headwear is a separate switch. Added eyewear is fitted by rigid native Head1, not claimed as original female asset."
+  ],
+  "native_compiled": false,
+  "fix05_stage": "DUAL_HEADWEAR_REWORK_SOURCE_CANDIDATE_REVIEW_PENDING"
+}
