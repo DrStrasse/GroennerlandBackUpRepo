@@ -1,0 +1,14 @@
+"VertexLitGeneric"
+{
+	$basetexture "Models\LT_C\sci_fi\humans\Fang\fang_hair" //LT_C's alternate skin
+	$bumpmap "Models\LT_C\sci_fi\humans\Fang\fang_hair_normal"
+	$ambientocclusion 0
+	$translucent 1
+	
+	$phong 1
+	$phongboost	1
+	$phongexponent 0.5
+	$phongtint "[0.33 0.33 0.28]"
+	$phongfresnelranges	"[0.3 0.2 0.35]"
+	$phongwarptexture "models\lt_c\sci_fi\humans\shared\phongwarp_hair"
+}
