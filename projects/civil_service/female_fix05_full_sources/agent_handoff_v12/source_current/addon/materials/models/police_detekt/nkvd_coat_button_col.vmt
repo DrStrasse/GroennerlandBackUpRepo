@@ -1,0 +1,15 @@
+VertexLitGeneric
+{
+	$basetexture "models\police_detekt\nkvd_coat_button_col"
+	$bumpmap "models\police_detekt\nkvd_coat_button_nml"
+
+	$envmap "env_cubemap"
+	$normalmapalphaenvmapmask 1
+
+	$phong 1
+	$phongfresnelranges "[0.5 0.75 1]"
+	$phongexponent 4
+	$phongboost 100
+
+	$color2 "[0.81 0.81 0.81]"
+}
