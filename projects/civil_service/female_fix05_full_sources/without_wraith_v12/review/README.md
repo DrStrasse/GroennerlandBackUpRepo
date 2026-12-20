@@ -1,0 +1,2 @@
+# Current10-character distribution
+CURRENT_ROSTER.csv is authoritative:10 retained characters, six departments each,60 QC. Mixed historical reviews containing the excluded character are NOT included. history_retained_individuals contains only previously generated per-character images with retained-character file names. These are historical seating evidence, not a new all-owner visual or game acceptance. All older full reviews remain in prior GitHub publications.
