@@ -367,11 +367,38 @@ def lathe(profile, segments=24, center=(0.0, 0.0, 0.0), caps=True, smooth=True):
     return tris
 
 
+def _unit(v):
+    ln = math.sqrt(sum(c * c for c in v)) or 1.0
+    return [c / ln for c in v]
+
+
+def _rotate_between(a, b, vec):
+    """Повернуть `vec` тем же минимальным поворотом, что переводит a → b.
+
+    Нужен для параллельного переноса кадра при свипе трубы: наивный выбор
+    опорной оси «перещёлкивал» кадр на ±90° в точках, где касательная совпадала
+    с осью, и на кольцах (люверсы, обручи) появлялся разрыв-«зажим».
+    """
+    ax = [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]]
+    sina = math.sqrt(sum(c * c for c in ax))
+    cosa = sum(a[k] * b[k] for k in range(3))
+    if sina < 1e-9:
+        return list(vec)
+    k = [c / sina for c in ax]
+    kv = [k[1] * vec[2] - k[2] * vec[1], k[2] * vec[0] - k[0] * vec[2],
+          k[0] * vec[1] - k[1] * vec[0]]
+    kd = sum(k[i] * vec[i] for i in range(3))
+    return [vec[i] * cosa + kv[i] * sina + k[i] * kd * (1.0 - cosa) for i in range(3)]
+
+
 def tube(points, radius, segments=8, caps=True, taper=1.0):
-    """Round tube swept along a polyline (cables, gooseneck, rim rods)."""
+    """Round tube swept along a polyline (cables, gooseneck, rim rods).
+
+    Кадр сечения переносится параллельно вдоль пути (см. `_rotate_between`),
+    поэтому кольца и дуги смыкаются без разрывов и без скрутки.
+    """
     pts = [tuple(p) for p in points]
-    rings = []
-    up_ref = (0.0, 0.0, 1.0)
+    tans = []
     for i, p in enumerate(pts):
         if i == 0:
             t = [pts[1][k] - p[k] for k in range(3)]
@@ -379,13 +406,18 @@ def tube(points, radius, segments=8, caps=True, taper=1.0):
             t = [p[k] - pts[-2][k] for k in range(3)]
         else:
             t = [pts[i + 1][k] - pts[i - 1][k] for k in range(3)]
-        ln = math.sqrt(sum(c * c for c in t)) or 1.0
-        t = [c / ln for c in t]
-        ref = up_ref if abs(t[2]) < 0.92 else (1.0, 0.0, 0.0)
-        u = [t[1] * ref[2] - t[2] * ref[1], t[2] * ref[0] - t[0] * ref[2],
-             t[0] * ref[1] - t[1] * ref[0]]
-        ln = math.sqrt(sum(c * c for c in u)) or 1.0
-        u = [c / ln for c in u]
+        tans.append(_unit(t))
+    t0 = tans[0]
+    ref = (0.0, 0.0, 1.0) if abs(t0[2]) < 0.92 else (1.0, 0.0, 0.0)
+    u = _unit([t0[1] * ref[2] - t0[2] * ref[1], t0[2] * ref[0] - t0[0] * ref[2],
+               t0[0] * ref[1] - t0[1] * ref[0]])
+    rings = []
+    for i, p in enumerate(pts):
+        t = tans[i]
+        if i:
+            u = _rotate_between(tans[i - 1], t, u)
+            d = sum(u[k] * t[k] for k in range(3))
+            u = _unit([u[k] - t[k] * d for k in range(3)])
         v = [t[1] * u[2] - t[2] * u[1], t[2] * u[0] - t[0] * u[2], t[0] * u[1] - t[1] * u[0]]
         rr = radius * (1.0 + (taper - 1.0) * i / max(1, len(pts) - 1))
         ring = []

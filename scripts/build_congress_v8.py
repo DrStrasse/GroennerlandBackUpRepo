@@ -1,0 +1,887 @@
+#!/usr/bin/env python3
+"""Пропы съезда v8: флаги, баннеры, награды и символика — новая конструкция.
+
+Что переделано по сравнению с v7:
+
+* **Флаги и баннеры** — не «плоскость на палке». Полотнище строится как
+  параметрическая поверхность с волной и провисом и аналитическими нормалями
+  (`grid_surface_smooth`), кромки подшиты, низ и бока — бахрома из отдельных
+  нитей, по верхнему краю — люверсы, полотнище висит на кольцах, у древка —
+  наконечник, фал, кнехт и кисти. Древко точится (`lathe`), а не «цилиндр».
+* **Символика** — герб (щит с шестернёй, мечом и глобусом, лавровый венец,
+  подвес на двух кольцах), награды трёх степеней (колодка-пятиугольник,
+  подвесное кольцо, диск с бортиком и рельефом), колодка на три ленты,
+  орденская звезда на восемь лучей, кокарда, нагрудный знак.
+* **Атрибутика** — штандарт с бахромой и кистями, вымпел на коротком древке.
+
+Микрофоны, трибуна, алфавит и лозунг **перенесены из v7 без изменений**
+(`--carry <v7 modelsrc>`): их геометрия принята, шарнир микрофона только что
+переделан, и пересобирать его заново значило бы рисковать регрессом.
+Материалы всей группы (включая микрофонные) собираются заново слоем
+`scripts/congress_surface_v8.py`.
+
+    python3 scripts/build_congress_v8.py --out /tmp/cgv8 --carry /tmp/v7/gr_congress_props_v7/modelsrc
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import math
+import os
+import shutil
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+
+import build_props as bp                                        # noqa: E402
+from build_props import (box, cylinder, frame, grid_surface_smooth,  # noqa: E402
+                         lathe, plate, quad, sphere, transform, tri, tube)
+
+PACK = "gr_congress_props_v8"
+LIBDIR = "congress"
+CDMAT = f"models/gr/props/{LIBDIR}/"
+SMOOTH = 40.0
+
+
+# --------------------------------------------------------------------------- #
+# сборка
+# --------------------------------------------------------------------------- #
+
+def smooth(tris, angle=SMOOTH):
+    return bp.smooth_normals(tris, angle)
+
+
+def scale_all(groups, k):
+    """Равномерно уменьшить/увеличить набор деталей (награды делаются «в размер»)."""
+    out = {}
+    for mat, tris in groups.items():
+        new = []
+        for a, b, c, ua, ub, uc, n in tris:
+            new.append((tuple(v * k for v in a), tuple(v * k for v in b),
+                        tuple(v * k for v in c), ua, ub, uc, n))
+        out[mat] = new
+    return out
+
+
+def torus(r, minor, segments=24, arc=(0.0, 360.0), center=(0.0, 0.0, 0.0), plane="xy"):
+    """Кольцо-тор в плоскости xy/xz/yz (люверсы, подвесы, обручи)."""
+    a0, a1 = arc
+    n = max(6, segments)
+    pts = []
+    for i in range(n + 1):
+        a = math.radians(a0 + (a1 - a0) * i / n)
+        rr, zz = r * math.cos(a), r * math.sin(a)
+        if plane == "xy":
+            pts.append((center[0] + rr, center[1] + zz, center[2]))
+        elif plane == "xz":
+            pts.append((center[0] + rr, center[1], center[2] + zz))
+        else:
+            pts.append((center[0], center[1] + rr, center[2] + zz))
+    closed = abs((a1 - a0) - 360.0) < 1e-6
+    if closed:
+        pts = pts[:-1]
+        return smooth(tube(pts + [pts[0]], minor, segments=8, caps=False))
+    return smooth(tube(pts, minor, segments=8, caps=False))
+
+
+def tassel(height=2.2, r=0.42, center=(0.0, 0.0, 0.0), mat_gold="gr_gold"):
+    """Кисть: головка, шейка, юбка из зубцов."""
+    out = {}
+    head = lathe([(0.0, height), (r * 0.55, height), (r * 0.75, height * 0.86),
+                  (r * 0.7, height * 0.7), (0.0, height * 0.7)], segments=16,
+                 center=center)
+    out[mat_gold] = smooth(head)
+    skirt = []
+    for i in range(10):
+        a = 360.0 * i / 10.0
+        cx = center[0] + r * 0.55 * math.cos(math.radians(a))
+        cy = center[1] + r * 0.55 * math.sin(math.radians(a))
+        skirt += cylinder(0.055, height * 0.68, (cx, cy, center[2] + height * 0.36),
+                          segments=5, caps=False)
+    out["gr_cloth_deep"] = skirt
+    return out
+
+
+def fringe_line(a, b, n, length=0.62, r=0.035, mat="gr_fringe"):
+    """Бахрома: ряд нитей от точки a к точке b, свисающих вниз."""
+    tris = []
+    for i in range(n):
+        t = (i + 0.5) / n
+        x = a[0] + (b[0] - a[0]) * t
+        y = a[1] + (b[1] - a[1]) * t
+        z = a[2] + (b[2] - a[2]) * t
+        tris += cylinder(r, length, (x, y, z - length / 2), segments=4, caps=False)
+    return tris
+
+
+def hanging_cloth(width, height, origin, folds=2.0, amp=1.1, sag=0.0, droop=0.0,
+                  nu=26, nv=12, phase=0.6, edge_wave=0.35, plane="yz"):
+    """Полотнище: волна по ширине, провис, опущенный свободный край.
+
+    `plane="yz"` — полотнище висит вдоль +Y и вниз (−Z), волна уходит в X
+    (флаг на древке, баннер на стене). UV — по всему полотнищу.
+    """
+    ox, oy, oz = origin
+
+    def fn(u, v):
+        grow = 0.25 + 0.75 * u                      # у древка складок меньше
+        wave = amp * math.sin(2 * math.pi * folds * u + phase) * grow
+        wave *= 0.35 + 0.65 * math.sin(math.pi * (0.06 + 0.9 * v))
+        x = ox + wave
+        y = oy + width * u
+        z = (oz - height * v
+             - sag * math.sin(math.pi * u) * (0.35 + 0.65 * v)
+             - droop * u * (1.0 - 0.25 * v))
+        if u > 1.0 - 1e-6:                          # кромка чуть заворачивается
+            x += edge_wave * amp
+        return ((x, y, z), (u, 1.0 - v))
+
+    if plane == "yz":
+        return grid_surface_smooth(fn, nu, nv)
+    raise SystemExit("поддерживается только plane='yz'")
+
+
+# --------------------------------------------------------------------------- #
+# модели
+# --------------------------------------------------------------------------- #
+
+def flag_desk():
+    """Настольный флаг 44 см: точёная база, древко, наконечник, полотнище."""
+    K = {}
+
+    def add(mat, tris):
+        K.setdefault(mat, []).extend(tris)
+
+    # --- точёная база ----------------------------------------------------- #
+    add("gr_wood_dark", smooth(lathe([(0.0, 0.0), (3.45, 0.0), (3.45, 0.22), (3.30, 0.30),
+                                      (3.30, 0.75), (2.95, 0.95), (1.55, 1.05),
+                                      (1.45, 1.35), (1.05, 1.45), (1.05, 1.70), (0.0, 1.70)],
+                                     segments=32)))
+    add("gr_brass", torus(3.34, 0.10, segments=40, center=(0.0, 0.0, 0.30)))
+    add("gr_brass", torus(1.16, 0.075, segments=32, center=(0.0, 0.0, 1.48)))
+    # три ножки-опоры, чтобы база читалась литой, а не «стакан»
+    for i in range(3):
+        a = 90.0 + 120.0 * i
+        cx, cy = 2.5 * math.cos(math.radians(a)), 2.5 * math.sin(math.radians(a))
+        add("gr_brass", smooth(cylinder(0.34, 0.5, (cx, cy, 0.25), segments=10)))
+    # --- древко ----------------------------------------------------------- #
+    add("gr_wood_dark", smooth(lathe([(0.0, 1.66), (0.34, 1.66), (0.34, 15.10),
+                                      (0.30, 15.55), (0.0, 15.55)], segments=20)))
+    add("gr_brass", smooth(cylinder(0.40, 0.55, (0.0, 0.0, 1.95), segments=20)))
+    # наконечник-пика
+    add("gr_gold", smooth(lathe([(0.0, 15.42), (0.30, 15.42), (0.42, 15.72), (0.30, 16.05),
+                                 (0.16, 16.45), (0.06, 16.85), (0.0, 17.30)], segments=20)))
+    add("gr_gold", smooth(sphere(0.36, (0.0, 0.0, 15.62), segments=16, rings=8)))
+    # --- полотнище -------------------------------------------------------- #
+    add("gr_flag", hanging_cloth(10.6, 7.1, (0.32, 0.0, 15.15), folds=1.8, amp=0.62,
+                                 sag=0.30, droop=0.55, nu=26, nv=12))
+    # подгиб по кромке (низ и свободный край) — тонкие валики
+    add("gr_flag", smooth(tube([(0.32, 0.0, 8.05 - 0.55), (0.32, 10.6, 8.05 - 0.55)],
+                              0.055, segments=6)))
+    add("gr_flag", smooth(tube([(0.32, 10.6, 8.05 - 0.55), (0.32, 10.4, 15.15)],
+                              0.055, segments=6)))
+    # бахрома по низу и свободному краю
+    add("gr_fringe", fringe_line((0.34, 0.15, 7.50), (0.34, 10.45, 7.50), 34, length=0.55))
+    add("gr_fringe", fringe_line((0.34, 10.5, 7.6), (0.34, 10.5, 14.6), 22, length=0.5))
+    # фал и кисть у наконечника
+    add("gr_gold", smooth(tube([(0.0, 0.45, 15.45), (0.0, 1.10, 15.05), (0.0, 1.45, 14.35)],
+                               0.055, segments=6)))
+    for mat, tris in tassel(1.5, 0.32, (0.0, 1.45, 12.85)).items():
+        add(mat, tris)
+    return K
+
+
+def flag_wall():
+    """Настенный флаг 234 × 117 см: штанга на двух кронштейнах, полотнище на кольцах."""
+    K = {}
+
+    def add(mat, tris):
+        K.setdefault(mat, []).extend(tris)
+
+    W, H = 92.0, 46.0
+    rod_z = 44.0
+    # --- кронштейны и штанга ---------------------------------------------- #
+    for sx in (-30.0, 30.0):
+        add("gr_steel", box((2.2, 3.0, 4.4), (-1.1, sx, rod_z), art_faces=("+x",)))
+        add("gr_steel", box((7.0, 1.6, 1.6), (-4.6, sx, rod_z)))
+        add("gr_black", smooth(cylinder(0.55, 0.5, (-7.9, sx, rod_z), segments=14)))
+    # штанга с шарами на концах (цилиндр повёрнут вдоль Y)
+    add("gr_gold", smooth(transform(cylinder(0.62, W + 6.0, (0.0, 0.0, 0.0), segments=18),
+                                    (-6.6, 0.0, rod_z), (90.0, 0.0, 0.0))))
+    for sy in (-(W / 2 + 3.4), (W / 2 + 3.4)):
+        add("gr_gold", smooth(sphere(1.05, (-6.6, sy, rod_z), segments=18, rings=9)))
+    # --- полотнище -------------------------------------------------------- #
+    add("gr_flag", hanging_cloth(W, H, (-7.1, -W / 2, rod_z - 1.0), folds=2.4, amp=0.85,
+                                 sag=1.15, droop=0.0, nu=40, nv=14))
+    # кольца по верхнему краю
+    for i in range(9):
+        u = (i + 0.5) / 9.0
+        y = -W / 2 + W * u
+        add("gr_brass", torus(0.85, 0.12, segments=16, center=(-7.1, y, rod_z - 0.75),
+                              plane="yz"))
+    # подгибы по кромкам
+    add("gr_flag", smooth(tube([(-7.1, -W / 2, rod_z - 1.0 - H), (-7.1, W / 2, rod_z - 1.0 - H)],
+                               0.10, segments=6)))
+    # бахрома по низу и бокам
+    add("gr_fringe", fringe_line((-7.0, -W / 2 + 0.4, rod_z - 1.0 - H),
+                                 (-7.0, W / 2 - 0.4, rod_z - 1.0 - H), 120, length=0.9))
+    add("gr_fringe", fringe_line((-7.0, -W / 2, rod_z - 1.4), (-7.0, -W / 2, rod_z - 1.0 - H),
+                                 50, length=0.8))
+    add("gr_fringe", fringe_line((-7.0, W / 2, rod_z - 1.4), (-7.0, W / 2, rod_z - 1.0 - H),
+                                 50, length=0.8))
+    # кисти по углам
+    for sy in (-W / 2 + 0.6, W / 2 - 0.6):
+        for mat, tris in tassel(2.6, 0.5, (-7.0, sy, rod_z - 1.4 - H - 2.6)).items():
+            add(mat, tris)
+    # шнур по нижнему краю
+    add("gr_gold", smooth(tube([(-7.0, -W / 2 + 0.6, rod_z - 1.2 - H + 0.2),
+                                (-7.0, W / 2 - 0.6, rod_z - 1.2 - H + 0.2)], 0.08, segments=6)))
+    return K
+
+
+def flag_mast():
+    """Мачта 6.2 м: литой пьедестал, точеное древко, шар, фал, кнехт, полотнище."""
+    K = {}
+
+    def add(mat, tris):
+        K.setdefault(mat, []).extend(tris)
+
+    # --- пьедестал -------------------------------------------------------- #
+    add("gr_steel", smooth(lathe([(0.0, 0.0), (9.0, 0.0), (9.0, 0.6), (8.2, 0.9),
+                                  (8.2, 2.2), (6.4, 3.0), (4.4, 3.2), (3.0, 3.6),
+                                  (2.4, 4.1), (0.0, 4.1)], segments=36)))
+    add("gr_brass", torus(8.3, 0.22, segments=48, center=(0.0, 0.0, 0.75)))
+    add("gr_brass", smooth(lathe([(0.0, 4.0), (2.5, 4.0), (2.7, 4.5), (2.1, 4.9), (0.0, 4.9)],
+                                 segments=28)))
+    for i in range(12):
+        a = 30.0 * i
+        cx, cy = 7.3 * math.cos(math.radians(a)), 7.3 * math.sin(math.radians(a))
+        add("gr_brass", smooth(cylinder(0.42, 0.28, (cx, cy, 0.75), segments=10)))
+    # --- древко ----------------------------------------------------------- #
+    add("gr_steel", smooth(lathe([(0.0, 4.6), (1.62, 4.6), (1.45, 14.0), (1.28, 120.0),
+                                  (1.12, 226.0), (0.0, 226.0)], segments=24)))
+    add("gr_brass", torus(1.5, 0.16, segments=32, center=(0.0, 0.0, 120.0)))
+    add("gr_brass", smooth(cylinder(1.62, 1.2, (0.0, 0.0, 4.9), segments=24)))
+    # шар с шипом
+    add("gr_gold", smooth(sphere(2.3, (0.0, 0.0, 228.4), segments=22, rings=11)))
+    add("gr_gold", smooth(lathe([(0.0, 230.5), (0.5, 230.5), (0.28, 234.0), (0.0, 236.5)],
+                                segments=16)))
+    # --- фал и кнехт ------------------------------------------------------ #
+    add("gr_gold", smooth(tube([(1.5, 0.0, 225.0), (2.1, 0.0, 150.0), (1.9, 0.0, 60.0),
+                                (2.0, 0.0, 22.0)], 0.07, segments=6)))
+    for i in range(2):
+        add("gr_brass", smooth(cylinder(0.30, 3.4, (1.9, 0.0, 20.0 - 1.2 * i), segments=10)))
+    # --- полотнище -------------------------------------------------------- #
+    add("gr_flag", hanging_cloth(84.0, 56.0, (1.95, 0.0, 222.0), folds=2.6, amp=2.6,
+                                 sag=1.6, droop=3.5, nu=44, nv=16))
+    add("gr_flag", smooth(tube([(1.95, 0.4, 166.0 - 3.4), (1.95, 83.4, 166.0 - 3.4)],
+                               0.12, segments=6)))
+    add("gr_fringe", fringe_line((2.0, 0.6, 166.6 - 3.4), (2.0, 83.2, 166.6 - 3.4), 150,
+                                 length=1.0))
+    return K
+
+
+def banner_wall():
+    """Стенной транспарант 163 × 320 см: штанга сверху, груз снизу, люверсы, кисти."""
+    K = {}
+
+    def add(mat, tris):
+        K.setdefault(mat, []).extend(tris)
+
+    W, H = 62.0, 118.0
+    top = 126.0
+    # штанга сверху + кронштейны
+    add("gr_gold", smooth(transform(cylinder(0.55, W + 5.0, (0.0, 0.0, 0.0), segments=18),
+                                    (0.0, 0.0, top), (90.0, 0.0, 0.0))))
+    for sy in (-(W / 2 + 2.6), (W / 2 + 2.6)):
+        add("gr_gold", smooth(sphere(0.95, (0.0, sy, top), segments=16, rings=8)))
+    for sx in (-24.0, 24.0):
+        add("gr_steel", box((2.0, 2.6, 4.0), (-1.0, sx, top), art_faces=("+x",)))
+        add("gr_steel", box((6.0, 1.4, 1.4), (-4.0, sx, top)))
+    # полотнище
+    add("gr_banner_tall", hanging_cloth(W, H, (-0.9, -W / 2, top - 0.8), folds=1.6,
+                                        amp=0.55, sag=0.9, droop=0.0, nu=28, nv=20))
+    for i in range(7):
+        u = (i + 0.5) / 7.0
+        add("gr_brass", torus(0.7, 0.10, segments=14, center=(-0.9, -W / 2 + W * u, top - 0.6),
+                              plane="yz"))
+    # боковые подгибы
+    for sy in (-W / 2 + 0.25, W / 2 - 0.25):
+        add("gr_banner_tall", smooth(tube([(-0.9, sy, top - 1.0), (-0.9, sy, top - 1.0 - H)],
+                                          0.09, segments=6)))
+    # груз снизу
+    add("gr_brass", smooth(transform(cylinder(0.32, W - 1.0, (0.0, 0.0, 0.0), segments=14),
+                                     (-0.9, 0.0, top - 1.0 - H + 0.4), (90.0, 0.0, 0.0))))
+    add("gr_fringe", fringe_line((-0.8, -W / 2 + 0.5, top - 1.0 - H),
+                                 (-0.8, W / 2 - 0.5, top - 1.0 - H), 90, length=0.85))
+    for sy in (-W / 2 + 0.8, W / 2 - 0.8):
+        for mat, tris in tassel(2.4, 0.46, (-0.8, sy, top - 1.2 - H - 2.4)).items():
+            add(mat, tris)
+    return K
+
+
+def banner_wide():
+    """Растяжка 508 × 127 см: две штанги, люверсы через 40 см, провис 2 см."""
+    K = {}
+
+    def add(mat, tris):
+        K.setdefault(mat, []).extend(tris)
+
+    W, H = 200.0, 50.0
+    top = 50.0
+    for z, r in ((top, 0.62), (0.0, 0.5)):
+        add("gr_gold", smooth(transform(cylinder(r, W + 6.0, (0.0, 0.0, 0.0), segments=18),
+                                        (-1.0, 0.0, z), (90.0, 0.0, 0.0))))
+        for sy in (-(W / 2 + 3.2), (W / 2 + 3.2)):
+            add("gr_gold", smooth(sphere(0.9, (-1.0, sy, z), segments=16, rings=8)))
+    for sx in (-60.0, 0.0, 60.0):
+        add("gr_steel", box((2.0, 2.6, 4.0), (-1.4, sx, top), art_faces=("+x",)))
+        add("gr_steel", box((6.0, 1.4, 1.4), (-4.4, sx, top)))
+        add("gr_steel", box((6.0, 1.4, 1.4), (-4.4, sx, 0.0)))
+    add("gr_banner_wide", hanging_cloth(W, H, (-1.2, -W / 2, top - 0.6), folds=1.2,
+                                        amp=0.45, sag=1.2, droop=0.0, nu=64, nv=14))
+    for i in range(11):
+        u = (i + 0.5) / 11.0
+        y = -W / 2 + W * u
+        add("gr_brass", torus(0.62, 0.09, segments=12, center=(-1.2, y, top - 0.45), plane="yz"))
+        add("gr_brass", torus(0.62, 0.09, segments=12, center=(-1.2, y, 0.45), plane="yz"))
+    return K
+
+
+# --- символика ------------------------------------------------------------- #
+
+def _gear_ring(r_out, r_in, thick, teeth=20, center=(0.0, 0.0, 0.0), mat="gr_gold"):
+    """Зубчатый венец: тело-тор + зубцы, размеры которых пропорциональны радиусу.
+
+    Раньше зубцы были фиксированного размера 1.05 юнита и на мелких наградах
+    (R≈0.8) превращались в «пилу» вокруг всей медали — теперь шаг и ширина
+    зубца считаются от длины окружности, а вылет — от толщины венца.
+    """
+    mid = (r_out + r_in) / 2.0
+    depth = max(0.30, min(1.20, mid * 0.20))          # глубина венца вдоль оси Y
+    radial = max(0.16, (r_out - r_in) * 0.85)          # вылет зубца
+    tangential = 2.0 * math.pi * r_out / teeth * 0.62  # ширина зубца по дуге
+    tris = smooth(torus(mid, max(0.10, (r_out - r_in) * 0.55), segments=max(24, teeth * 2),
+                        center=(center[0], center[1], center[2]), plane="xz"))
+    for i in range(teeth):
+        a = 360.0 * i / teeth
+        rr = mid + radial * 0.5
+        tris += transform(box((depth, radial, tangential), (0.0, 0.0, 0.0)),
+                          (center[0] + rr * math.cos(math.radians(a)), center[1],
+                           center[2] + rr * math.sin(math.radians(a))),
+                          (0.0, -a, 0.0))
+    return tris
+
+
+def gr_state_emblem():
+    """Герб: круглый щит, шестерня, глобус, меч, лавровый венец, подвес.
+
+    Щит стоит в плоскости XZ лицом в −Y (как и вся символика v8), низ — на нуле.
+    Слойность: чёрная плита → красная эмаль → золотой бортик → шестерня →
+    глобус → меч поверх → венец по нижней дуге.
+    """
+    K = {}
+
+    def add(mat, tris):
+        K.setdefault(mat, []).extend(tris)
+
+    R = 19.0
+    # плита и эмалевое поле (профильная z после поворота на +90 уходит в −y)
+    add("gr_black", smooth(transform(lathe([(0.0, -1.0), (R, -1.0), (R, 0.0), (0.0, 0.0)],
+                                          segments=56), (0.0, 0.0, 0.0), (90.0, 0.0, 0.0))))
+    add("gr_enamel_red", smooth(transform(lathe([(0.0, 0.0), (R, 0.0), (R, 0.55),
+                                                 (R - 0.9, 0.85), (0.0, 0.85)], segments=56),
+                                          (0.0, 0.0, 0.0), (90.0, 0.0, 0.0))))
+    add("gr_gold", smooth(torus(R - 0.32, 0.55, segments=56, center=(0.0, -0.30, 0.0),
+                                plane="xz")))
+    # шестерня: тело-обод + зубцы
+    add("gr_gold", smooth(torus(11.35, 1.15, segments=48, center=(0.0, -1.15, 0.0),
+                                plane="xz")))
+    for i in range(24):
+        a = 360.0 * i / 24.0
+        add("gr_gold", smooth(transform(box((1.15, 1.30, 1.70), (0.0, 0.0, 0.0)),
+                                        (12.55 * math.cos(math.radians(a)), -1.15,
+                                         12.55 * math.sin(math.radians(a))),
+                                        (0.0, -a, 0.0))))
+    # глобус в шестерне
+    add("gr_steel", smooth(sphere(3.55, (0.0, -1.20, 0.0), segments=24, rings=12)))
+    for plane in ("xy", "yz"):
+        add("gr_gold", smooth(torus(3.60, 0.16, segments=30, center=(0.0, -1.20, 0.0),
+                                    plane=plane)))
+    add("gr_gold", smooth(torus(3.60, 0.16, segments=30, center=(0.0, -1.20, 0.0),
+                                plane="xz")))
+    # меч: клинок выходит из-за глобуса сверху, рукоять — снизу (ничего не режет
+    # глобус: две отдельные части, как у настоящего рельефа в два слоя)
+    sw_y = -2.30
+    add("gr_gold", smooth(box((2.60, 0.62, 9.20), (0.0, sw_y, 8.20))))
+    add("gr_gold", smooth(box((1.90, 0.52, 2.10), (0.0, sw_y, 13.85))))
+    add("gr_gold", smooth(box((1.00, 0.44, 1.30), (0.0, sw_y, 15.55))))
+    add("gr_gold", smooth(box((0.42, 0.36, 1.40), (0.0, sw_y, 16.90))))
+    add("gr_brass", smooth(box((0.34, 0.30, 8.60), (0.0, sw_y - 0.30, 8.20))))
+    # чашка и перекрестье под глобусом
+    add("gr_gold", smooth(box((6.60, 0.95, 1.15), (0.0, sw_y, -4.15))))
+    add("gr_gold", smooth(box((2.60, 0.80, 0.55), (0.0, sw_y, -5.05))))
+    add("gr_brass", smooth(cylinder(0.80, 3.10, (0.0, sw_y, -6.60), segments=14)))
+    add("gr_gold", smooth(sphere(1.10, (0.0, sw_y, -8.75), segments=14, rings=7)))
+    # лавровый венец: две ветви по нижней дуге, лист под 40° к касательной
+    # Лавровый венец: ветви идут по нижней дуге навстречу друг другу.
+    # Бокс листа вытянут по +Z; поворот вокруг Y на φ переводит +Z в направление
+    # с полярным углом (90° − φ), а касательная в точке θ — это (θ + 90°),
+    # значит φ = −θ ∓ tilt: лист ложится по ветви и слегка «расходится» наружу.
+    for base, step, tilt in ((194.0, 7.6, 20.0), (346.0, -7.6, -20.0)):
+        for i in range(11):
+            th = math.radians(base + step * i)
+            rr = 16.3 - 0.045 * i
+            ln = 3.20 - 0.10 * i
+            leaf = transform(box((0.72, 0.34, ln), (0.0, 0.0, 0.0)),
+                             (rr * math.cos(th), -0.98, rr * math.sin(th)),
+                             (0.0, -(math.degrees(th) + tilt), 0.0))
+            add("gr_gold", smooth(leaf))
+    # подвес: два рым-болта над бортиком и кольца в них
+    for sx in (-7.2, 7.2):
+        add("gr_brass", smooth(cylinder(0.55, 1.30, (sx, 0.0, R + 0.20), segments=10)))
+        add("gr_brass", smooth(sphere(0.62, (sx, 0.0, R + 0.90), segments=12, rings=6)))
+        add("gr_brass", torus(1.10, 0.20, segments=18, center=(sx, 0.0, R + 1.95), plane="yz"))
+    # крепёж с тыла
+    for i in range(3):
+        a = math.radians(120.0 * i + 90.0)
+        add("gr_steel", smooth(transform(cylinder(0.45, 1.6, (0.0, 0.0, 0.0), segments=8),
+                                          ((R - 4.5) * math.cos(a), 1.4,
+                                           (R - 4.5) * math.sin(a)), (90.0, 0.0, 0.0))))
+    return K
+
+
+def _gear_disc(r, y_face, mat_field, mat_relief, teeth=14):
+    """Диск награды лицом в −Y: тело, бортик, шестерня, звезда, центр.
+
+    Конвенция та же, что у герба: профильная z после поворота на +90 вокруг X
+    уходит в −y, поэтому рельеф ставится на `y_face - смещение`.
+    """
+    K = {}
+
+    def add(mat, tris):
+        K.setdefault(mat, []).extend(tris)
+
+    add(mat_field, smooth(transform(lathe([(0.0, 0.0), (r, 0.0), (r, 0.34),
+                                           (r - 0.42, 0.52), (0.0, 0.52)], segments=40),
+                                    (0.0, y_face, 0.0), (90.0, 0.0, 0.0))))
+    add(mat_relief, smooth(torus(r - 0.26, 0.14, segments=40,
+                                 center=(0.0, y_face - 0.30, 0.0), plane="xz")))
+    add(mat_relief, _gear_ring(r * 0.60, r * 0.46, 0.30, teeth=teeth,
+                               center=(0.0, y_face - 0.40, 0.0)))
+    for i in range(5):
+        a = math.radians(90.0 + 72.0 * i)
+        ray = transform(box((0.24, 0.14, r * 0.40), (0.0, 0.0, 0.0)),
+                        (r * 0.26 * math.cos(a), y_face - 0.44, r * 0.26 * math.sin(a)),
+                        (0.0, 90.0 - math.degrees(a), 0.0))
+        add(mat_relief, ray)
+    add(mat_relief, smooth(sphere(r * 0.14, (0.0, y_face - 0.50, 0.0), segments=12, rings=6)))
+    return K
+
+
+def _medal(mat_field, mat_relief, mat_metal):
+    """Награда: колодка-пятиугольник, подвесное кольцо, диск. Лицом в −Y."""
+    K = {}
+
+    def add(mat, tris):
+        K.setdefault(mat, []).extend(tris)
+
+    w, th, top = 1.95, 0.18, 3.05
+    pts = [(-w / 2, top), (w / 2, top), (w / 2, top - 1.05),
+           (0.0, top - 1.75), (-w / 2, top - 1.05)]
+    for i in range(1, len(pts) - 1):
+        add("gr_silk_ribbon", tri((pts[0][0], 0.0, pts[0][1]), (pts[i][0], 0.0, pts[i][1]),
+                                  (pts[i + 1][0], 0.0, pts[i + 1][1]),
+                                  ((0.0, 1.0), (1.0, 1.0), (0.5, 0.0))))
+    for i in range(1, len(pts) - 1):
+        add("gr_cloth_deep", tri((pts[i + 1][0], -th, pts[i + 1][1]),
+                                 (pts[i][0], -th, pts[i][1]), (pts[0][0], -th, pts[0][1]),
+                                 ((0.0, 0.0), (1.0, 0.0), (0.5, 1.0))))
+    for i in range(len(pts)):
+        a, b = pts[i], pts[(i + 1) % len(pts)]
+        add("gr_cloth_deep", quad((a[0], 0.0, a[1]), (b[0], 0.0, b[1]),
+                                  (b[0], -th, b[1]), (a[0], -th, a[1]),
+                                  ((0.0, 0.0), (1.0, 0.0), (1.0, 1.0), (0.0, 1.0))))
+    add(mat_metal, smooth(box((w + 0.10, th + 0.05, 0.12), (0.0, -th / 2, top + 0.01))))
+    # подвесное кольцо под колодкой
+    add(mat_metal, smooth(torus(0.40, 0.10, segments=16, center=(0.0, -th / 2, top - 1.72),
+                                plane="xz")))
+    add(mat_metal, smooth(transform(cylinder(0.11, 0.50, (0.0, 0.0, 0.0), segments=8),
+                                    (0.0, -th / 2, top - 2.10), (0.0, 0.0, 0.0))))
+    # диск под кольцом
+    for mat, tris in _gear_disc(2.35, 0.0, mat_field, mat_relief).items():
+        add(mat, transform(tris, (0.0, 0.0, top - 4.85), (0.0, 0.0, 0.0)))
+    return K
+
+
+def gr_medal_gold():
+    return _medal("gr_enamel_red", "gr_gold", "gr_gold")
+
+
+def gr_medal_silver():
+    return _medal("gr_enamel_black", "gr_silver", "gr_silver")
+
+
+def gr_medal_bronze():
+    return _medal("gr_enamel_red", "gr_bronze", "gr_bronze")
+
+
+def gr_medal_bar():
+    """Колодка на три ленты лицом в −Y, с рамкой и булавкой."""
+    K = {}
+
+    def add(mat, tris):
+        K.setdefault(mat, []).extend(tris)
+
+    w, h, th = 4.8, 1.5, 0.34
+    add("gr_brass", box((w, th, h), (0.0, 0.0, h / 2), art_faces=("+x",)))
+    add("gr_brass", box((w + 0.14, th + 0.05, 0.10), (0.0, 0.0, h + 0.05)))
+    for i in range(3):
+        x = -w / 2 + w / 3 * (i + 0.5)
+        add("gr_silk_ribbon", box((w / 3 - 0.14, 0.10, h - 0.14), (x, -0.18, h / 2)))
+        add("gr_gold", box((w / 3 - 0.14, 0.05, 0.05), (x, -0.24, h / 2 + 0.24)))
+    # булавка вдоль X за колодкой
+    add("gr_steel", smooth(transform(cylinder(0.06, w - 0.4, (0.0, 0.0, 0.0), segments=6),
+                                     (0.0, th / 2 + 0.10, h * 0.55), (0.0, 90.0, 0.0))))
+    for sx in (-w / 2 + 0.5, w / 2 - 0.5):
+        add("gr_steel", smooth(transform(cylinder(0.07, 0.42, (0.0, 0.0, 0.0), segments=6),
+                                         (sx, th / 2 + 0.02, h * 0.55), (90.0, 0.0, 0.0))))
+    return K
+
+
+def gr_order_star():
+    """Орденская звезда лицом в −Y: 8 лучей в плоскости XZ, медальон, булавка."""
+    K = {}
+
+    def add(mat, tris):
+        K.setdefault(mat, []).extend(tris)
+
+    R = 4.2
+    for i in range(8):
+        a = 45.0 * i
+        ln = R if (i % 2 == 0) else R * 0.74
+        ray = transform(box((0.56, 0.56, ln), (0.0, 0.0, ln / 2 + 0.50)),
+                        (0.0, 0.0, 0.0), (0.0, 0.0, 45.0))
+        add("gr_silver", smooth(transform(ray, (0.0, 0.0, 0.0), (0.0, a, 0.0))))
+    add("gr_silver", smooth(transform(lathe([(0.0, 0.0), (1.95, 0.0), (1.95, 0.26),
+                                             (1.62, 0.40), (0.0, 0.40)], segments=32),
+                                      (0.0, 0.0, 0.0), (90.0, 0.0, 0.0))))
+    add("gr_enamel_red", smooth(transform(lathe([(0.0, 0.40), (1.62, 0.40), (1.56, 0.58),
+                                                 (0.0, 0.58)], segments=32),
+                                          (0.0, 0.0, 0.0), (90.0, 0.0, 0.0))))
+    add("gr_gold", _gear_ring(1.02, 0.78, 0.22, teeth=12, center=(0.0, -0.62, 0.0)))
+    add("gr_gold", smooth(sphere(0.30, (0.0, -0.70, 0.0), segments=12, rings=6)))
+    add("gr_steel", smooth(transform(cylinder(0.07, R * 1.5, (0.0, 0.0, 0.0), segments=6),
+                                     (0.0, 0.30, 0.0), (0.0, 90.0, 0.0))))
+    return K
+
+
+def gr_cockade():
+    """Кокарда лицом в −Y: никелевое тело, чёрная и красная эмаль, шестерня."""
+    K = {}
+
+    def add(mat, tris):
+        K.setdefault(mat, []).extend(tris)
+
+    R = 2.05
+    add("gr_nickel", smooth(transform(lathe([(0.0, 0.0), (R, 0.0), (R, 0.22),
+                                             (R - 0.32, 0.36), (0.0, 0.36)], segments=36),
+                                      (0.0, 0.0, 0.0), (90.0, 0.0, 0.0))))
+    add("gr_enamel_black", smooth(torus(R - 0.62, 0.30, segments=36,
+                                        center=(0.0, -0.24, 0.0), plane="xz")))
+    add("gr_enamel_red", smooth(transform(lathe([(0.0, 0.34), (R - 0.85, 0.34),
+                                                 (R - 0.9, 0.50), (0.0, 0.50)], segments=28),
+                                          (0.0, 0.0, 0.0), (90.0, 0.0, 0.0))))
+    add("gr_gold", _gear_ring(0.66, 0.46, 0.18, teeth=12, center=(0.0, -0.56, 0.0)))
+    add("gr_gold", smooth(sphere(0.22, (0.0, -0.62, 0.0), segments=12, rings=6)))
+    for sx in (-0.75, 0.75):
+        add("gr_steel", smooth(transform(cylinder(0.08, 0.55, (0.0, 0.0, 0.0), segments=6),
+                                         (sx, 0.10, 0.0), (90.0, 0.0, 0.0))))
+    return K
+
+
+def gr_badge_chest():
+    """Нагрудный знак: щит лицом в −Y, эмаль, шестерня со звездой, булавка с тыла."""
+    K = {}
+
+    def add(mat, tris):
+        K.setdefault(mat, []).extend(tris)
+
+    w, h, th = 2.5, 3.3, 0.42
+    shield = [(0.0, h), (w / 2, h * 0.72), (w / 2, h * 0.30), (0.0, 0.0),
+              (-w / 2, h * 0.30), (-w / 2, h * 0.72)]
+    # лицо — эмаль, тыл — латунь, между ними торец
+    for i in range(1, len(shield) - 1):
+        a, b, c = shield[0], shield[i], shield[i + 1]
+        add("gr_enamel_red", tri((a[0], 0.0, a[1]), (b[0], 0.0, b[1]), (c[0], 0.0, c[1]),
+                                 ((0.5, 1.0), (1.0, 0.6), (0.1, 0.6))))
+        add("gr_brass", tri((c[0], th, c[1]), (b[0], th, b[1]), (a[0], th, a[1]),
+                            ((0.1, 0.6), (1.0, 0.6), (0.5, 1.0))))
+    for i in range(len(shield)):
+        a, b = shield[i], shield[(i + 1) % len(shield)]
+        add("gr_brass", quad((a[0], 0.0, a[1]), (b[0], 0.0, b[1]),
+                             (b[0], th, b[1]), (a[0], th, a[1]),
+                             ((0.0, 0.0), (1.0, 0.0), (1.0, 1.0), (0.0, 1.0))))
+    # рельеф поверх эмали: шестерня, звезда, ободок
+    add("gr_gold", smooth(torus(0.98, 0.10, segments=28, center=(0.0, -0.04, h * 0.58),
+                                plane="xz")))
+    add("gr_gold", transform(_gear_ring(0.80, 0.58, 0.18, teeth=12, center=(0.0, 0.0, 0.0)),
+                             (0.0, -0.08, h * 0.58), (0.0, 0.0, 0.0)))
+    add("gr_gold", transform(_medal_star(0.40), (0.0, -0.14, h * 0.58), (0.0, 0.0, 0.0)))
+    # булавка с тыла
+    add("gr_steel", smooth(transform(cylinder(0.06, w - 0.3, (0.0, 0.0, 0.0), segments=6),
+                                     (0.0, th + 0.12, h * 0.55), (0.0, 90.0, 0.0))))
+    for sx in (-w / 2 + 0.45, w / 2 - 0.45):
+        add("gr_steel", smooth(transform(cylinder(0.07, 0.22, (0.0, 0.0, 0.0), segments=6),
+                                         (sx, th + 0.10, h * 0.55), (90.0, 0.0, 0.0))))
+    return K
+
+
+def _medal_star(scale=1.0, rays=5):
+    """Звезда: лучи ромбического сечения (квадрат, повёрнутый на 45° вокруг оси)."""
+    tris = []
+    for i in range(rays):
+        a = 90.0 + (360.0 / rays) * i
+        ln = 0.95 * scale
+        ray = transform(box((0.26 * scale, 0.26 * scale, ln), (0.0, 0.0, ln / 2 + 0.30 * scale)),
+                        (0.0, 0.0, 0.0), (0.0, 0.0, 45.0))
+        tris += transform(ray, (0.0, 0.0, 0.0), (0.0, -a, 0.0))
+    return tris
+
+
+def gr_standard():
+    """Штандарт: древко 2.8 м, пика, полотнище с бахромой, кисти, фал."""
+    K = {}
+
+    def add(mat, tris):
+        K.setdefault(mat, []).extend(tris)
+
+    # древко
+    add("gr_wood_dark", smooth(lathe([(0.0, 0.0), (0.85, 0.0), (0.80, 60.0), (0.68, 105.0),
+                                      (0.0, 105.0)], segments=20)))
+    add("gr_gold", smooth(lathe([(0.0, 2.6), (1.2, 2.6), (1.35, 3.2), (1.05, 3.9),
+                                 (0.0, 3.9)], segments=22)))
+    add("gr_gold", smooth(cylinder(0.95, 1.1, (0.0, 0.0, 104.4), segments=18)))
+    add("gr_gold", smooth(lathe([(0.0, 104.9), (0.55, 104.9), (0.42, 106.4), (0.12, 109.0),
+                                 (0.0, 111.0)], segments=16)))
+    # полотнище
+    W, H = 40.0, 40.0
+    add("gr_flag", hanging_cloth(W, H, (0.95, 0.0, 103.2), folds=1.7, amp=1.15,
+                                 sag=1.0, droop=1.2, nu=28, nv=16))
+    add("gr_fringe", fringe_line((1.0, 0.3, 62.0), (1.0, W - 0.3, 62.0), 70, length=0.85))
+    add("gr_fringe", fringe_line((1.0, W - 0.3, 62.4), (1.0, W - 0.3, 102.0), 44, length=0.8))
+    # кисти по углам
+    for sy in (0.7, W - 0.7):
+        for mat, tris in tassel(2.6, 0.5, (1.0, sy, 60.4 - 2.6)).items():
+            add(mat, tris)
+    # фал у древка
+    add("gr_gold", smooth(tube([(0.9, 0.0, 104.0), (1.4, 0.0, 70.0), (1.2, 0.0, 30.0)],
+                               0.06, segments=6)))
+    return K
+
+
+def gr_pennant():
+    """Вымпел: короткое древко с наконечником и треугольное полотнище."""
+    K = {}
+
+    def add(mat, tris):
+        K.setdefault(mat, []).extend(tris)
+
+    add("gr_wood_dark", smooth(lathe([(0.0, 0.0), (0.62, 0.0), (0.58, 50.0), (0.5, 62.0),
+                                      (0.0, 62.0)], segments=18)))
+    add("gr_brass", smooth(lathe([(0.0, 1.6), (0.95, 1.6), (1.05, 2.2), (0.8, 2.8),
+                                  (0.0, 2.8)], segments=20)))
+    add("gr_gold", smooth(sphere(0.72, (0.0, 0.0, 63.2), segments=16, rings=8)))
+    add("gr_gold", smooth(lathe([(0.0, 63.6), (0.4, 63.6), (0.2, 65.6), (0.0, 66.6)],
+                                segments=14)))
+
+    # треугольное полотнище свисает вдоль древка: ширина у обоймы 26, длина 34
+    W, L = 26.0, 34.0
+
+    def fn(u, v):
+        half = (1.0 - u) * W / 2
+        y = -half + 2 * half * v
+        wave = 0.55 * math.sin(2 * math.pi * 1.4 * u + 0.5) * (0.3 + 0.7 * u)
+        x = 0.75 + wave
+        z = 61.0 - u * L
+        return ((x, y, z), (u, v))
+
+    add("gr_flag", grid_surface_smooth(fn, 20, 8))
+    # обойма, которой полотнище крепится к древку
+    add("gr_brass", smooth(box((1.5, 1.0, 1.4), (0.55, 0.0, 60.4))))
+    return K
+
+
+# --------------------------------------------------------------------------- #
+# запись моделей
+# --------------------------------------------------------------------------- #
+
+def write_model(name, groups, out_root, surfaceprop="metal", mass=40,
+                note="", extra=(), ground=True, scale=1.0):
+    modelsrc = Path(out_root) / "modelsrc" / "gr" / "props" / name
+    modelsrc.mkdir(parents=True, exist_ok=True)
+    if ground:
+        zs = [p[2] for tris in groups.values() for tri in tris for p in tri[:3]]
+        zmin = min(zs)
+        if abs(zmin) > 1e-6:
+            for mat in list(groups):
+                groups[mat] = [((a[0], a[1], a[2] - zmin), (b[0], b[1], b[2] - zmin),
+                                (c[0], c[1], c[2] - zmin), ua, ub, uc, n)
+                               for a, b, c, ua, ub, uc, n in groups[mat]]
+
+    parts, written = [], []
+    for mat, tris in groups.items():
+        if not tris:
+            continue
+        fname = f"{name}_{mat.replace('gr_', '')}.smd"
+        (modelsrc / fname).write_text(bp.smd_text(tris, mat), encoding="utf-8", newline="\n")
+        parts.append((mat, fname))
+        written.append({"material": mat, "smd": fname, "triangles": len(tris)})
+
+    allp = [p for tris in groups.values() for tri in tris for p in tri[:3]]
+    lo = [min(p[i] for p in allp) for i in range(3)]
+    hi = [max(p[i] for p in allp) for i in range(3)]
+    centre = [(lo[i] + hi[i]) / 2 for i in range(3)]
+    size = [hi[i] - lo[i] for i in range(3)]
+    (modelsrc / "phys.smd").write_text(
+        bp.smd_text(box(size, centre, art_faces=()), f"{name}_phys"),
+        encoding="utf-8", newline="\n")
+    (modelsrc / "idle.smd").write_text(bp.smd_text([], f"{name}_idle"),
+                                       encoding="utf-8", newline="\n")
+
+    qc = bp.qc_text(name, f"gr/props/{name}/{name}.mdl", parts, CDMAT, surfaceprop,
+                    mass=mass, scale=scale, extra=extra)
+    (modelsrc / f"{name}.qc").write_text(qc, encoding="utf-8", newline="\n")
+    return {"name": name, "note": note, "parts": written,
+            "bbox_units": [round(s, 2) for s in size],
+            "bbox_cm": [round(s * 2.54, 1) for s in size],
+            "triangles": sum(w["triangles"] for w in written)}
+
+
+MODELS = [
+    ("flag_desk", flag_desk, "cloth", 8,
+     "настольный флаг 44 см: точёная база на трёх опорах, древко, пика, полотнище с волной, бахрома, кисть"),
+    ("flag_wall", flag_wall, "cloth", 14,
+     "настенный флаг 234 × 117 см: штанга на двух кронштейнах, кольца, полотнище с провисом, бахрома, кисти"),
+    ("flag_mast", flag_mast, "cloth", 60,
+     "мачта 6.2 м: литой пьедестал на 12 болтах, точеное древко, шар с шипом, фал, кнехт, полотнище 213 × 142 см"),
+    ("banner_wall", banner_wall, "cloth", 12,
+     "стенной транспарант 163 × 320 см: штанга, 7 люверсов, груз снизу, бахрома, кисти"),
+    ("banner_wide", banner_wide, "cloth", 16,
+     "растяжка 508 × 127 см: две штанги на трёх кронштейнах, 11 люверсов сверху и снизу, провис"),
+    ("gr_state_emblem", gr_state_emblem, "metal", 40,
+     "герб 100 см: эмалевый щит, шестерня, меч, глобус, лавровый венец, подвес на двух кольцах, тыльная плита"),
+    ("gr_medal_gold", lambda: scale_all(gr_medal_gold(), 0.50), "metal", 1,
+     "награда 1-й степени: шёлковая колодка, кольцо, диск с рельефом (шестерня + звезда)"),
+    ("gr_medal_silver", lambda: scale_all(gr_medal_silver(), 0.50), "metal", 1,
+     "награда 2-й степени: чёрная эмаль, серебро"),
+    ("gr_medal_bronze", lambda: scale_all(gr_medal_bronze(), 0.50), "metal", 1,
+     "награда 3-й степени: красная эмаль, бронза"),
+    ("gr_medal_bar", lambda: scale_all(gr_medal_bar(), 0.80), "metal", 1,
+     "колодка на три ленты с булавкой"),
+    ("gr_order_star", lambda: scale_all(gr_order_star(), 0.38), "metal", 2,
+     "орденская звезда: 8 лучей, эмалевый медальон, шестерня, булавка"),
+    ("gr_cockade", lambda: scale_all(gr_cockade(), 0.42), "metal", 1,
+     "кокарда: никель, чёрная и красная эмаль, шестерня, две ножки"),
+    ("gr_badge_chest", lambda: scale_all(gr_badge_chest(), 0.70), "metal", 1,
+     "нагрудный знак: щит с эмалью, рельеф, булавка"),
+    ("gr_standard", gr_standard, "cloth", 18,
+     "штандарт 2.8 м: древко, пика, полотнище 102 × 102 см с бахромой и кистями, фал"),
+    ("gr_pennant", gr_pennant, "cloth", 5,
+     "вымпел: древко 1.6 м, шар с шипом, треугольное полотнище 66 × 86 см"),
+]
+
+
+def carry(carry_src: Path, names, out_root: Path, report):
+    """Перенести готовые модели v7 без изменений (микрофоны, трибуна, алфавит)."""
+    dst_root = out_root / "modelsrc" / "gr" / "props"
+    carried = []
+    for name in names:
+        src = carry_src / name
+        if not src.is_dir():
+            print(f"[carry] нет {name} в {carry_src}")
+            continue
+        dst = dst_root / name
+        if dst.exists():
+            shutil.rmtree(dst)
+        shutil.copytree(src, dst)
+        tris = 0
+        for smd in dst.glob("*.smd"):
+            if smd.name in ("phys.smd", "idle.smd"):
+                continue
+            with open(smd, encoding="utf-8", errors="replace") as fh:
+                in_tri = False
+                for line in fh:
+                    s = line.strip()
+                    if s == "triangles":
+                        in_tri = True
+                        continue
+                    if s == "end":
+                        in_tri = False
+                        continue
+                    if in_tri and s and len(s.split()) == 9:
+                        tris += 1 / 3
+            tris = int(round(tris))
+        carried.append(name)
+        report.append({"name": name, "note": "перенесено из v7 без изменений",
+                       "triangles": int(tris)})
+    return carried
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--out", default="/tmp/cgv8")
+    ap.add_argument("--carry", default="/tmp/v7/gr_congress_props_v7/modelsrc",
+                    help="modelsrc предыдущего пака (микрофоны, трибуна, алфавит)")
+    ap.add_argument("--tex-size", type=int, default=512)
+    ap.add_argument("--skip-materials", action="store_true")
+    ap.add_argument("--report", default=None)
+    a = ap.parse_args()
+
+    import congress_surface_v8 as surf
+
+    out = Path(a.out) / PACK
+    out.mkdir(parents=True, exist_ok=True)
+    report = {"pack": PACK, "compiled": False, "game_executed": False,
+              "props": [], "materials": {}}
+
+    if not a.skip_materials:
+        report["materials"] = surf.build(out, size=a.tex_size)
+
+    for name, fn, surfprop, mass, note in MODELS:
+        groups = fn()
+        groups = {m: t for m, t in groups.items() if t}
+        info = write_model(name, groups, out, surfaceprop=surfprop, mass=mass, note=note)
+        report["props"].append(info)
+        print(f"[prop] {name:18s} {len(info['parts']):2d} smd  {info['triangles']:6d} tris  "
+              f"bbox {info['bbox_cm']} cm")
+
+    if a.carry:
+        names = ["mic_desk", "mic_desk_40", "mic_desk_60",
+                 "mic_floor", "mic_floor_40", "mic_floor_60",
+                 "tribune", "demo_slogan"]
+        letters = sorted(p.name for p in Path(a.carry).glob("let_*") if p.is_dir())
+        done = carry(Path(a.carry), names + letters, out, report["props"])
+        print(f"[carry] перенесено из v7: {len(done)} моделей")
+
+    total = sum(p.get("triangles", 0) for p in report["props"])
+    mats = set()
+    for smd in (out / "modelsrc").rglob("*.smd"):
+        if smd.name in ("phys.smd", "idle.smd"):
+            continue
+        mats.add(smd.stem.rsplit("_", 1)[0])
+    report["total_triangles"] = total
+    report["models"] = len(report["props"])
+    blob = json.dumps(report, indent=2, ensure_ascii=False)
+    if a.report:
+        Path(a.report).write_text(blob + "\n", encoding="utf-8")
+    print(json.dumps({"pack": PACK, "models": report["models"],
+                      "materials": len(report["materials"]),
+                      "triangles": total}, ensure_ascii=False))
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
