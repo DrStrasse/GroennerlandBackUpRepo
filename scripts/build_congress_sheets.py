@@ -34,10 +34,12 @@ def row(draw, items, x0, y0, width, img_h, gap, cap_h, cols=None):
     for i, (name, title, sub) in enumerate(items):
         x = x0 + i * (cell_w + gap)
         draw.rounded_rectangle([x, y0, x + cell_w, y0 + img_h], 6, fill=CELL_BG)
-        if name:
+        if name and os.path.exists(name):
             im = fit(Image.open(name), cell_w - 8, img_h - 8)
             draw._image.paste(im, (x + (cell_w - im.width) // 2,
                                    y0 + (img_h - im.height) // 2))
+        else:
+            draw.text((x + 16, y0 + img_h // 2), "нет кадра", font=font(FONT, 20), fill=DIM)
         draw.text((x, y0 + img_h + 12), title, font=font(FONT_BOLD, 24), fill=INK)
         if sub:
             draw.text((x, y0 + img_h + 42), sub, font=font(FONT, 19), fill=DIM)
@@ -112,15 +114,27 @@ def main():
     ]
 
     sheet(p("sheet_flags.png"), "GRÖNNERLAND — ФЛАГИ",
-          "рендеры Blender по тем же SMD и текстурам, что в паке gr_congress_props_v6",
+          "рендеры по тем же SMD и текстурам, что в паке gr_congress_props_v7",
           [(flags[:3], 400), (flags[3:], 400)])
     sheet(p("sheet_banners.png"), "GRÖNNERLAND — ТРАНСПАРАНТЫ И БУКВЫ",
           "$staticprop, $contents \"solid\", коллизия — бокс-халл",
           [(banners, 400)])
+    hinge = [
+        (p("mic_desk_hinge.png"), "настольный, 0°", "воротник, плечи, цапфы, винты"),
+        (p("mic_desk_40_hinge.png"), "настольный, 40°", "цапфы в головках плеч"),
+        (p("mic_desk_60_hinge.png"), "настольный, 60°", "юбка закрывает низ конуса"),
+        (p("mic_floor_hinge.png"), "стойка, 0°", "тот же узел на штоке"),
+        (p("mic_floor_40_hinge.png"), "стойка, 40°", "зазоры 0.005\""),
+        (p("mic_floor_60_hinge.png"), "стойка, 60°", "ничего не пересекается"),
+    ]
     sheet(p("sheet_mics.png"), "GRÖNNERLAND — МИКРОФОНЫ: 0° / 40° / 60°",
-          "вся головка (корпус + сетка + купол) вращается вокруг шарнирного барабана; "
-          "гладкие нормали с авто-сглаживанием 40°",
-          [(mics[:4], 400), (mics[4:], 400), (mic_tilt[:3], 400), (mic_tilt[3:], 400)])
+          "v7: наклоняется вся головка, шарнир — воротник на штоке + два плеча со скруглёнными "
+          "головками + цапфы юбки + латунные винты оси",
+          [(mics[:4], 400), (mics[4:], 400), (mic_tilt[:3], 400), (mic_tilt[3:], 400),
+           (hinge[:3], 400), (hinge[3:], 400)])
+    sheet(p("sheet_mic_hinge.png"), "GRÖNNERLAND — ШАРНИР МИКРОФОНА v7 (крупный план)",
+          "барабан и шайба v6 убраны: цапфы юбки головки входят между плечами точно на оси вращения",
+          [(hinge[:3], 460), (hinge[3:], 460)])
     sheet(p("sheet_tribune.png"), "GRÖNNERLAND — ТРИБУНА",
           "пилястры с базами и капителями, три филёнки, карниз в три уступа",
           [(tribune, 400)])
@@ -138,9 +152,9 @@ def main():
         (p("mic_floor_60_head_front.png"), "mic_floor_60", "стойка, 60° — вся головка"),
         (p("demo_slogan_threequarter.png"), "demo_slogan", "растяжка"),
     ]
-    sheet(p("sheet_all.png"), "GRÖNNERLAND — ПРОПЫ СЪЕЗДА v6",
+    sheet(p("sheet_all.png"), "GRÖNNERLAND — ПРОПЫ СЪЕЗДА v7",
           "8 пропов (у микрофонов варианты наклона 0° / 40° / 60° = 12 моделей) + 50 букв/цифр · "
-          "гладкие нормали · наклоняется вся головка микрофона · StudioMDL не запускался",
+          "новый шарнир микрофона (воротник + плечи + цапфы + винты) · гладкие нормали 40° · StudioMDL не запускался",
           [(overview[:4], 380), (overview[4:8], 380), (overview[8:], 380)])
 
 

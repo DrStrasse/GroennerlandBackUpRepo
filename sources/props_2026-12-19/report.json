@@ -1,1160 +1,1161 @@
 {
-  "pack": {
-    "file": "gr_congress_props_v6.zip",
-    "bytes": 1379252,
-    "sha256": "a043f7c59e8f31b3936c4e8b1a6bc951c25fc5ee8ad46b201fa2ee1794955bf9",
-    "entries": 432,
-    "uncompressed_bytes": 20140161
+ "pack": {
+  "file": "gr_congress_props_v7.zip",
+  "bytes": 1435531,
+  "sha256": "1bcfb77ab731fd6f0349a4f9085ee5dfc3a6de57d8698957f8a068c80c864585",
+  "entries": 432,
+  "uncompressed_bytes": 20633045
+ },
+ "created": "2026-12-19",
+ "revision_note": "v7 = v6 + переделанный шарнир микрофонов. Убраны барабан (r 0.545) и шайба (r 0.625): они были шире головки и плеч обоймы, из-за чего впереди головки висел плоский диск, а цапфы (r 0.19) утопали внутрь. Вместо них: воротник-хомут на штоке (r 0.42, h 0.30), два плеча 0.28x0.13x1.44 с наклоном 13.7 град. и скруглёнными головками r 0.30 на оси вращения (0,0,13.8 / 0,0,56.63), круглые цапфы юбки головки (r 0.24 x 0.256 / 0.252 x 0.2705) между плечами, латунные винты оси (r 0.10) на торцах плеч, юбка r 0.36->0.46 закрывает низ конуса. Наклоняется вся головка (корпус + сетка + кольцо + купол).",
+ "authority": "scripts/build_props.py + scripts/build_prop_letters.py + scripts/build_prop_art.py",
+ "compiled": false,
+ "game_executed": false,
+ "note": "Static props only; SMD/QC/VMT/VTF are sources for StudioMDL. No .mdl compiled here.",
+ "source_art": {
+  "logo": "sources/props_2026-12-19/art_src/groennerland_reich.jpg",
+  "reference": "sources/props_2026-12-19/art_src/congress_hall_reference.jpg",
+  "emblem_crop": [
+   23,
+   297,
+   679,
+   1179
+  ]
+ },
+ "materials": {
+  "gr_flag": {
+   "vmt": "materials/models/gr/props/congress/gr_flag.vmt",
+   "vtf": {
+    "width": 1024,
+    "height": 512,
+    "format": "BGRA8888"
+   },
+   "surfaceprop": "cloth"
   },
-  "created": "2026-12-19",
-  "revision_note": "v6 = v5 + исправленный наклон напольного микрофона: поворачивается вся головка (корпус + сетка + верхнее кольцо + купол) вокруг шарнирного барабана на оси Y; габариты вариантов не изменились, модель микрофона выросла на 112 треугольников (28-сегментный барабан ×2 модели ×3 варианта). v5 = гладкие нормали (порог 40°) + микрофоны 0/40/60. v4 = исправление формата SMD.",
-  "authority": "scripts/build_props.py + scripts/build_prop_letters.py + scripts/build_prop_art.py",
-  "compiled": false,
-  "game_executed": false,
-  "note": "Static props only; SMD/QC/VMT/VTF are sources for StudioMDL. No .mdl compiled here.",
-  "source_art": {
-    "logo": "sources/props_2026-12-19/art_src/groennerland_reich.jpg",
-    "reference": "sources/props_2026-12-19/art_src/congress_hall_reference.jpg",
-    "emblem_crop": [
-      23,
-      297,
-      679,
-      1179
-    ]
+  "gr_banner_tall": {
+   "vmt": "materials/models/gr/props/congress/gr_banner_tall.vmt",
+   "vtf": {
+    "width": 256,
+    "height": 512,
+    "format": "BGRA8888"
+   },
+   "surfaceprop": "cloth"
   },
-  "materials": {
-    "gr_flag": {
-      "vmt": "materials/models/gr/props/congress/gr_flag.vmt",
-      "vtf": {
-        "width": 1024,
-        "height": 512,
-        "format": "BGRA8888"
-      },
-      "surfaceprop": "cloth"
-    },
-    "gr_banner_tall": {
-      "vmt": "materials/models/gr/props/congress/gr_banner_tall.vmt",
-      "vtf": {
-        "width": 256,
-        "height": 512,
-        "format": "BGRA8888"
-      },
-      "surfaceprop": "cloth"
-    },
-    "gr_banner_wide": {
-      "vmt": "materials/models/gr/props/congress/gr_banner_wide.vmt",
-      "vtf": {
-        "width": 1024,
-        "height": 256,
-        "format": "BGRA8888"
-      },
-      "surfaceprop": "cloth"
-    },
-    "gr_emblem_panel": {
-      "vmt": "materials/models/gr/props/congress/gr_emblem_panel.vmt",
-      "vtf": {
-        "width": 512,
-        "height": 512,
-        "format": "BGRA8888"
-      },
-      "surfaceprop": "metal"
-    },
-    "gr_emblem_square": {
-      "vmt": "materials/models/gr/props/congress/gr_emblem_square.vmt",
-      "vtf": {
-        "width": 256,
-        "height": 256,
-        "format": "BGRA8888"
-      },
-      "surfaceprop": "metal"
-    },
-    "gr_cloth_red": {
-      "vmt": "materials/models/gr/props/congress/gr_cloth_red.vmt",
-      "vtf": {
-        "width": 64,
-        "height": 64,
-        "format": "BGRA8888"
-      },
-      "surfaceprop": "cloth"
-    },
-    "gr_deep_red": {
-      "vmt": "materials/models/gr/props/congress/gr_deep_red.vmt",
-      "vtf": {
-        "width": 64,
-        "height": 64,
-        "format": "BGRA8888"
-      },
-      "surfaceprop": "cloth"
-    },
-    "gr_gold": {
-      "vmt": "materials/models/gr/props/congress/gr_gold.vmt",
-      "vtf": {
-        "width": 64,
-        "height": 64,
-        "format": "BGRA8888"
-      },
-      "surfaceprop": "metal"
-    },
-    "gr_brass": {
-      "vmt": "materials/models/gr/props/congress/gr_brass.vmt",
-      "vtf": {
-        "width": 64,
-        "height": 64,
-        "format": "BGRA8888"
-      },
-      "surfaceprop": "metal"
-    },
-    "gr_steel": {
-      "vmt": "materials/models/gr/props/congress/gr_steel.vmt",
-      "vtf": {
-        "width": 64,
-        "height": 64,
-        "format": "BGRA8888"
-      },
-      "surfaceprop": "metal"
-    },
-    "gr_black": {
-      "vmt": "materials/models/gr/props/congress/gr_black.vmt",
-      "vtf": {
-        "width": 64,
-        "height": 64,
-        "format": "BGRA8888"
-      },
-      "surfaceprop": "default"
-    },
-    "gr_wood_dark": {
-      "vmt": "materials/models/gr/props/congress/gr_wood_dark.vmt",
-      "vtf": {
-        "width": 64,
-        "height": 64,
-        "format": "BGRA8888"
-      },
-      "surfaceprop": "wood"
-    },
-    "gr_wood_mid": {
-      "vmt": "materials/models/gr/props/congress/gr_wood_mid.vmt",
-      "vtf": {
-        "width": 64,
-        "height": 64,
-        "format": "BGRA8888"
-      },
-      "surfaceprop": "wood"
-    },
-    "gr_mic_grille": {
-      "vmt": "materials/models/gr/props/congress/gr_mic_grille.vmt",
-      "vtf": {
-        "width": 256,
-        "height": 256,
-        "format": "BGRA8888"
-      },
-      "surfaceprop": "metal"
-    },
-    "gr_mic_knurl": {
-      "vmt": "materials/models/gr/props/congress/gr_mic_knurl.vmt",
-      "vtf": {
-        "width": 256,
-        "height": 64,
-        "format": "BGRA8888"
-      },
-      "surfaceprop": "metal"
-    },
-    "gr_mic_body": {
-      "vmt": "materials/models/gr/props/congress/gr_mic_body.vmt",
-      "vtf": {
-        "width": 64,
-        "height": 64,
-        "format": "BGRA8888"
-      },
-      "surfaceprop": "default"
-    },
-    "gr_mic_cable": {
-      "vmt": "materials/models/gr/props/congress/gr_mic_cable.vmt",
-      "vtf": {
-        "width": 64,
-        "height": 64,
-        "format": "BGRA8888"
-      },
-      "surfaceprop": "default"
-    },
-    "gr_mic_steel": {
-      "vmt": "materials/models/gr/props/congress/gr_mic_steel.vmt",
-      "vtf": {
-        "width": 128,
-        "height": 128,
-        "format": "BGRA8888"
-      },
-      "surfaceprop": "metal"
-    }
+  "gr_banner_wide": {
+   "vmt": "materials/models/gr/props/congress/gr_banner_wide.vmt",
+   "vtf": {
+    "width": 1024,
+    "height": 256,
+    "format": "BGRA8888"
+   },
+   "surfaceprop": "cloth"
   },
-  "props": [
-    {
-      "name": "flag_desk",
-      "qc": "/tmp/cpr/gr_congress_props_v6/modelsrc/gr/props/flag_desk/flag_desk.qc",
-      "modelname": "gr/props/flag_desk/flag_desk.mdl",
-      "parts": [
-        {
-          "material": "gr_black",
-          "smd": "flag_desk_black.smd",
-          "triangles": 112
-        },
-        {
-          "material": "gr_brass",
-          "smd": "flag_desk_brass.smd",
-          "triangles": 1360
-        },
-        {
-          "material": "gr_mic_knurl",
-          "smd": "flag_desk_mic_knurl.smd",
-          "triangles": 96
-        },
-        {
-          "material": "gr_gold",
-          "smd": "flag_desk_gold.smd",
-          "triangles": 672
-        },
-        {
-          "material": "gr_mic_cable",
-          "smd": "flag_desk_mic_cable.smd",
-          "triangles": 60
-        },
-        {
-          "material": "gr_flag",
-          "smd": "flag_desk_flag.smd",
-          "triangles": 288
-        }
-      ],
-      "bbox_units": [
-        6.76,
-        13.52,
-        17.66
-      ],
-      "bbox_cm": [
-        17.2,
-        34.3,
-        44.9
-      ],
-      "triangles": 2588
-    },
-    {
-      "name": "flag_wall",
-      "qc": "/tmp/cpr/gr_congress_props_v6/modelsrc/gr/props/flag_wall/flag_wall.qc",
-      "modelname": "gr/props/flag_wall/flag_wall.mdl",
-      "parts": [
-        {
-          "material": "gr_flag",
-          "smd": "flag_wall_flag.smd",
-          "triangles": 624
-        },
-        {
-          "material": "gr_gold",
-          "smd": "flag_wall_gold.smd",
-          "triangles": 216
-        },
-        {
-          "material": "gr_brass",
-          "smd": "flag_wall_brass.smd",
-          "triangles": 1632
-        },
-        {
-          "material": "gr_steel",
-          "smd": "flag_wall_steel.smd",
-          "triangles": 48
-        }
-      ],
-      "bbox_units": [
-        3.34,
-        106.66,
-        49.0
-      ],
-      "bbox_cm": [
-        8.5,
-        270.9,
-        124.5
-      ],
-      "triangles": 2520
-    },
-    {
-      "name": "banner_wall",
-      "qc": "/tmp/cpr/gr_congress_props_v6/modelsrc/gr/props/banner_wall/banner_wall.qc",
-      "modelname": "gr/props/banner_wall/banner_wall.mdl",
-      "parts": [
-        {
-          "material": "gr_banner_tall",
-          "smd": "banner_wall_banner_tall.smd",
-          "triangles": 968
-        },
-        {
-          "material": "gr_gold",
-          "smd": "banner_wall_gold.smd",
-          "triangles": 440
-        },
-        {
-          "material": "gr_brass",
-          "smd": "banner_wall_brass.smd",
-          "triangles": 1104
-        },
-        {
-          "material": "gr_steel",
-          "smd": "banner_wall_steel.smd",
-          "triangles": 48
-        }
-      ],
-      "bbox_units": [
-        5.24,
-        74.88,
-        129.6
-      ],
-      "bbox_cm": [
-        13.3,
-        190.2,
-        329.2
-      ],
-      "triangles": 2560
-    },
-    {
-      "name": "banner_wide",
-      "qc": "/tmp/cpr/gr_congress_props_v6/modelsrc/gr/props/banner_wide/banner_wide.qc",
-      "modelname": "gr/props/banner_wide/banner_wide.mdl",
-      "parts": [
-        {
-          "material": "gr_banner_wide",
-          "smd": "banner_wide_banner_wide.smd",
-          "triangles": 800
-        },
-        {
-          "material": "gr_gold",
-          "smd": "banner_wide_gold.smd",
-          "triangles": 916
-        },
-        {
-          "material": "gr_brass",
-          "smd": "banner_wide_brass.smd",
-          "triangles": 1448
-        },
-        {
-          "material": "gr_mic_cable",
-          "smd": "banner_wide_mic_cable.smd",
-          "triangles": 36
-        }
-      ],
-      "bbox_units": [
-        2.78,
-        214.24,
-        53.14
-      ],
-      "bbox_cm": [
-        7.1,
-        544.2,
-        135.0
-      ],
-      "triangles": 3200
-    },
-    {
-      "name": "tribune",
-      "qc": "/tmp/cpr/gr_congress_props_v6/modelsrc/gr/props/tribune/tribune.qc",
-      "modelname": "gr/props/tribune/tribune.mdl",
-      "parts": [
-        {
-          "material": "gr_wood_dark",
-          "smd": "tribune_wood_dark.smd",
-          "triangles": 108
-        },
-        {
-          "material": "gr_gold",
-          "smd": "tribune_gold.smd",
-          "triangles": 612
-        },
-        {
-          "material": "gr_wood_mid",
-          "smd": "tribune_wood_mid.smd",
-          "triangles": 216
-        },
-        {
-          "material": "gr_emblem_panel",
-          "smd": "tribune_emblem_panel.smd",
-          "triangles": 12
-        },
-        {
-          "material": "gr_brass",
-          "smd": "tribune_brass.smd",
-          "triangles": 432
-        },
-        {
-          "material": "gr_steel",
-          "smd": "tribune_steel.smd",
-          "triangles": 448
-        }
-      ],
-      "bbox_units": [
-        67.7,
-        83.7,
-        48.24
-      ],
-      "bbox_cm": [
-        172.0,
-        212.6,
-        122.5
-      ],
-      "triangles": 1828
-    },
-    {
-      "name": "mic_desk",
-      "qc": "/tmp/cpr/gr_congress_props_v6/modelsrc/gr/props/mic_desk/mic_desk.qc",
-      "modelname": "gr/props/mic_desk/mic_desk.mdl",
-      "parts": [
-        {
-          "material": "gr_mic_body",
-          "smd": "mic_desk_mic_body.smd",
-          "triangles": 584
-        },
-        {
-          "material": "gr_mic_steel",
-          "smd": "mic_desk_mic_steel.smd",
-          "triangles": 788
-        },
-        {
-          "material": "gr_brass",
-          "smd": "mic_desk_brass.smd",
-          "triangles": 124
-        },
-        {
-          "material": "gr_mic_knurl",
-          "smd": "mic_desk_mic_knurl.smd",
-          "triangles": 240
-        },
-        {
-          "material": "gr_mic_cable",
-          "smd": "mic_desk_mic_cable.smd",
-          "triangles": 140
-        },
-        {
-          "material": "gr_mic_grille",
-          "smd": "mic_desk_mic_grille.smd",
-          "triangles": 528
-        }
-      ],
-      "bbox_units": [
-        8.92,
-        5.18,
-        18.44
-      ],
-      "bbox_cm": [
-        22.7,
-        13.2,
-        46.8
-      ],
-      "triangles": 2404
-    },
-    {
-      "name": "mic_desk_40",
-      "qc": "/tmp/cpr/gr_congress_props_v6/modelsrc/gr/props/mic_desk_40/mic_desk_40.qc",
-      "modelname": "gr/props/mic_desk_40/mic_desk_40.mdl",
-      "parts": [
-        {
-          "material": "gr_mic_body",
-          "smd": "mic_desk_40_mic_body.smd",
-          "triangles": 584
-        },
-        {
-          "material": "gr_mic_steel",
-          "smd": "mic_desk_40_mic_steel.smd",
-          "triangles": 788
-        },
-        {
-          "material": "gr_brass",
-          "smd": "mic_desk_40_brass.smd",
-          "triangles": 124
-        },
-        {
-          "material": "gr_mic_knurl",
-          "smd": "mic_desk_40_mic_knurl.smd",
-          "triangles": 240
-        },
-        {
-          "material": "gr_mic_cable",
-          "smd": "mic_desk_40_mic_cable.smd",
-          "triangles": 140
-        },
-        {
-          "material": "gr_mic_grille",
-          "smd": "mic_desk_40_mic_grille.smd",
-          "triangles": 528
-        }
-      ],
-      "bbox_units": [
-        9.75,
-        5.18,
-        17.49
-      ],
-      "bbox_cm": [
-        24.8,
-        13.2,
-        44.4
-      ],
-      "triangles": 2404
-    },
-    {
-      "name": "mic_desk_60",
-      "qc": "/tmp/cpr/gr_congress_props_v6/modelsrc/gr/props/mic_desk_60/mic_desk_60.qc",
-      "modelname": "gr/props/mic_desk_60/mic_desk_60.mdl",
-      "parts": [
-        {
-          "material": "gr_mic_body",
-          "smd": "mic_desk_60_mic_body.smd",
-          "triangles": 584
-        },
-        {
-          "material": "gr_mic_steel",
-          "smd": "mic_desk_60_mic_steel.smd",
-          "triangles": 788
-        },
-        {
-          "material": "gr_brass",
-          "smd": "mic_desk_60_brass.smd",
-          "triangles": 124
-        },
-        {
-          "material": "gr_mic_knurl",
-          "smd": "mic_desk_60_mic_knurl.smd",
-          "triangles": 240
-        },
-        {
-          "material": "gr_mic_cable",
-          "smd": "mic_desk_60_mic_cable.smd",
-          "triangles": 140
-        },
-        {
-          "material": "gr_mic_grille",
-          "smd": "mic_desk_60_mic_grille.smd",
-          "triangles": 528
-        }
-      ],
-      "bbox_units": [
-        10.68,
-        5.18,
-        16.36
-      ],
-      "bbox_cm": [
-        27.1,
-        13.2,
-        41.5
-      ],
-      "triangles": 2404
-    },
-    {
-      "name": "mic_floor",
-      "qc": "/tmp/cpr/gr_congress_props_v6/modelsrc/gr/props/mic_floor/mic_floor.qc",
-      "modelname": "gr/props/mic_floor/mic_floor.mdl",
-      "parts": [
-        {
-          "material": "gr_mic_body",
-          "smd": "mic_floor_mic_body.smd",
-          "triangles": 800
-        },
-        {
-          "material": "gr_mic_steel",
-          "smd": "mic_floor_mic_steel.smd",
-          "triangles": 816
-        },
-        {
-          "material": "gr_mic_knurl",
-          "smd": "mic_floor_mic_knurl.smd",
-          "triangles": 456
-        },
-        {
-          "material": "gr_mic_cable",
-          "smd": "mic_floor_mic_cable.smd",
-          "triangles": 252
-        },
-        {
-          "material": "gr_brass",
-          "smd": "mic_floor_brass.smd",
-          "triangles": 112
-        },
-        {
-          "material": "gr_mic_grille",
-          "smd": "mic_floor_mic_grille.smd",
-          "triangles": 528
-        }
-      ],
-      "bbox_units": [
-        12.72,
-        14.12,
-        61.49
-      ],
-      "bbox_cm": [
-        32.3,
-        35.9,
-        156.2
-      ],
-      "triangles": 2964
-    },
-    {
-      "name": "mic_floor_40",
-      "qc": "/tmp/cpr/gr_congress_props_v6/modelsrc/gr/props/mic_floor_40/mic_floor_40.qc",
-      "modelname": "gr/props/mic_floor_40/mic_floor_40.mdl",
-      "parts": [
-        {
-          "material": "gr_mic_body",
-          "smd": "mic_floor_40_mic_body.smd",
-          "triangles": 800
-        },
-        {
-          "material": "gr_mic_steel",
-          "smd": "mic_floor_40_mic_steel.smd",
-          "triangles": 816
-        },
-        {
-          "material": "gr_mic_knurl",
-          "smd": "mic_floor_40_mic_knurl.smd",
-          "triangles": 456
-        },
-        {
-          "material": "gr_mic_cable",
-          "smd": "mic_floor_40_mic_cable.smd",
-          "triangles": 252
-        },
-        {
-          "material": "gr_brass",
-          "smd": "mic_floor_40_brass.smd",
-          "triangles": 112
-        },
-        {
-          "material": "gr_mic_grille",
-          "smd": "mic_floor_40_mic_grille.smd",
-          "triangles": 528
-        }
-      ],
-      "bbox_units": [
-        12.72,
-        14.12,
-        60.48
-      ],
-      "bbox_cm": [
-        32.3,
-        35.9,
-        153.6
-      ],
-      "triangles": 2964
-    },
-    {
-      "name": "mic_floor_60",
-      "qc": "/tmp/cpr/gr_congress_props_v6/modelsrc/gr/props/mic_floor_60/mic_floor_60.qc",
-      "modelname": "gr/props/mic_floor_60/mic_floor_60.mdl",
-      "parts": [
-        {
-          "material": "gr_mic_body",
-          "smd": "mic_floor_60_mic_body.smd",
-          "triangles": 800
-        },
-        {
-          "material": "gr_mic_steel",
-          "smd": "mic_floor_60_mic_steel.smd",
-          "triangles": 816
-        },
-        {
-          "material": "gr_mic_knurl",
-          "smd": "mic_floor_60_mic_knurl.smd",
-          "triangles": 456
-        },
-        {
-          "material": "gr_mic_cable",
-          "smd": "mic_floor_60_mic_cable.smd",
-          "triangles": 252
-        },
-        {
-          "material": "gr_brass",
-          "smd": "mic_floor_60_brass.smd",
-          "triangles": 112
-        },
-        {
-          "material": "gr_mic_grille",
-          "smd": "mic_floor_60_mic_grille.smd",
-          "triangles": 528
-        }
-      ],
-      "bbox_units": [
-        12.72,
-        14.12,
-        59.3
-      ],
-      "bbox_cm": [
-        32.3,
-        35.9,
-        150.6
-      ],
-      "triangles": 2964
-    },
-    {
-      "name": "flag_mast",
-      "qc": "/tmp/cpr/gr_congress_props_v6/modelsrc/gr/props/flag_mast/flag_mast.qc",
-      "modelname": "gr/props/flag_mast/flag_mast.mdl",
-      "parts": [
-        {
-          "material": "gr_steel",
-          "smd": "flag_mast_steel.smd",
-          "triangles": 1152
-        },
-        {
-          "material": "gr_brass",
-          "smd": "flag_mast_brass.smd",
-          "triangles": 2132
-        },
-        {
-          "material": "gr_gold",
-          "smd": "flag_mast_gold.smd",
-          "triangles": 384
-        },
-        {
-          "material": "gr_mic_cable",
-          "smd": "flag_mast_mic_cable.smd",
-          "triangles": 132
-        },
-        {
-          "material": "gr_flag",
-          "smd": "flag_mast_flag.smd",
-          "triangles": 896
-        }
-      ],
-      "bbox_units": [
-        25.2,
-        140.6,
-        244.4
-      ],
-      "bbox_cm": [
-        64.0,
-        357.1,
-        620.8
-      ],
-      "triangles": 4696
-    }
-  ],
-  "letters": {
-    "count": 50,
-    "height": 48.0,
-    "depth": 6.0,
-    "font": "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf",
-    "groups": {
-      "cyrillic_upper": 33,
-      "digits": 10,
-      "roman": 7
-    },
-    "items": [
-      {
-        "name": "let_a",
-        "glyph": "А",
-        "depth": 6.0,
-        "width": 17.91,
-        "height": 16.42,
-        "triangles": 76
-      },
-      {
-        "name": "let_b",
-        "glyph": "Б",
-        "depth": 6.0,
-        "width": 16.95,
-        "height": 16.42,
-        "triangles": 256
-      },
-      {
-        "name": "let_v",
-        "glyph": "В",
-        "depth": 6.0,
-        "width": 16.74,
-        "height": 16.42,
-        "triangles": 440
-      },
-      {
-        "name": "let_g",
-        "glyph": "Г",
-        "depth": 6.0,
-        "width": 14.2,
-        "height": 16.42,
-        "triangles": 52
-      },
-      {
-        "name": "let_d",
-        "glyph": "Д",
-        "depth": 6.0,
-        "width": 17.92,
-        "height": 19.95,
-        "triangles": 288
-      },
-      {
-        "name": "let_e",
-        "glyph": "Е",
-        "depth": 6.0,
-        "width": 14.96,
-        "height": 16.42,
-        "triangles": 92
-      },
-      {
-        "name": "let_yo",
-        "glyph": "Ё",
-        "depth": 6.0,
-        "width": 14.96,
-        "height": 21.15,
-        "triangles": 468
-      },
-      {
-        "name": "let_zh",
-        "glyph": "Ж",
-        "depth": 6.0,
-        "width": 29.12,
-        "height": 16.42,
-        "triangles": 172
-      },
-      {
-        "name": "let_z",
-        "glyph": "З",
-        "depth": 6.0,
-        "width": 13.95,
-        "height": 17.04,
-        "triangles": 548
-      },
-      {
-        "name": "let_i",
-        "glyph": "И",
-        "depth": 6.0,
-        "width": 19.22,
-        "height": 16.42,
-        "triangles": 108
-      },
-      {
-        "name": "let_j",
-        "glyph": "Й",
-        "depth": 6.0,
-        "width": 19.22,
-        "height": 22.49,
-        "triangles": 488
-      },
-      {
-        "name": "let_k",
-        "glyph": "К",
-        "depth": 6.0,
-        "width": 19.22,
-        "height": 16.42,
-        "triangles": 108
-      },
-      {
-        "name": "let_l",
-        "glyph": "Л",
-        "depth": 6.0,
-        "width": 18.41,
-        "height": 16.74,
-        "triangles": 256
-      },
-      {
-        "name": "let_m",
-        "glyph": "М",
-        "depth": 6.0,
-        "width": 22.93,
-        "height": 16.42,
-        "triangles": 96
-      },
-      {
-        "name": "let_n",
-        "glyph": "Н",
-        "depth": 6.0,
-        "width": 19.22,
-        "height": 16.42,
-        "triangles": 108
-      },
-      {
-        "name": "let_o",
-        "glyph": "О",
-        "depth": 6.0,
-        "width": 17.71,
-        "height": 17.04,
-        "triangles": 384
-      },
-      {
-        "name": "let_p",
-        "glyph": "П",
-        "depth": 6.0,
-        "width": 19.2,
-        "height": 16.42,
-        "triangles": 76
-      },
-      {
-        "name": "let_r",
-        "glyph": "Р",
-        "depth": 6.0,
-        "width": 15.32,
-        "height": 16.42,
-        "triangles": 248
-      },
-      {
-        "name": "let_s",
-        "glyph": "С",
-        "depth": 6.0,
-        "width": 15.84,
-        "height": 17.04,
-        "triangles": 392
-      },
-      {
-        "name": "let_t",
-        "glyph": "Т",
-        "depth": 6.0,
-        "width": 16.28,
-        "height": 16.42,
-        "triangles": 60
-      },
-      {
-        "name": "let_u",
-        "glyph": "У",
-        "depth": 6.0,
-        "width": 17.48,
-        "height": 16.74,
-        "triangles": 208
-      },
-      {
-        "name": "let_f",
-        "glyph": "Ф",
-        "depth": 6.0,
-        "width": 19.46,
-        "height": 16.42,
-        "triangles": 452
-      },
-      {
-        "name": "let_h",
-        "glyph": "Х",
-        "depth": 6.0,
-        "width": 17.35,
-        "height": 16.42,
-        "triangles": 108
-      },
-      {
-        "name": "let_c",
-        "glyph": "Ц",
-        "depth": 6.0,
-        "width": 19.66,
-        "height": 19.95,
-        "triangles": 128
-      },
-      {
-        "name": "let_ch",
-        "glyph": "Ч",
-        "depth": 6.0,
-        "width": 18.71,
-        "height": 16.42,
-        "triangles": 180
-      },
-      {
-        "name": "let_sh",
-        "glyph": "Ш",
-        "depth": 6.0,
-        "width": 26.67,
-        "height": 16.42,
-        "triangles": 108
-      },
-      {
-        "name": "let_shch",
-        "glyph": "Щ",
-        "depth": 6.0,
-        "width": 27.12,
-        "height": 19.95,
-        "triangles": 160
-      },
-      {
-        "name": "let_hard",
-        "glyph": "Ъ",
-        "depth": 6.0,
-        "width": 20.36,
-        "height": 16.42,
-        "triangles": 256
-      },
-      {
-        "name": "let_y",
-        "glyph": "Ы",
-        "depth": 6.0,
-        "width": 24.98,
-        "height": 16.42,
-        "triangles": 244
-      },
-      {
-        "name": "let_soft",
-        "glyph": "Ь",
-        "depth": 6.0,
-        "width": 16.48,
-        "height": 16.42,
-        "triangles": 200
-      },
-      {
-        "name": "let_eh",
-        "glyph": "Э",
-        "depth": 6.0,
-        "width": 15.84,
-        "height": 17.04,
-        "triangles": 284
-      },
-      {
-        "name": "let_yu",
-        "glyph": "Ю",
-        "depth": 6.0,
-        "width": 26.61,
-        "height": 17.04,
-        "triangles": 444
-      },
-      {
-        "name": "let_ya",
-        "glyph": "Я",
-        "depth": 6.0,
-        "width": 18.35,
-        "height": 16.42,
-        "triangles": 276
-      },
-      {
-        "name": "num_0",
-        "glyph": "0",
-        "depth": 6.0,
-        "width": 13.56,
-        "height": 17.04,
-        "triangles": 384
-      },
-      {
-        "name": "num_1",
-        "glyph": "1",
-        "depth": 6.0,
-        "width": 10.68,
-        "height": 16.72,
-        "triangles": 40
-      },
-      {
-        "name": "num_2",
-        "glyph": "2",
-        "depth": 6.0,
-        "width": 12.14,
-        "height": 16.72,
-        "triangles": 324
-      },
-      {
-        "name": "num_3",
-        "glyph": "3",
-        "depth": 6.0,
-        "width": 12.66,
-        "height": 17.04,
-        "triangles": 600
-      },
-      {
-        "name": "num_4",
-        "glyph": "4",
-        "depth": 6.0,
-        "width": 13.83,
-        "height": 16.72,
-        "triangles": 72
-      },
-      {
-        "name": "num_5",
-        "glyph": "5",
-        "depth": 6.0,
-        "width": 12.12,
-        "height": 16.74,
-        "triangles": 412
-      },
-      {
-        "name": "num_6",
-        "glyph": "6",
-        "depth": 6.0,
-        "width": 13.05,
-        "height": 17.04,
-        "triangles": 584
-      },
-      {
-        "name": "num_7",
-        "glyph": "7",
-        "depth": 6.0,
-        "width": 12.02,
-        "height": 16.42,
-        "triangles": 32
-      },
-      {
-        "name": "num_8",
-        "glyph": "8",
-        "depth": 6.0,
-        "width": 13.3,
-        "height": 17.04,
-        "triangles": 772
-      },
-      {
-        "name": "num_9",
-        "glyph": "9",
-        "depth": 6.0,
-        "width": 13.03,
-        "height": 17.04,
-        "triangles": 584
-      },
-      {
-        "name": "rom_i",
-        "glyph": "I",
-        "depth": 6.0,
-        "width": 8.45,
-        "height": 16.42,
-        "triangles": 44
-      },
-      {
-        "name": "rom_v",
-        "glyph": "V",
-        "depth": 6.0,
-        "width": 17.93,
-        "height": 16.42,
-        "triangles": 56
-      },
-      {
-        "name": "rom_x",
-        "glyph": "X",
-        "depth": 6.0,
-        "width": 17.35,
-        "height": 16.42,
-        "triangles": 108
-      },
-      {
-        "name": "rom_l",
-        "glyph": "L",
-        "depth": 6.0,
-        "width": 14.29,
-        "height": 16.42,
-        "triangles": 52
-      },
-      {
-        "name": "rom_c",
-        "glyph": "C",
-        "depth": 6.0,
-        "width": 15.84,
-        "height": 17.04,
-        "triangles": 392
-      },
-      {
-        "name": "rom_d",
-        "glyph": "D",
-        "depth": 6.0,
-        "width": 17.53,
-        "height": 16.42,
-        "triangles": 232
-      },
-      {
-        "name": "rom_m",
-        "glyph": "M",
-        "depth": 6.0,
-        "width": 22.93,
-        "height": 16.42,
-        "triangles": 96
-      }
-    ]
+  "gr_emblem_panel": {
+   "vmt": "materials/models/gr/props/congress/gr_emblem_panel.vmt",
+   "vtf": {
+    "width": 512,
+    "height": 512,
+    "format": "BGRA8888"
+   },
+   "surfaceprop": "metal"
   },
-  "demo": {
-    "name": "demo_slogan",
-    "text": "ДА ЗДРАВСТВУЕТ XII СЪЕЗД",
-    "triangles": 4988,
-    "size": [
-      6.0,
-      436.1,
-      20.0
-    ]
+  "gr_emblem_square": {
+   "vmt": "materials/models/gr/props/congress/gr_emblem_square.vmt",
+   "vtf": {
+    "width": 256,
+    "height": 256,
+    "format": "BGRA8888"
+   },
+   "surfaceprop": "metal"
   },
-  "triangles": {
-    "models": 51032,
-    "collision_phys": 756,
-    "total_smd": 51788
+  "gr_cloth_red": {
+   "vmt": "materials/models/gr/props/congress/gr_cloth_red.vmt",
+   "vtf": {
+    "width": 64,
+    "height": 64,
+    "format": "BGRA8888"
+   },
+   "surfaceprop": "cloth"
+  },
+  "gr_deep_red": {
+   "vmt": "materials/models/gr/props/congress/gr_deep_red.vmt",
+   "vtf": {
+    "width": 64,
+    "height": 64,
+    "format": "BGRA8888"
+   },
+   "surfaceprop": "cloth"
+  },
+  "gr_gold": {
+   "vmt": "materials/models/gr/props/congress/gr_gold.vmt",
+   "vtf": {
+    "width": 64,
+    "height": 64,
+    "format": "BGRA8888"
+   },
+   "surfaceprop": "metal"
+  },
+  "gr_brass": {
+   "vmt": "materials/models/gr/props/congress/gr_brass.vmt",
+   "vtf": {
+    "width": 64,
+    "height": 64,
+    "format": "BGRA8888"
+   },
+   "surfaceprop": "metal"
+  },
+  "gr_steel": {
+   "vmt": "materials/models/gr/props/congress/gr_steel.vmt",
+   "vtf": {
+    "width": 64,
+    "height": 64,
+    "format": "BGRA8888"
+   },
+   "surfaceprop": "metal"
+  },
+  "gr_black": {
+   "vmt": "materials/models/gr/props/congress/gr_black.vmt",
+   "vtf": {
+    "width": 64,
+    "height": 64,
+    "format": "BGRA8888"
+   },
+   "surfaceprop": "default"
+  },
+  "gr_wood_dark": {
+   "vmt": "materials/models/gr/props/congress/gr_wood_dark.vmt",
+   "vtf": {
+    "width": 64,
+    "height": 64,
+    "format": "BGRA8888"
+   },
+   "surfaceprop": "wood"
+  },
+  "gr_wood_mid": {
+   "vmt": "materials/models/gr/props/congress/gr_wood_mid.vmt",
+   "vtf": {
+    "width": 64,
+    "height": 64,
+    "format": "BGRA8888"
+   },
+   "surfaceprop": "wood"
+  },
+  "gr_mic_grille": {
+   "vmt": "materials/models/gr/props/congress/gr_mic_grille.vmt",
+   "vtf": {
+    "width": 256,
+    "height": 256,
+    "format": "BGRA8888"
+   },
+   "surfaceprop": "metal"
+  },
+  "gr_mic_knurl": {
+   "vmt": "materials/models/gr/props/congress/gr_mic_knurl.vmt",
+   "vtf": {
+    "width": 256,
+    "height": 64,
+    "format": "BGRA8888"
+   },
+   "surfaceprop": "metal"
+  },
+  "gr_mic_body": {
+   "vmt": "materials/models/gr/props/congress/gr_mic_body.vmt",
+   "vtf": {
+    "width": 64,
+    "height": 64,
+    "format": "BGRA8888"
+   },
+   "surfaceprop": "default"
+  },
+  "gr_mic_cable": {
+   "vmt": "materials/models/gr/props/congress/gr_mic_cable.vmt",
+   "vtf": {
+    "width": 64,
+    "height": 64,
+    "format": "BGRA8888"
+   },
+   "surfaceprop": "default"
+  },
+  "gr_mic_steel": {
+   "vmt": "materials/models/gr/props/congress/gr_mic_steel.vmt",
+   "vtf": {
+    "width": 128,
+    "height": 128,
+    "format": "BGRA8888"
+   },
+   "surfaceprop": "metal"
   }
+ },
+ "props": [
+  {
+   "name": "flag_desk",
+   "qc": "gr_congress_props_v7/modelsrc/gr/props/flag_desk/flag_desk.qc",
+   "modelname": "gr/props/flag_desk/flag_desk.mdl",
+   "parts": [
+    {
+     "material": "gr_black",
+     "smd": "flag_desk_black.smd",
+     "triangles": 112
+    },
+    {
+     "material": "gr_brass",
+     "smd": "flag_desk_brass.smd",
+     "triangles": 1360
+    },
+    {
+     "material": "gr_mic_knurl",
+     "smd": "flag_desk_mic_knurl.smd",
+     "triangles": 96
+    },
+    {
+     "material": "gr_gold",
+     "smd": "flag_desk_gold.smd",
+     "triangles": 672
+    },
+    {
+     "material": "gr_mic_cable",
+     "smd": "flag_desk_mic_cable.smd",
+     "triangles": 60
+    },
+    {
+     "material": "gr_flag",
+     "smd": "flag_desk_flag.smd",
+     "triangles": 288
+    }
+   ],
+   "bbox_units": [
+    6.76,
+    13.52,
+    17.66
+   ],
+   "bbox_cm": [
+    17.2,
+    34.3,
+    44.9
+   ],
+   "triangles": 2588
+  },
+  {
+   "name": "flag_wall",
+   "qc": "gr_congress_props_v7/modelsrc/gr/props/flag_wall/flag_wall.qc",
+   "modelname": "gr/props/flag_wall/flag_wall.mdl",
+   "parts": [
+    {
+     "material": "gr_flag",
+     "smd": "flag_wall_flag.smd",
+     "triangles": 624
+    },
+    {
+     "material": "gr_gold",
+     "smd": "flag_wall_gold.smd",
+     "triangles": 216
+    },
+    {
+     "material": "gr_brass",
+     "smd": "flag_wall_brass.smd",
+     "triangles": 1632
+    },
+    {
+     "material": "gr_steel",
+     "smd": "flag_wall_steel.smd",
+     "triangles": 48
+    }
+   ],
+   "bbox_units": [
+    3.34,
+    106.66,
+    49.0
+   ],
+   "bbox_cm": [
+    8.5,
+    270.9,
+    124.5
+   ],
+   "triangles": 2520
+  },
+  {
+   "name": "banner_wall",
+   "qc": "gr_congress_props_v7/modelsrc/gr/props/banner_wall/banner_wall.qc",
+   "modelname": "gr/props/banner_wall/banner_wall.mdl",
+   "parts": [
+    {
+     "material": "gr_banner_tall",
+     "smd": "banner_wall_banner_tall.smd",
+     "triangles": 968
+    },
+    {
+     "material": "gr_gold",
+     "smd": "banner_wall_gold.smd",
+     "triangles": 440
+    },
+    {
+     "material": "gr_brass",
+     "smd": "banner_wall_brass.smd",
+     "triangles": 1104
+    },
+    {
+     "material": "gr_steel",
+     "smd": "banner_wall_steel.smd",
+     "triangles": 48
+    }
+   ],
+   "bbox_units": [
+    5.24,
+    74.88,
+    129.6
+   ],
+   "bbox_cm": [
+    13.3,
+    190.2,
+    329.2
+   ],
+   "triangles": 2560
+  },
+  {
+   "name": "banner_wide",
+   "qc": "gr_congress_props_v7/modelsrc/gr/props/banner_wide/banner_wide.qc",
+   "modelname": "gr/props/banner_wide/banner_wide.mdl",
+   "parts": [
+    {
+     "material": "gr_banner_wide",
+     "smd": "banner_wide_banner_wide.smd",
+     "triangles": 800
+    },
+    {
+     "material": "gr_gold",
+     "smd": "banner_wide_gold.smd",
+     "triangles": 916
+    },
+    {
+     "material": "gr_brass",
+     "smd": "banner_wide_brass.smd",
+     "triangles": 1448
+    },
+    {
+     "material": "gr_mic_cable",
+     "smd": "banner_wide_mic_cable.smd",
+     "triangles": 36
+    }
+   ],
+   "bbox_units": [
+    2.78,
+    214.24,
+    53.14
+   ],
+   "bbox_cm": [
+    7.1,
+    544.2,
+    135.0
+   ],
+   "triangles": 3200
+  },
+  {
+   "name": "tribune",
+   "qc": "gr_congress_props_v7/modelsrc/gr/props/tribune/tribune.qc",
+   "modelname": "gr/props/tribune/tribune.mdl",
+   "parts": [
+    {
+     "material": "gr_wood_dark",
+     "smd": "tribune_wood_dark.smd",
+     "triangles": 108
+    },
+    {
+     "material": "gr_gold",
+     "smd": "tribune_gold.smd",
+     "triangles": 612
+    },
+    {
+     "material": "gr_wood_mid",
+     "smd": "tribune_wood_mid.smd",
+     "triangles": 216
+    },
+    {
+     "material": "gr_emblem_panel",
+     "smd": "tribune_emblem_panel.smd",
+     "triangles": 12
+    },
+    {
+     "material": "gr_brass",
+     "smd": "tribune_brass.smd",
+     "triangles": 432
+    },
+    {
+     "material": "gr_steel",
+     "smd": "tribune_steel.smd",
+     "triangles": 448
+    }
+   ],
+   "bbox_units": [
+    67.7,
+    83.7,
+    48.24
+   ],
+   "bbox_cm": [
+    172.0,
+    212.6,
+    122.5
+   ],
+   "triangles": 1828
+  },
+  {
+   "name": "mic_desk",
+   "qc": "gr_congress_props_v7/modelsrc/gr/props/mic_desk/mic_desk.qc",
+   "modelname": "gr/props/mic_desk/mic_desk.mdl",
+   "parts": [
+    {
+     "material": "gr_mic_body",
+     "smd": "mic_desk_mic_body.smd",
+     "triangles": 696
+    },
+    {
+     "material": "gr_mic_steel",
+     "smd": "mic_desk_mic_steel.smd",
+     "triangles": 1124
+    },
+    {
+     "material": "gr_brass",
+     "smd": "mic_desk_brass.smd",
+     "triangles": 140
+    },
+    {
+     "material": "gr_mic_knurl",
+     "smd": "mic_desk_mic_knurl.smd",
+     "triangles": 112
+    },
+    {
+     "material": "gr_mic_cable",
+     "smd": "mic_desk_mic_cable.smd",
+     "triangles": 140
+    },
+    {
+     "material": "gr_mic_grille",
+     "smd": "mic_desk_mic_grille.smd",
+     "triangles": 528
+    }
+   ],
+   "bbox_units": [
+    8.92,
+    5.18,
+    18.44
+   ],
+   "bbox_cm": [
+    22.7,
+    13.2,
+    46.8
+   ],
+   "triangles": 2740
+  },
+  {
+   "name": "mic_desk_40",
+   "qc": "gr_congress_props_v7/modelsrc/gr/props/mic_desk_40/mic_desk_40.qc",
+   "modelname": "gr/props/mic_desk_40/mic_desk_40.mdl",
+   "parts": [
+    {
+     "material": "gr_mic_body",
+     "smd": "mic_desk_40_mic_body.smd",
+     "triangles": 696
+    },
+    {
+     "material": "gr_mic_steel",
+     "smd": "mic_desk_40_mic_steel.smd",
+     "triangles": 1124
+    },
+    {
+     "material": "gr_brass",
+     "smd": "mic_desk_40_brass.smd",
+     "triangles": 140
+    },
+    {
+     "material": "gr_mic_knurl",
+     "smd": "mic_desk_40_mic_knurl.smd",
+     "triangles": 112
+    },
+    {
+     "material": "gr_mic_cable",
+     "smd": "mic_desk_40_mic_cable.smd",
+     "triangles": 140
+    },
+    {
+     "material": "gr_mic_grille",
+     "smd": "mic_desk_40_mic_grille.smd",
+     "triangles": 528
+    }
+   ],
+   "bbox_units": [
+    9.62,
+    5.18,
+    17.54
+   ],
+   "bbox_cm": [
+    24.4,
+    13.2,
+    44.5
+   ],
+   "triangles": 2740
+  },
+  {
+   "name": "mic_desk_60",
+   "qc": "gr_congress_props_v7/modelsrc/gr/props/mic_desk_60/mic_desk_60.qc",
+   "modelname": "gr/props/mic_desk_60/mic_desk_60.mdl",
+   "parts": [
+    {
+     "material": "gr_mic_body",
+     "smd": "mic_desk_60_mic_body.smd",
+     "triangles": 696
+    },
+    {
+     "material": "gr_mic_steel",
+     "smd": "mic_desk_60_mic_steel.smd",
+     "triangles": 1124
+    },
+    {
+     "material": "gr_brass",
+     "smd": "mic_desk_60_brass.smd",
+     "triangles": 140
+    },
+    {
+     "material": "gr_mic_knurl",
+     "smd": "mic_desk_60_mic_knurl.smd",
+     "triangles": 112
+    },
+    {
+     "material": "gr_mic_cable",
+     "smd": "mic_desk_60_mic_cable.smd",
+     "triangles": 140
+    },
+    {
+     "material": "gr_mic_grille",
+     "smd": "mic_desk_60_mic_grille.smd",
+     "triangles": 528
+    }
+   ],
+   "bbox_units": [
+    10.51,
+    5.18,
+    16.46
+   ],
+   "bbox_cm": [
+    26.7,
+    13.2,
+    41.8
+   ],
+   "triangles": 2740
+  },
+  {
+   "name": "mic_floor",
+   "qc": "gr_congress_props_v7/modelsrc/gr/props/mic_floor/mic_floor.qc",
+   "modelname": "gr/props/mic_floor/mic_floor.mdl",
+   "parts": [
+    {
+     "material": "gr_mic_body",
+     "smd": "mic_floor_mic_body.smd",
+     "triangles": 912
+    },
+    {
+     "material": "gr_mic_steel",
+     "smd": "mic_floor_mic_steel.smd",
+     "triangles": 1152
+    },
+    {
+     "material": "gr_mic_knurl",
+     "smd": "mic_floor_mic_knurl.smd",
+     "triangles": 328
+    },
+    {
+     "material": "gr_mic_cable",
+     "smd": "mic_floor_mic_cable.smd",
+     "triangles": 252
+    },
+    {
+     "material": "gr_brass",
+     "smd": "mic_floor_brass.smd",
+     "triangles": 128
+    },
+    {
+     "material": "gr_mic_grille",
+     "smd": "mic_floor_mic_grille.smd",
+     "triangles": 528
+    }
+   ],
+   "bbox_units": [
+    12.72,
+    14.12,
+    61.49
+   ],
+   "bbox_cm": [
+    32.3,
+    35.9,
+    156.2
+   ],
+   "triangles": 3300
+  },
+  {
+   "name": "mic_floor_40",
+   "qc": "gr_congress_props_v7/modelsrc/gr/props/mic_floor_40/mic_floor_40.qc",
+   "modelname": "gr/props/mic_floor_40/mic_floor_40.mdl",
+   "parts": [
+    {
+     "material": "gr_mic_body",
+     "smd": "mic_floor_40_mic_body.smd",
+     "triangles": 912
+    },
+    {
+     "material": "gr_mic_steel",
+     "smd": "mic_floor_40_mic_steel.smd",
+     "triangles": 1152
+    },
+    {
+     "material": "gr_mic_knurl",
+     "smd": "mic_floor_40_mic_knurl.smd",
+     "triangles": 328
+    },
+    {
+     "material": "gr_mic_cable",
+     "smd": "mic_floor_40_mic_cable.smd",
+     "triangles": 252
+    },
+    {
+     "material": "gr_brass",
+     "smd": "mic_floor_40_brass.smd",
+     "triangles": 128
+    },
+    {
+     "material": "gr_mic_grille",
+     "smd": "mic_floor_40_mic_grille.smd",
+     "triangles": 528
+    }
+   ],
+   "bbox_units": [
+    12.72,
+    14.12,
+    60.54
+   ],
+   "bbox_cm": [
+    32.3,
+    35.9,
+    153.8
+   ],
+   "triangles": 3300
+  },
+  {
+   "name": "mic_floor_60",
+   "qc": "gr_congress_props_v7/modelsrc/gr/props/mic_floor_60/mic_floor_60.qc",
+   "modelname": "gr/props/mic_floor_60/mic_floor_60.mdl",
+   "parts": [
+    {
+     "material": "gr_mic_body",
+     "smd": "mic_floor_60_mic_body.smd",
+     "triangles": 912
+    },
+    {
+     "material": "gr_mic_steel",
+     "smd": "mic_floor_60_mic_steel.smd",
+     "triangles": 1152
+    },
+    {
+     "material": "gr_mic_knurl",
+     "smd": "mic_floor_60_mic_knurl.smd",
+     "triangles": 328
+    },
+    {
+     "material": "gr_mic_cable",
+     "smd": "mic_floor_60_mic_cable.smd",
+     "triangles": 252
+    },
+    {
+     "material": "gr_brass",
+     "smd": "mic_floor_60_brass.smd",
+     "triangles": 128
+    },
+    {
+     "material": "gr_mic_grille",
+     "smd": "mic_floor_60_mic_grille.smd",
+     "triangles": 528
+    }
+   ],
+   "bbox_units": [
+    12.72,
+    14.12,
+    59.41
+   ],
+   "bbox_cm": [
+    32.3,
+    35.9,
+    150.9
+   ],
+   "triangles": 3300
+  },
+  {
+   "name": "flag_mast",
+   "qc": "gr_congress_props_v7/modelsrc/gr/props/flag_mast/flag_mast.qc",
+   "modelname": "gr/props/flag_mast/flag_mast.mdl",
+   "parts": [
+    {
+     "material": "gr_steel",
+     "smd": "flag_mast_steel.smd",
+     "triangles": 1152
+    },
+    {
+     "material": "gr_brass",
+     "smd": "flag_mast_brass.smd",
+     "triangles": 2132
+    },
+    {
+     "material": "gr_gold",
+     "smd": "flag_mast_gold.smd",
+     "triangles": 384
+    },
+    {
+     "material": "gr_mic_cable",
+     "smd": "flag_mast_mic_cable.smd",
+     "triangles": 132
+    },
+    {
+     "material": "gr_flag",
+     "smd": "flag_mast_flag.smd",
+     "triangles": 896
+    }
+   ],
+   "bbox_units": [
+    25.2,
+    140.6,
+    244.4
+   ],
+   "bbox_cm": [
+    64.0,
+    357.1,
+    620.8
+   ],
+   "triangles": 4696
+  }
+ ],
+ "letters": {
+  "count": 50,
+  "height": 48.0,
+  "depth": 6.0,
+  "font": "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf",
+  "groups": {
+   "cyrillic_upper": 33,
+   "digits": 10,
+   "roman": 7
+  },
+  "items": [
+   {
+    "name": "let_a",
+    "glyph": "А",
+    "depth": 6.0,
+    "width": 17.91,
+    "height": 16.42,
+    "triangles": 76
+   },
+   {
+    "name": "let_b",
+    "glyph": "Б",
+    "depth": 6.0,
+    "width": 16.95,
+    "height": 16.42,
+    "triangles": 256
+   },
+   {
+    "name": "let_v",
+    "glyph": "В",
+    "depth": 6.0,
+    "width": 16.74,
+    "height": 16.42,
+    "triangles": 440
+   },
+   {
+    "name": "let_g",
+    "glyph": "Г",
+    "depth": 6.0,
+    "width": 14.2,
+    "height": 16.42,
+    "triangles": 52
+   },
+   {
+    "name": "let_d",
+    "glyph": "Д",
+    "depth": 6.0,
+    "width": 17.92,
+    "height": 19.95,
+    "triangles": 288
+   },
+   {
+    "name": "let_e",
+    "glyph": "Е",
+    "depth": 6.0,
+    "width": 14.96,
+    "height": 16.42,
+    "triangles": 92
+   },
+   {
+    "name": "let_yo",
+    "glyph": "Ё",
+    "depth": 6.0,
+    "width": 14.96,
+    "height": 21.15,
+    "triangles": 468
+   },
+   {
+    "name": "let_zh",
+    "glyph": "Ж",
+    "depth": 6.0,
+    "width": 29.12,
+    "height": 16.42,
+    "triangles": 172
+   },
+   {
+    "name": "let_z",
+    "glyph": "З",
+    "depth": 6.0,
+    "width": 13.95,
+    "height": 17.04,
+    "triangles": 548
+   },
+   {
+    "name": "let_i",
+    "glyph": "И",
+    "depth": 6.0,
+    "width": 19.22,
+    "height": 16.42,
+    "triangles": 108
+   },
+   {
+    "name": "let_j",
+    "glyph": "Й",
+    "depth": 6.0,
+    "width": 19.22,
+    "height": 22.49,
+    "triangles": 488
+   },
+   {
+    "name": "let_k",
+    "glyph": "К",
+    "depth": 6.0,
+    "width": 19.22,
+    "height": 16.42,
+    "triangles": 108
+   },
+   {
+    "name": "let_l",
+    "glyph": "Л",
+    "depth": 6.0,
+    "width": 18.41,
+    "height": 16.74,
+    "triangles": 256
+   },
+   {
+    "name": "let_m",
+    "glyph": "М",
+    "depth": 6.0,
+    "width": 22.93,
+    "height": 16.42,
+    "triangles": 96
+   },
+   {
+    "name": "let_n",
+    "glyph": "Н",
+    "depth": 6.0,
+    "width": 19.22,
+    "height": 16.42,
+    "triangles": 108
+   },
+   {
+    "name": "let_o",
+    "glyph": "О",
+    "depth": 6.0,
+    "width": 17.71,
+    "height": 17.04,
+    "triangles": 384
+   },
+   {
+    "name": "let_p",
+    "glyph": "П",
+    "depth": 6.0,
+    "width": 19.2,
+    "height": 16.42,
+    "triangles": 76
+   },
+   {
+    "name": "let_r",
+    "glyph": "Р",
+    "depth": 6.0,
+    "width": 15.32,
+    "height": 16.42,
+    "triangles": 248
+   },
+   {
+    "name": "let_s",
+    "glyph": "С",
+    "depth": 6.0,
+    "width": 15.84,
+    "height": 17.04,
+    "triangles": 392
+   },
+   {
+    "name": "let_t",
+    "glyph": "Т",
+    "depth": 6.0,
+    "width": 16.28,
+    "height": 16.42,
+    "triangles": 60
+   },
+   {
+    "name": "let_u",
+    "glyph": "У",
+    "depth": 6.0,
+    "width": 17.48,
+    "height": 16.74,
+    "triangles": 208
+   },
+   {
+    "name": "let_f",
+    "glyph": "Ф",
+    "depth": 6.0,
+    "width": 19.46,
+    "height": 16.42,
+    "triangles": 452
+   },
+   {
+    "name": "let_h",
+    "glyph": "Х",
+    "depth": 6.0,
+    "width": 17.35,
+    "height": 16.42,
+    "triangles": 108
+   },
+   {
+    "name": "let_c",
+    "glyph": "Ц",
+    "depth": 6.0,
+    "width": 19.66,
+    "height": 19.95,
+    "triangles": 128
+   },
+   {
+    "name": "let_ch",
+    "glyph": "Ч",
+    "depth": 6.0,
+    "width": 18.71,
+    "height": 16.42,
+    "triangles": 180
+   },
+   {
+    "name": "let_sh",
+    "glyph": "Ш",
+    "depth": 6.0,
+    "width": 26.67,
+    "height": 16.42,
+    "triangles": 108
+   },
+   {
+    "name": "let_shch",
+    "glyph": "Щ",
+    "depth": 6.0,
+    "width": 27.12,
+    "height": 19.95,
+    "triangles": 160
+   },
+   {
+    "name": "let_hard",
+    "glyph": "Ъ",
+    "depth": 6.0,
+    "width": 20.36,
+    "height": 16.42,
+    "triangles": 256
+   },
+   {
+    "name": "let_y",
+    "glyph": "Ы",
+    "depth": 6.0,
+    "width": 24.98,
+    "height": 16.42,
+    "triangles": 244
+   },
+   {
+    "name": "let_soft",
+    "glyph": "Ь",
+    "depth": 6.0,
+    "width": 16.48,
+    "height": 16.42,
+    "triangles": 200
+   },
+   {
+    "name": "let_eh",
+    "glyph": "Э",
+    "depth": 6.0,
+    "width": 15.84,
+    "height": 17.04,
+    "triangles": 284
+   },
+   {
+    "name": "let_yu",
+    "glyph": "Ю",
+    "depth": 6.0,
+    "width": 26.61,
+    "height": 17.04,
+    "triangles": 444
+   },
+   {
+    "name": "let_ya",
+    "glyph": "Я",
+    "depth": 6.0,
+    "width": 18.35,
+    "height": 16.42,
+    "triangles": 276
+   },
+   {
+    "name": "num_0",
+    "glyph": "0",
+    "depth": 6.0,
+    "width": 13.56,
+    "height": 17.04,
+    "triangles": 384
+   },
+   {
+    "name": "num_1",
+    "glyph": "1",
+    "depth": 6.0,
+    "width": 10.68,
+    "height": 16.72,
+    "triangles": 40
+   },
+   {
+    "name": "num_2",
+    "glyph": "2",
+    "depth": 6.0,
+    "width": 12.14,
+    "height": 16.72,
+    "triangles": 324
+   },
+   {
+    "name": "num_3",
+    "glyph": "3",
+    "depth": 6.0,
+    "width": 12.66,
+    "height": 17.04,
+    "triangles": 600
+   },
+   {
+    "name": "num_4",
+    "glyph": "4",
+    "depth": 6.0,
+    "width": 13.83,
+    "height": 16.72,
+    "triangles": 72
+   },
+   {
+    "name": "num_5",
+    "glyph": "5",
+    "depth": 6.0,
+    "width": 12.12,
+    "height": 16.74,
+    "triangles": 412
+   },
+   {
+    "name": "num_6",
+    "glyph": "6",
+    "depth": 6.0,
+    "width": 13.05,
+    "height": 17.04,
+    "triangles": 584
+   },
+   {
+    "name": "num_7",
+    "glyph": "7",
+    "depth": 6.0,
+    "width": 12.02,
+    "height": 16.42,
+    "triangles": 32
+   },
+   {
+    "name": "num_8",
+    "glyph": "8",
+    "depth": 6.0,
+    "width": 13.3,
+    "height": 17.04,
+    "triangles": 772
+   },
+   {
+    "name": "num_9",
+    "glyph": "9",
+    "depth": 6.0,
+    "width": 13.03,
+    "height": 17.04,
+    "triangles": 584
+   },
+   {
+    "name": "rom_i",
+    "glyph": "I",
+    "depth": 6.0,
+    "width": 8.45,
+    "height": 16.42,
+    "triangles": 44
+   },
+   {
+    "name": "rom_v",
+    "glyph": "V",
+    "depth": 6.0,
+    "width": 17.93,
+    "height": 16.42,
+    "triangles": 56
+   },
+   {
+    "name": "rom_x",
+    "glyph": "X",
+    "depth": 6.0,
+    "width": 17.35,
+    "height": 16.42,
+    "triangles": 108
+   },
+   {
+    "name": "rom_l",
+    "glyph": "L",
+    "depth": 6.0,
+    "width": 14.29,
+    "height": 16.42,
+    "triangles": 52
+   },
+   {
+    "name": "rom_c",
+    "glyph": "C",
+    "depth": 6.0,
+    "width": 15.84,
+    "height": 17.04,
+    "triangles": 392
+   },
+   {
+    "name": "rom_d",
+    "glyph": "D",
+    "depth": 6.0,
+    "width": 17.53,
+    "height": 16.42,
+    "triangles": 232
+   },
+   {
+    "name": "rom_m",
+    "glyph": "M",
+    "depth": 6.0,
+    "width": 22.93,
+    "height": 16.42,
+    "triangles": 96
+   }
+  ]
+ },
+ "demo": {
+  "name": "demo_slogan",
+  "text": "ДА ЗДРАВСТВУЕТ XII СЪЕЗД",
+  "triangles": 4988,
+  "size": [
+   6.0,
+   436.1,
+   20.0
+  ]
+ },
+ "triangles": {
+  "models": 53804,
+  "collision_phys": 756,
+  "total_smd": 54560
+ },
+ "mic_previews": "scripts/render_congress_mics_software.py (numpy+Pillow, без bpy)"
 }
