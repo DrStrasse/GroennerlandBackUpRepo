@@ -1,27 +1,30 @@
 {
- "pack": "gr_darkmatter_reactor_v8_1",
+ "pack": "gr_darkmatter_reactor_v8_2",
  "date": "2026-12-19",
  "kind": "static_props",
  "status": "published",
  "compiled": false,
  "game_executed": false,
- "note": "переделка узлов по замечаниям: один марш 70 ступеней вместо двух, проёмы в наружном ограждении обхода, щиты на стенах, пульт с пола у щитов; геометрия зала и ядра не менялась",
+ "note": "переделка рабочего места оператора: пульт-кафедра с клином и наклонной панелью 28.6°, утопленный экран с козырьком, приборы со стрелками, табло 4 x 3, клавишное поле, кресло сбоку; новый проп dm_reactor_terminal — стойка доступа с головой-клином. Геометрия зала, ядра, обхода и лестницы не менялась",
  "sources": {
   "builder": "scripts/build_darkmatter_reactor.py",
   "materials": "scripts/dm_surface.py",
   "materials_check": "scripts/check_dm_materials.py",
   "previews": "scripts/render_dm_reactor_previews.py",
   "renderer": "scripts/render_smd_software.py",
-  "report": "sources/darkmatter_reactor_2026-12-19/report_v8_1.json",
+  "report": "sources/darkmatter_reactor_2026-12-19/report_v8_2.json",
   "audit": "scripts/audit_scene_logic.py",
   "audit_rules": "docs/AUDIT_RULES_RU.md",
   "remarks_log": "docs/REMARKS_LOG_RU.md",
-  "report_md": "reports/DM_REACTOR_V8_1_RU.md"
+  "report_md": "reports/DM_REACTOR_V8_2_RU.md",
+  "preflight": "compile/user_compile_kit_v2_bundle/PREFLIGHT_reactor.json"
  },
  "commands": [
-  "python3 scripts/build_darkmatter_reactor.py --out <out> --tex-size 256 --report <out>/report.json",
+  "python3 scripts/build_darkmatter_reactor.py --out <out> --tex-size 256 --report <out>/report_v8_2.json",
   "python3 scripts/check_dm_materials.py <out>/gr_darkmatter_reactor",
-  "python3 scripts/render_dm_reactor_previews.py --pack <out>/gr_darkmatter_reactor/modelsrc/gr/props --dir previews/darkmatter_reactor_2026-12-19"
+  "python3 scripts/render_dm_reactor_previews.py --pack <out>/gr_darkmatter_reactor/modelsrc/gr/props --dir previews/darkmatter_reactor_2026-12-19",
+  "python3 scripts/audit_scene_logic.py",
+  "python3 compile/user_compile_kit_v2_bundle/preflight.py --pack <out>/gr_darkmatter_reactor --json compile/user_compile_kit_v2_bundle/PREFLIGHT_reactor.json"
  ],
  "packs": {
   "gr_darkmatter_reactor_v8": {
@@ -43,44 +46,91 @@
    "props": 4,
    "triangles": 57212,
    "materials": 15
+  },
+  "gr_darkmatter_reactor_v8_2": {
+   "file": "packs/gr_darkmatter_reactor_v8_2.zip",
+   "bytes": 7023400,
+   "sha256": "227a2bb24fe0c799f85e9d6d5523b7c00a96abf3fe8e75b036e1d7780eca6465",
+   "unpacked_bytes": 28796780,
+   "files": 123,
+   "props": 5,
+   "triangles": 65500,
+   "materials": 15,
+   "note": "актуальный пак: переделанное рабочее место оператора + новый терминал доступа"
   }
  },
  "models": {
   "dm_reactor_hall": {
-   "triangles": 10840,
+   "triangles": 11192,
    "parts": 9,
    "bbox_units": [
     1616.0,
     1616.0,
     1146.0
+   ],
+   "bbox_cm": [
+    4104.6,
+    4104.6,
+    2910.8
    ]
   },
   "dm_reactor_core": {
-   "triangles": 25528,
+   "triangles": 23320,
    "parts": 11,
    "bbox_units": [
     1160.0,
     1160.0,
     1132.0
+   ],
+   "bbox_cm": [
+    2946.4,
+    2946.4,
+    2875.3
    ]
   },
   "dm_reactor_gantry": {
-   "triangles": 22552,
-   "parts": 9,
+   "triangles": 20896,
+   "parts": 3,
    "bbox_units": [
     1600.0,
     1600.0,
-    719.0
+    706.0
+   ],
+   "bbox_cm": [
+    4064.0,
+    4064.0,
+    1793.1
    ]
   },
   "dm_reactor_console": {
-   "triangles": 544,
-   "parts": 8,
+   "triangles": 8508,
+   "parts": 7,
    "bbox_units": [
-    91.0,
-    150.0,
-    123.0
-   ]
+    112.0,
+    65.0,
+    53.8
+   ],
+   "bbox_cm": [
+    284.5,
+    165.0,
+    136.6
+   ],
+   "note": "кафедра 284.5 x 165 x 136.6 см: плита, цоколь, тумба с дверцей, столешница 76 см, клин с панелью 28.57°, экран 78.7 x 39.1 см в корпусе с козырьком, 4 прибора, табло 4 x 3, клавишное поле 11 x 4, блок ручек и рычага, аварийная кнопка, кабельный стояк, кресло на 5 лучей"
+  },
+  "dm_reactor_terminal": {
+   "triangles": 1584,
+   "parts": 7,
+   "bbox_units": [
+    31.0,
+    24.0,
+    61.6
+   ],
+   "bbox_cm": [
+    78.7,
+    61.0,
+    156.5
+   ],
+   "note": "терминал 78.7 x 61 x 156.5 см: плита на 4 анкерах, стойка с рёбрами и поясом, голова-клин 22° с утопленным экраном в рамке, 3 клавиши, считыватель карты, 4 индикатора, сальник и кабель в пол"
   }
  },
  "layout": {
@@ -141,7 +191,8 @@
     180,
     225
    ],
-   "facing": "к ядру"
+   "facing": "к ядру",
+   "note": "на полу у настенных щитов, снаружи габарита обхода; с обхода консоли убраны — они перекрывали проход 90 юнитов; dm_reactor_terminal в раскладку зала не входит — ставится вручную"
   }
  }
 }

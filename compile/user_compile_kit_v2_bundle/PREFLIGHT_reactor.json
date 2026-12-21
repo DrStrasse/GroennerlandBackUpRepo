@@ -1,16 +1,16 @@
 {
- "pack_root": "/tmp/dmr8c/gr_darkmatter_reactor",
+ "pack_root": "/tmp/dmr2/gr_darkmatter_reactor",
  "models": [
   {
    "qc": "modelsrc/gr/props/dm_reactor_console/dm_reactor_console.qc",
    "modelname": "gr/props/dm_reactor_console/dm_reactor_console.mdl",
    "materials": [
     "dm_steel_dark",
-    "dm_paint",
     "dm_paint_dark",
+    "dm_paint",
     "dm_steel",
-    "dm_brass",
     "dm_glass_deep",
+    "dm_brass",
     "dm_lamp"
    ],
    "errors": [],
@@ -74,14 +74,32 @@
    "staticprop": true,
    "solid": true,
    "bodies": 9
+  },
+  {
+   "qc": "modelsrc/gr/props/dm_reactor_terminal/dm_reactor_terminal.qc",
+   "modelname": "gr/props/dm_reactor_terminal/dm_reactor_terminal.mdl",
+   "materials": [
+    "dm_steel_dark",
+    "dm_paint_dark",
+    "dm_brass",
+    "dm_paint",
+    "dm_steel",
+    "dm_glass_deep",
+    "dm_lamp"
+   ],
+   "errors": [],
+   "warnings": [],
+   "staticprop": true,
+   "solid": true,
+   "bodies": 7
   }
  ],
- "materials_dir": "/tmp/dmr8c/gr_darkmatter_reactor/materials",
+ "materials_dir": "/tmp/dmr2/gr_darkmatter_reactor/materials",
  "errors": [],
  "warnings": [],
  "materials_used": 15,
  "vmt_count": 15,
  "vtf_count": 28,
- "qc_count": 4,
+ "qc_count": 5,
  "blocking": 0
 }

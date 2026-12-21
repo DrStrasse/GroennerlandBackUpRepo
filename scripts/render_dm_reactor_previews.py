@@ -30,7 +30,7 @@ def _load(name, path):
 rs = _load("render_smd_software", HERE / "render_smd_software.py")
 bs = _load("build_congress_sheets", HERE / "build_congress_sheets.py")
 
-HALL, CORE, GANTRY, CONSOLE = "hal", "cor", "gan", "con"
+HALL, CORE, GANTRY, CONSOLE, TERMINAL = "hal", "cor", "gan", "con", "ter"
 
 # (файл, набор, азимут, возвышение, фокус, полукадр, clip, размер)
 VIEWS = [
@@ -57,8 +57,12 @@ VIEWS = [
     ("gantry_walkway_clear.png", (HALL, GANTRY, CORE), 70, 26, (0, 0, 470), 1260, -560, 700),
     # --- настенный щит и рабочее место у стены --------------------------- #
     ("wall_cabinet.png", (HALL,), 24, 8, (500, -730, 290), 320, -120, 620),
-    # --- консоль отдельным пропом --------------------------------------- #
-    ("console_prop.png", (CONSOLE,), 152, 14, (0, 0, 62), 210, None, 520),
+    # --- рабочее место оператора и терминал доступа, отдельными пропами -- #
+    ("console_prop.png", (CONSOLE,), 148, 16, (0, 0, 30), 92, None, 660),
+    ("console_front.png", (CONSOLE,), 92, 6, (0, 0, 28), 76, None, 660),
+    ("console_panel.png", (CONSOLE,), 104, 3, (0, 0, 42), 58, None, 660),
+    ("terminal_prop.png", (TERMINAL,), 148, 14, (0, 0, 31), 46, None, 660),
+    ("terminal_front.png", (TERMINAL,), 92, 5, (0, 0, 31), 40, None, 660),
 ]
 
 TITLES = {
@@ -79,7 +83,11 @@ TITLES = {
     "gantry_stair_top.png": ("верх марша", "верхняя ступень вровень с настилом мостика"),
     "gantry_walkway_clear.png": ("обход свободен", "на настиле нет ни пультов, ни ящиков"),
     "wall_cabinet.png": ("щит на стене", "корпус прижат к стене, кронштейны, лоток по полу"),
-    "console_prop.png": ("dm_reactor_console", "тумба, наклонный пульт, приборы, экран, табурет"),
+    "console_prop.png": ("dm_reactor_console, 3/4", "тумба с дверцей, столешница 76 см, клин с панелью 28.6°, кресло сбоку"),
+    "console_front.png": ("dm_reactor_console, фронт", "табло 4 × 3, экран с козырьком, четыре прибора, клавишное поле"),
+    "console_panel.png": ("dm_reactor_console, панель", "рамка экрана, ряд кнопок, приборы со стрелками, табло"),
+    "terminal_prop.png": ("dm_reactor_terminal, 3/4", "стойка на анкерах, голова-клин 22°, рамка экрана, клавиши, считыватель"),
+    "terminal_front.png": ("dm_reactor_terminal, фронт", "экран в рамке, три клавиши, щель карты, индикаторы, сальник в полу"),
 }
 
 SHEETS = [
@@ -97,14 +105,15 @@ SHEETS = [
      [[("gantry_ring.png", 660), ("gantry_stair.png", 660), ("gantry_stair_side.png", 660)],
       [("gantry_stair_top.png", 620), ("gantry_stair_bottom.png", 620),
        ("gantry_walkway_clear.png", 620)],
-      [("wall_cabinet.png", 620), ("console_prop.png", 620)]]),
+      [("wall_cabinet.png", 620), ("console_prop.png", 620), ("terminal_prop.png", 620)]]),
 ]
 
 
 def collect(pack: Path, tags):
     files = []
     for tag in tags:
-        for prop in ("dm_reactor_hall", "dm_reactor_core", "dm_reactor_gantry", "dm_reactor_console"):
+        for prop in ("dm_reactor_hall", "dm_reactor_core", "dm_reactor_gantry",
+                     "dm_reactor_console", "dm_reactor_terminal"):
             if not prop.split("_")[-1].startswith(tag):
                 continue
             for p in sorted((pack / prop).glob("*.smd")):

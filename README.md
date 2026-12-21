@@ -1,6 +1,6 @@
 ## Реакторный зал ДМ-4 — переработка с нуля (Half-Life 2 / cyberpunk)
 
-**[Скачать gr_darkmatter_reactor_v8_1.zip](sources/darkmatter_reactor_2026-12-19/packs/gr_darkmatter_reactor_v8_1.zip)** · [Предпоказ](previews/darkmatter_reactor_2026-12-19/PREVIEW.md) · [Лист по залу](previews/darkmatter_reactor_2026-12-19/sheet_reactor.png) · [Лист по ядру](previews/darkmatter_reactor_2026-12-19/sheet_core.png) · [Лист по обходу](previews/darkmatter_reactor_2026-12-19/sheet_gantry.png) · [Отчёт по-русски](reports/DM_REACTOR_V8_1_RU.md) · [Правила проверки](docs/AUDIT_RULES_RU.md) · [Журнал замечаний](docs/REMARKS_LOG_RU.md)
+**[Скачать gr_darkmatter_reactor_v8_2.zip](sources/darkmatter_reactor_2026-12-19/packs/gr_darkmatter_reactor_v8_2.zip)** · [Предпоказ](previews/darkmatter_reactor_2026-12-19/PREVIEW.md) · [Лист по залу](previews/darkmatter_reactor_2026-12-19/sheet_reactor.png) · [Лист по ядру](previews/darkmatter_reactor_2026-12-19/sheet_core.png) · [Лист по обходу](previews/darkmatter_reactor_2026-12-19/sheet_gantry.png) · [Отчёт по-русски](reports/DM_REACTOR_V8_2_RU.md) · [Правила проверки](docs/AUDIT_RULES_RU.md) · [Журнал замечаний](docs/REMARKS_LOG_RU.md)
 
 **Это новая установка, а не правка v6.** Вместо сферы r 74 в октагоне — огромный
 кубический зал 1600 × 1600 × 1120 юнитов (≈ 40 × 40 × 28 м) и сферическое ядро
@@ -30,6 +30,19 @@ r 300 из **четырёх разных стёкол**: прозрачное (�
 проверяется программно: `scripts/audit_scene_logic.py` — 847 деталей, 0 нарушений
 по правилам [`docs/AUDIT_RULES_RU.md`](docs/AUDIT_RULES_RU.md).
 
+**v8.2 — рабочее место оператора и терминал.** Прошлый пульт был шкафом с
+плитой-экраном наверху, приборы ни к чему не крепились — переделан целиком:
+кафедра 284 × 165 × 137 см (плита на полу → цоколь → тумба с дверцей на
+петлях → столешница 76 см → клин с наклонной панелью 28.57°), панель собрана в
+своём кадре и посажена на грань клина, поэтому стык сплошной; на панели
+утопленный экран 78.7 × 39.1 см в корпусе с козырьком, табло 4 × 3, четыре
+прибора со стрелками, ряд кнопок; на столе клавишное поле 11 × 4, блок ручек и
+рычага, грибковая аварийная кнопка; кабельный стояк в пол; кресло на пяти лучах
+стоит сбоку. Добавлен новый проп **`dm_reactor_terminal`** — стойка доступа
+79 × 61 × 156 см с головой-клином 22°: экран в стальной рамке, клавиши,
+считыватель карты, сальник с кабелем в полу. Зал, ядро, обход и лестница не
+менялись. Подробно — в [`reports/DM_REACTOR_V8_2_RU.md`](reports/DM_REACTOR_V8_2_RU.md).
+
 **Материалы — главное.** Каждое стекло: `$translucent 1`, `$nocull 1`,
 `$allowalphatocoverage 1`, `$bumpmap`, `$envmap env_cubemap`, `$phong 1` с
 `$phongfresnelranges`, `$surfaceprop glass`; базовая VTF пишется в BGRA8888
@@ -37,10 +50,10 @@ r 300 из **четырёх разных стёкол**: прозрачное (�
 стена». Проверка `scripts/check_dm_materials.py` валит сборку, если у стекла
 нет альфы в VTF, нет любого из ключей VMT или если в VMT попал `$mostlyopaque`.
 `$mostlyopaque` — только команда QC, и только там, где прозрачны одни экраны
-(пульт), но не у ядра.
+(рабочее место оператора), но не у ядра.
 
-4 модели, 15 материалов, 57 212 треугольника. Размер 6 952 197 байт, sha256
-`87331e8ab8dbc969fa0e3c2aa08968aa9f28ba191f56799b3ce27854b9dcb39e`.
+5 моделей, 15 материалов, 65 500 треугольников. Размер 7 023 400 байт, sha256
+`227a2bb24fe0c799f85e9d6d5523b7c00a96abf3fe8e75b036e1d7780eca6465`.
 Всё `$staticprop`, `$contents "solid"`, коллизия — выпуклая. **Нативный
 StudioMDL/игра не запускались** (`"compiled": false`) — геометрия проверена
 рендерами по тем же SMD; в программном рендерере найдены и исправлены три

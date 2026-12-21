@@ -1,4 +1,4 @@
-# Набор для сборки v2: реактор ДМ-4 v8.1 + пропы съезда v8
+# Набор для сборки v2: реактор ДМ-4 v8.2 + пропы съезда v8
 
 **Что это.** Готовые к нативной компиляции исходники двух паков, скрипт
 предполётной проверки и запускалка StudioMDL. Скрипты пишут логи и отчёт с
@@ -15,7 +15,7 @@
 
 | Пак | Модели | Ссылка |
 |---|---|---|
-| `gr_darkmatter_reactor_v8_1.zip` | 4 (зал, ядро, обход, пульт) | https://github.com/DrStrasse/GroennerlandBackUpRepo/raw/arena/7fc2cdb4-groennerlandbackuprepo/sources/darkmatter_reactor_2026-12-19/packs/gr_darkmatter_reactor_v8_1.zip |
+| `gr_darkmatter_reactor_v8_2.zip` | 5 (зал, ядро, обход, рабочее место оператора, терминал доступа) | https://github.com/DrStrasse/GroennerlandBackUpRepo/raw/arena/7fc2cdb4-groennerlandbackuprepo/sources/darkmatter_reactor_2026-12-19/packs/gr_darkmatter_reactor_v8_2.zip |
 | `gr_congress_props_v8.zip` | 58 (флаги, баннеры, символика, микрофоны, алфавит) | https://github.com/DrStrasse/GroennerlandBackUpRepo/raw/arena/7fc2cdb4-groennerlandbackuprepo/sources/props_2026-12-19/packs/gr_congress_props_v8.zip |
 
 Распакуйте в две разные папки, например `D:\gr\reactor` и `D:\gr\props`.
