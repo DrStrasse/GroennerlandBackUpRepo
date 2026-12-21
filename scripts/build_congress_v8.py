@@ -432,8 +432,10 @@ def gr_state_emblem():
     """Герб: круглый щит, шестерня, глобус, меч, лавровый венец, подвес.
 
     Щит стоит в плоскости XZ лицом в −Y (как и вся символика v8), низ — на нуле.
-    Слойность: чёрная плита → красная эмаль → золотой бортик → шестерня →
-    глобус → меч поверх → венец по нижней дуге.
+    Композиция и палитра — как в исходном логотипе, а не «золото с лавром»:
+    чёрная плита → красная эмаль → белый бортик → **чёрная** шестерня (16 зубьев)
+    с белым обводом → белый глобус → **чёрный** меч с навершием вверху.
+    Лаврового венца в исходнике нет — он убран.
     """
     K = {}
 
@@ -447,70 +449,79 @@ def gr_state_emblem():
     add("gr_enamel_red", smooth(transform(lathe([(0.0, 0.0), (R, 0.0), (R, 0.55),
                                                  (R - 0.9, 0.85), (0.0, 0.85)], segments=56),
                                           (0.0, 0.0, 0.0), (90.0, 0.0, 0.0))))
-    add("gr_gold", smooth(torus(R - 0.32, 0.55, segments=56, center=(0.0, -0.30, 0.0),
-                                plane="xz")))
-    # шестерня: тело-обод + зубцы
-    add("gr_gold", smooth(torus(11.35, 1.15, segments=48, center=(0.0, -1.15, 0.0),
-                                plane="xz")))
-    for i in range(24):
-        a = 360.0 * i / 24.0
-        add("gr_gold", smooth(transform(box((1.15, 1.30, 1.70), (0.0, 0.0, 0.0)),
-                                        (12.55 * math.cos(math.radians(a)), -1.15,
-                                         12.55 * math.sin(math.radians(a))),
-                                        (0.0, -a, 0.0))))
-    # глобус в шестерне
-    add("gr_steel", smooth(sphere(3.55, (0.0, -1.20, 0.0), segments=24, rings=12)))
-    for plane in ("xy", "yz"):
-        add("gr_gold", smooth(torus(3.60, 0.16, segments=30, center=(0.0, -1.20, 0.0),
-                                    plane=plane)))
-    add("gr_gold", smooth(torus(3.60, 0.16, segments=30, center=(0.0, -1.20, 0.0),
-                                plane="xz")))
-    # меч: клинок выходит из-за глобуса сверху, рукоять — снизу (ничего не режет
-    # глобус: две отдельные части, как у настоящего рельефа в два слоя)
-    sw_y = -2.30
-    # клинок: ромбическое сечение, ровная часть до 12.6, сужение и острие 16.9
-    add("gr_gold", smooth(_blade(1.34, 0.62, -3.60, 12.60, 16.90, y=sw_y)))
-    # дол (жёлоб) — узкая латунная полоса по центру клинка
-    add("gr_brass", smooth(box((0.30, 0.20, 15.20), (0.0, sw_y - 0.52, 4.05))))
-    # перекрестье: слегка отогнутые книзу концы
-    add("gr_gold", smooth(box((7.20, 1.00, 1.10), (0.0, sw_y, -4.62))))
-    for sx in (-3.30, 3.30):
-        add("gr_gold", smooth(transform(box((1.30, 0.90, 0.80), (0.0, 0.0, 0.0)),
-                                        (sx, sw_y, -5.02), (0.0, 0.0, 0.0))))
-    # рукоять с обмоткой и головка
-    add("gr_brass", smooth(cylinder(0.78, 3.40, (0.0, sw_y, -6.95), segments=16)))
-    for k in range(5):
-        add("gr_steel", smooth(torus(0.84, 0.14, segments=16,
-                                     center=(0.0, sw_y, -5.55 - 0.72 * k), plane="xz")))
-    add("gr_gold", smooth(sphere(1.12, (0.0, sw_y, -9.05), segments=16, rings=8)))
-    # лавровый венец: две ветви по нижней дуге, лист под 40° к касательной
-    # Лавровый венец: ветви идут по нижней дуге навстречу друг другу.
-    # Бокс листа вытянут по +Z; поворот вокруг Y на φ переводит +Z в направление
-    # с полярным углом (90° − φ), а касательная в точке θ — это (θ + 90°),
-    # значит φ = −θ ∓ tilt: лист ложится по ветви и слегка «расходится» наружу.
-    add("gr_gold", smooth(_laurel_branch(15.7, -0.98, 264.0, 196.0, 9, 2.20, 0.50)))
-    add("gr_gold", smooth(_laurel_branch(15.7, -0.98, 276.0, 344.0, 9, 2.20, 0.50)))
-    # подвес: два рым-болта над бортиком и кольца в них
-    for sx in (-7.2, 7.2):
-        # рым-болт: плита на бортике, стойка, ушко, кольцо насквозь ушка
-        add("gr_brass", smooth(box((2.00, 0.70, 0.55), (sx, 0.0, R - 0.10))))
-        add("gr_brass", smooth(cylinder(0.42, 1.55, (sx, 0.0, R + 0.55), segments=12)))
-        add("gr_brass", smooth(transform(torus(0.62, 0.20, segments=16,
-                                              center=(sx, 0.0, R + 1.75), plane="yz"),
-                                        (0.0, 0.0, 0.0), (0.0, 0.0, 0.0))))
-        add("gr_gold", smooth(torus(1.32, 0.26, segments=22,
-                                    center=(sx, 0.0, R + 2.95), plane="xz")))
-    # крепёж с тыла
-    for i in range(3):
-        a = math.radians(120.0 * i + 90.0)
-        add("gr_steel", smooth(transform(cylinder(0.45, 1.6, (0.0, 0.0, 0.0), segments=8),
-                                          ((R - 4.5) * math.cos(a), 1.4,
-                                           (R - 4.5) * math.sin(a)), (90.0, 0.0, 0.0))))
+    add("gr_silver", smooth(torus(R - 0.32, 0.55, segments=56, center=(0.0, -0.30, 0.0),
+                                  plane="xz")))
+    # белый обвод под шестернёй: в исходнике чёрная шестерня отделена от поля
+    # светлой линией, без неё рельеф сливается с эмалью
+    add("gr_silver", smooth(torus(13.18, 0.22, segments=54, center=(0.0, -1.05, 0.0),
+                                  plane="xz")))
+    # шестерня: чёрное тело-обод + 16 зубьев, как в исходнике
+    add("gr_black", smooth(torus(11.60, 1.45, segments=48, center=(0.0, -1.15, 0.0),
+                                 plane="xz")))
+    for i in range(16):
+        a = 360.0 * i / 16.0
+        # зуб: длинная сторона бокса — радиальная (локальный X после поворота)
+        add("gr_silver", smooth(transform(box((3.35, 0.70, 2.10), (0.0, 0.0, 0.0)),
+                                         (13.00 * math.cos(math.radians(a)), -0.85,
+                                          13.00 * math.sin(math.radians(a))),
+                                         (0.0, -a, 0.0))))
+        add("gr_black", smooth(transform(box((3.10, 1.30, 1.70), (0.0, 0.0, 0.0)),
+                                         (13.00 * math.cos(math.radians(a)), -1.15,
+                                          13.00 * math.sin(math.radians(a))),
+                                         (0.0, -a, 0.0))))
+    # глобус в шестерне: белый, обручи чёрные (в исходнике — белый шар с чёрными
+    # материками; континенты в рельефе не воспроизводятся, честно сказано в отчёте)
+    add("gr_silver", smooth(sphere(5.60, (0.0, -1.20, 0.0), segments=26, rings=13)))
+    for plane in ("xy", "yz", "xz"):
+        add("gr_black", smooth(torus(5.64, 0.18, segments=30, center=(0.0, -1.20, 0.0),
+                                     plane=plane)))
+    # меч: в исходнике навершие сверху, клинок-полоса идёт вниз через глобус
+    # и заканчивается шариком у нижней кромки шестерни. Собираем как в логотипе.
+    sw_y = -7.40            # плоскость меча перед глобусом, как в логотипе
+    sword = {}
+    def sw(mat, tris):
+        sword.setdefault(mat, []).extend(tris)
+    # белый обвод ставится позади каждой чёрной части: в исходнике меч чёрный
+    # с белой окантовкой, иначе на чёрной шестерне он не читается
+    sw("gr_silver", smooth(sphere(1.62, (0.0, sw_y + 0.30, 15.90), segments=16, rings=8)))
+    sw("gr_black", smooth(sphere(1.35, (0.0, sw_y, 15.90), segments=16, rings=8)))   # навершие
+    sw("gr_silver", smooth(cylinder(0.84, 3.30, (0.0, sw_y + 0.30, 13.55), segments=14)))
+    sw("gr_black", smooth(cylinder(0.62, 3.30, (0.0, sw_y, 13.55), segments=14)))    # рукоять
+    sw("gr_silver", smooth(box((7.90, 0.60, 1.55), (0.0, sw_y + 0.30, 10.40))))
+    sw("gr_black", smooth(box((7.40, 1.10, 1.05), (0.0, sw_y, 10.40))))             # перекрестье
+    sw("gr_black", smooth(box((1.90, 1.05, 22.90), (0.0, sw_y, -1.90))))             # клинок-полоса
+    for sx in (-1.02, 1.02):
+        sw("gr_silver", smooth(box((0.22, 0.55, 22.90), (sx, sw_y + 0.28, -1.90))))
+    sw("gr_silver", smooth(sphere(1.58, (0.0, sw_y + 0.26, -9.70), segments=16, rings=8)))
+    sw("gr_black", smooth(sphere(1.30, (0.0, sw_y, -9.70), segments=16, rings=8)))   # шарик внизу
+    sw("gr_black", smooth(sphere(1.30, (0.0, sw_y, -13.45), segments=16, rings=8)))  # шарик внизу
+    for mat, tris in sword.items():
+        add(mat, tris)
     return K
 
 
-def _gear_disc(r, y_face, mat_field, mat_relief, teeth=14):
-    """Диск награды лицом в −Y: тело, бортик, шестерня, звезда, центр.
+def _print_disc(r, y, segments=44):
+    """Плоский диск лицом в −Y с планарной UV-развёрткой 0..1.
+
+    Нужен, чтобы напечатать на эмали награды исходную эмблему логотипа
+    (текстуры `gr_award_face_red` / `gr_award_face_black`), а не собирать её
+    заново из шестерни, глобуса и меча: чем ближе к исходнику, тем лучше.
+    """
+    tris = []
+    for i in range(segments):
+        a0 = 2.0 * math.pi * i / segments
+        a1 = 2.0 * math.pi * (i + 1) / segments
+        x0, z0 = r * math.cos(a0), r * math.sin(a0)
+        x1, z1 = r * math.cos(a1), r * math.sin(a1)
+        tris += tri((0.0, y, 0.0), (x0, y, z0), (x1, y, z1),
+                    ((0.5, 0.5),
+                     (0.5 + x0 / (2.0 * r), 0.5 - z0 / (2.0 * r)),
+                     (0.5 + x1 / (2.0 * r), 0.5 - z1 / (2.0 * r))))
+    return tris
+
+
+def _gear_disc(r, y_face, mat_field, mat_relief, mat_print, teeth=14):
+    """Диск награды лицом в −Y: тело из эмали, бортик с зернью, печать эмблемы.
 
     Конвенция та же, что у герба: профильная z после поворота на +90 вокруг X
     уходит в −y, поэтому рельеф ставится на `y_face - смещение`.
@@ -523,29 +534,23 @@ def _gear_disc(r, y_face, mat_field, mat_relief, teeth=14):
     add(mat_field, smooth(transform(lathe([(0.0, 0.0), (r, 0.0), (r, 0.34),
                                            (r - 0.42, 0.52), (0.0, 0.52)], segments=40),
                                     (0.0, y_face, 0.0), (90.0, 0.0, 0.0))))
-    add(mat_relief, smooth(torus(r - 0.26, 0.14, segments=40,
-                                 center=(0.0, y_face - 0.30, 0.0), plane="xz")))
-    add(mat_relief, _gear_ring(r * 0.60, r * 0.46, 0.30, teeth=teeth,
-                               center=(0.0, y_face - 0.40, 0.0)))
-    # зернь по бортику: 28 шариков — читается награда и в игре, и на превью,
-    # в отличие от мелкого лавра, который на 5 см сливался с полем
+    # лицо награды — исходная эмблема логотипа, напечатанная на эмали.
+    # Профиль эмали уходит вперёд до 0.52, поэтому печать ставится перед ним,
+    # а не «на плоскость»: иначе она оказывается внутри тела диска.
+    add(mat_print, _print_disc(r - 0.45, y_face - 0.53, segments=44))
+    # ободок и зернь по бортику: единственный рельеф на лице, рамка для печати
+    add(mat_relief, smooth(torus(r - 0.20, 0.10, segments=40,
+                                 center=(0.0, y_face - 0.12, 0.0), plane="xz")))
     for i in range(28):
         a = math.radians(360.0 * i / 28.0)
         add(mat_relief, smooth(sphere(r * 0.055,
-                                      (r * 0.895 * math.cos(a), y_face - 0.46,
-                                       r * 0.895 * math.sin(a)),
+                                      (r * 0.955 * math.cos(a), y_face - 0.10,
+                                       r * 0.955 * math.sin(a)),
                                       segments=8, rings=4)))
-    add(mat_relief, smooth(torus(r * 0.62, 0.045, segments=40,
-                                 center=(0.0, y_face - 0.36, 0.0), plane="xz")))
-    # центр — тот же мотив, что на гербе: глобус с золотыми обручами
-    add("gr_steel", smooth(sphere(r * 0.26, (0.0, y_face - 0.56, 0.0), segments=18, rings=9)))
-    for plane in ("xy", "yz", "xz"):
-        add(mat_relief, smooth(torus(r * 0.264, 0.038, segments=22,
-                                     center=(0.0, y_face - 0.56, 0.0), plane=plane)))
     return K
 
 
-def _medal(mat_field, mat_relief, mat_metal):
+def _medal(mat_field, mat_relief, mat_metal, mat_print="gr_award_face_red"):
     """Награда: колодка-пятиугольник, подвесное кольцо, диск. Лицом в −Y."""
     K = {}
 
@@ -577,7 +582,7 @@ def _medal(mat_field, mat_relief, mat_metal):
     add(mat_metal, smooth(torus(0.52, 0.085, segments=18,
                                 center=(0.0, -th / 2, top - 2.30), plane="xz")))
     # диск под кольцом
-    for mat, tris in _gear_disc(2.35, 0.0, mat_field, mat_relief).items():
+    for mat, tris in _gear_disc(2.35, 0.0, mat_field, mat_relief, mat_print).items():
         add(mat, transform(tris, (0.0, 0.0, top - 4.85), (0.0, 0.0, 0.0)))
     return K
 
@@ -587,7 +592,7 @@ def gr_medal_gold():
 
 
 def gr_medal_silver():
-    return _medal("gr_enamel_black", "gr_silver", "gr_silver")
+    return _medal("gr_enamel_black", "gr_silver", "gr_silver", "gr_award_face_black")
 
 
 def gr_medal_bronze():
@@ -637,13 +642,10 @@ def gr_order_star():
     add("gr_enamel_red", smooth(transform(lathe([(0.0, 0.40), (1.62, 0.40), (1.56, 0.58),
                                                  (0.0, 0.58)], segments=32),
                                           (0.0, 0.0, 0.0), (90.0, 0.0, 0.0))))
-    add("gr_gold", _gear_ring(1.02, 0.78, 0.22, teeth=12, center=(0.0, -0.62, 0.0)))
-    add("gr_gold", smooth(_laurel_branch(1.24, -0.56, 258.0, 196.0, 7, 0.42, 0.10, thick=0.08)))
-    add("gr_gold", smooth(_laurel_branch(1.24, -0.56, 282.0, 344.0, 7, 0.42, 0.10, thick=0.08)))
-    add("gr_silver", smooth(sphere(0.34, (0.0, -0.74, 0.0), segments=14, rings=7)))
-    for plane in ("xy", "yz"):
-        add("gr_gold", smooth(torus(0.345, 0.055, segments=18,
-                                    center=(0.0, -0.74, 0.0), plane=plane)))
+    # медальон — исходная эмблема логотипа, напечатанная на эмали
+    add("gr_award_face_red", _print_disc(1.30, -0.60, segments=40))
+    add("gr_silver", smooth(torus(1.34, 0.06, segments=36,
+                                  center=(0.0, -0.60, 0.0), plane="xz")))
     add("gr_steel", smooth(transform(cylinder(0.07, R * 1.5, (0.0, 0.0, 0.0), segments=6),
                                      (0.0, 0.30, 0.0), (0.0, 90.0, 0.0))))
     return K
@@ -695,12 +697,11 @@ def gr_badge_chest():
         add("gr_brass", quad((a[0], 0.0, a[1]), (b[0], 0.0, b[1]),
                              (b[0], th, b[1]), (a[0], th, a[1]),
                              ((0.0, 0.0), (1.0, 0.0), (1.0, 1.0), (0.0, 1.0))))
-    # рельеф поверх эмали: шестерня, звезда, ободок
-    add("gr_gold", smooth(torus(0.98, 0.10, segments=28, center=(0.0, -0.04, h * 0.58),
+    # на щите — исходная эмблема логотипа (печать на эмали) и золотой ободок
+    add("gr_award_face_red", transform(_print_disc(0.94, -0.03, segments=36),
+                                       (0.0, 0.0, h * 0.58), (0.0, 0.0, 0.0)))
+    add("gr_gold", smooth(torus(0.98, 0.055, segments=30, center=(0.0, -0.05, h * 0.58),
                                 plane="xz")))
-    add("gr_gold", transform(_gear_ring(0.80, 0.58, 0.18, teeth=12, center=(0.0, 0.0, 0.0)),
-                             (0.0, -0.08, h * 0.58), (0.0, 0.0, 0.0)))
-    add("gr_gold", transform(_medal_star(0.40), (0.0, -0.14, h * 0.58), (0.0, 0.0, 0.0)))
     # булавка с тыла
     add("gr_steel", smooth(transform(cylinder(0.06, w - 0.3, (0.0, 0.0, 0.0), segments=6),
                                      (0.0, th + 0.12, h * 0.55), (0.0, 90.0, 0.0))))

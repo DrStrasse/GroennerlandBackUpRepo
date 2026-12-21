@@ -1,5 +1,5 @@
 {
- "pack_root": "/tmp/cgv8final/gr_congress_props_v8",
+ "pack_root": "/tmp/cgv8orig/gr_congress_props_v8",
  "models": [
   {
    "qc": "modelsrc/gr/props/banner_wall/banner_wall.qc",
@@ -120,6 +120,7 @@
    "materials": [
     "gr_enamel_red",
     "gr_brass",
+    "gr_award_face_red",
     "gr_gold",
     "gr_steel"
    ],
@@ -127,7 +128,7 @@
    "warnings": [],
    "staticprop": true,
    "solid": true,
-   "bodies": 4
+   "bodies": 5
   },
   {
    "qc": "modelsrc/gr/props/gr_cockade/gr_cockade.qc",
@@ -183,7 +184,7 @@
     "gr_cloth_deep",
     "gr_bronze",
     "gr_enamel_red",
-    "gr_steel"
+    "gr_award_face_red"
    ],
    "errors": [],
    "warnings": [],
@@ -199,7 +200,7 @@
     "gr_cloth_deep",
     "gr_gold",
     "gr_enamel_red",
-    "gr_steel"
+    "gr_award_face_red"
    ],
    "errors": [],
    "warnings": [],
@@ -215,7 +216,7 @@
     "gr_cloth_deep",
     "gr_silver",
     "gr_enamel_black",
-    "gr_steel"
+    "gr_award_face_black"
    ],
    "errors": [],
    "warnings": [],
@@ -229,7 +230,7 @@
    "materials": [
     "gr_silver",
     "gr_enamel_red",
-    "gr_gold",
+    "gr_award_face_red",
     "gr_steel"
    ],
    "errors": [],
@@ -275,15 +276,13 @@
    "materials": [
     "gr_black",
     "gr_enamel_red",
-    "gr_gold",
-    "gr_steel",
-    "gr_brass"
+    "gr_silver"
    ],
    "errors": [],
    "warnings": [],
    "staticprop": true,
    "solid": true,
-   "bodies": 5
+   "bodies": 3
   },
   {
    "qc": "modelsrc/gr/props/let_a/let_a.qc",
@@ -801,12 +800,12 @@
    "bodies": 6
   }
  ],
- "materials_dir": "/tmp/cgv8final/gr_congress_props_v8/materials",
+ "materials_dir": "/tmp/cgv8orig/gr_congress_props_v8/materials",
  "errors": [],
  "warnings": [],
- "materials_used": 24,
- "vmt_count": 28,
- "vtf_count": 56,
+ "materials_used": 26,
+ "vmt_count": 30,
+ "vtf_count": 60,
  "qc_count": 58,
  "blocking": 0
 }

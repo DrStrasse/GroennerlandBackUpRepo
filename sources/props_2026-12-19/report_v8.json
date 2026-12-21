@@ -240,7 +240,7 @@
         {
           "material": "gr_black",
           "smd": "gr_state_emblem_black.smd",
-          "triangles": 224
+          "triangles": 3376
         },
         {
           "material": "gr_enamel_red",
@@ -248,32 +248,22 @@
           "triangles": 336
         },
         {
-          "material": "gr_gold",
-          "smd": "gr_state_emblem_gold.smd",
-          "triangles": 5124
-        },
-        {
-          "material": "gr_steel",
-          "smd": "gr_state_emblem_steel.smd",
-          "triangles": 1904
-        },
-        {
-          "material": "gr_brass",
-          "smd": "gr_state_emblem_brass.smd",
-          "triangles": 708
+          "material": "gr_silver",
+          "smd": "gr_state_emblem_silver.smd",
+          "triangles": 3116
         }
       ],
       "bbox_units": [
         38.46,
-        7.52,
-        42.74
+        13.37,
+        38.46
       ],
       "bbox_cm": [
         97.7,
-        19.1,
-        108.6
+        34.0,
+        97.7
       ],
-      "triangles": 8296
+      "triangles": 6828
     },
     {
       "name": "gr_medal_gold",
@@ -292,7 +282,7 @@
         {
           "material": "gr_gold",
           "smd": "gr_medal_gold_gold.smd",
-          "triangles": 4864
+          "triangles": 2552
         },
         {
           "material": "gr_enamel_red",
@@ -300,22 +290,22 @@
           "triangles": 240
         },
         {
-          "material": "gr_steel",
-          "smd": "gr_medal_gold_steel.smd",
-          "triangles": 288
+          "material": "gr_award_face_red",
+          "smd": "gr_medal_gold_award_face_red.smd",
+          "triangles": 44
         }
       ],
       "bbox_units": [
-        2.35,
-        0.66,
-        3.63
+        2.37,
+        0.28,
+        3.65
       ],
       "bbox_cm": [
         6.0,
-        1.7,
-        9.2
+        0.7,
+        9.3
       ],
-      "triangles": 5408
+      "triangles": 2852
     },
     {
       "name": "gr_medal_silver",
@@ -334,7 +324,7 @@
         {
           "material": "gr_silver",
           "smd": "gr_medal_silver_silver.smd",
-          "triangles": 4864
+          "triangles": 2552
         },
         {
           "material": "gr_enamel_black",
@@ -342,22 +332,22 @@
           "triangles": 240
         },
         {
-          "material": "gr_steel",
-          "smd": "gr_medal_silver_steel.smd",
-          "triangles": 288
+          "material": "gr_award_face_black",
+          "smd": "gr_medal_silver_award_face_black.smd",
+          "triangles": 44
         }
       ],
       "bbox_units": [
-        2.35,
-        0.66,
-        3.63
+        2.37,
+        0.28,
+        3.65
       ],
       "bbox_cm": [
         6.0,
-        1.7,
-        9.2
+        0.7,
+        9.3
       ],
-      "triangles": 5408
+      "triangles": 2852
     },
     {
       "name": "gr_medal_bronze",
@@ -376,7 +366,7 @@
         {
           "material": "gr_bronze",
           "smd": "gr_medal_bronze_bronze.smd",
-          "triangles": 4864
+          "triangles": 2552
         },
         {
           "material": "gr_enamel_red",
@@ -384,22 +374,22 @@
           "triangles": 240
         },
         {
-          "material": "gr_steel",
-          "smd": "gr_medal_bronze_steel.smd",
-          "triangles": 288
+          "material": "gr_award_face_red",
+          "smd": "gr_medal_bronze_award_face_red.smd",
+          "triangles": 44
         }
       ],
       "bbox_units": [
-        2.35,
-        0.66,
-        3.63
+        2.37,
+        0.28,
+        3.65
       ],
       "bbox_cm": [
         6.0,
-        1.7,
-        9.2
+        0.7,
+        9.3
       ],
-      "triangles": 5408
+      "triangles": 2852
     },
     {
       "name": "gr_medal_bar",
@@ -445,7 +435,7 @@
         {
           "material": "gr_silver",
           "smd": "gr_order_star_silver.smd",
-          "triangles": 456
+          "triangles": 864
         },
         {
           "material": "gr_enamel_red",
@@ -453,9 +443,9 @@
           "triangles": 128
         },
         {
-          "material": "gr_gold",
-          "smd": "gr_order_star_gold.smd",
-          "triangles": 1696
+          "material": "gr_award_face_red",
+          "smd": "gr_order_star_award_face_red.smd",
+          "triangles": 40
         },
         {
           "material": "gr_steel",
@@ -465,15 +455,15 @@
       ],
       "bbox_units": [
         3.57,
-        0.58,
+        0.4,
         3.57
       ],
       "bbox_cm": [
         9.1,
-        1.5,
+        1.0,
         9.1
       ],
-      "triangles": 2304
+      "triangles": 1056
     },
     {
       "name": "gr_cockade",
@@ -532,9 +522,14 @@
           "triangles": 16
         },
         {
+          "material": "gr_award_face_red",
+          "smd": "gr_badge_chest_award_face_red.smd",
+          "triangles": 36
+        },
+        {
           "material": "gr_gold",
           "smd": "gr_badge_chest_gold.smd",
-          "triangles": 1036
+          "triangles": 480
         },
         {
           "material": "gr_steel",
@@ -544,15 +539,15 @@
       ],
       "bbox_units": [
         1.75,
-        0.59,
+        0.51,
         2.31
       ],
       "bbox_cm": [
         4.4,
-        1.5,
+        1.3,
         5.9
       ],
-      "triangles": 1128
+      "triangles": 608
     },
     {
       "name": "gr_standard",
@@ -996,6 +991,30 @@
       "kind": "logo",
       "qc_flags": []
     },
+    "gr_award_face_red": {
+      "vmt": "models/gr/props/congress/gr_award_face_red.vmt",
+      "vtf": {
+        "width": 512,
+        "height": 512,
+        "format": "BGRA8888"
+      },
+      "normal": true,
+      "surfaceprop": "glass",
+      "kind": "logo",
+      "qc_flags": []
+    },
+    "gr_award_face_black": {
+      "vmt": "models/gr/props/congress/gr_award_face_black.vmt",
+      "vtf": {
+        "width": 512,
+        "height": 512,
+        "format": "BGRA8888"
+      },
+      "normal": true,
+      "surfaceprop": "glass",
+      "kind": "logo",
+      "qc_flags": []
+    },
     "gr_cloth_red": {
       "vmt": "models/gr/props/congress/gr_cloth_red.vmt",
       "vtf": {
@@ -1261,6 +1280,6 @@
       "qc_flags": []
     }
   },
-  "total_triangles": 99404,
+  "total_triangles": 88500,
   "models": 58
 }
