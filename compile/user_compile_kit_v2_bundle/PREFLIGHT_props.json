@@ -1,0 +1,780 @@
+{
+ "pack_root": "/tmp/cgv8h/gr_congress_props_v8",
+ "models": [
+  {
+   "qc": "modelsrc/gr/props/banner_wall/banner_wall.qc",
+   "modelname": "gr/props/banner_wall/banner_wall.mdl",
+   "materials": [
+    "gr_gold",
+    "gr_steel",
+    "gr_banner_tall",
+    "gr_brass",
+    "gr_fringe",
+    "gr_cloth_deep"
+   ],
+   "errors": [],
+   "warnings": [],
+   "staticprop": true,
+   "solid": true,
+   "bodies": 6
+  },
+  {
+   "qc": "modelsrc/gr/props/banner_wide/banner_wide.qc",
+   "modelname": "gr/props/banner_wide/banner_wide.mdl",
+   "materials": [
+    "gr_gold",
+    "gr_steel",
+    "gr_banner_wide",
+    "gr_brass"
+   ],
+   "errors": [],
+   "warnings": [],
+   "staticprop": true,
+   "solid": true,
+   "bodies": 4
+  },
+  {
+   "qc": "modelsrc/gr/props/demo_slogan/demo_slogan.qc",
+   "modelname": "gr/props/demo_slogan/demo_slogan.mdl",
+   "materials": [
+    "gr_gold"
+   ],
+   "errors": [],
+   "warnings": [],
+   "staticprop": true,
+   "solid": true,
+   "bodies": 1
+  },
+  {
+   "qc": "modelsrc/gr/props/flag_desk/flag_desk.qc",
+   "modelname": "gr/props/flag_desk/flag_desk.mdl",
+   "materials": [
+    "gr_wood_dark",
+    "gr_brass",
+    "gr_gold",
+    "gr_flag",
+    "gr_fringe",
+    "gr_cloth_deep"
+   ],
+   "errors": [],
+   "warnings": [],
+   "staticprop": true,
+   "solid": true,
+   "bodies": 6
+  },
+  {
+   "qc": "modelsrc/gr/props/flag_mast/flag_mast.qc",
+   "modelname": "gr/props/flag_mast/flag_mast.mdl",
+   "materials": [
+    "gr_steel",
+    "gr_brass",
+    "gr_gold",
+    "gr_flag",
+    "gr_fringe"
+   ],
+   "errors": [],
+   "warnings": [],
+   "staticprop": true,
+   "solid": true,
+   "bodies": 5
+  },
+  {
+   "qc": "modelsrc/gr/props/flag_wall/flag_wall.qc",
+   "modelname": "gr/props/flag_wall/flag_wall.mdl",
+   "materials": [
+    "gr_steel",
+    "gr_black",
+    "gr_gold",
+    "gr_flag_wall",
+    "gr_brass",
+    "gr_flag",
+    "gr_fringe",
+    "gr_cloth_deep"
+   ],
+   "errors": [],
+   "warnings": [],
+   "staticprop": true,
+   "solid": true,
+   "bodies": 8
+  },
+  {
+   "qc": "modelsrc/gr/props/gr_badge_chest/gr_badge_chest.qc",
+   "modelname": "gr/props/gr_badge_chest/gr_badge_chest.mdl",
+   "materials": [
+    "gr_enamel_red",
+    "gr_brass",
+    "gr_gold",
+    "gr_steel"
+   ],
+   "errors": [],
+   "warnings": [],
+   "staticprop": true,
+   "solid": true,
+   "bodies": 4
+  },
+  {
+   "qc": "modelsrc/gr/props/gr_cockade/gr_cockade.qc",
+   "modelname": "gr/props/gr_cockade/gr_cockade.mdl",
+   "materials": [
+    "gr_nickel",
+    "gr_enamel_black",
+    "gr_enamel_red",
+    "gr_gold",
+    "gr_steel"
+   ],
+   "errors": [],
+   "warnings": [],
+   "staticprop": true,
+   "solid": true,
+   "bodies": 5
+  },
+  {
+   "qc": "modelsrc/gr/props/gr_medal_bar/gr_medal_bar.qc",
+   "modelname": "gr/props/gr_medal_bar/gr_medal_bar.mdl",
+   "materials": [
+    "gr_brass",
+    "gr_silk_ribbon",
+    "gr_gold",
+    "gr_steel"
+   ],
+   "errors": [],
+   "warnings": [],
+   "staticprop": true,
+   "solid": true,
+   "bodies": 4
+  },
+  {
+   "qc": "modelsrc/gr/props/gr_medal_bronze/gr_medal_bronze.qc",
+   "modelname": "gr/props/gr_medal_bronze/gr_medal_bronze.mdl",
+   "materials": [
+    "gr_silk_ribbon",
+    "gr_cloth_deep",
+    "gr_bronze",
+    "gr_enamel_red",
+    "gr_steel"
+   ],
+   "errors": [],
+   "warnings": [],
+   "staticprop": true,
+   "solid": true,
+   "bodies": 5
+  },
+  {
+   "qc": "modelsrc/gr/props/gr_medal_gold/gr_medal_gold.qc",
+   "modelname": "gr/props/gr_medal_gold/gr_medal_gold.mdl",
+   "materials": [
+    "gr_silk_ribbon",
+    "gr_cloth_deep",
+    "gr_gold",
+    "gr_enamel_red",
+    "gr_steel"
+   ],
+   "errors": [],
+   "warnings": [],
+   "staticprop": true,
+   "solid": true,
+   "bodies": 5
+  },
+  {
+   "qc": "modelsrc/gr/props/gr_medal_silver/gr_medal_silver.qc",
+   "modelname": "gr/props/gr_medal_silver/gr_medal_silver.mdl",
+   "materials": [
+    "gr_silk_ribbon",
+    "gr_cloth_deep",
+    "gr_silver",
+    "gr_enamel_black",
+    "gr_steel"
+   ],
+   "errors": [],
+   "warnings": [],
+   "staticprop": true,
+   "solid": true,
+   "bodies": 5
+  },
+  {
+   "qc": "modelsrc/gr/props/gr_order_star/gr_order_star.qc",
+   "modelname": "gr/props/gr_order_star/gr_order_star.mdl",
+   "materials": [
+    "gr_silver",
+    "gr_enamel_red",
+    "gr_gold",
+    "gr_steel"
+   ],
+   "errors": [],
+   "warnings": [],
+   "staticprop": true,
+   "solid": true,
+   "bodies": 4
+  },
+  {
+   "qc": "modelsrc/gr/props/gr_pennant/gr_pennant.qc",
+   "modelname": "gr/props/gr_pennant/gr_pennant.mdl",
+   "materials": [
+    "gr_wood_dark",
+    "gr_brass",
+    "gr_gold",
+    "gr_flag"
+   ],
+   "errors": [],
+   "warnings": [],
+   "staticprop": true,
+   "solid": true,
+   "bodies": 4
+  },
+  {
+   "qc": "modelsrc/gr/props/gr_standard/gr_standard.qc",
+   "modelname": "gr/props/gr_standard/gr_standard.mdl",
+   "materials": [
+    "gr_wood_dark",
+    "gr_gold",
+    "gr_flag",
+    "gr_fringe",
+    "gr_cloth_deep"
+   ],
+   "errors": [],
+   "warnings": [],
+   "staticprop": true,
+   "solid": true,
+   "bodies": 5
+  },
+  {
+   "qc": "modelsrc/gr/props/gr_state_emblem/gr_state_emblem.qc",
+   "modelname": "gr/props/gr_state_emblem/gr_state_emblem.mdl",
+   "materials": [
+    "gr_black",
+    "gr_enamel_red",
+    "gr_gold",
+    "gr_steel",
+    "gr_brass"
+   ],
+   "errors": [],
+   "warnings": [],
+   "staticprop": true,
+   "solid": true,
+   "bodies": 5
+  },
+  {
+   "qc": "modelsrc/gr/props/let_a/let_a.qc",
+   "modelname": "gr/props/let_a/let_a.mdl",
+   "materials": [
+    "gr_gold"
+   ],
+   "errors": [],
+   "warnings": [],
+   "staticprop": true,
+   "solid": true,
+   "bodies": 1
+  },
+  {
+   "qc": "modelsrc/gr/props/let_b/let_b.qc",
+   "modelname": "gr/props/let_b/let_b.mdl",
+   "materials": [
+    "gr_gold"
+   ],
+   "errors": [],
+   "warnings": [],
+   "staticprop": true,
+   "solid": true,
+   "bodies": 1
+  },
+  {
+   "qc": "modelsrc/gr/props/let_c/let_c.qc",
+   "modelname": "gr/props/let_c/let_c.mdl",
+   "materials": [
+    "gr_gold"
+   ],
+   "errors": [],
+   "warnings": [],
+   "staticprop": true,
+   "solid": true,
+   "bodies": 1
+  },
+  {
+   "qc": "modelsrc/gr/props/let_ch/let_ch.qc",
+   "modelname": "gr/props/let_ch/let_ch.mdl",
+   "materials": [
+    "gr_gold"
+   ],
+   "errors": [],
+   "warnings": [],
+   "staticprop": true,
+   "solid": true,
+   "bodies": 1
+  },
+  {
+   "qc": "modelsrc/gr/props/let_d/let_d.qc",
+   "modelname": "gr/props/let_d/let_d.mdl",
+   "materials": [
+    "gr_gold"
+   ],
+   "errors": [],
+   "warnings": [],
+   "staticprop": true,
+   "solid": true,
+   "bodies": 1
+  },
+  {
+   "qc": "modelsrc/gr/props/let_e/let_e.qc",
+   "modelname": "gr/props/let_e/let_e.mdl",
+   "materials": [
+    "gr_gold"
+   ],
+   "errors": [],
+   "warnings": [],
+   "staticprop": true,
+   "solid": true,
+   "bodies": 1
+  },
+  {
+   "qc": "modelsrc/gr/props/let_eh/let_eh.qc",
+   "modelname": "gr/props/let_eh/let_eh.mdl",
+   "materials": [
+    "gr_gold"
+   ],
+   "errors": [],
+   "warnings": [],
+   "staticprop": true,
+   "solid": true,
+   "bodies": 1
+  },
+  {
+   "qc": "modelsrc/gr/props/let_f/let_f.qc",
+   "modelname": "gr/props/let_f/let_f.mdl",
+   "materials": [
+    "gr_gold"
+   ],
+   "errors": [],
+   "warnings": [],
+   "staticprop": true,
+   "solid": true,
+   "bodies": 1
+  },
+  {
+   "qc": "modelsrc/gr/props/let_g/let_g.qc",
+   "modelname": "gr/props/let_g/let_g.mdl",
+   "materials": [
+    "gr_gold"
+   ],
+   "errors": [],
+   "warnings": [],
+   "staticprop": true,
+   "solid": true,
+   "bodies": 1
+  },
+  {
+   "qc": "modelsrc/gr/props/let_h/let_h.qc",
+   "modelname": "gr/props/let_h/let_h.mdl",
+   "materials": [
+    "gr_gold"
+   ],
+   "errors": [],
+   "warnings": [],
+   "staticprop": true,
+   "solid": true,
+   "bodies": 1
+  },
+  {
+   "qc": "modelsrc/gr/props/let_hard/let_hard.qc",
+   "modelname": "gr/props/let_hard/let_hard.mdl",
+   "materials": [
+    "gr_gold"
+   ],
+   "errors": [],
+   "warnings": [],
+   "staticprop": true,
+   "solid": true,
+   "bodies": 1
+  },
+  {
+   "qc": "modelsrc/gr/props/let_i/let_i.qc",
+   "modelname": "gr/props/let_i/let_i.mdl",
+   "materials": [
+    "gr_gold"
+   ],
+   "errors": [],
+   "warnings": [],
+   "staticprop": true,
+   "solid": true,
+   "bodies": 1
+  },
+  {
+   "qc": "modelsrc/gr/props/let_j/let_j.qc",
+   "modelname": "gr/props/let_j/let_j.mdl",
+   "materials": [
+    "gr_gold"
+   ],
+   "errors": [],
+   "warnings": [],
+   "staticprop": true,
+   "solid": true,
+   "bodies": 1
+  },
+  {
+   "qc": "modelsrc/gr/props/let_k/let_k.qc",
+   "modelname": "gr/props/let_k/let_k.mdl",
+   "materials": [
+    "gr_gold"
+   ],
+   "errors": [],
+   "warnings": [],
+   "staticprop": true,
+   "solid": true,
+   "bodies": 1
+  },
+  {
+   "qc": "modelsrc/gr/props/let_l/let_l.qc",
+   "modelname": "gr/props/let_l/let_l.mdl",
+   "materials": [
+    "gr_gold"
+   ],
+   "errors": [],
+   "warnings": [],
+   "staticprop": true,
+   "solid": true,
+   "bodies": 1
+  },
+  {
+   "qc": "modelsrc/gr/props/let_m/let_m.qc",
+   "modelname": "gr/props/let_m/let_m.mdl",
+   "materials": [
+    "gr_gold"
+   ],
+   "errors": [],
+   "warnings": [],
+   "staticprop": true,
+   "solid": true,
+   "bodies": 1
+  },
+  {
+   "qc": "modelsrc/gr/props/let_n/let_n.qc",
+   "modelname": "gr/props/let_n/let_n.mdl",
+   "materials": [
+    "gr_gold"
+   ],
+   "errors": [],
+   "warnings": [],
+   "staticprop": true,
+   "solid": true,
+   "bodies": 1
+  },
+  {
+   "qc": "modelsrc/gr/props/let_o/let_o.qc",
+   "modelname": "gr/props/let_o/let_o.mdl",
+   "materials": [
+    "gr_gold"
+   ],
+   "errors": [],
+   "warnings": [],
+   "staticprop": true,
+   "solid": true,
+   "bodies": 1
+  },
+  {
+   "qc": "modelsrc/gr/props/let_p/let_p.qc",
+   "modelname": "gr/props/let_p/let_p.mdl",
+   "materials": [
+    "gr_gold"
+   ],
+   "errors": [],
+   "warnings": [],
+   "staticprop": true,
+   "solid": true,
+   "bodies": 1
+  },
+  {
+   "qc": "modelsrc/gr/props/let_r/let_r.qc",
+   "modelname": "gr/props/let_r/let_r.mdl",
+   "materials": [
+    "gr_gold"
+   ],
+   "errors": [],
+   "warnings": [],
+   "staticprop": true,
+   "solid": true,
+   "bodies": 1
+  },
+  {
+   "qc": "modelsrc/gr/props/let_s/let_s.qc",
+   "modelname": "gr/props/let_s/let_s.mdl",
+   "materials": [
+    "gr_gold"
+   ],
+   "errors": [],
+   "warnings": [],
+   "staticprop": true,
+   "solid": true,
+   "bodies": 1
+  },
+  {
+   "qc": "modelsrc/gr/props/let_sh/let_sh.qc",
+   "modelname": "gr/props/let_sh/let_sh.mdl",
+   "materials": [
+    "gr_gold"
+   ],
+   "errors": [],
+   "warnings": [],
+   "staticprop": true,
+   "solid": true,
+   "bodies": 1
+  },
+  {
+   "qc": "modelsrc/gr/props/let_shch/let_shch.qc",
+   "modelname": "gr/props/let_shch/let_shch.mdl",
+   "materials": [
+    "gr_gold"
+   ],
+   "errors": [],
+   "warnings": [],
+   "staticprop": true,
+   "solid": true,
+   "bodies": 1
+  },
+  {
+   "qc": "modelsrc/gr/props/let_soft/let_soft.qc",
+   "modelname": "gr/props/let_soft/let_soft.mdl",
+   "materials": [
+    "gr_gold"
+   ],
+   "errors": [],
+   "warnings": [],
+   "staticprop": true,
+   "solid": true,
+   "bodies": 1
+  },
+  {
+   "qc": "modelsrc/gr/props/let_t/let_t.qc",
+   "modelname": "gr/props/let_t/let_t.mdl",
+   "materials": [
+    "gr_gold"
+   ],
+   "errors": [],
+   "warnings": [],
+   "staticprop": true,
+   "solid": true,
+   "bodies": 1
+  },
+  {
+   "qc": "modelsrc/gr/props/let_u/let_u.qc",
+   "modelname": "gr/props/let_u/let_u.mdl",
+   "materials": [
+    "gr_gold"
+   ],
+   "errors": [],
+   "warnings": [],
+   "staticprop": true,
+   "solid": true,
+   "bodies": 1
+  },
+  {
+   "qc": "modelsrc/gr/props/let_v/let_v.qc",
+   "modelname": "gr/props/let_v/let_v.mdl",
+   "materials": [
+    "gr_gold"
+   ],
+   "errors": [],
+   "warnings": [],
+   "staticprop": true,
+   "solid": true,
+   "bodies": 1
+  },
+  {
+   "qc": "modelsrc/gr/props/let_y/let_y.qc",
+   "modelname": "gr/props/let_y/let_y.mdl",
+   "materials": [
+    "gr_gold"
+   ],
+   "errors": [],
+   "warnings": [],
+   "staticprop": true,
+   "solid": true,
+   "bodies": 1
+  },
+  {
+   "qc": "modelsrc/gr/props/let_ya/let_ya.qc",
+   "modelname": "gr/props/let_ya/let_ya.mdl",
+   "materials": [
+    "gr_gold"
+   ],
+   "errors": [],
+   "warnings": [],
+   "staticprop": true,
+   "solid": true,
+   "bodies": 1
+  },
+  {
+   "qc": "modelsrc/gr/props/let_yo/let_yo.qc",
+   "modelname": "gr/props/let_yo/let_yo.mdl",
+   "materials": [
+    "gr_gold"
+   ],
+   "errors": [],
+   "warnings": [],
+   "staticprop": true,
+   "solid": true,
+   "bodies": 1
+  },
+  {
+   "qc": "modelsrc/gr/props/let_yu/let_yu.qc",
+   "modelname": "gr/props/let_yu/let_yu.mdl",
+   "materials": [
+    "gr_gold"
+   ],
+   "errors": [],
+   "warnings": [],
+   "staticprop": true,
+   "solid": true,
+   "bodies": 1
+  },
+  {
+   "qc": "modelsrc/gr/props/let_z/let_z.qc",
+   "modelname": "gr/props/let_z/let_z.mdl",
+   "materials": [
+    "gr_gold"
+   ],
+   "errors": [],
+   "warnings": [],
+   "staticprop": true,
+   "solid": true,
+   "bodies": 1
+  },
+  {
+   "qc": "modelsrc/gr/props/let_zh/let_zh.qc",
+   "modelname": "gr/props/let_zh/let_zh.mdl",
+   "materials": [
+    "gr_gold"
+   ],
+   "errors": [],
+   "warnings": [],
+   "staticprop": true,
+   "solid": true,
+   "bodies": 1
+  },
+  {
+   "qc": "modelsrc/gr/props/mic_desk/mic_desk.qc",
+   "modelname": "gr/props/mic_desk/mic_desk.mdl",
+   "materials": [
+    "gr_mic_body",
+    "gr_mic_steel",
+    "gr_brass",
+    "gr_mic_knurl",
+    "gr_mic_cable",
+    "gr_mic_grille"
+   ],
+   "errors": [],
+   "warnings": [],
+   "staticprop": true,
+   "solid": true,
+   "bodies": 6
+  },
+  {
+   "qc": "modelsrc/gr/props/mic_desk_40/mic_desk_40.qc",
+   "modelname": "gr/props/mic_desk_40/mic_desk_40.mdl",
+   "materials": [
+    "gr_mic_body",
+    "gr_mic_steel",
+    "gr_brass",
+    "gr_mic_knurl",
+    "gr_mic_cable",
+    "gr_mic_grille"
+   ],
+   "errors": [],
+   "warnings": [],
+   "staticprop": true,
+   "solid": true,
+   "bodies": 6
+  },
+  {
+   "qc": "modelsrc/gr/props/mic_desk_60/mic_desk_60.qc",
+   "modelname": "gr/props/mic_desk_60/mic_desk_60.mdl",
+   "materials": [
+    "gr_mic_body",
+    "gr_mic_steel",
+    "gr_brass",
+    "gr_mic_knurl",
+    "gr_mic_cable",
+    "gr_mic_grille"
+   ],
+   "errors": [],
+   "warnings": [],
+   "staticprop": true,
+   "solid": true,
+   "bodies": 6
+  },
+  {
+   "qc": "modelsrc/gr/props/mic_floor/mic_floor.qc",
+   "modelname": "gr/props/mic_floor/mic_floor.mdl",
+   "materials": [
+    "gr_mic_body",
+    "gr_mic_steel",
+    "gr_mic_knurl",
+    "gr_mic_cable",
+    "gr_brass",
+    "gr_mic_grille"
+   ],
+   "errors": [],
+   "warnings": [],
+   "staticprop": true,
+   "solid": true,
+   "bodies": 6
+  },
+  {
+   "qc": "modelsrc/gr/props/mic_floor_40/mic_floor_40.qc",
+   "modelname": "gr/props/mic_floor_40/mic_floor_40.mdl",
+   "materials": [
+    "gr_mic_body",
+    "gr_mic_steel",
+    "gr_mic_knurl",
+    "gr_mic_cable",
+    "gr_brass",
+    "gr_mic_grille"
+   ],
+   "errors": [],
+   "warnings": [],
+   "staticprop": true,
+   "solid": true,
+   "bodies": 6
+  },
+  {
+   "qc": "modelsrc/gr/props/mic_floor_60/mic_floor_60.qc",
+   "modelname": "gr/props/mic_floor_60/mic_floor_60.mdl",
+   "materials": [
+    "gr_mic_body",
+    "gr_mic_steel",
+    "gr_mic_knurl",
+    "gr_mic_cable",
+    "gr_brass",
+    "gr_mic_grille"
+   ],
+   "errors": [],
+   "warnings": [],
+   "staticprop": true,
+   "solid": true,
+   "bodies": 6
+  },
+  {
+   "qc": "modelsrc/gr/props/tribune/tribune.qc",
+   "modelname": "gr/props/tribune/tribune.mdl",
+   "materials": [
+    "gr_wood_dark",
+    "gr_gold",
+    "gr_wood_mid",
+    "gr_emblem_panel",
+    "gr_brass",
+    "gr_steel"
+   ],
+   "errors": [],
+   "warnings": [],
+   "staticprop": true,
+   "solid": true,
+   "bodies": 6
+  }
+ ],
+ "materials_dir": "/tmp/cgv8h/gr_congress_props_v8/materials",
+ "errors": [],
+ "warnings": [],
+ "materials_used": 24,
+ "vmt_count": 28,
+ "vtf_count": 56,
+ "qc_count": 56,
+ "blocking": 0
+}

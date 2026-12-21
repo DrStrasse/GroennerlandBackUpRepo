@@ -1,0 +1,87 @@
+{
+ "pack_root": "/tmp/dmr8c/gr_darkmatter_reactor",
+ "models": [
+  {
+   "qc": "modelsrc/gr/props/dm_reactor_console/dm_reactor_console.qc",
+   "modelname": "gr/props/dm_reactor_console/dm_reactor_console.mdl",
+   "materials": [
+    "dm_steel_dark",
+    "dm_paint",
+    "dm_paint_dark",
+    "dm_steel",
+    "dm_brass",
+    "dm_glass_deep",
+    "dm_lamp"
+   ],
+   "errors": [],
+   "warnings": [],
+   "staticprop": true,
+   "solid": true,
+   "bodies": 7
+  },
+  {
+   "qc": "modelsrc/gr/props/dm_reactor_core/dm_reactor_core.qc",
+   "modelname": "gr/props/dm_reactor_core/dm_reactor_core.mdl",
+   "materials": [
+    "dm_concrete",
+    "dm_brass",
+    "dm_steel",
+    "dm_steel_dark",
+    "dm_copper",
+    "dm_glass_clear",
+    "dm_glass_tint",
+    "dm_glass_deep",
+    "dm_plasma",
+    "dm_glass_frost",
+    "dm_lamp"
+   ],
+   "errors": [],
+   "warnings": [],
+   "staticprop": true,
+   "solid": true,
+   "bodies": 11
+  },
+  {
+   "qc": "modelsrc/gr/props/dm_reactor_gantry/dm_reactor_gantry.qc",
+   "modelname": "gr/props/dm_reactor_gantry/dm_reactor_gantry.mdl",
+   "materials": [
+    "dm_ribbed",
+    "dm_steel",
+    "dm_steel_dark"
+   ],
+   "errors": [],
+   "warnings": [],
+   "staticprop": true,
+   "solid": true,
+   "bodies": 3
+  },
+  {
+   "qc": "modelsrc/gr/props/dm_reactor_hall/dm_reactor_hall.qc",
+   "modelname": "gr/props/dm_reactor_hall/dm_reactor_hall.mdl",
+   "materials": [
+    "dm_concrete",
+    "dm_paint_dark",
+    "dm_paint",
+    "dm_steel_dark",
+    "dm_steel",
+    "dm_lamp",
+    "dm_brass",
+    "dm_paint_red",
+    "dm_copper"
+   ],
+   "errors": [],
+   "warnings": [],
+   "staticprop": true,
+   "solid": true,
+   "bodies": 9
+  }
+ ],
+ "materials_dir": "/tmp/dmr8c/gr_darkmatter_reactor/materials",
+ "errors": [],
+ "warnings": [],
+ "materials_used": 15,
+ "vmt_count": 15,
+ "vtf_count": 28,
+ "qc_count": 4,
+ "blocking": 0
+}

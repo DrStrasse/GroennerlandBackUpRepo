@@ -71,7 +71,7 @@ StudioMDL/игра не запускались** (`"compiled": false`) — ге�
 
 ## Пропы съезда v8: флаги, баннеры, микрофоны, алфавит, атрибутика и символика
 
-**[Скачать пак gr_congress_props_v8.zip](sources/props_2026-12-19/packs/gr_congress_props_v8.zip)** · [Предпоказ v8](previews/props_2026-12-19/PREVIEW_V8.md) · [Лист полотнищ](previews/props_2026-12-19/v8/sheet_flags_v8.png) · [Лист символики](previews/props_2026-12-19/v8/sheet_heraldry_v8.png) · [Лист микрофонов](previews/props_2026-12-19/v8/sheet_mics_v8.png) · [Отчёт по-русски](reports/CONGRESS_PROPS_V8_RU.md)
+**[Скачать пак gr_congress_props_v8.zip](sources/props_2026-12-19/packs/gr_congress_props_v8.zip)** · [Набор для сборки v2](compile/user_compile_kit_v2_bundle/README_RU.md) · [Предпоказ v8](previews/props_2026-12-19/PREVIEW_V8.md) · [Лист полотнищ](previews/props_2026-12-19/v8/sheet_flags_v8.png) · [Лист символики](previews/props_2026-12-19/v8/sheet_heraldry_v8.png) · [Лист микрофонов](previews/props_2026-12-19/v8/sheet_mics_v8.png) · [Отчёт по-русски](reports/CONGRESS_PROPS_V8_RU.md)
 
 56 статических моделей, 28 материалов, 93 864 треугольника, 13 882 457 байт,
 sha256 `4e30ccde87536e0fc30ef8a614129c815c74f393dfdd2ae5614f4996bc56229a`.
