@@ -213,7 +213,7 @@ def flag_wall():
     for sy in (-(W / 2 + 3.4), (W / 2 + 3.4)):
         add("gr_gold", smooth(sphere(1.05, (-6.6, sy, rod_z), segments=18, rings=9)))
     # --- полотнище -------------------------------------------------------- #
-    add("gr_flag", hanging_cloth(W, H, (-7.1, -W / 2, rod_z - 1.0), folds=2.4, amp=0.85,
+    add("gr_flag_wall", hanging_cloth(W, H, (-7.1, -W / 2, rod_z - 1.0), folds=2.4, amp=0.85,
                                  sag=1.15, droop=0.0, nu=40, nv=14))
     # кольца по верхнему краю
     for i in range(9):
@@ -375,6 +375,59 @@ def _gear_ring(r_out, r_in, thick, teeth=20, center=(0.0, 0.0, 0.0), mat="gr_gol
     return tris
 
 
+def _blade(width, thick, z_base, z_taper, z_tip, y=0.0):
+    """Клинок ромбического сечения: ровная часть, сужение, острие.
+
+    Раньше клинок был стопкой из четырёх прямоугольных коробок разной ширины
+    и читался как ступенчатый обелиск, а не как меч.
+    """
+    def ring(z, w):
+        return [(w, y, z), (0.0, y - thick, z), (-w, y, z), (0.0, y + thick, z)]
+
+    tris = []
+    a, b = ring(z_base, width), ring(z_taper, width * 0.80)
+    for i in range(4):
+        j = (i + 1) % 4
+        tris += quad(a[i], a[j], b[j], b[i], ((0, 0), (1, 0), (1, 1), (0, 1)))
+    tip = (0.0, y, z_tip)
+    for i in range(4):
+        j = (i + 1) % 4
+        tris += tri(b[i], b[j], tip, ((0, 0), (1, 0), (0.5, 1)))
+    for i in range(4):
+        j = (i + 1) % 4
+        tris += tri(a[j], a[i], (0.0, y, z_base), ((0, 0), (1, 0), (0.5, 1)))
+    return tris
+
+
+def _laurel_branch(r, y, theta0, theta1, n, leaf_len, leaf_w, thick=0.30, tilt=46.0):
+    """Ветвь лавра по дуге: стебель-трубка и листья «ёлочкой» в обе стороны.
+
+    Лист — вытянутая коробка. Бокс вытянут по +Z; поворот вокруг Y на phi
+    переводит +Z в полярное направление (90 - phi), поэтому phi = 90 - alpha.
+    alpha берётся как касательная к дуге плюс-минус `tilt`, отчего листья
+    расходятся от стебля, а не сливаются в сплошную зубчатую ленту.
+    """
+    pts = []
+    for i in range(n + 1):
+        t = i / n
+        th = math.radians(theta0 + (theta1 - theta0) * t)
+        pts.append((r * math.cos(th), y, r * math.sin(th)))
+    tris = tube(pts, 0.16, segments=8)
+    for i in range(n):
+        t = i / max(1, n - 1)
+        th = math.radians(theta0 + (theta1 - theta0) * t)
+        px, pz = r * math.cos(th), r * math.sin(th)
+        k = 1.0 - 0.30 * t
+        for sign in (1.0, -1.0):
+            alpha = math.degrees(th) + 90.0 + tilt * sign
+            half = leaf_len * k * 0.5
+            cx = px + half * math.cos(math.radians(alpha))
+            cz = pz + half * math.sin(math.radians(alpha))
+            tris += transform(box((leaf_w * k, thick, leaf_len * k), (0.0, 0.0, 0.0)),
+                              (cx, y, cz), (0.0, 90.0 - alpha, 0.0))
+    return tris
+
+
 def gr_state_emblem():
     """Герб: круглый щит, шестерня, глобус, меч, лавровый венец, подвес.
 
@@ -415,35 +468,38 @@ def gr_state_emblem():
     # меч: клинок выходит из-за глобуса сверху, рукоять — снизу (ничего не режет
     # глобус: две отдельные части, как у настоящего рельефа в два слоя)
     sw_y = -2.30
-    add("gr_gold", smooth(box((2.60, 0.62, 9.20), (0.0, sw_y, 8.20))))
-    add("gr_gold", smooth(box((1.90, 0.52, 2.10), (0.0, sw_y, 13.85))))
-    add("gr_gold", smooth(box((1.00, 0.44, 1.30), (0.0, sw_y, 15.55))))
-    add("gr_gold", smooth(box((0.42, 0.36, 1.40), (0.0, sw_y, 16.90))))
-    add("gr_brass", smooth(box((0.34, 0.30, 8.60), (0.0, sw_y - 0.30, 8.20))))
-    # чашка и перекрестье под глобусом
-    add("gr_gold", smooth(box((6.60, 0.95, 1.15), (0.0, sw_y, -4.15))))
-    add("gr_gold", smooth(box((2.60, 0.80, 0.55), (0.0, sw_y, -5.05))))
-    add("gr_brass", smooth(cylinder(0.80, 3.10, (0.0, sw_y, -6.60), segments=14)))
-    add("gr_gold", smooth(sphere(1.10, (0.0, sw_y, -8.75), segments=14, rings=7)))
+    # клинок: ромбическое сечение, ровная часть до 12.6, сужение и острие 16.9
+    add("gr_gold", smooth(_blade(1.34, 0.62, -3.60, 12.60, 16.90, y=sw_y)))
+    # дол (жёлоб) — узкая латунная полоса по центру клинка
+    add("gr_brass", smooth(box((0.30, 0.20, 15.20), (0.0, sw_y - 0.52, 4.05))))
+    # перекрестье: слегка отогнутые книзу концы
+    add("gr_gold", smooth(box((7.20, 1.00, 1.10), (0.0, sw_y, -4.62))))
+    for sx in (-3.30, 3.30):
+        add("gr_gold", smooth(transform(box((1.30, 0.90, 0.80), (0.0, 0.0, 0.0)),
+                                        (sx, sw_y, -5.02), (0.0, 0.0, 0.0))))
+    # рукоять с обмоткой и головка
+    add("gr_brass", smooth(cylinder(0.78, 3.40, (0.0, sw_y, -6.95), segments=16)))
+    for k in range(5):
+        add("gr_steel", smooth(torus(0.84, 0.14, segments=16,
+                                     center=(0.0, sw_y, -5.55 - 0.72 * k), plane="xz")))
+    add("gr_gold", smooth(sphere(1.12, (0.0, sw_y, -9.05), segments=16, rings=8)))
     # лавровый венец: две ветви по нижней дуге, лист под 40° к касательной
     # Лавровый венец: ветви идут по нижней дуге навстречу друг другу.
     # Бокс листа вытянут по +Z; поворот вокруг Y на φ переводит +Z в направление
     # с полярным углом (90° − φ), а касательная в точке θ — это (θ + 90°),
     # значит φ = −θ ∓ tilt: лист ложится по ветви и слегка «расходится» наружу.
-    for base, step, tilt in ((194.0, 7.6, 20.0), (346.0, -7.6, -20.0)):
-        for i in range(11):
-            th = math.radians(base + step * i)
-            rr = 16.3 - 0.045 * i
-            ln = 3.20 - 0.10 * i
-            leaf = transform(box((0.72, 0.34, ln), (0.0, 0.0, 0.0)),
-                             (rr * math.cos(th), -0.98, rr * math.sin(th)),
-                             (0.0, -(math.degrees(th) + tilt), 0.0))
-            add("gr_gold", smooth(leaf))
+    add("gr_gold", smooth(_laurel_branch(15.7, -0.98, 264.0, 196.0, 9, 2.20, 0.50)))
+    add("gr_gold", smooth(_laurel_branch(15.7, -0.98, 276.0, 344.0, 9, 2.20, 0.50)))
     # подвес: два рым-болта над бортиком и кольца в них
     for sx in (-7.2, 7.2):
-        add("gr_brass", smooth(cylinder(0.55, 1.30, (sx, 0.0, R + 0.20), segments=10)))
-        add("gr_brass", smooth(sphere(0.62, (sx, 0.0, R + 0.90), segments=12, rings=6)))
-        add("gr_brass", torus(1.10, 0.20, segments=18, center=(sx, 0.0, R + 1.95), plane="yz"))
+        # рым-болт: плита на бортике, стойка, ушко, кольцо насквозь ушка
+        add("gr_brass", smooth(box((2.00, 0.70, 0.55), (sx, 0.0, R - 0.10))))
+        add("gr_brass", smooth(cylinder(0.42, 1.55, (sx, 0.0, R + 0.55), segments=12)))
+        add("gr_brass", smooth(transform(torus(0.62, 0.20, segments=16,
+                                              center=(sx, 0.0, R + 1.75), plane="yz"),
+                                        (0.0, 0.0, 0.0), (0.0, 0.0, 0.0))))
+        add("gr_gold", smooth(torus(1.32, 0.26, segments=22,
+                                    center=(sx, 0.0, R + 2.95), plane="xz")))
     # крепёж с тыла
     for i in range(3):
         a = math.radians(120.0 * i + 90.0)
@@ -471,13 +527,21 @@ def _gear_disc(r, y_face, mat_field, mat_relief, teeth=14):
                                  center=(0.0, y_face - 0.30, 0.0), plane="xz")))
     add(mat_relief, _gear_ring(r * 0.60, r * 0.46, 0.30, teeth=teeth,
                                center=(0.0, y_face - 0.40, 0.0)))
-    for i in range(5):
-        a = math.radians(90.0 + 72.0 * i)
-        ray = transform(box((0.24, 0.14, r * 0.40), (0.0, 0.0, 0.0)),
-                        (r * 0.26 * math.cos(a), y_face - 0.44, r * 0.26 * math.sin(a)),
-                        (0.0, 90.0 - math.degrees(a), 0.0))
-        add(mat_relief, ray)
-    add(mat_relief, smooth(sphere(r * 0.14, (0.0, y_face - 0.50, 0.0), segments=12, rings=6)))
+    # зернь по бортику: 28 шариков — читается награда и в игре, и на превью,
+    # в отличие от мелкого лавра, который на 5 см сливался с полем
+    for i in range(28):
+        a = math.radians(360.0 * i / 28.0)
+        add(mat_relief, smooth(sphere(r * 0.055,
+                                      (r * 0.895 * math.cos(a), y_face - 0.46,
+                                       r * 0.895 * math.sin(a)),
+                                      segments=8, rings=4)))
+    add(mat_relief, smooth(torus(r * 0.62, 0.045, segments=40,
+                                 center=(0.0, y_face - 0.36, 0.0), plane="xz")))
+    # центр — тот же мотив, что на гербе: глобус с золотыми обручами
+    add("gr_steel", smooth(sphere(r * 0.26, (0.0, y_face - 0.56, 0.0), segments=18, rings=9)))
+    for plane in ("xy", "yz", "xz"):
+        add(mat_relief, smooth(torus(r * 0.264, 0.038, segments=22,
+                                     center=(0.0, y_face - 0.56, 0.0), plane=plane)))
     return K
 
 
@@ -505,11 +569,13 @@ def _medal(mat_field, mat_relief, mat_metal):
                                   (b[0], -th, b[1]), (a[0], -th, a[1]),
                                   ((0.0, 0.0), (1.0, 0.0), (1.0, 1.0), (0.0, 1.0))))
     add(mat_metal, smooth(box((w + 0.10, th + 0.05, 0.12), (0.0, -th / 2, top + 0.01))))
-    # подвесное кольцо под колодкой
-    add(mat_metal, smooth(torus(0.40, 0.10, segments=16, center=(0.0, -th / 2, top - 1.72),
-                                plane="xz")))
-    add(mat_metal, smooth(transform(cylinder(0.11, 0.50, (0.0, 0.0, 0.0), segments=8),
-                                    (0.0, -th / 2, top - 2.10), (0.0, 0.0, 0.0))))
+    # подвес: ушко на колодке, кольцо в ушке, ушко-петля на самом диске
+    add(mat_metal, smooth(box((0.46, th + 0.06, 0.30), (0.0, -th / 2, top - 1.62))))
+    add(mat_metal, smooth(transform(torus(0.30, 0.075, segments=16,
+                                          center=(0.0, -th / 2, top - 1.88), plane="xz"),
+                                    (0.0, 0.0, 0.0), (0.0, 0.0, 0.0))))
+    add(mat_metal, smooth(torus(0.52, 0.085, segments=18,
+                                center=(0.0, -th / 2, top - 2.30), plane="xz")))
     # диск под кольцом
     for mat, tris in _gear_disc(2.35, 0.0, mat_field, mat_relief).items():
         add(mat, transform(tris, (0.0, 0.0, top - 4.85), (0.0, 0.0, 0.0)))
@@ -572,7 +638,12 @@ def gr_order_star():
                                                  (0.0, 0.58)], segments=32),
                                           (0.0, 0.0, 0.0), (90.0, 0.0, 0.0))))
     add("gr_gold", _gear_ring(1.02, 0.78, 0.22, teeth=12, center=(0.0, -0.62, 0.0)))
-    add("gr_gold", smooth(sphere(0.30, (0.0, -0.70, 0.0), segments=12, rings=6)))
+    add("gr_gold", smooth(_laurel_branch(1.24, -0.56, 258.0, 196.0, 7, 0.42, 0.10, thick=0.08)))
+    add("gr_gold", smooth(_laurel_branch(1.24, -0.56, 282.0, 344.0, 7, 0.42, 0.10, thick=0.08)))
+    add("gr_silver", smooth(sphere(0.34, (0.0, -0.74, 0.0), segments=14, rings=7)))
+    for plane in ("xy", "yz"):
+        add("gr_gold", smooth(torus(0.345, 0.055, segments=18,
+                                    center=(0.0, -0.74, 0.0), plane=plane)))
     add("gr_steel", smooth(transform(cylinder(0.07, R * 1.5, (0.0, 0.0, 0.0), segments=6),
                                      (0.0, 0.30, 0.0), (0.0, 90.0, 0.0))))
     return K
@@ -666,8 +737,8 @@ def gr_standard():
     add("gr_gold", smooth(cylinder(0.95, 1.1, (0.0, 0.0, 104.4), segments=18)))
     add("gr_gold", smooth(lathe([(0.0, 104.9), (0.55, 104.9), (0.42, 106.4), (0.12, 109.0),
                                  (0.0, 111.0)], segments=16)))
-    # полотнище
-    W, H = 40.0, 40.0
+    # полотнище: 56 x 40 (1.4:1) — под общую текстуру флага, чтобы герб был круглым
+    W, H = 56.0, 40.0
     add("gr_flag", hanging_cloth(W, H, (0.95, 0.0, 103.2), folds=1.7, amp=1.15,
                                  sag=1.0, droop=1.2, nu=28, nv=16))
     add("gr_fringe", fringe_line((1.0, 0.3, 62.0), (1.0, W - 0.3, 62.0), 70, length=0.85))

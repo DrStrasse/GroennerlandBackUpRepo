@@ -1,5 +1,9 @@
 # ПРЕДПОКАЗ — gr_congress_props_v7
 
+> Актуальная версия — **v8**: [`previews/props_2026-12-19/PREVIEW_V8.md`](https://github.com/DrStrasse/GroennerlandBackUpRepo/blob/arena/7fc2cdb4-groennerlandbackuprepo/previews/props_2026-12-19/PREVIEW_V8.md)
+> (полотнища, символика, награды, штандарт, вымпел; превью с настоящими текстурами).
+> Эта галерея описывает v7 и оставлена как история.
+
 Рендеры по тем же SMD, что лежат в паке. В этой сессии Blender в песочнице
 недоступен, поэтому превью микрофонов сняты программным рендерером
 `scripts/render_congress_mics_software.py` (свои ортокамера, три света и

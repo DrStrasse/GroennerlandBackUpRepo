@@ -1,6 +1,6 @@
 {
- "pack": "gr_congress_props_v7",
- "date": "2026-12-19",
+ "pack": "gr_congress_props_v8",
+ "date": "2026-12-21",
  "kind": "static_props",
  "status": "published",
  "compiled": false,
@@ -12,18 +12,25 @@
   "art_source": "sources/props_2026-12-19/art_src/groennerland_reich.jpg",
   "reference": "sources/props_2026-12-19/art_src/congress_hall_reference.jpg",
   "builders": [
-   "scripts/build_prop_art.py",
    "scripts/build_props.py",
    "scripts/build_prop_letters.py",
-   "scripts/render_congress_mics.py"
-  ]
+   "scripts/build_congress_v8.py"
+  ],
+  "materials_v8": "scripts/congress_surface_v8.py",
+  "previews_v8": "scripts/render_props_v8.py",
+  "textured_renderer": "scripts/render_smd_textured.py",
+  "report_v8": "reports/CONGRESS_PROPS_V8_RU.md",
+  "carry": "gr_congress_props_v7 (микрофоны, трибуна, лозунг, буквы)"
  },
  "commands": [
   "python3 scripts/build_prop_art.py --out props/congress/art",
   "python3 scripts/build_props.py --spec props/congress/props.json --out <out> --report <out>/report.json",
   "LD_LIBRARY_PATH=/tmp/xstubs /tmp/bvenv/bin/python scripts/build_prop_letters.py --out <out>/gr_congress_props_v7 --height 48 --depth 6 --demo \"ДА ЗДРАВСТВУЕТ XII СЪЕЗД\" --report <out>/letters_report.json",
   "python3 scripts/check_smd_materials.py <out>/gr_congress_props_v7/modelsrc",
-  "LD_LIBRARY_PATH=/tmp/xstubs /tmp/bvenv/bin/python scripts/render_congress_mics.py --pack <out>/gr_congress_props_v7 --out previews/props_2026-12-19"
+  "LD_LIBRARY_PATH=/tmp/xstubs /tmp/bvenv/bin/python scripts/render_congress_mics.py --pack <out>/gr_congress_props_v7 --out previews/props_2026-12-19",
+  "python3 scripts/build_congress_v8.py --out <out> --carry <v7 modelsrc>/gr/props --tex-size 256 --report <out>/report.json",
+  "python3 scripts/check_smd_materials.py <out>/gr_congress_props_v8/modelsrc",
+  "python3 scripts/render_props_v8.py --pack <out>/gr_congress_props_v8 --dir previews/props_2026-12-19/v8"
  ],
  "packs": {
   "gr_congress_props_v3": {
@@ -116,6 +123,18 @@
     "triangles": 53804
    },
    "notes": "v6 + новый шарнир микрофонов: воротник-хомут на штоке, два плеча со скруглёнными головками r 0.30, цапфы юбки головки между плечами на оси вращения, латунные винты оси; барабан и шайба убраны; остальные пропы без изменений"
+  },
+  "gr_congress_props_v8": {
+   "file": "packs/gr_congress_props_v8.zip",
+   "bytes": 13882457,
+   "sha256": "4e30ccde87536e0fc30ef8a614129c815c74f393dfdd2ae5614f4996bc56229a",
+   "entries": 524,
+   "uncompressed_bytes": 117114674,
+   "models": 56,
+   "materials": 28,
+   "triangles": 93864,
+   "compiled": false,
+   "game_executed": false
   }
  },
  "docs": {
@@ -135,5 +154,6 @@
   "v6: наклон головки микрофона — вокруг оси Y через шарнир (z=13.6 настольный, z=56.4 стоечный); наклоняются корпус + сетка + верхнее кольцо + купол (props.json: 17-20 и 23-26), на оси — шарнирный барабан (28 сегментов, gr_mic_steel).",
   "v7: шарнир микрофонов — воротник-хомут на штоке (r 0.42), два плеча 0.28x0.13x1.44 с наклоном 13.7 град. и головками r 0.30 на оси (0,0,13.8)/(0,0,56.63), цапфы юбки r 0.24 между плечами, латунные винты оси r 0.10; барабан и шайба v6 убраны; 63 модели, 53 804 треугольника."
  ],
- "revision_note": "v7 = v6 + переделанный шарнир микрофонов (барабан и шайба убраны; воротник + два плеча со скруглёнными головками + цапфы юбки + латунные винты оси; юбка закрывает низ конуса)."
+ "revision_note": "v7 = v6 + переделанный шарнир микрофонов (барабан и шайба убраны; воротник + два плеча со скруглёнными головками + цапфы юбки + латунные винты оси; юбка закрывает низ конуса).",
+ "note": "v8: полотнища переделаны (волна, провис, бахрома, люверсы, кисти), символика переделана (герб, три степени награды, звезда, кокарда, знак, штандарт, вымпел); микрофоны, трибуна, лозунг и алфавит перенесены из v7"
 }

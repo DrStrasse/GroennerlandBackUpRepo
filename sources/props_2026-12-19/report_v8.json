@@ -1,0 +1,1182 @@
+{
+  "pack": "gr_congress_props_v8",
+  "compiled": false,
+  "game_executed": false,
+  "props": [
+    {
+      "name": "flag_desk",
+      "note": "настольный флаг 44 см: точёная база на трёх опорах, древко, пика, полотнище с волной, бахрома, кисть",
+      "parts": [
+        {
+          "material": "gr_wood_dark",
+          "smd": "flag_desk_wood_dark.smd",
+          "triangles": 696
+        },
+        {
+          "material": "gr_brass",
+          "smd": "flag_desk_brass.smd",
+          "triangles": 1352
+        },
+        {
+          "material": "gr_gold",
+          "smd": "flag_desk_gold.smd",
+          "triangles": 556
+        },
+        {
+          "material": "gr_flag",
+          "smd": "flag_desk_flag.smd",
+          "triangles": 672
+        },
+        {
+          "material": "gr_fringe",
+          "smd": "flag_desk_fringe.smd",
+          "triangles": 448
+        },
+        {
+          "material": "gr_cloth_deep",
+          "smd": "flag_desk_cloth_deep.smd",
+          "triangles": 100
+        }
+      ],
+      "bbox_units": [
+        6.9,
+        14.1,
+        17.3
+      ],
+      "bbox_cm": [
+        17.5,
+        35.8,
+        43.9
+      ],
+      "triangles": 3824
+    },
+    {
+      "name": "flag_wall",
+      "note": "настенный флаг 234 × 117 см: штанга на двух кронштейнах, кольца, полотнище с провисом, бахрома, кисти",
+      "parts": [
+        {
+          "material": "gr_steel",
+          "smd": "flag_wall_steel.smd",
+          "triangles": 48
+        },
+        {
+          "material": "gr_black",
+          "smd": "flag_wall_black.smd",
+          "triangles": 112
+        },
+        {
+          "material": "gr_gold",
+          "smd": "flag_wall_gold.smd",
+          "triangles": 864
+        },
+        {
+          "material": "gr_flag_wall",
+          "smd": "flag_wall_flag_wall.smd",
+          "triangles": 1120
+        },
+        {
+          "material": "gr_brass",
+          "smd": "flag_wall_brass.smd",
+          "triangles": 2304
+        },
+        {
+          "material": "gr_flag",
+          "smd": "flag_wall_flag.smd",
+          "triangles": 24
+        },
+        {
+          "material": "gr_fringe",
+          "smd": "flag_wall_fringe.smd",
+          "triangles": 1760
+        },
+        {
+          "material": "gr_cloth_deep",
+          "smd": "flag_wall_cloth_deep.smd",
+          "triangles": 200
+        }
+      ],
+      "bbox_units": [
+        8.45,
+        100.84,
+        52.15
+      ],
+      "bbox_cm": [
+        21.5,
+        256.1,
+        132.5
+      ],
+      "triangles": 6432
+    },
+    {
+      "name": "flag_mast",
+      "note": "мачта 6.2 м: литой пьедестал на 12 болтах, точеное древко, шар с шипом, фал, кнехт, полотнище 213 × 142 см",
+      "parts": [
+        {
+          "material": "gr_steel",
+          "smd": "flag_mast_steel.smd",
+          "triangles": 768
+        },
+        {
+          "material": "gr_brass",
+          "smd": "flag_mast_brass.smd",
+          "triangles": 2104
+        },
+        {
+          "material": "gr_gold",
+          "smd": "flag_mast_gold.smd",
+          "triangles": 552
+        },
+        {
+          "material": "gr_flag",
+          "smd": "flag_mast_flag.smd",
+          "triangles": 1432
+        },
+        {
+          "material": "gr_fringe",
+          "smd": "flag_mast_fringe.smd",
+          "triangles": 1200
+        }
+      ],
+      "bbox_units": [
+        18.0,
+        93.0,
+        236.5
+      ],
+      "bbox_cm": [
+        45.7,
+        236.2,
+        600.7
+      ],
+      "triangles": 6056
+    },
+    {
+      "name": "banner_wall",
+      "note": "стенной транспарант 163 × 320 см: штанга, 7 люверсов, груз снизу, бахрома, кисти",
+      "parts": [
+        {
+          "material": "gr_gold",
+          "smd": "banner_wall_gold.smd",
+          "triangles": 712
+        },
+        {
+          "material": "gr_steel",
+          "smd": "banner_wall_steel.smd",
+          "triangles": 48
+        },
+        {
+          "material": "gr_banner_tall",
+          "smd": "banner_wall_banner_tall.smd",
+          "triangles": 1168
+        },
+        {
+          "material": "gr_brass",
+          "smd": "banner_wall_brass.smd",
+          "triangles": 1624
+        },
+        {
+          "material": "gr_fringe",
+          "smd": "banner_wall_fringe.smd",
+          "triangles": 720
+        },
+        {
+          "material": "gr_cloth_deep",
+          "smd": "banner_wall_cloth_deep.smd",
+          "triangles": 200
+        }
+      ],
+      "bbox_units": [
+        7.95,
+        69.1,
+        123.55
+      ],
+      "bbox_cm": [
+        20.2,
+        175.5,
+        313.8
+      ],
+      "triangles": 4472
+    },
+    {
+      "name": "banner_wide",
+      "note": "растяжка 508 × 127 см: две штанги на трёх кронштейнах, 11 люверсов сверху и снизу, провис",
+      "parts": [
+        {
+          "material": "gr_gold",
+          "smd": "banner_wide_gold.smd",
+          "triangles": 1040
+        },
+        {
+          "material": "gr_steel",
+          "smd": "banner_wide_steel.smd",
+          "triangles": 108
+        },
+        {
+          "material": "gr_banner_wide",
+          "smd": "banner_wide_banner_wide.smd",
+          "triangles": 1792
+        },
+        {
+          "material": "gr_brass",
+          "smd": "banner_wide_brass.smd",
+          "triangles": 4224
+        }
+      ],
+      "bbox_units": [
+        7.3,
+        208.2,
+        53.8
+      ],
+      "bbox_cm": [
+        18.5,
+        528.8,
+        136.7
+      ],
+      "triangles": 7164
+    },
+    {
+      "name": "gr_state_emblem",
+      "note": "герб 100 см: эмалевый щит, шестерня, меч, глобус, лавровый венец, подвес на двух кольцах, тыльная плита",
+      "parts": [
+        {
+          "material": "gr_black",
+          "smd": "gr_state_emblem_black.smd",
+          "triangles": 224
+        },
+        {
+          "material": "gr_enamel_red",
+          "smd": "gr_state_emblem_enamel_red.smd",
+          "triangles": 336
+        },
+        {
+          "material": "gr_gold",
+          "smd": "gr_state_emblem_gold.smd",
+          "triangles": 5124
+        },
+        {
+          "material": "gr_steel",
+          "smd": "gr_state_emblem_steel.smd",
+          "triangles": 1904
+        },
+        {
+          "material": "gr_brass",
+          "smd": "gr_state_emblem_brass.smd",
+          "triangles": 708
+        }
+      ],
+      "bbox_units": [
+        38.46,
+        7.52,
+        42.74
+      ],
+      "bbox_cm": [
+        97.7,
+        19.1,
+        108.6
+      ],
+      "triangles": 8296
+    },
+    {
+      "name": "gr_medal_gold",
+      "note": "награда 1-й степени: шёлковая колодка, кольцо, диск с рельефом (шестерня + звезда)",
+      "parts": [
+        {
+          "material": "gr_silk_ribbon",
+          "smd": "gr_medal_gold_silk_ribbon.smd",
+          "triangles": 3
+        },
+        {
+          "material": "gr_cloth_deep",
+          "smd": "gr_medal_gold_cloth_deep.smd",
+          "triangles": 13
+        },
+        {
+          "material": "gr_gold",
+          "smd": "gr_medal_gold_gold.smd",
+          "triangles": 4864
+        },
+        {
+          "material": "gr_enamel_red",
+          "smd": "gr_medal_gold_enamel_red.smd",
+          "triangles": 240
+        },
+        {
+          "material": "gr_steel",
+          "smd": "gr_medal_gold_steel.smd",
+          "triangles": 288
+        }
+      ],
+      "bbox_units": [
+        2.35,
+        0.66,
+        3.63
+      ],
+      "bbox_cm": [
+        6.0,
+        1.7,
+        9.2
+      ],
+      "triangles": 5408
+    },
+    {
+      "name": "gr_medal_silver",
+      "note": "награда 2-й степени: чёрная эмаль, серебро",
+      "parts": [
+        {
+          "material": "gr_silk_ribbon",
+          "smd": "gr_medal_silver_silk_ribbon.smd",
+          "triangles": 3
+        },
+        {
+          "material": "gr_cloth_deep",
+          "smd": "gr_medal_silver_cloth_deep.smd",
+          "triangles": 13
+        },
+        {
+          "material": "gr_silver",
+          "smd": "gr_medal_silver_silver.smd",
+          "triangles": 4864
+        },
+        {
+          "material": "gr_enamel_black",
+          "smd": "gr_medal_silver_enamel_black.smd",
+          "triangles": 240
+        },
+        {
+          "material": "gr_steel",
+          "smd": "gr_medal_silver_steel.smd",
+          "triangles": 288
+        }
+      ],
+      "bbox_units": [
+        2.35,
+        0.66,
+        3.63
+      ],
+      "bbox_cm": [
+        6.0,
+        1.7,
+        9.2
+      ],
+      "triangles": 5408
+    },
+    {
+      "name": "gr_medal_bronze",
+      "note": "награда 3-й степени: красная эмаль, бронза",
+      "parts": [
+        {
+          "material": "gr_silk_ribbon",
+          "smd": "gr_medal_bronze_silk_ribbon.smd",
+          "triangles": 3
+        },
+        {
+          "material": "gr_cloth_deep",
+          "smd": "gr_medal_bronze_cloth_deep.smd",
+          "triangles": 13
+        },
+        {
+          "material": "gr_bronze",
+          "smd": "gr_medal_bronze_bronze.smd",
+          "triangles": 4864
+        },
+        {
+          "material": "gr_enamel_red",
+          "smd": "gr_medal_bronze_enamel_red.smd",
+          "triangles": 240
+        },
+        {
+          "material": "gr_steel",
+          "smd": "gr_medal_bronze_steel.smd",
+          "triangles": 288
+        }
+      ],
+      "bbox_units": [
+        2.35,
+        0.66,
+        3.63
+      ],
+      "bbox_cm": [
+        6.0,
+        1.7,
+        9.2
+      ],
+      "triangles": 5408
+    },
+    {
+      "name": "gr_medal_bar",
+      "note": "колодка на три ленты с булавкой",
+      "parts": [
+        {
+          "material": "gr_brass",
+          "smd": "gr_medal_bar_brass.smd",
+          "triangles": 24
+        },
+        {
+          "material": "gr_silk_ribbon",
+          "smd": "gr_medal_bar_silk_ribbon.smd",
+          "triangles": 36
+        },
+        {
+          "material": "gr_gold",
+          "smd": "gr_medal_bar_gold.smd",
+          "triangles": 36
+        },
+        {
+          "material": "gr_steel",
+          "smd": "gr_medal_bar_steel.smd",
+          "triangles": 72
+        }
+      ],
+      "bbox_units": [
+        3.95,
+        0.53,
+        1.28
+      ],
+      "bbox_cm": [
+        10.0,
+        1.4,
+        3.3
+      ],
+      "triangles": 168
+    },
+    {
+      "name": "gr_order_star",
+      "note": "орденская звезда: 8 лучей, эмалевый медальон, шестерня, булавка",
+      "parts": [
+        {
+          "material": "gr_silver",
+          "smd": "gr_order_star_silver.smd",
+          "triangles": 456
+        },
+        {
+          "material": "gr_enamel_red",
+          "smd": "gr_order_star_enamel_red.smd",
+          "triangles": 128
+        },
+        {
+          "material": "gr_gold",
+          "smd": "gr_order_star_gold.smd",
+          "triangles": 1696
+        },
+        {
+          "material": "gr_steel",
+          "smd": "gr_order_star_steel.smd",
+          "triangles": 24
+        }
+      ],
+      "bbox_units": [
+        3.57,
+        0.58,
+        3.57
+      ],
+      "bbox_cm": [
+        9.1,
+        1.5,
+        9.1
+      ],
+      "triangles": 2304
+    },
+    {
+      "name": "gr_cockade",
+      "note": "кокарда: никель, чёрная и красная эмаль, шестерня, две ножки",
+      "parts": [
+        {
+          "material": "gr_nickel",
+          "smd": "gr_cockade_nickel.smd",
+          "triangles": 216
+        },
+        {
+          "material": "gr_enamel_black",
+          "smd": "gr_cockade_enamel_black.smd",
+          "triangles": 576
+        },
+        {
+          "material": "gr_enamel_red",
+          "smd": "gr_cockade_enamel_red.smd",
+          "triangles": 112
+        },
+        {
+          "material": "gr_gold",
+          "smd": "gr_cockade_gold.smd",
+          "triangles": 648
+        },
+        {
+          "material": "gr_steel",
+          "smd": "gr_cockade_steel.smd",
+          "triangles": 48
+        }
+      ],
+      "bbox_units": [
+        1.72,
+        0.51,
+        1.72
+      ],
+      "bbox_cm": [
+        4.4,
+        1.3,
+        4.4
+      ],
+      "triangles": 1600
+    },
+    {
+      "name": "gr_badge_chest",
+      "note": "нагрудный знак: щит с эмалью, рельеф, булавка",
+      "parts": [
+        {
+          "material": "gr_enamel_red",
+          "smd": "gr_badge_chest_enamel_red.smd",
+          "triangles": 4
+        },
+        {
+          "material": "gr_brass",
+          "smd": "gr_badge_chest_brass.smd",
+          "triangles": 16
+        },
+        {
+          "material": "gr_gold",
+          "smd": "gr_badge_chest_gold.smd",
+          "triangles": 1036
+        },
+        {
+          "material": "gr_steel",
+          "smd": "gr_badge_chest_steel.smd",
+          "triangles": 72
+        }
+      ],
+      "bbox_units": [
+        1.75,
+        0.59,
+        2.31
+      ],
+      "bbox_cm": [
+        4.4,
+        1.5,
+        5.9
+      ],
+      "triangles": 1128
+    },
+    {
+      "name": "gr_standard",
+      "note": "штандарт 2.8 м: древко, пика, полотнище 102 × 102 см с бахромой и кистями, фал",
+      "parts": [
+        {
+          "material": "gr_wood_dark",
+          "smd": "gr_standard_wood_dark.smd",
+          "triangles": 120
+        },
+        {
+          "material": "gr_gold",
+          "smd": "gr_standard_gold.smd",
+          "triangles": 528
+        },
+        {
+          "material": "gr_flag",
+          "smd": "gr_standard_flag.smd",
+          "triangles": 896
+        },
+        {
+          "material": "gr_fringe",
+          "smd": "gr_standard_fringe.smd",
+          "triangles": 912
+        },
+        {
+          "material": "gr_cloth_deep",
+          "smd": "gr_standard_cloth_deep.smd",
+          "triangles": 200
+        }
+      ],
+      "bbox_units": [
+        3.17,
+        57.34,
+        111.0
+      ],
+      "bbox_cm": [
+        8.1,
+        145.6,
+        281.9
+      ],
+      "triangles": 2656
+    },
+    {
+      "name": "gr_pennant",
+      "note": "вымпел: древко 1.6 м, шар с шипом, треугольное полотнище 66 × 86 см",
+      "parts": [
+        {
+          "material": "gr_wood_dark",
+          "smd": "gr_pennant_wood_dark.smd",
+          "triangles": 108
+        },
+        {
+          "material": "gr_brass",
+          "smd": "gr_pennant_brass.smd",
+          "triangles": 132
+        },
+        {
+          "material": "gr_gold",
+          "smd": "gr_pennant_gold.smd",
+          "triangles": 280
+        },
+        {
+          "material": "gr_flag",
+          "smd": "gr_pennant_flag.smd",
+          "triangles": 320
+        }
+      ],
+      "bbox_units": [
+        2.35,
+        26.0,
+        66.6
+      ],
+      "bbox_cm": [
+        6.0,
+        66.0,
+        169.2
+      ],
+      "triangles": 840
+    },
+    {
+      "name": "mic_desk",
+      "note": "перенесено из v7 без изменений",
+      "triangles": 2740
+    },
+    {
+      "name": "mic_desk_40",
+      "note": "перенесено из v7 без изменений",
+      "triangles": 2740
+    },
+    {
+      "name": "mic_desk_60",
+      "note": "перенесено из v7 без изменений",
+      "triangles": 2740
+    },
+    {
+      "name": "mic_floor",
+      "note": "перенесено из v7 без изменений",
+      "triangles": 3300
+    },
+    {
+      "name": "mic_floor_40",
+      "note": "перенесено из v7 без изменений",
+      "triangles": 3300
+    },
+    {
+      "name": "mic_floor_60",
+      "note": "перенесено из v7 без изменений",
+      "triangles": 3300
+    },
+    {
+      "name": "tribune",
+      "note": "перенесено из v7 без изменений",
+      "triangles": 1828
+    },
+    {
+      "name": "demo_slogan",
+      "note": "перенесено из v7 без изменений",
+      "triangles": 4988
+    },
+    {
+      "name": "let_a",
+      "note": "перенесено из v7 без изменений",
+      "triangles": 76
+    },
+    {
+      "name": "let_b",
+      "note": "перенесено из v7 без изменений",
+      "triangles": 256
+    },
+    {
+      "name": "let_c",
+      "note": "перенесено из v7 без изменений",
+      "triangles": 128
+    },
+    {
+      "name": "let_ch",
+      "note": "перенесено из v7 без изменений",
+      "triangles": 180
+    },
+    {
+      "name": "let_d",
+      "note": "перенесено из v7 без изменений",
+      "triangles": 288
+    },
+    {
+      "name": "let_e",
+      "note": "перенесено из v7 без изменений",
+      "triangles": 92
+    },
+    {
+      "name": "let_eh",
+      "note": "перенесено из v7 без изменений",
+      "triangles": 284
+    },
+    {
+      "name": "let_f",
+      "note": "перенесено из v7 без изменений",
+      "triangles": 452
+    },
+    {
+      "name": "let_g",
+      "note": "перенесено из v7 без изменений",
+      "triangles": 52
+    },
+    {
+      "name": "let_h",
+      "note": "перенесено из v7 без изменений",
+      "triangles": 108
+    },
+    {
+      "name": "let_hard",
+      "note": "перенесено из v7 без изменений",
+      "triangles": 256
+    },
+    {
+      "name": "let_i",
+      "note": "перенесено из v7 без изменений",
+      "triangles": 108
+    },
+    {
+      "name": "let_j",
+      "note": "перенесено из v7 без изменений",
+      "triangles": 488
+    },
+    {
+      "name": "let_k",
+      "note": "перенесено из v7 без изменений",
+      "triangles": 108
+    },
+    {
+      "name": "let_l",
+      "note": "перенесено из v7 без изменений",
+      "triangles": 256
+    },
+    {
+      "name": "let_m",
+      "note": "перенесено из v7 без изменений",
+      "triangles": 96
+    },
+    {
+      "name": "let_n",
+      "note": "перенесено из v7 без изменений",
+      "triangles": 108
+    },
+    {
+      "name": "let_o",
+      "note": "перенесено из v7 без изменений",
+      "triangles": 384
+    },
+    {
+      "name": "let_p",
+      "note": "перенесено из v7 без изменений",
+      "triangles": 76
+    },
+    {
+      "name": "let_r",
+      "note": "перенесено из v7 без изменений",
+      "triangles": 248
+    },
+    {
+      "name": "let_s",
+      "note": "перенесено из v7 без изменений",
+      "triangles": 392
+    },
+    {
+      "name": "let_sh",
+      "note": "перенесено из v7 без изменений",
+      "triangles": 108
+    },
+    {
+      "name": "let_shch",
+      "note": "перенесено из v7 без изменений",
+      "triangles": 160
+    },
+    {
+      "name": "let_soft",
+      "note": "перенесено из v7 без изменений",
+      "triangles": 200
+    },
+    {
+      "name": "let_t",
+      "note": "перенесено из v7 без изменений",
+      "triangles": 60
+    },
+    {
+      "name": "let_u",
+      "note": "перенесено из v7 без изменений",
+      "triangles": 208
+    },
+    {
+      "name": "let_v",
+      "note": "перенесено из v7 без изменений",
+      "triangles": 440
+    },
+    {
+      "name": "let_y",
+      "note": "перенесено из v7 без изменений",
+      "triangles": 244
+    },
+    {
+      "name": "let_ya",
+      "note": "перенесено из v7 без изменений",
+      "triangles": 276
+    },
+    {
+      "name": "let_yo",
+      "note": "перенесено из v7 без изменений",
+      "triangles": 468
+    },
+    {
+      "name": "let_yu",
+      "note": "перенесено из v7 без изменений",
+      "triangles": 444
+    },
+    {
+      "name": "let_z",
+      "note": "перенесено из v7 без изменений",
+      "triangles": 548
+    },
+    {
+      "name": "let_zh",
+      "note": "перенесено из v7 без изменений",
+      "triangles": 172
+    }
+  ],
+  "materials": {
+    "gr_flag": {
+      "vmt": "models/gr/props/congress/gr_flag.vmt",
+      "vtf": {
+        "width": 2048,
+        "height": 1024,
+        "format": "BGRA8888"
+      },
+      "normal": true,
+      "surfaceprop": "cloth",
+      "kind": "logo",
+      "qc_flags": []
+    },
+    "gr_flag_wall": {
+      "vmt": "models/gr/props/congress/gr_flag_wall.vmt",
+      "vtf": {
+        "width": 2048,
+        "height": 1024,
+        "format": "BGRA8888"
+      },
+      "normal": true,
+      "surfaceprop": "cloth",
+      "kind": "logo",
+      "qc_flags": []
+    },
+    "gr_banner_tall": {
+      "vmt": "models/gr/props/congress/gr_banner_tall.vmt",
+      "vtf": {
+        "width": 512,
+        "height": 1024,
+        "format": "BGRA8888"
+      },
+      "normal": true,
+      "surfaceprop": "cloth",
+      "kind": "logo",
+      "qc_flags": []
+    },
+    "gr_banner_wide": {
+      "vmt": "models/gr/props/congress/gr_banner_wide.vmt",
+      "vtf": {
+        "width": 2048,
+        "height": 512,
+        "format": "BGRA8888"
+      },
+      "normal": true,
+      "surfaceprop": "cloth",
+      "kind": "logo",
+      "qc_flags": []
+    },
+    "gr_emblem_panel": {
+      "vmt": "models/gr/props/congress/gr_emblem_panel.vmt",
+      "vtf": {
+        "width": 1024,
+        "height": 1024,
+        "format": "BGRA8888"
+      },
+      "normal": true,
+      "surfaceprop": "cloth",
+      "kind": "logo",
+      "qc_flags": []
+    },
+    "gr_emblem_square": {
+      "vmt": "models/gr/props/congress/gr_emblem_square.vmt",
+      "vtf": {
+        "width": 512,
+        "height": 512,
+        "format": "BGRA8888"
+      },
+      "normal": true,
+      "surfaceprop": "cloth",
+      "kind": "logo",
+      "qc_flags": []
+    },
+    "gr_cloth_red": {
+      "vmt": "models/gr/props/congress/gr_cloth_red.vmt",
+      "vtf": {
+        "width": 256,
+        "height": 256,
+        "format": "BGRA8888"
+      },
+      "normal": true,
+      "surfaceprop": "cloth",
+      "kind": "cloth",
+      "qc_flags": []
+    },
+    "gr_cloth_deep": {
+      "vmt": "models/gr/props/congress/gr_cloth_deep.vmt",
+      "vtf": {
+        "width": 256,
+        "height": 256,
+        "format": "BGRA8888"
+      },
+      "normal": true,
+      "surfaceprop": "cloth",
+      "kind": "cloth",
+      "qc_flags": []
+    },
+    "gr_cloth_black": {
+      "vmt": "models/gr/props/congress/gr_cloth_black.vmt",
+      "vtf": {
+        "width": 256,
+        "height": 256,
+        "format": "BGRA8888"
+      },
+      "normal": true,
+      "surfaceprop": "cloth",
+      "kind": "cloth",
+      "qc_flags": []
+    },
+    "gr_silk_ribbon": {
+      "vmt": "models/gr/props/congress/gr_silk_ribbon.vmt",
+      "vtf": {
+        "width": 256,
+        "height": 256,
+        "format": "BGRA8888"
+      },
+      "normal": true,
+      "surfaceprop": "cloth",
+      "kind": "silk",
+      "qc_flags": []
+    },
+    "gr_fringe": {
+      "vmt": "models/gr/props/congress/gr_fringe.vmt",
+      "vtf": {
+        "width": 256,
+        "height": 256,
+        "format": "BGRA8888"
+      },
+      "normal": true,
+      "surfaceprop": "cloth",
+      "kind": "cloth",
+      "qc_flags": []
+    },
+    "gr_gold": {
+      "vmt": "models/gr/props/congress/gr_gold.vmt",
+      "vtf": {
+        "width": 256,
+        "height": 256,
+        "format": "BGRA8888"
+      },
+      "normal": true,
+      "surfaceprop": "metal",
+      "kind": "gold",
+      "qc_flags": []
+    },
+    "gr_silver": {
+      "vmt": "models/gr/props/congress/gr_silver.vmt",
+      "vtf": {
+        "width": 256,
+        "height": 256,
+        "format": "BGRA8888"
+      },
+      "normal": true,
+      "surfaceprop": "metal",
+      "kind": "gold",
+      "qc_flags": []
+    },
+    "gr_bronze": {
+      "vmt": "models/gr/props/congress/gr_bronze.vmt",
+      "vtf": {
+        "width": 256,
+        "height": 256,
+        "format": "BGRA8888"
+      },
+      "normal": true,
+      "surfaceprop": "metal",
+      "kind": "gold",
+      "qc_flags": []
+    },
+    "gr_nickel": {
+      "vmt": "models/gr/props/congress/gr_nickel.vmt",
+      "vtf": {
+        "width": 256,
+        "height": 256,
+        "format": "BGRA8888"
+      },
+      "normal": true,
+      "surfaceprop": "metal",
+      "kind": "gold",
+      "qc_flags": []
+    },
+    "gr_steel": {
+      "vmt": "models/gr/props/congress/gr_steel.vmt",
+      "vtf": {
+        "width": 256,
+        "height": 256,
+        "format": "BGRA8888"
+      },
+      "normal": true,
+      "surfaceprop": "metal",
+      "kind": "gold",
+      "qc_flags": []
+    },
+    "gr_brass": {
+      "vmt": "models/gr/props/congress/gr_brass.vmt",
+      "vtf": {
+        "width": 256,
+        "height": 256,
+        "format": "BGRA8888"
+      },
+      "normal": true,
+      "surfaceprop": "metal",
+      "kind": "gold",
+      "qc_flags": []
+    },
+    "gr_black": {
+      "vmt": "models/gr/props/congress/gr_black.vmt",
+      "vtf": {
+        "width": 256,
+        "height": 256,
+        "format": "BGRA8888"
+      },
+      "normal": true,
+      "surfaceprop": "default",
+      "kind": "cloth",
+      "qc_flags": []
+    },
+    "gr_enamel_red": {
+      "vmt": "models/gr/props/congress/gr_enamel_red.vmt",
+      "vtf": {
+        "width": 256,
+        "height": 256,
+        "format": "BGRA8888"
+      },
+      "normal": true,
+      "surfaceprop": "glass",
+      "kind": "enamel",
+      "qc_flags": []
+    },
+    "gr_enamel_black": {
+      "vmt": "models/gr/props/congress/gr_enamel_black.vmt",
+      "vtf": {
+        "width": 256,
+        "height": 256,
+        "format": "BGRA8888"
+      },
+      "normal": true,
+      "surfaceprop": "glass",
+      "kind": "enamel",
+      "qc_flags": []
+    },
+    "gr_leather": {
+      "vmt": "models/gr/props/congress/gr_leather.vmt",
+      "vtf": {
+        "width": 256,
+        "height": 256,
+        "format": "BGRA8888"
+      },
+      "normal": true,
+      "surfaceprop": "leather",
+      "kind": "leather",
+      "qc_flags": []
+    },
+    "gr_wood_mid": {
+      "vmt": "models/gr/props/congress/gr_wood_mid.vmt",
+      "vtf": {
+        "width": 256,
+        "height": 256,
+        "format": "BGRA8888"
+      },
+      "normal": true,
+      "surfaceprop": "wood",
+      "kind": "wood",
+      "qc_flags": []
+    },
+    "gr_wood_dark": {
+      "vmt": "models/gr/props/congress/gr_wood_dark.vmt",
+      "vtf": {
+        "width": 256,
+        "height": 256,
+        "format": "BGRA8888"
+      },
+      "normal": true,
+      "surfaceprop": "wood",
+      "kind": "wood",
+      "qc_flags": []
+    },
+    "gr_mic_grille": {
+      "vmt": "models/gr/props/congress/gr_mic_grille.vmt",
+      "vtf": {
+        "width": 256,
+        "height": 256,
+        "format": "BGRA8888"
+      },
+      "normal": true,
+      "surfaceprop": "metal",
+      "kind": "mic_weave",
+      "qc_flags": []
+    },
+    "gr_mic_knurl": {
+      "vmt": "models/gr/props/congress/gr_mic_knurl.vmt",
+      "vtf": {
+        "width": 256,
+        "height": 256,
+        "format": "BGRA8888"
+      },
+      "normal": true,
+      "surfaceprop": "metal",
+      "kind": "gold",
+      "qc_flags": []
+    },
+    "gr_mic_body": {
+      "vmt": "models/gr/props/congress/gr_mic_body.vmt",
+      "vtf": {
+        "width": 256,
+        "height": 256,
+        "format": "BGRA8888"
+      },
+      "normal": true,
+      "surfaceprop": "default",
+      "kind": "cloth",
+      "qc_flags": []
+    },
+    "gr_mic_cable": {
+      "vmt": "models/gr/props/congress/gr_mic_cable.vmt",
+      "vtf": {
+        "width": 256,
+        "height": 256,
+        "format": "BGRA8888"
+      },
+      "normal": true,
+      "surfaceprop": "default",
+      "kind": "cloth",
+      "qc_flags": []
+    },
+    "gr_mic_steel": {
+      "vmt": "models/gr/props/congress/gr_mic_steel.vmt",
+      "vtf": {
+        "width": 256,
+        "height": 256,
+        "format": "BGRA8888"
+      },
+      "normal": true,
+      "surfaceprop": "metal",
+      "kind": "gold",
+      "qc_flags": []
+    }
+  },
+  "total_triangles": 93864,
+  "models": 56
+}

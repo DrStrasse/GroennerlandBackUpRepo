@@ -22,6 +22,7 @@ from __future__ import annotations
 
 import argparse
 import importlib.util
+import math
 import os
 import sys
 from pathlib import Path
@@ -138,6 +139,109 @@ def tex_goldstone(size=256, base=(206, 170, 92), seed=71, relief=0.0):
     return rgb, np.clip(height, 0.0, 1.0)
 
 
+GOLD = (232, 190, 96)
+GOLD_DARK = (176, 138, 58)
+SILVER = (198, 202, 208)
+INK_RED = (168, 14, 18)
+FIELD_RED = (176, 16, 18)
+
+
+def _drawn_emblem(size=1024):
+    """Эмблема для ткани, нарисованная в той же логике, что 3D-герб.
+
+    Раньше на полотнище клеился кроп исходного логотипа: он приходил со своим
+    фоном другого оттенка, и на флаге выходил тёмный прямоугольник. Теперь
+    эмблема рисуется на прозрачном слое: лавровый венец, шестерня, меч, глобус.
+    Слои: венец -> шестерня (кольцо с пробитым отверстием) -> меч -> квиллоны
+    -> рукоять -> глобус. Клинок виден и над шестернёй, и под глобусом.
+    """
+    from PIL import Image, ImageDraw
+
+    S = size
+    art = Image.new("RGBA", (S, S), (0, 0, 0, 0))
+    d = ImageDraw.Draw(art)
+    cx = cy = S / 2.0
+    r_out, r_in = S * 0.335, S * 0.238
+    gold, dark, silver = GOLD + (255,), GOLD_DARK + (255,), SILVER + (255,)
+
+    # --- лавровый венец: две ветви по нижней дуге, листья наружу -------------
+    stem_r = S * 0.405
+    for a0, a1 in ((96.0, 196.0), (84.0, -16.0)):
+        d.arc([cx - stem_r, cy - stem_r, cx + stem_r, cy + stem_r],
+              start=min(a0, a1), end=max(a0, a1), fill=gold, width=max(3, int(S * 0.010)))
+    for side in (1, -1):
+        for i in range(12):
+            t = i / 11.0
+            ang = math.radians(90 + side * (8 + 78 * t))
+            rr = S * (0.432 - 0.008 * t)
+            lx, ly = cx + rr * math.cos(ang), cy + rr * math.sin(ang)
+            ll = S * (0.062 - 0.016 * t)
+            lw = S * (0.019 - 0.005 * t)
+            na = ang + math.radians(side * 58)
+            ca, sa = math.cos(na), math.sin(na)
+            nx, ny = ca * ll * 0.5, sa * ll * 0.5
+            px, py = -sa * lw, ca * lw
+            d.polygon([(lx + px, ly + py), (lx + nx, ly + ny), (lx - px, ly - py)], fill=gold)
+            d.polygon([(lx + px * 0.55, ly + py * 0.55),
+                       (lx - nx * 0.55 + px * 0.3, ly - ny * 0.55 + py * 0.3),
+                       (lx - px * 0.55, ly - py * 0.55)], fill=gold)
+
+    # --- шестерня: тело-кольцо с пробитым отверстием + зубцы ------------------
+    d.ellipse([cx - r_out, cy - r_out, cx + r_out, cy + r_out], fill=gold)
+    d.ellipse([cx - r_in, cy - r_in, cx + r_in, cy + r_in], fill=(0, 0, 0, 0))
+    teeth = 18
+    for i in range(teeth):
+        a = math.radians(360.0 * i / teeth + 10.0)
+        tr = r_out + (r_out - r_in) * 0.10
+        tw = (r_out - r_in) * 0.23
+        th = (r_out - r_in) * 0.50
+        px, py = cx + tr * math.cos(a), cy + tr * math.sin(a)
+        ca, sa = math.cos(a), math.sin(a)
+        pts = [(px + dx * ca - dy * sa, py + dx * sa + dy * ca)
+               for dx, dy in ((-tw, -th), (tw, -th), (tw, th), (-tw, th))]
+        d.polygon(pts, fill=gold)
+
+    # --- меч ------------------------------------------------------------------
+    bw = S * 0.036
+    d.polygon([(cx, cy - S * 0.485), (cx + bw, cy - S * 0.34), (cx + bw, cy + S * 0.19),
+               (cx, cy + S * 0.225), (cx - bw, cy + S * 0.19), (cx - bw, cy - S * 0.34)],
+              fill=gold, outline=dark)
+    d.line([(cx, cy - S * 0.33), (cx, cy + S * 0.18)], fill=dark, width=max(2, int(S * 0.007)))
+    d.rectangle([cx - S * 0.115, cy + S * 0.195, cx + S * 0.115, cy + S * 0.245],
+                fill=gold, outline=dark, width=max(2, int(S * 0.006)))
+    d.rectangle([cx - S * 0.021, cy + S * 0.245, cx + S * 0.021, cy + S * 0.395],
+                fill=dark, outline=gold)
+    d.ellipse([cx - S * 0.040, cy + S * 0.375, cx + S * 0.040, cy + S * 0.455],
+              fill=gold, outline=dark)
+
+    # --- глобус поверх клинка -------------------------------------------------
+    gr = S * 0.135
+    gy = cy + S * 0.015
+    d.ellipse([cx - gr, gy - gr, cx + gr, gy + gr], fill=silver, outline=dark)
+    lw = max(3, int(S * 0.007))
+    d.ellipse([cx - gr * 0.44, gy - gr, cx + gr * 0.44, gy + gr], outline=gold, width=lw)
+    d.ellipse([cx - gr, gy - gr * 0.46, cx + gr, gy + gr * 0.46], outline=gold, width=lw)
+    d.line([(cx - gr, gy), (cx + gr, gy)], fill=gold, width=lw)
+    return art
+
+
+def _drawn_monogram(size=512, text="Г"):
+    """Монограмма для узкого баннера: буква в лавровом полукруге."""
+    from PIL import Image, ImageDraw, ImageFont
+
+    art = Image.new("RGBA", (size, size), (0, 0, 0, 0))
+    d = ImageDraw.Draw(art)
+    try:
+        font = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+                                  int(size * 0.78))
+    except OSError:
+        font = ImageFont.load_default()
+    box = d.textbbox((0, 0), text, font=font)
+    d.text(((size - (box[2] - box[0])) / 2 - box[0], (size - (box[3] - box[1])) / 2 - box[1]),
+           text, font=font, fill=GOLD + (255,))
+    return art
+
+
 def _logo_image():
     from PIL import Image
     for p in (LOGO, LOGO_ALT):
@@ -158,29 +262,46 @@ def _fit_into(canvas, art, cx, cy, height=None, width=None):
     return art
 
 
+
+def _fit_into_wh(canvas, art, cx, cy, w, h):
+    """Вписать арт в прямоугольник w x h без сохранения пропорций.
+
+    Нужно для полотнищ: текстура 2:1 натягивается на ткань 1.5:1, и круглый
+    герб на ней выходил вертикальным овалом. Здесь сжатие/растяжение считается
+    заранее, чтобы на ткани эмблема снова стала круглой.
+    """
+    art = art.resize((max(1, int(w)), max(1, int(h))), 1)
+    canvas.alpha_composite(art.convert("RGBA"),
+                           (round(cx - art.width / 2), round(cy - art.height / 2)))
+    return art
+
+
 def tex_logo(size, kind, seed=81):
     """Полотнища и щиты: эмблема и монограмма вашего логотипа на красном поле."""
     from PIL import Image, ImageDraw
 
-    logo = _logo_image()
-    emblem = logo.crop(EMBLEM_BOX)
-    mono = logo.crop(MONOGRAM_BOX)
-    red = (176, 16, 18)
     w, h = size
-    canvas = Image.new("RGBA", (w, h), red + (255,))
+    canvas = Image.new("RGBA", (w, h), FIELD_RED + (255,))
     height = fbm(w, h, base=6, octaves=3, seed=seed) * 0.4
+    emblem = _drawn_emblem(1024)
+    mono = _drawn_monogram(512, "Г")
 
-    if kind == "flag":
-        _fit_into(canvas, emblem, w // 2, h // 2, height=int(h * 0.68))
+    if kind in ("flag", "flag_wide"):
+        # Текстура 2:1, а ткань у флагов 1.4...1.5:1 (настенный -- ровно 2:1).
+        # Круглый герб в UV-прямоугольнике выходит овалом, поэтому по ширине
+        # эмблему растягиваем на (w/h)/(aspect ткани): на ткани снова круг.
+        cloth_aspect = 2.0 if kind == "flag_wide" else 1.45
+        eh = int(h * 0.66)
+        _fit_into_wh(canvas, emblem, w // 2, h // 2, int(eh * (w / h) / cloth_aspect), eh)
     elif kind == "banner_tall":
-        _fit_into(canvas, emblem, w // 2, int(h * 0.38), height=int(h * 0.58))
-        _fit_into(canvas, mono, w // 2, int(h * 0.82), width=int(w * 0.58))
+        _fit_into(canvas, emblem, w // 2, int(h * 0.36), height=int(h * 0.54))
+        _fit_into(canvas, mono, w // 2, int(h * 0.80), height=int(h * 0.22))
     elif kind == "banner_wide":
-        _fit_into(canvas, emblem, int(w * 0.16), h // 2, height=int(h * 0.84))
+        _fit_into(canvas, emblem, int(w * 0.14), h // 2, height=int(h * 0.82))
     elif kind == "emblem_panel":
-        _fit_into(canvas, emblem, w // 2, h // 2, height=int(h * 0.86))
+        _fit_into(canvas, emblem, w // 2, h // 2, height=int(h * 0.80))
     elif kind == "emblem_square":
-        _fit_into(canvas, emblem, w // 2, h // 2, height=int(h * 0.92))
+        _fit_into(canvas, emblem, w // 2, h // 2, height=int(h * 0.88))
     else:
         raise SystemExit(f"unknown logo texture {kind!r}")
 
@@ -222,6 +343,9 @@ MATERIALS = {
     "gr_flag": dict(kind="logo", logo="flag", size=(2048, 1024), surfaceprop="cloth",
                     nocull=True, phong=True, phongexponent=6, phongboost=0.55,
                     envmaptint=(0.16, 0.16, 0.18), bump_scale=0.7),
+    "gr_flag_wall": dict(kind="logo", logo="flag_wide", size=(2048, 1024), surfaceprop="cloth",
+                         nocull=True, phong=True, phongexponent=6, phongboost=0.55,
+                         envmaptint=(0.16, 0.16, 0.18), bump_scale=0.7),
     "gr_banner_tall": dict(kind="logo", logo="banner_tall", size=(512, 1024), surfaceprop="cloth",
                            nocull=True, phong=True, phongexponent=6, phongboost=0.5,
                            envmaptint=(0.14, 0.14, 0.16), bump_scale=0.8),
