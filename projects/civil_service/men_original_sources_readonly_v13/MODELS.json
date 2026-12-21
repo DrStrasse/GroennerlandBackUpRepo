@@ -1,0 +1,4598 @@
+[
+  {
+    "model": "male_04",
+    "department": "fg",
+    "qc": "modelsrc/male_04/fg/civil_service_male_04_fg.qc",
+    "mdl": "gr/uniform_v04_modular/fg/m4.mdl",
+    "bodygroups": [
+      {
+        "name": "rank",
+        "states": [
+          {
+            "index": 0,
+            "file": "rank_00.smd",
+            "label": "rank_00"
+          },
+          {
+            "index": 1,
+            "file": "rank_01.smd",
+            "label": "rank_01"
+          },
+          {
+            "index": 2,
+            "file": "rank_02.smd",
+            "label": "rank_02"
+          },
+          {
+            "index": 3,
+            "file": "rank_03.smd",
+            "label": "rank_03"
+          },
+          {
+            "index": 4,
+            "file": "rank_04.smd",
+            "label": "rank_04"
+          },
+          {
+            "index": 5,
+            "file": "rank_05.smd",
+            "label": "rank_05"
+          },
+          {
+            "index": 6,
+            "file": "rank_06.smd",
+            "label": "rank_06"
+          },
+          {
+            "index": 7,
+            "file": "rank_07.smd",
+            "label": "rank_07"
+          },
+          {
+            "index": 8,
+            "file": "rank_08.smd",
+            "label": "rank_08"
+          },
+          {
+            "index": 9,
+            "file": "rank_09.smd",
+            "label": "rank_09"
+          },
+          {
+            "index": 10,
+            "file": "rank_10.smd",
+            "label": "rank_10"
+          },
+          {
+            "index": 11,
+            "file": "rank_11.smd",
+            "label": "rank_11"
+          },
+          {
+            "index": 12,
+            "file": "rank_12.smd",
+            "label": "rank_12"
+          },
+          {
+            "index": 13,
+            "file": "rank_13.smd",
+            "label": "rank_13"
+          },
+          {
+            "index": 14,
+            "file": "rank_14.smd",
+            "label": "rank_14"
+          },
+          {
+            "index": 15,
+            "file": "rank_15.smd",
+            "label": "rank_15"
+          },
+          {
+            "index": 16,
+            "file": "rank_16.smd",
+            "label": "rank_16"
+          },
+          {
+            "index": 17,
+            "file": null,
+            "label": "none"
+          },
+          {
+            "index": 18,
+            "file": "rank_approved_V04_blank.smd",
+            "label": "approved_V04_blank_board"
+          }
+        ]
+      },
+      {
+        "name": "hands",
+        "states": [
+          {
+            "index": 0,
+            "file": "hand_glove.smd",
+            "label": "gloves"
+          },
+          {
+            "index": 1,
+            "file": "hand_bare.smd",
+            "label": "bare"
+          }
+        ]
+      },
+      {
+        "name": "lowerbody",
+        "states": [
+          {
+            "index": 0,
+            "file": "lo_sh_std.smd",
+            "label": "lo_sh_std"
+          },
+          {
+            "index": 1,
+            "file": "lo_sh_off.smd",
+            "label": "lo_sh_off"
+          },
+          {
+            "index": 2,
+            "file": "lo_sh_gen.smd",
+            "label": "lo_sh_gen"
+          },
+          {
+            "index": 3,
+            "file": "lo_jb_std.smd",
+            "label": "lo_jb_std"
+          },
+          {
+            "index": 4,
+            "file": "lo_jb_off.smd",
+            "label": "lo_jb_off"
+          },
+          {
+            "index": 5,
+            "file": "lo_jb_gen.smd",
+            "label": "lo_jb_gen"
+          },
+          {
+            "index": 6,
+            "file": "lo_cb_std.smd",
+            "label": "lo_cb_std"
+          },
+          {
+            "index": 7,
+            "file": "lo_cb_off.smd",
+            "label": "lo_cb_off"
+          },
+          {
+            "index": 8,
+            "file": "lo_cb_gen.smd",
+            "label": "lo_cb_gen"
+          }
+        ]
+      },
+      {
+        "name": "uniform",
+        "states": [
+          {
+            "index": 0,
+            "file": "upper_short.smd",
+            "label": "officer_short_V04_derivative"
+          },
+          {
+            "index": 1,
+            "file": "upper_long.smd",
+            "label": "parade_long_V04"
+          }
+        ]
+      },
+      {
+        "name": "cap",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": "none"
+          },
+          {
+            "index": 1,
+            "file": "hat_peaked.smd",
+            "label": "officer_peaked_V04"
+          },
+          {
+            "index": 2,
+            "file": "hat_peaked.smd",
+            "label": "parade_peaked_V04"
+          },
+          {
+            "index": 3,
+            "file": "hat_cap.smd",
+            "label": "cap_C_V04"
+          },
+          {
+            "index": 4,
+            "file": "hat_beret.smd",
+            "label": "beret_V04"
+          }
+        ]
+      },
+      {
+        "name": "belt",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": null
+          },
+          {
+            "index": 1,
+            "file": "belt.smd",
+            "label": "belt.smd"
+          }
+        ]
+      },
+      {
+        "name": "holster",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": null
+          },
+          {
+            "index": 1,
+            "file": "holster.smd",
+            "label": "holster.smd"
+          },
+          {
+            "index": 2,
+            "file": "../common/holster_A.smd",
+            "label": "../common/holster_A.smd"
+          },
+          {
+            "index": 3,
+            "file": "../common/holster_B.smd",
+            "label": "../common/holster_B.smd"
+          },
+          {
+            "index": 4,
+            "file": "../common/holster_C.smd",
+            "label": "../common/holster_C.smd"
+          }
+        ]
+      },
+      {
+        "name": "glasses",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": "none"
+          },
+          {
+            "index": 1,
+            "file": "../common/gl_oval.smd",
+            "label": "oval"
+          },
+          {
+            "index": 2,
+            "file": "../common/gl_round.smd",
+            "label": "round"
+          },
+          {
+            "index": 3,
+            "file": "../common/gl_dark.smd",
+            "label": "dark"
+          }
+        ]
+      },
+      {
+        "name": "armband",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": "none"
+          },
+          {
+            "index": 1,
+            "file": "armband.smd",
+            "label": "fg_original_tall"
+          }
+        ]
+      }
+    ],
+    "default_recommended": {
+      "rank": 18,
+      "hands": 0,
+      "lowerbody": 0,
+      "uniform": 1,
+      "cap": 0,
+      "belt": 0,
+      "holster": 0,
+      "glasses": 0,
+      "armband": 1
+    },
+    "department_hat_skin": 0,
+    "raw_independent_combinations": 273600,
+    "notes": [
+      "cap indices 1/2 retained as compatible officer/parade selections of the approved shell; identical geometry deliberately, not reported as distinct shapes."
+    ],
+    "native_compiled": false
+  },
+  {
+    "model": "male_04",
+    "department": "orpo",
+    "qc": "modelsrc/male_04/orpo/civil_service_male_04_orpo.qc",
+    "mdl": "gr/uniform_v04_modular/orpo/m4.mdl",
+    "bodygroups": [
+      {
+        "name": "rank",
+        "states": [
+          {
+            "index": 0,
+            "file": "rank_00.smd",
+            "label": "rank_00"
+          },
+          {
+            "index": 1,
+            "file": "rank_01.smd",
+            "label": "rank_01"
+          },
+          {
+            "index": 2,
+            "file": "rank_02.smd",
+            "label": "rank_02"
+          },
+          {
+            "index": 3,
+            "file": "rank_03.smd",
+            "label": "rank_03"
+          },
+          {
+            "index": 4,
+            "file": "rank_04.smd",
+            "label": "rank_04"
+          },
+          {
+            "index": 5,
+            "file": "rank_05.smd",
+            "label": "rank_05"
+          },
+          {
+            "index": 6,
+            "file": "rank_06.smd",
+            "label": "rank_06"
+          },
+          {
+            "index": 7,
+            "file": "rank_07.smd",
+            "label": "rank_07"
+          },
+          {
+            "index": 8,
+            "file": "rank_08.smd",
+            "label": "rank_08"
+          },
+          {
+            "index": 9,
+            "file": "rank_09.smd",
+            "label": "rank_09"
+          },
+          {
+            "index": 10,
+            "file": "rank_10.smd",
+            "label": "rank_10"
+          },
+          {
+            "index": 11,
+            "file": "rank_11.smd",
+            "label": "rank_11"
+          },
+          {
+            "index": 12,
+            "file": "rank_12.smd",
+            "label": "rank_12"
+          },
+          {
+            "index": 13,
+            "file": "rank_13.smd",
+            "label": "rank_13"
+          },
+          {
+            "index": 14,
+            "file": "rank_14.smd",
+            "label": "rank_14"
+          },
+          {
+            "index": 15,
+            "file": "rank_15.smd",
+            "label": "rank_15"
+          },
+          {
+            "index": 16,
+            "file": "rank_16.smd",
+            "label": "rank_16"
+          },
+          {
+            "index": 17,
+            "file": null,
+            "label": "none"
+          },
+          {
+            "index": 18,
+            "file": "rank_approved_V04_blank.smd",
+            "label": "approved_V04_blank_board"
+          }
+        ]
+      },
+      {
+        "name": "hands",
+        "states": [
+          {
+            "index": 0,
+            "file": "hand_glove.smd",
+            "label": "gloves"
+          },
+          {
+            "index": 1,
+            "file": "hand_bare.smd",
+            "label": "bare"
+          }
+        ]
+      },
+      {
+        "name": "lowerbody",
+        "states": [
+          {
+            "index": 0,
+            "file": "lo_sh_std.smd",
+            "label": "lo_sh_std"
+          },
+          {
+            "index": 1,
+            "file": "lo_sh_off.smd",
+            "label": "lo_sh_off"
+          },
+          {
+            "index": 2,
+            "file": "lo_sh_gen.smd",
+            "label": "lo_sh_gen"
+          },
+          {
+            "index": 3,
+            "file": "lo_jb_std.smd",
+            "label": "lo_jb_std"
+          },
+          {
+            "index": 4,
+            "file": "lo_jb_off.smd",
+            "label": "lo_jb_off"
+          },
+          {
+            "index": 5,
+            "file": "lo_jb_gen.smd",
+            "label": "lo_jb_gen"
+          },
+          {
+            "index": 6,
+            "file": "lo_cb_std.smd",
+            "label": "lo_cb_std"
+          },
+          {
+            "index": 7,
+            "file": "lo_cb_off.smd",
+            "label": "lo_cb_off"
+          },
+          {
+            "index": 8,
+            "file": "lo_cb_gen.smd",
+            "label": "lo_cb_gen"
+          }
+        ]
+      },
+      {
+        "name": "uniform",
+        "states": [
+          {
+            "index": 0,
+            "file": "upper_short.smd",
+            "label": "officer_short_V04_derivative"
+          },
+          {
+            "index": 1,
+            "file": "upper_long.smd",
+            "label": "parade_long_V04"
+          }
+        ]
+      },
+      {
+        "name": "cap",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": "none"
+          },
+          {
+            "index": 1,
+            "file": "hat_peaked.smd",
+            "label": "officer_peaked_V04"
+          },
+          {
+            "index": 2,
+            "file": "hat_peaked.smd",
+            "label": "parade_peaked_V04"
+          },
+          {
+            "index": 3,
+            "file": "hat_cap.smd",
+            "label": "cap_C_V04"
+          },
+          {
+            "index": 4,
+            "file": "hat_beret.smd",
+            "label": "beret_V04"
+          }
+        ]
+      },
+      {
+        "name": "belt",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": null
+          },
+          {
+            "index": 1,
+            "file": "belt.smd",
+            "label": "belt.smd"
+          }
+        ]
+      },
+      {
+        "name": "holster",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": null
+          },
+          {
+            "index": 1,
+            "file": "holster.smd",
+            "label": "holster.smd"
+          },
+          {
+            "index": 2,
+            "file": "../common/holster_A.smd",
+            "label": "../common/holster_A.smd"
+          },
+          {
+            "index": 3,
+            "file": "../common/holster_B.smd",
+            "label": "../common/holster_B.smd"
+          },
+          {
+            "index": 4,
+            "file": "../common/holster_C.smd",
+            "label": "../common/holster_C.smd"
+          }
+        ]
+      },
+      {
+        "name": "glasses",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": "none"
+          },
+          {
+            "index": 1,
+            "file": "../common/gl_oval.smd",
+            "label": "oval"
+          },
+          {
+            "index": 2,
+            "file": "../common/gl_round.smd",
+            "label": "round"
+          },
+          {
+            "index": 3,
+            "file": "../common/gl_dark.smd",
+            "label": "dark"
+          }
+        ]
+      },
+      {
+        "name": "armband",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": "none"
+          },
+          {
+            "index": 1,
+            "file": "armband.smd",
+            "label": "orpo_original_tall"
+          }
+        ]
+      }
+    ],
+    "default_recommended": {
+      "rank": 18,
+      "hands": 0,
+      "lowerbody": 0,
+      "uniform": 1,
+      "cap": 0,
+      "belt": 0,
+      "holster": 0,
+      "glasses": 0,
+      "armband": 1
+    },
+    "department_hat_skin": 0,
+    "raw_independent_combinations": 273600,
+    "notes": [
+      "cap indices 1/2 retained as compatible officer/parade selections of the approved shell; identical geometry deliberately, not reported as distinct shapes."
+    ],
+    "native_compiled": false
+  },
+  {
+    "model": "male_04",
+    "department": "gestapo",
+    "qc": "modelsrc/male_04/gestapo/civil_service_male_04_gestapo.qc",
+    "mdl": "gr/uniform_v04_modular/gestapo/m4.mdl",
+    "bodygroups": [
+      {
+        "name": "rank",
+        "states": [
+          {
+            "index": 0,
+            "file": "rank_00.smd",
+            "label": "rank_00"
+          },
+          {
+            "index": 1,
+            "file": "rank_01.smd",
+            "label": "rank_01"
+          },
+          {
+            "index": 2,
+            "file": "rank_02.smd",
+            "label": "rank_02"
+          },
+          {
+            "index": 3,
+            "file": "rank_03.smd",
+            "label": "rank_03"
+          },
+          {
+            "index": 4,
+            "file": "rank_04.smd",
+            "label": "rank_04"
+          },
+          {
+            "index": 5,
+            "file": "rank_05.smd",
+            "label": "rank_05"
+          },
+          {
+            "index": 6,
+            "file": "rank_06.smd",
+            "label": "rank_06"
+          },
+          {
+            "index": 7,
+            "file": "rank_07.smd",
+            "label": "rank_07"
+          },
+          {
+            "index": 8,
+            "file": "rank_08.smd",
+            "label": "rank_08"
+          },
+          {
+            "index": 9,
+            "file": "rank_09.smd",
+            "label": "rank_09"
+          },
+          {
+            "index": 10,
+            "file": "rank_10.smd",
+            "label": "rank_10"
+          },
+          {
+            "index": 11,
+            "file": "rank_11.smd",
+            "label": "rank_11"
+          },
+          {
+            "index": 12,
+            "file": "rank_12.smd",
+            "label": "rank_12"
+          },
+          {
+            "index": 13,
+            "file": "rank_13.smd",
+            "label": "rank_13"
+          },
+          {
+            "index": 14,
+            "file": "rank_14.smd",
+            "label": "rank_14"
+          },
+          {
+            "index": 15,
+            "file": "rank_15.smd",
+            "label": "rank_15"
+          },
+          {
+            "index": 16,
+            "file": "rank_16.smd",
+            "label": "rank_16"
+          },
+          {
+            "index": 17,
+            "file": null,
+            "label": "none"
+          },
+          {
+            "index": 18,
+            "file": "rank_approved_V04_blank.smd",
+            "label": "approved_V04_blank_board"
+          }
+        ]
+      },
+      {
+        "name": "hands",
+        "states": [
+          {
+            "index": 0,
+            "file": "hand_glove.smd",
+            "label": "gloves"
+          },
+          {
+            "index": 1,
+            "file": "hand_bare.smd",
+            "label": "bare"
+          }
+        ]
+      },
+      {
+        "name": "lowerbody",
+        "states": [
+          {
+            "index": 0,
+            "file": "lo_sh_std.smd",
+            "label": "lo_sh_std"
+          },
+          {
+            "index": 1,
+            "file": "lo_sh_off.smd",
+            "label": "lo_sh_off"
+          },
+          {
+            "index": 2,
+            "file": "lo_sh_gen.smd",
+            "label": "lo_sh_gen"
+          },
+          {
+            "index": 3,
+            "file": "lo_jb_std.smd",
+            "label": "lo_jb_std"
+          },
+          {
+            "index": 4,
+            "file": "lo_jb_off.smd",
+            "label": "lo_jb_off"
+          },
+          {
+            "index": 5,
+            "file": "lo_jb_gen.smd",
+            "label": "lo_jb_gen"
+          },
+          {
+            "index": 6,
+            "file": "lo_cb_std.smd",
+            "label": "lo_cb_std"
+          },
+          {
+            "index": 7,
+            "file": "lo_cb_off.smd",
+            "label": "lo_cb_off"
+          },
+          {
+            "index": 8,
+            "file": "lo_cb_gen.smd",
+            "label": "lo_cb_gen"
+          }
+        ]
+      },
+      {
+        "name": "uniform",
+        "states": [
+          {
+            "index": 0,
+            "file": "upper_short.smd",
+            "label": "officer_short_V04_derivative"
+          },
+          {
+            "index": 1,
+            "file": "upper_long.smd",
+            "label": "parade_long_V04"
+          }
+        ]
+      },
+      {
+        "name": "cap",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": "none"
+          },
+          {
+            "index": 1,
+            "file": "hat_peaked.smd",
+            "label": "officer_peaked_V04"
+          },
+          {
+            "index": 2,
+            "file": "hat_peaked.smd",
+            "label": "parade_peaked_V04"
+          },
+          {
+            "index": 3,
+            "file": "hat_cap.smd",
+            "label": "cap_C_V04"
+          },
+          {
+            "index": 4,
+            "file": "hat_beret.smd",
+            "label": "beret_V04"
+          }
+        ]
+      },
+      {
+        "name": "belt",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": null
+          },
+          {
+            "index": 1,
+            "file": "belt.smd",
+            "label": "belt.smd"
+          }
+        ]
+      },
+      {
+        "name": "holster",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": null
+          },
+          {
+            "index": 1,
+            "file": "holster.smd",
+            "label": "holster.smd"
+          },
+          {
+            "index": 2,
+            "file": "../common/holster_A.smd",
+            "label": "../common/holster_A.smd"
+          },
+          {
+            "index": 3,
+            "file": "../common/holster_B.smd",
+            "label": "../common/holster_B.smd"
+          },
+          {
+            "index": 4,
+            "file": "../common/holster_C.smd",
+            "label": "../common/holster_C.smd"
+          }
+        ]
+      },
+      {
+        "name": "glasses",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": "none"
+          },
+          {
+            "index": 1,
+            "file": "../common/gl_oval.smd",
+            "label": "oval"
+          },
+          {
+            "index": 2,
+            "file": "../common/gl_round.smd",
+            "label": "round"
+          },
+          {
+            "index": 3,
+            "file": "../common/gl_dark.smd",
+            "label": "dark"
+          }
+        ]
+      },
+      {
+        "name": "armband",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": "none"
+          },
+          {
+            "index": 1,
+            "file": "armband.smd",
+            "label": "gestapo_original_tall"
+          }
+        ]
+      }
+    ],
+    "default_recommended": {
+      "rank": 18,
+      "hands": 0,
+      "lowerbody": 0,
+      "uniform": 1,
+      "cap": 0,
+      "belt": 0,
+      "holster": 0,
+      "glasses": 0,
+      "armband": 1
+    },
+    "department_hat_skin": 0,
+    "raw_independent_combinations": 273600,
+    "notes": [
+      "cap indices 1/2 retained as compatible officer/parade selections of the approved shell; identical geometry deliberately, not reported as distinct shapes."
+    ],
+    "native_compiled": false
+  },
+  {
+    "model": "male_04",
+    "department": "komitet",
+    "qc": "modelsrc/male_04/komitet/civil_service_male_04_komitet.qc",
+    "mdl": "gr/uniform_v04_modular/komitet/m4.mdl",
+    "bodygroups": [
+      {
+        "name": "rank",
+        "states": [
+          {
+            "index": 0,
+            "file": "rank_00.smd",
+            "label": "rank_00"
+          },
+          {
+            "index": 1,
+            "file": "rank_01.smd",
+            "label": "rank_01"
+          },
+          {
+            "index": 2,
+            "file": "rank_02.smd",
+            "label": "rank_02"
+          },
+          {
+            "index": 3,
+            "file": "rank_03.smd",
+            "label": "rank_03"
+          },
+          {
+            "index": 4,
+            "file": "rank_04.smd",
+            "label": "rank_04"
+          },
+          {
+            "index": 5,
+            "file": "rank_05.smd",
+            "label": "rank_05"
+          },
+          {
+            "index": 6,
+            "file": "rank_06.smd",
+            "label": "rank_06"
+          },
+          {
+            "index": 7,
+            "file": "rank_07.smd",
+            "label": "rank_07"
+          },
+          {
+            "index": 8,
+            "file": "rank_08.smd",
+            "label": "rank_08"
+          },
+          {
+            "index": 9,
+            "file": "rank_09.smd",
+            "label": "rank_09"
+          },
+          {
+            "index": 10,
+            "file": "rank_10.smd",
+            "label": "rank_10"
+          },
+          {
+            "index": 11,
+            "file": "rank_11.smd",
+            "label": "rank_11"
+          },
+          {
+            "index": 12,
+            "file": "rank_12.smd",
+            "label": "rank_12"
+          },
+          {
+            "index": 13,
+            "file": "rank_13.smd",
+            "label": "rank_13"
+          },
+          {
+            "index": 14,
+            "file": "rank_14.smd",
+            "label": "rank_14"
+          },
+          {
+            "index": 15,
+            "file": "rank_15.smd",
+            "label": "rank_15"
+          },
+          {
+            "index": 16,
+            "file": "rank_16.smd",
+            "label": "rank_16"
+          },
+          {
+            "index": 17,
+            "file": null,
+            "label": "none"
+          },
+          {
+            "index": 18,
+            "file": "rank_approved_V04_blank.smd",
+            "label": "approved_V04_blank_board"
+          }
+        ]
+      },
+      {
+        "name": "hands",
+        "states": [
+          {
+            "index": 0,
+            "file": "hand_glove.smd",
+            "label": "gloves"
+          },
+          {
+            "index": 1,
+            "file": "hand_bare.smd",
+            "label": "bare"
+          }
+        ]
+      },
+      {
+        "name": "lowerbody",
+        "states": [
+          {
+            "index": 0,
+            "file": "lo_sh_std.smd",
+            "label": "lo_sh_std"
+          },
+          {
+            "index": 1,
+            "file": "lo_sh_off.smd",
+            "label": "lo_sh_off"
+          },
+          {
+            "index": 2,
+            "file": "lo_sh_gen.smd",
+            "label": "lo_sh_gen"
+          },
+          {
+            "index": 3,
+            "file": "lo_jb_std.smd",
+            "label": "lo_jb_std"
+          },
+          {
+            "index": 4,
+            "file": "lo_jb_off.smd",
+            "label": "lo_jb_off"
+          },
+          {
+            "index": 5,
+            "file": "lo_jb_gen.smd",
+            "label": "lo_jb_gen"
+          },
+          {
+            "index": 6,
+            "file": "lo_cb_std.smd",
+            "label": "lo_cb_std"
+          },
+          {
+            "index": 7,
+            "file": "lo_cb_off.smd",
+            "label": "lo_cb_off"
+          },
+          {
+            "index": 8,
+            "file": "lo_cb_gen.smd",
+            "label": "lo_cb_gen"
+          }
+        ]
+      },
+      {
+        "name": "uniform",
+        "states": [
+          {
+            "index": 0,
+            "file": "upper_short.smd",
+            "label": "officer_short_V04_derivative"
+          },
+          {
+            "index": 1,
+            "file": "upper_long.smd",
+            "label": "parade_long_V04"
+          }
+        ]
+      },
+      {
+        "name": "cap",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": "none"
+          },
+          {
+            "index": 1,
+            "file": "hat_peaked.smd",
+            "label": "officer_peaked_V04"
+          },
+          {
+            "index": 2,
+            "file": "hat_peaked.smd",
+            "label": "parade_peaked_V04"
+          },
+          {
+            "index": 3,
+            "file": "hat_cap.smd",
+            "label": "cap_C_V04"
+          },
+          {
+            "index": 4,
+            "file": "hat_beret.smd",
+            "label": "beret_V04"
+          }
+        ]
+      },
+      {
+        "name": "belt",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": null
+          },
+          {
+            "index": 1,
+            "file": "belt.smd",
+            "label": "belt.smd"
+          }
+        ]
+      },
+      {
+        "name": "holster",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": null
+          },
+          {
+            "index": 1,
+            "file": "holster.smd",
+            "label": "holster.smd"
+          },
+          {
+            "index": 2,
+            "file": "../common/holster_A.smd",
+            "label": "../common/holster_A.smd"
+          },
+          {
+            "index": 3,
+            "file": "../common/holster_B.smd",
+            "label": "../common/holster_B.smd"
+          },
+          {
+            "index": 4,
+            "file": "../common/holster_C.smd",
+            "label": "../common/holster_C.smd"
+          }
+        ]
+      },
+      {
+        "name": "glasses",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": "none"
+          },
+          {
+            "index": 1,
+            "file": "../common/gl_oval.smd",
+            "label": "oval"
+          },
+          {
+            "index": 2,
+            "file": "../common/gl_round.smd",
+            "label": "round"
+          },
+          {
+            "index": 3,
+            "file": "../common/gl_dark.smd",
+            "label": "dark"
+          }
+        ]
+      },
+      {
+        "name": "armband",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": "none"
+          },
+          {
+            "index": 1,
+            "file": "armband.smd",
+            "label": "komitet_original_tall"
+          }
+        ]
+      }
+    ],
+    "default_recommended": {
+      "rank": 18,
+      "hands": 0,
+      "lowerbody": 0,
+      "uniform": 1,
+      "cap": 0,
+      "belt": 0,
+      "holster": 0,
+      "glasses": 0,
+      "armband": 1
+    },
+    "department_hat_skin": 0,
+    "raw_independent_combinations": 273600,
+    "notes": [
+      "cap indices 1/2 retained as compatible officer/parade selections of the approved shell; identical geometry deliberately, not reported as distinct shapes."
+    ],
+    "native_compiled": false
+  },
+  {
+    "model": "male_04",
+    "department": "party",
+    "qc": "modelsrc/male_04/party/civil_service_male_04_party.qc",
+    "mdl": "gr/uniform_v04_modular/party/m4.mdl",
+    "bodygroups": [
+      {
+        "name": "rank",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": "none_PARTY"
+          }
+        ]
+      },
+      {
+        "name": "hands",
+        "states": [
+          {
+            "index": 0,
+            "file": "hand_glove.smd",
+            "label": "gloves"
+          },
+          {
+            "index": 1,
+            "file": "hand_bare.smd",
+            "label": "bare"
+          }
+        ]
+      },
+      {
+        "name": "lowerbody",
+        "states": [
+          {
+            "index": 0,
+            "file": "lo_sh_std.smd",
+            "label": "lo_sh_std"
+          },
+          {
+            "index": 1,
+            "file": "lo_sh_off.smd",
+            "label": "lo_sh_off"
+          },
+          {
+            "index": 2,
+            "file": "lo_sh_gen.smd",
+            "label": "lo_sh_gen"
+          },
+          {
+            "index": 3,
+            "file": "lo_jb_std.smd",
+            "label": "lo_jb_std"
+          },
+          {
+            "index": 4,
+            "file": "lo_jb_off.smd",
+            "label": "lo_jb_off"
+          },
+          {
+            "index": 5,
+            "file": "lo_jb_gen.smd",
+            "label": "lo_jb_gen"
+          },
+          {
+            "index": 6,
+            "file": "lo_cb_std.smd",
+            "label": "lo_cb_std"
+          },
+          {
+            "index": 7,
+            "file": "lo_cb_off.smd",
+            "label": "lo_cb_off"
+          },
+          {
+            "index": 8,
+            "file": "lo_cb_gen.smd",
+            "label": "lo_cb_gen"
+          }
+        ]
+      },
+      {
+        "name": "uniform",
+        "states": [
+          {
+            "index": 0,
+            "file": "upper_short.smd",
+            "label": "officer_short_V04_derivative"
+          },
+          {
+            "index": 1,
+            "file": "upper_long.smd",
+            "label": "parade_long_V04"
+          }
+        ]
+      },
+      {
+        "name": "cap",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": "none"
+          },
+          {
+            "index": 1,
+            "file": "hat_peaked.smd",
+            "label": "officer_peaked_V04"
+          },
+          {
+            "index": 2,
+            "file": "hat_peaked.smd",
+            "label": "parade_peaked_V04"
+          },
+          {
+            "index": 3,
+            "file": "hat_cap.smd",
+            "label": "cap_C_V04"
+          },
+          {
+            "index": 4,
+            "file": "hat_beret.smd",
+            "label": "beret_V04"
+          }
+        ]
+      },
+      {
+        "name": "belt",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": null
+          },
+          {
+            "index": 1,
+            "file": "belt.smd",
+            "label": "belt.smd"
+          }
+        ]
+      },
+      {
+        "name": "holster",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": null
+          },
+          {
+            "index": 1,
+            "file": "holster.smd",
+            "label": "holster.smd"
+          },
+          {
+            "index": 2,
+            "file": "../common/holster_A.smd",
+            "label": "../common/holster_A.smd"
+          },
+          {
+            "index": 3,
+            "file": "../common/holster_B.smd",
+            "label": "../common/holster_B.smd"
+          },
+          {
+            "index": 4,
+            "file": "../common/holster_C.smd",
+            "label": "../common/holster_C.smd"
+          }
+        ]
+      },
+      {
+        "name": "glasses",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": "none"
+          },
+          {
+            "index": 1,
+            "file": "../common/gl_oval.smd",
+            "label": "oval"
+          },
+          {
+            "index": 2,
+            "file": "../common/gl_round.smd",
+            "label": "round"
+          },
+          {
+            "index": 3,
+            "file": "../common/gl_dark.smd",
+            "label": "dark"
+          }
+        ]
+      },
+      {
+        "name": "finish",
+        "states": [
+          {
+            "index": 0,
+            "file": "finish_A.smd",
+            "label": "A_white_buttons"
+          },
+          {
+            "index": 1,
+            "file": "finish_B.smd",
+            "label": "B_white_cuffs"
+          }
+        ]
+      },
+      {
+        "name": "armband",
+        "states": [
+          {
+            "index": 0,
+            "file": "band2.smd",
+            "label": "second_band_compatibility_alias"
+          },
+          {
+            "index": 1,
+            "file": "band2.smd",
+            "label": "second_band"
+          },
+          {
+            "index": 2,
+            "file": null,
+            "label": "none_added_preserving_band1_band2_indices"
+          }
+        ]
+      }
+    ],
+    "default_recommended": {
+      "rank": 0,
+      "hands": 0,
+      "lowerbody": 0,
+      "uniform": 1,
+      "cap": 0,
+      "belt": 0,
+      "holster": 0,
+      "glasses": 0,
+      "finish": 0,
+      "armband": 0
+    },
+    "department_hat_skin": 0,
+    "raw_independent_combinations": 43200,
+    "notes": [
+      "cap indices 1/2 retained as compatible officer/parade selections of the approved shell; identical geometry deliberately, not reported as distinct shapes.",
+      "PARTY armband index2 blank appended for removal; existing0 band1/1 band2 and every other group/index unchanged."
+    ],
+    "native_compiled": false
+  },
+  {
+    "model": "male_07",
+    "department": "fg",
+    "qc": "modelsrc/male_07/fg/civil_service_male_07_fg.qc",
+    "mdl": "gr/uniform_v04_modular/fg/m7.mdl",
+    "bodygroups": [
+      {
+        "name": "rank",
+        "states": [
+          {
+            "index": 0,
+            "file": "rank_00.smd",
+            "label": "rank_00"
+          },
+          {
+            "index": 1,
+            "file": "rank_01.smd",
+            "label": "rank_01"
+          },
+          {
+            "index": 2,
+            "file": "rank_02.smd",
+            "label": "rank_02"
+          },
+          {
+            "index": 3,
+            "file": "rank_03.smd",
+            "label": "rank_03"
+          },
+          {
+            "index": 4,
+            "file": "rank_04.smd",
+            "label": "rank_04"
+          },
+          {
+            "index": 5,
+            "file": "rank_05.smd",
+            "label": "rank_05"
+          },
+          {
+            "index": 6,
+            "file": "rank_06.smd",
+            "label": "rank_06"
+          },
+          {
+            "index": 7,
+            "file": "rank_07.smd",
+            "label": "rank_07"
+          },
+          {
+            "index": 8,
+            "file": "rank_08.smd",
+            "label": "rank_08"
+          },
+          {
+            "index": 9,
+            "file": "rank_09.smd",
+            "label": "rank_09"
+          },
+          {
+            "index": 10,
+            "file": "rank_10.smd",
+            "label": "rank_10"
+          },
+          {
+            "index": 11,
+            "file": "rank_11.smd",
+            "label": "rank_11"
+          },
+          {
+            "index": 12,
+            "file": "rank_12.smd",
+            "label": "rank_12"
+          },
+          {
+            "index": 13,
+            "file": "rank_13.smd",
+            "label": "rank_13"
+          },
+          {
+            "index": 14,
+            "file": "rank_14.smd",
+            "label": "rank_14"
+          },
+          {
+            "index": 15,
+            "file": "rank_15.smd",
+            "label": "rank_15"
+          },
+          {
+            "index": 16,
+            "file": "rank_16.smd",
+            "label": "rank_16"
+          },
+          {
+            "index": 17,
+            "file": null,
+            "label": "none"
+          },
+          {
+            "index": 18,
+            "file": "rank_approved_V04_blank.smd",
+            "label": "approved_V04_blank_board"
+          }
+        ]
+      },
+      {
+        "name": "hands",
+        "states": [
+          {
+            "index": 0,
+            "file": "hand_glove.smd",
+            "label": "gloves"
+          },
+          {
+            "index": 1,
+            "file": "hand_bare.smd",
+            "label": "bare"
+          }
+        ]
+      },
+      {
+        "name": "lowerbody",
+        "states": [
+          {
+            "index": 0,
+            "file": "lo_sh_std.smd",
+            "label": "lo_sh_std"
+          },
+          {
+            "index": 1,
+            "file": "lo_sh_off.smd",
+            "label": "lo_sh_off"
+          },
+          {
+            "index": 2,
+            "file": "lo_sh_gen.smd",
+            "label": "lo_sh_gen"
+          },
+          {
+            "index": 3,
+            "file": "lo_jb_std.smd",
+            "label": "lo_jb_std"
+          },
+          {
+            "index": 4,
+            "file": "lo_jb_off.smd",
+            "label": "lo_jb_off"
+          },
+          {
+            "index": 5,
+            "file": "lo_jb_gen.smd",
+            "label": "lo_jb_gen"
+          },
+          {
+            "index": 6,
+            "file": "lo_cb_std.smd",
+            "label": "lo_cb_std"
+          },
+          {
+            "index": 7,
+            "file": "lo_cb_off.smd",
+            "label": "lo_cb_off"
+          },
+          {
+            "index": 8,
+            "file": "lo_cb_gen.smd",
+            "label": "lo_cb_gen"
+          }
+        ]
+      },
+      {
+        "name": "uniform",
+        "states": [
+          {
+            "index": 0,
+            "file": "upper_short.smd",
+            "label": "officer_short_V04_derivative"
+          },
+          {
+            "index": 1,
+            "file": "upper_long.smd",
+            "label": "parade_long_V04"
+          }
+        ]
+      },
+      {
+        "name": "cap",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": "none"
+          },
+          {
+            "index": 1,
+            "file": "hat_peaked.smd",
+            "label": "officer_peaked_V04"
+          },
+          {
+            "index": 2,
+            "file": "hat_peaked.smd",
+            "label": "parade_peaked_V04"
+          },
+          {
+            "index": 3,
+            "file": "hat_cap.smd",
+            "label": "cap_C_V04"
+          },
+          {
+            "index": 4,
+            "file": "hat_beret.smd",
+            "label": "beret_V04"
+          }
+        ]
+      },
+      {
+        "name": "belt",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": null
+          },
+          {
+            "index": 1,
+            "file": "belt.smd",
+            "label": "belt.smd"
+          }
+        ]
+      },
+      {
+        "name": "holster",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": null
+          },
+          {
+            "index": 1,
+            "file": "holster.smd",
+            "label": "holster.smd"
+          },
+          {
+            "index": 2,
+            "file": "../common/holster_A.smd",
+            "label": "../common/holster_A.smd"
+          },
+          {
+            "index": 3,
+            "file": "../common/holster_B.smd",
+            "label": "../common/holster_B.smd"
+          },
+          {
+            "index": 4,
+            "file": "../common/holster_C.smd",
+            "label": "../common/holster_C.smd"
+          }
+        ]
+      },
+      {
+        "name": "glasses",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": "none"
+          },
+          {
+            "index": 1,
+            "file": "../common/gl_oval.smd",
+            "label": "oval"
+          },
+          {
+            "index": 2,
+            "file": "../common/gl_round.smd",
+            "label": "round"
+          },
+          {
+            "index": 3,
+            "file": "../common/gl_dark.smd",
+            "label": "dark"
+          }
+        ]
+      },
+      {
+        "name": "armband",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": "none"
+          },
+          {
+            "index": 1,
+            "file": "armband.smd",
+            "label": "fg_original_tall"
+          }
+        ]
+      }
+    ],
+    "default_recommended": {
+      "rank": 18,
+      "hands": 0,
+      "lowerbody": 0,
+      "uniform": 1,
+      "cap": 0,
+      "belt": 0,
+      "holster": 0,
+      "glasses": 0,
+      "armband": 1
+    },
+    "department_hat_skin": 0,
+    "raw_independent_combinations": 273600,
+    "notes": [
+      "cap indices 1/2 retained as compatible officer/parade selections of the approved shell; identical geometry deliberately, not reported as distinct shapes."
+    ],
+    "native_compiled": false
+  },
+  {
+    "model": "male_07",
+    "department": "orpo",
+    "qc": "modelsrc/male_07/orpo/civil_service_male_07_orpo.qc",
+    "mdl": "gr/uniform_v04_modular/orpo/m7.mdl",
+    "bodygroups": [
+      {
+        "name": "rank",
+        "states": [
+          {
+            "index": 0,
+            "file": "rank_00.smd",
+            "label": "rank_00"
+          },
+          {
+            "index": 1,
+            "file": "rank_01.smd",
+            "label": "rank_01"
+          },
+          {
+            "index": 2,
+            "file": "rank_02.smd",
+            "label": "rank_02"
+          },
+          {
+            "index": 3,
+            "file": "rank_03.smd",
+            "label": "rank_03"
+          },
+          {
+            "index": 4,
+            "file": "rank_04.smd",
+            "label": "rank_04"
+          },
+          {
+            "index": 5,
+            "file": "rank_05.smd",
+            "label": "rank_05"
+          },
+          {
+            "index": 6,
+            "file": "rank_06.smd",
+            "label": "rank_06"
+          },
+          {
+            "index": 7,
+            "file": "rank_07.smd",
+            "label": "rank_07"
+          },
+          {
+            "index": 8,
+            "file": "rank_08.smd",
+            "label": "rank_08"
+          },
+          {
+            "index": 9,
+            "file": "rank_09.smd",
+            "label": "rank_09"
+          },
+          {
+            "index": 10,
+            "file": "rank_10.smd",
+            "label": "rank_10"
+          },
+          {
+            "index": 11,
+            "file": "rank_11.smd",
+            "label": "rank_11"
+          },
+          {
+            "index": 12,
+            "file": "rank_12.smd",
+            "label": "rank_12"
+          },
+          {
+            "index": 13,
+            "file": "rank_13.smd",
+            "label": "rank_13"
+          },
+          {
+            "index": 14,
+            "file": "rank_14.smd",
+            "label": "rank_14"
+          },
+          {
+            "index": 15,
+            "file": "rank_15.smd",
+            "label": "rank_15"
+          },
+          {
+            "index": 16,
+            "file": "rank_16.smd",
+            "label": "rank_16"
+          },
+          {
+            "index": 17,
+            "file": null,
+            "label": "none"
+          },
+          {
+            "index": 18,
+            "file": "rank_approved_V04_blank.smd",
+            "label": "approved_V04_blank_board"
+          }
+        ]
+      },
+      {
+        "name": "hands",
+        "states": [
+          {
+            "index": 0,
+            "file": "hand_glove.smd",
+            "label": "gloves"
+          },
+          {
+            "index": 1,
+            "file": "hand_bare.smd",
+            "label": "bare"
+          }
+        ]
+      },
+      {
+        "name": "lowerbody",
+        "states": [
+          {
+            "index": 0,
+            "file": "lo_sh_std.smd",
+            "label": "lo_sh_std"
+          },
+          {
+            "index": 1,
+            "file": "lo_sh_off.smd",
+            "label": "lo_sh_off"
+          },
+          {
+            "index": 2,
+            "file": "lo_sh_gen.smd",
+            "label": "lo_sh_gen"
+          },
+          {
+            "index": 3,
+            "file": "lo_jb_std.smd",
+            "label": "lo_jb_std"
+          },
+          {
+            "index": 4,
+            "file": "lo_jb_off.smd",
+            "label": "lo_jb_off"
+          },
+          {
+            "index": 5,
+            "file": "lo_jb_gen.smd",
+            "label": "lo_jb_gen"
+          },
+          {
+            "index": 6,
+            "file": "lo_cb_std.smd",
+            "label": "lo_cb_std"
+          },
+          {
+            "index": 7,
+            "file": "lo_cb_off.smd",
+            "label": "lo_cb_off"
+          },
+          {
+            "index": 8,
+            "file": "lo_cb_gen.smd",
+            "label": "lo_cb_gen"
+          }
+        ]
+      },
+      {
+        "name": "uniform",
+        "states": [
+          {
+            "index": 0,
+            "file": "upper_short.smd",
+            "label": "officer_short_V04_derivative"
+          },
+          {
+            "index": 1,
+            "file": "upper_long.smd",
+            "label": "parade_long_V04"
+          }
+        ]
+      },
+      {
+        "name": "cap",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": "none"
+          },
+          {
+            "index": 1,
+            "file": "hat_peaked.smd",
+            "label": "officer_peaked_V04"
+          },
+          {
+            "index": 2,
+            "file": "hat_peaked.smd",
+            "label": "parade_peaked_V04"
+          },
+          {
+            "index": 3,
+            "file": "hat_cap.smd",
+            "label": "cap_C_V04"
+          },
+          {
+            "index": 4,
+            "file": "hat_beret.smd",
+            "label": "beret_V04"
+          }
+        ]
+      },
+      {
+        "name": "belt",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": null
+          },
+          {
+            "index": 1,
+            "file": "belt.smd",
+            "label": "belt.smd"
+          }
+        ]
+      },
+      {
+        "name": "holster",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": null
+          },
+          {
+            "index": 1,
+            "file": "holster.smd",
+            "label": "holster.smd"
+          },
+          {
+            "index": 2,
+            "file": "../common/holster_A.smd",
+            "label": "../common/holster_A.smd"
+          },
+          {
+            "index": 3,
+            "file": "../common/holster_B.smd",
+            "label": "../common/holster_B.smd"
+          },
+          {
+            "index": 4,
+            "file": "../common/holster_C.smd",
+            "label": "../common/holster_C.smd"
+          }
+        ]
+      },
+      {
+        "name": "glasses",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": "none"
+          },
+          {
+            "index": 1,
+            "file": "../common/gl_oval.smd",
+            "label": "oval"
+          },
+          {
+            "index": 2,
+            "file": "../common/gl_round.smd",
+            "label": "round"
+          },
+          {
+            "index": 3,
+            "file": "../common/gl_dark.smd",
+            "label": "dark"
+          }
+        ]
+      },
+      {
+        "name": "armband",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": "none"
+          },
+          {
+            "index": 1,
+            "file": "armband.smd",
+            "label": "orpo_original_tall"
+          }
+        ]
+      }
+    ],
+    "default_recommended": {
+      "rank": 18,
+      "hands": 0,
+      "lowerbody": 0,
+      "uniform": 1,
+      "cap": 0,
+      "belt": 0,
+      "holster": 0,
+      "glasses": 0,
+      "armband": 1
+    },
+    "department_hat_skin": 0,
+    "raw_independent_combinations": 273600,
+    "notes": [
+      "cap indices 1/2 retained as compatible officer/parade selections of the approved shell; identical geometry deliberately, not reported as distinct shapes."
+    ],
+    "native_compiled": false
+  },
+  {
+    "model": "male_07",
+    "department": "gestapo",
+    "qc": "modelsrc/male_07/gestapo/civil_service_male_07_gestapo.qc",
+    "mdl": "gr/uniform_v04_modular/gestapo/m7.mdl",
+    "bodygroups": [
+      {
+        "name": "rank",
+        "states": [
+          {
+            "index": 0,
+            "file": "rank_00.smd",
+            "label": "rank_00"
+          },
+          {
+            "index": 1,
+            "file": "rank_01.smd",
+            "label": "rank_01"
+          },
+          {
+            "index": 2,
+            "file": "rank_02.smd",
+            "label": "rank_02"
+          },
+          {
+            "index": 3,
+            "file": "rank_03.smd",
+            "label": "rank_03"
+          },
+          {
+            "index": 4,
+            "file": "rank_04.smd",
+            "label": "rank_04"
+          },
+          {
+            "index": 5,
+            "file": "rank_05.smd",
+            "label": "rank_05"
+          },
+          {
+            "index": 6,
+            "file": "rank_06.smd",
+            "label": "rank_06"
+          },
+          {
+            "index": 7,
+            "file": "rank_07.smd",
+            "label": "rank_07"
+          },
+          {
+            "index": 8,
+            "file": "rank_08.smd",
+            "label": "rank_08"
+          },
+          {
+            "index": 9,
+            "file": "rank_09.smd",
+            "label": "rank_09"
+          },
+          {
+            "index": 10,
+            "file": "rank_10.smd",
+            "label": "rank_10"
+          },
+          {
+            "index": 11,
+            "file": "rank_11.smd",
+            "label": "rank_11"
+          },
+          {
+            "index": 12,
+            "file": "rank_12.smd",
+            "label": "rank_12"
+          },
+          {
+            "index": 13,
+            "file": "rank_13.smd",
+            "label": "rank_13"
+          },
+          {
+            "index": 14,
+            "file": "rank_14.smd",
+            "label": "rank_14"
+          },
+          {
+            "index": 15,
+            "file": "rank_15.smd",
+            "label": "rank_15"
+          },
+          {
+            "index": 16,
+            "file": "rank_16.smd",
+            "label": "rank_16"
+          },
+          {
+            "index": 17,
+            "file": null,
+            "label": "none"
+          },
+          {
+            "index": 18,
+            "file": "rank_approved_V04_blank.smd",
+            "label": "approved_V04_blank_board"
+          }
+        ]
+      },
+      {
+        "name": "hands",
+        "states": [
+          {
+            "index": 0,
+            "file": "hand_glove.smd",
+            "label": "gloves"
+          },
+          {
+            "index": 1,
+            "file": "hand_bare.smd",
+            "label": "bare"
+          }
+        ]
+      },
+      {
+        "name": "lowerbody",
+        "states": [
+          {
+            "index": 0,
+            "file": "lo_sh_std.smd",
+            "label": "lo_sh_std"
+          },
+          {
+            "index": 1,
+            "file": "lo_sh_off.smd",
+            "label": "lo_sh_off"
+          },
+          {
+            "index": 2,
+            "file": "lo_sh_gen.smd",
+            "label": "lo_sh_gen"
+          },
+          {
+            "index": 3,
+            "file": "lo_jb_std.smd",
+            "label": "lo_jb_std"
+          },
+          {
+            "index": 4,
+            "file": "lo_jb_off.smd",
+            "label": "lo_jb_off"
+          },
+          {
+            "index": 5,
+            "file": "lo_jb_gen.smd",
+            "label": "lo_jb_gen"
+          },
+          {
+            "index": 6,
+            "file": "lo_cb_std.smd",
+            "label": "lo_cb_std"
+          },
+          {
+            "index": 7,
+            "file": "lo_cb_off.smd",
+            "label": "lo_cb_off"
+          },
+          {
+            "index": 8,
+            "file": "lo_cb_gen.smd",
+            "label": "lo_cb_gen"
+          }
+        ]
+      },
+      {
+        "name": "uniform",
+        "states": [
+          {
+            "index": 0,
+            "file": "upper_short.smd",
+            "label": "officer_short_V04_derivative"
+          },
+          {
+            "index": 1,
+            "file": "upper_long.smd",
+            "label": "parade_long_V04"
+          }
+        ]
+      },
+      {
+        "name": "cap",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": "none"
+          },
+          {
+            "index": 1,
+            "file": "hat_peaked.smd",
+            "label": "officer_peaked_V04"
+          },
+          {
+            "index": 2,
+            "file": "hat_peaked.smd",
+            "label": "parade_peaked_V04"
+          },
+          {
+            "index": 3,
+            "file": "hat_cap.smd",
+            "label": "cap_C_V04"
+          },
+          {
+            "index": 4,
+            "file": "hat_beret.smd",
+            "label": "beret_V04"
+          }
+        ]
+      },
+      {
+        "name": "belt",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": null
+          },
+          {
+            "index": 1,
+            "file": "belt.smd",
+            "label": "belt.smd"
+          }
+        ]
+      },
+      {
+        "name": "holster",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": null
+          },
+          {
+            "index": 1,
+            "file": "holster.smd",
+            "label": "holster.smd"
+          },
+          {
+            "index": 2,
+            "file": "../common/holster_A.smd",
+            "label": "../common/holster_A.smd"
+          },
+          {
+            "index": 3,
+            "file": "../common/holster_B.smd",
+            "label": "../common/holster_B.smd"
+          },
+          {
+            "index": 4,
+            "file": "../common/holster_C.smd",
+            "label": "../common/holster_C.smd"
+          }
+        ]
+      },
+      {
+        "name": "glasses",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": "none"
+          },
+          {
+            "index": 1,
+            "file": "../common/gl_oval.smd",
+            "label": "oval"
+          },
+          {
+            "index": 2,
+            "file": "../common/gl_round.smd",
+            "label": "round"
+          },
+          {
+            "index": 3,
+            "file": "../common/gl_dark.smd",
+            "label": "dark"
+          }
+        ]
+      },
+      {
+        "name": "armband",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": "none"
+          },
+          {
+            "index": 1,
+            "file": "armband.smd",
+            "label": "gestapo_original_tall"
+          }
+        ]
+      }
+    ],
+    "default_recommended": {
+      "rank": 18,
+      "hands": 0,
+      "lowerbody": 0,
+      "uniform": 1,
+      "cap": 0,
+      "belt": 0,
+      "holster": 0,
+      "glasses": 0,
+      "armband": 1
+    },
+    "department_hat_skin": 0,
+    "raw_independent_combinations": 273600,
+    "notes": [
+      "cap indices 1/2 retained as compatible officer/parade selections of the approved shell; identical geometry deliberately, not reported as distinct shapes."
+    ],
+    "native_compiled": false
+  },
+  {
+    "model": "male_07",
+    "department": "komitet",
+    "qc": "modelsrc/male_07/komitet/civil_service_male_07_komitet.qc",
+    "mdl": "gr/uniform_v04_modular/komitet/m7.mdl",
+    "bodygroups": [
+      {
+        "name": "rank",
+        "states": [
+          {
+            "index": 0,
+            "file": "rank_00.smd",
+            "label": "rank_00"
+          },
+          {
+            "index": 1,
+            "file": "rank_01.smd",
+            "label": "rank_01"
+          },
+          {
+            "index": 2,
+            "file": "rank_02.smd",
+            "label": "rank_02"
+          },
+          {
+            "index": 3,
+            "file": "rank_03.smd",
+            "label": "rank_03"
+          },
+          {
+            "index": 4,
+            "file": "rank_04.smd",
+            "label": "rank_04"
+          },
+          {
+            "index": 5,
+            "file": "rank_05.smd",
+            "label": "rank_05"
+          },
+          {
+            "index": 6,
+            "file": "rank_06.smd",
+            "label": "rank_06"
+          },
+          {
+            "index": 7,
+            "file": "rank_07.smd",
+            "label": "rank_07"
+          },
+          {
+            "index": 8,
+            "file": "rank_08.smd",
+            "label": "rank_08"
+          },
+          {
+            "index": 9,
+            "file": "rank_09.smd",
+            "label": "rank_09"
+          },
+          {
+            "index": 10,
+            "file": "rank_10.smd",
+            "label": "rank_10"
+          },
+          {
+            "index": 11,
+            "file": "rank_11.smd",
+            "label": "rank_11"
+          },
+          {
+            "index": 12,
+            "file": "rank_12.smd",
+            "label": "rank_12"
+          },
+          {
+            "index": 13,
+            "file": "rank_13.smd",
+            "label": "rank_13"
+          },
+          {
+            "index": 14,
+            "file": "rank_14.smd",
+            "label": "rank_14"
+          },
+          {
+            "index": 15,
+            "file": "rank_15.smd",
+            "label": "rank_15"
+          },
+          {
+            "index": 16,
+            "file": "rank_16.smd",
+            "label": "rank_16"
+          },
+          {
+            "index": 17,
+            "file": null,
+            "label": "none"
+          },
+          {
+            "index": 18,
+            "file": "rank_approved_V04_blank.smd",
+            "label": "approved_V04_blank_board"
+          }
+        ]
+      },
+      {
+        "name": "hands",
+        "states": [
+          {
+            "index": 0,
+            "file": "hand_glove.smd",
+            "label": "gloves"
+          },
+          {
+            "index": 1,
+            "file": "hand_bare.smd",
+            "label": "bare"
+          }
+        ]
+      },
+      {
+        "name": "lowerbody",
+        "states": [
+          {
+            "index": 0,
+            "file": "lo_sh_std.smd",
+            "label": "lo_sh_std"
+          },
+          {
+            "index": 1,
+            "file": "lo_sh_off.smd",
+            "label": "lo_sh_off"
+          },
+          {
+            "index": 2,
+            "file": "lo_sh_gen.smd",
+            "label": "lo_sh_gen"
+          },
+          {
+            "index": 3,
+            "file": "lo_jb_std.smd",
+            "label": "lo_jb_std"
+          },
+          {
+            "index": 4,
+            "file": "lo_jb_off.smd",
+            "label": "lo_jb_off"
+          },
+          {
+            "index": 5,
+            "file": "lo_jb_gen.smd",
+            "label": "lo_jb_gen"
+          },
+          {
+            "index": 6,
+            "file": "lo_cb_std.smd",
+            "label": "lo_cb_std"
+          },
+          {
+            "index": 7,
+            "file": "lo_cb_off.smd",
+            "label": "lo_cb_off"
+          },
+          {
+            "index": 8,
+            "file": "lo_cb_gen.smd",
+            "label": "lo_cb_gen"
+          }
+        ]
+      },
+      {
+        "name": "uniform",
+        "states": [
+          {
+            "index": 0,
+            "file": "upper_short.smd",
+            "label": "officer_short_V04_derivative"
+          },
+          {
+            "index": 1,
+            "file": "upper_long.smd",
+            "label": "parade_long_V04"
+          }
+        ]
+      },
+      {
+        "name": "cap",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": "none"
+          },
+          {
+            "index": 1,
+            "file": "hat_peaked.smd",
+            "label": "officer_peaked_V04"
+          },
+          {
+            "index": 2,
+            "file": "hat_peaked.smd",
+            "label": "parade_peaked_V04"
+          },
+          {
+            "index": 3,
+            "file": "hat_cap.smd",
+            "label": "cap_C_V04"
+          },
+          {
+            "index": 4,
+            "file": "hat_beret.smd",
+            "label": "beret_V04"
+          }
+        ]
+      },
+      {
+        "name": "belt",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": null
+          },
+          {
+            "index": 1,
+            "file": "belt.smd",
+            "label": "belt.smd"
+          }
+        ]
+      },
+      {
+        "name": "holster",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": null
+          },
+          {
+            "index": 1,
+            "file": "holster.smd",
+            "label": "holster.smd"
+          },
+          {
+            "index": 2,
+            "file": "../common/holster_A.smd",
+            "label": "../common/holster_A.smd"
+          },
+          {
+            "index": 3,
+            "file": "../common/holster_B.smd",
+            "label": "../common/holster_B.smd"
+          },
+          {
+            "index": 4,
+            "file": "../common/holster_C.smd",
+            "label": "../common/holster_C.smd"
+          }
+        ]
+      },
+      {
+        "name": "glasses",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": "none"
+          },
+          {
+            "index": 1,
+            "file": "../common/gl_oval.smd",
+            "label": "oval"
+          },
+          {
+            "index": 2,
+            "file": "../common/gl_round.smd",
+            "label": "round"
+          },
+          {
+            "index": 3,
+            "file": "../common/gl_dark.smd",
+            "label": "dark"
+          }
+        ]
+      },
+      {
+        "name": "armband",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": "none"
+          },
+          {
+            "index": 1,
+            "file": "armband.smd",
+            "label": "komitet_original_tall"
+          }
+        ]
+      }
+    ],
+    "default_recommended": {
+      "rank": 18,
+      "hands": 0,
+      "lowerbody": 0,
+      "uniform": 1,
+      "cap": 0,
+      "belt": 0,
+      "holster": 0,
+      "glasses": 0,
+      "armband": 1
+    },
+    "department_hat_skin": 0,
+    "raw_independent_combinations": 273600,
+    "notes": [
+      "cap indices 1/2 retained as compatible officer/parade selections of the approved shell; identical geometry deliberately, not reported as distinct shapes."
+    ],
+    "native_compiled": false
+  },
+  {
+    "model": "male_07",
+    "department": "party",
+    "qc": "modelsrc/male_07/party/civil_service_male_07_party.qc",
+    "mdl": "gr/uniform_v04_modular/party/m7.mdl",
+    "bodygroups": [
+      {
+        "name": "rank",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": "none_PARTY"
+          }
+        ]
+      },
+      {
+        "name": "hands",
+        "states": [
+          {
+            "index": 0,
+            "file": "hand_glove.smd",
+            "label": "gloves"
+          },
+          {
+            "index": 1,
+            "file": "hand_bare.smd",
+            "label": "bare"
+          }
+        ]
+      },
+      {
+        "name": "lowerbody",
+        "states": [
+          {
+            "index": 0,
+            "file": "lo_sh_std.smd",
+            "label": "lo_sh_std"
+          },
+          {
+            "index": 1,
+            "file": "lo_sh_off.smd",
+            "label": "lo_sh_off"
+          },
+          {
+            "index": 2,
+            "file": "lo_sh_gen.smd",
+            "label": "lo_sh_gen"
+          },
+          {
+            "index": 3,
+            "file": "lo_jb_std.smd",
+            "label": "lo_jb_std"
+          },
+          {
+            "index": 4,
+            "file": "lo_jb_off.smd",
+            "label": "lo_jb_off"
+          },
+          {
+            "index": 5,
+            "file": "lo_jb_gen.smd",
+            "label": "lo_jb_gen"
+          },
+          {
+            "index": 6,
+            "file": "lo_cb_std.smd",
+            "label": "lo_cb_std"
+          },
+          {
+            "index": 7,
+            "file": "lo_cb_off.smd",
+            "label": "lo_cb_off"
+          },
+          {
+            "index": 8,
+            "file": "lo_cb_gen.smd",
+            "label": "lo_cb_gen"
+          }
+        ]
+      },
+      {
+        "name": "uniform",
+        "states": [
+          {
+            "index": 0,
+            "file": "upper_short.smd",
+            "label": "officer_short_V04_derivative"
+          },
+          {
+            "index": 1,
+            "file": "upper_long.smd",
+            "label": "parade_long_V04"
+          }
+        ]
+      },
+      {
+        "name": "cap",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": "none"
+          },
+          {
+            "index": 1,
+            "file": "hat_peaked.smd",
+            "label": "officer_peaked_V04"
+          },
+          {
+            "index": 2,
+            "file": "hat_peaked.smd",
+            "label": "parade_peaked_V04"
+          },
+          {
+            "index": 3,
+            "file": "hat_cap.smd",
+            "label": "cap_C_V04"
+          },
+          {
+            "index": 4,
+            "file": "hat_beret.smd",
+            "label": "beret_V04"
+          }
+        ]
+      },
+      {
+        "name": "belt",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": null
+          },
+          {
+            "index": 1,
+            "file": "belt.smd",
+            "label": "belt.smd"
+          }
+        ]
+      },
+      {
+        "name": "holster",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": null
+          },
+          {
+            "index": 1,
+            "file": "holster.smd",
+            "label": "holster.smd"
+          },
+          {
+            "index": 2,
+            "file": "../common/holster_A.smd",
+            "label": "../common/holster_A.smd"
+          },
+          {
+            "index": 3,
+            "file": "../common/holster_B.smd",
+            "label": "../common/holster_B.smd"
+          },
+          {
+            "index": 4,
+            "file": "../common/holster_C.smd",
+            "label": "../common/holster_C.smd"
+          }
+        ]
+      },
+      {
+        "name": "glasses",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": "none"
+          },
+          {
+            "index": 1,
+            "file": "../common/gl_oval.smd",
+            "label": "oval"
+          },
+          {
+            "index": 2,
+            "file": "../common/gl_round.smd",
+            "label": "round"
+          },
+          {
+            "index": 3,
+            "file": "../common/gl_dark.smd",
+            "label": "dark"
+          }
+        ]
+      },
+      {
+        "name": "finish",
+        "states": [
+          {
+            "index": 0,
+            "file": "finish_A.smd",
+            "label": "A_white_buttons"
+          },
+          {
+            "index": 1,
+            "file": "finish_B.smd",
+            "label": "B_white_cuffs"
+          }
+        ]
+      },
+      {
+        "name": "armband",
+        "states": [
+          {
+            "index": 0,
+            "file": "band2.smd",
+            "label": "second_band_compatibility_alias"
+          },
+          {
+            "index": 1,
+            "file": "band2.smd",
+            "label": "second_band"
+          },
+          {
+            "index": 2,
+            "file": null,
+            "label": "none_added_preserving_band1_band2_indices"
+          }
+        ]
+      }
+    ],
+    "default_recommended": {
+      "rank": 0,
+      "hands": 0,
+      "lowerbody": 0,
+      "uniform": 1,
+      "cap": 0,
+      "belt": 0,
+      "holster": 0,
+      "glasses": 0,
+      "finish": 0,
+      "armband": 0
+    },
+    "department_hat_skin": 0,
+    "raw_independent_combinations": 43200,
+    "notes": [
+      "cap indices 1/2 retained as compatible officer/parade selections of the approved shell; identical geometry deliberately, not reported as distinct shapes.",
+      "PARTY armband index2 blank appended for removal; existing0 band1/1 band2 and every other group/index unchanged."
+    ],
+    "native_compiled": false
+  },
+  {
+    "model": "male_09",
+    "department": "fg",
+    "qc": "modelsrc/male_09/fg/civil_service_male_09_fg.qc",
+    "mdl": "gr/uniform_v04_modular/fg/m9.mdl",
+    "bodygroups": [
+      {
+        "name": "rank",
+        "states": [
+          {
+            "index": 0,
+            "file": "rank_00.smd",
+            "label": "rank_00"
+          },
+          {
+            "index": 1,
+            "file": "rank_01.smd",
+            "label": "rank_01"
+          },
+          {
+            "index": 2,
+            "file": "rank_02.smd",
+            "label": "rank_02"
+          },
+          {
+            "index": 3,
+            "file": "rank_03.smd",
+            "label": "rank_03"
+          },
+          {
+            "index": 4,
+            "file": "rank_04.smd",
+            "label": "rank_04"
+          },
+          {
+            "index": 5,
+            "file": "rank_05.smd",
+            "label": "rank_05"
+          },
+          {
+            "index": 6,
+            "file": "rank_06.smd",
+            "label": "rank_06"
+          },
+          {
+            "index": 7,
+            "file": "rank_07.smd",
+            "label": "rank_07"
+          },
+          {
+            "index": 8,
+            "file": "rank_08.smd",
+            "label": "rank_08"
+          },
+          {
+            "index": 9,
+            "file": "rank_09.smd",
+            "label": "rank_09"
+          },
+          {
+            "index": 10,
+            "file": "rank_10.smd",
+            "label": "rank_10"
+          },
+          {
+            "index": 11,
+            "file": "rank_11.smd",
+            "label": "rank_11"
+          },
+          {
+            "index": 12,
+            "file": "rank_12.smd",
+            "label": "rank_12"
+          },
+          {
+            "index": 13,
+            "file": "rank_13.smd",
+            "label": "rank_13"
+          },
+          {
+            "index": 14,
+            "file": "rank_14.smd",
+            "label": "rank_14"
+          },
+          {
+            "index": 15,
+            "file": "rank_15.smd",
+            "label": "rank_15"
+          },
+          {
+            "index": 16,
+            "file": "rank_16.smd",
+            "label": "rank_16"
+          },
+          {
+            "index": 17,
+            "file": null,
+            "label": "none"
+          },
+          {
+            "index": 18,
+            "file": "rank_approved_V04_blank.smd",
+            "label": "approved_V04_blank_board"
+          }
+        ]
+      },
+      {
+        "name": "hands",
+        "states": [
+          {
+            "index": 0,
+            "file": "hand_glove.smd",
+            "label": "gloves"
+          },
+          {
+            "index": 1,
+            "file": "hand_bare.smd",
+            "label": "bare"
+          }
+        ]
+      },
+      {
+        "name": "lowerbody",
+        "states": [
+          {
+            "index": 0,
+            "file": "lo_sh_std.smd",
+            "label": "lo_sh_std"
+          },
+          {
+            "index": 1,
+            "file": "lo_sh_off.smd",
+            "label": "lo_sh_off"
+          },
+          {
+            "index": 2,
+            "file": "lo_sh_gen.smd",
+            "label": "lo_sh_gen"
+          },
+          {
+            "index": 3,
+            "file": "lo_jb_std.smd",
+            "label": "lo_jb_std"
+          },
+          {
+            "index": 4,
+            "file": "lo_jb_off.smd",
+            "label": "lo_jb_off"
+          },
+          {
+            "index": 5,
+            "file": "lo_jb_gen.smd",
+            "label": "lo_jb_gen"
+          },
+          {
+            "index": 6,
+            "file": "lo_cb_std.smd",
+            "label": "lo_cb_std"
+          },
+          {
+            "index": 7,
+            "file": "lo_cb_off.smd",
+            "label": "lo_cb_off"
+          },
+          {
+            "index": 8,
+            "file": "lo_cb_gen.smd",
+            "label": "lo_cb_gen"
+          }
+        ]
+      },
+      {
+        "name": "uniform",
+        "states": [
+          {
+            "index": 0,
+            "file": "upper_short.smd",
+            "label": "officer_short_V04_derivative"
+          },
+          {
+            "index": 1,
+            "file": "upper_long.smd",
+            "label": "parade_long_V04"
+          }
+        ]
+      },
+      {
+        "name": "cap",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": "none"
+          },
+          {
+            "index": 1,
+            "file": "hat_peaked.smd",
+            "label": "officer_peaked_V04"
+          },
+          {
+            "index": 2,
+            "file": "hat_peaked.smd",
+            "label": "parade_peaked_V04"
+          },
+          {
+            "index": 3,
+            "file": "hat_cap.smd",
+            "label": "cap_C_V04"
+          },
+          {
+            "index": 4,
+            "file": "hat_beret.smd",
+            "label": "beret_V04"
+          }
+        ]
+      },
+      {
+        "name": "belt",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": null
+          },
+          {
+            "index": 1,
+            "file": "belt.smd",
+            "label": "belt.smd"
+          }
+        ]
+      },
+      {
+        "name": "holster",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": null
+          },
+          {
+            "index": 1,
+            "file": "holster.smd",
+            "label": "holster.smd"
+          },
+          {
+            "index": 2,
+            "file": "../common/holster_A.smd",
+            "label": "../common/holster_A.smd"
+          },
+          {
+            "index": 3,
+            "file": "../common/holster_B.smd",
+            "label": "../common/holster_B.smd"
+          },
+          {
+            "index": 4,
+            "file": "../common/holster_C.smd",
+            "label": "../common/holster_C.smd"
+          }
+        ]
+      },
+      {
+        "name": "glasses",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": "none"
+          },
+          {
+            "index": 1,
+            "file": "../common/gl_oval.smd",
+            "label": "oval"
+          },
+          {
+            "index": 2,
+            "file": "../common/gl_round.smd",
+            "label": "round"
+          },
+          {
+            "index": 3,
+            "file": "../common/gl_dark.smd",
+            "label": "dark"
+          }
+        ]
+      },
+      {
+        "name": "armband",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": "none"
+          },
+          {
+            "index": 1,
+            "file": "armband.smd",
+            "label": "fg_original_tall"
+          }
+        ]
+      }
+    ],
+    "default_recommended": {
+      "rank": 18,
+      "hands": 0,
+      "lowerbody": 0,
+      "uniform": 1,
+      "cap": 0,
+      "belt": 0,
+      "holster": 0,
+      "glasses": 0,
+      "armband": 1
+    },
+    "department_hat_skin": 0,
+    "raw_independent_combinations": 273600,
+    "notes": [
+      "cap indices 1/2 retained as compatible officer/parade selections of the approved shell; identical geometry deliberately, not reported as distinct shapes."
+    ],
+    "native_compiled": false
+  },
+  {
+    "model": "male_09",
+    "department": "orpo",
+    "qc": "modelsrc/male_09/orpo/civil_service_male_09_orpo.qc",
+    "mdl": "gr/uniform_v04_modular/orpo/m9.mdl",
+    "bodygroups": [
+      {
+        "name": "rank",
+        "states": [
+          {
+            "index": 0,
+            "file": "rank_00.smd",
+            "label": "rank_00"
+          },
+          {
+            "index": 1,
+            "file": "rank_01.smd",
+            "label": "rank_01"
+          },
+          {
+            "index": 2,
+            "file": "rank_02.smd",
+            "label": "rank_02"
+          },
+          {
+            "index": 3,
+            "file": "rank_03.smd",
+            "label": "rank_03"
+          },
+          {
+            "index": 4,
+            "file": "rank_04.smd",
+            "label": "rank_04"
+          },
+          {
+            "index": 5,
+            "file": "rank_05.smd",
+            "label": "rank_05"
+          },
+          {
+            "index": 6,
+            "file": "rank_06.smd",
+            "label": "rank_06"
+          },
+          {
+            "index": 7,
+            "file": "rank_07.smd",
+            "label": "rank_07"
+          },
+          {
+            "index": 8,
+            "file": "rank_08.smd",
+            "label": "rank_08"
+          },
+          {
+            "index": 9,
+            "file": "rank_09.smd",
+            "label": "rank_09"
+          },
+          {
+            "index": 10,
+            "file": "rank_10.smd",
+            "label": "rank_10"
+          },
+          {
+            "index": 11,
+            "file": "rank_11.smd",
+            "label": "rank_11"
+          },
+          {
+            "index": 12,
+            "file": "rank_12.smd",
+            "label": "rank_12"
+          },
+          {
+            "index": 13,
+            "file": "rank_13.smd",
+            "label": "rank_13"
+          },
+          {
+            "index": 14,
+            "file": "rank_14.smd",
+            "label": "rank_14"
+          },
+          {
+            "index": 15,
+            "file": "rank_15.smd",
+            "label": "rank_15"
+          },
+          {
+            "index": 16,
+            "file": "rank_16.smd",
+            "label": "rank_16"
+          },
+          {
+            "index": 17,
+            "file": null,
+            "label": "none"
+          },
+          {
+            "index": 18,
+            "file": "rank_approved_V04_blank.smd",
+            "label": "approved_V04_blank_board"
+          }
+        ]
+      },
+      {
+        "name": "hands",
+        "states": [
+          {
+            "index": 0,
+            "file": "hand_glove.smd",
+            "label": "gloves"
+          },
+          {
+            "index": 1,
+            "file": "hand_bare.smd",
+            "label": "bare"
+          }
+        ]
+      },
+      {
+        "name": "lowerbody",
+        "states": [
+          {
+            "index": 0,
+            "file": "lo_sh_std.smd",
+            "label": "lo_sh_std"
+          },
+          {
+            "index": 1,
+            "file": "lo_sh_off.smd",
+            "label": "lo_sh_off"
+          },
+          {
+            "index": 2,
+            "file": "lo_sh_gen.smd",
+            "label": "lo_sh_gen"
+          },
+          {
+            "index": 3,
+            "file": "lo_jb_std.smd",
+            "label": "lo_jb_std"
+          },
+          {
+            "index": 4,
+            "file": "lo_jb_off.smd",
+            "label": "lo_jb_off"
+          },
+          {
+            "index": 5,
+            "file": "lo_jb_gen.smd",
+            "label": "lo_jb_gen"
+          },
+          {
+            "index": 6,
+            "file": "lo_cb_std.smd",
+            "label": "lo_cb_std"
+          },
+          {
+            "index": 7,
+            "file": "lo_cb_off.smd",
+            "label": "lo_cb_off"
+          },
+          {
+            "index": 8,
+            "file": "lo_cb_gen.smd",
+            "label": "lo_cb_gen"
+          }
+        ]
+      },
+      {
+        "name": "uniform",
+        "states": [
+          {
+            "index": 0,
+            "file": "upper_short.smd",
+            "label": "officer_short_V04_derivative"
+          },
+          {
+            "index": 1,
+            "file": "upper_long.smd",
+            "label": "parade_long_V04"
+          }
+        ]
+      },
+      {
+        "name": "cap",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": "none"
+          },
+          {
+            "index": 1,
+            "file": "hat_peaked.smd",
+            "label": "officer_peaked_V04"
+          },
+          {
+            "index": 2,
+            "file": "hat_peaked.smd",
+            "label": "parade_peaked_V04"
+          },
+          {
+            "index": 3,
+            "file": "hat_cap.smd",
+            "label": "cap_C_V04"
+          },
+          {
+            "index": 4,
+            "file": "hat_beret.smd",
+            "label": "beret_V04"
+          }
+        ]
+      },
+      {
+        "name": "belt",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": null
+          },
+          {
+            "index": 1,
+            "file": "belt.smd",
+            "label": "belt.smd"
+          }
+        ]
+      },
+      {
+        "name": "holster",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": null
+          },
+          {
+            "index": 1,
+            "file": "holster.smd",
+            "label": "holster.smd"
+          },
+          {
+            "index": 2,
+            "file": "../common/holster_A.smd",
+            "label": "../common/holster_A.smd"
+          },
+          {
+            "index": 3,
+            "file": "../common/holster_B.smd",
+            "label": "../common/holster_B.smd"
+          },
+          {
+            "index": 4,
+            "file": "../common/holster_C.smd",
+            "label": "../common/holster_C.smd"
+          }
+        ]
+      },
+      {
+        "name": "glasses",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": "none"
+          },
+          {
+            "index": 1,
+            "file": "../common/gl_oval.smd",
+            "label": "oval"
+          },
+          {
+            "index": 2,
+            "file": "../common/gl_round.smd",
+            "label": "round"
+          },
+          {
+            "index": 3,
+            "file": "../common/gl_dark.smd",
+            "label": "dark"
+          }
+        ]
+      },
+      {
+        "name": "armband",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": "none"
+          },
+          {
+            "index": 1,
+            "file": "armband.smd",
+            "label": "orpo_original_tall"
+          }
+        ]
+      }
+    ],
+    "default_recommended": {
+      "rank": 18,
+      "hands": 0,
+      "lowerbody": 0,
+      "uniform": 1,
+      "cap": 0,
+      "belt": 0,
+      "holster": 0,
+      "glasses": 0,
+      "armband": 1
+    },
+    "department_hat_skin": 0,
+    "raw_independent_combinations": 273600,
+    "notes": [
+      "cap indices 1/2 retained as compatible officer/parade selections of the approved shell; identical geometry deliberately, not reported as distinct shapes."
+    ],
+    "native_compiled": false
+  },
+  {
+    "model": "male_09",
+    "department": "gestapo",
+    "qc": "modelsrc/male_09/gestapo/civil_service_male_09_gestapo.qc",
+    "mdl": "gr/uniform_v04_modular/gestapo/m9.mdl",
+    "bodygroups": [
+      {
+        "name": "rank",
+        "states": [
+          {
+            "index": 0,
+            "file": "rank_00.smd",
+            "label": "rank_00"
+          },
+          {
+            "index": 1,
+            "file": "rank_01.smd",
+            "label": "rank_01"
+          },
+          {
+            "index": 2,
+            "file": "rank_02.smd",
+            "label": "rank_02"
+          },
+          {
+            "index": 3,
+            "file": "rank_03.smd",
+            "label": "rank_03"
+          },
+          {
+            "index": 4,
+            "file": "rank_04.smd",
+            "label": "rank_04"
+          },
+          {
+            "index": 5,
+            "file": "rank_05.smd",
+            "label": "rank_05"
+          },
+          {
+            "index": 6,
+            "file": "rank_06.smd",
+            "label": "rank_06"
+          },
+          {
+            "index": 7,
+            "file": "rank_07.smd",
+            "label": "rank_07"
+          },
+          {
+            "index": 8,
+            "file": "rank_08.smd",
+            "label": "rank_08"
+          },
+          {
+            "index": 9,
+            "file": "rank_09.smd",
+            "label": "rank_09"
+          },
+          {
+            "index": 10,
+            "file": "rank_10.smd",
+            "label": "rank_10"
+          },
+          {
+            "index": 11,
+            "file": "rank_11.smd",
+            "label": "rank_11"
+          },
+          {
+            "index": 12,
+            "file": "rank_12.smd",
+            "label": "rank_12"
+          },
+          {
+            "index": 13,
+            "file": "rank_13.smd",
+            "label": "rank_13"
+          },
+          {
+            "index": 14,
+            "file": "rank_14.smd",
+            "label": "rank_14"
+          },
+          {
+            "index": 15,
+            "file": "rank_15.smd",
+            "label": "rank_15"
+          },
+          {
+            "index": 16,
+            "file": "rank_16.smd",
+            "label": "rank_16"
+          },
+          {
+            "index": 17,
+            "file": null,
+            "label": "none"
+          },
+          {
+            "index": 18,
+            "file": "rank_approved_V04_blank.smd",
+            "label": "approved_V04_blank_board"
+          }
+        ]
+      },
+      {
+        "name": "hands",
+        "states": [
+          {
+            "index": 0,
+            "file": "hand_glove.smd",
+            "label": "gloves"
+          },
+          {
+            "index": 1,
+            "file": "hand_bare.smd",
+            "label": "bare"
+          }
+        ]
+      },
+      {
+        "name": "lowerbody",
+        "states": [
+          {
+            "index": 0,
+            "file": "lo_sh_std.smd",
+            "label": "lo_sh_std"
+          },
+          {
+            "index": 1,
+            "file": "lo_sh_off.smd",
+            "label": "lo_sh_off"
+          },
+          {
+            "index": 2,
+            "file": "lo_sh_gen.smd",
+            "label": "lo_sh_gen"
+          },
+          {
+            "index": 3,
+            "file": "lo_jb_std.smd",
+            "label": "lo_jb_std"
+          },
+          {
+            "index": 4,
+            "file": "lo_jb_off.smd",
+            "label": "lo_jb_off"
+          },
+          {
+            "index": 5,
+            "file": "lo_jb_gen.smd",
+            "label": "lo_jb_gen"
+          },
+          {
+            "index": 6,
+            "file": "lo_cb_std.smd",
+            "label": "lo_cb_std"
+          },
+          {
+            "index": 7,
+            "file": "lo_cb_off.smd",
+            "label": "lo_cb_off"
+          },
+          {
+            "index": 8,
+            "file": "lo_cb_gen.smd",
+            "label": "lo_cb_gen"
+          }
+        ]
+      },
+      {
+        "name": "uniform",
+        "states": [
+          {
+            "index": 0,
+            "file": "upper_short.smd",
+            "label": "officer_short_V04_derivative"
+          },
+          {
+            "index": 1,
+            "file": "upper_long.smd",
+            "label": "parade_long_V04"
+          }
+        ]
+      },
+      {
+        "name": "cap",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": "none"
+          },
+          {
+            "index": 1,
+            "file": "hat_peaked.smd",
+            "label": "officer_peaked_V04"
+          },
+          {
+            "index": 2,
+            "file": "hat_peaked.smd",
+            "label": "parade_peaked_V04"
+          },
+          {
+            "index": 3,
+            "file": "hat_cap.smd",
+            "label": "cap_C_V04"
+          },
+          {
+            "index": 4,
+            "file": "hat_beret.smd",
+            "label": "beret_V04"
+          }
+        ]
+      },
+      {
+        "name": "belt",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": null
+          },
+          {
+            "index": 1,
+            "file": "belt.smd",
+            "label": "belt.smd"
+          }
+        ]
+      },
+      {
+        "name": "holster",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": null
+          },
+          {
+            "index": 1,
+            "file": "holster.smd",
+            "label": "holster.smd"
+          },
+          {
+            "index": 2,
+            "file": "../common/holster_A.smd",
+            "label": "../common/holster_A.smd"
+          },
+          {
+            "index": 3,
+            "file": "../common/holster_B.smd",
+            "label": "../common/holster_B.smd"
+          },
+          {
+            "index": 4,
+            "file": "../common/holster_C.smd",
+            "label": "../common/holster_C.smd"
+          }
+        ]
+      },
+      {
+        "name": "glasses",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": "none"
+          },
+          {
+            "index": 1,
+            "file": "../common/gl_oval.smd",
+            "label": "oval"
+          },
+          {
+            "index": 2,
+            "file": "../common/gl_round.smd",
+            "label": "round"
+          },
+          {
+            "index": 3,
+            "file": "../common/gl_dark.smd",
+            "label": "dark"
+          }
+        ]
+      },
+      {
+        "name": "armband",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": "none"
+          },
+          {
+            "index": 1,
+            "file": "armband.smd",
+            "label": "gestapo_original_tall"
+          }
+        ]
+      }
+    ],
+    "default_recommended": {
+      "rank": 18,
+      "hands": 0,
+      "lowerbody": 0,
+      "uniform": 1,
+      "cap": 0,
+      "belt": 0,
+      "holster": 0,
+      "glasses": 0,
+      "armband": 1
+    },
+    "department_hat_skin": 0,
+    "raw_independent_combinations": 273600,
+    "notes": [
+      "cap indices 1/2 retained as compatible officer/parade selections of the approved shell; identical geometry deliberately, not reported as distinct shapes."
+    ],
+    "native_compiled": false
+  },
+  {
+    "model": "male_09",
+    "department": "komitet",
+    "qc": "modelsrc/male_09/komitet/civil_service_male_09_komitet.qc",
+    "mdl": "gr/uniform_v04_modular/komitet/m9.mdl",
+    "bodygroups": [
+      {
+        "name": "rank",
+        "states": [
+          {
+            "index": 0,
+            "file": "rank_00.smd",
+            "label": "rank_00"
+          },
+          {
+            "index": 1,
+            "file": "rank_01.smd",
+            "label": "rank_01"
+          },
+          {
+            "index": 2,
+            "file": "rank_02.smd",
+            "label": "rank_02"
+          },
+          {
+            "index": 3,
+            "file": "rank_03.smd",
+            "label": "rank_03"
+          },
+          {
+            "index": 4,
+            "file": "rank_04.smd",
+            "label": "rank_04"
+          },
+          {
+            "index": 5,
+            "file": "rank_05.smd",
+            "label": "rank_05"
+          },
+          {
+            "index": 6,
+            "file": "rank_06.smd",
+            "label": "rank_06"
+          },
+          {
+            "index": 7,
+            "file": "rank_07.smd",
+            "label": "rank_07"
+          },
+          {
+            "index": 8,
+            "file": "rank_08.smd",
+            "label": "rank_08"
+          },
+          {
+            "index": 9,
+            "file": "rank_09.smd",
+            "label": "rank_09"
+          },
+          {
+            "index": 10,
+            "file": "rank_10.smd",
+            "label": "rank_10"
+          },
+          {
+            "index": 11,
+            "file": "rank_11.smd",
+            "label": "rank_11"
+          },
+          {
+            "index": 12,
+            "file": "rank_12.smd",
+            "label": "rank_12"
+          },
+          {
+            "index": 13,
+            "file": "rank_13.smd",
+            "label": "rank_13"
+          },
+          {
+            "index": 14,
+            "file": "rank_14.smd",
+            "label": "rank_14"
+          },
+          {
+            "index": 15,
+            "file": "rank_15.smd",
+            "label": "rank_15"
+          },
+          {
+            "index": 16,
+            "file": "rank_16.smd",
+            "label": "rank_16"
+          },
+          {
+            "index": 17,
+            "file": null,
+            "label": "none"
+          },
+          {
+            "index": 18,
+            "file": "rank_approved_V04_blank.smd",
+            "label": "approved_V04_blank_board"
+          }
+        ]
+      },
+      {
+        "name": "hands",
+        "states": [
+          {
+            "index": 0,
+            "file": "hand_glove.smd",
+            "label": "gloves"
+          },
+          {
+            "index": 1,
+            "file": "hand_bare.smd",
+            "label": "bare"
+          }
+        ]
+      },
+      {
+        "name": "lowerbody",
+        "states": [
+          {
+            "index": 0,
+            "file": "lo_sh_std.smd",
+            "label": "lo_sh_std"
+          },
+          {
+            "index": 1,
+            "file": "lo_sh_off.smd",
+            "label": "lo_sh_off"
+          },
+          {
+            "index": 2,
+            "file": "lo_sh_gen.smd",
+            "label": "lo_sh_gen"
+          },
+          {
+            "index": 3,
+            "file": "lo_jb_std.smd",
+            "label": "lo_jb_std"
+          },
+          {
+            "index": 4,
+            "file": "lo_jb_off.smd",
+            "label": "lo_jb_off"
+          },
+          {
+            "index": 5,
+            "file": "lo_jb_gen.smd",
+            "label": "lo_jb_gen"
+          },
+          {
+            "index": 6,
+            "file": "lo_cb_std.smd",
+            "label": "lo_cb_std"
+          },
+          {
+            "index": 7,
+            "file": "lo_cb_off.smd",
+            "label": "lo_cb_off"
+          },
+          {
+            "index": 8,
+            "file": "lo_cb_gen.smd",
+            "label": "lo_cb_gen"
+          }
+        ]
+      },
+      {
+        "name": "uniform",
+        "states": [
+          {
+            "index": 0,
+            "file": "upper_short.smd",
+            "label": "officer_short_V04_derivative"
+          },
+          {
+            "index": 1,
+            "file": "upper_long.smd",
+            "label": "parade_long_V04"
+          }
+        ]
+      },
+      {
+        "name": "cap",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": "none"
+          },
+          {
+            "index": 1,
+            "file": "hat_peaked.smd",
+            "label": "officer_peaked_V04"
+          },
+          {
+            "index": 2,
+            "file": "hat_peaked.smd",
+            "label": "parade_peaked_V04"
+          },
+          {
+            "index": 3,
+            "file": "hat_cap.smd",
+            "label": "cap_C_V04"
+          },
+          {
+            "index": 4,
+            "file": "hat_beret.smd",
+            "label": "beret_V04"
+          }
+        ]
+      },
+      {
+        "name": "belt",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": null
+          },
+          {
+            "index": 1,
+            "file": "belt.smd",
+            "label": "belt.smd"
+          }
+        ]
+      },
+      {
+        "name": "holster",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": null
+          },
+          {
+            "index": 1,
+            "file": "holster.smd",
+            "label": "holster.smd"
+          },
+          {
+            "index": 2,
+            "file": "../common/holster_A.smd",
+            "label": "../common/holster_A.smd"
+          },
+          {
+            "index": 3,
+            "file": "../common/holster_B.smd",
+            "label": "../common/holster_B.smd"
+          },
+          {
+            "index": 4,
+            "file": "../common/holster_C.smd",
+            "label": "../common/holster_C.smd"
+          }
+        ]
+      },
+      {
+        "name": "glasses",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": "none"
+          },
+          {
+            "index": 1,
+            "file": "../common/gl_oval.smd",
+            "label": "oval"
+          },
+          {
+            "index": 2,
+            "file": "../common/gl_round.smd",
+            "label": "round"
+          },
+          {
+            "index": 3,
+            "file": "../common/gl_dark.smd",
+            "label": "dark"
+          }
+        ]
+      },
+      {
+        "name": "armband",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": "none"
+          },
+          {
+            "index": 1,
+            "file": "armband.smd",
+            "label": "komitet_original_tall"
+          }
+        ]
+      }
+    ],
+    "default_recommended": {
+      "rank": 18,
+      "hands": 0,
+      "lowerbody": 0,
+      "uniform": 1,
+      "cap": 0,
+      "belt": 0,
+      "holster": 0,
+      "glasses": 0,
+      "armband": 1
+    },
+    "department_hat_skin": 0,
+    "raw_independent_combinations": 273600,
+    "notes": [
+      "cap indices 1/2 retained as compatible officer/parade selections of the approved shell; identical geometry deliberately, not reported as distinct shapes."
+    ],
+    "native_compiled": false
+  },
+  {
+    "model": "male_09",
+    "department": "party",
+    "qc": "modelsrc/male_09/party/civil_service_male_09_party.qc",
+    "mdl": "gr/uniform_v04_modular/party/m9.mdl",
+    "bodygroups": [
+      {
+        "name": "rank",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": "none_PARTY"
+          }
+        ]
+      },
+      {
+        "name": "hands",
+        "states": [
+          {
+            "index": 0,
+            "file": "hand_glove.smd",
+            "label": "gloves"
+          },
+          {
+            "index": 1,
+            "file": "hand_bare.smd",
+            "label": "bare"
+          }
+        ]
+      },
+      {
+        "name": "lowerbody",
+        "states": [
+          {
+            "index": 0,
+            "file": "lo_sh_std.smd",
+            "label": "lo_sh_std"
+          },
+          {
+            "index": 1,
+            "file": "lo_sh_off.smd",
+            "label": "lo_sh_off"
+          },
+          {
+            "index": 2,
+            "file": "lo_sh_gen.smd",
+            "label": "lo_sh_gen"
+          },
+          {
+            "index": 3,
+            "file": "lo_jb_std.smd",
+            "label": "lo_jb_std"
+          },
+          {
+            "index": 4,
+            "file": "lo_jb_off.smd",
+            "label": "lo_jb_off"
+          },
+          {
+            "index": 5,
+            "file": "lo_jb_gen.smd",
+            "label": "lo_jb_gen"
+          },
+          {
+            "index": 6,
+            "file": "lo_cb_std.smd",
+            "label": "lo_cb_std"
+          },
+          {
+            "index": 7,
+            "file": "lo_cb_off.smd",
+            "label": "lo_cb_off"
+          },
+          {
+            "index": 8,
+            "file": "lo_cb_gen.smd",
+            "label": "lo_cb_gen"
+          }
+        ]
+      },
+      {
+        "name": "uniform",
+        "states": [
+          {
+            "index": 0,
+            "file": "upper_short.smd",
+            "label": "officer_short_V04_derivative"
+          },
+          {
+            "index": 1,
+            "file": "upper_long.smd",
+            "label": "parade_long_V04"
+          }
+        ]
+      },
+      {
+        "name": "cap",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": "none"
+          },
+          {
+            "index": 1,
+            "file": "hat_peaked.smd",
+            "label": "officer_peaked_V04"
+          },
+          {
+            "index": 2,
+            "file": "hat_peaked.smd",
+            "label": "parade_peaked_V04"
+          },
+          {
+            "index": 3,
+            "file": "hat_cap.smd",
+            "label": "cap_C_V04"
+          },
+          {
+            "index": 4,
+            "file": "hat_beret.smd",
+            "label": "beret_V04"
+          }
+        ]
+      },
+      {
+        "name": "belt",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": null
+          },
+          {
+            "index": 1,
+            "file": "belt.smd",
+            "label": "belt.smd"
+          }
+        ]
+      },
+      {
+        "name": "holster",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": null
+          },
+          {
+            "index": 1,
+            "file": "holster.smd",
+            "label": "holster.smd"
+          },
+          {
+            "index": 2,
+            "file": "../common/holster_A.smd",
+            "label": "../common/holster_A.smd"
+          },
+          {
+            "index": 3,
+            "file": "../common/holster_B.smd",
+            "label": "../common/holster_B.smd"
+          },
+          {
+            "index": 4,
+            "file": "../common/holster_C.smd",
+            "label": "../common/holster_C.smd"
+          }
+        ]
+      },
+      {
+        "name": "glasses",
+        "states": [
+          {
+            "index": 0,
+            "file": null,
+            "label": "none"
+          },
+          {
+            "index": 1,
+            "file": "../common/gl_oval.smd",
+            "label": "oval"
+          },
+          {
+            "index": 2,
+            "file": "../common/gl_round.smd",
+            "label": "round"
+          },
+          {
+            "index": 3,
+            "file": "../common/gl_dark.smd",
+            "label": "dark"
+          }
+        ]
+      },
+      {
+        "name": "finish",
+        "states": [
+          {
+            "index": 0,
+            "file": "finish_A.smd",
+            "label": "A_white_buttons"
+          },
+          {
+            "index": 1,
+            "file": "finish_B.smd",
+            "label": "B_white_cuffs"
+          }
+        ]
+      },
+      {
+        "name": "armband",
+        "states": [
+          {
+            "index": 0,
+            "file": "band2.smd",
+            "label": "second_band_compatibility_alias"
+          },
+          {
+            "index": 1,
+            "file": "band2.smd",
+            "label": "second_band"
+          },
+          {
+            "index": 2,
+            "file": null,
+            "label": "none_added_preserving_band1_band2_indices"
+          }
+        ]
+      }
+    ],
+    "default_recommended": {
+      "rank": 0,
+      "hands": 0,
+      "lowerbody": 0,
+      "uniform": 1,
+      "cap": 0,
+      "belt": 0,
+      "holster": 0,
+      "glasses": 0,
+      "finish": 0,
+      "armband": 0
+    },
+    "department_hat_skin": 0,
+    "raw_independent_combinations": 43200,
+    "notes": [
+      "cap indices 1/2 retained as compatible officer/parade selections of the approved shell; identical geometry deliberately, not reported as distinct shapes.",
+      "PARTY armband index2 blank appended for removal; existing0 band1/1 band2 and every other group/index unchanged."
+    ],
+    "native_compiled": false
+  }
+]

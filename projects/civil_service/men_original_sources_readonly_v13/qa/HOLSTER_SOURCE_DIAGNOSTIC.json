@@ -1,0 +1,5122 @@
+{
+  "status": "READ_ONLY_SOURCE_AUDIT_COMPLETE_NO_MALE_ASSET_EDITS",
+  "characters": [
+    "male_04",
+    "male_07",
+    "male_09"
+  ],
+  "models": 15,
+  "departments": [
+    "fg",
+    "gestapo",
+    "komitet",
+    "orpo",
+    "party"
+  ],
+  "Army_male_QC_in_original_source": false,
+  "holster_cases": 60,
+  "all_original_asset_files_SHA256_unchanged": 867,
+  "native_compiler_game_and_animations": "NOT_RUN",
+  "rows": [
+    {
+      "model": "male_04",
+      "department": "fg",
+      "holster_state": 1,
+      "holster_file": "modelsrc/male_04/fg/holster.smd",
+      "original_sha256": "2254c5a58ddc389a024d019a81a2d65711b11b231859e4fd556270d65e8fe058",
+      "triangles": 548,
+      "attachment_component_selection": "highest connected component; diagnostic estimate requiring visual inspection",
+      "attachment_component_bbox_su": [
+        [
+          -10.34786,
+          -3.02517,
+          42.05336
+        ],
+        [
+          -7.64624,
+          4.06446,
+          44.60748
+        ]
+      ],
+      "belt_bbox_su": [
+        [
+          -7.3210560000000005,
+          -6.162316,
+          41.949985999999996
+        ],
+        [
+          7.300696,
+          5.312096,
+          44.050009
+        ]
+      ],
+      "holster_primary_bones": [
+        "ValveBiped.Bip01_Spine"
+      ],
+      "source_skeleton_matches_body": true,
+      "poses": [
+        {
+          "pose": "rest",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 1.0266683101654053,
+          "mount_to_actual_belt_median_su": 2.6545259952545166,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_forward",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 1.0266683101654053,
+          "mount_to_actual_belt_median_su": 2.6545259952545166,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_up",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 1.0266683101654053,
+          "mount_to_actual_belt_median_su": 2.6545259952545166,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "crouch",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.8531304597854614,
+          "mount_to_actual_belt_median_su": 2.5726529359817505,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 1.478991622632866,
+          "rotation_invariant_attachment_gap_change_max_su": 0.26429475123703194,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        }
+      ],
+      "geometry_weights_materials_QC_edited": false,
+      "placement_status": "REQUIRES_VISUAL_REVIEW_UNMODIFIED"
+    },
+    {
+      "model": "male_04",
+      "department": "fg",
+      "holster_state": 2,
+      "holster_file": "modelsrc/male_04/common/holster_A.smd",
+      "original_sha256": "156cdbccd386d9a29ca4250079746c2edb071fd729c20d9daafba441b3722b2f",
+      "triangles": 548,
+      "attachment_component_selection": "highest connected component; diagnostic estimate requiring visual inspection",
+      "attachment_component_bbox_su": [
+        [
+          -8.66022,
+          -3.02518,
+          43.78512
+        ],
+        [
+          -5.9586,
+          4.06446,
+          46.33925
+        ]
+      ],
+      "belt_bbox_su": [
+        [
+          -7.3210560000000005,
+          -6.162316,
+          41.949985999999996
+        ],
+        [
+          7.300696,
+          5.312096,
+          44.050009
+        ]
+      ],
+      "holster_primary_bones": [
+        "ValveBiped.Bip01_Spine"
+      ],
+      "source_skeleton_matches_body": true,
+      "poses": [
+        {
+          "pose": "rest",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_forward",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_up",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "crouch",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.26465094089508057,
+          "mount_to_actual_belt_median_su": 1.74091237783432,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 1.414602329849701,
+          "rotation_invariant_attachment_gap_change_max_su": 0.5417285616202836,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        }
+      ],
+      "geometry_weights_materials_QC_edited": false,
+      "placement_status": "REQUIRES_VISUAL_REVIEW_UNMODIFIED"
+    },
+    {
+      "model": "male_04",
+      "department": "fg",
+      "holster_state": 3,
+      "holster_file": "modelsrc/male_04/common/holster_B.smd",
+      "original_sha256": "4ce45ab295c6c6107147a245edd155a70b066e74024bf03e33c09538194b0bf8",
+      "triangles": 548,
+      "attachment_component_selection": "highest connected component; diagnostic estimate requiring visual inspection",
+      "attachment_component_bbox_su": [
+        [
+          -8.66022,
+          -3.02518,
+          43.78512
+        ],
+        [
+          -5.9586,
+          4.06446,
+          46.33925
+        ]
+      ],
+      "belt_bbox_su": [
+        [
+          -7.3210560000000005,
+          -6.162316,
+          41.949985999999996
+        ],
+        [
+          7.300696,
+          5.312096,
+          44.050009
+        ]
+      ],
+      "holster_primary_bones": [
+        "ValveBiped.Bip01_Spine"
+      ],
+      "source_skeleton_matches_body": true,
+      "poses": [
+        {
+          "pose": "rest",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_forward",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_up",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "crouch",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.26465094089508057,
+          "mount_to_actual_belt_median_su": 1.74091237783432,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 1.414602329849701,
+          "rotation_invariant_attachment_gap_change_max_su": 0.5417285616202836,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        }
+      ],
+      "geometry_weights_materials_QC_edited": false,
+      "placement_status": "REQUIRES_VISUAL_REVIEW_UNMODIFIED"
+    },
+    {
+      "model": "male_04",
+      "department": "fg",
+      "holster_state": 4,
+      "holster_file": "modelsrc/male_04/common/holster_C.smd",
+      "original_sha256": "5644904807a2a515a82d3688cae642cfcee0bf2f5899749777def167acf19691",
+      "triangles": 548,
+      "attachment_component_selection": "highest connected component; diagnostic estimate requiring visual inspection",
+      "attachment_component_bbox_su": [
+        [
+          -8.66022,
+          -3.02518,
+          43.78512
+        ],
+        [
+          -5.9586,
+          4.06446,
+          46.33925
+        ]
+      ],
+      "belt_bbox_su": [
+        [
+          -7.3210560000000005,
+          -6.162316,
+          41.949985999999996
+        ],
+        [
+          7.300696,
+          5.312096,
+          44.050009
+        ]
+      ],
+      "holster_primary_bones": [
+        "ValveBiped.Bip01_Spine"
+      ],
+      "source_skeleton_matches_body": true,
+      "poses": [
+        {
+          "pose": "rest",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_forward",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_up",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "crouch",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.26465094089508057,
+          "mount_to_actual_belt_median_su": 1.74091237783432,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 1.414602329849701,
+          "rotation_invariant_attachment_gap_change_max_su": 0.5417285616202836,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        }
+      ],
+      "geometry_weights_materials_QC_edited": false,
+      "placement_status": "REQUIRES_VISUAL_REVIEW_UNMODIFIED"
+    },
+    {
+      "model": "male_04",
+      "department": "orpo",
+      "holster_state": 1,
+      "holster_file": "modelsrc/male_04/orpo/holster.smd",
+      "original_sha256": "21dbaf333ef6baf0b63f44b9a1d656c5d1ed575fe57f2935076e847c08dfe924",
+      "triangles": 548,
+      "attachment_component_selection": "highest connected component; diagnostic estimate requiring visual inspection",
+      "attachment_component_bbox_su": [
+        [
+          -10.34786,
+          -3.02517,
+          42.05336
+        ],
+        [
+          -7.64624,
+          4.06446,
+          44.60748
+        ]
+      ],
+      "belt_bbox_su": [
+        [
+          -7.3210560000000005,
+          -6.162316,
+          41.949985999999996
+        ],
+        [
+          7.300696,
+          5.312096,
+          44.050009
+        ]
+      ],
+      "holster_primary_bones": [
+        "ValveBiped.Bip01_Spine"
+      ],
+      "source_skeleton_matches_body": true,
+      "poses": [
+        {
+          "pose": "rest",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 1.0266683101654053,
+          "mount_to_actual_belt_median_su": 2.6545259952545166,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_forward",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 1.0266683101654053,
+          "mount_to_actual_belt_median_su": 2.6545259952545166,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_up",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 1.0266683101654053,
+          "mount_to_actual_belt_median_su": 2.6545259952545166,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "crouch",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.8531304597854614,
+          "mount_to_actual_belt_median_su": 2.5726529359817505,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 1.478991622632866,
+          "rotation_invariant_attachment_gap_change_max_su": 0.26429475123703194,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        }
+      ],
+      "geometry_weights_materials_QC_edited": false,
+      "placement_status": "REQUIRES_VISUAL_REVIEW_UNMODIFIED"
+    },
+    {
+      "model": "male_04",
+      "department": "orpo",
+      "holster_state": 2,
+      "holster_file": "modelsrc/male_04/common/holster_A.smd",
+      "original_sha256": "156cdbccd386d9a29ca4250079746c2edb071fd729c20d9daafba441b3722b2f",
+      "triangles": 548,
+      "attachment_component_selection": "highest connected component; diagnostic estimate requiring visual inspection",
+      "attachment_component_bbox_su": [
+        [
+          -8.66022,
+          -3.02518,
+          43.78512
+        ],
+        [
+          -5.9586,
+          4.06446,
+          46.33925
+        ]
+      ],
+      "belt_bbox_su": [
+        [
+          -7.3210560000000005,
+          -6.162316,
+          41.949985999999996
+        ],
+        [
+          7.300696,
+          5.312096,
+          44.050009
+        ]
+      ],
+      "holster_primary_bones": [
+        "ValveBiped.Bip01_Spine"
+      ],
+      "source_skeleton_matches_body": true,
+      "poses": [
+        {
+          "pose": "rest",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_forward",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_up",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "crouch",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.26465094089508057,
+          "mount_to_actual_belt_median_su": 1.74091237783432,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 1.414602329849701,
+          "rotation_invariant_attachment_gap_change_max_su": 0.5417285616202836,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        }
+      ],
+      "geometry_weights_materials_QC_edited": false,
+      "placement_status": "REQUIRES_VISUAL_REVIEW_UNMODIFIED"
+    },
+    {
+      "model": "male_04",
+      "department": "orpo",
+      "holster_state": 3,
+      "holster_file": "modelsrc/male_04/common/holster_B.smd",
+      "original_sha256": "4ce45ab295c6c6107147a245edd155a70b066e74024bf03e33c09538194b0bf8",
+      "triangles": 548,
+      "attachment_component_selection": "highest connected component; diagnostic estimate requiring visual inspection",
+      "attachment_component_bbox_su": [
+        [
+          -8.66022,
+          -3.02518,
+          43.78512
+        ],
+        [
+          -5.9586,
+          4.06446,
+          46.33925
+        ]
+      ],
+      "belt_bbox_su": [
+        [
+          -7.3210560000000005,
+          -6.162316,
+          41.949985999999996
+        ],
+        [
+          7.300696,
+          5.312096,
+          44.050009
+        ]
+      ],
+      "holster_primary_bones": [
+        "ValveBiped.Bip01_Spine"
+      ],
+      "source_skeleton_matches_body": true,
+      "poses": [
+        {
+          "pose": "rest",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_forward",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_up",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "crouch",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.26465094089508057,
+          "mount_to_actual_belt_median_su": 1.74091237783432,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 1.414602329849701,
+          "rotation_invariant_attachment_gap_change_max_su": 0.5417285616202836,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        }
+      ],
+      "geometry_weights_materials_QC_edited": false,
+      "placement_status": "REQUIRES_VISUAL_REVIEW_UNMODIFIED"
+    },
+    {
+      "model": "male_04",
+      "department": "orpo",
+      "holster_state": 4,
+      "holster_file": "modelsrc/male_04/common/holster_C.smd",
+      "original_sha256": "5644904807a2a515a82d3688cae642cfcee0bf2f5899749777def167acf19691",
+      "triangles": 548,
+      "attachment_component_selection": "highest connected component; diagnostic estimate requiring visual inspection",
+      "attachment_component_bbox_su": [
+        [
+          -8.66022,
+          -3.02518,
+          43.78512
+        ],
+        [
+          -5.9586,
+          4.06446,
+          46.33925
+        ]
+      ],
+      "belt_bbox_su": [
+        [
+          -7.3210560000000005,
+          -6.162316,
+          41.949985999999996
+        ],
+        [
+          7.300696,
+          5.312096,
+          44.050009
+        ]
+      ],
+      "holster_primary_bones": [
+        "ValveBiped.Bip01_Spine"
+      ],
+      "source_skeleton_matches_body": true,
+      "poses": [
+        {
+          "pose": "rest",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_forward",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_up",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "crouch",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.26465094089508057,
+          "mount_to_actual_belt_median_su": 1.74091237783432,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 1.414602329849701,
+          "rotation_invariant_attachment_gap_change_max_su": 0.5417285616202836,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        }
+      ],
+      "geometry_weights_materials_QC_edited": false,
+      "placement_status": "REQUIRES_VISUAL_REVIEW_UNMODIFIED"
+    },
+    {
+      "model": "male_04",
+      "department": "gestapo",
+      "holster_state": 1,
+      "holster_file": "modelsrc/male_04/gestapo/holster.smd",
+      "original_sha256": "2baa32478c739ec8bba6831b7e9502bc3a5ad42f65ba61028c3640880766bfdd",
+      "triangles": 548,
+      "attachment_component_selection": "highest connected component; diagnostic estimate requiring visual inspection",
+      "attachment_component_bbox_su": [
+        [
+          -10.34786,
+          -3.02517,
+          42.05336
+        ],
+        [
+          -7.64624,
+          4.06446,
+          44.60748
+        ]
+      ],
+      "belt_bbox_su": [
+        [
+          -7.3210560000000005,
+          -6.162316,
+          41.949985999999996
+        ],
+        [
+          7.300696,
+          5.312096,
+          44.050009
+        ]
+      ],
+      "holster_primary_bones": [
+        "ValveBiped.Bip01_Spine"
+      ],
+      "source_skeleton_matches_body": true,
+      "poses": [
+        {
+          "pose": "rest",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 1.0266683101654053,
+          "mount_to_actual_belt_median_su": 2.6545259952545166,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_forward",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 1.0266683101654053,
+          "mount_to_actual_belt_median_su": 2.6545259952545166,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_up",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 1.0266683101654053,
+          "mount_to_actual_belt_median_su": 2.6545259952545166,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "crouch",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.8531304597854614,
+          "mount_to_actual_belt_median_su": 2.5726529359817505,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 1.478991622632866,
+          "rotation_invariant_attachment_gap_change_max_su": 0.26429475123703194,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        }
+      ],
+      "geometry_weights_materials_QC_edited": false,
+      "placement_status": "REQUIRES_VISUAL_REVIEW_UNMODIFIED"
+    },
+    {
+      "model": "male_04",
+      "department": "gestapo",
+      "holster_state": 2,
+      "holster_file": "modelsrc/male_04/common/holster_A.smd",
+      "original_sha256": "156cdbccd386d9a29ca4250079746c2edb071fd729c20d9daafba441b3722b2f",
+      "triangles": 548,
+      "attachment_component_selection": "highest connected component; diagnostic estimate requiring visual inspection",
+      "attachment_component_bbox_su": [
+        [
+          -8.66022,
+          -3.02518,
+          43.78512
+        ],
+        [
+          -5.9586,
+          4.06446,
+          46.33925
+        ]
+      ],
+      "belt_bbox_su": [
+        [
+          -7.3210560000000005,
+          -6.162316,
+          41.949985999999996
+        ],
+        [
+          7.300696,
+          5.312096,
+          44.050009
+        ]
+      ],
+      "holster_primary_bones": [
+        "ValveBiped.Bip01_Spine"
+      ],
+      "source_skeleton_matches_body": true,
+      "poses": [
+        {
+          "pose": "rest",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_forward",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_up",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "crouch",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.26465094089508057,
+          "mount_to_actual_belt_median_su": 1.74091237783432,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 1.414602329849701,
+          "rotation_invariant_attachment_gap_change_max_su": 0.5417285616202836,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        }
+      ],
+      "geometry_weights_materials_QC_edited": false,
+      "placement_status": "REQUIRES_VISUAL_REVIEW_UNMODIFIED"
+    },
+    {
+      "model": "male_04",
+      "department": "gestapo",
+      "holster_state": 3,
+      "holster_file": "modelsrc/male_04/common/holster_B.smd",
+      "original_sha256": "4ce45ab295c6c6107147a245edd155a70b066e74024bf03e33c09538194b0bf8",
+      "triangles": 548,
+      "attachment_component_selection": "highest connected component; diagnostic estimate requiring visual inspection",
+      "attachment_component_bbox_su": [
+        [
+          -8.66022,
+          -3.02518,
+          43.78512
+        ],
+        [
+          -5.9586,
+          4.06446,
+          46.33925
+        ]
+      ],
+      "belt_bbox_su": [
+        [
+          -7.3210560000000005,
+          -6.162316,
+          41.949985999999996
+        ],
+        [
+          7.300696,
+          5.312096,
+          44.050009
+        ]
+      ],
+      "holster_primary_bones": [
+        "ValveBiped.Bip01_Spine"
+      ],
+      "source_skeleton_matches_body": true,
+      "poses": [
+        {
+          "pose": "rest",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_forward",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_up",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "crouch",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.26465094089508057,
+          "mount_to_actual_belt_median_su": 1.74091237783432,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 1.414602329849701,
+          "rotation_invariant_attachment_gap_change_max_su": 0.5417285616202836,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        }
+      ],
+      "geometry_weights_materials_QC_edited": false,
+      "placement_status": "REQUIRES_VISUAL_REVIEW_UNMODIFIED"
+    },
+    {
+      "model": "male_04",
+      "department": "gestapo",
+      "holster_state": 4,
+      "holster_file": "modelsrc/male_04/common/holster_C.smd",
+      "original_sha256": "5644904807a2a515a82d3688cae642cfcee0bf2f5899749777def167acf19691",
+      "triangles": 548,
+      "attachment_component_selection": "highest connected component; diagnostic estimate requiring visual inspection",
+      "attachment_component_bbox_su": [
+        [
+          -8.66022,
+          -3.02518,
+          43.78512
+        ],
+        [
+          -5.9586,
+          4.06446,
+          46.33925
+        ]
+      ],
+      "belt_bbox_su": [
+        [
+          -7.3210560000000005,
+          -6.162316,
+          41.949985999999996
+        ],
+        [
+          7.300696,
+          5.312096,
+          44.050009
+        ]
+      ],
+      "holster_primary_bones": [
+        "ValveBiped.Bip01_Spine"
+      ],
+      "source_skeleton_matches_body": true,
+      "poses": [
+        {
+          "pose": "rest",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_forward",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_up",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "crouch",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.26465094089508057,
+          "mount_to_actual_belt_median_su": 1.74091237783432,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 1.414602329849701,
+          "rotation_invariant_attachment_gap_change_max_su": 0.5417285616202836,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        }
+      ],
+      "geometry_weights_materials_QC_edited": false,
+      "placement_status": "REQUIRES_VISUAL_REVIEW_UNMODIFIED"
+    },
+    {
+      "model": "male_04",
+      "department": "komitet",
+      "holster_state": 1,
+      "holster_file": "modelsrc/male_04/komitet/holster.smd",
+      "original_sha256": "2baa32478c739ec8bba6831b7e9502bc3a5ad42f65ba61028c3640880766bfdd",
+      "triangles": 548,
+      "attachment_component_selection": "highest connected component; diagnostic estimate requiring visual inspection",
+      "attachment_component_bbox_su": [
+        [
+          -10.34786,
+          -3.02517,
+          42.05336
+        ],
+        [
+          -7.64624,
+          4.06446,
+          44.60748
+        ]
+      ],
+      "belt_bbox_su": [
+        [
+          -7.3210560000000005,
+          -6.162316,
+          41.949985999999996
+        ],
+        [
+          7.300696,
+          5.312096,
+          44.050009
+        ]
+      ],
+      "holster_primary_bones": [
+        "ValveBiped.Bip01_Spine"
+      ],
+      "source_skeleton_matches_body": true,
+      "poses": [
+        {
+          "pose": "rest",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 1.0266683101654053,
+          "mount_to_actual_belt_median_su": 2.6545259952545166,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_forward",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 1.0266683101654053,
+          "mount_to_actual_belt_median_su": 2.6545259952545166,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_up",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 1.0266683101654053,
+          "mount_to_actual_belt_median_su": 2.6545259952545166,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "crouch",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.8531304597854614,
+          "mount_to_actual_belt_median_su": 2.5726529359817505,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 1.478991622632866,
+          "rotation_invariant_attachment_gap_change_max_su": 0.26429475123703194,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        }
+      ],
+      "geometry_weights_materials_QC_edited": false,
+      "placement_status": "REQUIRES_VISUAL_REVIEW_UNMODIFIED"
+    },
+    {
+      "model": "male_04",
+      "department": "komitet",
+      "holster_state": 2,
+      "holster_file": "modelsrc/male_04/common/holster_A.smd",
+      "original_sha256": "156cdbccd386d9a29ca4250079746c2edb071fd729c20d9daafba441b3722b2f",
+      "triangles": 548,
+      "attachment_component_selection": "highest connected component; diagnostic estimate requiring visual inspection",
+      "attachment_component_bbox_su": [
+        [
+          -8.66022,
+          -3.02518,
+          43.78512
+        ],
+        [
+          -5.9586,
+          4.06446,
+          46.33925
+        ]
+      ],
+      "belt_bbox_su": [
+        [
+          -7.3210560000000005,
+          -6.162316,
+          41.949985999999996
+        ],
+        [
+          7.300696,
+          5.312096,
+          44.050009
+        ]
+      ],
+      "holster_primary_bones": [
+        "ValveBiped.Bip01_Spine"
+      ],
+      "source_skeleton_matches_body": true,
+      "poses": [
+        {
+          "pose": "rest",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_forward",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_up",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "crouch",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.26465094089508057,
+          "mount_to_actual_belt_median_su": 1.74091237783432,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 1.414602329849701,
+          "rotation_invariant_attachment_gap_change_max_su": 0.5417285616202836,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        }
+      ],
+      "geometry_weights_materials_QC_edited": false,
+      "placement_status": "REQUIRES_VISUAL_REVIEW_UNMODIFIED"
+    },
+    {
+      "model": "male_04",
+      "department": "komitet",
+      "holster_state": 3,
+      "holster_file": "modelsrc/male_04/common/holster_B.smd",
+      "original_sha256": "4ce45ab295c6c6107147a245edd155a70b066e74024bf03e33c09538194b0bf8",
+      "triangles": 548,
+      "attachment_component_selection": "highest connected component; diagnostic estimate requiring visual inspection",
+      "attachment_component_bbox_su": [
+        [
+          -8.66022,
+          -3.02518,
+          43.78512
+        ],
+        [
+          -5.9586,
+          4.06446,
+          46.33925
+        ]
+      ],
+      "belt_bbox_su": [
+        [
+          -7.3210560000000005,
+          -6.162316,
+          41.949985999999996
+        ],
+        [
+          7.300696,
+          5.312096,
+          44.050009
+        ]
+      ],
+      "holster_primary_bones": [
+        "ValveBiped.Bip01_Spine"
+      ],
+      "source_skeleton_matches_body": true,
+      "poses": [
+        {
+          "pose": "rest",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_forward",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_up",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "crouch",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.26465094089508057,
+          "mount_to_actual_belt_median_su": 1.74091237783432,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 1.414602329849701,
+          "rotation_invariant_attachment_gap_change_max_su": 0.5417285616202836,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        }
+      ],
+      "geometry_weights_materials_QC_edited": false,
+      "placement_status": "REQUIRES_VISUAL_REVIEW_UNMODIFIED"
+    },
+    {
+      "model": "male_04",
+      "department": "komitet",
+      "holster_state": 4,
+      "holster_file": "modelsrc/male_04/common/holster_C.smd",
+      "original_sha256": "5644904807a2a515a82d3688cae642cfcee0bf2f5899749777def167acf19691",
+      "triangles": 548,
+      "attachment_component_selection": "highest connected component; diagnostic estimate requiring visual inspection",
+      "attachment_component_bbox_su": [
+        [
+          -8.66022,
+          -3.02518,
+          43.78512
+        ],
+        [
+          -5.9586,
+          4.06446,
+          46.33925
+        ]
+      ],
+      "belt_bbox_su": [
+        [
+          -7.3210560000000005,
+          -6.162316,
+          41.949985999999996
+        ],
+        [
+          7.300696,
+          5.312096,
+          44.050009
+        ]
+      ],
+      "holster_primary_bones": [
+        "ValveBiped.Bip01_Spine"
+      ],
+      "source_skeleton_matches_body": true,
+      "poses": [
+        {
+          "pose": "rest",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_forward",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_up",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "crouch",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.26465094089508057,
+          "mount_to_actual_belt_median_su": 1.74091237783432,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 1.414602329849701,
+          "rotation_invariant_attachment_gap_change_max_su": 0.5417285616202836,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        }
+      ],
+      "geometry_weights_materials_QC_edited": false,
+      "placement_status": "REQUIRES_VISUAL_REVIEW_UNMODIFIED"
+    },
+    {
+      "model": "male_04",
+      "department": "party",
+      "holster_state": 1,
+      "holster_file": "modelsrc/male_04/party/holster.smd",
+      "original_sha256": "2baa32478c739ec8bba6831b7e9502bc3a5ad42f65ba61028c3640880766bfdd",
+      "triangles": 548,
+      "attachment_component_selection": "highest connected component; diagnostic estimate requiring visual inspection",
+      "attachment_component_bbox_su": [
+        [
+          -10.34786,
+          -3.02517,
+          42.05336
+        ],
+        [
+          -7.64624,
+          4.06446,
+          44.60748
+        ]
+      ],
+      "belt_bbox_su": [
+        [
+          -7.3210560000000005,
+          -6.162316,
+          41.949985999999996
+        ],
+        [
+          7.300696,
+          5.312096,
+          44.050009
+        ]
+      ],
+      "holster_primary_bones": [
+        "ValveBiped.Bip01_Spine"
+      ],
+      "source_skeleton_matches_body": true,
+      "poses": [
+        {
+          "pose": "rest",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 1.0266683101654053,
+          "mount_to_actual_belt_median_su": 2.6545259952545166,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_forward",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 1.0266683101654053,
+          "mount_to_actual_belt_median_su": 2.6545259952545166,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_up",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 1.0266683101654053,
+          "mount_to_actual_belt_median_su": 2.6545259952545166,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "crouch",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.8531304597854614,
+          "mount_to_actual_belt_median_su": 2.5726529359817505,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 1.478991622632866,
+          "rotation_invariant_attachment_gap_change_max_su": 0.26429475123703194,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        }
+      ],
+      "geometry_weights_materials_QC_edited": false,
+      "placement_status": "REQUIRES_VISUAL_REVIEW_UNMODIFIED"
+    },
+    {
+      "model": "male_04",
+      "department": "party",
+      "holster_state": 2,
+      "holster_file": "modelsrc/male_04/common/holster_A.smd",
+      "original_sha256": "156cdbccd386d9a29ca4250079746c2edb071fd729c20d9daafba441b3722b2f",
+      "triangles": 548,
+      "attachment_component_selection": "highest connected component; diagnostic estimate requiring visual inspection",
+      "attachment_component_bbox_su": [
+        [
+          -8.66022,
+          -3.02518,
+          43.78512
+        ],
+        [
+          -5.9586,
+          4.06446,
+          46.33925
+        ]
+      ],
+      "belt_bbox_su": [
+        [
+          -7.3210560000000005,
+          -6.162316,
+          41.949985999999996
+        ],
+        [
+          7.300696,
+          5.312096,
+          44.050009
+        ]
+      ],
+      "holster_primary_bones": [
+        "ValveBiped.Bip01_Spine"
+      ],
+      "source_skeleton_matches_body": true,
+      "poses": [
+        {
+          "pose": "rest",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_forward",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_up",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "crouch",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.26465094089508057,
+          "mount_to_actual_belt_median_su": 1.74091237783432,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 1.414602329849701,
+          "rotation_invariant_attachment_gap_change_max_su": 0.5417285616202836,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        }
+      ],
+      "geometry_weights_materials_QC_edited": false,
+      "placement_status": "REQUIRES_VISUAL_REVIEW_UNMODIFIED"
+    },
+    {
+      "model": "male_04",
+      "department": "party",
+      "holster_state": 3,
+      "holster_file": "modelsrc/male_04/common/holster_B.smd",
+      "original_sha256": "4ce45ab295c6c6107147a245edd155a70b066e74024bf03e33c09538194b0bf8",
+      "triangles": 548,
+      "attachment_component_selection": "highest connected component; diagnostic estimate requiring visual inspection",
+      "attachment_component_bbox_su": [
+        [
+          -8.66022,
+          -3.02518,
+          43.78512
+        ],
+        [
+          -5.9586,
+          4.06446,
+          46.33925
+        ]
+      ],
+      "belt_bbox_su": [
+        [
+          -7.3210560000000005,
+          -6.162316,
+          41.949985999999996
+        ],
+        [
+          7.300696,
+          5.312096,
+          44.050009
+        ]
+      ],
+      "holster_primary_bones": [
+        "ValveBiped.Bip01_Spine"
+      ],
+      "source_skeleton_matches_body": true,
+      "poses": [
+        {
+          "pose": "rest",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_forward",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_up",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "crouch",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.26465094089508057,
+          "mount_to_actual_belt_median_su": 1.74091237783432,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 1.414602329849701,
+          "rotation_invariant_attachment_gap_change_max_su": 0.5417285616202836,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        }
+      ],
+      "geometry_weights_materials_QC_edited": false,
+      "placement_status": "REQUIRES_VISUAL_REVIEW_UNMODIFIED"
+    },
+    {
+      "model": "male_04",
+      "department": "party",
+      "holster_state": 4,
+      "holster_file": "modelsrc/male_04/common/holster_C.smd",
+      "original_sha256": "5644904807a2a515a82d3688cae642cfcee0bf2f5899749777def167acf19691",
+      "triangles": 548,
+      "attachment_component_selection": "highest connected component; diagnostic estimate requiring visual inspection",
+      "attachment_component_bbox_su": [
+        [
+          -8.66022,
+          -3.02518,
+          43.78512
+        ],
+        [
+          -5.9586,
+          4.06446,
+          46.33925
+        ]
+      ],
+      "belt_bbox_su": [
+        [
+          -7.3210560000000005,
+          -6.162316,
+          41.949985999999996
+        ],
+        [
+          7.300696,
+          5.312096,
+          44.050009
+        ]
+      ],
+      "holster_primary_bones": [
+        "ValveBiped.Bip01_Spine"
+      ],
+      "source_skeleton_matches_body": true,
+      "poses": [
+        {
+          "pose": "rest",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_forward",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_up",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "crouch",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.26465094089508057,
+          "mount_to_actual_belt_median_su": 1.74091237783432,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 1.414602329849701,
+          "rotation_invariant_attachment_gap_change_max_su": 0.5417285616202836,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        }
+      ],
+      "geometry_weights_materials_QC_edited": false,
+      "placement_status": "REQUIRES_VISUAL_REVIEW_UNMODIFIED"
+    },
+    {
+      "model": "male_07",
+      "department": "fg",
+      "holster_state": 1,
+      "holster_file": "modelsrc/male_07/fg/holster.smd",
+      "original_sha256": "45b8b193cff11c9ec3f778f1dd25a53416b1f49f35afe0e2dbc7b66344a5e950",
+      "triangles": 548,
+      "attachment_component_selection": "highest connected component; diagnostic estimate requiring visual inspection",
+      "attachment_component_bbox_su": [
+        [
+          -10.34786,
+          -3.02517,
+          42.05336
+        ],
+        [
+          -7.64624,
+          4.06446,
+          44.60748
+        ]
+      ],
+      "belt_bbox_su": [
+        [
+          -7.3210560000000005,
+          -6.162316,
+          41.949985999999996
+        ],
+        [
+          7.300696,
+          5.312096,
+          44.050009
+        ]
+      ],
+      "holster_primary_bones": [
+        "ValveBiped.Bip01_Spine"
+      ],
+      "source_skeleton_matches_body": true,
+      "poses": [
+        {
+          "pose": "rest",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 1.0266683101654053,
+          "mount_to_actual_belt_median_su": 2.6545259952545166,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_forward",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 1.0266683101654053,
+          "mount_to_actual_belt_median_su": 2.6545259952545166,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_up",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 1.0266683101654053,
+          "mount_to_actual_belt_median_su": 2.6545259952545166,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "crouch",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.8531304597854614,
+          "mount_to_actual_belt_median_su": 2.5726529359817505,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 1.478991622632866,
+          "rotation_invariant_attachment_gap_change_max_su": 0.26429475123703194,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        }
+      ],
+      "geometry_weights_materials_QC_edited": false,
+      "placement_status": "REQUIRES_VISUAL_REVIEW_UNMODIFIED"
+    },
+    {
+      "model": "male_07",
+      "department": "fg",
+      "holster_state": 2,
+      "holster_file": "modelsrc/male_07/common/holster_A.smd",
+      "original_sha256": "e5fc3a1e4f9d8d0a79a60e62d7838bea82460aad22ec8343cb1526304389f184",
+      "triangles": 548,
+      "attachment_component_selection": "highest connected component; diagnostic estimate requiring visual inspection",
+      "attachment_component_bbox_su": [
+        [
+          -8.66022,
+          -3.02518,
+          43.78512
+        ],
+        [
+          -5.9586,
+          4.06446,
+          46.33925
+        ]
+      ],
+      "belt_bbox_su": [
+        [
+          -7.3210560000000005,
+          -6.162316,
+          41.949985999999996
+        ],
+        [
+          7.300696,
+          5.312096,
+          44.050009
+        ]
+      ],
+      "holster_primary_bones": [
+        "ValveBiped.Bip01_Spine"
+      ],
+      "source_skeleton_matches_body": true,
+      "poses": [
+        {
+          "pose": "rest",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_forward",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_up",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "crouch",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.26465094089508057,
+          "mount_to_actual_belt_median_su": 1.74091237783432,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 1.414602329849701,
+          "rotation_invariant_attachment_gap_change_max_su": 0.5417285616202836,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        }
+      ],
+      "geometry_weights_materials_QC_edited": false,
+      "placement_status": "REQUIRES_VISUAL_REVIEW_UNMODIFIED"
+    },
+    {
+      "model": "male_07",
+      "department": "fg",
+      "holster_state": 3,
+      "holster_file": "modelsrc/male_07/common/holster_B.smd",
+      "original_sha256": "b8828458c05e06c870ea5a63bd3b46c1a469bcf912a8dc9833d953a0fe80214d",
+      "triangles": 548,
+      "attachment_component_selection": "highest connected component; diagnostic estimate requiring visual inspection",
+      "attachment_component_bbox_su": [
+        [
+          -8.66022,
+          -3.02518,
+          43.78512
+        ],
+        [
+          -5.9586,
+          4.06446,
+          46.33925
+        ]
+      ],
+      "belt_bbox_su": [
+        [
+          -7.3210560000000005,
+          -6.162316,
+          41.949985999999996
+        ],
+        [
+          7.300696,
+          5.312096,
+          44.050009
+        ]
+      ],
+      "holster_primary_bones": [
+        "ValveBiped.Bip01_Spine"
+      ],
+      "source_skeleton_matches_body": true,
+      "poses": [
+        {
+          "pose": "rest",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_forward",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_up",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "crouch",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.26465094089508057,
+          "mount_to_actual_belt_median_su": 1.74091237783432,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 1.414602329849701,
+          "rotation_invariant_attachment_gap_change_max_su": 0.5417285616202836,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        }
+      ],
+      "geometry_weights_materials_QC_edited": false,
+      "placement_status": "REQUIRES_VISUAL_REVIEW_UNMODIFIED"
+    },
+    {
+      "model": "male_07",
+      "department": "fg",
+      "holster_state": 4,
+      "holster_file": "modelsrc/male_07/common/holster_C.smd",
+      "original_sha256": "214cfc1fb910955e39f055ba0ab0a0d5f72fc7a1d28ab4a36e6cd2f22c7f78cc",
+      "triangles": 548,
+      "attachment_component_selection": "highest connected component; diagnostic estimate requiring visual inspection",
+      "attachment_component_bbox_su": [
+        [
+          -8.66022,
+          -3.02518,
+          43.78512
+        ],
+        [
+          -5.9586,
+          4.06446,
+          46.33925
+        ]
+      ],
+      "belt_bbox_su": [
+        [
+          -7.3210560000000005,
+          -6.162316,
+          41.949985999999996
+        ],
+        [
+          7.300696,
+          5.312096,
+          44.050009
+        ]
+      ],
+      "holster_primary_bones": [
+        "ValveBiped.Bip01_Spine"
+      ],
+      "source_skeleton_matches_body": true,
+      "poses": [
+        {
+          "pose": "rest",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_forward",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_up",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "crouch",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.26465094089508057,
+          "mount_to_actual_belt_median_su": 1.74091237783432,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 1.414602329849701,
+          "rotation_invariant_attachment_gap_change_max_su": 0.5417285616202836,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        }
+      ],
+      "geometry_weights_materials_QC_edited": false,
+      "placement_status": "REQUIRES_VISUAL_REVIEW_UNMODIFIED"
+    },
+    {
+      "model": "male_07",
+      "department": "orpo",
+      "holster_state": 1,
+      "holster_file": "modelsrc/male_07/orpo/holster.smd",
+      "original_sha256": "54728b6c9080a2ae64b65b74aa3bec6f48b33052d830182c3195cbdba46ec80f",
+      "triangles": 548,
+      "attachment_component_selection": "highest connected component; diagnostic estimate requiring visual inspection",
+      "attachment_component_bbox_su": [
+        [
+          -10.34786,
+          -3.02517,
+          42.05336
+        ],
+        [
+          -7.64624,
+          4.06446,
+          44.60748
+        ]
+      ],
+      "belt_bbox_su": [
+        [
+          -7.3210560000000005,
+          -6.162316,
+          41.949985999999996
+        ],
+        [
+          7.300696,
+          5.312096,
+          44.050009
+        ]
+      ],
+      "holster_primary_bones": [
+        "ValveBiped.Bip01_Spine"
+      ],
+      "source_skeleton_matches_body": true,
+      "poses": [
+        {
+          "pose": "rest",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 1.0266683101654053,
+          "mount_to_actual_belt_median_su": 2.6545259952545166,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_forward",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 1.0266683101654053,
+          "mount_to_actual_belt_median_su": 2.6545259952545166,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_up",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 1.0266683101654053,
+          "mount_to_actual_belt_median_su": 2.6545259952545166,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "crouch",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.8531304597854614,
+          "mount_to_actual_belt_median_su": 2.5726529359817505,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 1.478991622632866,
+          "rotation_invariant_attachment_gap_change_max_su": 0.26429475123703194,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        }
+      ],
+      "geometry_weights_materials_QC_edited": false,
+      "placement_status": "REQUIRES_VISUAL_REVIEW_UNMODIFIED"
+    },
+    {
+      "model": "male_07",
+      "department": "orpo",
+      "holster_state": 2,
+      "holster_file": "modelsrc/male_07/common/holster_A.smd",
+      "original_sha256": "e5fc3a1e4f9d8d0a79a60e62d7838bea82460aad22ec8343cb1526304389f184",
+      "triangles": 548,
+      "attachment_component_selection": "highest connected component; diagnostic estimate requiring visual inspection",
+      "attachment_component_bbox_su": [
+        [
+          -8.66022,
+          -3.02518,
+          43.78512
+        ],
+        [
+          -5.9586,
+          4.06446,
+          46.33925
+        ]
+      ],
+      "belt_bbox_su": [
+        [
+          -7.3210560000000005,
+          -6.162316,
+          41.949985999999996
+        ],
+        [
+          7.300696,
+          5.312096,
+          44.050009
+        ]
+      ],
+      "holster_primary_bones": [
+        "ValveBiped.Bip01_Spine"
+      ],
+      "source_skeleton_matches_body": true,
+      "poses": [
+        {
+          "pose": "rest",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_forward",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_up",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "crouch",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.26465094089508057,
+          "mount_to_actual_belt_median_su": 1.74091237783432,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 1.414602329849701,
+          "rotation_invariant_attachment_gap_change_max_su": 0.5417285616202836,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        }
+      ],
+      "geometry_weights_materials_QC_edited": false,
+      "placement_status": "REQUIRES_VISUAL_REVIEW_UNMODIFIED"
+    },
+    {
+      "model": "male_07",
+      "department": "orpo",
+      "holster_state": 3,
+      "holster_file": "modelsrc/male_07/common/holster_B.smd",
+      "original_sha256": "b8828458c05e06c870ea5a63bd3b46c1a469bcf912a8dc9833d953a0fe80214d",
+      "triangles": 548,
+      "attachment_component_selection": "highest connected component; diagnostic estimate requiring visual inspection",
+      "attachment_component_bbox_su": [
+        [
+          -8.66022,
+          -3.02518,
+          43.78512
+        ],
+        [
+          -5.9586,
+          4.06446,
+          46.33925
+        ]
+      ],
+      "belt_bbox_su": [
+        [
+          -7.3210560000000005,
+          -6.162316,
+          41.949985999999996
+        ],
+        [
+          7.300696,
+          5.312096,
+          44.050009
+        ]
+      ],
+      "holster_primary_bones": [
+        "ValveBiped.Bip01_Spine"
+      ],
+      "source_skeleton_matches_body": true,
+      "poses": [
+        {
+          "pose": "rest",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_forward",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_up",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "crouch",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.26465094089508057,
+          "mount_to_actual_belt_median_su": 1.74091237783432,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 1.414602329849701,
+          "rotation_invariant_attachment_gap_change_max_su": 0.5417285616202836,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        }
+      ],
+      "geometry_weights_materials_QC_edited": false,
+      "placement_status": "REQUIRES_VISUAL_REVIEW_UNMODIFIED"
+    },
+    {
+      "model": "male_07",
+      "department": "orpo",
+      "holster_state": 4,
+      "holster_file": "modelsrc/male_07/common/holster_C.smd",
+      "original_sha256": "214cfc1fb910955e39f055ba0ab0a0d5f72fc7a1d28ab4a36e6cd2f22c7f78cc",
+      "triangles": 548,
+      "attachment_component_selection": "highest connected component; diagnostic estimate requiring visual inspection",
+      "attachment_component_bbox_su": [
+        [
+          -8.66022,
+          -3.02518,
+          43.78512
+        ],
+        [
+          -5.9586,
+          4.06446,
+          46.33925
+        ]
+      ],
+      "belt_bbox_su": [
+        [
+          -7.3210560000000005,
+          -6.162316,
+          41.949985999999996
+        ],
+        [
+          7.300696,
+          5.312096,
+          44.050009
+        ]
+      ],
+      "holster_primary_bones": [
+        "ValveBiped.Bip01_Spine"
+      ],
+      "source_skeleton_matches_body": true,
+      "poses": [
+        {
+          "pose": "rest",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_forward",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_up",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "crouch",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.26465094089508057,
+          "mount_to_actual_belt_median_su": 1.74091237783432,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 1.414602329849701,
+          "rotation_invariant_attachment_gap_change_max_su": 0.5417285616202836,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        }
+      ],
+      "geometry_weights_materials_QC_edited": false,
+      "placement_status": "REQUIRES_VISUAL_REVIEW_UNMODIFIED"
+    },
+    {
+      "model": "male_07",
+      "department": "gestapo",
+      "holster_state": 1,
+      "holster_file": "modelsrc/male_07/gestapo/holster.smd",
+      "original_sha256": "3e47f976ae2c20bf85427a7c06d04ea2824d3407e26036cad463b42f07bc346f",
+      "triangles": 548,
+      "attachment_component_selection": "highest connected component; diagnostic estimate requiring visual inspection",
+      "attachment_component_bbox_su": [
+        [
+          -10.34786,
+          -3.02517,
+          42.05336
+        ],
+        [
+          -7.64624,
+          4.06446,
+          44.60748
+        ]
+      ],
+      "belt_bbox_su": [
+        [
+          -7.3210560000000005,
+          -6.162316,
+          41.949985999999996
+        ],
+        [
+          7.300696,
+          5.312096,
+          44.050009
+        ]
+      ],
+      "holster_primary_bones": [
+        "ValveBiped.Bip01_Spine"
+      ],
+      "source_skeleton_matches_body": true,
+      "poses": [
+        {
+          "pose": "rest",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 1.0266683101654053,
+          "mount_to_actual_belt_median_su": 2.6545259952545166,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_forward",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 1.0266683101654053,
+          "mount_to_actual_belt_median_su": 2.6545259952545166,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_up",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 1.0266683101654053,
+          "mount_to_actual_belt_median_su": 2.6545259952545166,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "crouch",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.8531304597854614,
+          "mount_to_actual_belt_median_su": 2.5726529359817505,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 1.478991622632866,
+          "rotation_invariant_attachment_gap_change_max_su": 0.26429475123703194,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        }
+      ],
+      "geometry_weights_materials_QC_edited": false,
+      "placement_status": "REQUIRES_VISUAL_REVIEW_UNMODIFIED"
+    },
+    {
+      "model": "male_07",
+      "department": "gestapo",
+      "holster_state": 2,
+      "holster_file": "modelsrc/male_07/common/holster_A.smd",
+      "original_sha256": "e5fc3a1e4f9d8d0a79a60e62d7838bea82460aad22ec8343cb1526304389f184",
+      "triangles": 548,
+      "attachment_component_selection": "highest connected component; diagnostic estimate requiring visual inspection",
+      "attachment_component_bbox_su": [
+        [
+          -8.66022,
+          -3.02518,
+          43.78512
+        ],
+        [
+          -5.9586,
+          4.06446,
+          46.33925
+        ]
+      ],
+      "belt_bbox_su": [
+        [
+          -7.3210560000000005,
+          -6.162316,
+          41.949985999999996
+        ],
+        [
+          7.300696,
+          5.312096,
+          44.050009
+        ]
+      ],
+      "holster_primary_bones": [
+        "ValveBiped.Bip01_Spine"
+      ],
+      "source_skeleton_matches_body": true,
+      "poses": [
+        {
+          "pose": "rest",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_forward",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_up",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "crouch",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.26465094089508057,
+          "mount_to_actual_belt_median_su": 1.74091237783432,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 1.414602329849701,
+          "rotation_invariant_attachment_gap_change_max_su": 0.5417285616202836,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        }
+      ],
+      "geometry_weights_materials_QC_edited": false,
+      "placement_status": "REQUIRES_VISUAL_REVIEW_UNMODIFIED"
+    },
+    {
+      "model": "male_07",
+      "department": "gestapo",
+      "holster_state": 3,
+      "holster_file": "modelsrc/male_07/common/holster_B.smd",
+      "original_sha256": "b8828458c05e06c870ea5a63bd3b46c1a469bcf912a8dc9833d953a0fe80214d",
+      "triangles": 548,
+      "attachment_component_selection": "highest connected component; diagnostic estimate requiring visual inspection",
+      "attachment_component_bbox_su": [
+        [
+          -8.66022,
+          -3.02518,
+          43.78512
+        ],
+        [
+          -5.9586,
+          4.06446,
+          46.33925
+        ]
+      ],
+      "belt_bbox_su": [
+        [
+          -7.3210560000000005,
+          -6.162316,
+          41.949985999999996
+        ],
+        [
+          7.300696,
+          5.312096,
+          44.050009
+        ]
+      ],
+      "holster_primary_bones": [
+        "ValveBiped.Bip01_Spine"
+      ],
+      "source_skeleton_matches_body": true,
+      "poses": [
+        {
+          "pose": "rest",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_forward",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_up",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "crouch",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.26465094089508057,
+          "mount_to_actual_belt_median_su": 1.74091237783432,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 1.414602329849701,
+          "rotation_invariant_attachment_gap_change_max_su": 0.5417285616202836,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        }
+      ],
+      "geometry_weights_materials_QC_edited": false,
+      "placement_status": "REQUIRES_VISUAL_REVIEW_UNMODIFIED"
+    },
+    {
+      "model": "male_07",
+      "department": "gestapo",
+      "holster_state": 4,
+      "holster_file": "modelsrc/male_07/common/holster_C.smd",
+      "original_sha256": "214cfc1fb910955e39f055ba0ab0a0d5f72fc7a1d28ab4a36e6cd2f22c7f78cc",
+      "triangles": 548,
+      "attachment_component_selection": "highest connected component; diagnostic estimate requiring visual inspection",
+      "attachment_component_bbox_su": [
+        [
+          -8.66022,
+          -3.02518,
+          43.78512
+        ],
+        [
+          -5.9586,
+          4.06446,
+          46.33925
+        ]
+      ],
+      "belt_bbox_su": [
+        [
+          -7.3210560000000005,
+          -6.162316,
+          41.949985999999996
+        ],
+        [
+          7.300696,
+          5.312096,
+          44.050009
+        ]
+      ],
+      "holster_primary_bones": [
+        "ValveBiped.Bip01_Spine"
+      ],
+      "source_skeleton_matches_body": true,
+      "poses": [
+        {
+          "pose": "rest",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_forward",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_up",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "crouch",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.26465094089508057,
+          "mount_to_actual_belt_median_su": 1.74091237783432,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 1.414602329849701,
+          "rotation_invariant_attachment_gap_change_max_su": 0.5417285616202836,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        }
+      ],
+      "geometry_weights_materials_QC_edited": false,
+      "placement_status": "REQUIRES_VISUAL_REVIEW_UNMODIFIED"
+    },
+    {
+      "model": "male_07",
+      "department": "komitet",
+      "holster_state": 1,
+      "holster_file": "modelsrc/male_07/komitet/holster.smd",
+      "original_sha256": "3e47f976ae2c20bf85427a7c06d04ea2824d3407e26036cad463b42f07bc346f",
+      "triangles": 548,
+      "attachment_component_selection": "highest connected component; diagnostic estimate requiring visual inspection",
+      "attachment_component_bbox_su": [
+        [
+          -10.34786,
+          -3.02517,
+          42.05336
+        ],
+        [
+          -7.64624,
+          4.06446,
+          44.60748
+        ]
+      ],
+      "belt_bbox_su": [
+        [
+          -7.3210560000000005,
+          -6.162316,
+          41.949985999999996
+        ],
+        [
+          7.300696,
+          5.312096,
+          44.050009
+        ]
+      ],
+      "holster_primary_bones": [
+        "ValveBiped.Bip01_Spine"
+      ],
+      "source_skeleton_matches_body": true,
+      "poses": [
+        {
+          "pose": "rest",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 1.0266683101654053,
+          "mount_to_actual_belt_median_su": 2.6545259952545166,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_forward",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 1.0266683101654053,
+          "mount_to_actual_belt_median_su": 2.6545259952545166,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_up",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 1.0266683101654053,
+          "mount_to_actual_belt_median_su": 2.6545259952545166,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "crouch",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.8531304597854614,
+          "mount_to_actual_belt_median_su": 2.5726529359817505,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 1.478991622632866,
+          "rotation_invariant_attachment_gap_change_max_su": 0.26429475123703194,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        }
+      ],
+      "geometry_weights_materials_QC_edited": false,
+      "placement_status": "REQUIRES_VISUAL_REVIEW_UNMODIFIED"
+    },
+    {
+      "model": "male_07",
+      "department": "komitet",
+      "holster_state": 2,
+      "holster_file": "modelsrc/male_07/common/holster_A.smd",
+      "original_sha256": "e5fc3a1e4f9d8d0a79a60e62d7838bea82460aad22ec8343cb1526304389f184",
+      "triangles": 548,
+      "attachment_component_selection": "highest connected component; diagnostic estimate requiring visual inspection",
+      "attachment_component_bbox_su": [
+        [
+          -8.66022,
+          -3.02518,
+          43.78512
+        ],
+        [
+          -5.9586,
+          4.06446,
+          46.33925
+        ]
+      ],
+      "belt_bbox_su": [
+        [
+          -7.3210560000000005,
+          -6.162316,
+          41.949985999999996
+        ],
+        [
+          7.300696,
+          5.312096,
+          44.050009
+        ]
+      ],
+      "holster_primary_bones": [
+        "ValveBiped.Bip01_Spine"
+      ],
+      "source_skeleton_matches_body": true,
+      "poses": [
+        {
+          "pose": "rest",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_forward",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_up",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "crouch",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.26465094089508057,
+          "mount_to_actual_belt_median_su": 1.74091237783432,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 1.414602329849701,
+          "rotation_invariant_attachment_gap_change_max_su": 0.5417285616202836,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        }
+      ],
+      "geometry_weights_materials_QC_edited": false,
+      "placement_status": "REQUIRES_VISUAL_REVIEW_UNMODIFIED"
+    },
+    {
+      "model": "male_07",
+      "department": "komitet",
+      "holster_state": 3,
+      "holster_file": "modelsrc/male_07/common/holster_B.smd",
+      "original_sha256": "b8828458c05e06c870ea5a63bd3b46c1a469bcf912a8dc9833d953a0fe80214d",
+      "triangles": 548,
+      "attachment_component_selection": "highest connected component; diagnostic estimate requiring visual inspection",
+      "attachment_component_bbox_su": [
+        [
+          -8.66022,
+          -3.02518,
+          43.78512
+        ],
+        [
+          -5.9586,
+          4.06446,
+          46.33925
+        ]
+      ],
+      "belt_bbox_su": [
+        [
+          -7.3210560000000005,
+          -6.162316,
+          41.949985999999996
+        ],
+        [
+          7.300696,
+          5.312096,
+          44.050009
+        ]
+      ],
+      "holster_primary_bones": [
+        "ValveBiped.Bip01_Spine"
+      ],
+      "source_skeleton_matches_body": true,
+      "poses": [
+        {
+          "pose": "rest",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_forward",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_up",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "crouch",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.26465094089508057,
+          "mount_to_actual_belt_median_su": 1.74091237783432,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 1.414602329849701,
+          "rotation_invariant_attachment_gap_change_max_su": 0.5417285616202836,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        }
+      ],
+      "geometry_weights_materials_QC_edited": false,
+      "placement_status": "REQUIRES_VISUAL_REVIEW_UNMODIFIED"
+    },
+    {
+      "model": "male_07",
+      "department": "komitet",
+      "holster_state": 4,
+      "holster_file": "modelsrc/male_07/common/holster_C.smd",
+      "original_sha256": "214cfc1fb910955e39f055ba0ab0a0d5f72fc7a1d28ab4a36e6cd2f22c7f78cc",
+      "triangles": 548,
+      "attachment_component_selection": "highest connected component; diagnostic estimate requiring visual inspection",
+      "attachment_component_bbox_su": [
+        [
+          -8.66022,
+          -3.02518,
+          43.78512
+        ],
+        [
+          -5.9586,
+          4.06446,
+          46.33925
+        ]
+      ],
+      "belt_bbox_su": [
+        [
+          -7.3210560000000005,
+          -6.162316,
+          41.949985999999996
+        ],
+        [
+          7.300696,
+          5.312096,
+          44.050009
+        ]
+      ],
+      "holster_primary_bones": [
+        "ValveBiped.Bip01_Spine"
+      ],
+      "source_skeleton_matches_body": true,
+      "poses": [
+        {
+          "pose": "rest",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_forward",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_up",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "crouch",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.26465094089508057,
+          "mount_to_actual_belt_median_su": 1.74091237783432,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 1.414602329849701,
+          "rotation_invariant_attachment_gap_change_max_su": 0.5417285616202836,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        }
+      ],
+      "geometry_weights_materials_QC_edited": false,
+      "placement_status": "REQUIRES_VISUAL_REVIEW_UNMODIFIED"
+    },
+    {
+      "model": "male_07",
+      "department": "party",
+      "holster_state": 1,
+      "holster_file": "modelsrc/male_07/party/holster.smd",
+      "original_sha256": "3e47f976ae2c20bf85427a7c06d04ea2824d3407e26036cad463b42f07bc346f",
+      "triangles": 548,
+      "attachment_component_selection": "highest connected component; diagnostic estimate requiring visual inspection",
+      "attachment_component_bbox_su": [
+        [
+          -10.34786,
+          -3.02517,
+          42.05336
+        ],
+        [
+          -7.64624,
+          4.06446,
+          44.60748
+        ]
+      ],
+      "belt_bbox_su": [
+        [
+          -7.3210560000000005,
+          -6.162316,
+          41.949985999999996
+        ],
+        [
+          7.300696,
+          5.312096,
+          44.050009
+        ]
+      ],
+      "holster_primary_bones": [
+        "ValveBiped.Bip01_Spine"
+      ],
+      "source_skeleton_matches_body": true,
+      "poses": [
+        {
+          "pose": "rest",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 1.0266683101654053,
+          "mount_to_actual_belt_median_su": 2.6545259952545166,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_forward",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 1.0266683101654053,
+          "mount_to_actual_belt_median_su": 2.6545259952545166,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_up",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 1.0266683101654053,
+          "mount_to_actual_belt_median_su": 2.6545259952545166,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "crouch",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.8531304597854614,
+          "mount_to_actual_belt_median_su": 2.5726529359817505,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 1.478991622632866,
+          "rotation_invariant_attachment_gap_change_max_su": 0.26429475123703194,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        }
+      ],
+      "geometry_weights_materials_QC_edited": false,
+      "placement_status": "REQUIRES_VISUAL_REVIEW_UNMODIFIED"
+    },
+    {
+      "model": "male_07",
+      "department": "party",
+      "holster_state": 2,
+      "holster_file": "modelsrc/male_07/common/holster_A.smd",
+      "original_sha256": "e5fc3a1e4f9d8d0a79a60e62d7838bea82460aad22ec8343cb1526304389f184",
+      "triangles": 548,
+      "attachment_component_selection": "highest connected component; diagnostic estimate requiring visual inspection",
+      "attachment_component_bbox_su": [
+        [
+          -8.66022,
+          -3.02518,
+          43.78512
+        ],
+        [
+          -5.9586,
+          4.06446,
+          46.33925
+        ]
+      ],
+      "belt_bbox_su": [
+        [
+          -7.3210560000000005,
+          -6.162316,
+          41.949985999999996
+        ],
+        [
+          7.300696,
+          5.312096,
+          44.050009
+        ]
+      ],
+      "holster_primary_bones": [
+        "ValveBiped.Bip01_Spine"
+      ],
+      "source_skeleton_matches_body": true,
+      "poses": [
+        {
+          "pose": "rest",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_forward",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_up",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "crouch",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.26465094089508057,
+          "mount_to_actual_belt_median_su": 1.74091237783432,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 1.414602329849701,
+          "rotation_invariant_attachment_gap_change_max_su": 0.5417285616202836,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        }
+      ],
+      "geometry_weights_materials_QC_edited": false,
+      "placement_status": "REQUIRES_VISUAL_REVIEW_UNMODIFIED"
+    },
+    {
+      "model": "male_07",
+      "department": "party",
+      "holster_state": 3,
+      "holster_file": "modelsrc/male_07/common/holster_B.smd",
+      "original_sha256": "b8828458c05e06c870ea5a63bd3b46c1a469bcf912a8dc9833d953a0fe80214d",
+      "triangles": 548,
+      "attachment_component_selection": "highest connected component; diagnostic estimate requiring visual inspection",
+      "attachment_component_bbox_su": [
+        [
+          -8.66022,
+          -3.02518,
+          43.78512
+        ],
+        [
+          -5.9586,
+          4.06446,
+          46.33925
+        ]
+      ],
+      "belt_bbox_su": [
+        [
+          -7.3210560000000005,
+          -6.162316,
+          41.949985999999996
+        ],
+        [
+          7.300696,
+          5.312096,
+          44.050009
+        ]
+      ],
+      "holster_primary_bones": [
+        "ValveBiped.Bip01_Spine"
+      ],
+      "source_skeleton_matches_body": true,
+      "poses": [
+        {
+          "pose": "rest",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_forward",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_up",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "crouch",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.26465094089508057,
+          "mount_to_actual_belt_median_su": 1.74091237783432,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 1.414602329849701,
+          "rotation_invariant_attachment_gap_change_max_su": 0.5417285616202836,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        }
+      ],
+      "geometry_weights_materials_QC_edited": false,
+      "placement_status": "REQUIRES_VISUAL_REVIEW_UNMODIFIED"
+    },
+    {
+      "model": "male_07",
+      "department": "party",
+      "holster_state": 4,
+      "holster_file": "modelsrc/male_07/common/holster_C.smd",
+      "original_sha256": "214cfc1fb910955e39f055ba0ab0a0d5f72fc7a1d28ab4a36e6cd2f22c7f78cc",
+      "triangles": 548,
+      "attachment_component_selection": "highest connected component; diagnostic estimate requiring visual inspection",
+      "attachment_component_bbox_su": [
+        [
+          -8.66022,
+          -3.02518,
+          43.78512
+        ],
+        [
+          -5.9586,
+          4.06446,
+          46.33925
+        ]
+      ],
+      "belt_bbox_su": [
+        [
+          -7.3210560000000005,
+          -6.162316,
+          41.949985999999996
+        ],
+        [
+          7.300696,
+          5.312096,
+          44.050009
+        ]
+      ],
+      "holster_primary_bones": [
+        "ValveBiped.Bip01_Spine"
+      ],
+      "source_skeleton_matches_body": true,
+      "poses": [
+        {
+          "pose": "rest",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_forward",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_up",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.6479130983352661,
+          "mount_to_actual_belt_median_su": 2.0520758628845215,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "crouch",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.26465094089508057,
+          "mount_to_actual_belt_median_su": 1.74091237783432,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 1.414602329849701,
+          "rotation_invariant_attachment_gap_change_max_su": 0.5417285616202836,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        }
+      ],
+      "geometry_weights_materials_QC_edited": false,
+      "placement_status": "REQUIRES_VISUAL_REVIEW_UNMODIFIED"
+    },
+    {
+      "model": "male_09",
+      "department": "fg",
+      "holster_state": 1,
+      "holster_file": "modelsrc/male_09/fg/holster.smd",
+      "original_sha256": "0cd6b680414f49fd3cd4d92db694fe0a6caac13a469b0c5b2ba46aad1c966bb1",
+      "triangles": 548,
+      "attachment_component_selection": "highest connected component; diagnostic estimate requiring visual inspection",
+      "attachment_component_bbox_su": [
+        [
+          -10.35021,
+          -3.01629,
+          42.06283
+        ],
+        [
+          -7.64859,
+          4.07339,
+          44.60812
+        ]
+      ],
+      "belt_bbox_su": [
+        [
+          -7.323402,
+          -6.157559,
+          41.947503999999995
+        ],
+        [
+          7.298350000000001,
+          5.314473,
+          44.07950900000001
+        ]
+      ],
+      "holster_primary_bones": [
+        "ValveBiped.Bip01_Spine"
+      ],
+      "source_skeleton_matches_body": true,
+      "poses": [
+        {
+          "pose": "rest",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 1.0269802808761597,
+          "mount_to_actual_belt_median_su": 2.6545246839523315,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_forward",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 1.0269802808761597,
+          "mount_to_actual_belt_median_su": 2.6545246839523315,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_up",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 1.0269802808761597,
+          "mount_to_actual_belt_median_su": 2.6545246839523315,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "crouch",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.8539713025093079,
+          "mount_to_actual_belt_median_su": 2.5727832317352295,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 1.4791875836819215,
+          "rotation_invariant_attachment_gap_change_max_su": 0.2639445377461944,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        }
+      ],
+      "geometry_weights_materials_QC_edited": false,
+      "placement_status": "REQUIRES_VISUAL_REVIEW_UNMODIFIED"
+    },
+    {
+      "model": "male_09",
+      "department": "fg",
+      "holster_state": 2,
+      "holster_file": "modelsrc/male_09/common/holster_A.smd",
+      "original_sha256": "bd14ece2f071d94e22b0075fd17253813e1764d3a430dee4b9f7ae74730d47ce",
+      "triangles": 548,
+      "attachment_component_selection": "highest connected component; diagnostic estimate requiring visual inspection",
+      "attachment_component_bbox_su": [
+        [
+          -8.66256,
+          -3.01095,
+          43.79459
+        ],
+        [
+          -5.96095,
+          4.07874,
+          46.33988
+        ]
+      ],
+      "belt_bbox_su": [
+        [
+          -7.323402,
+          -6.157559,
+          41.947503999999995
+        ],
+        [
+          7.298350000000001,
+          5.314473,
+          44.07950900000001
+        ]
+      ],
+      "holster_primary_bones": [
+        "ValveBiped.Bip01_Spine"
+      ],
+      "source_skeleton_matches_body": true,
+      "poses": [
+        {
+          "pose": "rest",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.647606611251831,
+          "mount_to_actual_belt_median_su": 2.049730062484741,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_forward",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.647606611251831,
+          "mount_to_actual_belt_median_su": 2.049730062484741,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_up",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.647606611251831,
+          "mount_to_actual_belt_median_su": 2.049730062484741,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "crouch",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.2638363540172577,
+          "mount_to_actual_belt_median_su": 1.7397190928459167,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 1.4147328034106879,
+          "rotation_invariant_attachment_gap_change_max_su": 0.5412250172682045,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        }
+      ],
+      "geometry_weights_materials_QC_edited": false,
+      "placement_status": "REQUIRES_VISUAL_REVIEW_UNMODIFIED"
+    },
+    {
+      "model": "male_09",
+      "department": "fg",
+      "holster_state": 3,
+      "holster_file": "modelsrc/male_09/common/holster_B.smd",
+      "original_sha256": "4f321adff8121340f8017dc5347d7dded4936f113e527bd5ac91597916a3ea8f",
+      "triangles": 548,
+      "attachment_component_selection": "highest connected component; diagnostic estimate requiring visual inspection",
+      "attachment_component_bbox_su": [
+        [
+          -8.66256,
+          -3.01095,
+          43.79459
+        ],
+        [
+          -5.96095,
+          4.07874,
+          46.33988
+        ]
+      ],
+      "belt_bbox_su": [
+        [
+          -7.323402,
+          -6.157559,
+          41.947503999999995
+        ],
+        [
+          7.298350000000001,
+          5.314473,
+          44.07950900000001
+        ]
+      ],
+      "holster_primary_bones": [
+        "ValveBiped.Bip01_Spine"
+      ],
+      "source_skeleton_matches_body": true,
+      "poses": [
+        {
+          "pose": "rest",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.647606611251831,
+          "mount_to_actual_belt_median_su": 2.049730062484741,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_forward",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.647606611251831,
+          "mount_to_actual_belt_median_su": 2.049730062484741,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_up",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.647606611251831,
+          "mount_to_actual_belt_median_su": 2.049730062484741,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "crouch",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.2638363540172577,
+          "mount_to_actual_belt_median_su": 1.7397190928459167,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 1.4147328034106879,
+          "rotation_invariant_attachment_gap_change_max_su": 0.5412250172682045,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        }
+      ],
+      "geometry_weights_materials_QC_edited": false,
+      "placement_status": "REQUIRES_VISUAL_REVIEW_UNMODIFIED"
+    },
+    {
+      "model": "male_09",
+      "department": "fg",
+      "holster_state": 4,
+      "holster_file": "modelsrc/male_09/common/holster_C.smd",
+      "original_sha256": "c77ef796187d6bfa5500eff8a258eb34ea0e862a8126a8033811900657c0851f",
+      "triangles": 548,
+      "attachment_component_selection": "highest connected component; diagnostic estimate requiring visual inspection",
+      "attachment_component_bbox_su": [
+        [
+          -8.66256,
+          -3.01095,
+          43.79459
+        ],
+        [
+          -5.96095,
+          4.07874,
+          46.33988
+        ]
+      ],
+      "belt_bbox_su": [
+        [
+          -7.323402,
+          -6.157559,
+          41.947503999999995
+        ],
+        [
+          7.298350000000001,
+          5.314473,
+          44.07950900000001
+        ]
+      ],
+      "holster_primary_bones": [
+        "ValveBiped.Bip01_Spine"
+      ],
+      "source_skeleton_matches_body": true,
+      "poses": [
+        {
+          "pose": "rest",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.647606611251831,
+          "mount_to_actual_belt_median_su": 2.049730062484741,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_forward",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.647606611251831,
+          "mount_to_actual_belt_median_su": 2.049730062484741,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_up",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.647606611251831,
+          "mount_to_actual_belt_median_su": 2.049730062484741,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "crouch",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.2638363540172577,
+          "mount_to_actual_belt_median_su": 1.7397190928459167,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 1.4147328034106879,
+          "rotation_invariant_attachment_gap_change_max_su": 0.5412250172682045,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        }
+      ],
+      "geometry_weights_materials_QC_edited": false,
+      "placement_status": "REQUIRES_VISUAL_REVIEW_UNMODIFIED"
+    },
+    {
+      "model": "male_09",
+      "department": "orpo",
+      "holster_state": 1,
+      "holster_file": "modelsrc/male_09/orpo/holster.smd",
+      "original_sha256": "bfaa1ca3e06db0773fad9ae550e7e989f18218ac33fb6964264feac3b02e5424",
+      "triangles": 548,
+      "attachment_component_selection": "highest connected component; diagnostic estimate requiring visual inspection",
+      "attachment_component_bbox_su": [
+        [
+          -10.35021,
+          -3.01629,
+          42.06283
+        ],
+        [
+          -7.64859,
+          4.07339,
+          44.60812
+        ]
+      ],
+      "belt_bbox_su": [
+        [
+          -7.323402,
+          -6.157559,
+          41.947503999999995
+        ],
+        [
+          7.298350000000001,
+          5.314473,
+          44.07950900000001
+        ]
+      ],
+      "holster_primary_bones": [
+        "ValveBiped.Bip01_Spine"
+      ],
+      "source_skeleton_matches_body": true,
+      "poses": [
+        {
+          "pose": "rest",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 1.0269802808761597,
+          "mount_to_actual_belt_median_su": 2.6545246839523315,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_forward",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 1.0269802808761597,
+          "mount_to_actual_belt_median_su": 2.6545246839523315,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_up",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 1.0269802808761597,
+          "mount_to_actual_belt_median_su": 2.6545246839523315,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "crouch",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.8539713025093079,
+          "mount_to_actual_belt_median_su": 2.5727832317352295,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 1.4791875836819215,
+          "rotation_invariant_attachment_gap_change_max_su": 0.2639445377461944,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        }
+      ],
+      "geometry_weights_materials_QC_edited": false,
+      "placement_status": "REQUIRES_VISUAL_REVIEW_UNMODIFIED"
+    },
+    {
+      "model": "male_09",
+      "department": "orpo",
+      "holster_state": 2,
+      "holster_file": "modelsrc/male_09/common/holster_A.smd",
+      "original_sha256": "bd14ece2f071d94e22b0075fd17253813e1764d3a430dee4b9f7ae74730d47ce",
+      "triangles": 548,
+      "attachment_component_selection": "highest connected component; diagnostic estimate requiring visual inspection",
+      "attachment_component_bbox_su": [
+        [
+          -8.66256,
+          -3.01095,
+          43.79459
+        ],
+        [
+          -5.96095,
+          4.07874,
+          46.33988
+        ]
+      ],
+      "belt_bbox_su": [
+        [
+          -7.323402,
+          -6.157559,
+          41.947503999999995
+        ],
+        [
+          7.298350000000001,
+          5.314473,
+          44.07950900000001
+        ]
+      ],
+      "holster_primary_bones": [
+        "ValveBiped.Bip01_Spine"
+      ],
+      "source_skeleton_matches_body": true,
+      "poses": [
+        {
+          "pose": "rest",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.647606611251831,
+          "mount_to_actual_belt_median_su": 2.049730062484741,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_forward",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.647606611251831,
+          "mount_to_actual_belt_median_su": 2.049730062484741,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_up",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.647606611251831,
+          "mount_to_actual_belt_median_su": 2.049730062484741,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "crouch",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.2638363540172577,
+          "mount_to_actual_belt_median_su": 1.7397190928459167,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 1.4147328034106879,
+          "rotation_invariant_attachment_gap_change_max_su": 0.5412250172682045,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        }
+      ],
+      "geometry_weights_materials_QC_edited": false,
+      "placement_status": "REQUIRES_VISUAL_REVIEW_UNMODIFIED"
+    },
+    {
+      "model": "male_09",
+      "department": "orpo",
+      "holster_state": 3,
+      "holster_file": "modelsrc/male_09/common/holster_B.smd",
+      "original_sha256": "4f321adff8121340f8017dc5347d7dded4936f113e527bd5ac91597916a3ea8f",
+      "triangles": 548,
+      "attachment_component_selection": "highest connected component; diagnostic estimate requiring visual inspection",
+      "attachment_component_bbox_su": [
+        [
+          -8.66256,
+          -3.01095,
+          43.79459
+        ],
+        [
+          -5.96095,
+          4.07874,
+          46.33988
+        ]
+      ],
+      "belt_bbox_su": [
+        [
+          -7.323402,
+          -6.157559,
+          41.947503999999995
+        ],
+        [
+          7.298350000000001,
+          5.314473,
+          44.07950900000001
+        ]
+      ],
+      "holster_primary_bones": [
+        "ValveBiped.Bip01_Spine"
+      ],
+      "source_skeleton_matches_body": true,
+      "poses": [
+        {
+          "pose": "rest",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.647606611251831,
+          "mount_to_actual_belt_median_su": 2.049730062484741,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_forward",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.647606611251831,
+          "mount_to_actual_belt_median_su": 2.049730062484741,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_up",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.647606611251831,
+          "mount_to_actual_belt_median_su": 2.049730062484741,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "crouch",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.2638363540172577,
+          "mount_to_actual_belt_median_su": 1.7397190928459167,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 1.4147328034106879,
+          "rotation_invariant_attachment_gap_change_max_su": 0.5412250172682045,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        }
+      ],
+      "geometry_weights_materials_QC_edited": false,
+      "placement_status": "REQUIRES_VISUAL_REVIEW_UNMODIFIED"
+    },
+    {
+      "model": "male_09",
+      "department": "orpo",
+      "holster_state": 4,
+      "holster_file": "modelsrc/male_09/common/holster_C.smd",
+      "original_sha256": "c77ef796187d6bfa5500eff8a258eb34ea0e862a8126a8033811900657c0851f",
+      "triangles": 548,
+      "attachment_component_selection": "highest connected component; diagnostic estimate requiring visual inspection",
+      "attachment_component_bbox_su": [
+        [
+          -8.66256,
+          -3.01095,
+          43.79459
+        ],
+        [
+          -5.96095,
+          4.07874,
+          46.33988
+        ]
+      ],
+      "belt_bbox_su": [
+        [
+          -7.323402,
+          -6.157559,
+          41.947503999999995
+        ],
+        [
+          7.298350000000001,
+          5.314473,
+          44.07950900000001
+        ]
+      ],
+      "holster_primary_bones": [
+        "ValveBiped.Bip01_Spine"
+      ],
+      "source_skeleton_matches_body": true,
+      "poses": [
+        {
+          "pose": "rest",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.647606611251831,
+          "mount_to_actual_belt_median_su": 2.049730062484741,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_forward",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.647606611251831,
+          "mount_to_actual_belt_median_su": 2.049730062484741,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_up",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.647606611251831,
+          "mount_to_actual_belt_median_su": 2.049730062484741,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "crouch",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.2638363540172577,
+          "mount_to_actual_belt_median_su": 1.7397190928459167,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 1.4147328034106879,
+          "rotation_invariant_attachment_gap_change_max_su": 0.5412250172682045,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        }
+      ],
+      "geometry_weights_materials_QC_edited": false,
+      "placement_status": "REQUIRES_VISUAL_REVIEW_UNMODIFIED"
+    },
+    {
+      "model": "male_09",
+      "department": "gestapo",
+      "holster_state": 1,
+      "holster_file": "modelsrc/male_09/gestapo/holster.smd",
+      "original_sha256": "1fab0a3ec43178a4ad2443d5495bcadd71482ff3447bd32bd32ad858ff19da6a",
+      "triangles": 548,
+      "attachment_component_selection": "highest connected component; diagnostic estimate requiring visual inspection",
+      "attachment_component_bbox_su": [
+        [
+          -10.35021,
+          -3.01629,
+          42.06283
+        ],
+        [
+          -7.64859,
+          4.07339,
+          44.60812
+        ]
+      ],
+      "belt_bbox_su": [
+        [
+          -7.323402,
+          -6.157559,
+          41.947503999999995
+        ],
+        [
+          7.298350000000001,
+          5.314473,
+          44.07950900000001
+        ]
+      ],
+      "holster_primary_bones": [
+        "ValveBiped.Bip01_Spine"
+      ],
+      "source_skeleton_matches_body": true,
+      "poses": [
+        {
+          "pose": "rest",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 1.0269802808761597,
+          "mount_to_actual_belt_median_su": 2.6545246839523315,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_forward",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 1.0269802808761597,
+          "mount_to_actual_belt_median_su": 2.6545246839523315,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_up",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 1.0269802808761597,
+          "mount_to_actual_belt_median_su": 2.6545246839523315,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "crouch",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.8539713025093079,
+          "mount_to_actual_belt_median_su": 2.5727832317352295,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 1.4791875836819215,
+          "rotation_invariant_attachment_gap_change_max_su": 0.2639445377461944,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        }
+      ],
+      "geometry_weights_materials_QC_edited": false,
+      "placement_status": "REQUIRES_VISUAL_REVIEW_UNMODIFIED"
+    },
+    {
+      "model": "male_09",
+      "department": "gestapo",
+      "holster_state": 2,
+      "holster_file": "modelsrc/male_09/common/holster_A.smd",
+      "original_sha256": "bd14ece2f071d94e22b0075fd17253813e1764d3a430dee4b9f7ae74730d47ce",
+      "triangles": 548,
+      "attachment_component_selection": "highest connected component; diagnostic estimate requiring visual inspection",
+      "attachment_component_bbox_su": [
+        [
+          -8.66256,
+          -3.01095,
+          43.79459
+        ],
+        [
+          -5.96095,
+          4.07874,
+          46.33988
+        ]
+      ],
+      "belt_bbox_su": [
+        [
+          -7.323402,
+          -6.157559,
+          41.947503999999995
+        ],
+        [
+          7.298350000000001,
+          5.314473,
+          44.07950900000001
+        ]
+      ],
+      "holster_primary_bones": [
+        "ValveBiped.Bip01_Spine"
+      ],
+      "source_skeleton_matches_body": true,
+      "poses": [
+        {
+          "pose": "rest",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.647606611251831,
+          "mount_to_actual_belt_median_su": 2.049730062484741,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_forward",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.647606611251831,
+          "mount_to_actual_belt_median_su": 2.049730062484741,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_up",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.647606611251831,
+          "mount_to_actual_belt_median_su": 2.049730062484741,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "crouch",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.2638363540172577,
+          "mount_to_actual_belt_median_su": 1.7397190928459167,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 1.4147328034106879,
+          "rotation_invariant_attachment_gap_change_max_su": 0.5412250172682045,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        }
+      ],
+      "geometry_weights_materials_QC_edited": false,
+      "placement_status": "REQUIRES_VISUAL_REVIEW_UNMODIFIED"
+    },
+    {
+      "model": "male_09",
+      "department": "gestapo",
+      "holster_state": 3,
+      "holster_file": "modelsrc/male_09/common/holster_B.smd",
+      "original_sha256": "4f321adff8121340f8017dc5347d7dded4936f113e527bd5ac91597916a3ea8f",
+      "triangles": 548,
+      "attachment_component_selection": "highest connected component; diagnostic estimate requiring visual inspection",
+      "attachment_component_bbox_su": [
+        [
+          -8.66256,
+          -3.01095,
+          43.79459
+        ],
+        [
+          -5.96095,
+          4.07874,
+          46.33988
+        ]
+      ],
+      "belt_bbox_su": [
+        [
+          -7.323402,
+          -6.157559,
+          41.947503999999995
+        ],
+        [
+          7.298350000000001,
+          5.314473,
+          44.07950900000001
+        ]
+      ],
+      "holster_primary_bones": [
+        "ValveBiped.Bip01_Spine"
+      ],
+      "source_skeleton_matches_body": true,
+      "poses": [
+        {
+          "pose": "rest",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.647606611251831,
+          "mount_to_actual_belt_median_su": 2.049730062484741,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_forward",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.647606611251831,
+          "mount_to_actual_belt_median_su": 2.049730062484741,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_up",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.647606611251831,
+          "mount_to_actual_belt_median_su": 2.049730062484741,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "crouch",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.2638363540172577,
+          "mount_to_actual_belt_median_su": 1.7397190928459167,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 1.4147328034106879,
+          "rotation_invariant_attachment_gap_change_max_su": 0.5412250172682045,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        }
+      ],
+      "geometry_weights_materials_QC_edited": false,
+      "placement_status": "REQUIRES_VISUAL_REVIEW_UNMODIFIED"
+    },
+    {
+      "model": "male_09",
+      "department": "gestapo",
+      "holster_state": 4,
+      "holster_file": "modelsrc/male_09/common/holster_C.smd",
+      "original_sha256": "c77ef796187d6bfa5500eff8a258eb34ea0e862a8126a8033811900657c0851f",
+      "triangles": 548,
+      "attachment_component_selection": "highest connected component; diagnostic estimate requiring visual inspection",
+      "attachment_component_bbox_su": [
+        [
+          -8.66256,
+          -3.01095,
+          43.79459
+        ],
+        [
+          -5.96095,
+          4.07874,
+          46.33988
+        ]
+      ],
+      "belt_bbox_su": [
+        [
+          -7.323402,
+          -6.157559,
+          41.947503999999995
+        ],
+        [
+          7.298350000000001,
+          5.314473,
+          44.07950900000001
+        ]
+      ],
+      "holster_primary_bones": [
+        "ValveBiped.Bip01_Spine"
+      ],
+      "source_skeleton_matches_body": true,
+      "poses": [
+        {
+          "pose": "rest",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.647606611251831,
+          "mount_to_actual_belt_median_su": 2.049730062484741,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_forward",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.647606611251831,
+          "mount_to_actual_belt_median_su": 2.049730062484741,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_up",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.647606611251831,
+          "mount_to_actual_belt_median_su": 2.049730062484741,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "crouch",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.2638363540172577,
+          "mount_to_actual_belt_median_su": 1.7397190928459167,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 1.4147328034106879,
+          "rotation_invariant_attachment_gap_change_max_su": 0.5412250172682045,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        }
+      ],
+      "geometry_weights_materials_QC_edited": false,
+      "placement_status": "REQUIRES_VISUAL_REVIEW_UNMODIFIED"
+    },
+    {
+      "model": "male_09",
+      "department": "komitet",
+      "holster_state": 1,
+      "holster_file": "modelsrc/male_09/komitet/holster.smd",
+      "original_sha256": "1fab0a3ec43178a4ad2443d5495bcadd71482ff3447bd32bd32ad858ff19da6a",
+      "triangles": 548,
+      "attachment_component_selection": "highest connected component; diagnostic estimate requiring visual inspection",
+      "attachment_component_bbox_su": [
+        [
+          -10.35021,
+          -3.01629,
+          42.06283
+        ],
+        [
+          -7.64859,
+          4.07339,
+          44.60812
+        ]
+      ],
+      "belt_bbox_su": [
+        [
+          -7.323402,
+          -6.157559,
+          41.947503999999995
+        ],
+        [
+          7.298350000000001,
+          5.314473,
+          44.07950900000001
+        ]
+      ],
+      "holster_primary_bones": [
+        "ValveBiped.Bip01_Spine"
+      ],
+      "source_skeleton_matches_body": true,
+      "poses": [
+        {
+          "pose": "rest",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 1.0269802808761597,
+          "mount_to_actual_belt_median_su": 2.6545246839523315,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_forward",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 1.0269802808761597,
+          "mount_to_actual_belt_median_su": 2.6545246839523315,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_up",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 1.0269802808761597,
+          "mount_to_actual_belt_median_su": 2.6545246839523315,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "crouch",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.8539713025093079,
+          "mount_to_actual_belt_median_su": 2.5727832317352295,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 1.4791875836819215,
+          "rotation_invariant_attachment_gap_change_max_su": 0.2639445377461944,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        }
+      ],
+      "geometry_weights_materials_QC_edited": false,
+      "placement_status": "REQUIRES_VISUAL_REVIEW_UNMODIFIED"
+    },
+    {
+      "model": "male_09",
+      "department": "komitet",
+      "holster_state": 2,
+      "holster_file": "modelsrc/male_09/common/holster_A.smd",
+      "original_sha256": "bd14ece2f071d94e22b0075fd17253813e1764d3a430dee4b9f7ae74730d47ce",
+      "triangles": 548,
+      "attachment_component_selection": "highest connected component; diagnostic estimate requiring visual inspection",
+      "attachment_component_bbox_su": [
+        [
+          -8.66256,
+          -3.01095,
+          43.79459
+        ],
+        [
+          -5.96095,
+          4.07874,
+          46.33988
+        ]
+      ],
+      "belt_bbox_su": [
+        [
+          -7.323402,
+          -6.157559,
+          41.947503999999995
+        ],
+        [
+          7.298350000000001,
+          5.314473,
+          44.07950900000001
+        ]
+      ],
+      "holster_primary_bones": [
+        "ValveBiped.Bip01_Spine"
+      ],
+      "source_skeleton_matches_body": true,
+      "poses": [
+        {
+          "pose": "rest",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.647606611251831,
+          "mount_to_actual_belt_median_su": 2.049730062484741,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_forward",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.647606611251831,
+          "mount_to_actual_belt_median_su": 2.049730062484741,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_up",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.647606611251831,
+          "mount_to_actual_belt_median_su": 2.049730062484741,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "crouch",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.2638363540172577,
+          "mount_to_actual_belt_median_su": 1.7397190928459167,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 1.4147328034106879,
+          "rotation_invariant_attachment_gap_change_max_su": 0.5412250172682045,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        }
+      ],
+      "geometry_weights_materials_QC_edited": false,
+      "placement_status": "REQUIRES_VISUAL_REVIEW_UNMODIFIED"
+    },
+    {
+      "model": "male_09",
+      "department": "komitet",
+      "holster_state": 3,
+      "holster_file": "modelsrc/male_09/common/holster_B.smd",
+      "original_sha256": "4f321adff8121340f8017dc5347d7dded4936f113e527bd5ac91597916a3ea8f",
+      "triangles": 548,
+      "attachment_component_selection": "highest connected component; diagnostic estimate requiring visual inspection",
+      "attachment_component_bbox_su": [
+        [
+          -8.66256,
+          -3.01095,
+          43.79459
+        ],
+        [
+          -5.96095,
+          4.07874,
+          46.33988
+        ]
+      ],
+      "belt_bbox_su": [
+        [
+          -7.323402,
+          -6.157559,
+          41.947503999999995
+        ],
+        [
+          7.298350000000001,
+          5.314473,
+          44.07950900000001
+        ]
+      ],
+      "holster_primary_bones": [
+        "ValveBiped.Bip01_Spine"
+      ],
+      "source_skeleton_matches_body": true,
+      "poses": [
+        {
+          "pose": "rest",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.647606611251831,
+          "mount_to_actual_belt_median_su": 2.049730062484741,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_forward",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.647606611251831,
+          "mount_to_actual_belt_median_su": 2.049730062484741,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_up",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.647606611251831,
+          "mount_to_actual_belt_median_su": 2.049730062484741,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "crouch",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.2638363540172577,
+          "mount_to_actual_belt_median_su": 1.7397190928459167,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 1.4147328034106879,
+          "rotation_invariant_attachment_gap_change_max_su": 0.5412250172682045,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        }
+      ],
+      "geometry_weights_materials_QC_edited": false,
+      "placement_status": "REQUIRES_VISUAL_REVIEW_UNMODIFIED"
+    },
+    {
+      "model": "male_09",
+      "department": "komitet",
+      "holster_state": 4,
+      "holster_file": "modelsrc/male_09/common/holster_C.smd",
+      "original_sha256": "c77ef796187d6bfa5500eff8a258eb34ea0e862a8126a8033811900657c0851f",
+      "triangles": 548,
+      "attachment_component_selection": "highest connected component; diagnostic estimate requiring visual inspection",
+      "attachment_component_bbox_su": [
+        [
+          -8.66256,
+          -3.01095,
+          43.79459
+        ],
+        [
+          -5.96095,
+          4.07874,
+          46.33988
+        ]
+      ],
+      "belt_bbox_su": [
+        [
+          -7.323402,
+          -6.157559,
+          41.947503999999995
+        ],
+        [
+          7.298350000000001,
+          5.314473,
+          44.07950900000001
+        ]
+      ],
+      "holster_primary_bones": [
+        "ValveBiped.Bip01_Spine"
+      ],
+      "source_skeleton_matches_body": true,
+      "poses": [
+        {
+          "pose": "rest",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.647606611251831,
+          "mount_to_actual_belt_median_su": 2.049730062484741,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_forward",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.647606611251831,
+          "mount_to_actual_belt_median_su": 2.049730062484741,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_up",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.647606611251831,
+          "mount_to_actual_belt_median_su": 2.049730062484741,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "crouch",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.2638363540172577,
+          "mount_to_actual_belt_median_su": 1.7397190928459167,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 1.4147328034106879,
+          "rotation_invariant_attachment_gap_change_max_su": 0.5412250172682045,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        }
+      ],
+      "geometry_weights_materials_QC_edited": false,
+      "placement_status": "REQUIRES_VISUAL_REVIEW_UNMODIFIED"
+    },
+    {
+      "model": "male_09",
+      "department": "party",
+      "holster_state": 1,
+      "holster_file": "modelsrc/male_09/party/holster.smd",
+      "original_sha256": "1fab0a3ec43178a4ad2443d5495bcadd71482ff3447bd32bd32ad858ff19da6a",
+      "triangles": 548,
+      "attachment_component_selection": "highest connected component; diagnostic estimate requiring visual inspection",
+      "attachment_component_bbox_su": [
+        [
+          -10.35021,
+          -3.01629,
+          42.06283
+        ],
+        [
+          -7.64859,
+          4.07339,
+          44.60812
+        ]
+      ],
+      "belt_bbox_su": [
+        [
+          -7.323402,
+          -6.157559,
+          41.947503999999995
+        ],
+        [
+          7.298350000000001,
+          5.314473,
+          44.07950900000001
+        ]
+      ],
+      "holster_primary_bones": [
+        "ValveBiped.Bip01_Spine"
+      ],
+      "source_skeleton_matches_body": true,
+      "poses": [
+        {
+          "pose": "rest",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 1.0269802808761597,
+          "mount_to_actual_belt_median_su": 2.6545246839523315,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_forward",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 1.0269802808761597,
+          "mount_to_actual_belt_median_su": 2.6545246839523315,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_up",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 1.0269802808761597,
+          "mount_to_actual_belt_median_su": 2.6545246839523315,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "crouch",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.8539713025093079,
+          "mount_to_actual_belt_median_su": 2.5727832317352295,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 1.4791875836819215,
+          "rotation_invariant_attachment_gap_change_max_su": 0.2639445377461944,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        }
+      ],
+      "geometry_weights_materials_QC_edited": false,
+      "placement_status": "REQUIRES_VISUAL_REVIEW_UNMODIFIED"
+    },
+    {
+      "model": "male_09",
+      "department": "party",
+      "holster_state": 2,
+      "holster_file": "modelsrc/male_09/common/holster_A.smd",
+      "original_sha256": "bd14ece2f071d94e22b0075fd17253813e1764d3a430dee4b9f7ae74730d47ce",
+      "triangles": 548,
+      "attachment_component_selection": "highest connected component; diagnostic estimate requiring visual inspection",
+      "attachment_component_bbox_su": [
+        [
+          -8.66256,
+          -3.01095,
+          43.79459
+        ],
+        [
+          -5.96095,
+          4.07874,
+          46.33988
+        ]
+      ],
+      "belt_bbox_su": [
+        [
+          -7.323402,
+          -6.157559,
+          41.947503999999995
+        ],
+        [
+          7.298350000000001,
+          5.314473,
+          44.07950900000001
+        ]
+      ],
+      "holster_primary_bones": [
+        "ValveBiped.Bip01_Spine"
+      ],
+      "source_skeleton_matches_body": true,
+      "poses": [
+        {
+          "pose": "rest",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.647606611251831,
+          "mount_to_actual_belt_median_su": 2.049730062484741,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_forward",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.647606611251831,
+          "mount_to_actual_belt_median_su": 2.049730062484741,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_up",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.647606611251831,
+          "mount_to_actual_belt_median_su": 2.049730062484741,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "crouch",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.2638363540172577,
+          "mount_to_actual_belt_median_su": 1.7397190928459167,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 1.4147328034106879,
+          "rotation_invariant_attachment_gap_change_max_su": 0.5412250172682045,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        }
+      ],
+      "geometry_weights_materials_QC_edited": false,
+      "placement_status": "REQUIRES_VISUAL_REVIEW_UNMODIFIED"
+    },
+    {
+      "model": "male_09",
+      "department": "party",
+      "holster_state": 3,
+      "holster_file": "modelsrc/male_09/common/holster_B.smd",
+      "original_sha256": "4f321adff8121340f8017dc5347d7dded4936f113e527bd5ac91597916a3ea8f",
+      "triangles": 548,
+      "attachment_component_selection": "highest connected component; diagnostic estimate requiring visual inspection",
+      "attachment_component_bbox_su": [
+        [
+          -8.66256,
+          -3.01095,
+          43.79459
+        ],
+        [
+          -5.96095,
+          4.07874,
+          46.33988
+        ]
+      ],
+      "belt_bbox_su": [
+        [
+          -7.323402,
+          -6.157559,
+          41.947503999999995
+        ],
+        [
+          7.298350000000001,
+          5.314473,
+          44.07950900000001
+        ]
+      ],
+      "holster_primary_bones": [
+        "ValveBiped.Bip01_Spine"
+      ],
+      "source_skeleton_matches_body": true,
+      "poses": [
+        {
+          "pose": "rest",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.647606611251831,
+          "mount_to_actual_belt_median_su": 2.049730062484741,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_forward",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.647606611251831,
+          "mount_to_actual_belt_median_su": 2.049730062484741,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_up",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.647606611251831,
+          "mount_to_actual_belt_median_su": 2.049730062484741,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "crouch",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.2638363540172577,
+          "mount_to_actual_belt_median_su": 1.7397190928459167,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 1.4147328034106879,
+          "rotation_invariant_attachment_gap_change_max_su": 0.5412250172682045,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        }
+      ],
+      "geometry_weights_materials_QC_edited": false,
+      "placement_status": "REQUIRES_VISUAL_REVIEW_UNMODIFIED"
+    },
+    {
+      "model": "male_09",
+      "department": "party",
+      "holster_state": 4,
+      "holster_file": "modelsrc/male_09/common/holster_C.smd",
+      "original_sha256": "c77ef796187d6bfa5500eff8a258eb34ea0e862a8126a8033811900657c0851f",
+      "triangles": 548,
+      "attachment_component_selection": "highest connected component; diagnostic estimate requiring visual inspection",
+      "attachment_component_bbox_su": [
+        [
+          -8.66256,
+          -3.01095,
+          43.79459
+        ],
+        [
+          -5.96095,
+          4.07874,
+          46.33988
+        ]
+      ],
+      "belt_bbox_su": [
+        [
+          -7.323402,
+          -6.157559,
+          41.947503999999995
+        ],
+        [
+          7.298350000000001,
+          5.314473,
+          44.07950900000001
+        ]
+      ],
+      "holster_primary_bones": [
+        "ValveBiped.Bip01_Spine"
+      ],
+      "source_skeleton_matches_body": true,
+      "poses": [
+        {
+          "pose": "rest",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.647606611251831,
+          "mount_to_actual_belt_median_su": 2.049730062484741,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_forward",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.647606611251831,
+          "mount_to_actual_belt_median_su": 2.049730062484741,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "arms_up",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.647606611251831,
+          "mount_to_actual_belt_median_su": 2.049730062484741,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 0.0,
+          "rotation_invariant_attachment_gap_change_max_su": 0.0,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        },
+        {
+          "pose": "crouch",
+          "mount_samples": 72,
+          "mount_to_actual_belt_min_su": 0.2638363540172577,
+          "mount_to_actual_belt_median_su": 1.7397190928459167,
+          "mount_samples_within_.25_su": 0,
+          "relative_anchor_vector_change_max_su": 1.4147328034106879,
+          "rotation_invariant_attachment_gap_change_max_su": 0.5412250172682045,
+          "vector_metric_includes_rigid_rotation": true,
+          "scope": "Source-skeleton metric, not a compiled constraint or gameplay acceptance"
+        }
+      ],
+      "geometry_weights_materials_QC_edited": false,
+      "placement_status": "REQUIRES_VISUAL_REVIEW_UNMODIFIED"
+    }
+  ]
+}
