@@ -1,15 +1,15 @@
-# Women FIX05 — current pack and agent handoff
+# Women FIX05 — latest source delivery
 
-## Current model pack: V12,10 characters /60 QC, WITHOUT Wraith
+## V13: individually seated actual headwear copies, full editable sources
 
-[Current complete pack and status](./without_wraith_v12/README.md). Existing V12 source archive is unchanged.
+[Women complete60-QC source pack + all-department/all17-rank preview](./headwear_source_delivery_v13/README.md). [Agent update and limitations](./headwear_source_delivery_v13/AGENT_UPDATE_V13.md).
 
-## Expanded source and saved work for future agents
+Wraith excluded. Party stays blank/no epaulettes by explicit user confirmation; actual0..16 ranks on all50 nonparty families. Hats/fitted hair copies reworked without anisotropic crown stretching. Original heads/hair,60 accepted belts, owner holsters/legs/bands preserved. **Rank motion arms_up remains FAILED; native StudioMDL/GMod/flex NOT_RUN. This is NOT a compiled/game-final addon.**
 
-[START HERE — Markdown handoff](./agent_handoff_v12/00_START_HERE.md) · [AGENTS.md](./agent_handoff_v12/AGENTS.md) · [Current state](./agent_handoff_v12/CURRENT_STATE.md) · [Known issues](./agent_handoff_v12/KNOWN_ISSUES.md).
+## Men, separately and unchanged
 
-source_current contains the exact expanded V12 files, grouped by character/common/department and shared resources. workbench contains sanitized scripts, reports, notes, logs, all saved reviews/checkpoints and safely expanded historical editable inputs. **History is not the active pack. Wraith stays excluded.** Check PUBLICATION_VERIFICATION.json for completed upload, PUBLICATION_CHUNKS.md for folder-sized commits.
+[Separate original male15-QC source archive and read-only holster audit](https://github.com/DrStrasse/GroennerlandBackUpRepo/tree/4a02373a59ca5ba8d08222fddca0364308e28974/projects/civil_service/men_original_sources_readonly_v13). All890 original model assets SHA-identical. No male Army QC in this source, none fabricated.
 
-No new model edits, no native/game acceptance.60 accepted belts and retained original models remain unchanged. Rank motion FAILED, StudioMDL/GMod/flex NOT_RUN; old material-limit compatibility unverified. Older V11/V10/V8c releases remain history only.
+## Preserved previous releases/workbench
 
-[Сводное Markdown-наставление со всей хронологией](./agent_handoff_v12/AGENT_HANDOFF.md).
+[Expanded V12 source + complete Markdown agent handoff](./agent_handoff_v12/00_START_HERE.md), [V12 archive without Wraith](./without_wraith_v12/README.md), and earlier V11/V10/V8c remain history. The V12 handoff is not silently rewritten to appear V13. Follow the V13 update for changed mesh files.

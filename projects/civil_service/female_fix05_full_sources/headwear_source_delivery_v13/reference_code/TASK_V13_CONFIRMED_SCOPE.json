@@ -1,0 +1,9 @@
+{
+  "request": "Assemble all women's full sets without Wraith, individually fitted headwear without stretching/pinching, correct placement and previews, all departments and actual ranks0-16. Men separately, no edits, holster/belt attachment/placement audit only.",
+  "clarifications_resolved_by_user": {"delivery": "full editable sources, as before; not a compiled addon", "Party": "blank/no epaulettes, as before"},
+  "women": {"characters": 10, "department_QC": 60, "nonparty_rank_families": 50, "actual_ranks_per_nonparty_family": 17, "Wraith": "excluded", "accepted_belts": "all60 immutable", "native_heads_faces_original_hair_holsters_bands": "preserve"},
+  "men": {"original_source": "published FIX02 full source, byte-locked selection; same Party assets as prior separate male Party publication", "characters": ["male_04", "male_07", "male_09"], "department_models": 15, "departments": ["fg", "orpo", "gestapo", "komitet", "party"], "Army": "not present in original male source; do not fabricate", "geometry_QC_material_texture_rig_belt_holster_edits": "prohibited", "audit": "read-only source skeleton and actual placement previews, no native game acceptance"},
+  "known_rank_motion_trial": "nearest-tunic rebinding +.08SU lift did NOT close arms_up intersections; isolated trial NOT selected/installed. Keep explicit status, never call it fixed.",
+  "native_compilation_GMod": "NOT_RUN; source delivery must not be described as compiled/game-ready",
+  "status": "WORK_IN_PROGRESS_NOT_FINAL_PACKAGE_ACCEPTANCE"
+}

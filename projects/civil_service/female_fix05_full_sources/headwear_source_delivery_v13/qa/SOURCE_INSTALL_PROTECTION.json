@@ -1,0 +1,2827 @@
+{
+  "status": "WOMEN_HEADWEAR_INSTALLED_ORIGINALS_PROTECTED_SOURCE_NOT_NATIVE_ACCEPTANCE",
+  "characters": 10,
+  "QC": 60,
+  "headwear_mesh_files_prepared": 360,
+  "fitted_external_hair_mesh_files": 108,
+  "files_actually_changed": 468,
+  "changed": [
+    {
+      "file": "modelsrc/female_01/army/fix05_hair_hat1.smd",
+      "before_sha256": "e143c161554478481e4235e6995aac3b022c6d76f3e71c3136d20c6e5be1b7e1",
+      "after_sha256": "8ea01ec448f92c631d6979f6b4d0671af6e3a0a61561b51cf34dedfd458c64b4",
+      "bytes": 4485414
+    },
+    {
+      "file": "modelsrc/female_01/army/fix05_hair_hat2.smd",
+      "before_sha256": "18f1bdfa8e48e3bc885d5f27b38ec89095b1c7f1c23eaaa56cf3ac66d329388d",
+      "after_sha256": "460296a4de284773becf6bcf34410a6b4cb68cbb6159bfdf23345be96befe706",
+      "bytes": 4485428
+    },
+    {
+      "file": "modelsrc/female_01/army/fix05_hair_hat3.smd",
+      "before_sha256": "2553c032ede3a3a74b4710b08ec194f086114a842fb27695457fc8044e99b97a",
+      "after_sha256": "9bf88fc29248e0e4c8df7cdf09ab04b9edf47bb786cd191104327c543b061ded",
+      "bytes": 4485506
+    },
+    {
+      "file": "modelsrc/female_01/army/hat_beret.smd",
+      "before_sha256": "c5dfc29a3bce9bde56743bc4d58c91b734536af7812206863e55db07b7c72702",
+      "after_sha256": "55aa84caec8ebde48f74defcb560e4e25d5ab2b48330b8153e6f6e8869b28733",
+      "bytes": 1175707
+    },
+    {
+      "file": "modelsrc/female_01/army/hat_beret_hair.smd",
+      "before_sha256": "3336c037976ae6bc7972d2872658b1c4b3fca9ab4f60cfa43f54d03cc1429d10",
+      "after_sha256": "d0bc179fc0f8631c5cfb67a1e089b561dfccc17f568bc7089531eaac74264d0e",
+      "bytes": 1175699
+    },
+    {
+      "file": "modelsrc/female_01/army/hat_cap.smd",
+      "before_sha256": "227a49ea7c121e223746dff4a2cc44597647ea6e56bccfe50a6713960a9cbbb5",
+      "after_sha256": "9d6d28ef686fc380fd61d823d8b63a11dfa1822af49fc0585c2851ecef41b3de",
+      "bytes": 6636447
+    },
+    {
+      "file": "modelsrc/female_01/army/hat_cap_hair.smd",
+      "before_sha256": "c1bf60c9b1cce49e27ddb34a2465b3bc46bdb690011bb7490a835cdb22ec8ff9",
+      "after_sha256": "ca1d1c34e90d3d2f1cfd25e0c4c3625f982c746755a8988787b061c5fd0c4b03",
+      "bytes": 6636451
+    },
+    {
+      "file": "modelsrc/female_01/army/hat_peaked.smd",
+      "before_sha256": "a93b2a97eabad12dbb09e691a95fff75a44e28b751f53d854ad60c78b19d4577",
+      "after_sha256": "44c3f11300ed8886c1c09920e86c64f709c3f920f8e5c29628bb17cf47d17301",
+      "bytes": 4693137
+    },
+    {
+      "file": "modelsrc/female_01/army/hat_peaked_hair.smd",
+      "before_sha256": "68bccd72e56ab81c138d41878d0ad19dfa777c07c52e25c0cbc8eb58de31d345",
+      "after_sha256": "59b3e56ff9b1a193b1590bc0889201b5d7bd0b8e905e533e440d1bf534ce9702",
+      "bytes": 4693132
+    },
+    {
+      "file": "modelsrc/female_01/fg/fix05_hair_hat1.smd",
+      "before_sha256": "e143c161554478481e4235e6995aac3b022c6d76f3e71c3136d20c6e5be1b7e1",
+      "after_sha256": "8ea01ec448f92c631d6979f6b4d0671af6e3a0a61561b51cf34dedfd458c64b4",
+      "bytes": 4485414
+    },
+    {
+      "file": "modelsrc/female_01/fg/fix05_hair_hat2.smd",
+      "before_sha256": "18f1bdfa8e48e3bc885d5f27b38ec89095b1c7f1c23eaaa56cf3ac66d329388d",
+      "after_sha256": "460296a4de284773becf6bcf34410a6b4cb68cbb6159bfdf23345be96befe706",
+      "bytes": 4485428
+    },
+    {
+      "file": "modelsrc/female_01/fg/fix05_hair_hat3.smd",
+      "before_sha256": "2553c032ede3a3a74b4710b08ec194f086114a842fb27695457fc8044e99b97a",
+      "after_sha256": "9bf88fc29248e0e4c8df7cdf09ab04b9edf47bb786cd191104327c543b061ded",
+      "bytes": 4485506
+    },
+    {
+      "file": "modelsrc/female_01/fg/hat_beret.smd",
+      "before_sha256": "914bb56da6cc4bfffb8fa24cc6280cce874e8470841baf0e152b8f95511469ea",
+      "after_sha256": "42b47fc6a3f7ad3e52a2c140d26e2627c7a01f4ec852405b68eb0780fc07e80a",
+      "bytes": 1155223
+    },
+    {
+      "file": "modelsrc/female_01/fg/hat_beret_hair.smd",
+      "before_sha256": "3a69eec4d006f7d609d23075a28290d2ec97e64494d8eb83b341af8615c5df42",
+      "after_sha256": "609cc9cfc5804baea8bd5b8c12b759a10ecdb1d49966eb348954260649c365d9",
+      "bytes": 1155215
+    },
+    {
+      "file": "modelsrc/female_01/fg/hat_cap.smd",
+      "before_sha256": "8fa876bbbbe845ff1b675c954a8ff5cff264bd771821e66edc0d2dc50fc98f01",
+      "after_sha256": "e995c3a4be1028aa9fba7becd8ca68bf98074e8c65d7389b15a0efb5170d4fda",
+      "bytes": 6550023
+    },
+    {
+      "file": "modelsrc/female_01/fg/hat_cap_hair.smd",
+      "before_sha256": "651ff38a0d15187484a8b8b5e8392420f7f1e846fab3b37551ff57adf5666f5a",
+      "after_sha256": "65123fd51a5a336a977c7b2d264cecaaace669a8aef385c4c66ba116037f5622",
+      "bytes": 6550027
+    },
+    {
+      "file": "modelsrc/female_01/fg/hat_peaked.smd",
+      "before_sha256": "3ef6af186264d5c5e699ed9292c9cc074260bb449928c322d45e6a83235977da",
+      "after_sha256": "2a6efd5ca8a16170f18f29e062dea5500d87f78511ee7176b54ec525bbb153fa",
+      "bytes": 4671357
+    },
+    {
+      "file": "modelsrc/female_01/fg/hat_peaked_hair.smd",
+      "before_sha256": "9aca541c5212fb4ef20fb46b4dab4591d76c9dea1aed5ad5d91b11c2801be731",
+      "after_sha256": "e9533034a4d226afd7731020dcc6674b033c2f0c2336d1365eaf9596776ab1b8",
+      "bytes": 4671352
+    },
+    {
+      "file": "modelsrc/female_01/gestapo/fix05_hair_hat1.smd",
+      "before_sha256": "e143c161554478481e4235e6995aac3b022c6d76f3e71c3136d20c6e5be1b7e1",
+      "after_sha256": "8ea01ec448f92c631d6979f6b4d0671af6e3a0a61561b51cf34dedfd458c64b4",
+      "bytes": 4485414
+    },
+    {
+      "file": "modelsrc/female_01/gestapo/fix05_hair_hat2.smd",
+      "before_sha256": "18f1bdfa8e48e3bc885d5f27b38ec89095b1c7f1c23eaaa56cf3ac66d329388d",
+      "after_sha256": "460296a4de284773becf6bcf34410a6b4cb68cbb6159bfdf23345be96befe706",
+      "bytes": 4485428
+    },
+    {
+      "file": "modelsrc/female_01/gestapo/fix05_hair_hat3.smd",
+      "before_sha256": "2553c032ede3a3a74b4710b08ec194f086114a842fb27695457fc8044e99b97a",
+      "after_sha256": "9bf88fc29248e0e4c8df7cdf09ab04b9edf47bb786cd191104327c543b061ded",
+      "bytes": 4485506
+    },
+    {
+      "file": "modelsrc/female_01/gestapo/hat_beret.smd",
+      "before_sha256": "959ff0faa3b060d4ae423c9c6027eb2e36a0a1944040fa12e7f2ff008ff6b548",
+      "after_sha256": "87e12ae15e08941676b9405f5be150bb9bbf996e6c937b67a44344310832fe18",
+      "bytes": 1158637
+    },
+    {
+      "file": "modelsrc/female_01/gestapo/hat_beret_hair.smd",
+      "before_sha256": "e1b9d902e4691b934912bc588a1174cef529f1bbbc02cde90c27f38758023ab4",
+      "after_sha256": "7fa1441f34e9240296fa9a91dba1da5d028ccd63f41ff17992193e5099de4c61",
+      "bytes": 1158629
+    },
+    {
+      "file": "modelsrc/female_01/gestapo/hat_cap.smd",
+      "before_sha256": "664217673b1cc2e3f8e2ebdd9b67aeddff1cb6a1cbe05fbb777e58b586ceaccd",
+      "after_sha256": "6145ee5ecf3a9f38e07c950b6c9d584a81bb30a5d253d395729c732acd57ba67",
+      "bytes": 6564427
+    },
+    {
+      "file": "modelsrc/female_01/gestapo/hat_cap_hair.smd",
+      "before_sha256": "8829c42f951d5dfaafb079e597387c1fb20d6aedb301e7b5ec5701b2a04e2caa",
+      "after_sha256": "d8414a4b7444d5e27ca6e805b690bc3aa34e8aafc724f97183463dd245ed88f0",
+      "bytes": 6564431
+    },
+    {
+      "file": "modelsrc/female_01/gestapo/hat_peaked.smd",
+      "before_sha256": "1541ca840bcad54af0ebd161402f6c13e0eb6e5247b9bc0c98291c21fa74d3f5",
+      "after_sha256": "45968a80be6587bda3d9ca7b45192eb3f0b5dfd187608615c086870f7214f1b1",
+      "bytes": 4674987
+    },
+    {
+      "file": "modelsrc/female_01/gestapo/hat_peaked_hair.smd",
+      "before_sha256": "846e0b29eb3caa2020fdd9474192cc204cf4e0a0b62b1364249e290299fc6e66",
+      "after_sha256": "12c1800acc7a921457909f1d3d15bc6eb37e2600b357c9c2dcb504d6605a9e40",
+      "bytes": 4674982
+    },
+    {
+      "file": "modelsrc/female_01/komitet/fix05_hair_hat1.smd",
+      "before_sha256": "e143c161554478481e4235e6995aac3b022c6d76f3e71c3136d20c6e5be1b7e1",
+      "after_sha256": "8ea01ec448f92c631d6979f6b4d0671af6e3a0a61561b51cf34dedfd458c64b4",
+      "bytes": 4485414
+    },
+    {
+      "file": "modelsrc/female_01/komitet/fix05_hair_hat2.smd",
+      "before_sha256": "18f1bdfa8e48e3bc885d5f27b38ec89095b1c7f1c23eaaa56cf3ac66d329388d",
+      "after_sha256": "460296a4de284773becf6bcf34410a6b4cb68cbb6159bfdf23345be96befe706",
+      "bytes": 4485428
+    },
+    {
+      "file": "modelsrc/female_01/komitet/fix05_hair_hat3.smd",
+      "before_sha256": "2553c032ede3a3a74b4710b08ec194f086114a842fb27695457fc8044e99b97a",
+      "after_sha256": "9bf88fc29248e0e4c8df7cdf09ab04b9edf47bb786cd191104327c543b061ded",
+      "bytes": 4485506
+    },
+    {
+      "file": "modelsrc/female_01/komitet/hat_beret.smd",
+      "before_sha256": "959ff0faa3b060d4ae423c9c6027eb2e36a0a1944040fa12e7f2ff008ff6b548",
+      "after_sha256": "87e12ae15e08941676b9405f5be150bb9bbf996e6c937b67a44344310832fe18",
+      "bytes": 1158637
+    },
+    {
+      "file": "modelsrc/female_01/komitet/hat_beret_hair.smd",
+      "before_sha256": "e1b9d902e4691b934912bc588a1174cef529f1bbbc02cde90c27f38758023ab4",
+      "after_sha256": "7fa1441f34e9240296fa9a91dba1da5d028ccd63f41ff17992193e5099de4c61",
+      "bytes": 1158629
+    },
+    {
+      "file": "modelsrc/female_01/komitet/hat_cap.smd",
+      "before_sha256": "664217673b1cc2e3f8e2ebdd9b67aeddff1cb6a1cbe05fbb777e58b586ceaccd",
+      "after_sha256": "6145ee5ecf3a9f38e07c950b6c9d584a81bb30a5d253d395729c732acd57ba67",
+      "bytes": 6564427
+    },
+    {
+      "file": "modelsrc/female_01/komitet/hat_cap_hair.smd",
+      "before_sha256": "8829c42f951d5dfaafb079e597387c1fb20d6aedb301e7b5ec5701b2a04e2caa",
+      "after_sha256": "d8414a4b7444d5e27ca6e805b690bc3aa34e8aafc724f97183463dd245ed88f0",
+      "bytes": 6564431
+    },
+    {
+      "file": "modelsrc/female_01/komitet/hat_peaked.smd",
+      "before_sha256": "1541ca840bcad54af0ebd161402f6c13e0eb6e5247b9bc0c98291c21fa74d3f5",
+      "after_sha256": "45968a80be6587bda3d9ca7b45192eb3f0b5dfd187608615c086870f7214f1b1",
+      "bytes": 4674987
+    },
+    {
+      "file": "modelsrc/female_01/komitet/hat_peaked_hair.smd",
+      "before_sha256": "846e0b29eb3caa2020fdd9474192cc204cf4e0a0b62b1364249e290299fc6e66",
+      "after_sha256": "12c1800acc7a921457909f1d3d15bc6eb37e2600b357c9c2dcb504d6605a9e40",
+      "bytes": 4674982
+    },
+    {
+      "file": "modelsrc/female_01/orpo/fix05_hair_hat1.smd",
+      "before_sha256": "e143c161554478481e4235e6995aac3b022c6d76f3e71c3136d20c6e5be1b7e1",
+      "after_sha256": "8ea01ec448f92c631d6979f6b4d0671af6e3a0a61561b51cf34dedfd458c64b4",
+      "bytes": 4485414
+    },
+    {
+      "file": "modelsrc/female_01/orpo/fix05_hair_hat2.smd",
+      "before_sha256": "18f1bdfa8e48e3bc885d5f27b38ec89095b1c7f1c23eaaa56cf3ac66d329388d",
+      "after_sha256": "460296a4de284773becf6bcf34410a6b4cb68cbb6159bfdf23345be96befe706",
+      "bytes": 4485428
+    },
+    {
+      "file": "modelsrc/female_01/orpo/fix05_hair_hat3.smd",
+      "before_sha256": "2553c032ede3a3a74b4710b08ec194f086114a842fb27695457fc8044e99b97a",
+      "after_sha256": "9bf88fc29248e0e4c8df7cdf09ab04b9edf47bb786cd191104327c543b061ded",
+      "bytes": 4485506
+    },
+    {
+      "file": "modelsrc/female_01/orpo/hat_beret.smd",
+      "before_sha256": "33e3549e2beb7b90e7983bdda807a2bf069b32238fbd78f39268e40fe55d99a5",
+      "after_sha256": "54cad9455f1ebde5c94bea1acc1b85f802a092d04f6853857530d26a93b561fc",
+      "bytes": 1162051
+    },
+    {
+      "file": "modelsrc/female_01/orpo/hat_beret_hair.smd",
+      "before_sha256": "3a3e3b1a4790c6a28318b94e1ae54cb893cf0c2bb6489617536674ea0e0e4af3",
+      "after_sha256": "99ef4a159577086ea55a8576c4b96f90aab763ffdbd9b6ca9fdde629f4ad5208",
+      "bytes": 1162043
+    },
+    {
+      "file": "modelsrc/female_01/orpo/hat_cap.smd",
+      "before_sha256": "7575599e2bcd5c3e1e0860b4ae5b1320f385cdb22f456c96efbabfa55edbce9a",
+      "after_sha256": "32814772999204e8bd6b5281d593fde917f24c79867440d2b6348dcebe9a4d71",
+      "bytes": 6578831
+    },
+    {
+      "file": "modelsrc/female_01/orpo/hat_cap_hair.smd",
+      "before_sha256": "9a1d99e5ea1d3c4eafcc05ce8f9032a34a365020210d264a5d5d6e68977eb403",
+      "after_sha256": "8275920e2cb52fbc5c1358a4c3624eb128a8065913944de9e8525ded03bdfaa3",
+      "bytes": 6578835
+    },
+    {
+      "file": "modelsrc/female_01/orpo/hat_peaked.smd",
+      "before_sha256": "0fa6843599c727513ef84d9b69cc9e28d3a70573c15c85f9c276ab8ee07c737a",
+      "after_sha256": "5e47c05a289117f442365673f45f979750a87c01559f28d225ca482e9d13cc8f",
+      "bytes": 4678617
+    },
+    {
+      "file": "modelsrc/female_01/orpo/hat_peaked_hair.smd",
+      "before_sha256": "2f50151508aa0df597f6d6d58cdf83289a3cb3cfb3dee50f0757040cbe37ef2b",
+      "after_sha256": "027e9111f8d0ad2457ed0870a5d7db99079460f9d72ab10057063f63eb05ef06",
+      "bytes": 4678612
+    },
+    {
+      "file": "modelsrc/female_01/party/fix05_hair_hat1.smd",
+      "before_sha256": "73b8d93e8430bbb61807b3062fe7070c761a2eff2bda415c35113f22861236c9",
+      "after_sha256": "5b0075c01bd8d6e631ec69f6625790a2c43c14749dbf9f64ddc1c871d5f48ddb",
+      "bytes": 4485414
+    },
+    {
+      "file": "modelsrc/female_01/party/fix05_hair_hat2.smd",
+      "before_sha256": "18f1bdfa8e48e3bc885d5f27b38ec89095b1c7f1c23eaaa56cf3ac66d329388d",
+      "after_sha256": "460296a4de284773becf6bcf34410a6b4cb68cbb6159bfdf23345be96befe706",
+      "bytes": 4485428
+    },
+    {
+      "file": "modelsrc/female_01/party/fix05_hair_hat3.smd",
+      "before_sha256": "2553c032ede3a3a74b4710b08ec194f086114a842fb27695457fc8044e99b97a",
+      "after_sha256": "9bf88fc29248e0e4c8df7cdf09ab04b9edf47bb786cd191104327c543b061ded",
+      "bytes": 4485506
+    },
+    {
+      "file": "modelsrc/female_01/party/hat_beret.smd",
+      "before_sha256": "a7a53f70dfce38af7f70f8c0675253b4bb0a91dd275e079af4a4dbea027ba859",
+      "after_sha256": "13dd3c323a01fc3c653be4fe8dfa444847143353a421f19c0f23312a479d5399",
+      "bytes": 1175707
+    },
+    {
+      "file": "modelsrc/female_01/party/hat_beret_hair.smd",
+      "before_sha256": "75a6a59c420315491f644d9ba8ee7cffdd00c8694f16111fd1c5fae683198a1c",
+      "after_sha256": "82af0388101601367eab5236d1fdce4a794cb64eaa69372d1fddface11ad0a47",
+      "bytes": 1175699
+    },
+    {
+      "file": "modelsrc/female_01/party/hat_cap.smd",
+      "before_sha256": "267d91140ac81a8022819d73b552fe69939386d5d8ad741cdd36e73bb6e173a4",
+      "after_sha256": "9efab49ccbb3ad32c92bcb83192fb839fdee44fad31ede1f1de2a0d2d5fe62a5",
+      "bytes": 6636447
+    },
+    {
+      "file": "modelsrc/female_01/party/hat_cap_hair.smd",
+      "before_sha256": "a26bda840396ababcfe9dfed2633ef2e484b01fc46b5a2a37cb124f61642293a",
+      "after_sha256": "289efa2cb288f28d62f20788313cbe844461e3890f63a9078f8297d7dffbe86c",
+      "bytes": 6636451
+    },
+    {
+      "file": "modelsrc/female_01/party/hat_peaked.smd",
+      "before_sha256": "2d4654146c72cff8ec564fe0442d628121318932e48f77e692f2da9b73dc1054",
+      "after_sha256": "99cc990c7834250bc693d7654675d33156ba73fdefc4a9ec9256556ed3524299",
+      "bytes": 7360687
+    },
+    {
+      "file": "modelsrc/female_01/party/hat_peaked_hair.smd",
+      "before_sha256": "dc67eedf3c0c61fad902b329bcf19e73ab1f93a20dca3d9284e3caeb3d8813be",
+      "after_sha256": "207272a6492e027ce1da6e04a2e7f7616ffdf4f166a9264a02374de8642e4d1a",
+      "bytes": 7360862
+    },
+    {
+      "file": "modelsrc/female_02/army/fix05_hair_hat1.smd",
+      "before_sha256": "e03486bbc6e6ee9c1f82c2746dbe34088a2cf5a789637ada59a5e0771d75aa7d",
+      "after_sha256": "3c3ea856204fd924dbecbbb8c99b449edce4a088c944935233aad88d256193e9",
+      "bytes": 4806733
+    },
+    {
+      "file": "modelsrc/female_02/army/fix05_hair_hat2.smd",
+      "before_sha256": "81c451e2b9140cf2ffd62e8445e5ea1483bfe4c4ef5a4f92cdad1c014a1b5c8f",
+      "after_sha256": "8e39ad1808e01818568c747570efc959e9b54fb00732b3ba898bf6b6f87a5d4e",
+      "bytes": 4806977
+    },
+    {
+      "file": "modelsrc/female_02/army/fix05_hair_hat3.smd",
+      "before_sha256": "422da4c894f579d991e9b3f0791307e969c3299e2a23b15a7e6639dca03fc795",
+      "after_sha256": "1ee165c20077d966d1cb958ba93bfac040af5fb66f81afb6e30558bbeaabbb97",
+      "bytes": 4807405
+    },
+    {
+      "file": "modelsrc/female_02/army/hat_beret.smd",
+      "before_sha256": "9f8c6263a27464c28031532235b6d962ffbae8a5392b31cf40053df1ffce93d9",
+      "after_sha256": "695a6024b985e3411e5750c7e5cf53caf8ef4bbffa3ebd3879ebe4e59b9614fb",
+      "bytes": 1176230
+    },
+    {
+      "file": "modelsrc/female_02/army/hat_beret_hair.smd",
+      "before_sha256": "5f22035f429cddde766525d03aab27674dfc3a858cd5251518352d2becb47ff2",
+      "after_sha256": "15e551211375c49a6ce30576db124836902e8896be3bb1c44a47a4a2307bc197",
+      "bytes": 1176196
+    },
+    {
+      "file": "modelsrc/female_02/army/hat_cap.smd",
+      "before_sha256": "34bef310eceee5682a40a9ff9854f0d751f0aed3c34204084740bc542a312b37",
+      "after_sha256": "f55a7fc522ac8c39ce31f26a0a2e11ab6ae074e5c925d7cd5ee9f71640649215",
+      "bytes": 6639622
+    },
+    {
+      "file": "modelsrc/female_02/army/hat_cap_hair.smd",
+      "before_sha256": "7522c121369b30ebda74816456faf6b938511b21af7d146bb4b2595887b37a98",
+      "after_sha256": "63092db098df23d3fbb5c71dfd806dab086e98215929f4bc446fdff01941b10d",
+      "bytes": 6639462
+    },
+    {
+      "file": "modelsrc/female_02/army/hat_peaked.smd",
+      "before_sha256": "17bba33219e84902a37799d75475779e6024bf2544f9cabb42cd7867305d66ea",
+      "after_sha256": "4c4bc9086ba99a9e9be7d46f10591433153d1333595a8ac650d87ce8168ba497",
+      "bytes": 4694134
+    },
+    {
+      "file": "modelsrc/female_02/army/hat_peaked_hair.smd",
+      "before_sha256": "f53326209d34a56e714fd6cba1dea8846fc58bb3c4aff77da6be9ca790bec4ab",
+      "after_sha256": "664dc9025c81a5419d226c3cfe83c6720637f390bed083c0175e7923f835eb5d",
+      "bytes": 4694095
+    },
+    {
+      "file": "modelsrc/female_02/fg/fix05_hair_hat1.smd",
+      "before_sha256": "e03486bbc6e6ee9c1f82c2746dbe34088a2cf5a789637ada59a5e0771d75aa7d",
+      "after_sha256": "3c3ea856204fd924dbecbbb8c99b449edce4a088c944935233aad88d256193e9",
+      "bytes": 4806733
+    },
+    {
+      "file": "modelsrc/female_02/fg/fix05_hair_hat2.smd",
+      "before_sha256": "81c451e2b9140cf2ffd62e8445e5ea1483bfe4c4ef5a4f92cdad1c014a1b5c8f",
+      "after_sha256": "8e39ad1808e01818568c747570efc959e9b54fb00732b3ba898bf6b6f87a5d4e",
+      "bytes": 4806977
+    },
+    {
+      "file": "modelsrc/female_02/fg/fix05_hair_hat3.smd",
+      "before_sha256": "422da4c894f579d991e9b3f0791307e969c3299e2a23b15a7e6639dca03fc795",
+      "after_sha256": "1ee165c20077d966d1cb958ba93bfac040af5fb66f81afb6e30558bbeaabbb97",
+      "bytes": 4807405
+    },
+    {
+      "file": "modelsrc/female_02/fg/hat_beret.smd",
+      "before_sha256": "9d433682a3a091f787fbe1335a8b7ab224b5b95753a8851829b08bb4498318c4",
+      "after_sha256": "6bfa887607991891a7aeee358755256f24fcba85aa18d4913f12ea154111d3d2",
+      "bytes": 1155746
+    },
+    {
+      "file": "modelsrc/female_02/fg/hat_beret_hair.smd",
+      "before_sha256": "651990b2082ca3e3e2083342346e3c27b375d50b8d0dbae4f0dddf94e6804bec",
+      "after_sha256": "dc3283c9f441a0dc75615550fec7ae5db1dfb8a19674edb52e3e78a1ca859bac",
+      "bytes": 1155712
+    },
+    {
+      "file": "modelsrc/female_02/fg/hat_cap.smd",
+      "before_sha256": "6716059e073ca6eaded3ff3813e538ad1ea6c392bd0b4a8fe8c79355d275ff40",
+      "after_sha256": "7e176c2992c5e5647166e88eb3c5d6635da5dbb84c7e181b243d4639d0de66e5",
+      "bytes": 6553198
+    },
+    {
+      "file": "modelsrc/female_02/fg/hat_cap_hair.smd",
+      "before_sha256": "8e2cdd8afcbeb3825e3c38e9ff17cfc0aedc7147c20d66a8e17f16685bd530b2",
+      "after_sha256": "b483c38f76bb4c0bb3e446ba2aa6e404f4d5f01a67dbacd12096c642ae4b3770",
+      "bytes": 6553038
+    },
+    {
+      "file": "modelsrc/female_02/fg/hat_peaked.smd",
+      "before_sha256": "93c38ea267d7106c02c025d093d0f4b6df86b5f1df9e82c4110cfd327593ab1a",
+      "after_sha256": "f0c81c180449949055ce280cab2162655ab63ba00dd2727764262043f1af0629",
+      "bytes": 4672354
+    },
+    {
+      "file": "modelsrc/female_02/fg/hat_peaked_hair.smd",
+      "before_sha256": "a5e154af5f27325737c0f3360021b4b9f31103cf280f049f205f63357db0bb18",
+      "after_sha256": "1997b5dabb7ed85b8184df7848929adc0252e7203153f07a9e06fa9112a8e903",
+      "bytes": 4672315
+    },
+    {
+      "file": "modelsrc/female_02/gestapo/fix05_hair_hat1.smd",
+      "before_sha256": "e03486bbc6e6ee9c1f82c2746dbe34088a2cf5a789637ada59a5e0771d75aa7d",
+      "after_sha256": "3c3ea856204fd924dbecbbb8c99b449edce4a088c944935233aad88d256193e9",
+      "bytes": 4806733
+    },
+    {
+      "file": "modelsrc/female_02/gestapo/fix05_hair_hat2.smd",
+      "before_sha256": "81c451e2b9140cf2ffd62e8445e5ea1483bfe4c4ef5a4f92cdad1c014a1b5c8f",
+      "after_sha256": "8e39ad1808e01818568c747570efc959e9b54fb00732b3ba898bf6b6f87a5d4e",
+      "bytes": 4806977
+    },
+    {
+      "file": "modelsrc/female_02/gestapo/fix05_hair_hat3.smd",
+      "before_sha256": "422da4c894f579d991e9b3f0791307e969c3299e2a23b15a7e6639dca03fc795",
+      "after_sha256": "1ee165c20077d966d1cb958ba93bfac040af5fb66f81afb6e30558bbeaabbb97",
+      "bytes": 4807405
+    },
+    {
+      "file": "modelsrc/female_02/gestapo/hat_beret.smd",
+      "before_sha256": "49e41ac485690af28e9a295fc28e830e790b7c6b4bd3a95a8ec1afd12a8f64e5",
+      "after_sha256": "ca7d227ef553111683e8b970752b2ba627bc5cf8039f3d039700d4b1e1dfdb77",
+      "bytes": 1159160
+    },
+    {
+      "file": "modelsrc/female_02/gestapo/hat_beret_hair.smd",
+      "before_sha256": "fc87baa8808adda5b8c6ac434c6f4772b3ad1a078ff2324d153b825c790b58a5",
+      "after_sha256": "303da2c04c6aaf14e13e29ed77dd0ec78171e86cb4e3fde8aa4c4abef3eda028",
+      "bytes": 1159126
+    },
+    {
+      "file": "modelsrc/female_02/gestapo/hat_cap.smd",
+      "before_sha256": "0dacf96ce7602047e3ed57928467d02d4722de09878d2fd67699acbc84cafe9e",
+      "after_sha256": "b0dbb6f7d31a05094ca425cfa879ce2cb4539cbbdf43a1cbcb679b1bd73bba8b",
+      "bytes": 6567602
+    },
+    {
+      "file": "modelsrc/female_02/gestapo/hat_cap_hair.smd",
+      "before_sha256": "ed3c39410a32a3ddd41534c77bc4fab3505a55b6d3be3ac1bcfb289a79e564df",
+      "after_sha256": "3df48715c8dec56e5efb8bccf688a77671830dc43cfa561f4d91ddd231c841fa",
+      "bytes": 6567442
+    },
+    {
+      "file": "modelsrc/female_02/gestapo/hat_peaked.smd",
+      "before_sha256": "26fd940fbc1666fe1d5efbfb25f7198097031ed936cc591d8065cb94c99aec12",
+      "after_sha256": "e7a2b6f0b36b286c64c8ce38ee118150a4e03b66f568ce6bf2e1b05716b282d6",
+      "bytes": 4675984
+    },
+    {
+      "file": "modelsrc/female_02/gestapo/hat_peaked_hair.smd",
+      "before_sha256": "f51cd86498c8a6cfd582acda2ac349d5bee9ecf067e681d40c9ae68b6024053d",
+      "after_sha256": "c35a5c21cce66e38d3527894b2afe8ba27a124b50958ffd31ce8cfe04f53a349",
+      "bytes": 4675945
+    },
+    {
+      "file": "modelsrc/female_02/komitet/fix05_hair_hat1.smd",
+      "before_sha256": "e03486bbc6e6ee9c1f82c2746dbe34088a2cf5a789637ada59a5e0771d75aa7d",
+      "after_sha256": "3c3ea856204fd924dbecbbb8c99b449edce4a088c944935233aad88d256193e9",
+      "bytes": 4806733
+    },
+    {
+      "file": "modelsrc/female_02/komitet/fix05_hair_hat2.smd",
+      "before_sha256": "81c451e2b9140cf2ffd62e8445e5ea1483bfe4c4ef5a4f92cdad1c014a1b5c8f",
+      "after_sha256": "8e39ad1808e01818568c747570efc959e9b54fb00732b3ba898bf6b6f87a5d4e",
+      "bytes": 4806977
+    },
+    {
+      "file": "modelsrc/female_02/komitet/fix05_hair_hat3.smd",
+      "before_sha256": "422da4c894f579d991e9b3f0791307e969c3299e2a23b15a7e6639dca03fc795",
+      "after_sha256": "1ee165c20077d966d1cb958ba93bfac040af5fb66f81afb6e30558bbeaabbb97",
+      "bytes": 4807405
+    },
+    {
+      "file": "modelsrc/female_02/komitet/hat_beret.smd",
+      "before_sha256": "49e41ac485690af28e9a295fc28e830e790b7c6b4bd3a95a8ec1afd12a8f64e5",
+      "after_sha256": "ca7d227ef553111683e8b970752b2ba627bc5cf8039f3d039700d4b1e1dfdb77",
+      "bytes": 1159160
+    },
+    {
+      "file": "modelsrc/female_02/komitet/hat_beret_hair.smd",
+      "before_sha256": "fc87baa8808adda5b8c6ac434c6f4772b3ad1a078ff2324d153b825c790b58a5",
+      "after_sha256": "303da2c04c6aaf14e13e29ed77dd0ec78171e86cb4e3fde8aa4c4abef3eda028",
+      "bytes": 1159126
+    },
+    {
+      "file": "modelsrc/female_02/komitet/hat_cap.smd",
+      "before_sha256": "0dacf96ce7602047e3ed57928467d02d4722de09878d2fd67699acbc84cafe9e",
+      "after_sha256": "b0dbb6f7d31a05094ca425cfa879ce2cb4539cbbdf43a1cbcb679b1bd73bba8b",
+      "bytes": 6567602
+    },
+    {
+      "file": "modelsrc/female_02/komitet/hat_cap_hair.smd",
+      "before_sha256": "ed3c39410a32a3ddd41534c77bc4fab3505a55b6d3be3ac1bcfb289a79e564df",
+      "after_sha256": "3df48715c8dec56e5efb8bccf688a77671830dc43cfa561f4d91ddd231c841fa",
+      "bytes": 6567442
+    },
+    {
+      "file": "modelsrc/female_02/komitet/hat_peaked.smd",
+      "before_sha256": "26fd940fbc1666fe1d5efbfb25f7198097031ed936cc591d8065cb94c99aec12",
+      "after_sha256": "e7a2b6f0b36b286c64c8ce38ee118150a4e03b66f568ce6bf2e1b05716b282d6",
+      "bytes": 4675984
+    },
+    {
+      "file": "modelsrc/female_02/komitet/hat_peaked_hair.smd",
+      "before_sha256": "f51cd86498c8a6cfd582acda2ac349d5bee9ecf067e681d40c9ae68b6024053d",
+      "after_sha256": "c35a5c21cce66e38d3527894b2afe8ba27a124b50958ffd31ce8cfe04f53a349",
+      "bytes": 4675945
+    },
+    {
+      "file": "modelsrc/female_02/orpo/fix05_hair_hat1.smd",
+      "before_sha256": "e03486bbc6e6ee9c1f82c2746dbe34088a2cf5a789637ada59a5e0771d75aa7d",
+      "after_sha256": "3c3ea856204fd924dbecbbb8c99b449edce4a088c944935233aad88d256193e9",
+      "bytes": 4806733
+    },
+    {
+      "file": "modelsrc/female_02/orpo/fix05_hair_hat2.smd",
+      "before_sha256": "81c451e2b9140cf2ffd62e8445e5ea1483bfe4c4ef5a4f92cdad1c014a1b5c8f",
+      "after_sha256": "8e39ad1808e01818568c747570efc959e9b54fb00732b3ba898bf6b6f87a5d4e",
+      "bytes": 4806977
+    },
+    {
+      "file": "modelsrc/female_02/orpo/fix05_hair_hat3.smd",
+      "before_sha256": "422da4c894f579d991e9b3f0791307e969c3299e2a23b15a7e6639dca03fc795",
+      "after_sha256": "1ee165c20077d966d1cb958ba93bfac040af5fb66f81afb6e30558bbeaabbb97",
+      "bytes": 4807405
+    },
+    {
+      "file": "modelsrc/female_02/orpo/hat_beret.smd",
+      "before_sha256": "f13a56347694d49239080653e353401468e1e9b1f07e1993578e3ca069028a40",
+      "after_sha256": "8b5fc84799a17ec721b4dfd1ec22964568df3fa642388f7ab52dcaa4c6612c76",
+      "bytes": 1162574
+    },
+    {
+      "file": "modelsrc/female_02/orpo/hat_beret_hair.smd",
+      "before_sha256": "0ae71b96a5a23d405244450d25ddc89a47905b1d05464d0df004557bc2078552",
+      "after_sha256": "741a2e62e6130783e5edfa5b33cbba42d11d048aaeefefccedf74baeeb9b7ac8",
+      "bytes": 1162540
+    },
+    {
+      "file": "modelsrc/female_02/orpo/hat_cap.smd",
+      "before_sha256": "ac117ff78291e3d4a4e7acf753b959d9d3321ea28f6d57c09dad3d5ba494aa2b",
+      "after_sha256": "10f89ae012d112f06e5af9238cfc9eb9c274b369f1ac0758a75577c938c215da",
+      "bytes": 6582006
+    },
+    {
+      "file": "modelsrc/female_02/orpo/hat_cap_hair.smd",
+      "before_sha256": "67b0b75e18a9257be826615e8fe0671fb90857f173bf126f042c1073c627804d",
+      "after_sha256": "6b1d7ef73465ffdc510621f4496f14e6f667cc24f4f67c034f4dbe27c3436755",
+      "bytes": 6581846
+    },
+    {
+      "file": "modelsrc/female_02/orpo/hat_peaked.smd",
+      "before_sha256": "4c8ae2b13d77ee6cf0ddb00bafa42829b56cf03d062caa0ae5e393ec5231040d",
+      "after_sha256": "5ae6bcd660b904cacf8e2fa8038626031bb22250bc86c4d7c9d5a48d1712ebf9",
+      "bytes": 4679614
+    },
+    {
+      "file": "modelsrc/female_02/orpo/hat_peaked_hair.smd",
+      "before_sha256": "4e271c2e7861995ab602e8f1fe73039ff253ffe8cbce7df757cea69d6a7e6125",
+      "after_sha256": "05435c5dadd3268ab98aa0a6e1190ff5f1e1efbdfc073c450f31676f6f6816a5",
+      "bytes": 4679575
+    },
+    {
+      "file": "modelsrc/female_02/party/fix05_hair_hat1.smd",
+      "before_sha256": "7e47f2a8ea03d93b5cf63c5d23f297cdb1377a88a577e3c8b97759e02d9db91c",
+      "after_sha256": "06fb6cd682bf1e35eba5ad71de6520c200d9eb7b6ea863ee09cb11a51591177e",
+      "bytes": 4806733
+    },
+    {
+      "file": "modelsrc/female_02/party/fix05_hair_hat2.smd",
+      "before_sha256": "81c451e2b9140cf2ffd62e8445e5ea1483bfe4c4ef5a4f92cdad1c014a1b5c8f",
+      "after_sha256": "8e39ad1808e01818568c747570efc959e9b54fb00732b3ba898bf6b6f87a5d4e",
+      "bytes": 4806977
+    },
+    {
+      "file": "modelsrc/female_02/party/fix05_hair_hat3.smd",
+      "before_sha256": "422da4c894f579d991e9b3f0791307e969c3299e2a23b15a7e6639dca03fc795",
+      "after_sha256": "1ee165c20077d966d1cb958ba93bfac040af5fb66f81afb6e30558bbeaabbb97",
+      "bytes": 4807405
+    },
+    {
+      "file": "modelsrc/female_02/party/hat_beret.smd",
+      "before_sha256": "f41856db1c85dce972b7eb56418e7966ce8afecd55883746373c0da52421ebef",
+      "after_sha256": "ec95dac717f49288b3f2c7cd86b5996d61061bd2b2fc7f0e9527dfab9fae7899",
+      "bytes": 1176230
+    },
+    {
+      "file": "modelsrc/female_02/party/hat_beret_hair.smd",
+      "before_sha256": "e98a7317804745f89e808ddc48714c774976856ee5804fe8ca08545505d4e000",
+      "after_sha256": "581ca5840f7cdc682b0e1a56ca066a15c07d4ac1ab9803c40fcabee421e12f42",
+      "bytes": 1176196
+    },
+    {
+      "file": "modelsrc/female_02/party/hat_cap.smd",
+      "before_sha256": "2588abd67b0acde6804bc4d31df5bf41414d95803084676dc47869655f916f5d",
+      "after_sha256": "aa02b2af8e7945d8f0f838f9d04318bf0ca0e78bbe0f31737382049ee547f7e1",
+      "bytes": 6639622
+    },
+    {
+      "file": "modelsrc/female_02/party/hat_cap_hair.smd",
+      "before_sha256": "a28a8daa31738c858d02e0d77bb18d4280337bdba29ea9630fe1f70d60820525",
+      "after_sha256": "29d0027e4a7f53c228636c4e2e397adffa4c4cce1a307e169618bd8d661a373e",
+      "bytes": 6639462
+    },
+    {
+      "file": "modelsrc/female_02/party/hat_peaked.smd",
+      "before_sha256": "5de6e1ccead305ad26e24b06845ec6346d635e4b457347b59da51afc174c8161",
+      "after_sha256": "589a984a380cffaf563bb01f6c7ddf8ebf7509334c659d1dc83c4639983369b2",
+      "bytes": 7363326
+    },
+    {
+      "file": "modelsrc/female_02/party/hat_peaked_hair.smd",
+      "before_sha256": "12ad4bfa9fe012de8c9ff703cbc5d11d0143e6b9d6746d3709545c76e3cb1281",
+      "after_sha256": "5b0da7ac5fbb1d59d45abc0edfa2ecdaba0d35a44194d2bcea70c34e06575769",
+      "bytes": 7363371
+    },
+    {
+      "file": "modelsrc/female_03/army/fix05_hair_hat1.smd",
+      "before_sha256": "75add694aa3dbfa075205b99220b4ca837e043bcaf2cfebb2fa8c588b97d7c4e",
+      "after_sha256": "76bfa4aad4c1f391987874dd2cf4c50c1074c487f0280b2da5f7bef21da7268b",
+      "bytes": 2842624
+    },
+    {
+      "file": "modelsrc/female_03/army/fix05_hair_hat2.smd",
+      "before_sha256": "f235a8498c2130d836aa937b5d63e115d94f6efbb4351b7c5d22cf9308bcc895",
+      "after_sha256": "97d0abb08cf1550be9cafa36f47be2946cd298154c0246c04d282f6b6bf82990",
+      "bytes": 2842512
+    },
+    {
+      "file": "modelsrc/female_03/army/fix05_hair_hat3.smd",
+      "before_sha256": "ff486f5a9cceffbce1fd3ba0ff2f4741a96abbeff0935257dadcb518c6a004cd",
+      "after_sha256": "c7a433523d094cc1ded577e0f835ecd669e9d151dac50a2bc574646d50648e98",
+      "bytes": 2842640
+    },
+    {
+      "file": "modelsrc/female_03/army/hat_beret.smd",
+      "before_sha256": "1d44c512b6e97d56c9ac8bfd14684b66816160559f442954116b941163c2c4b9",
+      "after_sha256": "e1b47c79b1a5db83ef1fbb7976d33fdf366f0808147a119f9fea4bc539310f9f",
+      "bytes": 1176471
+    },
+    {
+      "file": "modelsrc/female_03/army/hat_beret_hair.smd",
+      "before_sha256": "0f2a2530a0c0441882c7995a2e63c0442c841b103bd9852cebeac6db6d8496b1",
+      "after_sha256": "3df7d418abb6153282dd6adde04e1a4a6609c2b8604a2517c969ad31511733ad",
+      "bytes": 1176445
+    },
+    {
+      "file": "modelsrc/female_03/army/hat_cap.smd",
+      "before_sha256": "13b0c83e1339703664f8836bcad72b270c354ec691bc4c8b04b3aebe329c2ebb",
+      "after_sha256": "cd76d2eac90ce91464750b1ff84da5497f821a297bb040cc5a29d9a2867af41a",
+      "bytes": 6640656
+    },
+    {
+      "file": "modelsrc/female_03/army/hat_cap_hair.smd",
+      "before_sha256": "1b910c8afc4aaa5655c3c38ea787de1d7b917609b87a9a5c674595312b903149",
+      "after_sha256": "4f04956c53082b8a5a0250d38676de3ba0d270b26b2a406d1bc6046c793790a9",
+      "bytes": 6640524
+    },
+    {
+      "file": "modelsrc/female_03/army/hat_peaked.smd",
+      "before_sha256": "6f8c785999fe0e2b6e93a3d3ecda7c552131e877c3c367cb08e105cc57c3189f",
+      "after_sha256": "832c69e793aa2ebb948f848227ebd0b83ba8a4e24d69e491c220c5e6dab21ea8",
+      "bytes": 4696333
+    },
+    {
+      "file": "modelsrc/female_03/army/hat_peaked_hair.smd",
+      "before_sha256": "aaa1525c06b7b1e68c4427f10b029ce71b4f79c99835288120975aeabfe16889",
+      "after_sha256": "d8be8be55e2f17ca3afec86f4fcbb43d9a5e35d9787ebbc8d72f3c8d58b646f7",
+      "bytes": 4696328
+    },
+    {
+      "file": "modelsrc/female_03/fg/fix05_hair_hat1.smd",
+      "before_sha256": "75add694aa3dbfa075205b99220b4ca837e043bcaf2cfebb2fa8c588b97d7c4e",
+      "after_sha256": "76bfa4aad4c1f391987874dd2cf4c50c1074c487f0280b2da5f7bef21da7268b",
+      "bytes": 2842624
+    },
+    {
+      "file": "modelsrc/female_03/fg/fix05_hair_hat2.smd",
+      "before_sha256": "f235a8498c2130d836aa937b5d63e115d94f6efbb4351b7c5d22cf9308bcc895",
+      "after_sha256": "97d0abb08cf1550be9cafa36f47be2946cd298154c0246c04d282f6b6bf82990",
+      "bytes": 2842512
+    },
+    {
+      "file": "modelsrc/female_03/fg/fix05_hair_hat3.smd",
+      "before_sha256": "ff486f5a9cceffbce1fd3ba0ff2f4741a96abbeff0935257dadcb518c6a004cd",
+      "after_sha256": "c7a433523d094cc1ded577e0f835ecd669e9d151dac50a2bc574646d50648e98",
+      "bytes": 2842640
+    },
+    {
+      "file": "modelsrc/female_03/fg/hat_beret.smd",
+      "before_sha256": "554cb165cbab10c4798b515ceaff2f3e112a8b3d1a35619cdf3250f73e192095",
+      "after_sha256": "4e5eb6ea0b1b68990b6f0558de1cbcfa4392ba1a9bbea7af24aeeb1a27bc227f",
+      "bytes": 1155987
+    },
+    {
+      "file": "modelsrc/female_03/fg/hat_beret_hair.smd",
+      "before_sha256": "2649056fa50f646bc7ba691809f9dbfeffd6d26ac1710b95d2ae556543cee3ed",
+      "after_sha256": "36be26015f1680de4028ac43fcc4b8fc808d10e13a064120421e85dcf80e110c",
+      "bytes": 1155961
+    },
+    {
+      "file": "modelsrc/female_03/fg/hat_cap.smd",
+      "before_sha256": "c96f16b1b5034768dafdb4f474ac08b9b7592c953b7274a130aa1a8ae8366f8f",
+      "after_sha256": "a99e348aee6f3874c5e8dc82e202c7e7e48ff70323a8a1941b02453c5fc57b69",
+      "bytes": 6554232
+    },
+    {
+      "file": "modelsrc/female_03/fg/hat_cap_hair.smd",
+      "before_sha256": "78641b083623c0498c82dd514ccd12184f35484a62e8d6288395761d4f61a718",
+      "after_sha256": "671b23fcdd01eec2e82c6292349ec83e8b666c1a4715dbe6cd93de86be9774cb",
+      "bytes": 6554100
+    },
+    {
+      "file": "modelsrc/female_03/fg/hat_peaked.smd",
+      "before_sha256": "77b13349200bf63792abf52cd1284854f3782109aefca430220553f391895964",
+      "after_sha256": "5f9c26f12f689b782a5e2835b46b7a6797d79bc8c21659a1b8f191285cda1766",
+      "bytes": 4674553
+    },
+    {
+      "file": "modelsrc/female_03/fg/hat_peaked_hair.smd",
+      "before_sha256": "729bca9460ab57163683d9fe62501b2ca5f08adf5ad5c60fd1795519650bea48",
+      "after_sha256": "c7d066378d7a81ed6643663dbff9b2656392f944d5720cf1156b2ffeae35bc45",
+      "bytes": 4674548
+    },
+    {
+      "file": "modelsrc/female_03/gestapo/fix05_hair_hat1.smd",
+      "before_sha256": "75add694aa3dbfa075205b99220b4ca837e043bcaf2cfebb2fa8c588b97d7c4e",
+      "after_sha256": "76bfa4aad4c1f391987874dd2cf4c50c1074c487f0280b2da5f7bef21da7268b",
+      "bytes": 2842624
+    },
+    {
+      "file": "modelsrc/female_03/gestapo/fix05_hair_hat2.smd",
+      "before_sha256": "f235a8498c2130d836aa937b5d63e115d94f6efbb4351b7c5d22cf9308bcc895",
+      "after_sha256": "97d0abb08cf1550be9cafa36f47be2946cd298154c0246c04d282f6b6bf82990",
+      "bytes": 2842512
+    },
+    {
+      "file": "modelsrc/female_03/gestapo/fix05_hair_hat3.smd",
+      "before_sha256": "ff486f5a9cceffbce1fd3ba0ff2f4741a96abbeff0935257dadcb518c6a004cd",
+      "after_sha256": "c7a433523d094cc1ded577e0f835ecd669e9d151dac50a2bc574646d50648e98",
+      "bytes": 2842640
+    },
+    {
+      "file": "modelsrc/female_03/gestapo/hat_beret.smd",
+      "before_sha256": "c796d94982ad78508cfc1bf6736adc48fb29c7f3516fe085ccdfa091c39044e7",
+      "after_sha256": "c1f6e7be4293cd90db786b0145b05f7a30f4b68493d3f530522a2772ef4f772d",
+      "bytes": 1159401
+    },
+    {
+      "file": "modelsrc/female_03/gestapo/hat_beret_hair.smd",
+      "before_sha256": "da02e6d0a3a277dc2130dc792f0384c217ac841cd5663a69fdc33a577dca76da",
+      "after_sha256": "6ee3c4e0abd0cdad882ae8c9ee7f53ae3c816b4de036c03edab4b0cbcadfc50a",
+      "bytes": 1159375
+    },
+    {
+      "file": "modelsrc/female_03/gestapo/hat_cap.smd",
+      "before_sha256": "b9adc16d29bafcb8c4ae826ad213d98ea4a39e9852ace9b9ec5a00084967fced",
+      "after_sha256": "6948985fab16d3916ee3fb3db1528ba6a824af5e76b6265b89db5cbbda05640a",
+      "bytes": 6568636
+    },
+    {
+      "file": "modelsrc/female_03/gestapo/hat_cap_hair.smd",
+      "before_sha256": "18f70f86aafaba6d6b0778ce7fa34a2dc5dd5c03c77f737764d0d9c5c51eea1b",
+      "after_sha256": "bb8a5f728a895ad05d73750e0ae37af61ba5f7e2b6abd2d87996f63da8508d8a",
+      "bytes": 6568504
+    },
+    {
+      "file": "modelsrc/female_03/gestapo/hat_peaked.smd",
+      "before_sha256": "1628bb83747719b06ac396cad925dbdff50f4b884376f4aca2b21fa3970e37ed",
+      "after_sha256": "8c9bb78d246e305b1b1f42c76b71c8196f92066737b63e77c80b0560b890ce04",
+      "bytes": 4678183
+    },
+    {
+      "file": "modelsrc/female_03/gestapo/hat_peaked_hair.smd",
+      "before_sha256": "1bc69a6913edac74f2c8de1c2b1300b4e3f1885dcc302a57208a87b35f34c152",
+      "after_sha256": "73cb37f0297e8e3e6dd30a5bf4d8a5fcd39364ba6783d6eb03eca23fe0deaf4d",
+      "bytes": 4678178
+    },
+    {
+      "file": "modelsrc/female_03/komitet/fix05_hair_hat1.smd",
+      "before_sha256": "75add694aa3dbfa075205b99220b4ca837e043bcaf2cfebb2fa8c588b97d7c4e",
+      "after_sha256": "76bfa4aad4c1f391987874dd2cf4c50c1074c487f0280b2da5f7bef21da7268b",
+      "bytes": 2842624
+    },
+    {
+      "file": "modelsrc/female_03/komitet/fix05_hair_hat2.smd",
+      "before_sha256": "f235a8498c2130d836aa937b5d63e115d94f6efbb4351b7c5d22cf9308bcc895",
+      "after_sha256": "97d0abb08cf1550be9cafa36f47be2946cd298154c0246c04d282f6b6bf82990",
+      "bytes": 2842512
+    },
+    {
+      "file": "modelsrc/female_03/komitet/fix05_hair_hat3.smd",
+      "before_sha256": "ff486f5a9cceffbce1fd3ba0ff2f4741a96abbeff0935257dadcb518c6a004cd",
+      "after_sha256": "c7a433523d094cc1ded577e0f835ecd669e9d151dac50a2bc574646d50648e98",
+      "bytes": 2842640
+    },
+    {
+      "file": "modelsrc/female_03/komitet/hat_beret.smd",
+      "before_sha256": "c796d94982ad78508cfc1bf6736adc48fb29c7f3516fe085ccdfa091c39044e7",
+      "after_sha256": "c1f6e7be4293cd90db786b0145b05f7a30f4b68493d3f530522a2772ef4f772d",
+      "bytes": 1159401
+    },
+    {
+      "file": "modelsrc/female_03/komitet/hat_beret_hair.smd",
+      "before_sha256": "da02e6d0a3a277dc2130dc792f0384c217ac841cd5663a69fdc33a577dca76da",
+      "after_sha256": "6ee3c4e0abd0cdad882ae8c9ee7f53ae3c816b4de036c03edab4b0cbcadfc50a",
+      "bytes": 1159375
+    },
+    {
+      "file": "modelsrc/female_03/komitet/hat_cap.smd",
+      "before_sha256": "b9adc16d29bafcb8c4ae826ad213d98ea4a39e9852ace9b9ec5a00084967fced",
+      "after_sha256": "6948985fab16d3916ee3fb3db1528ba6a824af5e76b6265b89db5cbbda05640a",
+      "bytes": 6568636
+    },
+    {
+      "file": "modelsrc/female_03/komitet/hat_cap_hair.smd",
+      "before_sha256": "18f70f86aafaba6d6b0778ce7fa34a2dc5dd5c03c77f737764d0d9c5c51eea1b",
+      "after_sha256": "bb8a5f728a895ad05d73750e0ae37af61ba5f7e2b6abd2d87996f63da8508d8a",
+      "bytes": 6568504
+    },
+    {
+      "file": "modelsrc/female_03/komitet/hat_peaked.smd",
+      "before_sha256": "1628bb83747719b06ac396cad925dbdff50f4b884376f4aca2b21fa3970e37ed",
+      "after_sha256": "8c9bb78d246e305b1b1f42c76b71c8196f92066737b63e77c80b0560b890ce04",
+      "bytes": 4678183
+    },
+    {
+      "file": "modelsrc/female_03/komitet/hat_peaked_hair.smd",
+      "before_sha256": "1bc69a6913edac74f2c8de1c2b1300b4e3f1885dcc302a57208a87b35f34c152",
+      "after_sha256": "73cb37f0297e8e3e6dd30a5bf4d8a5fcd39364ba6783d6eb03eca23fe0deaf4d",
+      "bytes": 4678178
+    },
+    {
+      "file": "modelsrc/female_03/orpo/fix05_hair_hat1.smd",
+      "before_sha256": "75add694aa3dbfa075205b99220b4ca837e043bcaf2cfebb2fa8c588b97d7c4e",
+      "after_sha256": "76bfa4aad4c1f391987874dd2cf4c50c1074c487f0280b2da5f7bef21da7268b",
+      "bytes": 2842624
+    },
+    {
+      "file": "modelsrc/female_03/orpo/fix05_hair_hat2.smd",
+      "before_sha256": "f235a8498c2130d836aa937b5d63e115d94f6efbb4351b7c5d22cf9308bcc895",
+      "after_sha256": "97d0abb08cf1550be9cafa36f47be2946cd298154c0246c04d282f6b6bf82990",
+      "bytes": 2842512
+    },
+    {
+      "file": "modelsrc/female_03/orpo/fix05_hair_hat3.smd",
+      "before_sha256": "ff486f5a9cceffbce1fd3ba0ff2f4741a96abbeff0935257dadcb518c6a004cd",
+      "after_sha256": "c7a433523d094cc1ded577e0f835ecd669e9d151dac50a2bc574646d50648e98",
+      "bytes": 2842640
+    },
+    {
+      "file": "modelsrc/female_03/orpo/hat_beret.smd",
+      "before_sha256": "8dcf990d53bcea1523e9503ce91c49b6604b8e48ece22e84e07cba69644d78cd",
+      "after_sha256": "5337a99db1fd5785643065893137e3125b8b253e897778fc8ac5e003cdf218cf",
+      "bytes": 1162815
+    },
+    {
+      "file": "modelsrc/female_03/orpo/hat_beret_hair.smd",
+      "before_sha256": "2bda8d5a96d242f787f807d0f04126ced9f2a851bc652dea7dbb2df8b9588c32",
+      "after_sha256": "5de3cd0d3db3ed50f968f58413c8e078d25ce756fd3e80f3c94762f39d1e587b",
+      "bytes": 1162789
+    },
+    {
+      "file": "modelsrc/female_03/orpo/hat_cap.smd",
+      "before_sha256": "a8d353c9f430e26115f8d17e16800a468a91074d5ee4b3bb6ffcda908458dbce",
+      "after_sha256": "1ba7fff3889d6e137822d53e1cac331e0736c00dc96169bc320b2b7f444bc972",
+      "bytes": 6583040
+    },
+    {
+      "file": "modelsrc/female_03/orpo/hat_cap_hair.smd",
+      "before_sha256": "f49a1a446f69f5b475d7a988ce61d3ea173f4c3dabeee889359ecf5dc88a4169",
+      "after_sha256": "162c9022157abcd8ae9fcc08d3c9d60f48d678816e7883d90eb122b39a4b6a06",
+      "bytes": 6582908
+    },
+    {
+      "file": "modelsrc/female_03/orpo/hat_peaked.smd",
+      "before_sha256": "e235bd357dc1ae8f5150561f6dc86144c8089298e304ad614025a0345a3530dd",
+      "after_sha256": "a59aa69aa7948ac837b9d3aea32d703b9ebc722f04b422e174cf0e8968239311",
+      "bytes": 4681813
+    },
+    {
+      "file": "modelsrc/female_03/orpo/hat_peaked_hair.smd",
+      "before_sha256": "b757ee9c7a0d1b509cb224d84027709a6e06a193d798b06683a2cc75908508c3",
+      "after_sha256": "9540875589898a5df7227a742ff3f83ad1e063a80c45e518c4e3157b4d97a8b1",
+      "bytes": 4681808
+    },
+    {
+      "file": "modelsrc/female_03/party/fix05_hair_hat1.smd",
+      "before_sha256": "261af3c00b1476ee336d94efe900392923ea8da4cca52a8f09eaa3ed7a0a4cb3",
+      "after_sha256": "24830c49a4e7023466567fa893c09f1062fef85748e43c08867be6f3e0c30e35",
+      "bytes": 2842624
+    },
+    {
+      "file": "modelsrc/female_03/party/fix05_hair_hat2.smd",
+      "before_sha256": "f235a8498c2130d836aa937b5d63e115d94f6efbb4351b7c5d22cf9308bcc895",
+      "after_sha256": "97d0abb08cf1550be9cafa36f47be2946cd298154c0246c04d282f6b6bf82990",
+      "bytes": 2842512
+    },
+    {
+      "file": "modelsrc/female_03/party/fix05_hair_hat3.smd",
+      "before_sha256": "ff486f5a9cceffbce1fd3ba0ff2f4741a96abbeff0935257dadcb518c6a004cd",
+      "after_sha256": "c7a433523d094cc1ded577e0f835ecd669e9d151dac50a2bc574646d50648e98",
+      "bytes": 2842640
+    },
+    {
+      "file": "modelsrc/female_03/party/hat_beret.smd",
+      "before_sha256": "1d1c866bd1c722ab344b4dccc8e732a98adf60d95fa47a1b8520f9bae18f7968",
+      "after_sha256": "bbf0a12674463a25d1a80935efb9f6ebbcaecded8084a9b7210f9027c86b450c",
+      "bytes": 1176471
+    },
+    {
+      "file": "modelsrc/female_03/party/hat_beret_hair.smd",
+      "before_sha256": "f21424a5dc33d9d95901a58feea5c4c1fecd8a2f8ac18fb6471cffbef2671509",
+      "after_sha256": "27bf786b7f561208ebee191abdba2be9e227f7a1160dbd5e9e50e071a6739536",
+      "bytes": 1176445
+    },
+    {
+      "file": "modelsrc/female_03/party/hat_cap.smd",
+      "before_sha256": "d1db75662dc6e56be15f4e38ebf85b9265dfa96cdc02e0ccfab04c254a147e0a",
+      "after_sha256": "eb192655e2842a2960cfeb89bbc47c491a1f1b1deb367b8b7572008c27c05f6c",
+      "bytes": 6640656
+    },
+    {
+      "file": "modelsrc/female_03/party/hat_cap_hair.smd",
+      "before_sha256": "7d61e8b4b91bab2f31d617da9033a2d041b6c30625a6ddf851d37e71f5e95ede",
+      "after_sha256": "ec190a807c538c6ab444c94b6003d860ae548be651d34d2a1a72f14a61030a11",
+      "bytes": 6640524
+    },
+    {
+      "file": "modelsrc/female_03/party/hat_peaked.smd",
+      "before_sha256": "fa00e42089b7d102cb122b76caa89ff61756e097fe710d1a8430902483dd3693",
+      "after_sha256": "d9cb38000b0bf25c5b42c0eb50ef13726227a633c1126e6bb6c6317a2284530a",
+      "bytes": 7382003
+    },
+    {
+      "file": "modelsrc/female_03/party/hat_peaked_hair.smd",
+      "before_sha256": "d4637ed1bbd2a74598594cb2c1583b7e8940502821db9dc64810d7fa1aa4e3eb",
+      "after_sha256": "90ec7d880cc7178a20d00bc1744b0564a55440c4ce2c6a4bbc693e8541a34ded",
+      "bytes": 7381932
+    },
+    {
+      "file": "modelsrc/female_04/army/fix05_hair_hat1.smd",
+      "before_sha256": "524dcd3c5ce3c3ed362818c1e6e4b92b93222a778f1a9b62ddb384d890055ddd",
+      "after_sha256": "c2e58dcc8a07f05016de48f380f8da16dd9b3fef2fbc6b1a1dec61dd0fb7339a",
+      "bytes": 2978170
+    },
+    {
+      "file": "modelsrc/female_04/army/fix05_hair_hat2.smd",
+      "before_sha256": "d5d0deeb5b40bdd9ca5ca6673e97d2f1890d4a08ce187b03e625945331a8febd",
+      "after_sha256": "b40507a10f11e5457e74161ba79b1cbf541e130db609d68807cc381b9e0068c6",
+      "bytes": 2978462
+    },
+    {
+      "file": "modelsrc/female_04/army/fix05_hair_hat3.smd",
+      "before_sha256": "f70ad31bc39d0042bc4c25df9433d65d9f25c92cd5226e77e21410c0bd367e52",
+      "after_sha256": "1a8e1d2b7300903497083daed2addf9afdb50c14986faf3e105804ac4b92a315",
+      "bytes": 2978153
+    },
+    {
+      "file": "modelsrc/female_04/army/hat_beret.smd",
+      "before_sha256": "bd0809c02ea5be6dad191a3b5d562ee454b81feb04706a23c42edbb618d630a6",
+      "after_sha256": "06f38fbbc5e75ef6edaad365548543c9a33e1347e5f78ceda7d530b0a4a9a22b",
+      "bytes": 1176266
+    },
+    {
+      "file": "modelsrc/female_04/army/hat_beret_hair.smd",
+      "before_sha256": "9b73b1986428e5f8e904424cd2d821305343ff84ee6a854cbb9c430b99fff720",
+      "after_sha256": "d0397991ef1ca7ea045ad5ed8ef991a573fa4d85009abb36b7157ce6140921c5",
+      "bytes": 1176262
+    },
+    {
+      "file": "modelsrc/female_04/army/hat_cap.smd",
+      "before_sha256": "9f3222cb6826723b1c77ca4cc198a27af96775842e467fccde3793c8160b0fca",
+      "after_sha256": "c833e8fcf95984d34419ca9887c01520b232d796faf5cec59b163ca2912bdf39",
+      "bytes": 6639177
+    },
+    {
+      "file": "modelsrc/female_04/army/hat_cap_hair.smd",
+      "before_sha256": "d6059911ab84635254e5b7dbe7fc48d0b4fb11af850e095d7dd57b0d095c0088",
+      "after_sha256": "18ccb0ef82d9e7221475e73cec3409bfcd8aeb250d2fa64830094cee65aaf5be",
+      "bytes": 6639157
+    },
+    {
+      "file": "modelsrc/female_04/army/hat_peaked.smd",
+      "before_sha256": "ca1466b32689a7ae44352be4705c364beabcd4b8668fb001681ba31db657832c",
+      "after_sha256": "f11f279791044e678d543a1ef5955818bfe9f3a4d10222e6c23bbbcd3ab9cdff",
+      "bytes": 4695196
+    },
+    {
+      "file": "modelsrc/female_04/army/hat_peaked_hair.smd",
+      "before_sha256": "6b965c6e0e35fed65078520e391ca4ef58ed224e0a8c5bc36cf96a72bc73728e",
+      "after_sha256": "569b7705b5360308046466eb9a7dcc212f09bb7d48182a4012687bbd9e0dba5c",
+      "bytes": 4695185
+    },
+    {
+      "file": "modelsrc/female_04/fg/fix05_hair_hat1.smd",
+      "before_sha256": "524dcd3c5ce3c3ed362818c1e6e4b92b93222a778f1a9b62ddb384d890055ddd",
+      "after_sha256": "c2e58dcc8a07f05016de48f380f8da16dd9b3fef2fbc6b1a1dec61dd0fb7339a",
+      "bytes": 2978170
+    },
+    {
+      "file": "modelsrc/female_04/fg/fix05_hair_hat2.smd",
+      "before_sha256": "d5d0deeb5b40bdd9ca5ca6673e97d2f1890d4a08ce187b03e625945331a8febd",
+      "after_sha256": "b40507a10f11e5457e74161ba79b1cbf541e130db609d68807cc381b9e0068c6",
+      "bytes": 2978462
+    },
+    {
+      "file": "modelsrc/female_04/fg/fix05_hair_hat3.smd",
+      "before_sha256": "f70ad31bc39d0042bc4c25df9433d65d9f25c92cd5226e77e21410c0bd367e52",
+      "after_sha256": "1a8e1d2b7300903497083daed2addf9afdb50c14986faf3e105804ac4b92a315",
+      "bytes": 2978153
+    },
+    {
+      "file": "modelsrc/female_04/fg/hat_beret.smd",
+      "before_sha256": "4dea2fd2a6fbf0626bff3449509058c39be730ef9b873735bf08ee7b804ed7d4",
+      "after_sha256": "231dbfd298f192d9bd2e8fdf7803d1dda322a25752e4a473ac45256602ea33fa",
+      "bytes": 1155782
+    },
+    {
+      "file": "modelsrc/female_04/fg/hat_beret_hair.smd",
+      "before_sha256": "b4793cd7227b34bcd8882c01aa814d971e81f9122747a37620eca1946904b5c3",
+      "after_sha256": "3abd8773453fcf98da8011519f16477a14644743f0df9ab0c50bc3ad0c827850",
+      "bytes": 1155778
+    },
+    {
+      "file": "modelsrc/female_04/fg/hat_cap.smd",
+      "before_sha256": "c73c224360d5e96fa688abe63d2cffb0b54b0cb78d3f23ed1214dc74c5e5524f",
+      "after_sha256": "5c17de65c17061e5c930915782edc6c8b82dc8ff5697e50b7138cad37f9d36e2",
+      "bytes": 6552753
+    },
+    {
+      "file": "modelsrc/female_04/fg/hat_cap_hair.smd",
+      "before_sha256": "d7e92d36ec67c406b3de30c18a87d50be1153ff225dbc833c2bead13fd75a2a9",
+      "after_sha256": "655baea93b44c0c68fb505935cdcf5fde077e2ba8cc1415edf3a6967f8369e05",
+      "bytes": 6552733
+    },
+    {
+      "file": "modelsrc/female_04/fg/hat_peaked.smd",
+      "before_sha256": "1ffd946ae34999047e34d4791bb221fbe0ce6173f61c767a2c3eca3b5482cbeb",
+      "after_sha256": "477819d0063063640e32ae965814779ff89ac39a864600450027e070a63860bf",
+      "bytes": 4673416
+    },
+    {
+      "file": "modelsrc/female_04/fg/hat_peaked_hair.smd",
+      "before_sha256": "524d0dcad42db6a64bdd4ccd33258bde3d853914dc6d59aea5286bad52842722",
+      "after_sha256": "01c5de1d68836a6adfa9fa38e988688d0fd55fb0a420e91326b7da8967509a5c",
+      "bytes": 4673405
+    },
+    {
+      "file": "modelsrc/female_04/gestapo/fix05_hair_hat1.smd",
+      "before_sha256": "524dcd3c5ce3c3ed362818c1e6e4b92b93222a778f1a9b62ddb384d890055ddd",
+      "after_sha256": "c2e58dcc8a07f05016de48f380f8da16dd9b3fef2fbc6b1a1dec61dd0fb7339a",
+      "bytes": 2978170
+    },
+    {
+      "file": "modelsrc/female_04/gestapo/fix05_hair_hat2.smd",
+      "before_sha256": "d5d0deeb5b40bdd9ca5ca6673e97d2f1890d4a08ce187b03e625945331a8febd",
+      "after_sha256": "b40507a10f11e5457e74161ba79b1cbf541e130db609d68807cc381b9e0068c6",
+      "bytes": 2978462
+    },
+    {
+      "file": "modelsrc/female_04/gestapo/fix05_hair_hat3.smd",
+      "before_sha256": "f70ad31bc39d0042bc4c25df9433d65d9f25c92cd5226e77e21410c0bd367e52",
+      "after_sha256": "1a8e1d2b7300903497083daed2addf9afdb50c14986faf3e105804ac4b92a315",
+      "bytes": 2978153
+    },
+    {
+      "file": "modelsrc/female_04/gestapo/hat_beret.smd",
+      "before_sha256": "ad750be2c8524b282b6daae51db1fcdc10b95babb939ff5c16a4bee597311e6e",
+      "after_sha256": "b04b3c913ce688762d3c429db814e05975cb32791288b60fd0b2652c96028d6f",
+      "bytes": 1159196
+    },
+    {
+      "file": "modelsrc/female_04/gestapo/hat_beret_hair.smd",
+      "before_sha256": "f49e0b88f5f630749f67a24e22f89402424c1312f8c01fc521d231d713c22fca",
+      "after_sha256": "82cb7dbcd2685da45ae672665d0a5d83ddf2bbdaa536a56b4afd4b947264a726",
+      "bytes": 1159192
+    },
+    {
+      "file": "modelsrc/female_04/gestapo/hat_cap.smd",
+      "before_sha256": "f7c9e225d972c85ac21387dc31c3b12d0fa23cecdfe0a8aada68e90475447fb1",
+      "after_sha256": "fae42b321a851f082b32e2a52663adc49e9240213fd2962c215efdcc1eb946a2",
+      "bytes": 6567157
+    },
+    {
+      "file": "modelsrc/female_04/gestapo/hat_cap_hair.smd",
+      "before_sha256": "c91b9e9e705674ea4a8988f1325c42d31163e3c53bf1fc940371768c482c68cb",
+      "after_sha256": "eaa84e30deb149a9f33890d75023b34728b44d850e92e62c2e6a4051768b5471",
+      "bytes": 6567137
+    },
+    {
+      "file": "modelsrc/female_04/gestapo/hat_peaked.smd",
+      "before_sha256": "0e8741961b956070322229adea20854fdfa4e230d1dbc216968da011b10a54cb",
+      "after_sha256": "f60b595dad759aba290fc96fbadaefbf5ed9c0c05b6208da0b04309394a5fab2",
+      "bytes": 4677046
+    },
+    {
+      "file": "modelsrc/female_04/gestapo/hat_peaked_hair.smd",
+      "before_sha256": "85076a05966948197e2d814a468ea32512d233e68b75b1e5928f79d67cbda99f",
+      "after_sha256": "766fb1713fdfd1ab89f90f73eb086387c1b2056b1dacd9b51159a8ad0843917f",
+      "bytes": 4677035
+    },
+    {
+      "file": "modelsrc/female_04/komitet/fix05_hair_hat1.smd",
+      "before_sha256": "524dcd3c5ce3c3ed362818c1e6e4b92b93222a778f1a9b62ddb384d890055ddd",
+      "after_sha256": "c2e58dcc8a07f05016de48f380f8da16dd9b3fef2fbc6b1a1dec61dd0fb7339a",
+      "bytes": 2978170
+    },
+    {
+      "file": "modelsrc/female_04/komitet/fix05_hair_hat2.smd",
+      "before_sha256": "d5d0deeb5b40bdd9ca5ca6673e97d2f1890d4a08ce187b03e625945331a8febd",
+      "after_sha256": "b40507a10f11e5457e74161ba79b1cbf541e130db609d68807cc381b9e0068c6",
+      "bytes": 2978462
+    },
+    {
+      "file": "modelsrc/female_04/komitet/fix05_hair_hat3.smd",
+      "before_sha256": "f70ad31bc39d0042bc4c25df9433d65d9f25c92cd5226e77e21410c0bd367e52",
+      "after_sha256": "1a8e1d2b7300903497083daed2addf9afdb50c14986faf3e105804ac4b92a315",
+      "bytes": 2978153
+    },
+    {
+      "file": "modelsrc/female_04/komitet/hat_beret.smd",
+      "before_sha256": "ad750be2c8524b282b6daae51db1fcdc10b95babb939ff5c16a4bee597311e6e",
+      "after_sha256": "b04b3c913ce688762d3c429db814e05975cb32791288b60fd0b2652c96028d6f",
+      "bytes": 1159196
+    },
+    {
+      "file": "modelsrc/female_04/komitet/hat_beret_hair.smd",
+      "before_sha256": "f49e0b88f5f630749f67a24e22f89402424c1312f8c01fc521d231d713c22fca",
+      "after_sha256": "82cb7dbcd2685da45ae672665d0a5d83ddf2bbdaa536a56b4afd4b947264a726",
+      "bytes": 1159192
+    },
+    {
+      "file": "modelsrc/female_04/komitet/hat_cap.smd",
+      "before_sha256": "f7c9e225d972c85ac21387dc31c3b12d0fa23cecdfe0a8aada68e90475447fb1",
+      "after_sha256": "fae42b321a851f082b32e2a52663adc49e9240213fd2962c215efdcc1eb946a2",
+      "bytes": 6567157
+    },
+    {
+      "file": "modelsrc/female_04/komitet/hat_cap_hair.smd",
+      "before_sha256": "c91b9e9e705674ea4a8988f1325c42d31163e3c53bf1fc940371768c482c68cb",
+      "after_sha256": "eaa84e30deb149a9f33890d75023b34728b44d850e92e62c2e6a4051768b5471",
+      "bytes": 6567137
+    },
+    {
+      "file": "modelsrc/female_04/komitet/hat_peaked.smd",
+      "before_sha256": "0e8741961b956070322229adea20854fdfa4e230d1dbc216968da011b10a54cb",
+      "after_sha256": "f60b595dad759aba290fc96fbadaefbf5ed9c0c05b6208da0b04309394a5fab2",
+      "bytes": 4677046
+    },
+    {
+      "file": "modelsrc/female_04/komitet/hat_peaked_hair.smd",
+      "before_sha256": "85076a05966948197e2d814a468ea32512d233e68b75b1e5928f79d67cbda99f",
+      "after_sha256": "766fb1713fdfd1ab89f90f73eb086387c1b2056b1dacd9b51159a8ad0843917f",
+      "bytes": 4677035
+    },
+    {
+      "file": "modelsrc/female_04/orpo/fix05_hair_hat1.smd",
+      "before_sha256": "524dcd3c5ce3c3ed362818c1e6e4b92b93222a778f1a9b62ddb384d890055ddd",
+      "after_sha256": "c2e58dcc8a07f05016de48f380f8da16dd9b3fef2fbc6b1a1dec61dd0fb7339a",
+      "bytes": 2978170
+    },
+    {
+      "file": "modelsrc/female_04/orpo/fix05_hair_hat2.smd",
+      "before_sha256": "d5d0deeb5b40bdd9ca5ca6673e97d2f1890d4a08ce187b03e625945331a8febd",
+      "after_sha256": "b40507a10f11e5457e74161ba79b1cbf541e130db609d68807cc381b9e0068c6",
+      "bytes": 2978462
+    },
+    {
+      "file": "modelsrc/female_04/orpo/fix05_hair_hat3.smd",
+      "before_sha256": "f70ad31bc39d0042bc4c25df9433d65d9f25c92cd5226e77e21410c0bd367e52",
+      "after_sha256": "1a8e1d2b7300903497083daed2addf9afdb50c14986faf3e105804ac4b92a315",
+      "bytes": 2978153
+    },
+    {
+      "file": "modelsrc/female_04/orpo/hat_beret.smd",
+      "before_sha256": "771a62e38b05fd034ea4551141ad080eac204abdc5dd8c68d279224740c7fbbf",
+      "after_sha256": "31ee0d60d5279e3ee6748940525276b605231210f37d4e6920a922f675af4da4",
+      "bytes": 1162610
+    },
+    {
+      "file": "modelsrc/female_04/orpo/hat_beret_hair.smd",
+      "before_sha256": "31f00011ff42f34a6a0648f12331e8154778212d34a1bfbdd392393f3e2909a7",
+      "after_sha256": "1aa049ce995badf096e00f0781ecddfc9c4f986369340696918c72d1970557ea",
+      "bytes": 1162606
+    },
+    {
+      "file": "modelsrc/female_04/orpo/hat_cap.smd",
+      "before_sha256": "a2b87527222664a0804ef9aa821b2428fbfb91fa2107fe9dfa4ec101a3a9a20e",
+      "after_sha256": "137ec204fa004cbc0dc57a5121d7abce1e46736538f090c082eaf5e503257e43",
+      "bytes": 6581561
+    },
+    {
+      "file": "modelsrc/female_04/orpo/hat_cap_hair.smd",
+      "before_sha256": "b97e8a2f463d3d5cd3de71db7c2e12909827da524ee11c063cfaa48fd5e90d2d",
+      "after_sha256": "ad4636f4230dd48e9987ddd81fc40d5b777d73a0c4db70f3d4d916086454f0b9",
+      "bytes": 6581541
+    },
+    {
+      "file": "modelsrc/female_04/orpo/hat_peaked.smd",
+      "before_sha256": "c7747fa0ee48635fcc8f812679a18e758c7b1147a3f41fc898904bd9f4339d09",
+      "after_sha256": "25d5874763415397f337aa093325e43d2a51fda8e2ca687a667cb308cf9bd7e2",
+      "bytes": 4680676
+    },
+    {
+      "file": "modelsrc/female_04/orpo/hat_peaked_hair.smd",
+      "before_sha256": "1785a48b381059ecc5a5a45585740121e5a36b209e03dcbdef1c14af1a221954",
+      "after_sha256": "484d7ff5f7ba2217368d5603f7f69b8a5a18f2856ba3f353e2ab552a0bb629e1",
+      "bytes": 4680665
+    },
+    {
+      "file": "modelsrc/female_04/party/fix05_hair_hat1.smd",
+      "before_sha256": "4ce492d64328dea5382fbc42533d3e8b520d50cf5876ead660150322c60bb1cf",
+      "after_sha256": "0487859ce29c1b9a4262d481c2df35b88528b2b07e822548b4205ea6b2f629b9",
+      "bytes": 2978170
+    },
+    {
+      "file": "modelsrc/female_04/party/fix05_hair_hat2.smd",
+      "before_sha256": "d5d0deeb5b40bdd9ca5ca6673e97d2f1890d4a08ce187b03e625945331a8febd",
+      "after_sha256": "b40507a10f11e5457e74161ba79b1cbf541e130db609d68807cc381b9e0068c6",
+      "bytes": 2978462
+    },
+    {
+      "file": "modelsrc/female_04/party/fix05_hair_hat3.smd",
+      "before_sha256": "f70ad31bc39d0042bc4c25df9433d65d9f25c92cd5226e77e21410c0bd367e52",
+      "after_sha256": "1a8e1d2b7300903497083daed2addf9afdb50c14986faf3e105804ac4b92a315",
+      "bytes": 2978153
+    },
+    {
+      "file": "modelsrc/female_04/party/hat_beret.smd",
+      "before_sha256": "41a1fdc470a6e4e3d053fdc8d4a6821564451f5701666a52c437d39bc9d6a39f",
+      "after_sha256": "465950e711dc9eea9fb9d5f7991f911e5c305d33f44fbdfc8f409ebdad9581c5",
+      "bytes": 1176266
+    },
+    {
+      "file": "modelsrc/female_04/party/hat_beret_hair.smd",
+      "before_sha256": "127a6a50082c2922611810e7588ff30c9b70f622f251ad7cf6deca6c117d6505",
+      "after_sha256": "9542706545b9a1f8bf0b5b09397f2cc1dceeda7122b4b9ff5f09d77e25917e8b",
+      "bytes": 1176262
+    },
+    {
+      "file": "modelsrc/female_04/party/hat_cap.smd",
+      "before_sha256": "bdfeb039ba4111e8a6ae21d0a86d5e33177e6cf93290a89cfdda9aaf0a3f03b9",
+      "after_sha256": "c823e19367411d29704d5ccd2f4ba5ac080b37242797f090e7dca0e3e6dd055d",
+      "bytes": 6639177
+    },
+    {
+      "file": "modelsrc/female_04/party/hat_cap_hair.smd",
+      "before_sha256": "3bc8ebb4e69370674cef5dc8adc48c005ecbbd5389fb14562c22d7a75e13f107",
+      "after_sha256": "690632746d66714362b9d740c8917987ba46750139508c282ba23957032cc582",
+      "bytes": 6639157
+    },
+    {
+      "file": "modelsrc/female_04/party/hat_peaked.smd",
+      "before_sha256": "20404e8f535566c9a90ca89a2061567ae87dc21e8b2f48dd0575112b98d43b90",
+      "after_sha256": "2ffff277abbf52653186480c44514b348952fa9e9502595131c1d0fde89b292d",
+      "bytes": 7373188
+    },
+    {
+      "file": "modelsrc/female_04/party/hat_peaked_hair.smd",
+      "before_sha256": "beb061a5808a29f9b9b32a5e364943b879978452bfc2918eb09c373159ab5a52",
+      "after_sha256": "62d601c8cbd08f4734a56d14ab10a4f33be0ffffa9b49f15d660387d2ffc7a8b",
+      "bytes": 7373099
+    },
+    {
+      "file": "modelsrc/female_06/army/hat_beret.smd",
+      "before_sha256": "06491caf7e13a535f4e3a8dacaa908a1d336c0154264ed38c6e25201787f8a85",
+      "after_sha256": "d59f3d28bfb69c373128a60f4cb268eb802872dfc1b7f3ab05cea7af94cc6c6b",
+      "bytes": 1176174
+    },
+    {
+      "file": "modelsrc/female_06/army/hat_beret_hair.smd",
+      "before_sha256": "06491caf7e13a535f4e3a8dacaa908a1d336c0154264ed38c6e25201787f8a85",
+      "after_sha256": "d59f3d28bfb69c373128a60f4cb268eb802872dfc1b7f3ab05cea7af94cc6c6b",
+      "bytes": 1176174
+    },
+    {
+      "file": "modelsrc/female_06/army/hat_cap.smd",
+      "before_sha256": "879acf9459e18ff3008e87c4e63ddc07a7e4996158682c3063c914e305c11c48",
+      "after_sha256": "43800bdf6bdcf02fc1a704f114e1c13b62ed68c175a2ed48dca07a2c0f3c63b4",
+      "bytes": 6640176
+    },
+    {
+      "file": "modelsrc/female_06/army/hat_cap_hair.smd",
+      "before_sha256": "879acf9459e18ff3008e87c4e63ddc07a7e4996158682c3063c914e305c11c48",
+      "after_sha256": "43800bdf6bdcf02fc1a704f114e1c13b62ed68c175a2ed48dca07a2c0f3c63b4",
+      "bytes": 6640176
+    },
+    {
+      "file": "modelsrc/female_06/army/hat_peaked.smd",
+      "before_sha256": "9b7ddf27686032028bd27cea9176e76845279456468ef227b2520ca67915bf10",
+      "after_sha256": "33972529964b1688dcf3b33d22b97f6cc76b2abbd03e7227347171682ad3cd37",
+      "bytes": 4694540
+    },
+    {
+      "file": "modelsrc/female_06/army/hat_peaked_hair.smd",
+      "before_sha256": "9b7ddf27686032028bd27cea9176e76845279456468ef227b2520ca67915bf10",
+      "after_sha256": "33972529964b1688dcf3b33d22b97f6cc76b2abbd03e7227347171682ad3cd37",
+      "bytes": 4694540
+    },
+    {
+      "file": "modelsrc/female_06/fg/hat_beret.smd",
+      "before_sha256": "e09b6a1029265f177c6822c480a50ef6344807bec299b9fed696dc3ff5b5ce7c",
+      "after_sha256": "5d9dcde8aabe6d9a02c850fe98b222feb7c14c71ad7311ffce1a0dd3d9c70ef5",
+      "bytes": 1155690
+    },
+    {
+      "file": "modelsrc/female_06/fg/hat_beret_hair.smd",
+      "before_sha256": "e09b6a1029265f177c6822c480a50ef6344807bec299b9fed696dc3ff5b5ce7c",
+      "after_sha256": "5d9dcde8aabe6d9a02c850fe98b222feb7c14c71ad7311ffce1a0dd3d9c70ef5",
+      "bytes": 1155690
+    },
+    {
+      "file": "modelsrc/female_06/fg/hat_cap.smd",
+      "before_sha256": "85c2610069da3314499b194170baa3f03419664ad3d9226f8be042d6d1cbc206",
+      "after_sha256": "135fcc7afd7edc1c2b51e9980620e9a03aafc75ea5da9f7b98187014c084367c",
+      "bytes": 6553752
+    },
+    {
+      "file": "modelsrc/female_06/fg/hat_cap_hair.smd",
+      "before_sha256": "85c2610069da3314499b194170baa3f03419664ad3d9226f8be042d6d1cbc206",
+      "after_sha256": "135fcc7afd7edc1c2b51e9980620e9a03aafc75ea5da9f7b98187014c084367c",
+      "bytes": 6553752
+    },
+    {
+      "file": "modelsrc/female_06/fg/hat_peaked.smd",
+      "before_sha256": "89d491cd7b389c604dab6212643e3a1dae59272a3dca2ac9345042319ee6489c",
+      "after_sha256": "922d4d479f05a109b926e5aba7a7dc749e4d694867b2dcae3c2506586b858061",
+      "bytes": 4672760
+    },
+    {
+      "file": "modelsrc/female_06/fg/hat_peaked_hair.smd",
+      "before_sha256": "89d491cd7b389c604dab6212643e3a1dae59272a3dca2ac9345042319ee6489c",
+      "after_sha256": "922d4d479f05a109b926e5aba7a7dc749e4d694867b2dcae3c2506586b858061",
+      "bytes": 4672760
+    },
+    {
+      "file": "modelsrc/female_06/gestapo/hat_beret.smd",
+      "before_sha256": "16f8b62524ae0cd19143665acd0facf155ff67408a7ad9975765aa4e3ef624e0",
+      "after_sha256": "7afb11d6d2155d0880c022cef58491a5f78dc0d72a281ddfa768c7b42467f460",
+      "bytes": 1159104
+    },
+    {
+      "file": "modelsrc/female_06/gestapo/hat_beret_hair.smd",
+      "before_sha256": "16f8b62524ae0cd19143665acd0facf155ff67408a7ad9975765aa4e3ef624e0",
+      "after_sha256": "7afb11d6d2155d0880c022cef58491a5f78dc0d72a281ddfa768c7b42467f460",
+      "bytes": 1159104
+    },
+    {
+      "file": "modelsrc/female_06/gestapo/hat_cap.smd",
+      "before_sha256": "8cf70ea580a0de98382aa6857b52ef8c083cd65c3ef3a6ffb32b9ef7572375ba",
+      "after_sha256": "4098de2989f62395e7bac1dc3214e21048a20977df6da3fc37301163057bcc6c",
+      "bytes": 6568156
+    },
+    {
+      "file": "modelsrc/female_06/gestapo/hat_cap_hair.smd",
+      "before_sha256": "8cf70ea580a0de98382aa6857b52ef8c083cd65c3ef3a6ffb32b9ef7572375ba",
+      "after_sha256": "4098de2989f62395e7bac1dc3214e21048a20977df6da3fc37301163057bcc6c",
+      "bytes": 6568156
+    },
+    {
+      "file": "modelsrc/female_06/gestapo/hat_peaked.smd",
+      "before_sha256": "b63d6f4fc9b1e75fe8519b9f83b449bc6b652d9ef3e242c9deb69eb2d729ffb1",
+      "after_sha256": "309a6c4aae355e94c786d65f011cbf0071a74a94b8e14fc858fa87bbb9f5a13e",
+      "bytes": 4676390
+    },
+    {
+      "file": "modelsrc/female_06/gestapo/hat_peaked_hair.smd",
+      "before_sha256": "b63d6f4fc9b1e75fe8519b9f83b449bc6b652d9ef3e242c9deb69eb2d729ffb1",
+      "after_sha256": "309a6c4aae355e94c786d65f011cbf0071a74a94b8e14fc858fa87bbb9f5a13e",
+      "bytes": 4676390
+    },
+    {
+      "file": "modelsrc/female_06/komitet/hat_beret.smd",
+      "before_sha256": "16f8b62524ae0cd19143665acd0facf155ff67408a7ad9975765aa4e3ef624e0",
+      "after_sha256": "7afb11d6d2155d0880c022cef58491a5f78dc0d72a281ddfa768c7b42467f460",
+      "bytes": 1159104
+    },
+    {
+      "file": "modelsrc/female_06/komitet/hat_beret_hair.smd",
+      "before_sha256": "16f8b62524ae0cd19143665acd0facf155ff67408a7ad9975765aa4e3ef624e0",
+      "after_sha256": "7afb11d6d2155d0880c022cef58491a5f78dc0d72a281ddfa768c7b42467f460",
+      "bytes": 1159104
+    },
+    {
+      "file": "modelsrc/female_06/komitet/hat_cap.smd",
+      "before_sha256": "8cf70ea580a0de98382aa6857b52ef8c083cd65c3ef3a6ffb32b9ef7572375ba",
+      "after_sha256": "4098de2989f62395e7bac1dc3214e21048a20977df6da3fc37301163057bcc6c",
+      "bytes": 6568156
+    },
+    {
+      "file": "modelsrc/female_06/komitet/hat_cap_hair.smd",
+      "before_sha256": "8cf70ea580a0de98382aa6857b52ef8c083cd65c3ef3a6ffb32b9ef7572375ba",
+      "after_sha256": "4098de2989f62395e7bac1dc3214e21048a20977df6da3fc37301163057bcc6c",
+      "bytes": 6568156
+    },
+    {
+      "file": "modelsrc/female_06/komitet/hat_peaked.smd",
+      "before_sha256": "b63d6f4fc9b1e75fe8519b9f83b449bc6b652d9ef3e242c9deb69eb2d729ffb1",
+      "after_sha256": "309a6c4aae355e94c786d65f011cbf0071a74a94b8e14fc858fa87bbb9f5a13e",
+      "bytes": 4676390
+    },
+    {
+      "file": "modelsrc/female_06/komitet/hat_peaked_hair.smd",
+      "before_sha256": "b63d6f4fc9b1e75fe8519b9f83b449bc6b652d9ef3e242c9deb69eb2d729ffb1",
+      "after_sha256": "309a6c4aae355e94c786d65f011cbf0071a74a94b8e14fc858fa87bbb9f5a13e",
+      "bytes": 4676390
+    },
+    {
+      "file": "modelsrc/female_06/orpo/hat_beret.smd",
+      "before_sha256": "059448b30ee66fc0df09fe252d38661acb6bc80b6a7e28a3c1db62ae8f59c23a",
+      "after_sha256": "9a0da78f74f397f235b532e082821943a532bf9313b39162ec1b6a3b4a2b7624",
+      "bytes": 1162518
+    },
+    {
+      "file": "modelsrc/female_06/orpo/hat_beret_hair.smd",
+      "before_sha256": "059448b30ee66fc0df09fe252d38661acb6bc80b6a7e28a3c1db62ae8f59c23a",
+      "after_sha256": "9a0da78f74f397f235b532e082821943a532bf9313b39162ec1b6a3b4a2b7624",
+      "bytes": 1162518
+    },
+    {
+      "file": "modelsrc/female_06/orpo/hat_cap.smd",
+      "before_sha256": "f68b844f95f874240759b7d0d6e66030b80a293c06629189149c874e2fc2e1ee",
+      "after_sha256": "206e9d646f216d48e62daa6368d4291c3da34aaef7af2307bf553d154e8e3b7e",
+      "bytes": 6582560
+    },
+    {
+      "file": "modelsrc/female_06/orpo/hat_cap_hair.smd",
+      "before_sha256": "f68b844f95f874240759b7d0d6e66030b80a293c06629189149c874e2fc2e1ee",
+      "after_sha256": "206e9d646f216d48e62daa6368d4291c3da34aaef7af2307bf553d154e8e3b7e",
+      "bytes": 6582560
+    },
+    {
+      "file": "modelsrc/female_06/orpo/hat_peaked.smd",
+      "before_sha256": "426d0e7edbf0755139d51e44fa13b32aa726980f9c01e67855410adb982ca541",
+      "after_sha256": "f10df137463ce36be85386fe384dc1fe6686da74f198bea65262cb5e1436ffcf",
+      "bytes": 4680020
+    },
+    {
+      "file": "modelsrc/female_06/orpo/hat_peaked_hair.smd",
+      "before_sha256": "426d0e7edbf0755139d51e44fa13b32aa726980f9c01e67855410adb982ca541",
+      "after_sha256": "f10df137463ce36be85386fe384dc1fe6686da74f198bea65262cb5e1436ffcf",
+      "bytes": 4680020
+    },
+    {
+      "file": "modelsrc/female_06/party/hat_beret.smd",
+      "before_sha256": "bad9a96e32e2a97d7c01c0d9cceb2a51347e064aeb34d2a39f4f0e75494fac77",
+      "after_sha256": "496cb1cbfeb4fe48155b0b5ce8eb006a2ead9f93c0e2fbf2d5d6f764167e4b0c",
+      "bytes": 1176174
+    },
+    {
+      "file": "modelsrc/female_06/party/hat_beret_hair.smd",
+      "before_sha256": "bad9a96e32e2a97d7c01c0d9cceb2a51347e064aeb34d2a39f4f0e75494fac77",
+      "after_sha256": "496cb1cbfeb4fe48155b0b5ce8eb006a2ead9f93c0e2fbf2d5d6f764167e4b0c",
+      "bytes": 1176174
+    },
+    {
+      "file": "modelsrc/female_06/party/hat_cap.smd",
+      "before_sha256": "63fcab29811f53abb42dc5c22193b2be45900428031725d86822c7dcc2f9bbe0",
+      "after_sha256": "82d51da8404d6a093842695736f96f2d8d8a96739367e70bef61522332bd8967",
+      "bytes": 6640176
+    },
+    {
+      "file": "modelsrc/female_06/party/hat_cap_hair.smd",
+      "before_sha256": "63fcab29811f53abb42dc5c22193b2be45900428031725d86822c7dcc2f9bbe0",
+      "after_sha256": "82d51da8404d6a093842695736f96f2d8d8a96739367e70bef61522332bd8967",
+      "bytes": 6640176
+    },
+    {
+      "file": "modelsrc/female_06/party/hat_peaked.smd",
+      "before_sha256": "68a40ea6ab978d31c2e11a55e7fb28ba78af81271e36b6f0fdb8f5619eae3c90",
+      "after_sha256": "5dcdd1993c0ca56bb7a45fb3c859014795102e28b681aa05b5d9e3478d2b09fc",
+      "bytes": 7369978
+    },
+    {
+      "file": "modelsrc/female_06/party/hat_peaked_hair.smd",
+      "before_sha256": "68a40ea6ab978d31c2e11a55e7fb28ba78af81271e36b6f0fdb8f5619eae3c90",
+      "after_sha256": "5dcdd1993c0ca56bb7a45fb3c859014795102e28b681aa05b5d9e3478d2b09fc",
+      "bytes": 7369978
+    },
+    {
+      "file": "modelsrc/female_07/army/hat_beret.smd",
+      "before_sha256": "a7de759d352ec1fa3860fe6d5a0ed643e71920cb0e1ad61536ffe438cf030622",
+      "after_sha256": "4f8619d709d47978a87014d71e1fe31e2cbcde4e001fd2a23ebf8af4a8ea575f",
+      "bytes": 1175867
+    },
+    {
+      "file": "modelsrc/female_07/army/hat_beret_hair.smd",
+      "before_sha256": "a7de759d352ec1fa3860fe6d5a0ed643e71920cb0e1ad61536ffe438cf030622",
+      "after_sha256": "4f8619d709d47978a87014d71e1fe31e2cbcde4e001fd2a23ebf8af4a8ea575f",
+      "bytes": 1175867
+    },
+    {
+      "file": "modelsrc/female_07/army/hat_cap.smd",
+      "before_sha256": "72afcf2ce205bc68994358dcb524fe3fe2b314bb1a4ff02a5a01c735ef748e74",
+      "after_sha256": "f728e005cd1ccc1d0b4024a725fc16c1a30735c6b4f10570a01ca5f65d60b6d8",
+      "bytes": 6637892
+    },
+    {
+      "file": "modelsrc/female_07/army/hat_cap_hair.smd",
+      "before_sha256": "72afcf2ce205bc68994358dcb524fe3fe2b314bb1a4ff02a5a01c735ef748e74",
+      "after_sha256": "f728e005cd1ccc1d0b4024a725fc16c1a30735c6b4f10570a01ca5f65d60b6d8",
+      "bytes": 6637892
+    },
+    {
+      "file": "modelsrc/female_07/army/hat_peaked.smd",
+      "before_sha256": "7f99d55e311c5585abb9c39e473a100afec135718457d5fe0b5a074c19219d1c",
+      "after_sha256": "3bbd424134ccee23557b7b8479273d6bc278b6aa8f679ae7dafb1b10a1474ef3",
+      "bytes": 4693318
+    },
+    {
+      "file": "modelsrc/female_07/army/hat_peaked_hair.smd",
+      "before_sha256": "7f99d55e311c5585abb9c39e473a100afec135718457d5fe0b5a074c19219d1c",
+      "after_sha256": "3bbd424134ccee23557b7b8479273d6bc278b6aa8f679ae7dafb1b10a1474ef3",
+      "bytes": 4693318
+    },
+    {
+      "file": "modelsrc/female_07/fg/hat_beret.smd",
+      "before_sha256": "816c81a3e4319666c942c85db09c5d955859d605bd3a26b0f305b669cc82d307",
+      "after_sha256": "2a29d7dbdce85daca89d434b5fed39f3d9a48b00b2c98d4574a5da0c452b3c0e",
+      "bytes": 1155383
+    },
+    {
+      "file": "modelsrc/female_07/fg/hat_beret_hair.smd",
+      "before_sha256": "816c81a3e4319666c942c85db09c5d955859d605bd3a26b0f305b669cc82d307",
+      "after_sha256": "2a29d7dbdce85daca89d434b5fed39f3d9a48b00b2c98d4574a5da0c452b3c0e",
+      "bytes": 1155383
+    },
+    {
+      "file": "modelsrc/female_07/fg/hat_cap.smd",
+      "before_sha256": "d7ec94f2aa1564e685204bf96a599320a49b03280920302ec6aa1a3e4f52c2a3",
+      "after_sha256": "611e3bcd64f73a08d81389bbc1d0f97e65d7b78e513ab586edb9aeccd2971ce0",
+      "bytes": 6551468
+    },
+    {
+      "file": "modelsrc/female_07/fg/hat_cap_hair.smd",
+      "before_sha256": "d7ec94f2aa1564e685204bf96a599320a49b03280920302ec6aa1a3e4f52c2a3",
+      "after_sha256": "611e3bcd64f73a08d81389bbc1d0f97e65d7b78e513ab586edb9aeccd2971ce0",
+      "bytes": 6551468
+    },
+    {
+      "file": "modelsrc/female_07/fg/hat_peaked.smd",
+      "before_sha256": "281d85875401abef83cc0a44dc4c77bdde2081209d0da962c967f61aee6466b7",
+      "after_sha256": "25bd6f3e2eb0240ebd9fba0972fb83514cc1f06f01a47f1ce81812c87b3d8bcf",
+      "bytes": 4671538
+    },
+    {
+      "file": "modelsrc/female_07/fg/hat_peaked_hair.smd",
+      "before_sha256": "281d85875401abef83cc0a44dc4c77bdde2081209d0da962c967f61aee6466b7",
+      "after_sha256": "25bd6f3e2eb0240ebd9fba0972fb83514cc1f06f01a47f1ce81812c87b3d8bcf",
+      "bytes": 4671538
+    },
+    {
+      "file": "modelsrc/female_07/gestapo/hat_beret.smd",
+      "before_sha256": "c5115d3aa468fe543d87acbc476476a423a40fa0c1c696d8b82544a97cbc16dc",
+      "after_sha256": "c965b65fd352e6d675f571c0edffa4ca3722f962093f561ba1d92749424d41fd",
+      "bytes": 1158797
+    },
+    {
+      "file": "modelsrc/female_07/gestapo/hat_beret_hair.smd",
+      "before_sha256": "c5115d3aa468fe543d87acbc476476a423a40fa0c1c696d8b82544a97cbc16dc",
+      "after_sha256": "c965b65fd352e6d675f571c0edffa4ca3722f962093f561ba1d92749424d41fd",
+      "bytes": 1158797
+    },
+    {
+      "file": "modelsrc/female_07/gestapo/hat_cap.smd",
+      "before_sha256": "07dfe780b211293e7eb5587eff3df2236c68eb6c5ddc13d088186105acadec0a",
+      "after_sha256": "15268d7c59663e1d487719cb444202d1218f45e8ad4e109fd38ae969aa231e1c",
+      "bytes": 6565872
+    },
+    {
+      "file": "modelsrc/female_07/gestapo/hat_cap_hair.smd",
+      "before_sha256": "07dfe780b211293e7eb5587eff3df2236c68eb6c5ddc13d088186105acadec0a",
+      "after_sha256": "15268d7c59663e1d487719cb444202d1218f45e8ad4e109fd38ae969aa231e1c",
+      "bytes": 6565872
+    },
+    {
+      "file": "modelsrc/female_07/gestapo/hat_peaked.smd",
+      "before_sha256": "a2120be79c1905cfe23bf98eac860173f6603b10d1ea22b82cde65ad0d93c9a3",
+      "after_sha256": "2c4c444a675f01334e8b37c751cc8b7a4d990bc2696ee1daab6db2375302190f",
+      "bytes": 4675168
+    },
+    {
+      "file": "modelsrc/female_07/gestapo/hat_peaked_hair.smd",
+      "before_sha256": "a2120be79c1905cfe23bf98eac860173f6603b10d1ea22b82cde65ad0d93c9a3",
+      "after_sha256": "2c4c444a675f01334e8b37c751cc8b7a4d990bc2696ee1daab6db2375302190f",
+      "bytes": 4675168
+    },
+    {
+      "file": "modelsrc/female_07/komitet/hat_beret.smd",
+      "before_sha256": "c5115d3aa468fe543d87acbc476476a423a40fa0c1c696d8b82544a97cbc16dc",
+      "after_sha256": "c965b65fd352e6d675f571c0edffa4ca3722f962093f561ba1d92749424d41fd",
+      "bytes": 1158797
+    },
+    {
+      "file": "modelsrc/female_07/komitet/hat_beret_hair.smd",
+      "before_sha256": "c5115d3aa468fe543d87acbc476476a423a40fa0c1c696d8b82544a97cbc16dc",
+      "after_sha256": "c965b65fd352e6d675f571c0edffa4ca3722f962093f561ba1d92749424d41fd",
+      "bytes": 1158797
+    },
+    {
+      "file": "modelsrc/female_07/komitet/hat_cap.smd",
+      "before_sha256": "07dfe780b211293e7eb5587eff3df2236c68eb6c5ddc13d088186105acadec0a",
+      "after_sha256": "15268d7c59663e1d487719cb444202d1218f45e8ad4e109fd38ae969aa231e1c",
+      "bytes": 6565872
+    },
+    {
+      "file": "modelsrc/female_07/komitet/hat_cap_hair.smd",
+      "before_sha256": "07dfe780b211293e7eb5587eff3df2236c68eb6c5ddc13d088186105acadec0a",
+      "after_sha256": "15268d7c59663e1d487719cb444202d1218f45e8ad4e109fd38ae969aa231e1c",
+      "bytes": 6565872
+    },
+    {
+      "file": "modelsrc/female_07/komitet/hat_peaked.smd",
+      "before_sha256": "a2120be79c1905cfe23bf98eac860173f6603b10d1ea22b82cde65ad0d93c9a3",
+      "after_sha256": "2c4c444a675f01334e8b37c751cc8b7a4d990bc2696ee1daab6db2375302190f",
+      "bytes": 4675168
+    },
+    {
+      "file": "modelsrc/female_07/komitet/hat_peaked_hair.smd",
+      "before_sha256": "a2120be79c1905cfe23bf98eac860173f6603b10d1ea22b82cde65ad0d93c9a3",
+      "after_sha256": "2c4c444a675f01334e8b37c751cc8b7a4d990bc2696ee1daab6db2375302190f",
+      "bytes": 4675168
+    },
+    {
+      "file": "modelsrc/female_07/orpo/hat_beret.smd",
+      "before_sha256": "f426f587d552a7507c53b8037f61617b277bf7d16d93a698ec392c9fd9300527",
+      "after_sha256": "ac4bed05ce0f20a28affeacea8b13f5289e36ad0d61ec3212ca13c276cf97f48",
+      "bytes": 1162211
+    },
+    {
+      "file": "modelsrc/female_07/orpo/hat_beret_hair.smd",
+      "before_sha256": "f426f587d552a7507c53b8037f61617b277bf7d16d93a698ec392c9fd9300527",
+      "after_sha256": "ac4bed05ce0f20a28affeacea8b13f5289e36ad0d61ec3212ca13c276cf97f48",
+      "bytes": 1162211
+    },
+    {
+      "file": "modelsrc/female_07/orpo/hat_cap.smd",
+      "before_sha256": "58e66b765346907aeaa106f4eaaa53cf6b375a145009c0622f2dc18e3352eeb1",
+      "after_sha256": "0b03d1e4f22cf60ebbcf00ca89e440c1a9aa585665778f70f8b667e7ef99055b",
+      "bytes": 6580276
+    },
+    {
+      "file": "modelsrc/female_07/orpo/hat_cap_hair.smd",
+      "before_sha256": "58e66b765346907aeaa106f4eaaa53cf6b375a145009c0622f2dc18e3352eeb1",
+      "after_sha256": "0b03d1e4f22cf60ebbcf00ca89e440c1a9aa585665778f70f8b667e7ef99055b",
+      "bytes": 6580276
+    },
+    {
+      "file": "modelsrc/female_07/orpo/hat_peaked.smd",
+      "before_sha256": "9662bb656010f0914370955478d6cf11491077c1ed462cfa2eeaa9e24e69fe1b",
+      "after_sha256": "ba43375ba770a227a14795a104ae968525fc4783b159d3c6b2a30adf01a8f001",
+      "bytes": 4678798
+    },
+    {
+      "file": "modelsrc/female_07/orpo/hat_peaked_hair.smd",
+      "before_sha256": "9662bb656010f0914370955478d6cf11491077c1ed462cfa2eeaa9e24e69fe1b",
+      "after_sha256": "ba43375ba770a227a14795a104ae968525fc4783b159d3c6b2a30adf01a8f001",
+      "bytes": 4678798
+    },
+    {
+      "file": "modelsrc/female_07/party/hat_beret.smd",
+      "before_sha256": "e6b298452322dacb575d1460e67ee0eaab02f984f3ab1d2929be20e2f27c0c0a",
+      "after_sha256": "38403efe66c2588b0f5f28b07168c7fba7dfbda7bef5e81d10b57b06c57b9def",
+      "bytes": 1175867
+    },
+    {
+      "file": "modelsrc/female_07/party/hat_beret_hair.smd",
+      "before_sha256": "e6b298452322dacb575d1460e67ee0eaab02f984f3ab1d2929be20e2f27c0c0a",
+      "after_sha256": "38403efe66c2588b0f5f28b07168c7fba7dfbda7bef5e81d10b57b06c57b9def",
+      "bytes": 1175867
+    },
+    {
+      "file": "modelsrc/female_07/party/hat_cap.smd",
+      "before_sha256": "81e89b99e7d892cd97ac62a8ad8ff3cf3c7ed8b32809b05004736032c75797ce",
+      "after_sha256": "d00b4b25282bf21f5595be45268e54e6f5da9420a3a3d8e4f1405d59f46fc46d",
+      "bytes": 6637892
+    },
+    {
+      "file": "modelsrc/female_07/party/hat_cap_hair.smd",
+      "before_sha256": "81e89b99e7d892cd97ac62a8ad8ff3cf3c7ed8b32809b05004736032c75797ce",
+      "after_sha256": "d00b4b25282bf21f5595be45268e54e6f5da9420a3a3d8e4f1405d59f46fc46d",
+      "bytes": 6637892
+    },
+    {
+      "file": "modelsrc/female_07/party/hat_peaked.smd",
+      "before_sha256": "10d5eca3fd14474e68f82bde45d52af2f982988fa7cee5189811c8e9ecbb7ccc",
+      "after_sha256": "a266912d0242ce32bd29bee15a2e2d70a2690aaadc5eb4db97eabe69f436eab4",
+      "bytes": 7369420
+    },
+    {
+      "file": "modelsrc/female_07/party/hat_peaked_hair.smd",
+      "before_sha256": "10d5eca3fd14474e68f82bde45d52af2f982988fa7cee5189811c8e9ecbb7ccc",
+      "after_sha256": "a266912d0242ce32bd29bee15a2e2d70a2690aaadc5eb4db97eabe69f436eab4",
+      "bytes": 7369420
+    },
+    {
+      "file": "modelsrc/female_fang/army/fix05_hair_hat1.smd",
+      "before_sha256": "c073ab93ada5ed37f86aad0282502423710fce631a6923f636bd615052bda4e2",
+      "after_sha256": "c60b0c4d85967622b6cb1f9f72903b5f6a10246d8e5f08779228966360e4024d",
+      "bytes": 5865646
+    },
+    {
+      "file": "modelsrc/female_fang/army/fix05_hair_hat2.smd",
+      "before_sha256": "fbe64881be323f1333cf0b2178558e64034d94232304a233e740e3409f5e4731",
+      "after_sha256": "b26301e0336dbf94e520686a512b8f056eb470f91272352b976d1dcf6ff92ee8",
+      "bytes": 5865298
+    },
+    {
+      "file": "modelsrc/female_fang/army/fix05_hair_hat3.smd",
+      "before_sha256": "15340f565466f55eaa83ed36156b86e419d3ffcee4389bf28be814541e7ff76f",
+      "after_sha256": "1fe4d30fd94b198491806dc8c26e1ab76d5f6b98dd1adcfbaa8145b369b44672",
+      "bytes": 5865683
+    },
+    {
+      "file": "modelsrc/female_fang/army/hat_beret.smd",
+      "before_sha256": "848e5bcf2ae92841e7706b1ff750db177d351c54ea60436856694b50424dcb70",
+      "after_sha256": "63106da933f103d7fb8d578ded1c77e9021a319cefc65de4a700078a03190a05",
+      "bytes": 1175815
+    },
+    {
+      "file": "modelsrc/female_fang/army/hat_beret_hair.smd",
+      "before_sha256": "c992158b462d495980238fe2911173cf1fd32e173159840b1cb46d3086445907",
+      "after_sha256": "f05285641267ca73e4f2be6ee0e8caba4b622fc58a9ca6b5770071d2b380de8c",
+      "bytes": 1175807
+    },
+    {
+      "file": "modelsrc/female_fang/army/hat_cap.smd",
+      "before_sha256": "99f20b5eb56f0bfe7b7a304b254ef35b36136c614a75ce7e19db8ea793d64516",
+      "after_sha256": "1a75c2aa4c57e5a00c7e0e8c44b5e02feb70eee0754ec7ebc810cfd08921f81d",
+      "bytes": 6636919
+    },
+    {
+      "file": "modelsrc/female_fang/army/hat_cap_hair.smd",
+      "before_sha256": "bbe71d2ae413ba3c2c0ce5bf1fb50efbef13679957ed568dca87d698c21dc373",
+      "after_sha256": "7fa623126323e3dd4305650a695d13c159d6f39304680e348fb930492784dee8",
+      "bytes": 6636875
+    },
+    {
+      "file": "modelsrc/female_fang/army/hat_peaked.smd",
+      "before_sha256": "537813a399532bef5d0075e71f6d15fb3bd3de8618130b1f2e23e6f7310828b2",
+      "after_sha256": "6a2630b8d343cef8272e3cfdb8efd82001ee0d27bc6c702b6b0ecbca4edc2dbe",
+      "bytes": 4693446
+    },
+    {
+      "file": "modelsrc/female_fang/army/hat_peaked_hair.smd",
+      "before_sha256": "9b1d4f2adcb036050d3614844522dec17e5139e8310c1a13ebab41ca94b00601",
+      "after_sha256": "ceb2405575e99a38666e4e3a140f53d36bdba86feb9f7aa842aa2cece30436a0",
+      "bytes": 4693446
+    },
+    {
+      "file": "modelsrc/female_fang/fg/fix05_hair_hat1.smd",
+      "before_sha256": "c073ab93ada5ed37f86aad0282502423710fce631a6923f636bd615052bda4e2",
+      "after_sha256": "c60b0c4d85967622b6cb1f9f72903b5f6a10246d8e5f08779228966360e4024d",
+      "bytes": 5865646
+    },
+    {
+      "file": "modelsrc/female_fang/fg/fix05_hair_hat2.smd",
+      "before_sha256": "fbe64881be323f1333cf0b2178558e64034d94232304a233e740e3409f5e4731",
+      "after_sha256": "b26301e0336dbf94e520686a512b8f056eb470f91272352b976d1dcf6ff92ee8",
+      "bytes": 5865298
+    },
+    {
+      "file": "modelsrc/female_fang/fg/fix05_hair_hat3.smd",
+      "before_sha256": "15340f565466f55eaa83ed36156b86e419d3ffcee4389bf28be814541e7ff76f",
+      "after_sha256": "1fe4d30fd94b198491806dc8c26e1ab76d5f6b98dd1adcfbaa8145b369b44672",
+      "bytes": 5865683
+    },
+    {
+      "file": "modelsrc/female_fang/fg/hat_beret.smd",
+      "before_sha256": "fb47c9da20b505fec0d8056d2717c7548bc684ea36959abbed83c42d7841f0ed",
+      "after_sha256": "582eb87f8d567f45469fc991e30e9a17a158f7477f94c4e2a42d2741dfb6f9f7",
+      "bytes": 1155331
+    },
+    {
+      "file": "modelsrc/female_fang/fg/hat_beret_hair.smd",
+      "before_sha256": "95836c8a7a149cc2a2759673b6b2b58f31df0b59f98634941366152771c89664",
+      "after_sha256": "2ae34e3d64c151c0469820a2ba01ca2c7751c6fbba351a7661818dbe4a07c344",
+      "bytes": 1155323
+    },
+    {
+      "file": "modelsrc/female_fang/fg/hat_cap.smd",
+      "before_sha256": "e23166ea59723e3965058dbfbb7c07a693cad4f4d79f9ff5c371b05d44e8e180",
+      "after_sha256": "0f48fd24b92bcbf57635ddca7d8aa75b023a1e88af6fc57939aaabebd9d56c65",
+      "bytes": 6550495
+    },
+    {
+      "file": "modelsrc/female_fang/fg/hat_cap_hair.smd",
+      "before_sha256": "57f54e703dadb0ae99cf93b188ce53b993cb8786ed3c55998ef256321cacb161",
+      "after_sha256": "5ecf06c7a721bfd60b6836c1888217c9c6fce996c994482552b187d92643356e",
+      "bytes": 6550451
+    },
+    {
+      "file": "modelsrc/female_fang/fg/hat_peaked.smd",
+      "before_sha256": "4195f2f14361e3166b72495e5dec376c7df727a85f4899698a5bfc3869989b59",
+      "after_sha256": "8b2cca6b87157779f56f5c39d587efcafa015437bc8a893723f87f8a98d39964",
+      "bytes": 4671666
+    },
+    {
+      "file": "modelsrc/female_fang/fg/hat_peaked_hair.smd",
+      "before_sha256": "57d4806563de0e5fe8055c2cec5e96eccd2077e3e15b1bdcb4fd1a36e7204583",
+      "after_sha256": "f0ee18e0ad5fe23059df22558014aa9dfbfa2c652b76c97a511437763f190e64",
+      "bytes": 4671666
+    },
+    {
+      "file": "modelsrc/female_fang/gestapo/fix05_hair_hat1.smd",
+      "before_sha256": "c073ab93ada5ed37f86aad0282502423710fce631a6923f636bd615052bda4e2",
+      "after_sha256": "c60b0c4d85967622b6cb1f9f72903b5f6a10246d8e5f08779228966360e4024d",
+      "bytes": 5865646
+    },
+    {
+      "file": "modelsrc/female_fang/gestapo/fix05_hair_hat2.smd",
+      "before_sha256": "fbe64881be323f1333cf0b2178558e64034d94232304a233e740e3409f5e4731",
+      "after_sha256": "b26301e0336dbf94e520686a512b8f056eb470f91272352b976d1dcf6ff92ee8",
+      "bytes": 5865298
+    },
+    {
+      "file": "modelsrc/female_fang/gestapo/fix05_hair_hat3.smd",
+      "before_sha256": "15340f565466f55eaa83ed36156b86e419d3ffcee4389bf28be814541e7ff76f",
+      "after_sha256": "1fe4d30fd94b198491806dc8c26e1ab76d5f6b98dd1adcfbaa8145b369b44672",
+      "bytes": 5865683
+    },
+    {
+      "file": "modelsrc/female_fang/gestapo/hat_beret.smd",
+      "before_sha256": "534531fbbe73981546613d64fa407c95cc791c5dfc5ef8be16b2e125cc7f16a8",
+      "after_sha256": "ce27a61d0156b416c0a234599f2676611425450ae7ca037cde1145999827bd02",
+      "bytes": 1158745
+    },
+    {
+      "file": "modelsrc/female_fang/gestapo/hat_beret_hair.smd",
+      "before_sha256": "074e06800d45047a384d1a7e5011ba02d91b26c780e4880cc7abd183df992e33",
+      "after_sha256": "c2e7453d726ad1bf06fd39eed86eaf8d35703cf65735b4e3ca4599dddec0d70d",
+      "bytes": 1158737
+    },
+    {
+      "file": "modelsrc/female_fang/gestapo/hat_cap.smd",
+      "before_sha256": "37d890e2bb894f140640d0d9af9900e29c3d2100ee3e70fda20833ef1b828363",
+      "after_sha256": "ea5447918457f5b38b14b583a5cef527c24d648414891380716b7a0b97d3d85a",
+      "bytes": 6564899
+    },
+    {
+      "file": "modelsrc/female_fang/gestapo/hat_cap_hair.smd",
+      "before_sha256": "d662d2f3b7e62292124fc191999fd16e386663ccb5bcb923a7e1ac1ad97ee33c",
+      "after_sha256": "906ab8b781d2ba2eb4cb66525c5a26ceca29eb04fd32f3be979a6da31730c0fd",
+      "bytes": 6564855
+    },
+    {
+      "file": "modelsrc/female_fang/gestapo/hat_peaked.smd",
+      "before_sha256": "545aa05cb2144899c1239a9ba624b01f5ca7fe6ad0d35e19fb9d50cc89e8d858",
+      "after_sha256": "9a89d90d86c3c9c37f0720b35fb8c7bb0229064ad07006f73f01102d6e42bf2b",
+      "bytes": 4675296
+    },
+    {
+      "file": "modelsrc/female_fang/gestapo/hat_peaked_hair.smd",
+      "before_sha256": "4cbae76b884f4d6d1c7ee15b46f23b9b11a4583dda83161ac11df6983389e0cc",
+      "after_sha256": "cd959210693f50dd8edb8f6115047253938ef6dcd879ee5350b6313fac701206",
+      "bytes": 4675296
+    },
+    {
+      "file": "modelsrc/female_fang/komitet/fix05_hair_hat1.smd",
+      "before_sha256": "c073ab93ada5ed37f86aad0282502423710fce631a6923f636bd615052bda4e2",
+      "after_sha256": "c60b0c4d85967622b6cb1f9f72903b5f6a10246d8e5f08779228966360e4024d",
+      "bytes": 5865646
+    },
+    {
+      "file": "modelsrc/female_fang/komitet/fix05_hair_hat2.smd",
+      "before_sha256": "fbe64881be323f1333cf0b2178558e64034d94232304a233e740e3409f5e4731",
+      "after_sha256": "b26301e0336dbf94e520686a512b8f056eb470f91272352b976d1dcf6ff92ee8",
+      "bytes": 5865298
+    },
+    {
+      "file": "modelsrc/female_fang/komitet/fix05_hair_hat3.smd",
+      "before_sha256": "15340f565466f55eaa83ed36156b86e419d3ffcee4389bf28be814541e7ff76f",
+      "after_sha256": "1fe4d30fd94b198491806dc8c26e1ab76d5f6b98dd1adcfbaa8145b369b44672",
+      "bytes": 5865683
+    },
+    {
+      "file": "modelsrc/female_fang/komitet/hat_beret.smd",
+      "before_sha256": "534531fbbe73981546613d64fa407c95cc791c5dfc5ef8be16b2e125cc7f16a8",
+      "after_sha256": "ce27a61d0156b416c0a234599f2676611425450ae7ca037cde1145999827bd02",
+      "bytes": 1158745
+    },
+    {
+      "file": "modelsrc/female_fang/komitet/hat_beret_hair.smd",
+      "before_sha256": "074e06800d45047a384d1a7e5011ba02d91b26c780e4880cc7abd183df992e33",
+      "after_sha256": "c2e7453d726ad1bf06fd39eed86eaf8d35703cf65735b4e3ca4599dddec0d70d",
+      "bytes": 1158737
+    },
+    {
+      "file": "modelsrc/female_fang/komitet/hat_cap.smd",
+      "before_sha256": "37d890e2bb894f140640d0d9af9900e29c3d2100ee3e70fda20833ef1b828363",
+      "after_sha256": "ea5447918457f5b38b14b583a5cef527c24d648414891380716b7a0b97d3d85a",
+      "bytes": 6564899
+    },
+    {
+      "file": "modelsrc/female_fang/komitet/hat_cap_hair.smd",
+      "before_sha256": "d662d2f3b7e62292124fc191999fd16e386663ccb5bcb923a7e1ac1ad97ee33c",
+      "after_sha256": "906ab8b781d2ba2eb4cb66525c5a26ceca29eb04fd32f3be979a6da31730c0fd",
+      "bytes": 6564855
+    },
+    {
+      "file": "modelsrc/female_fang/komitet/hat_peaked.smd",
+      "before_sha256": "545aa05cb2144899c1239a9ba624b01f5ca7fe6ad0d35e19fb9d50cc89e8d858",
+      "after_sha256": "9a89d90d86c3c9c37f0720b35fb8c7bb0229064ad07006f73f01102d6e42bf2b",
+      "bytes": 4675296
+    },
+    {
+      "file": "modelsrc/female_fang/komitet/hat_peaked_hair.smd",
+      "before_sha256": "4cbae76b884f4d6d1c7ee15b46f23b9b11a4583dda83161ac11df6983389e0cc",
+      "after_sha256": "cd959210693f50dd8edb8f6115047253938ef6dcd879ee5350b6313fac701206",
+      "bytes": 4675296
+    },
+    {
+      "file": "modelsrc/female_fang/orpo/fix05_hair_hat1.smd",
+      "before_sha256": "c073ab93ada5ed37f86aad0282502423710fce631a6923f636bd615052bda4e2",
+      "after_sha256": "c60b0c4d85967622b6cb1f9f72903b5f6a10246d8e5f08779228966360e4024d",
+      "bytes": 5865646
+    },
+    {
+      "file": "modelsrc/female_fang/orpo/fix05_hair_hat2.smd",
+      "before_sha256": "fbe64881be323f1333cf0b2178558e64034d94232304a233e740e3409f5e4731",
+      "after_sha256": "b26301e0336dbf94e520686a512b8f056eb470f91272352b976d1dcf6ff92ee8",
+      "bytes": 5865298
+    },
+    {
+      "file": "modelsrc/female_fang/orpo/fix05_hair_hat3.smd",
+      "before_sha256": "15340f565466f55eaa83ed36156b86e419d3ffcee4389bf28be814541e7ff76f",
+      "after_sha256": "1fe4d30fd94b198491806dc8c26e1ab76d5f6b98dd1adcfbaa8145b369b44672",
+      "bytes": 5865683
+    },
+    {
+      "file": "modelsrc/female_fang/orpo/hat_beret.smd",
+      "before_sha256": "f884b6a93b1832bcf7a4abc431d023ad861795d13b7600b232c6fe4f5e197a60",
+      "after_sha256": "90fcb6ada5a71d660474e38708f3b4047d10fc97e3d1e2c7d5041bf3f8ade2fd",
+      "bytes": 1162159
+    },
+    {
+      "file": "modelsrc/female_fang/orpo/hat_beret_hair.smd",
+      "before_sha256": "e2df04d499120096cdbe114d79373bb8bf517e3c9d465a5e17b34b28c738bc78",
+      "after_sha256": "9b319b7ec23106cfe42050d017940fb8a15aca3c7bcc5f5fc28bddd666f6dcea",
+      "bytes": 1162151
+    },
+    {
+      "file": "modelsrc/female_fang/orpo/hat_cap.smd",
+      "before_sha256": "68b4f6889484867229b84cb9d4bc91c8412af9ee3a4b89c8339bf4eadaf183f4",
+      "after_sha256": "e060643d1440a4a108578742131323d658f9dcd543d4679c0aabe36bf2a2216e",
+      "bytes": 6579303
+    },
+    {
+      "file": "modelsrc/female_fang/orpo/hat_cap_hair.smd",
+      "before_sha256": "73e4f970661ebd25814068ecc0d981d811eb3cafe29547efa93da3b591d0539e",
+      "after_sha256": "76542041cb179a4f1791b9ced94856e1388c256a9bc46dce96977acd4644a5af",
+      "bytes": 6579259
+    },
+    {
+      "file": "modelsrc/female_fang/orpo/hat_peaked.smd",
+      "before_sha256": "df403399da7eb06fc32a094e98fffc44871ffb52a4d73d39d79f4882d8267ee0",
+      "after_sha256": "4972242130ac5e60f1ad2a6ef01d79b454856da66e5645c2dbd377869b32793f",
+      "bytes": 4678926
+    },
+    {
+      "file": "modelsrc/female_fang/orpo/hat_peaked_hair.smd",
+      "before_sha256": "3eab3235b9c2c15740ff95222c86981e2d570c55fb0d8f34c99515c28663db3e",
+      "after_sha256": "a7a8bf880850b8c0d4dfa909694d60171af2dad3f7e3a45f03023a464c512886",
+      "bytes": 4678926
+    },
+    {
+      "file": "modelsrc/female_fang/party/fix05_hair_hat1.smd",
+      "before_sha256": "b47004953e239d990b1a32123e8be25e9615308a2b581bfe528d2a71eb5104ef",
+      "after_sha256": "0f00984156eebc6eacf83498d4162caee978c59f25421353bf713faaf78b4e72",
+      "bytes": 5865646
+    },
+    {
+      "file": "modelsrc/female_fang/party/fix05_hair_hat2.smd",
+      "before_sha256": "fbe64881be323f1333cf0b2178558e64034d94232304a233e740e3409f5e4731",
+      "after_sha256": "b26301e0336dbf94e520686a512b8f056eb470f91272352b976d1dcf6ff92ee8",
+      "bytes": 5865298
+    },
+    {
+      "file": "modelsrc/female_fang/party/fix05_hair_hat3.smd",
+      "before_sha256": "15340f565466f55eaa83ed36156b86e419d3ffcee4389bf28be814541e7ff76f",
+      "after_sha256": "1fe4d30fd94b198491806dc8c26e1ab76d5f6b98dd1adcfbaa8145b369b44672",
+      "bytes": 5865683
+    },
+    {
+      "file": "modelsrc/female_fang/party/hat_beret.smd",
+      "before_sha256": "c2e842f11008c57d65ca844da52aeb51b7048fcb7646ce4a2667eeb8b1afc327",
+      "after_sha256": "48e51f08b9ddf699d33f2a910a4bcee1dd381684815b2c398ecb6d7031eb8075",
+      "bytes": 1175815
+    },
+    {
+      "file": "modelsrc/female_fang/party/hat_beret_hair.smd",
+      "before_sha256": "1285c2e8f03b93afe874417d708b5fa800d566b1d6fbd8db1038abd769af8a14",
+      "after_sha256": "eeb473bca7b1eda231f8298fd4e03b829ca74804687780455cfdb725d3bf7a8d",
+      "bytes": 1175807
+    },
+    {
+      "file": "modelsrc/female_fang/party/hat_cap.smd",
+      "before_sha256": "be91815a18e20e5444e3a22a3ea748a9d29fec27a28e551d813e0faadc6def9f",
+      "after_sha256": "31d3201f999e7aac4d1c93dccfbafd2c5b5637a3cb7f59b2461441026ee43e47",
+      "bytes": 6636919
+    },
+    {
+      "file": "modelsrc/female_fang/party/hat_cap_hair.smd",
+      "before_sha256": "b1467c836810acc34fbbc3eaa2c32bd5764e37eeeab20d1045971988ba1d5745",
+      "after_sha256": "d0b4146abbf43823f1634f2619d0eec4ed086f29a09885277b261034fc64071b",
+      "bytes": 6636875
+    },
+    {
+      "file": "modelsrc/female_fang/party/hat_peaked.smd",
+      "before_sha256": "da319b751b6a10c6b69920f663b6d192953645f3db1a639ad9e397dcf4092afc",
+      "after_sha256": "318f90232712e21bf8742317ae3104cfc90c1bd4f450deed34b0567790965438",
+      "bytes": 7369584
+    },
+    {
+      "file": "modelsrc/female_fang/party/hat_peaked_hair.smd",
+      "before_sha256": "c83b79040f8258bc700f956a4ca3dad6ec5d163c239c1a4291406f867d7064f6",
+      "after_sha256": "0a7a69949579d9e40da0ff2e0776385d807d75bc9fb17e79432a25323b7717fb",
+      "bytes": 7369584
+    },
+    {
+      "file": "modelsrc/female_hawke/army/fix05_hair_hat1.smd",
+      "before_sha256": "d3ea3a87b8887e0c5dc625c318c48ca46f41482d7fd0443c90ee340a98200b06",
+      "after_sha256": "c3e8934fa940706cf7f04dcc69b582ad1ac7be7bbf239bb254f3be50359d622b",
+      "bytes": 4982812
+    },
+    {
+      "file": "modelsrc/female_hawke/army/fix05_hair_hat2.smd",
+      "before_sha256": "a8577aeba359585bf467bc3e4e07606faa21feb64cb1d1f0d168a1e3f7338012",
+      "after_sha256": "fec0757622fd8a8e3fd205b2494f8c7f6c7174392e22de2ec4972f7169e087ad",
+      "bytes": 4982963
+    },
+    {
+      "file": "modelsrc/female_hawke/army/fix05_hair_hat3.smd",
+      "before_sha256": "780377b48d7f53a030092e2af0489ecaa5e0ae281fc9074b6b476f848b0ba802",
+      "after_sha256": "2a510d978b5975810c0b443e63af7eb108a4c1f9781783d3db3eb4c14bdb4abf",
+      "bytes": 4982895
+    },
+    {
+      "file": "modelsrc/female_hawke/army/hat_beret.smd",
+      "before_sha256": "929d4f595f6a67f1b3b9aacd144e2f008ff8a23cd81ed566f50e5404dc2448c6",
+      "after_sha256": "042bb41af871cb220690050af34aa674ca0c80521b205771f8c2d599d84d4551",
+      "bytes": 1175566
+    },
+    {
+      "file": "modelsrc/female_hawke/army/hat_beret_hair.smd",
+      "before_sha256": "e302ab0d3d1f9b023e1c42578b9591bb22b0b1b745e6ee7049ae16158393de8c",
+      "after_sha256": "7be90dbc0b33b4243c9e471ac0f43a8c3d36996f67fbb451972b31ee64340064",
+      "bytes": 1175554
+    },
+    {
+      "file": "modelsrc/female_hawke/army/hat_cap.smd",
+      "before_sha256": "ad303fcce1d30edc2717761fb42c8695f3ff8c7c352dcd5e32d04cde54bb430d",
+      "after_sha256": "75868443a217d32a565d8130a64a492324ce9181e5695da91023a96284e62e67",
+      "bytes": 6635072
+    },
+    {
+      "file": "modelsrc/female_hawke/army/hat_cap_hair.smd",
+      "before_sha256": "d5f2d3257da6d18b70ebc8c1805d3e9d216db06d6419fb9d554badfd4f6c25be",
+      "after_sha256": "bd22e0b7644b3eaf4a18aa7c1467c05dbe874b7731e2c91cdebc5459ea61428a",
+      "bytes": 6635072
+    },
+    {
+      "file": "modelsrc/female_hawke/army/hat_peaked.smd",
+      "before_sha256": "8b71d0137a3f9ac348f2d0b8f0770d965830415545813c2dab5727a4aa0847ad",
+      "after_sha256": "f884d069e03351b42563dd187570dec4da2f6f9668bc85897a550198530f5b55",
+      "bytes": 4692567
+    },
+    {
+      "file": "modelsrc/female_hawke/army/hat_peaked_hair.smd",
+      "before_sha256": "843d54bab7de4de90e6e61e939e35cea2c388262cd86f29f6e952d52239330a2",
+      "after_sha256": "ae3ce1a37a53fbec80f3935f9751df77fcd618ed0c0231f3e0a2fee7e08f50b2",
+      "bytes": 4692559
+    },
+    {
+      "file": "modelsrc/female_hawke/fg/fix05_hair_hat1.smd",
+      "before_sha256": "d3ea3a87b8887e0c5dc625c318c48ca46f41482d7fd0443c90ee340a98200b06",
+      "after_sha256": "c3e8934fa940706cf7f04dcc69b582ad1ac7be7bbf239bb254f3be50359d622b",
+      "bytes": 4982812
+    },
+    {
+      "file": "modelsrc/female_hawke/fg/fix05_hair_hat2.smd",
+      "before_sha256": "a8577aeba359585bf467bc3e4e07606faa21feb64cb1d1f0d168a1e3f7338012",
+      "after_sha256": "fec0757622fd8a8e3fd205b2494f8c7f6c7174392e22de2ec4972f7169e087ad",
+      "bytes": 4982963
+    },
+    {
+      "file": "modelsrc/female_hawke/fg/fix05_hair_hat3.smd",
+      "before_sha256": "780377b48d7f53a030092e2af0489ecaa5e0ae281fc9074b6b476f848b0ba802",
+      "after_sha256": "2a510d978b5975810c0b443e63af7eb108a4c1f9781783d3db3eb4c14bdb4abf",
+      "bytes": 4982895
+    },
+    {
+      "file": "modelsrc/female_hawke/fg/hat_beret.smd",
+      "before_sha256": "468f8e7716b8a547b9f07562ace87483812fb6baadce30933e305dc8af5cb589",
+      "after_sha256": "a8c6491e85c66984ef8edd822e715e45b93d12b58f5098c599c2ba16bc56264d",
+      "bytes": 1155082
+    },
+    {
+      "file": "modelsrc/female_hawke/fg/hat_beret_hair.smd",
+      "before_sha256": "21f944bae8241fa07fc381daf75c3b099fa3f801fdd6b175444e525c6a539e6e",
+      "after_sha256": "d38b14137886f81fd97e8fbc9fb7f374ecbe06de32d4934f92f84eda929cea2e",
+      "bytes": 1155070
+    },
+    {
+      "file": "modelsrc/female_hawke/fg/hat_cap.smd",
+      "before_sha256": "997cccbc00c8ed18e5a24ecbfd7ef6d5df37c592adf2c05f3ea104701c8f2ce8",
+      "after_sha256": "e32cf88ae683a97db237b2478f74a1e290f8e8a4ba18eeb08a92d05625793ef1",
+      "bytes": 6548648
+    },
+    {
+      "file": "modelsrc/female_hawke/fg/hat_cap_hair.smd",
+      "before_sha256": "f591c86654dc5f62b22c6b2e39fda01822a72461b04827707d5df599df120245",
+      "after_sha256": "74f01841f8fe51e8307aba95fce1253634eec7bc30c839ee20e88aa696a25e6b",
+      "bytes": 6548648
+    },
+    {
+      "file": "modelsrc/female_hawke/fg/hat_peaked.smd",
+      "before_sha256": "9718429508bbf9914dd6c42ef35150885baf1920ec9be4d4421f0a678c175c70",
+      "after_sha256": "48cb45d081678d7966395cf1597187fb2ca058121d0c4a3d7ae9bbd110fad431",
+      "bytes": 4670787
+    },
+    {
+      "file": "modelsrc/female_hawke/fg/hat_peaked_hair.smd",
+      "before_sha256": "e8ba226785bc8b9e6b832710027e527d8473fa9b2338b7abcab8d8be0f8e7ce6",
+      "after_sha256": "96e097350aba795980a0872b6dfad2bc02723f3bb3fc9cd00bdc45ed3109535e",
+      "bytes": 4670779
+    },
+    {
+      "file": "modelsrc/female_hawke/gestapo/fix05_hair_hat1.smd",
+      "before_sha256": "d3ea3a87b8887e0c5dc625c318c48ca46f41482d7fd0443c90ee340a98200b06",
+      "after_sha256": "c3e8934fa940706cf7f04dcc69b582ad1ac7be7bbf239bb254f3be50359d622b",
+      "bytes": 4982812
+    },
+    {
+      "file": "modelsrc/female_hawke/gestapo/fix05_hair_hat2.smd",
+      "before_sha256": "a8577aeba359585bf467bc3e4e07606faa21feb64cb1d1f0d168a1e3f7338012",
+      "after_sha256": "fec0757622fd8a8e3fd205b2494f8c7f6c7174392e22de2ec4972f7169e087ad",
+      "bytes": 4982963
+    },
+    {
+      "file": "modelsrc/female_hawke/gestapo/fix05_hair_hat3.smd",
+      "before_sha256": "780377b48d7f53a030092e2af0489ecaa5e0ae281fc9074b6b476f848b0ba802",
+      "after_sha256": "2a510d978b5975810c0b443e63af7eb108a4c1f9781783d3db3eb4c14bdb4abf",
+      "bytes": 4982895
+    },
+    {
+      "file": "modelsrc/female_hawke/gestapo/hat_beret.smd",
+      "before_sha256": "b97e7832881161fb73539835524f63e52cd31697585f5a9c471b475f6f288693",
+      "after_sha256": "b8af113ee37395c1f9fd8d7131742ccf3d599a843b3c4beab8bdf6ad958414f5",
+      "bytes": 1158496
+    },
+    {
+      "file": "modelsrc/female_hawke/gestapo/hat_beret_hair.smd",
+      "before_sha256": "3fb4c79b9309427c807cf169101c4de859879e3643c00096990aca338d8f9697",
+      "after_sha256": "5ed664ea422ae7d704f39865d3f3bdc81e3698f61d3d8586f4ea648d24acd332",
+      "bytes": 1158484
+    },
+    {
+      "file": "modelsrc/female_hawke/gestapo/hat_cap.smd",
+      "before_sha256": "0700d450fb0549dfec254aeafe5cedb18d4b5e30d249fdc5be0d3dcd2293cc81",
+      "after_sha256": "4f4224efbe303b2d4be1808a024671d8ae71530693c7dd28ca7dc08e909b366e",
+      "bytes": 6563052
+    },
+    {
+      "file": "modelsrc/female_hawke/gestapo/hat_cap_hair.smd",
+      "before_sha256": "cb165402c39cbc05e18f19815a5537858e2234a2a49687a18193bd223473766f",
+      "after_sha256": "784598ee78322ebd58c925750fd7a5858afeb7c153b3e6675ef230ee0852263f",
+      "bytes": 6563052
+    },
+    {
+      "file": "modelsrc/female_hawke/gestapo/hat_peaked.smd",
+      "before_sha256": "8870281c1265c63ce10fc6c8ec6bbffb0c727b9d432df319704c4c5c3e206b43",
+      "after_sha256": "b4a2c430d30f0a840e977bdd1a7de812511fee077dc7feaa1ab60464dd6cd289",
+      "bytes": 4674417
+    },
+    {
+      "file": "modelsrc/female_hawke/gestapo/hat_peaked_hair.smd",
+      "before_sha256": "2b3daf3e7a20a9ba685ad4adcab55f178660302db2c04731bbd5c5c756ba53ba",
+      "after_sha256": "eec8477c842803ebc8114d5857f3a83c2c090529234088b8f7d8a14dafa9b3bb",
+      "bytes": 4674409
+    },
+    {
+      "file": "modelsrc/female_hawke/komitet/fix05_hair_hat1.smd",
+      "before_sha256": "d3ea3a87b8887e0c5dc625c318c48ca46f41482d7fd0443c90ee340a98200b06",
+      "after_sha256": "c3e8934fa940706cf7f04dcc69b582ad1ac7be7bbf239bb254f3be50359d622b",
+      "bytes": 4982812
+    },
+    {
+      "file": "modelsrc/female_hawke/komitet/fix05_hair_hat2.smd",
+      "before_sha256": "a8577aeba359585bf467bc3e4e07606faa21feb64cb1d1f0d168a1e3f7338012",
+      "after_sha256": "fec0757622fd8a8e3fd205b2494f8c7f6c7174392e22de2ec4972f7169e087ad",
+      "bytes": 4982963
+    },
+    {
+      "file": "modelsrc/female_hawke/komitet/fix05_hair_hat3.smd",
+      "before_sha256": "780377b48d7f53a030092e2af0489ecaa5e0ae281fc9074b6b476f848b0ba802",
+      "after_sha256": "2a510d978b5975810c0b443e63af7eb108a4c1f9781783d3db3eb4c14bdb4abf",
+      "bytes": 4982895
+    },
+    {
+      "file": "modelsrc/female_hawke/komitet/hat_beret.smd",
+      "before_sha256": "b97e7832881161fb73539835524f63e52cd31697585f5a9c471b475f6f288693",
+      "after_sha256": "b8af113ee37395c1f9fd8d7131742ccf3d599a843b3c4beab8bdf6ad958414f5",
+      "bytes": 1158496
+    },
+    {
+      "file": "modelsrc/female_hawke/komitet/hat_beret_hair.smd",
+      "before_sha256": "3fb4c79b9309427c807cf169101c4de859879e3643c00096990aca338d8f9697",
+      "after_sha256": "5ed664ea422ae7d704f39865d3f3bdc81e3698f61d3d8586f4ea648d24acd332",
+      "bytes": 1158484
+    },
+    {
+      "file": "modelsrc/female_hawke/komitet/hat_cap.smd",
+      "before_sha256": "0700d450fb0549dfec254aeafe5cedb18d4b5e30d249fdc5be0d3dcd2293cc81",
+      "after_sha256": "4f4224efbe303b2d4be1808a024671d8ae71530693c7dd28ca7dc08e909b366e",
+      "bytes": 6563052
+    },
+    {
+      "file": "modelsrc/female_hawke/komitet/hat_cap_hair.smd",
+      "before_sha256": "cb165402c39cbc05e18f19815a5537858e2234a2a49687a18193bd223473766f",
+      "after_sha256": "784598ee78322ebd58c925750fd7a5858afeb7c153b3e6675ef230ee0852263f",
+      "bytes": 6563052
+    },
+    {
+      "file": "modelsrc/female_hawke/komitet/hat_peaked.smd",
+      "before_sha256": "8870281c1265c63ce10fc6c8ec6bbffb0c727b9d432df319704c4c5c3e206b43",
+      "after_sha256": "b4a2c430d30f0a840e977bdd1a7de812511fee077dc7feaa1ab60464dd6cd289",
+      "bytes": 4674417
+    },
+    {
+      "file": "modelsrc/female_hawke/komitet/hat_peaked_hair.smd",
+      "before_sha256": "2b3daf3e7a20a9ba685ad4adcab55f178660302db2c04731bbd5c5c756ba53ba",
+      "after_sha256": "eec8477c842803ebc8114d5857f3a83c2c090529234088b8f7d8a14dafa9b3bb",
+      "bytes": 4674409
+    },
+    {
+      "file": "modelsrc/female_hawke/orpo/fix05_hair_hat1.smd",
+      "before_sha256": "d3ea3a87b8887e0c5dc625c318c48ca46f41482d7fd0443c90ee340a98200b06",
+      "after_sha256": "c3e8934fa940706cf7f04dcc69b582ad1ac7be7bbf239bb254f3be50359d622b",
+      "bytes": 4982812
+    },
+    {
+      "file": "modelsrc/female_hawke/orpo/fix05_hair_hat2.smd",
+      "before_sha256": "a8577aeba359585bf467bc3e4e07606faa21feb64cb1d1f0d168a1e3f7338012",
+      "after_sha256": "fec0757622fd8a8e3fd205b2494f8c7f6c7174392e22de2ec4972f7169e087ad",
+      "bytes": 4982963
+    },
+    {
+      "file": "modelsrc/female_hawke/orpo/fix05_hair_hat3.smd",
+      "before_sha256": "780377b48d7f53a030092e2af0489ecaa5e0ae281fc9074b6b476f848b0ba802",
+      "after_sha256": "2a510d978b5975810c0b443e63af7eb108a4c1f9781783d3db3eb4c14bdb4abf",
+      "bytes": 4982895
+    },
+    {
+      "file": "modelsrc/female_hawke/orpo/hat_beret.smd",
+      "before_sha256": "71d07130261e4332718b7df592fc8254c297dc1c90cc7529b61eaeb27ca44ec6",
+      "after_sha256": "421cc2e2ef7a53b58048c8fed3fc0ebfea8fad3eb36568cd732ad6d1cc3e2d91",
+      "bytes": 1161910
+    },
+    {
+      "file": "modelsrc/female_hawke/orpo/hat_beret_hair.smd",
+      "before_sha256": "69e20b761598ec134192b7561fefe81546f8d8f6237c56b4eff3f80bea39a037",
+      "after_sha256": "20d7e41df22f64ce10afc3da1a6e74e850af7ca30be21d1b53903ec0efac691d",
+      "bytes": 1161898
+    },
+    {
+      "file": "modelsrc/female_hawke/orpo/hat_cap.smd",
+      "before_sha256": "cd739eadb31a30bf50b1ca810312539625cb258f4dd814a640da515f4948bdca",
+      "after_sha256": "e847a7496643163fa7c8ea11f21deadeec9ddd32a1dbc60b22ca4db1344d2d67",
+      "bytes": 6577456
+    },
+    {
+      "file": "modelsrc/female_hawke/orpo/hat_cap_hair.smd",
+      "before_sha256": "664d0f50d5ff8ebbcd2e496c6d0481c8f5c40fa17c65f829cad3ad6695456473",
+      "after_sha256": "01dfd606f64ef9210b29fff8a3ecffaeff63581478ca5aa857a4581ac065b99b",
+      "bytes": 6577456
+    },
+    {
+      "file": "modelsrc/female_hawke/orpo/hat_peaked.smd",
+      "before_sha256": "29f79bfdd54c71584a44b280afe3b6fa7438b1d409740eeea9fec59d1bc20fa1",
+      "after_sha256": "2951c659640b99c8945794009aece38d8af205ac39071df23b4a17a5f7543426",
+      "bytes": 4678047
+    },
+    {
+      "file": "modelsrc/female_hawke/orpo/hat_peaked_hair.smd",
+      "before_sha256": "48776ab11bfc4c278b1a931bf0d8ef275eb7ff29bf8471c42a56294fce586d60",
+      "after_sha256": "b77dc1cbd6ea45e099c2ae33e23fc1b6e840f0cb3a5245130c4025a09d7c3e5e",
+      "bytes": 4678039
+    },
+    {
+      "file": "modelsrc/female_hawke/party/fix05_hair_hat1.smd",
+      "before_sha256": "f7eae8f0157898787d97ea4722aad55cdb04c577e547c195a81bf5cb35dcba23",
+      "after_sha256": "7b4d1c1fe5c92fa1fba11f03932aa5d6cd6bf32f97b42ec0ce11681c688d7dfe",
+      "bytes": 4982812
+    },
+    {
+      "file": "modelsrc/female_hawke/party/fix05_hair_hat2.smd",
+      "before_sha256": "a8577aeba359585bf467bc3e4e07606faa21feb64cb1d1f0d168a1e3f7338012",
+      "after_sha256": "fec0757622fd8a8e3fd205b2494f8c7f6c7174392e22de2ec4972f7169e087ad",
+      "bytes": 4982963
+    },
+    {
+      "file": "modelsrc/female_hawke/party/fix05_hair_hat3.smd",
+      "before_sha256": "780377b48d7f53a030092e2af0489ecaa5e0ae281fc9074b6b476f848b0ba802",
+      "after_sha256": "2a510d978b5975810c0b443e63af7eb108a4c1f9781783d3db3eb4c14bdb4abf",
+      "bytes": 4982895
+    },
+    {
+      "file": "modelsrc/female_hawke/party/hat_beret.smd",
+      "before_sha256": "46c8a561fd49fb9f54c8372e7875e163c64100ec78eb65c36e7f892565b51079",
+      "after_sha256": "a5b8939a60f10c05c4e8b7d75b2d97bf69d7194a90464df47b9ba7f879696054",
+      "bytes": 1175566
+    },
+    {
+      "file": "modelsrc/female_hawke/party/hat_beret_hair.smd",
+      "before_sha256": "f82d86670dcbebf8f6626b3f2a0eeececb9ecdfe2ec339af1bea197b60577911",
+      "after_sha256": "c910388fe5d6cd7dce72a5a990e437caff8069ee491794b042290705448a7c4e",
+      "bytes": 1175554
+    },
+    {
+      "file": "modelsrc/female_hawke/party/hat_cap.smd",
+      "before_sha256": "733c66ee53e5abc528d4b957c463083ca36d7451de542c6e14bf84341306f851",
+      "after_sha256": "a5bb4dff8c2143252d40d700875c46a8ab754a3e654c08b3649aee6ba1213118",
+      "bytes": 6635072
+    },
+    {
+      "file": "modelsrc/female_hawke/party/hat_cap_hair.smd",
+      "before_sha256": "3ae42de29ce148b396f42359a6deacf9adf1ea8adba1284c3c601279f7c045f7",
+      "after_sha256": "23552e16c264a955051831cdcdd1daf2eb03ef956c1f0c722dfb792838987c86",
+      "bytes": 6635072
+    },
+    {
+      "file": "modelsrc/female_hawke/party/hat_peaked.smd",
+      "before_sha256": "cd0b06072092e1dfdf49c57996cd152aadea484db03e6b54562c6e62012c8792",
+      "after_sha256": "d5e9fae6edae6f73139539d5059c5e1cad4c4b5723692dfab3e8e56d3ad0cdc0",
+      "bytes": 7365821
+    },
+    {
+      "file": "modelsrc/female_hawke/party/hat_peaked_hair.smd",
+      "before_sha256": "5bafaf8e04ceeb553c9739344a78df1aa24fb407036f155013afa87dc561978d",
+      "after_sha256": "d4671fe89b1e55e6161536b8eb30651bfad83a51b31faad7bd9f368876ac5df3",
+      "bytes": 7365887
+    },
+    {
+      "file": "modelsrc/female_rochelle/army/hat_beret.smd",
+      "before_sha256": "7cab11636a2ae285d306b9ef26574c5f5f52146ddca672ffe96545c9056a7bce",
+      "after_sha256": "cfd40b77d5f4b5d84116c7ad9767ebb719a4498f55957184c4d53d9a0b5666fa",
+      "bytes": 1186914
+    },
+    {
+      "file": "modelsrc/female_rochelle/army/hat_beret_hair.smd",
+      "before_sha256": "7cab11636a2ae285d306b9ef26574c5f5f52146ddca672ffe96545c9056a7bce",
+      "after_sha256": "cfd40b77d5f4b5d84116c7ad9767ebb719a4498f55957184c4d53d9a0b5666fa",
+      "bytes": 1186914
+    },
+    {
+      "file": "modelsrc/female_rochelle/army/hat_cap.smd",
+      "before_sha256": "765b19b15bc8f23ac687ac48bf28aa2bd9c1324bc585c126452313a88297283f",
+      "after_sha256": "8810d866e03919994220b2c91870b95cc8ebab68ed6dd6ed4d18c1b1244d8e95",
+      "bytes": 6732066
+    },
+    {
+      "file": "modelsrc/female_rochelle/army/hat_cap_hair.smd",
+      "before_sha256": "765b19b15bc8f23ac687ac48bf28aa2bd9c1324bc585c126452313a88297283f",
+      "after_sha256": "8810d866e03919994220b2c91870b95cc8ebab68ed6dd6ed4d18c1b1244d8e95",
+      "bytes": 6732066
+    },
+    {
+      "file": "modelsrc/female_rochelle/army/hat_peaked.smd",
+      "before_sha256": "e9a8ad635cd066661dc7abf59a9a1a647d205284e2de3c3b23906a752071730f",
+      "after_sha256": "7f5044af4298afa98630b81e194e8c8de4092a64f301db6869e537f4e2e11de3",
+      "bytes": 4771844
+    },
+    {
+      "file": "modelsrc/female_rochelle/army/hat_peaked_hair.smd",
+      "before_sha256": "e9a8ad635cd066661dc7abf59a9a1a647d205284e2de3c3b23906a752071730f",
+      "after_sha256": "7f5044af4298afa98630b81e194e8c8de4092a64f301db6869e537f4e2e11de3",
+      "bytes": 4771844
+    },
+    {
+      "file": "modelsrc/female_rochelle/fg/hat_beret.smd",
+      "before_sha256": "b4b580b5955a420c17735021cf9da250e6d408713f8c66fef4d2486c920ffb28",
+      "after_sha256": "c52154ba46d182c73a2e40fd33605d05936552446eee59367d630d22fb58b996",
+      "bytes": 1166184
+    },
+    {
+      "file": "modelsrc/female_rochelle/fg/hat_beret_hair.smd",
+      "before_sha256": "b4b580b5955a420c17735021cf9da250e6d408713f8c66fef4d2486c920ffb28",
+      "after_sha256": "c52154ba46d182c73a2e40fd33605d05936552446eee59367d630d22fb58b996",
+      "bytes": 1166184
+    },
+    {
+      "file": "modelsrc/female_rochelle/fg/hat_cap.smd",
+      "before_sha256": "76558830675909c6afc9af0bb2d06734e143f3952cb9e4d024ef50dbd19c3590",
+      "after_sha256": "d0907e03a5b67426b42faaaccb867c40268edb25e63cf386a014222d58840937",
+      "bytes": 6644958
+    },
+    {
+      "file": "modelsrc/female_rochelle/fg/hat_cap_hair.smd",
+      "before_sha256": "76558830675909c6afc9af0bb2d06734e143f3952cb9e4d024ef50dbd19c3590",
+      "after_sha256": "d0907e03a5b67426b42faaaccb867c40268edb25e63cf386a014222d58840937",
+      "bytes": 6644958
+    },
+    {
+      "file": "modelsrc/female_rochelle/fg/hat_peaked.smd",
+      "before_sha256": "5892f32f4971377fc6b93f319eaaee9496adab89f305426b70576b919b929d5d",
+      "after_sha256": "a01544cdb326457e6eb563f8110ac8b682e6aa590610828458cce9e73823596d",
+      "bytes": 4748480
+    },
+    {
+      "file": "modelsrc/female_rochelle/fg/hat_peaked_hair.smd",
+      "before_sha256": "5892f32f4971377fc6b93f319eaaee9496adab89f305426b70576b919b929d5d",
+      "after_sha256": "a01544cdb326457e6eb563f8110ac8b682e6aa590610828458cce9e73823596d",
+      "bytes": 4748480
+    },
+    {
+      "file": "modelsrc/female_rochelle/gestapo/hat_beret.smd",
+      "before_sha256": "899d88a0b85ddbc8d0cb1b8bf2e9e6762765eafe06aae2fd3d0079fe7cf5b3f1",
+      "after_sha256": "70c1693787ed8282b5adf230ba6dbfaf006f6ac271cf510b65ba00f3cd6e53a4",
+      "bytes": 1169639
+    },
+    {
+      "file": "modelsrc/female_rochelle/gestapo/hat_beret_hair.smd",
+      "before_sha256": "899d88a0b85ddbc8d0cb1b8bf2e9e6762765eafe06aae2fd3d0079fe7cf5b3f1",
+      "after_sha256": "70c1693787ed8282b5adf230ba6dbfaf006f6ac271cf510b65ba00f3cd6e53a4",
+      "bytes": 1169639
+    },
+    {
+      "file": "modelsrc/female_rochelle/gestapo/hat_cap.smd",
+      "before_sha256": "588062d44df6c4f4d29b0c966a754b779ef5eb4281a682d5a13f2251946dba78",
+      "after_sha256": "d6a966347dec2ca5ae0a811308474db02476e6c2540fe6f847892ad8c0e2aef6",
+      "bytes": 6659476
+    },
+    {
+      "file": "modelsrc/female_rochelle/gestapo/hat_cap_hair.smd",
+      "before_sha256": "588062d44df6c4f4d29b0c966a754b779ef5eb4281a682d5a13f2251946dba78",
+      "after_sha256": "d6a966347dec2ca5ae0a811308474db02476e6c2540fe6f847892ad8c0e2aef6",
+      "bytes": 6659476
+    },
+    {
+      "file": "modelsrc/female_rochelle/gestapo/hat_peaked.smd",
+      "before_sha256": "e91c2803c0ef7d10c74763031b475141e70c8d323b96fb5b58ffe77e031fe4f5",
+      "after_sha256": "87bf3bfbcbe6c3673300d2e1e0588be050863ef7914b1e9c4f88ccf1a71752cc",
+      "bytes": 4752374
+    },
+    {
+      "file": "modelsrc/female_rochelle/gestapo/hat_peaked_hair.smd",
+      "before_sha256": "e91c2803c0ef7d10c74763031b475141e70c8d323b96fb5b58ffe77e031fe4f5",
+      "after_sha256": "87bf3bfbcbe6c3673300d2e1e0588be050863ef7914b1e9c4f88ccf1a71752cc",
+      "bytes": 4752374
+    },
+    {
+      "file": "modelsrc/female_rochelle/komitet/hat_beret.smd",
+      "before_sha256": "899d88a0b85ddbc8d0cb1b8bf2e9e6762765eafe06aae2fd3d0079fe7cf5b3f1",
+      "after_sha256": "70c1693787ed8282b5adf230ba6dbfaf006f6ac271cf510b65ba00f3cd6e53a4",
+      "bytes": 1169639
+    },
+    {
+      "file": "modelsrc/female_rochelle/komitet/hat_beret_hair.smd",
+      "before_sha256": "899d88a0b85ddbc8d0cb1b8bf2e9e6762765eafe06aae2fd3d0079fe7cf5b3f1",
+      "after_sha256": "70c1693787ed8282b5adf230ba6dbfaf006f6ac271cf510b65ba00f3cd6e53a4",
+      "bytes": 1169639
+    },
+    {
+      "file": "modelsrc/female_rochelle/komitet/hat_cap.smd",
+      "before_sha256": "588062d44df6c4f4d29b0c966a754b779ef5eb4281a682d5a13f2251946dba78",
+      "after_sha256": "d6a966347dec2ca5ae0a811308474db02476e6c2540fe6f847892ad8c0e2aef6",
+      "bytes": 6659476
+    },
+    {
+      "file": "modelsrc/female_rochelle/komitet/hat_cap_hair.smd",
+      "before_sha256": "588062d44df6c4f4d29b0c966a754b779ef5eb4281a682d5a13f2251946dba78",
+      "after_sha256": "d6a966347dec2ca5ae0a811308474db02476e6c2540fe6f847892ad8c0e2aef6",
+      "bytes": 6659476
+    },
+    {
+      "file": "modelsrc/female_rochelle/komitet/hat_peaked.smd",
+      "before_sha256": "e91c2803c0ef7d10c74763031b475141e70c8d323b96fb5b58ffe77e031fe4f5",
+      "after_sha256": "87bf3bfbcbe6c3673300d2e1e0588be050863ef7914b1e9c4f88ccf1a71752cc",
+      "bytes": 4752374
+    },
+    {
+      "file": "modelsrc/female_rochelle/komitet/hat_peaked_hair.smd",
+      "before_sha256": "e91c2803c0ef7d10c74763031b475141e70c8d323b96fb5b58ffe77e031fe4f5",
+      "after_sha256": "87bf3bfbcbe6c3673300d2e1e0588be050863ef7914b1e9c4f88ccf1a71752cc",
+      "bytes": 4752374
+    },
+    {
+      "file": "modelsrc/female_rochelle/orpo/hat_beret.smd",
+      "before_sha256": "49474c9dc99fdd0f79fc891bd982942ba162c87d1a003d9fbf6b95d963775ca5",
+      "after_sha256": "a8526fdb02d8c0bfca90f30f0604f091d923b227baf4773755610b707d84556d",
+      "bytes": 1173094
+    },
+    {
+      "file": "modelsrc/female_rochelle/orpo/hat_beret_hair.smd",
+      "before_sha256": "49474c9dc99fdd0f79fc891bd982942ba162c87d1a003d9fbf6b95d963775ca5",
+      "after_sha256": "a8526fdb02d8c0bfca90f30f0604f091d923b227baf4773755610b707d84556d",
+      "bytes": 1173094
+    },
+    {
+      "file": "modelsrc/female_rochelle/orpo/hat_cap.smd",
+      "before_sha256": "ae80aa6790b361ee122e99e81fefb33d42071b4fa828ec6ea0690e131fdf065c",
+      "after_sha256": "0f92cd4818417271d86ea7fe4efe3274c46db8fd90f00d0dec9721df5b32a67f",
+      "bytes": 6673994
+    },
+    {
+      "file": "modelsrc/female_rochelle/orpo/hat_cap_hair.smd",
+      "before_sha256": "ae80aa6790b361ee122e99e81fefb33d42071b4fa828ec6ea0690e131fdf065c",
+      "after_sha256": "0f92cd4818417271d86ea7fe4efe3274c46db8fd90f00d0dec9721df5b32a67f",
+      "bytes": 6673994
+    },
+    {
+      "file": "modelsrc/female_rochelle/orpo/hat_peaked.smd",
+      "before_sha256": "ad9e14ead97f87a2654bd17f60034ff27c51f487af8ad58208c6b19b94895684",
+      "after_sha256": "8aea1106216ecb335b5c52602e7baccd1afd58208a08c069810ed205081c8ca3",
+      "bytes": 4756268
+    },
+    {
+      "file": "modelsrc/female_rochelle/orpo/hat_peaked_hair.smd",
+      "before_sha256": "ad9e14ead97f87a2654bd17f60034ff27c51f487af8ad58208c6b19b94895684",
+      "after_sha256": "8aea1106216ecb335b5c52602e7baccd1afd58208a08c069810ed205081c8ca3",
+      "bytes": 4756268
+    },
+    {
+      "file": "modelsrc/female_rochelle/party/hat_beret.smd",
+      "before_sha256": "b6599e01757e645f011abe6c7b4b3489d4564a4856abe309857eff90327bd284",
+      "after_sha256": "75b267699c609bf388e2c4209f9357d04edd44e5eb1424d8025fe2c90504bbf5",
+      "bytes": 1186914
+    },
+    {
+      "file": "modelsrc/female_rochelle/party/hat_beret_hair.smd",
+      "before_sha256": "b6599e01757e645f011abe6c7b4b3489d4564a4856abe309857eff90327bd284",
+      "after_sha256": "75b267699c609bf388e2c4209f9357d04edd44e5eb1424d8025fe2c90504bbf5",
+      "bytes": 1186914
+    },
+    {
+      "file": "modelsrc/female_rochelle/party/hat_cap.smd",
+      "before_sha256": "f4794abaecd06be6ed9ade55dc5d3c431c2124bda481a9871c0fb887701956db",
+      "after_sha256": "e465385542bf4c66b58aa36c17a9f46edf04ffe8f6d327b444ba6f3fb8d54aec",
+      "bytes": 6732066
+    },
+    {
+      "file": "modelsrc/female_rochelle/party/hat_cap_hair.smd",
+      "before_sha256": "f4794abaecd06be6ed9ade55dc5d3c431c2124bda481a9871c0fb887701956db",
+      "after_sha256": "e465385542bf4c66b58aa36c17a9f46edf04ffe8f6d327b444ba6f3fb8d54aec",
+      "bytes": 6732066
+    },
+    {
+      "file": "modelsrc/female_rochelle/party/hat_peaked.smd",
+      "before_sha256": "195b81a3f57deb3fb5cac7a1b51efdb9f2cbbf27bb475dd0aaeb03f8a26ded1e",
+      "after_sha256": "6a47847e70937a08dc57faa3a6deba8be3a93788ba5e2547c1204842276855ec",
+      "bytes": 7448292
+    },
+    {
+      "file": "modelsrc/female_rochelle/party/hat_peaked_hair.smd",
+      "before_sha256": "195b81a3f57deb3fb5cac7a1b51efdb9f2cbbf27bb475dd0aaeb03f8a26ded1e",
+      "after_sha256": "6a47847e70937a08dc57faa3a6deba8be3a93788ba5e2547c1204842276855ec",
+      "bytes": 7448292
+    },
+    {
+      "file": "modelsrc/female_zoey/army/hat_beret.smd",
+      "before_sha256": "363eb64e113ae4ab88d5e87f1e5180a244905ac7787d58bd4aff190f3cd47a15",
+      "after_sha256": "bc39afaa4e516b3088744a7cd73a764dec89c2f8c822b3e45896e811ae8df95a",
+      "bytes": 1175208
+    },
+    {
+      "file": "modelsrc/female_zoey/army/hat_beret_hair.smd",
+      "before_sha256": "363eb64e113ae4ab88d5e87f1e5180a244905ac7787d58bd4aff190f3cd47a15",
+      "after_sha256": "bc39afaa4e516b3088744a7cd73a764dec89c2f8c822b3e45896e811ae8df95a",
+      "bytes": 1175208
+    },
+    {
+      "file": "modelsrc/female_zoey/army/hat_cap.smd",
+      "before_sha256": "caffcc491c8cdf5d7c6c492420509f43ec7110dfd03aaa2d76497bd7609e5df2",
+      "after_sha256": "596ba3239114bfc08f08bc3802b8f9a4c459b74e878c1b91b848feffb495d231",
+      "bytes": 6634625
+    },
+    {
+      "file": "modelsrc/female_zoey/army/hat_cap_hair.smd",
+      "before_sha256": "caffcc491c8cdf5d7c6c492420509f43ec7110dfd03aaa2d76497bd7609e5df2",
+      "after_sha256": "596ba3239114bfc08f08bc3802b8f9a4c459b74e878c1b91b848feffb495d231",
+      "bytes": 6634625
+    },
+    {
+      "file": "modelsrc/female_zoey/army/hat_peaked.smd",
+      "before_sha256": "8c7960ca3bb139ea578b7557cf3d0e4f7cddcb5e701cc58760c51c3d8d31a51f",
+      "after_sha256": "482eb7ee8ee7dcb9c9f63243756ca3eb9e21e50d2ec533306875311d93ae98ce",
+      "bytes": 4692593
+    },
+    {
+      "file": "modelsrc/female_zoey/army/hat_peaked_hair.smd",
+      "before_sha256": "8c7960ca3bb139ea578b7557cf3d0e4f7cddcb5e701cc58760c51c3d8d31a51f",
+      "after_sha256": "482eb7ee8ee7dcb9c9f63243756ca3eb9e21e50d2ec533306875311d93ae98ce",
+      "bytes": 4692593
+    },
+    {
+      "file": "modelsrc/female_zoey/fg/hat_beret.smd",
+      "before_sha256": "ef9401897c0a0e863112e3dce0972097131a6d5f3223ba4e3855fe8fdfabd124",
+      "after_sha256": "467dbffa77d8ae6d5584c7d08c072e96040898deb057fef8f32c6c1d05ee4745",
+      "bytes": 1154724
+    },
+    {
+      "file": "modelsrc/female_zoey/fg/hat_beret_hair.smd",
+      "before_sha256": "ef9401897c0a0e863112e3dce0972097131a6d5f3223ba4e3855fe8fdfabd124",
+      "after_sha256": "467dbffa77d8ae6d5584c7d08c072e96040898deb057fef8f32c6c1d05ee4745",
+      "bytes": 1154724
+    },
+    {
+      "file": "modelsrc/female_zoey/fg/hat_cap.smd",
+      "before_sha256": "0e8646ae61cc855962104707a04cfcb5d0ede1bb3e852c59227e76c8feefed42",
+      "after_sha256": "70aa52c84d9345edd2d9c5968daef7a74f47b8f7589b980c48ace058c3ce4977",
+      "bytes": 6548201
+    },
+    {
+      "file": "modelsrc/female_zoey/fg/hat_cap_hair.smd",
+      "before_sha256": "0e8646ae61cc855962104707a04cfcb5d0ede1bb3e852c59227e76c8feefed42",
+      "after_sha256": "70aa52c84d9345edd2d9c5968daef7a74f47b8f7589b980c48ace058c3ce4977",
+      "bytes": 6548201
+    },
+    {
+      "file": "modelsrc/female_zoey/fg/hat_peaked.smd",
+      "before_sha256": "03d197ded31debbf2d4681c528b53618c3c1a05da63f860e173e81d0f8e44c1f",
+      "after_sha256": "3fddb09fcb225d35480ba044464300ca16793f23f8c3c55b5b457021e9e10bcd",
+      "bytes": 4670813
+    },
+    {
+      "file": "modelsrc/female_zoey/fg/hat_peaked_hair.smd",
+      "before_sha256": "03d197ded31debbf2d4681c528b53618c3c1a05da63f860e173e81d0f8e44c1f",
+      "after_sha256": "3fddb09fcb225d35480ba044464300ca16793f23f8c3c55b5b457021e9e10bcd",
+      "bytes": 4670813
+    },
+    {
+      "file": "modelsrc/female_zoey/gestapo/hat_beret.smd",
+      "before_sha256": "81b1a8655e9a730a88ea28e42641066194bd6604eefff7c3970e4979773edbee",
+      "after_sha256": "0fc1f5c5d216f2afd9c41c165efa04d8c0cfa5ac94afede2ba507d4a51ee4098",
+      "bytes": 1158138
+    },
+    {
+      "file": "modelsrc/female_zoey/gestapo/hat_beret_hair.smd",
+      "before_sha256": "81b1a8655e9a730a88ea28e42641066194bd6604eefff7c3970e4979773edbee",
+      "after_sha256": "0fc1f5c5d216f2afd9c41c165efa04d8c0cfa5ac94afede2ba507d4a51ee4098",
+      "bytes": 1158138
+    },
+    {
+      "file": "modelsrc/female_zoey/gestapo/hat_cap.smd",
+      "before_sha256": "8be66bde51771f2d4f8f3b465df7e1adb5bdac66af2474c499d6eb51452389b9",
+      "after_sha256": "eeb250aeaa7af5f026b6b623d079cd9e28754dc7c246fbc8016003af58d8ae18",
+      "bytes": 6562605
+    },
+    {
+      "file": "modelsrc/female_zoey/gestapo/hat_cap_hair.smd",
+      "before_sha256": "8be66bde51771f2d4f8f3b465df7e1adb5bdac66af2474c499d6eb51452389b9",
+      "after_sha256": "eeb250aeaa7af5f026b6b623d079cd9e28754dc7c246fbc8016003af58d8ae18",
+      "bytes": 6562605
+    },
+    {
+      "file": "modelsrc/female_zoey/gestapo/hat_peaked.smd",
+      "before_sha256": "7b74912f915d1448363c89ee5729e0de7a4b7417823d5f8510700dc152235c98",
+      "after_sha256": "e5ef08953d811ffa79bf897e61918a73f9e15da2280110b8e81bfada671035b6",
+      "bytes": 4674443
+    },
+    {
+      "file": "modelsrc/female_zoey/gestapo/hat_peaked_hair.smd",
+      "before_sha256": "7b74912f915d1448363c89ee5729e0de7a4b7417823d5f8510700dc152235c98",
+      "after_sha256": "e5ef08953d811ffa79bf897e61918a73f9e15da2280110b8e81bfada671035b6",
+      "bytes": 4674443
+    },
+    {
+      "file": "modelsrc/female_zoey/komitet/hat_beret.smd",
+      "before_sha256": "81b1a8655e9a730a88ea28e42641066194bd6604eefff7c3970e4979773edbee",
+      "after_sha256": "0fc1f5c5d216f2afd9c41c165efa04d8c0cfa5ac94afede2ba507d4a51ee4098",
+      "bytes": 1158138
+    },
+    {
+      "file": "modelsrc/female_zoey/komitet/hat_beret_hair.smd",
+      "before_sha256": "81b1a8655e9a730a88ea28e42641066194bd6604eefff7c3970e4979773edbee",
+      "after_sha256": "0fc1f5c5d216f2afd9c41c165efa04d8c0cfa5ac94afede2ba507d4a51ee4098",
+      "bytes": 1158138
+    },
+    {
+      "file": "modelsrc/female_zoey/komitet/hat_cap.smd",
+      "before_sha256": "8be66bde51771f2d4f8f3b465df7e1adb5bdac66af2474c499d6eb51452389b9",
+      "after_sha256": "eeb250aeaa7af5f026b6b623d079cd9e28754dc7c246fbc8016003af58d8ae18",
+      "bytes": 6562605
+    },
+    {
+      "file": "modelsrc/female_zoey/komitet/hat_cap_hair.smd",
+      "before_sha256": "8be66bde51771f2d4f8f3b465df7e1adb5bdac66af2474c499d6eb51452389b9",
+      "after_sha256": "eeb250aeaa7af5f026b6b623d079cd9e28754dc7c246fbc8016003af58d8ae18",
+      "bytes": 6562605
+    },
+    {
+      "file": "modelsrc/female_zoey/komitet/hat_peaked.smd",
+      "before_sha256": "7b74912f915d1448363c89ee5729e0de7a4b7417823d5f8510700dc152235c98",
+      "after_sha256": "e5ef08953d811ffa79bf897e61918a73f9e15da2280110b8e81bfada671035b6",
+      "bytes": 4674443
+    },
+    {
+      "file": "modelsrc/female_zoey/komitet/hat_peaked_hair.smd",
+      "before_sha256": "7b74912f915d1448363c89ee5729e0de7a4b7417823d5f8510700dc152235c98",
+      "after_sha256": "e5ef08953d811ffa79bf897e61918a73f9e15da2280110b8e81bfada671035b6",
+      "bytes": 4674443
+    },
+    {
+      "file": "modelsrc/female_zoey/orpo/hat_beret.smd",
+      "before_sha256": "898da7afa6d09028cbc22f22134e18e34c447ef40078b468cf6f1db93aa4da6d",
+      "after_sha256": "577276fb42aefe925ce70fe03cc7bbc36d91b44566a82ce2e7fbb3ee39038f88",
+      "bytes": 1161552
+    },
+    {
+      "file": "modelsrc/female_zoey/orpo/hat_beret_hair.smd",
+      "before_sha256": "898da7afa6d09028cbc22f22134e18e34c447ef40078b468cf6f1db93aa4da6d",
+      "after_sha256": "577276fb42aefe925ce70fe03cc7bbc36d91b44566a82ce2e7fbb3ee39038f88",
+      "bytes": 1161552
+    },
+    {
+      "file": "modelsrc/female_zoey/orpo/hat_cap.smd",
+      "before_sha256": "e83e92a7504f4b57cefaa088abca7989e13ee8da890a91f44955f6b6a40b2bca",
+      "after_sha256": "7eaed24ebd795788fb126680143a045f7b011a05e27ff1b4908781991bb4dc66",
+      "bytes": 6577009
+    },
+    {
+      "file": "modelsrc/female_zoey/orpo/hat_cap_hair.smd",
+      "before_sha256": "e83e92a7504f4b57cefaa088abca7989e13ee8da890a91f44955f6b6a40b2bca",
+      "after_sha256": "7eaed24ebd795788fb126680143a045f7b011a05e27ff1b4908781991bb4dc66",
+      "bytes": 6577009
+    },
+    {
+      "file": "modelsrc/female_zoey/orpo/hat_peaked.smd",
+      "before_sha256": "badb2277ab255076d9fcd40549e91f2ab10da4684dec6cdc5e3c9730ce11ee44",
+      "after_sha256": "a8d4bc277b47f2c65607c2e3529b49dc1abde460e85407e39130dd40071ef71e",
+      "bytes": 4678073
+    },
+    {
+      "file": "modelsrc/female_zoey/orpo/hat_peaked_hair.smd",
+      "before_sha256": "badb2277ab255076d9fcd40549e91f2ab10da4684dec6cdc5e3c9730ce11ee44",
+      "after_sha256": "a8d4bc277b47f2c65607c2e3529b49dc1abde460e85407e39130dd40071ef71e",
+      "bytes": 4678073
+    },
+    {
+      "file": "modelsrc/female_zoey/party/hat_beret.smd",
+      "before_sha256": "07bb90ac3b057f09e341034df0b859d33c0943b53153bfc718d648fb2932cb5a",
+      "after_sha256": "ed8c9032389f41f58b591ddd330a972bc34d10300083f18d6be20ceab316874f",
+      "bytes": 1175208
+    },
+    {
+      "file": "modelsrc/female_zoey/party/hat_beret_hair.smd",
+      "before_sha256": "07bb90ac3b057f09e341034df0b859d33c0943b53153bfc718d648fb2932cb5a",
+      "after_sha256": "ed8c9032389f41f58b591ddd330a972bc34d10300083f18d6be20ceab316874f",
+      "bytes": 1175208
+    },
+    {
+      "file": "modelsrc/female_zoey/party/hat_cap.smd",
+      "before_sha256": "827fad6ac32f1312442632fa6c669628599b757bd0e70c5af0decb0b0a3c2029",
+      "after_sha256": "02c958eca2ea329a668c0b2fd5bed1d12c9b577a746a087c36fe915d16bdb4b9",
+      "bytes": 6634625
+    },
+    {
+      "file": "modelsrc/female_zoey/party/hat_cap_hair.smd",
+      "before_sha256": "827fad6ac32f1312442632fa6c669628599b757bd0e70c5af0decb0b0a3c2029",
+      "after_sha256": "02c958eca2ea329a668c0b2fd5bed1d12c9b577a746a087c36fe915d16bdb4b9",
+      "bytes": 6634625
+    },
+    {
+      "file": "modelsrc/female_zoey/party/hat_peaked.smd",
+      "before_sha256": "a9ef7a93824e18adc32557f0379d60060845c7c0312bdf4e349ef79b4d54b4c2",
+      "after_sha256": "78a8a8d99f08a7486b5dcde7a963fa2b53202512210816b38c2330acc6369cb3",
+      "bytes": 7368897
+    },
+    {
+      "file": "modelsrc/female_zoey/party/hat_peaked_hair.smd",
+      "before_sha256": "a9ef7a93824e18adc32557f0379d60060845c7c0312bdf4e349ef79b4d54b4c2",
+      "after_sha256": "78a8a8d99f08a7486b5dcde7a963fa2b53202512210816b38c2330acc6369cb3",
+      "bytes": 7368897
+    }
+  ],
+  "other_original_source_files_sha_verified": 4136,
+  "unchanged_accepted_belts": 60,
+  "male_original_assets_sha_verified_unchanged": 890,
+  "native_heads_original_Hair0_holsters_pants_bands_and_materials_changed": false,
+  "QC_bodygroup_counts_multipliers_presets_changed": false,
+  "rank_binding_trial_installed": false,
+  "rank_motion_status": "PREVIOUS_FAILED_OPEN_BLOCKER_NOT_CLAIMED_FIXED",
+  "rank_availability": "0..16 for all50 nonparty families; Party blank per user confirmation",
+  "native_compiler_GMod_flex": "NOT_RUN"
+}
