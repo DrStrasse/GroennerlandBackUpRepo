@@ -1,0 +1,144 @@
+#!/usr/bin/env python3
+"""Превью реактора ДМ-4 (v8) программным рендерером — Blender в песочнице нет.
+
+Рендерит по тем же SMD, что попадают в пак, и собирает контактные листы.
+Камера ортографическая, положительный `elevation` — сверху вниз (см.
+`render_smd_software.camera`). Интерьерные виды снимаются с `clip`: near-плоскость
+разрезает стены и коробки, ближняя половина зала убирается, поэтому ядро видно.
+
+    python3 scripts/render_dm_reactor_previews.py \\
+        --pack /tmp/dmr/gr_darkmatter_reactor/modelsrc/gr/props \\
+        --dir previews/darkmatter_reactor_2026-12-19
+"""
+import argparse
+import importlib.util
+import os
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+
+
+def _load(name, path):
+    spec = importlib.util.spec_from_file_location(name, path)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+rs = _load("render_smd_software", HERE / "render_smd_software.py")
+bs = _load("build_congress_sheets", HERE / "build_congress_sheets.py")
+
+HALL, CORE, GANTRY, CONSOLE = "hal", "cor", "gan", "con"
+
+# (файл, набор, азимут, возвышение, фокус, полукадр, clip, размер)
+VIEWS = [
+    # --- зал снаружи: куб 16×16×11.2 м --------------------------------- #
+    ("room_exterior_a.png", (HALL,), -38, 26, (0, 0, 560), 1300, None, 660),
+    ("room_exterior_b.png", (HALL,), 54, 34, (0, 0, 560), 1300, None, 660),
+    # --- разрез: ближняя половина зала срезана -------------------------- #
+    ("room_interior_a.png", (HALL, CORE, GANTRY), -28, 24, (0, 0, 470), 1260, -560, 700),
+    ("room_interior_b.png", (HALL, CORE, GANTRY), 34, 18, (0, 0, 470), 1260, -560, 700),
+    ("room_interior_c.png", (HALL, CORE, GANTRY), 118, 30, (0, 0, 440), 1260, -560, 700),
+    # --- гермодверь в стене +X ------------------------------------------ #
+    ("room_door.png", (HALL,), 12, 8, (740, 0, 210), 460, -200, 620),
+    # --- ядро ----------------------------------------------------------- #
+    ("core_front.png", (CORE,), 0, 6, (0, 0, 560), 940, None, 660),
+    ("core_threequarter.png", (CORE,), -35, 24, (0, 0, 540), 980, None, 660),
+    ("core_dais_top.png", (CORE,), 30, 42, (0, 0, 215), 1150, None, 660),
+    ("core_glass_macro.png", (CORE,), -22, 10, (0, -150, 560), 430, None, 660),
+    # --- обход, мостики, лестница --------------------------------------- #
+    ("gantry_ring.png", (GANTRY,), -30, 20, (0, 0, 560), 1280, None, 660),
+    ("gantry_stair.png", (GANTRY,), -40, 34, (-340, -650, 300), 980, None, 660),
+    ("gantry_stair_side.png", (GANTRY,), -92, 12, (-360, -650, 280), 980, None, 660),
+    ("console_on_ring.png", (GANTRY,), 158, 12, (-500, 0, 640), 360, None, 620),
+    # --- консоль отдельным пропом --------------------------------------- #
+    ("console_prop.png", (CONSOLE,), 152, 14, (0, 0, 62), 210, None, 520),
+]
+
+TITLES = {
+    "room_exterior_a.png": ("зал снаружи, 3/4", "куб 16 × 16 × 11.2 м: панели, рёбра, фриз, цоколь"),
+    "room_exterior_b.png": ("зал снаружи, вид с другой стороны", "цоколь, панели, верхняя кромка"),
+    "room_interior_a.png": ("разрез зала, азимут −28°", "ядро на подиуме, обход r 470–560, потолочное кольцо"),
+    "room_interior_b.png": ("разрез зала, азимут 34°", "лестница у стены −Y, мостик 270°"),
+    "room_interior_c.png": ("разрез зала, азимут 118°", "щиты с лотками, консоли обхода"),
+    "room_door.png": ("гермодверь в стене +X", "рама, полотно, рёбра, колесо-задвижка"),
+    "core_front.png": ("ядро, фронт", "сфера r 300 из четырёх стёкол, 6 лап, корона"),
+    "core_threequarter.png": ("ядро, 3/4", "вложенные оболочки, рёбра, излучатели"),
+    "core_dais_top.png": ("подиум сверху", "три ступени, латунные пояса, настил, спицы"),
+    "core_glass_macro.png": ("стекло крупно", "clear / tint / deep, рёбра и плазма за ними"),
+    "gantry_ring.png": ("обход и мостики", "24 сектора, ограждения, 4 мостика, консоли"),
+    "gantry_stair.png": ("лестница, 3/4 сверху", "два марша по 35 ступеней, площадка z 280"),
+    "gantry_stair_side.png": ("лестница в профиль", "уклон 38.7°, тетивы, стойки ограждения"),
+    "console_on_ring.png": ("консоль на обходе", "пульт, экраны dm_glass_deep, лампы"),
+    "console_prop.png": ("dm_reactor_console", "отдельный проп, тот же пульт"),
+}
+
+SHEETS = [
+    ("sheet_reactor.png", "GRÖNNERLAND — РЕАКТОР ДМ-4: ЗАЛ",
+     "разрез по ближней половине зала, ядро из четырёх стёкол, обход r 470–560",
+     [[("room_exterior_a.png", 660), ("room_exterior_b.png", 660)],
+      [("room_interior_a.png", 700), ("room_interior_b.png", 700), ("room_interior_c.png", 700)],
+      [("room_door.png", 620)]]),
+    ("sheet_core.png", "GRÖNNERLAND — РЕАКТОР ДМ-4: ЯДРО",
+     "четыре прозрачные оболочки, шесть лап-захватов, подиум с настилом",
+     [[("core_front.png", 660), ("core_threequarter.png", 660), ("core_glass_macro.png", 660)],
+      [("core_dais_top.png", 660)]]),
+    ("sheet_gantry.png", "GRÖNNERLAND — РЕАКТОР ДМ-4: ОБХОД И ЛЕСТНИЦА",
+     "кольцо обхода, четыре мостика, два марша по 35 ступеней",
+     [[("gantry_ring.png", 660), ("gantry_stair.png", 660), ("gantry_stair_side.png", 660)],
+      [("console_on_ring.png", 620), ("console_prop.png", 620)]]),
+]
+
+
+def collect(pack: Path, tags):
+    files = []
+    for tag in tags:
+        for prop in ("dm_reactor_hall", "dm_reactor_core", "dm_reactor_gantry", "dm_reactor_console"):
+            if not prop.split("_")[-1].startswith(tag):
+                continue
+            for p in sorted((pack / prop).glob("*.smd")):
+                if p.name.endswith(("phys.smd", "idle.smd")):
+                    continue
+                files.append(p)
+    return files
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--pack", default="/tmp/dmr/gr_darkmatter_reactor/modelsrc/gr/props")
+    ap.add_argument("--dir", default="previews/darkmatter_reactor_2026-12-19")
+    a = ap.parse_args()
+    pack, out_dir = Path(a.pack), Path(a.dir)
+    out_dir.mkdir(parents=True, exist_ok=True)
+
+    cache = {}
+
+    def meshes(tags):
+        key = "".join(tags)
+        if key not in cache:
+            files = collect(pack, tags)
+            if not files:
+                raise SystemExit(f"нет SMD для набора {tags} в {pack}")
+            cache[key] = [rs.read_smd(p) for p in files]
+        return cache[key]
+
+    for name, tags, az, el, focus, span, clip, size in VIEWS:
+        out = out_dir / name
+        ms = meshes(tags)
+        rs.render(ms, out, focus, span, width=size, height=size,
+                  azimuth=az, elevation=el, clip=clip)
+        print(f"[render] {name:26s} {len(ms):2d} smd  az {az:5.1f} el {el:4.1f}  "
+              f"span {span:5.0f}  clip {clip}")
+
+    for name, title, sub, rows in SHEETS:
+        items = [[(str(out_dir / f), *TITLES.get(f, (f, ""))) for f, _ in row] for row in rows]
+        heights = [max(h for _, h in row) for row in rows]
+        bs.sheet(str(out_dir / name), title, sub,
+                 [(it, h) for it, h in zip(items, heights)], width=2100)
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

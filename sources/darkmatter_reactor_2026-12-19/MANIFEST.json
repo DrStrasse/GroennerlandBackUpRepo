@@ -1,0 +1,133 @@
+{
+ "pack": "gr_darkmatter_reactor_v8",
+ "date": "2026-12-19",
+ "kind": "static_props",
+ "status": "published",
+ "compiled": false,
+ "game_executed": false,
+ "note": "переработка с нуля: кубический зал + сферическое ядро из четырёх стёкол; предыдущая установка — gr_darkmatter_core_v6 (оставлена для истории)",
+ "sources": {
+  "builder": "scripts/build_darkmatter_reactor.py",
+  "materials": "scripts/dm_surface.py",
+  "materials_check": "scripts/check_dm_materials.py",
+  "previews": "scripts/render_dm_reactor_previews.py",
+  "renderer": "scripts/render_smd_software.py",
+  "report": "sources/darkmatter_reactor_2026-12-19/report.json"
+ },
+ "commands": [
+  "python3 scripts/build_darkmatter_reactor.py --out <out> --tex-size 256 --report <out>/report.json",
+  "python3 scripts/check_dm_materials.py <out>/gr_darkmatter_reactor",
+  "python3 scripts/render_dm_reactor_previews.py --pack <out>/gr_darkmatter_reactor/modelsrc/gr/props --dir previews/darkmatter_reactor_2026-12-19"
+ ],
+ "packs": {
+  "gr_darkmatter_reactor_v8": {
+   "file": "packs/gr_darkmatter_reactor_v8.zip",
+   "bytes": 6992658,
+   "sha256": "9ef6a3ef2a0f4976e332dcf5de09da797a24ca786a2a5c427e6a9a98676f0154",
+   "unpacked_bytes": 27338267,
+   "files": 120,
+   "models": 4,
+   "materials": 15,
+   "triangles": 59464
+  }
+ },
+ "models": {
+  "dm_reactor_hall": {
+   "triangles": 10840,
+   "parts": 9,
+   "bbox_units": [
+    1616.0,
+    1616.0,
+    1146.0
+   ]
+  },
+  "dm_reactor_core": {
+   "triangles": 25528,
+   "parts": 11,
+   "bbox_units": [
+    1160.0,
+    1160.0,
+    1132.0
+   ]
+  },
+  "dm_reactor_gantry": {
+   "triangles": 22552,
+   "parts": 9,
+   "bbox_units": [
+    1600.0,
+    1600.0,
+    719.0
+   ]
+  },
+  "dm_reactor_console": {
+   "triangles": 544,
+   "parts": 8,
+   "bbox_units": [
+    91.0,
+    150.0,
+    123.0
+   ]
+  }
+ },
+ "layout": {
+  "hall": {
+   "interior_x": [
+    -800.0,
+    800.0
+   ],
+   "interior_y": [
+    -800.0,
+    800.0
+   ],
+   "height": 1120.0,
+   "wall_thickness": 40.0,
+   "floor_tiles": 64,
+   "note": "кессоны 200×200 со швом 6"
+  },
+  "core": {
+   "center_z": 560.0,
+   "radii": [
+    300.0,
+    262.0,
+    232.0,
+    150.0
+   ],
+   "dais_radius": 520.0,
+   "pedestal_top": 300.0,
+   "note": "лапы цепляют сферу на z 470 по касательной, корона держит верх"
+  },
+  "gantry": {
+   "walk_z": 560.0,
+   "walk_radii": [
+    470.0,
+    560.0
+   ],
+   "sectors": 24,
+   "bridges_at_deg": [
+    0,
+    90,
+    180,
+    270
+   ],
+   "stair": {
+    "rise": 8.0,
+    "tread": 10.0,
+    "steps_per_flight": 35,
+    "flights": 2,
+    "landing": [
+     120.0,
+     240.0
+    ],
+    "note": "два марша по 35 ступеней вдоль стены -Y, площадка-разворот"
+   }
+  },
+  "consoles": {
+   "on_gantry_at_deg": [
+    135,
+    180,
+    225
+   ],
+   "facing": "к ядру"
+  }
+ }
+}

@@ -90,9 +90,9 @@ def main(argv=None):
                 smd = os.path.join(mdir, f"{model}_{m}.smd")
                 if not os.path.exists(smd):
                     continue
-                pos, tris, mats = rs.read_smd(__import__("pathlib").Path(smd))
-                if len(pos):
-                    meshes.append((pos, tris, mats))
+                mesh = rs.read_smd(__import__("pathlib").Path(smd))
+                if len(mesh[0]):
+                    meshes.append(mesh)
             if not meshes:
                 raise SystemExit("нет SMD для " + model)
             meshes_cache[key] = meshes
