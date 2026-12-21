@@ -16,7 +16,7 @@
 | Пак | Модели | Ссылка |
 |---|---|---|
 | `gr_darkmatter_reactor_v8_1.zip` | 4 (зал, ядро, обход, пульт) | https://github.com/DrStrasse/GroennerlandBackUpRepo/raw/arena/7fc2cdb4-groennerlandbackuprepo/sources/darkmatter_reactor_2026-12-19/packs/gr_darkmatter_reactor_v8_1.zip |
-| `gr_congress_props_v8.zip` | 56 (флаги, баннеры, символика, микрофоны, алфавит) | https://github.com/DrStrasse/GroennerlandBackUpRepo/raw/arena/7fc2cdb4-groennerlandbackuprepo/sources/props_2026-12-19/packs/gr_congress_props_v8.zip |
+| `gr_congress_props_v8.zip` | 58 (флаги, баннеры, символика, микрофоны, алфавит) | https://github.com/DrStrasse/GroennerlandBackUpRepo/raw/arena/7fc2cdb4-groennerlandbackuprepo/sources/props_2026-12-19/packs/gr_congress_props_v8.zip |
 
 Распакуйте в две разные папки, например `D:\gr\reactor` и `D:\gr\props`.
 Внутри каждой: `modelsrc\gr\props\<модель>\*.qc` и `materials\models\gr\...`.
@@ -54,7 +54,7 @@
    python compile_all.py --dry-run --pack-root "D:\gr\reactor" --pack-root "D:\gr\props"
    ```
 
-   Должно быть `"selected": 60`, `"problems": []`.
+   Должно быть `"selected": 62`, `"problems": []`.
 
 4. **Сама сборка:**
 

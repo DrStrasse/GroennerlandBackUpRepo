@@ -6,7 +6,7 @@
 полотнища, эмаль, золото, ткань, зернь на бортике награды.
 
 Пак: [`gr_congress_props_v8.zip`](https://github.com/DrStrasse/GroennerlandBackUpRepo/raw/arena/7fc2cdb4-groennerlandbackuprepo/sources/props_2026-12-19/packs/gr_congress_props_v8.zip)
-· 56 моделей · 28 материалов · 93 864 треугольника · `compiled: false`, `game_executed: false`
+· 58 моделей · 28 материалов · 99 404 треугольника · `compiled: false`, `game_executed: false`
 · отчёт: [`reports/CONGRESS_PROPS_V8_RU.md`](https://github.com/DrStrasse/GroennerlandBackUpRepo/blob/arena/7fc2cdb4-groennerlandbackuprepo/reports/CONGRESS_PROPS_V8_RU.md)
 
 ![Полотнища](v8/sheet_flags_v8.png)
@@ -25,6 +25,10 @@
 |---|---|
 | ![штандарт](v8/gr_standard_front.png) **штандарт 2.8 м** — шёлк с рисунком, бахрома по низу и боку, кисти, наконечник | ![вымпел](v8/gr_pennant_front.png) **вымпел** — треугольный клин на коротком древке |
 
+| | |
+|---|---|
+| ![флаг на перекладине](v8/flag_crossbar_front.png) **флаг на перекладине** — полотнище 91 × 183 см на девяти кольцах горизонтальной перекладины 2.24 м, бахрома, две кисти, древко сдвинуто вбок | ![флаг на перекладине 3/4](v8/flag_crossbar_threequarter.png) **он же в три четверти** — видно, что кольца надеты на перекладину, а полотнище провисает между ними |
+
 ![Символика](v8/sheet_heraldry_v8.png)
 
 ## Символика
@@ -40,6 +44,10 @@
 | | | |
 |---|---|---|
 | ![звезда](v8/gr_order_star_front.png) **орденская звезда** — восемь лучей в два яруса, медальон с глобусом | ![кокарда](v8/gr_cockade_front.png) **кокарда** — никель, чёрная и красная эмаль | ![знак](v8/gr_badge_chest_front.png) **нагрудный знак** — щит с эмалью и рельефом |
+
+| | |
+|---|---|
+| ![герб на панели](v8/gr_emblem_panel_front.png) **герб на панели 127 × 173** — рама с фаской, подложка, два ушка для подвеса, эмблема в круглом поле | ![герб на панели 3/4](v8/gr_emblem_panel_threequarter.png) **он же в три четверти** — толщина рамы 7 см, эмблема выступает над подложкой |
 
 Вся символика — вымышленного государства Grönerland. Ни одной реальной
 исторической эмблемы, награды или ленты не воспроизводится.
@@ -72,6 +80,6 @@
 ## Что здесь честно не сделано
 
 `compiled: false`, `game_executed: false`: StudioMDL и игра в песочнице
-недоступны. Пак собран скриптами, проверен разбором SMD/VMT (263 SMD, 56/56
-моделей, 28 VMT, `$staticprop` и `$contents "solid"` во всех 56 QC) и этими
+недоступны. Пак собран скриптами, проверен разбором SMD/VMT (277 SMD, 58/58
+моделей, 28 VMT, `$staticprop` и `$contents "solid"` во всех 58 QC) и этими
 рендерами.

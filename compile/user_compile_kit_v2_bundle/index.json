@@ -1,450 +1,464 @@
 {
- "kit": "user_compile_kit_v2",
- "date": "2026-12-21",
- "native_compile": false,
- "note": "Готово к нативной компиляции: предполётная проверка пройдена, StudioMDL здесь не запускался.",
- "packs": [
-  {
-   "id": "reactor_v8_1",
-   "title": "ДМ-4 реакторный зал v8.1",
-   "zip_url": "https://github.com/DrStrasse/GroennerlandBackUpRepo/raw/arena/7fc2cdb4-groennerlandbackuprepo/sources/darkmatter_reactor_2026-12-19/packs/gr_darkmatter_reactor_v8_1.zip",
-   "unpack_dir": "gr_darkmatter_reactor",
-   "modelsrc": "modelsrc/gr/props",
-   "materials": "materials/models/gr",
-   "qc_count": 4,
-   "qcs": [
+  "kit": "user_compile_kit_v2",
+  "date": "2026-12-21",
+  "native_compile": false,
+  "note": "Готово к нативной компиляции: предполётная проверка пройдена, StudioMDL здесь не запускался.",
+  "packs": [
     {
-     "qc": "modelsrc/gr/props/dm_reactor_console/dm_reactor_console.qc",
-     "folder": "dm_reactor_console",
-     "modelname": "gr/props/dm_reactor_console/dm_reactor_console.mdl",
-     "phys": true,
-     "bodies": 7
+      "id": "reactor_v8_1",
+      "title": "ДМ-4 реакторный зал v8.1",
+      "zip_url": "https://github.com/DrStrasse/GroennerlandBackUpRepo/raw/arena/7fc2cdb4-groennerlandbackuprepo/sources/darkmatter_reactor_2026-12-19/packs/gr_darkmatter_reactor_v8_1.zip",
+      "unpack_dir": "gr_darkmatter_reactor",
+      "modelsrc": "modelsrc/gr/props",
+      "materials": "materials/models/gr",
+      "qc_count": 4,
+      "qcs": [
+        {
+          "qc": "modelsrc/gr/props/dm_reactor_console/dm_reactor_console.qc",
+          "folder": "dm_reactor_console",
+          "modelname": "gr/props/dm_reactor_console/dm_reactor_console.mdl",
+          "phys": true,
+          "bodies": 7
+        },
+        {
+          "qc": "modelsrc/gr/props/dm_reactor_core/dm_reactor_core.qc",
+          "folder": "dm_reactor_core",
+          "modelname": "gr/props/dm_reactor_core/dm_reactor_core.mdl",
+          "phys": true,
+          "bodies": 11
+        },
+        {
+          "qc": "modelsrc/gr/props/dm_reactor_gantry/dm_reactor_gantry.qc",
+          "folder": "dm_reactor_gantry",
+          "modelname": "gr/props/dm_reactor_gantry/dm_reactor_gantry.mdl",
+          "phys": true,
+          "bodies": 3
+        },
+        {
+          "qc": "modelsrc/gr/props/dm_reactor_hall/dm_reactor_hall.qc",
+          "folder": "dm_reactor_hall",
+          "modelname": "gr/props/dm_reactor_hall/dm_reactor_hall.mdl",
+          "phys": true,
+          "bodies": 9
+        }
+      ]
     },
     {
-     "qc": "modelsrc/gr/props/dm_reactor_core/dm_reactor_core.qc",
-     "folder": "dm_reactor_core",
-     "modelname": "gr/props/dm_reactor_core/dm_reactor_core.mdl",
-     "phys": true,
-     "bodies": 11
-    },
-    {
-     "qc": "modelsrc/gr/props/dm_reactor_gantry/dm_reactor_gantry.qc",
-     "folder": "dm_reactor_gantry",
-     "modelname": "gr/props/dm_reactor_gantry/dm_reactor_gantry.mdl",
-     "phys": true,
-     "bodies": 3
-    },
-    {
-     "qc": "modelsrc/gr/props/dm_reactor_hall/dm_reactor_hall.qc",
-     "folder": "dm_reactor_hall",
-     "modelname": "gr/props/dm_reactor_hall/dm_reactor_hall.mdl",
-     "phys": true,
-     "bodies": 9
+      "id": "props_v8",
+      "title": "Пропы съезда v8",
+      "zip_url": "https://github.com/DrStrasse/GroennerlandBackUpRepo/raw/arena/7fc2cdb4-groennerlandbackuprepo/sources/props_2026-12-19/packs/gr_congress_props_v8.zip",
+      "unpack_dir": "gr_congress_props_v8",
+      "modelsrc": "modelsrc/gr/props",
+      "materials": "materials/models/gr",
+      "qc_count": 58,
+      "qcs": [
+        {
+          "qc": "modelsrc/gr/props/banner_wall/banner_wall.qc",
+          "folder": "banner_wall",
+          "modelname": "gr/props/banner_wall/banner_wall.mdl",
+          "phys": true,
+          "bodies": 6
+        },
+        {
+          "qc": "modelsrc/gr/props/banner_wide/banner_wide.qc",
+          "folder": "banner_wide",
+          "modelname": "gr/props/banner_wide/banner_wide.mdl",
+          "phys": true,
+          "bodies": 4
+        },
+        {
+          "qc": "modelsrc/gr/props/demo_slogan/demo_slogan.qc",
+          "folder": "demo_slogan",
+          "modelname": "gr/props/demo_slogan/demo_slogan.mdl",
+          "phys": true,
+          "bodies": 1
+        },
+        {
+          "qc": "modelsrc/gr/props/flag_crossbar/flag_crossbar.qc",
+          "folder": "flag_crossbar",
+          "modelname": "gr/props/flag_crossbar/flag_crossbar.mdl",
+          "phys": true,
+          "bodies": 6
+        },
+        {
+          "qc": "modelsrc/gr/props/flag_desk/flag_desk.qc",
+          "folder": "flag_desk",
+          "modelname": "gr/props/flag_desk/flag_desk.mdl",
+          "phys": true,
+          "bodies": 6
+        },
+        {
+          "qc": "modelsrc/gr/props/flag_mast/flag_mast.qc",
+          "folder": "flag_mast",
+          "modelname": "gr/props/flag_mast/flag_mast.mdl",
+          "phys": true,
+          "bodies": 5
+        },
+        {
+          "qc": "modelsrc/gr/props/flag_wall/flag_wall.qc",
+          "folder": "flag_wall",
+          "modelname": "gr/props/flag_wall/flag_wall.mdl",
+          "phys": true,
+          "bodies": 8
+        },
+        {
+          "qc": "modelsrc/gr/props/gr_badge_chest/gr_badge_chest.qc",
+          "folder": "gr_badge_chest",
+          "modelname": "gr/props/gr_badge_chest/gr_badge_chest.mdl",
+          "phys": true,
+          "bodies": 4
+        },
+        {
+          "qc": "modelsrc/gr/props/gr_cockade/gr_cockade.qc",
+          "folder": "gr_cockade",
+          "modelname": "gr/props/gr_cockade/gr_cockade.mdl",
+          "phys": true,
+          "bodies": 5
+        },
+        {
+          "qc": "modelsrc/gr/props/gr_emblem_panel/gr_emblem_panel.qc",
+          "folder": "gr_emblem_panel",
+          "modelname": "gr/props/gr_emblem_panel/gr_emblem_panel.mdl",
+          "phys": true,
+          "bodies": 4
+        },
+        {
+          "qc": "modelsrc/gr/props/gr_medal_bar/gr_medal_bar.qc",
+          "folder": "gr_medal_bar",
+          "modelname": "gr/props/gr_medal_bar/gr_medal_bar.mdl",
+          "phys": true,
+          "bodies": 4
+        },
+        {
+          "qc": "modelsrc/gr/props/gr_medal_bronze/gr_medal_bronze.qc",
+          "folder": "gr_medal_bronze",
+          "modelname": "gr/props/gr_medal_bronze/gr_medal_bronze.mdl",
+          "phys": true,
+          "bodies": 5
+        },
+        {
+          "qc": "modelsrc/gr/props/gr_medal_gold/gr_medal_gold.qc",
+          "folder": "gr_medal_gold",
+          "modelname": "gr/props/gr_medal_gold/gr_medal_gold.mdl",
+          "phys": true,
+          "bodies": 5
+        },
+        {
+          "qc": "modelsrc/gr/props/gr_medal_silver/gr_medal_silver.qc",
+          "folder": "gr_medal_silver",
+          "modelname": "gr/props/gr_medal_silver/gr_medal_silver.mdl",
+          "phys": true,
+          "bodies": 5
+        },
+        {
+          "qc": "modelsrc/gr/props/gr_order_star/gr_order_star.qc",
+          "folder": "gr_order_star",
+          "modelname": "gr/props/gr_order_star/gr_order_star.mdl",
+          "phys": true,
+          "bodies": 4
+        },
+        {
+          "qc": "modelsrc/gr/props/gr_pennant/gr_pennant.qc",
+          "folder": "gr_pennant",
+          "modelname": "gr/props/gr_pennant/gr_pennant.mdl",
+          "phys": true,
+          "bodies": 4
+        },
+        {
+          "qc": "modelsrc/gr/props/gr_standard/gr_standard.qc",
+          "folder": "gr_standard",
+          "modelname": "gr/props/gr_standard/gr_standard.mdl",
+          "phys": true,
+          "bodies": 5
+        },
+        {
+          "qc": "modelsrc/gr/props/gr_state_emblem/gr_state_emblem.qc",
+          "folder": "gr_state_emblem",
+          "modelname": "gr/props/gr_state_emblem/gr_state_emblem.mdl",
+          "phys": true,
+          "bodies": 5
+        },
+        {
+          "qc": "modelsrc/gr/props/let_a/let_a.qc",
+          "folder": "let_a",
+          "modelname": "gr/props/let_a/let_a.mdl",
+          "phys": true,
+          "bodies": 1
+        },
+        {
+          "qc": "modelsrc/gr/props/let_b/let_b.qc",
+          "folder": "let_b",
+          "modelname": "gr/props/let_b/let_b.mdl",
+          "phys": true,
+          "bodies": 1
+        },
+        {
+          "qc": "modelsrc/gr/props/let_c/let_c.qc",
+          "folder": "let_c",
+          "modelname": "gr/props/let_c/let_c.mdl",
+          "phys": true,
+          "bodies": 1
+        },
+        {
+          "qc": "modelsrc/gr/props/let_ch/let_ch.qc",
+          "folder": "let_ch",
+          "modelname": "gr/props/let_ch/let_ch.mdl",
+          "phys": true,
+          "bodies": 1
+        },
+        {
+          "qc": "modelsrc/gr/props/let_d/let_d.qc",
+          "folder": "let_d",
+          "modelname": "gr/props/let_d/let_d.mdl",
+          "phys": true,
+          "bodies": 1
+        },
+        {
+          "qc": "modelsrc/gr/props/let_e/let_e.qc",
+          "folder": "let_e",
+          "modelname": "gr/props/let_e/let_e.mdl",
+          "phys": true,
+          "bodies": 1
+        },
+        {
+          "qc": "modelsrc/gr/props/let_eh/let_eh.qc",
+          "folder": "let_eh",
+          "modelname": "gr/props/let_eh/let_eh.mdl",
+          "phys": true,
+          "bodies": 1
+        },
+        {
+          "qc": "modelsrc/gr/props/let_f/let_f.qc",
+          "folder": "let_f",
+          "modelname": "gr/props/let_f/let_f.mdl",
+          "phys": true,
+          "bodies": 1
+        },
+        {
+          "qc": "modelsrc/gr/props/let_g/let_g.qc",
+          "folder": "let_g",
+          "modelname": "gr/props/let_g/let_g.mdl",
+          "phys": true,
+          "bodies": 1
+        },
+        {
+          "qc": "modelsrc/gr/props/let_h/let_h.qc",
+          "folder": "let_h",
+          "modelname": "gr/props/let_h/let_h.mdl",
+          "phys": true,
+          "bodies": 1
+        },
+        {
+          "qc": "modelsrc/gr/props/let_hard/let_hard.qc",
+          "folder": "let_hard",
+          "modelname": "gr/props/let_hard/let_hard.mdl",
+          "phys": true,
+          "bodies": 1
+        },
+        {
+          "qc": "modelsrc/gr/props/let_i/let_i.qc",
+          "folder": "let_i",
+          "modelname": "gr/props/let_i/let_i.mdl",
+          "phys": true,
+          "bodies": 1
+        },
+        {
+          "qc": "modelsrc/gr/props/let_j/let_j.qc",
+          "folder": "let_j",
+          "modelname": "gr/props/let_j/let_j.mdl",
+          "phys": true,
+          "bodies": 1
+        },
+        {
+          "qc": "modelsrc/gr/props/let_k/let_k.qc",
+          "folder": "let_k",
+          "modelname": "gr/props/let_k/let_k.mdl",
+          "phys": true,
+          "bodies": 1
+        },
+        {
+          "qc": "modelsrc/gr/props/let_l/let_l.qc",
+          "folder": "let_l",
+          "modelname": "gr/props/let_l/let_l.mdl",
+          "phys": true,
+          "bodies": 1
+        },
+        {
+          "qc": "modelsrc/gr/props/let_m/let_m.qc",
+          "folder": "let_m",
+          "modelname": "gr/props/let_m/let_m.mdl",
+          "phys": true,
+          "bodies": 1
+        },
+        {
+          "qc": "modelsrc/gr/props/let_n/let_n.qc",
+          "folder": "let_n",
+          "modelname": "gr/props/let_n/let_n.mdl",
+          "phys": true,
+          "bodies": 1
+        },
+        {
+          "qc": "modelsrc/gr/props/let_o/let_o.qc",
+          "folder": "let_o",
+          "modelname": "gr/props/let_o/let_o.mdl",
+          "phys": true,
+          "bodies": 1
+        },
+        {
+          "qc": "modelsrc/gr/props/let_p/let_p.qc",
+          "folder": "let_p",
+          "modelname": "gr/props/let_p/let_p.mdl",
+          "phys": true,
+          "bodies": 1
+        },
+        {
+          "qc": "modelsrc/gr/props/let_r/let_r.qc",
+          "folder": "let_r",
+          "modelname": "gr/props/let_r/let_r.mdl",
+          "phys": true,
+          "bodies": 1
+        },
+        {
+          "qc": "modelsrc/gr/props/let_s/let_s.qc",
+          "folder": "let_s",
+          "modelname": "gr/props/let_s/let_s.mdl",
+          "phys": true,
+          "bodies": 1
+        },
+        {
+          "qc": "modelsrc/gr/props/let_sh/let_sh.qc",
+          "folder": "let_sh",
+          "modelname": "gr/props/let_sh/let_sh.mdl",
+          "phys": true,
+          "bodies": 1
+        },
+        {
+          "qc": "modelsrc/gr/props/let_shch/let_shch.qc",
+          "folder": "let_shch",
+          "modelname": "gr/props/let_shch/let_shch.mdl",
+          "phys": true,
+          "bodies": 1
+        },
+        {
+          "qc": "modelsrc/gr/props/let_soft/let_soft.qc",
+          "folder": "let_soft",
+          "modelname": "gr/props/let_soft/let_soft.mdl",
+          "phys": true,
+          "bodies": 1
+        },
+        {
+          "qc": "modelsrc/gr/props/let_t/let_t.qc",
+          "folder": "let_t",
+          "modelname": "gr/props/let_t/let_t.mdl",
+          "phys": true,
+          "bodies": 1
+        },
+        {
+          "qc": "modelsrc/gr/props/let_u/let_u.qc",
+          "folder": "let_u",
+          "modelname": "gr/props/let_u/let_u.mdl",
+          "phys": true,
+          "bodies": 1
+        },
+        {
+          "qc": "modelsrc/gr/props/let_v/let_v.qc",
+          "folder": "let_v",
+          "modelname": "gr/props/let_v/let_v.mdl",
+          "phys": true,
+          "bodies": 1
+        },
+        {
+          "qc": "modelsrc/gr/props/let_y/let_y.qc",
+          "folder": "let_y",
+          "modelname": "gr/props/let_y/let_y.mdl",
+          "phys": true,
+          "bodies": 1
+        },
+        {
+          "qc": "modelsrc/gr/props/let_ya/let_ya.qc",
+          "folder": "let_ya",
+          "modelname": "gr/props/let_ya/let_ya.mdl",
+          "phys": true,
+          "bodies": 1
+        },
+        {
+          "qc": "modelsrc/gr/props/let_yo/let_yo.qc",
+          "folder": "let_yo",
+          "modelname": "gr/props/let_yo/let_yo.mdl",
+          "phys": true,
+          "bodies": 1
+        },
+        {
+          "qc": "modelsrc/gr/props/let_yu/let_yu.qc",
+          "folder": "let_yu",
+          "modelname": "gr/props/let_yu/let_yu.mdl",
+          "phys": true,
+          "bodies": 1
+        },
+        {
+          "qc": "modelsrc/gr/props/let_z/let_z.qc",
+          "folder": "let_z",
+          "modelname": "gr/props/let_z/let_z.mdl",
+          "phys": true,
+          "bodies": 1
+        },
+        {
+          "qc": "modelsrc/gr/props/let_zh/let_zh.qc",
+          "folder": "let_zh",
+          "modelname": "gr/props/let_zh/let_zh.mdl",
+          "phys": true,
+          "bodies": 1
+        },
+        {
+          "qc": "modelsrc/gr/props/mic_desk/mic_desk.qc",
+          "folder": "mic_desk",
+          "modelname": "gr/props/mic_desk/mic_desk.mdl",
+          "phys": true,
+          "bodies": 6
+        },
+        {
+          "qc": "modelsrc/gr/props/mic_desk_40/mic_desk_40.qc",
+          "folder": "mic_desk_40",
+          "modelname": "gr/props/mic_desk_40/mic_desk_40.mdl",
+          "phys": true,
+          "bodies": 6
+        },
+        {
+          "qc": "modelsrc/gr/props/mic_desk_60/mic_desk_60.qc",
+          "folder": "mic_desk_60",
+          "modelname": "gr/props/mic_desk_60/mic_desk_60.mdl",
+          "phys": true,
+          "bodies": 6
+        },
+        {
+          "qc": "modelsrc/gr/props/mic_floor/mic_floor.qc",
+          "folder": "mic_floor",
+          "modelname": "gr/props/mic_floor/mic_floor.mdl",
+          "phys": true,
+          "bodies": 6
+        },
+        {
+          "qc": "modelsrc/gr/props/mic_floor_40/mic_floor_40.qc",
+          "folder": "mic_floor_40",
+          "modelname": "gr/props/mic_floor_40/mic_floor_40.mdl",
+          "phys": true,
+          "bodies": 6
+        },
+        {
+          "qc": "modelsrc/gr/props/mic_floor_60/mic_floor_60.qc",
+          "folder": "mic_floor_60",
+          "modelname": "gr/props/mic_floor_60/mic_floor_60.mdl",
+          "phys": true,
+          "bodies": 6
+        },
+        {
+          "qc": "modelsrc/gr/props/tribune/tribune.qc",
+          "folder": "tribune",
+          "modelname": "gr/props/tribune/tribune.mdl",
+          "phys": true,
+          "bodies": 6
+        }
+      ]
     }
-   ]
-  },
-  {
-   "id": "props_v8",
-   "title": "Пропы съезда v8",
-   "zip_url": "https://github.com/DrStrasse/GroennerlandBackUpRepo/raw/arena/7fc2cdb4-groennerlandbackuprepo/sources/props_2026-12-19/packs/gr_congress_props_v8.zip",
-   "unpack_dir": "gr_congress_props_v8",
-   "modelsrc": "modelsrc/gr/props",
-   "materials": "materials/models/gr",
-   "qc_count": 56,
-   "qcs": [
-    {
-     "qc": "modelsrc/gr/props/banner_wall/banner_wall.qc",
-     "folder": "banner_wall",
-     "modelname": "gr/props/banner_wall/banner_wall.mdl",
-     "phys": true,
-     "bodies": 6
-    },
-    {
-     "qc": "modelsrc/gr/props/banner_wide/banner_wide.qc",
-     "folder": "banner_wide",
-     "modelname": "gr/props/banner_wide/banner_wide.mdl",
-     "phys": true,
-     "bodies": 4
-    },
-    {
-     "qc": "modelsrc/gr/props/demo_slogan/demo_slogan.qc",
-     "folder": "demo_slogan",
-     "modelname": "gr/props/demo_slogan/demo_slogan.mdl",
-     "phys": true,
-     "bodies": 1
-    },
-    {
-     "qc": "modelsrc/gr/props/flag_desk/flag_desk.qc",
-     "folder": "flag_desk",
-     "modelname": "gr/props/flag_desk/flag_desk.mdl",
-     "phys": true,
-     "bodies": 6
-    },
-    {
-     "qc": "modelsrc/gr/props/flag_mast/flag_mast.qc",
-     "folder": "flag_mast",
-     "modelname": "gr/props/flag_mast/flag_mast.mdl",
-     "phys": true,
-     "bodies": 5
-    },
-    {
-     "qc": "modelsrc/gr/props/flag_wall/flag_wall.qc",
-     "folder": "flag_wall",
-     "modelname": "gr/props/flag_wall/flag_wall.mdl",
-     "phys": true,
-     "bodies": 8
-    },
-    {
-     "qc": "modelsrc/gr/props/gr_badge_chest/gr_badge_chest.qc",
-     "folder": "gr_badge_chest",
-     "modelname": "gr/props/gr_badge_chest/gr_badge_chest.mdl",
-     "phys": true,
-     "bodies": 4
-    },
-    {
-     "qc": "modelsrc/gr/props/gr_cockade/gr_cockade.qc",
-     "folder": "gr_cockade",
-     "modelname": "gr/props/gr_cockade/gr_cockade.mdl",
-     "phys": true,
-     "bodies": 5
-    },
-    {
-     "qc": "modelsrc/gr/props/gr_medal_bar/gr_medal_bar.qc",
-     "folder": "gr_medal_bar",
-     "modelname": "gr/props/gr_medal_bar/gr_medal_bar.mdl",
-     "phys": true,
-     "bodies": 4
-    },
-    {
-     "qc": "modelsrc/gr/props/gr_medal_bronze/gr_medal_bronze.qc",
-     "folder": "gr_medal_bronze",
-     "modelname": "gr/props/gr_medal_bronze/gr_medal_bronze.mdl",
-     "phys": true,
-     "bodies": 5
-    },
-    {
-     "qc": "modelsrc/gr/props/gr_medal_gold/gr_medal_gold.qc",
-     "folder": "gr_medal_gold",
-     "modelname": "gr/props/gr_medal_gold/gr_medal_gold.mdl",
-     "phys": true,
-     "bodies": 5
-    },
-    {
-     "qc": "modelsrc/gr/props/gr_medal_silver/gr_medal_silver.qc",
-     "folder": "gr_medal_silver",
-     "modelname": "gr/props/gr_medal_silver/gr_medal_silver.mdl",
-     "phys": true,
-     "bodies": 5
-    },
-    {
-     "qc": "modelsrc/gr/props/gr_order_star/gr_order_star.qc",
-     "folder": "gr_order_star",
-     "modelname": "gr/props/gr_order_star/gr_order_star.mdl",
-     "phys": true,
-     "bodies": 4
-    },
-    {
-     "qc": "modelsrc/gr/props/gr_pennant/gr_pennant.qc",
-     "folder": "gr_pennant",
-     "modelname": "gr/props/gr_pennant/gr_pennant.mdl",
-     "phys": true,
-     "bodies": 4
-    },
-    {
-     "qc": "modelsrc/gr/props/gr_standard/gr_standard.qc",
-     "folder": "gr_standard",
-     "modelname": "gr/props/gr_standard/gr_standard.mdl",
-     "phys": true,
-     "bodies": 5
-    },
-    {
-     "qc": "modelsrc/gr/props/gr_state_emblem/gr_state_emblem.qc",
-     "folder": "gr_state_emblem",
-     "modelname": "gr/props/gr_state_emblem/gr_state_emblem.mdl",
-     "phys": true,
-     "bodies": 5
-    },
-    {
-     "qc": "modelsrc/gr/props/let_a/let_a.qc",
-     "folder": "let_a",
-     "modelname": "gr/props/let_a/let_a.mdl",
-     "phys": true,
-     "bodies": 1
-    },
-    {
-     "qc": "modelsrc/gr/props/let_b/let_b.qc",
-     "folder": "let_b",
-     "modelname": "gr/props/let_b/let_b.mdl",
-     "phys": true,
-     "bodies": 1
-    },
-    {
-     "qc": "modelsrc/gr/props/let_c/let_c.qc",
-     "folder": "let_c",
-     "modelname": "gr/props/let_c/let_c.mdl",
-     "phys": true,
-     "bodies": 1
-    },
-    {
-     "qc": "modelsrc/gr/props/let_ch/let_ch.qc",
-     "folder": "let_ch",
-     "modelname": "gr/props/let_ch/let_ch.mdl",
-     "phys": true,
-     "bodies": 1
-    },
-    {
-     "qc": "modelsrc/gr/props/let_d/let_d.qc",
-     "folder": "let_d",
-     "modelname": "gr/props/let_d/let_d.mdl",
-     "phys": true,
-     "bodies": 1
-    },
-    {
-     "qc": "modelsrc/gr/props/let_e/let_e.qc",
-     "folder": "let_e",
-     "modelname": "gr/props/let_e/let_e.mdl",
-     "phys": true,
-     "bodies": 1
-    },
-    {
-     "qc": "modelsrc/gr/props/let_eh/let_eh.qc",
-     "folder": "let_eh",
-     "modelname": "gr/props/let_eh/let_eh.mdl",
-     "phys": true,
-     "bodies": 1
-    },
-    {
-     "qc": "modelsrc/gr/props/let_f/let_f.qc",
-     "folder": "let_f",
-     "modelname": "gr/props/let_f/let_f.mdl",
-     "phys": true,
-     "bodies": 1
-    },
-    {
-     "qc": "modelsrc/gr/props/let_g/let_g.qc",
-     "folder": "let_g",
-     "modelname": "gr/props/let_g/let_g.mdl",
-     "phys": true,
-     "bodies": 1
-    },
-    {
-     "qc": "modelsrc/gr/props/let_h/let_h.qc",
-     "folder": "let_h",
-     "modelname": "gr/props/let_h/let_h.mdl",
-     "phys": true,
-     "bodies": 1
-    },
-    {
-     "qc": "modelsrc/gr/props/let_hard/let_hard.qc",
-     "folder": "let_hard",
-     "modelname": "gr/props/let_hard/let_hard.mdl",
-     "phys": true,
-     "bodies": 1
-    },
-    {
-     "qc": "modelsrc/gr/props/let_i/let_i.qc",
-     "folder": "let_i",
-     "modelname": "gr/props/let_i/let_i.mdl",
-     "phys": true,
-     "bodies": 1
-    },
-    {
-     "qc": "modelsrc/gr/props/let_j/let_j.qc",
-     "folder": "let_j",
-     "modelname": "gr/props/let_j/let_j.mdl",
-     "phys": true,
-     "bodies": 1
-    },
-    {
-     "qc": "modelsrc/gr/props/let_k/let_k.qc",
-     "folder": "let_k",
-     "modelname": "gr/props/let_k/let_k.mdl",
-     "phys": true,
-     "bodies": 1
-    },
-    {
-     "qc": "modelsrc/gr/props/let_l/let_l.qc",
-     "folder": "let_l",
-     "modelname": "gr/props/let_l/let_l.mdl",
-     "phys": true,
-     "bodies": 1
-    },
-    {
-     "qc": "modelsrc/gr/props/let_m/let_m.qc",
-     "folder": "let_m",
-     "modelname": "gr/props/let_m/let_m.mdl",
-     "phys": true,
-     "bodies": 1
-    },
-    {
-     "qc": "modelsrc/gr/props/let_n/let_n.qc",
-     "folder": "let_n",
-     "modelname": "gr/props/let_n/let_n.mdl",
-     "phys": true,
-     "bodies": 1
-    },
-    {
-     "qc": "modelsrc/gr/props/let_o/let_o.qc",
-     "folder": "let_o",
-     "modelname": "gr/props/let_o/let_o.mdl",
-     "phys": true,
-     "bodies": 1
-    },
-    {
-     "qc": "modelsrc/gr/props/let_p/let_p.qc",
-     "folder": "let_p",
-     "modelname": "gr/props/let_p/let_p.mdl",
-     "phys": true,
-     "bodies": 1
-    },
-    {
-     "qc": "modelsrc/gr/props/let_r/let_r.qc",
-     "folder": "let_r",
-     "modelname": "gr/props/let_r/let_r.mdl",
-     "phys": true,
-     "bodies": 1
-    },
-    {
-     "qc": "modelsrc/gr/props/let_s/let_s.qc",
-     "folder": "let_s",
-     "modelname": "gr/props/let_s/let_s.mdl",
-     "phys": true,
-     "bodies": 1
-    },
-    {
-     "qc": "modelsrc/gr/props/let_sh/let_sh.qc",
-     "folder": "let_sh",
-     "modelname": "gr/props/let_sh/let_sh.mdl",
-     "phys": true,
-     "bodies": 1
-    },
-    {
-     "qc": "modelsrc/gr/props/let_shch/let_shch.qc",
-     "folder": "let_shch",
-     "modelname": "gr/props/let_shch/let_shch.mdl",
-     "phys": true,
-     "bodies": 1
-    },
-    {
-     "qc": "modelsrc/gr/props/let_soft/let_soft.qc",
-     "folder": "let_soft",
-     "modelname": "gr/props/let_soft/let_soft.mdl",
-     "phys": true,
-     "bodies": 1
-    },
-    {
-     "qc": "modelsrc/gr/props/let_t/let_t.qc",
-     "folder": "let_t",
-     "modelname": "gr/props/let_t/let_t.mdl",
-     "phys": true,
-     "bodies": 1
-    },
-    {
-     "qc": "modelsrc/gr/props/let_u/let_u.qc",
-     "folder": "let_u",
-     "modelname": "gr/props/let_u/let_u.mdl",
-     "phys": true,
-     "bodies": 1
-    },
-    {
-     "qc": "modelsrc/gr/props/let_v/let_v.qc",
-     "folder": "let_v",
-     "modelname": "gr/props/let_v/let_v.mdl",
-     "phys": true,
-     "bodies": 1
-    },
-    {
-     "qc": "modelsrc/gr/props/let_y/let_y.qc",
-     "folder": "let_y",
-     "modelname": "gr/props/let_y/let_y.mdl",
-     "phys": true,
-     "bodies": 1
-    },
-    {
-     "qc": "modelsrc/gr/props/let_ya/let_ya.qc",
-     "folder": "let_ya",
-     "modelname": "gr/props/let_ya/let_ya.mdl",
-     "phys": true,
-     "bodies": 1
-    },
-    {
-     "qc": "modelsrc/gr/props/let_yo/let_yo.qc",
-     "folder": "let_yo",
-     "modelname": "gr/props/let_yo/let_yo.mdl",
-     "phys": true,
-     "bodies": 1
-    },
-    {
-     "qc": "modelsrc/gr/props/let_yu/let_yu.qc",
-     "folder": "let_yu",
-     "modelname": "gr/props/let_yu/let_yu.mdl",
-     "phys": true,
-     "bodies": 1
-    },
-    {
-     "qc": "modelsrc/gr/props/let_z/let_z.qc",
-     "folder": "let_z",
-     "modelname": "gr/props/let_z/let_z.mdl",
-     "phys": true,
-     "bodies": 1
-    },
-    {
-     "qc": "modelsrc/gr/props/let_zh/let_zh.qc",
-     "folder": "let_zh",
-     "modelname": "gr/props/let_zh/let_zh.mdl",
-     "phys": true,
-     "bodies": 1
-    },
-    {
-     "qc": "modelsrc/gr/props/mic_desk/mic_desk.qc",
-     "folder": "mic_desk",
-     "modelname": "gr/props/mic_desk/mic_desk.mdl",
-     "phys": true,
-     "bodies": 6
-    },
-    {
-     "qc": "modelsrc/gr/props/mic_desk_40/mic_desk_40.qc",
-     "folder": "mic_desk_40",
-     "modelname": "gr/props/mic_desk_40/mic_desk_40.mdl",
-     "phys": true,
-     "bodies": 6
-    },
-    {
-     "qc": "modelsrc/gr/props/mic_desk_60/mic_desk_60.qc",
-     "folder": "mic_desk_60",
-     "modelname": "gr/props/mic_desk_60/mic_desk_60.mdl",
-     "phys": true,
-     "bodies": 6
-    },
-    {
-     "qc": "modelsrc/gr/props/mic_floor/mic_floor.qc",
-     "folder": "mic_floor",
-     "modelname": "gr/props/mic_floor/mic_floor.mdl",
-     "phys": true,
-     "bodies": 6
-    },
-    {
-     "qc": "modelsrc/gr/props/mic_floor_40/mic_floor_40.qc",
-     "folder": "mic_floor_40",
-     "modelname": "gr/props/mic_floor_40/mic_floor_40.mdl",
-     "phys": true,
-     "bodies": 6
-    },
-    {
-     "qc": "modelsrc/gr/props/mic_floor_60/mic_floor_60.qc",
-     "folder": "mic_floor_60",
-     "modelname": "gr/props/mic_floor_60/mic_floor_60.mdl",
-     "phys": true,
-     "bodies": 6
-    },
-    {
-     "qc": "modelsrc/gr/props/tribune/tribune.qc",
-     "folder": "tribune",
-     "modelname": "gr/props/tribune/tribune.mdl",
-     "phys": true,
-     "bodies": 6
-    }
-   ]
-  }
- ]
+  ]
 }

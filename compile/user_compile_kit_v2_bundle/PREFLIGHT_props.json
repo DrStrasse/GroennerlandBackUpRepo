@@ -1,5 +1,5 @@
 {
- "pack_root": "/tmp/cgv8h/gr_congress_props_v8",
+ "pack_root": "/tmp/cgv8final/gr_congress_props_v8",
  "models": [
   {
    "qc": "modelsrc/gr/props/banner_wall/banner_wall.qc",
@@ -44,6 +44,23 @@
    "staticprop": true,
    "solid": true,
    "bodies": 1
+  },
+  {
+   "qc": "modelsrc/gr/props/flag_crossbar/flag_crossbar.qc",
+   "modelname": "gr/props/flag_crossbar/flag_crossbar.mdl",
+   "materials": [
+    "gr_wood_dark",
+    "gr_brass",
+    "gr_gold",
+    "gr_banner_tall",
+    "gr_fringe",
+    "gr_cloth_deep"
+   ],
+   "errors": [],
+   "warnings": [],
+   "staticprop": true,
+   "solid": true,
+   "bodies": 6
   },
   {
    "qc": "modelsrc/gr/props/flag_desk/flag_desk.qc",
@@ -127,6 +144,21 @@
    "staticprop": true,
    "solid": true,
    "bodies": 5
+  },
+  {
+   "qc": "modelsrc/gr/props/gr_emblem_panel/gr_emblem_panel.qc",
+   "modelname": "gr/props/gr_emblem_panel/gr_emblem_panel.mdl",
+   "materials": [
+    "gr_wood_dark",
+    "gr_wood_mid",
+    "gr_brass",
+    "gr_emblem_panel"
+   ],
+   "errors": [],
+   "warnings": [],
+   "staticprop": true,
+   "solid": true,
+   "bodies": 4
   },
   {
    "qc": "modelsrc/gr/props/gr_medal_bar/gr_medal_bar.qc",
@@ -769,12 +801,12 @@
    "bodies": 6
   }
  ],
- "materials_dir": "/tmp/cgv8h/gr_congress_props_v8/materials",
+ "materials_dir": "/tmp/cgv8final/gr_congress_props_v8/materials",
  "errors": [],
  "warnings": [],
  "materials_used": 24,
  "vmt_count": 28,
  "vtf_count": 56,
- "qc_count": 56,
+ "qc_count": 58,
  "blocking": 0
 }

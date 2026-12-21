@@ -299,7 +299,10 @@ def tex_logo(size, kind, seed=81):
     elif kind == "banner_wide":
         _fit_into(canvas, emblem, int(w * 0.14), h // 2, height=int(h * 0.82))
     elif kind == "emblem_panel":
-        _fit_into(canvas, emblem, w // 2, h // 2, height=int(h * 0.80))
+        # щит панели 0.70 (выше, чем шире), текстура 1:1 -> растягиваем по ширине,
+        # иначе круглая эмблема на панели читается овалом
+        eh = int(h * 0.80)
+        _fit_into_wh(canvas, emblem, w // 2, h // 2, int(eh * (w / h) / 0.70), eh)
     elif kind == "emblem_square":
         _fit_into(canvas, emblem, w // 2, h // 2, height=int(h * 0.88))
     else:

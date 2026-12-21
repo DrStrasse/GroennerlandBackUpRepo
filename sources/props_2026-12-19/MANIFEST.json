@@ -1,159 +1,162 @@
 {
- "pack": "gr_congress_props_v8",
- "date": "2026-12-21",
- "kind": "static_props",
- "status": "published",
- "compiled": false,
- "game_executed": false,
- "sources": {
-  "props_spec": "props/congress/props.json",
-  "materials_lib": "props/congress/materials.json",
-  "art": "props/congress/art/",
-  "art_source": "sources/props_2026-12-19/art_src/groennerland_reich.jpg",
-  "reference": "sources/props_2026-12-19/art_src/congress_hall_reference.jpg",
-  "builders": [
-   "scripts/build_props.py",
-   "scripts/build_prop_letters.py",
-   "scripts/build_congress_v8.py"
+  "pack": "gr_congress_props_v8",
+  "date": "2026-12-21",
+  "kind": "static_props",
+  "status": "published",
+  "compiled": false,
+  "game_executed": false,
+  "sources": {
+    "props_spec": "props/congress/props.json",
+    "materials_lib": "props/congress/materials.json",
+    "art": "props/congress/art/",
+    "art_source": "sources/props_2026-12-19/art_src/groennerland_reich.jpg",
+    "reference": "sources/props_2026-12-19/art_src/congress_hall_reference.jpg",
+    "builders": [
+      "scripts/build_props.py",
+      "scripts/build_prop_letters.py",
+      "scripts/build_congress_v8.py"
+    ],
+    "materials_v8": "scripts/congress_surface_v8.py",
+    "previews_v8": "scripts/render_props_v8.py",
+    "textured_renderer": "scripts/render_smd_textured.py",
+    "report_v8": "reports/CONGRESS_PROPS_V8_RU.md",
+    "carry": "gr_congress_props_v7 (микрофоны, трибуна, лозунг, буквы)"
+  },
+  "commands": [
+    "python3 scripts/build_prop_art.py --out props/congress/art",
+    "python3 scripts/build_props.py --spec props/congress/props.json --out <out> --report <out>/report.json",
+    "LD_LIBRARY_PATH=/tmp/xstubs /tmp/bvenv/bin/python scripts/build_prop_letters.py --out <out>/gr_congress_props_v7 --height 48 --depth 6 --demo \"ДА ЗДРАВСТВУЕТ XII СЪЕЗД\" --report <out>/letters_report.json",
+    "python3 scripts/check_smd_materials.py <out>/gr_congress_props_v7/modelsrc",
+    "LD_LIBRARY_PATH=/tmp/xstubs /tmp/bvenv/bin/python scripts/render_congress_mics.py --pack <out>/gr_congress_props_v7 --out previews/props_2026-12-19",
+    "python3 scripts/build_congress_v8.py --out <out> --carry <v7 modelsrc>/gr/props --tex-size 256 --report <out>/report.json",
+    "python3 scripts/check_smd_materials.py <out>/gr_congress_props_v8/modelsrc",
+    "python3 scripts/render_props_v8.py --pack <out>/gr_congress_props_v8 --dir previews/props_2026-12-19/v8"
   ],
-  "materials_v8": "scripts/congress_surface_v8.py",
-  "previews_v8": "scripts/render_props_v8.py",
-  "textured_renderer": "scripts/render_smd_textured.py",
-  "report_v8": "reports/CONGRESS_PROPS_V8_RU.md",
-  "carry": "gr_congress_props_v7 (микрофоны, трибуна, лозунг, буквы)"
- },
- "commands": [
-  "python3 scripts/build_prop_art.py --out props/congress/art",
-  "python3 scripts/build_props.py --spec props/congress/props.json --out <out> --report <out>/report.json",
-  "LD_LIBRARY_PATH=/tmp/xstubs /tmp/bvenv/bin/python scripts/build_prop_letters.py --out <out>/gr_congress_props_v7 --height 48 --depth 6 --demo \"ДА ЗДРАВСТВУЕТ XII СЪЕЗД\" --report <out>/letters_report.json",
-  "python3 scripts/check_smd_materials.py <out>/gr_congress_props_v7/modelsrc",
-  "LD_LIBRARY_PATH=/tmp/xstubs /tmp/bvenv/bin/python scripts/render_congress_mics.py --pack <out>/gr_congress_props_v7 --out previews/props_2026-12-19",
-  "python3 scripts/build_congress_v8.py --out <out> --carry <v7 modelsrc>/gr/props --tex-size 256 --report <out>/report.json",
-  "python3 scripts/check_smd_materials.py <out>/gr_congress_props_v8/modelsrc",
-  "python3 scripts/render_props_v8.py --pack <out>/gr_congress_props_v8 --dir previews/props_2026-12-19/v8"
- ],
- "packs": {
-  "gr_congress_props_v3": {
-   "file": "gr_congress_props_v3.zip",
-   "bytes": 1143121,
-   "sha256": "665ac247110aa3be045d9ba84f6788a37502fba2c089bac858fe502038f2844b",
-   "entries": 392,
-   "uncompressed_bytes": 16764304,
-   "broken": "SMD: имя материала один раз на блок triangles -> StudioMDL: Too many materials used, max 64; используйте v4"
+  "packs": {
+    "gr_congress_props_v3": {
+      "file": "gr_congress_props_v3.zip",
+      "bytes": 1143121,
+      "sha256": "665ac247110aa3be045d9ba84f6788a37502fba2c089bac858fe502038f2844b",
+      "entries": 392,
+      "uncompressed_bytes": 16764304,
+      "broken": "SMD: имя материала один раз на блок triangles -> StudioMDL: Too many materials used, max 64; используйте v4"
+    },
+    "gr_congress_props_v4": {
+      "file": "gr_congress_props_v4.zip",
+      "bytes": 1188381,
+      "sha256": "f5952e8ee5dcc28663e52a4b0a0e7fe4edf05bd96f547e0d28ea61f1dff20d4c",
+      "entries": 392,
+      "uncompressed_bytes": 17123915,
+      "content": {
+        "modelsrc_qc": 59,
+        "materials_vmt": 18,
+        "materials_vtf": 18,
+        "smd_files": 210,
+        "letters_cyrillic": 33,
+        "letters_digits": 10,
+        "letters_roman": 7,
+        "props": 8,
+        "demo_models": 1
+      },
+      "notes": "v3 + исправление формата SMD (имя материала перед каждым треугольником); геометрия без изменений"
+    },
+    "gr_congress_props_v5": {
+      "file": "gr_congress_props_v5.zip",
+      "bytes": 1369238,
+      "sha256": "4f71e1d3c94a452b0c928a90028c8b620ca6cfabf601d832b7a6710379c1fe31",
+      "entries": 432,
+      "uncompressed_bytes": 19976726,
+      "content": {
+        "modelsrc_qc": 63,
+        "materials_vmt": 18,
+        "materials_vtf": 18,
+        "smd_files": 242,
+        "props": 12,
+        "mic_tilt_variants": 3,
+        "letters_cyrillic": 33,
+        "letters_digits": 10,
+        "letters_roman": 7,
+        "demo_models": 1,
+        "triangles": 50360
+      },
+      "notes": "v4 + гладкие нормали (авто-сглаживание 40°) и микрофоны с наклоном головки 0/40/60°: mic_desk, mic_desk_40, mic_desk_60, mic_floor, mic_floor_40, mic_floor_60",
+      "note": "оставлен для истории: у mic_floor_40 / mic_floor_60 наклонялась только сетка с куполом, корпус оставался вертикальным — используйте v6"
+    },
+    "gr_congress_props_v6": {
+      "file": "gr_congress_props_v6.zip",
+      "bytes": 1379252,
+      "sha256": "a043f7c59e8f31b3936c4e8b1a6bc951c25fc5ee8ad46b201fa2ee1794955bf9",
+      "entries": 432,
+      "uncompressed_bytes": 20140161,
+      "content": {
+        "modelsrc_qc": 63,
+        "materials_vmt": 18,
+        "materials_vtf": 18,
+        "smd_files": 242,
+        "props": 12,
+        "mic_tilt_variants": 3,
+        "letters_cyrillic": 33,
+        "letters_digits": 10,
+        "letters_roman": 7,
+        "demo_models": 1,
+        "triangles": 51032
+      },
+      "notes": "v5 + исправленный наклон напольного микрофона: поворачивается вся головка (корпус + сетка + купол), на оси вращения шарнирный барабан; геометрия остальных пропов без изменений"
+    },
+    "gr_congress_props_v7": {
+      "file": "gr_congress_props_v7.zip",
+      "bytes": 1435531,
+      "sha256": "1bcfb77ab731fd6f0349a4f9085ee5dfc3a6de57d8698957f8a068c80c864585",
+      "entries": 432,
+      "uncompressed_bytes": 20633045,
+      "content": {
+        "modelsrc_qc": 63,
+        "materials_vmt": 18,
+        "materials_vtf": 18,
+        "smd_files": 242,
+        "props": 12,
+        "mic_tilt_variants": 3,
+        "letters_cyrillic": 33,
+        "letters_digits": 10,
+        "letters_roman": 7,
+        "demo_models": 1,
+        "triangles": 53804
+      },
+      "notes": "v6 + новый шарнир микрофонов: воротник-хомут на штоке, два плеча со скруглёнными головками r 0.30, цапфы юбки головки между плечами на оси вращения, латунные винты оси; барабан и шайба убраны; остальные пропы без изменений"
+    },
+    "gr_congress_props_v8": {
+      "file": "packs/gr_congress_props_v8.zip",
+      "bytes": 21328140,
+      "sha256": "a86e66ce34a5771159bf843b5037c2948c3a681b74f0bc34927b5dcae3ea4c35",
+      "entries": 542,
+      "uncompressed_bytes": 160507413,
+      "models": 58,
+      "materials": 28,
+      "triangles": 99404,
+      "compiled": false,
+      "game_executed": false,
+      "tex_size": 512,
+      "revision": 2
+    }
   },
-  "gr_congress_props_v4": {
-   "file": "gr_congress_props_v4.zip",
-   "bytes": 1188381,
-   "sha256": "f5952e8ee5dcc28663e52a4b0a0e7fe4edf05bd96f547e0d28ea61f1dff20d4c",
-   "entries": 392,
-   "uncompressed_bytes": 17123915,
-   "content": {
-    "modelsrc_qc": 59,
-    "materials_vmt": 18,
-    "materials_vtf": 18,
-    "smd_files": 210,
-    "letters_cyrillic": 33,
-    "letters_digits": 10,
-    "letters_roman": 7,
-    "props": 8,
-    "demo_models": 1
-   },
-   "notes": "v3 + исправление формата SMD (имя материала перед каждым треугольником); геометрия без изменений"
+  "docs": {
+    "ru_report": "reports/PROPS_CONGRESS_2026-12-19_RU.md",
+    "previews": "previews/props_2026-12-19/",
+    "build_report": "sources/props_2026-12-19/report.json"
   },
-  "gr_congress_props_v5": {
-   "file": "gr_congress_props_v5.zip",
-   "bytes": 1369238,
-   "sha256": "4f71e1d3c94a452b0c928a90028c8b620ca6cfabf601d832b7a6710379c1fe31",
-   "entries": 432,
-   "uncompressed_bytes": 19976726,
-   "content": {
-    "modelsrc_qc": 63,
-    "materials_vmt": 18,
-    "materials_vtf": 18,
-    "smd_files": 242,
-    "props": 12,
-    "mic_tilt_variants": 3,
-    "letters_cyrillic": 33,
-    "letters_digits": 10,
-    "letters_roman": 7,
-    "demo_models": 1,
-    "triangles": 50360
-   },
-   "notes": "v4 + гладкие нормали (авто-сглаживание 40°) и микрофоны с наклоном головки 0/40/60°: mic_desk, mic_desk_40, mic_desk_60, mic_floor, mic_floor_40, mic_floor_60",
-   "note": "оставлен для истории: у mic_floor_40 / mic_floor_60 наклонялась только сетка с куполом, корпус оставался вертикальным — используйте v6"
-  },
-  "gr_congress_props_v6": {
-   "file": "gr_congress_props_v6.zip",
-   "bytes": 1379252,
-   "sha256": "a043f7c59e8f31b3936c4e8b1a6bc951c25fc5ee8ad46b201fa2ee1794955bf9",
-   "entries": 432,
-   "uncompressed_bytes": 20140161,
-   "content": {
-    "modelsrc_qc": 63,
-    "materials_vmt": 18,
-    "materials_vtf": 18,
-    "smd_files": 242,
-    "props": 12,
-    "mic_tilt_variants": 3,
-    "letters_cyrillic": 33,
-    "letters_digits": 10,
-    "letters_roman": 7,
-    "demo_models": 1,
-    "triangles": 51032
-   },
-   "notes": "v5 + исправленный наклон напольного микрофона: поворачивается вся головка (корпус + сетка + купол), на оси вращения шарнирный барабан; геометрия остальных пропов без изменений"
-  },
-  "gr_congress_props_v7": {
-   "file": "gr_congress_props_v7.zip",
-   "bytes": 1435531,
-   "sha256": "1bcfb77ab731fd6f0349a4f9085ee5dfc3a6de57d8698957f8a068c80c864585",
-   "entries": 432,
-   "uncompressed_bytes": 20633045,
-   "content": {
-    "modelsrc_qc": 63,
-    "materials_vmt": 18,
-    "materials_vtf": 18,
-    "smd_files": 242,
-    "props": 12,
-    "mic_tilt_variants": 3,
-    "letters_cyrillic": 33,
-    "letters_digits": 10,
-    "letters_roman": 7,
-    "demo_models": 1,
-    "triangles": 53804
-   },
-   "notes": "v6 + новый шарнир микрофонов: воротник-хомут на штоке, два плеча со скруглёнными головками r 0.30, цапфы юбки головки между плечами на оси вращения, латунные винты оси; барабан и шайба убраны; остальные пропы без изменений"
-  },
-  "gr_congress_props_v8": {
-   "file": "packs/gr_congress_props_v8.zip",
-   "bytes": 13882457,
-   "sha256": "4e30ccde87536e0fc30ef8a614129c815c74f393dfdd2ae5614f4996bc56229a",
-   "entries": 524,
-   "uncompressed_bytes": 117114674,
-   "models": 56,
-   "materials": 28,
-   "triangles": 93864,
-   "compiled": false,
-   "game_executed": false
-  }
- },
- "docs": {
-  "ru_report": "reports/PROPS_CONGRESS_2026-12-19_RU.md",
-  "previews": "previews/props_2026-12-19/",
-  "build_report": "sources/props_2026-12-19/report.json"
- },
- "notes": [
-  "Флаги/транспаранты/трибуна/микрофоны — $staticprop, один бокс-халл каждый.",
-  "v3: точёные детали через новую примитиву lathe (профиль вращения) — базы, наконечники, кольца, бандажи, пьедестал с болтами; трибуна — 1828 треугольников, пилястры/филёнки/карниз/поручень/ступени.",
-  "Микрофоны v2: отдельные материалы сетки, накатки, корпуса, кабеля и стали; капсюль — цилиндр + купол (sphere), кабель — swept tube.",
-  "Буквы и цифры — настоящая 3D-геометрия (экструзия TTF DejaVu Serif Bold), высота 48 юнитов.",
-  "VTF — BGRA8888, степени двойки, без внешних утилит (srctools).",
-  "Динамические флаги (качание на костях) не делались — по запросу нужны статические.",
-  "SMD: имя материала перед КАЖДЫМ треугольником; проверка — scripts/check_smd_materials.py (все 63 модели ok, максимум 2 материала на модель).",
-  "v5: в SMD пишутся нормали на вершину (усреднение соседних граней < 40°, как Blender Shade Smooth + Auto Smooth); геометрия не менялась.",
-  "v6: наклон головки микрофона — вокруг оси Y через шарнир (z=13.6 настольный, z=56.4 стоечный); наклоняются корпус + сетка + верхнее кольцо + купол (props.json: 17-20 и 23-26), на оси — шарнирный барабан (28 сегментов, gr_mic_steel).",
-  "v7: шарнир микрофонов — воротник-хомут на штоке (r 0.42), два плеча 0.28x0.13x1.44 с наклоном 13.7 град. и головками r 0.30 на оси (0,0,13.8)/(0,0,56.63), цапфы юбки r 0.24 между плечами, латунные винты оси r 0.10; барабан и шайба v6 убраны; 63 модели, 53 804 треугольника."
- ],
- "revision_note": "v7 = v6 + переделанный шарнир микрофонов (барабан и шайба убраны; воротник + два плеча со скруглёнными головками + цапфы юбки + латунные винты оси; юбка закрывает низ конуса).",
- "note": "v8: полотнища переделаны (волна, провис, бахрома, люверсы, кисти), символика переделана (герб, три степени награды, звезда, кокарда, знак, штандарт, вымпел); микрофоны, трибуна, лозунг и алфавит перенесены из v7"
+  "notes": [
+    "Флаги/транспаранты/трибуна/микрофоны — $staticprop, один бокс-халл каждый.",
+    "v3: точёные детали через новую примитиву lathe (профиль вращения) — базы, наконечники, кольца, бандажи, пьедестал с болтами; трибуна — 1828 треугольников, пилястры/филёнки/карниз/поручень/ступени.",
+    "Микрофоны v2: отдельные материалы сетки, накатки, корпуса, кабеля и стали; капсюль — цилиндр + купол (sphere), кабель — swept tube.",
+    "Буквы и цифры — настоящая 3D-геометрия (экструзия TTF DejaVu Serif Bold), высота 48 юнитов.",
+    "VTF — BGRA8888, степени двойки, без внешних утилит (srctools).",
+    "Динамические флаги (качание на костях) не делались — по запросу нужны статические.",
+    "SMD: имя материала перед КАЖДЫМ треугольником; проверка — scripts/check_smd_materials.py (все 63 модели ok, максимум 2 материала на модель).",
+    "v5: в SMD пишутся нормали на вершину (усреднение соседних граней < 40°, как Blender Shade Smooth + Auto Smooth); геометрия не менялась.",
+    "v6: наклон головки микрофона — вокруг оси Y через шарнир (z=13.6 настольный, z=56.4 стоечный); наклоняются корпус + сетка + верхнее кольцо + купол (props.json: 17-20 и 23-26), на оси — шарнирный барабан (28 сегментов, gr_mic_steel).",
+    "v7: шарнир микрофонов — воротник-хомут на штоке (r 0.42), два плеча 0.28x0.13x1.44 с наклоном 13.7 град. и головками r 0.30 на оси (0,0,13.8)/(0,0,56.63), цапфы юбки r 0.24 между плечами, латунные винты оси r 0.10; барабан и шайба v6 убраны; 63 модели, 53 804 треугольника.",
+    "v8 (ревизия 2): добавлены flag_crossbar (парадный флаг на горизонтальной перекладине, полотнище 91 x 183 см на 9 кольцах) и gr_emblem_panel (герб на настенной панели 127 x 173 см, рама с фаской, ушки для подвеса); текстуры собраны на --tex-size 512 (было 256), кроме полотнищ, которые и так режутся в 2048 px по ширине; в congress_surface_v8.py добавлен _fit_into_wh, чтобы круглая эмблема не растягивалась в овал на панели 0.70."
+  ],
+  "revision_note": "v7 = v6 + переделанный шарнир микрофонов (барабан и шайба убраны; воротник + два плеча со скруглёнными головками + цапфы юбки + латунные винты оси; юбка закрывает низ конуса).",
+  "note": "v8: полотнища переделаны (волна, провис, бахрома, люверсы, кисти), символика переделана (герб, три степени награды, звезда, кокарда, знак, штандарт, вымпел), добавлены флаг на перекладине и герб на панели; микрофоны, трибуна, лозунг и алфавит перенесены из v7"
 }

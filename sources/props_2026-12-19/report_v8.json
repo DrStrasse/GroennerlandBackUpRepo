@@ -634,6 +634,90 @@
       "triangles": 840
     },
     {
+      "name": "flag_crossbar",
+      "note": "флаг на перекладине 2.2 м: база на трёх опорах, древко, перекладина, полотнище 92 × 126 см на девяти кольцах, бахрома, кисти",
+      "parts": [
+        {
+          "material": "gr_wood_dark",
+          "smd": "flag_crossbar_wood_dark.smd",
+          "triangles": 344
+        },
+        {
+          "material": "gr_brass",
+          "smd": "flag_crossbar_brass.smd",
+          "triangles": 2208
+        },
+        {
+          "material": "gr_gold",
+          "smd": "flag_crossbar_gold.smd",
+          "triangles": 432
+        },
+        {
+          "material": "gr_banner_tall",
+          "smd": "flag_crossbar_banner_tall.smd",
+          "triangles": 832
+        },
+        {
+          "material": "gr_fringe",
+          "smd": "flag_crossbar_fringe.smd",
+          "triangles": 800
+        },
+        {
+          "material": "gr_cloth_deep",
+          "smd": "flag_crossbar_cloth_deep.smd",
+          "triangles": 200
+        }
+      ],
+      "bbox_units": [
+        10.2,
+        40.01,
+        88.44
+      ],
+      "bbox_cm": [
+        25.9,
+        101.6,
+        224.6
+      ],
+      "triangles": 4816
+    },
+    {
+      "name": "gr_emblem_panel",
+      "note": "герб на настенной панели 128 × 172 см: рама с фаской, подложка, полотно с эмблемой, два ушка для подвеса",
+      "parts": [
+        {
+          "material": "gr_wood_dark",
+          "smd": "gr_emblem_panel_wood_dark.smd",
+          "triangles": 12
+        },
+        {
+          "material": "gr_wood_mid",
+          "smd": "gr_emblem_panel_wood_mid.smd",
+          "triangles": 176
+        },
+        {
+          "material": "gr_brass",
+          "smd": "gr_emblem_panel_brass.smd",
+          "triangles": 524
+        },
+        {
+          "material": "gr_emblem_panel",
+          "smd": "gr_emblem_panel_emblem_panel.smd",
+          "triangles": 12
+        }
+      ],
+      "bbox_units": [
+        50.0,
+        2.8,
+        69.7
+      ],
+      "bbox_cm": [
+        127.0,
+        7.1,
+        177.0
+      ],
+      "triangles": 724
+    },
+    {
       "name": "mic_desk",
       "note": "перенесено из v7 без изменений",
       "triangles": 2740
@@ -915,8 +999,8 @@
     "gr_cloth_red": {
       "vmt": "models/gr/props/congress/gr_cloth_red.vmt",
       "vtf": {
-        "width": 256,
-        "height": 256,
+        "width": 512,
+        "height": 512,
         "format": "BGRA8888"
       },
       "normal": true,
@@ -927,8 +1011,8 @@
     "gr_cloth_deep": {
       "vmt": "models/gr/props/congress/gr_cloth_deep.vmt",
       "vtf": {
-        "width": 256,
-        "height": 256,
+        "width": 512,
+        "height": 512,
         "format": "BGRA8888"
       },
       "normal": true,
@@ -939,8 +1023,8 @@
     "gr_cloth_black": {
       "vmt": "models/gr/props/congress/gr_cloth_black.vmt",
       "vtf": {
-        "width": 256,
-        "height": 256,
+        "width": 512,
+        "height": 512,
         "format": "BGRA8888"
       },
       "normal": true,
@@ -951,8 +1035,8 @@
     "gr_silk_ribbon": {
       "vmt": "models/gr/props/congress/gr_silk_ribbon.vmt",
       "vtf": {
-        "width": 256,
-        "height": 256,
+        "width": 512,
+        "height": 512,
         "format": "BGRA8888"
       },
       "normal": true,
@@ -963,8 +1047,8 @@
     "gr_fringe": {
       "vmt": "models/gr/props/congress/gr_fringe.vmt",
       "vtf": {
-        "width": 256,
-        "height": 256,
+        "width": 512,
+        "height": 512,
         "format": "BGRA8888"
       },
       "normal": true,
@@ -975,8 +1059,8 @@
     "gr_gold": {
       "vmt": "models/gr/props/congress/gr_gold.vmt",
       "vtf": {
-        "width": 256,
-        "height": 256,
+        "width": 512,
+        "height": 512,
         "format": "BGRA8888"
       },
       "normal": true,
@@ -987,8 +1071,8 @@
     "gr_silver": {
       "vmt": "models/gr/props/congress/gr_silver.vmt",
       "vtf": {
-        "width": 256,
-        "height": 256,
+        "width": 512,
+        "height": 512,
         "format": "BGRA8888"
       },
       "normal": true,
@@ -999,8 +1083,8 @@
     "gr_bronze": {
       "vmt": "models/gr/props/congress/gr_bronze.vmt",
       "vtf": {
-        "width": 256,
-        "height": 256,
+        "width": 512,
+        "height": 512,
         "format": "BGRA8888"
       },
       "normal": true,
@@ -1011,8 +1095,8 @@
     "gr_nickel": {
       "vmt": "models/gr/props/congress/gr_nickel.vmt",
       "vtf": {
-        "width": 256,
-        "height": 256,
+        "width": 512,
+        "height": 512,
         "format": "BGRA8888"
       },
       "normal": true,
@@ -1023,8 +1107,8 @@
     "gr_steel": {
       "vmt": "models/gr/props/congress/gr_steel.vmt",
       "vtf": {
-        "width": 256,
-        "height": 256,
+        "width": 512,
+        "height": 512,
         "format": "BGRA8888"
       },
       "normal": true,
@@ -1035,8 +1119,8 @@
     "gr_brass": {
       "vmt": "models/gr/props/congress/gr_brass.vmt",
       "vtf": {
-        "width": 256,
-        "height": 256,
+        "width": 512,
+        "height": 512,
         "format": "BGRA8888"
       },
       "normal": true,
@@ -1047,8 +1131,8 @@
     "gr_black": {
       "vmt": "models/gr/props/congress/gr_black.vmt",
       "vtf": {
-        "width": 256,
-        "height": 256,
+        "width": 512,
+        "height": 512,
         "format": "BGRA8888"
       },
       "normal": true,
@@ -1083,8 +1167,8 @@
     "gr_leather": {
       "vmt": "models/gr/props/congress/gr_leather.vmt",
       "vtf": {
-        "width": 256,
-        "height": 256,
+        "width": 512,
+        "height": 512,
         "format": "BGRA8888"
       },
       "normal": true,
@@ -1095,8 +1179,8 @@
     "gr_wood_mid": {
       "vmt": "models/gr/props/congress/gr_wood_mid.vmt",
       "vtf": {
-        "width": 256,
-        "height": 256,
+        "width": 512,
+        "height": 512,
         "format": "BGRA8888"
       },
       "normal": true,
@@ -1107,8 +1191,8 @@
     "gr_wood_dark": {
       "vmt": "models/gr/props/congress/gr_wood_dark.vmt",
       "vtf": {
-        "width": 256,
-        "height": 256,
+        "width": 512,
+        "height": 512,
         "format": "BGRA8888"
       },
       "normal": true,
@@ -1131,8 +1215,8 @@
     "gr_mic_knurl": {
       "vmt": "models/gr/props/congress/gr_mic_knurl.vmt",
       "vtf": {
-        "width": 256,
-        "height": 256,
+        "width": 512,
+        "height": 512,
         "format": "BGRA8888"
       },
       "normal": true,
@@ -1143,8 +1227,8 @@
     "gr_mic_body": {
       "vmt": "models/gr/props/congress/gr_mic_body.vmt",
       "vtf": {
-        "width": 256,
-        "height": 256,
+        "width": 512,
+        "height": 512,
         "format": "BGRA8888"
       },
       "normal": true,
@@ -1155,8 +1239,8 @@
     "gr_mic_cable": {
       "vmt": "models/gr/props/congress/gr_mic_cable.vmt",
       "vtf": {
-        "width": 256,
-        "height": 256,
+        "width": 512,
+        "height": 512,
         "format": "BGRA8888"
       },
       "normal": true,
@@ -1167,8 +1251,8 @@
     "gr_mic_steel": {
       "vmt": "models/gr/props/congress/gr_mic_steel.vmt",
       "vtf": {
-        "width": 256,
-        "height": 256,
+        "width": 512,
+        "height": 512,
         "format": "BGRA8888"
       },
       "normal": true,
@@ -1177,6 +1261,6 @@
       "qc_flags": []
     }
   },
-  "total_triangles": 93864,
-  "models": 56
+  "total_triangles": 99404,
+  "models": 58
 }
