@@ -1,18 +1,22 @@
 {
- "pack": "gr_darkmatter_reactor_v8",
+ "pack": "gr_darkmatter_reactor_v8_1",
  "date": "2026-12-19",
  "kind": "static_props",
  "status": "published",
  "compiled": false,
  "game_executed": false,
- "note": "переработка с нуля: кубический зал + сферическое ядро из четырёх стёкол; предыдущая установка — gr_darkmatter_core_v6 (оставлена для истории)",
+ "note": "переделка узлов по замечаниям: один марш 70 ступеней вместо двух, проёмы в наружном ограждении обхода, щиты на стенах, пульт с пола у щитов; геометрия зала и ядра не менялась",
  "sources": {
   "builder": "scripts/build_darkmatter_reactor.py",
   "materials": "scripts/dm_surface.py",
   "materials_check": "scripts/check_dm_materials.py",
   "previews": "scripts/render_dm_reactor_previews.py",
   "renderer": "scripts/render_smd_software.py",
-  "report": "sources/darkmatter_reactor_2026-12-19/report.json"
+  "report": "sources/darkmatter_reactor_2026-12-19/report_v8_1.json",
+  "audit": "scripts/audit_scene_logic.py",
+  "audit_rules": "docs/AUDIT_RULES_RU.md",
+  "remarks_log": "docs/REMARKS_LOG_RU.md",
+  "report_md": "reports/DM_REACTOR_V8_1_RU.md"
  },
  "commands": [
   "python3 scripts/build_darkmatter_reactor.py --out <out> --tex-size 256 --report <out>/report.json",
@@ -29,6 +33,16 @@
    "models": 4,
    "materials": 15,
    "triangles": 59464
+  },
+  "gr_darkmatter_reactor_v8_1": {
+   "file": "packs/gr_darkmatter_reactor_v8_1.zip",
+   "bytes": 6952197,
+   "sha256": "87331e8ab8dbc969fa0e3c2aa08968aa9f28ba191f56799b3ce27854b9dcb39e",
+   "unpacked_bytes": 26757310,
+   "files": 126,
+   "props": 4,
+   "triangles": 57212,
+   "materials": 15
   }
  },
  "models": {

@@ -1,5 +1,9 @@
 # ДМ-4 — реакторный зал, переработка с нуля (2026-12-19)
 
+> Актуальная версия — **v8.1**: [`reports/DM_REACTOR_V8_1_RU.md`](https://github.com/DrStrasse/GroennerlandBackUpRepo/blob/arena/7fc2cdb4-groennerlandbackuprepo/reports/DM_REACTOR_V8_1_RU.md).
+> Этот отчёт описывает v8 и оставлен как история: в v8 лестница была двумя
+> маршами с площадкой, а консоли стояли на обходе.
+
 Пак: [`gr_darkmatter_reactor_v8.zip`](https://github.com/DrStrasse/GroennerlandBackUpRepo/raw/arena/7fc2cdb4-groennerlandbackuprepo/sources/darkmatter_reactor_2026-12-19/packs/gr_darkmatter_reactor_v8.zip)
 · 6 992 658 байт · 120 файлов · sha256 `9ef6a3ef2a0f4976e332dcf5de09da797a24ca786a2a5c427e6a9a98676f0154`
 · 4 модели · 59 464 треугольника · 15 материалов · `compiled: false`, `game_executed: false`

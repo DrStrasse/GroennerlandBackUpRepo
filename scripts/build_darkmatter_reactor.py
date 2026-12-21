@@ -77,6 +77,40 @@ STAIR_W = 120.0
 LANDING_L = 120.0
 LANDING_W = 240.0
 
+# Лестница — один прямой марш от угла зала к кромке мостика az 270.
+# Почему не двухмаршевая с площадкой: на стене -Y между углом и мостиком 725
+# юнитов, а «35 + площадка 120 + 35» требует 820 — вторая площадка неизбежно
+# залезала либо под мостик (46 юнитов высоты над ступенями), либо под первую
+# площадку. Один марш 70×10 при подъёме 8 укладывается ровно и читается
+# как служебная лестница на обход.
+STAIR_STEPS = 70
+STAIR_TOP_X = -75.0                # верх марша — у кромки мостика az 270
+STAIR_RUN = STEP_TREAD * STAIR_STEPS
+STAIR_DROP = STEP_RISE * STAIR_STEPS
+STAIR_FLIGHTS = [
+    {"x_top": STAIR_TOP_X, "z_top": WALK_Z, "dir": -1.0, "steps": STAIR_STEPS,
+     "y0": STAIR_Y0, "y1": STAIR_Y0 + STAIR_W, "support": "wall"},
+]
+
+# ---- настенные щиты: на стенах, а не по диагонали в углу ------------------- #
+# (было: x = (HALF-44)·cos(45°+90°k) — щит «в углу» на самом деле висел в 66
+# юнитах от обеих стен, развёрнутый на 45°, то есть в воздухе)
+WALL_CABINETS = [
+    {"wall": "-x", "along": 300.0},
+    {"wall": "+x", "along": -320.0},
+    {"wall": "+y", "along": -300.0},
+    {"wall": "-y", "along": 480.0},
+]
+
+# ---- консоли оператора (отдельный проп, ставится на пол у настенных щитов) -- #
+# Раньше консоли стояли на обходе посреди прохода. Теперь рабочее место — на
+# полу рядом со щитом (щиты на 45/135/225/315°), со сдвигом 10° от лотка,
+# лицом к ядру: оператор видит реактор, кабель уходит в лоток у щита.
+CONSOLE_RADIUS = 700.0
+# yaw = az + 90: локальный +Y пульта (взгляд оператора) смотрит в сторону ядра
+CONSOLE_PLACEMENTS = [{"az": az + 10.0, "radius": CONSOLE_RADIUS, "yaw": az + 10.0 + 90.0}
+                      for az in (45.0, 135.0, 225.0, 315.0)]
+
 
 # --------------------------------------------------------------------------- #
 # мелкие помощники
@@ -235,22 +269,29 @@ def hall():
     a.add("dm_steel_dark", torus_band(420.0, HEIGHT - 40.0, 22.0, seg_major=32, seg_minor=8))
 
     # --- четыре настенных щита с кабельными лотками ------------------------- #
-    for az in (45.0, 135.0, 225.0, 315.0):
-        x = (HALF - 44) * math.cos(math.radians(az))
-        y = (HALF - 44) * math.sin(math.radians(az))
-        yaw = az + 180.0
+    # Щит ставится на стену: задняя стенка корпуса прижата к плоскости стены,
+    # лицевая панель смотрит в зал. Лоток идёт по полу от щита к подиуму.
+    for spot in WALL_CABINETS:
+        if spot["wall"] in ("-x", "+x"):
+            inward = (1.0 if spot["wall"] == "-x" else -1.0, 0.0)
+            base = ((HALF if spot["wall"] == "+x" else -HALF) + 35.0 * inward[0], spot["along"])
+        else:
+            inward = (0.0, 1.0 if spot["wall"] == "-y" else -1.0)
+            base = (spot["along"], (HALF if spot["wall"] == "+y" else -HALF) + 35.0 * inward[1])
+        yaw = math.degrees(math.atan2(inward[1], inward[0]))
         cab = Asm()
         cab.add("dm_steel_dark", box((70, 120, 180), (0, 0, 300), chamfer=1.6))
         cab.add("dm_paint_red", box((12, 90, 120), (36, 0, 300), chamfer=1.0))
         cab.add("dm_copper", box((10, 60, 8), (40, 0, 250), chamfer=0.8))
         cab.add("dm_copper", box((10, 60, 8), (40, 0, 330), chamfer=0.8))
-        # лоток вниз по стене
-        cab.add("dm_steel", box((80, 26, 40), (60, 0, 10), chamfer=1.0))
-        a.extend(cab.xf(move=(x, y, 0.0), rot=(0.0, 0.0, yaw)))
-        # лоток по полу от щита к подиуму: длина = расстояние до ступени подиума
-        dist = math.hypot(x, y) - (DAIS_R + 20.0)
-        ux, uy = x / math.hypot(x, y), y / math.hypot(x, y)
-        # строим вдоль +X и поворачиваем по азимуту щита
+        cab.add("dm_steel", box((80, 26, 40), (60, 0, 10), chamfer=1.0))   # ввод вниз
+        # кронштейны в стену под корпусом: щит не «висит» на панели
+        for zz in (215.0, 385.0):
+            cab.add("dm_steel_dark", box((46, 90, 12), (-14, 0, zz), chamfer=0.8))
+        a.extend(cab.xf(move=(base[0], base[1], 0.0), rot=(0.0, 0.0, yaw)))
+        # лоток по полу от щита к подиуму
+        dist = math.hypot(base[0], base[1]) - (DAIS_R + 20.0)
+        ux, uy = base[0] / math.hypot(base[0], base[1]), base[1] / math.hypot(base[0], base[1])
         tray = transform(box((dist, 46.0, 16.0), (dist / 2, 0, 12), chamfer=1.2),
                          (ux * (DAIS_R + 20.0), uy * (DAIS_R + 20.0), 0.0),
                          (0, 0, math.degrees(math.atan2(uy, ux))))
@@ -354,10 +395,10 @@ def core():
                (250 * ca, 250 * sa, 900.0),
                (300 * ca, 300 * sa, 800.0),
                (290 * ca, 290 * sa, 700.0)]
+        # Луч короны держит верх сферы. Медные «излучатели» с плазменными
+        # шарами, висевшие на z 640, убраны: у них не было ни прибора, ни
+        # питания — читались как случайные лампочки на ядре.
         a.add("dm_steel", tube(pts, 14.0, segments=10, taper=0.9))
-        a.add("dm_copper", lathe([(0.0, 0.0), (38.0, 0.0), (30.0, 34.0), (16.0, 46.0), (0.0, 46.0)],
-                                 segments=24, center=(290 * ca, 290 * sa, 640.0)))
-        a.add("dm_plasma", sphere(20.0, (290 * ca, 290 * sa, 626.0), segments=16, rings=8))
     # подвес к потолку: штанга входит в потолочную плиту, а не висит в воздухе
     for i in range(3):
         ang = 120.0 * i + 60.0
@@ -376,8 +417,10 @@ def core():
 
 def railing(r, z, a0, a1, posts, height=110.0, mat="dm_steel"):
     a = Asm()
-    for i in range(posts + 1):
-        ang = a0 + (a1 - a0) * i / posts
+    # на полном круге последняя стойка совпадает с первой — ставим на одну меньше
+    n_posts = posts - 1 if abs((a1 - a0) - 360.0) < 1e-6 else posts
+    for i in range(n_posts + 1):
+        ang = a0 + (a1 - a0) * i / max(1, n_posts)
         ca, sa = math.cos(math.radians(ang)), math.sin(math.radians(ang))
         a.add(mat, cylinder(6.5, height, (r * ca, r * sa, z + height / 2), segments=8))
     for hz in (z + height - 6.0, z + height * 0.55):
@@ -387,41 +430,79 @@ def railing(r, z, a0, a1, posts, height=110.0, mat="dm_steel"):
     return a
 
 
-def stair_flight(x_top, z_top, steps, y0, y1, mat="dm_steel"):
-    """Прямой марш вдоль X: ступени + тетивы + ограждение.
+def stair_flight(x_top, z_top, steps, y0, y1, support="wall", mat="dm_steel", direction=-1.0):
+    """Прямой марш вдоль X: ступени + тетивы + ограждение + опора.
 
-    `x_top` — кромка верхней ступени, марш идёт в -X; `y0..y1` — ширина.
+    `x_top` — кромка верхней ступени, `direction` — куда идёт спуск (+1 / −1 по X),
+    `y0..y1` — ширина.
+    Ограждение — стойки по тетивам и наклонный поручень: поперечных труб
+    между стойками нет (они превращали марш в клетку с перегородками).
+    `support="wall"` — кронштейны в стену, `"columns"` — стойки до пола.
     """
     a = Asm()
+    d = 1.0 if direction >= 0 else -1.0
     for i in range(steps):
         z = z_top - STEP_RISE * (i + 1)
-        x = x_top - STEP_TREAD * (i + 1)
-        # проступь
-        a.add("dm_ribbed", box((STEP_TREAD + 3, y1 - y0, 7), (x + STEP_TREAD / 2, (y0 + y1) / 2, z + 3.5),
+        x = x_top + d * STEP_TREAD * (i + 1)
+        a.add("dm_ribbed", box((STEP_TREAD + 3, y1 - y0, 7), (x - d * STEP_TREAD / 2, (y0 + y1) / 2, z + 3.5),
                                chamfer=0.9))
-        # подступёнок
-        a.add("dm_steel_dark", box((5, y1 - y0 - 6, STEP_RISE), (x + STEP_TREAD - 2.5, (y0 + y1) / 2,
+        a.add("dm_steel_dark", box((5, y1 - y0 - 6, STEP_RISE), (x - d * (STEP_TREAD - 2.5), (y0 + y1) / 2,
                                                                z + STEP_RISE / 2), chamfer=0.6))
-    # тетивы (наклонные балки по бокам)
     run = STEP_TREAD * steps
     drop = STEP_RISE * steps
     ang = math.degrees(math.atan2(drop, run))
     length = math.hypot(run, drop)
     for yy in (y0 - 6.0, y1 + 6.0):
         a.add("dm_steel", transform(box((length, 12, 46), (0, 0, 0), chamfer=1.4),
-                                    (x_top - run / 2, yy, z_top - drop / 2 - 18), (0, -ang, 0)))
-    # ограждение вдоль марша
-    n_posts = max(3, steps // 4)
+                                    (x_top + d * run / 2, yy, z_top - drop / 2 - 18), (0, d * ang, 0)))
+    # ограждение: стойки по тетивам + наклонный поручень на каждой стороне
+    n_posts = max(3, steps // 5)
     for i in range(n_posts + 1):
         t = i / n_posts
-        x = x_top - run * t
+        x = x_top + d * run * t
         z = z_top - drop * t
         for yy in (y0 - 6.0, y1 + 6.0):
             a.add("dm_steel", cylinder(5.5, 104, (x, yy, z + 52), segments=8))
-        a.add("dm_steel", tube([(x, y0 - 6.0, z + 102), (x, y1 + 6.0, z + 102)], 5.0, segments=6))
     for yy in (y0 - 6.0, y1 + 6.0):
-        a.add("dm_steel", tube([(x_top, yy, z_top + 102), (x_top - run, yy, z_top - drop + 102)],
+        a.add("dm_steel", tube([(x_top, yy, z_top + 102), (x_top + d * run, yy, z_top - drop + 102)],
                                5.5, segments=6))
+    # опора марша
+    if support == "wall":
+        # кронштейны из тетивы в стену: шаг привязан к длине марша
+        for i in range(1, 5):
+            t = i / 5.0
+            x = x_top + d * run * t
+            z = z_top - drop * t - 30.0
+            yy = y0 - 6.0
+            if yy - 14.0 < -HALF:                 # тетива уже у стены — короткий упор
+                a.add("dm_steel_dark", box((60, 26, 16), (x, yy - 10.0, z), chamfer=1.0))
+            else:
+                ln = abs(yy - (-HALF))
+                a.add("dm_steel_dark", box((60, ln, 16), (x, yy - ln / 2, z), chamfer=1.0))
+    else:
+        # стойки до пола под обеими тетивами + башмаки
+        for i in range(1, 4):
+            t = i / 3.0
+            x = x_top + d * run * t
+            z = z_top - drop * t - 26.0
+            for yy in (y0 - 6.0, y1 + 6.0):
+                a.add("dm_steel", cylinder(9.0, z, (x, yy, z / 2), segments=10))
+                a.add("dm_steel_dark", box((44, 44, 10), (x, yy, 5.0), chamfer=1.0))
+    return a
+
+
+def rail_line(p0, p1, posts, height=104.0, mat="dm_steel"):
+    """Прямое ограждение: стойки + два поручня между точками p0 и p1 (в плане)."""
+    a = Asm()
+    x0, y0 = p0
+    x1, y1 = p1
+    for i in range(posts + 1):
+        t = i / posts
+        x = x0 + (x1 - x0) * t
+        y = y0 + (y1 - y0) * t
+        a.add(mat, cylinder(5.5, height, (x, y, height / 2), segments=8))
+    for hz in (height - 4.0, height * 0.55):
+        a.add(mat, tube([(x0, y0, hz), (x1, y1, hz)], 5.0, segments=6))
     return a
 
 
@@ -442,10 +523,18 @@ def gantry():
         a.add("dm_steel_dark", transform(box((WALK_OUT - WALK_IN, 14, 16), (0, 0, 0), chamfer=1.0),
                                          ((WALK_IN + WALK_OUT) / 2 * ca, (WALK_IN + WALK_OUT) / 2 * sa,
                                           WALK_Z - WALK_T - 10), (0, 0, ang)))
-    # ограждение: наружное кольцо целиком, внутреннее — с проёмами у мостиков
-    a.extend(railing(WALK_OUT - 12.0, WALK_Z, 0.0, 360.0, 36))
-    for a0, a1 in ((20.0, 70.0), (110.0, 160.0), (200.0, 250.0), (290.0, 340.0)):
-        a.extend(railing(WALK_IN + 12.0, WALK_Z, a0, a1, 5, height=100.0))
+    # Ограждение: наружное — с проёмами на четыре мостика (иначе с обхода на
+    # мостик не сойти), внутреннее — глухое, кроме проёма под верх лестницы.
+    # Раньше было наоборот: наружное кольцо сплошное, а внутреннее с проёмами
+    # напротив мостиков — то есть проёмы «в ядро» и ни одного выхода на мостик.
+    bridge_half_deg = math.degrees(math.atan2(BRIDGE_W / 2.0, WALK_OUT)) + 1.5
+    for az in (0.0, 90.0, 180.0, 270.0):
+        a.extend(railing(WALK_OUT - 12.0, WALK_Z, az + bridge_half_deg,
+                         az + 90.0 - bridge_half_deg, 9))
+    stair_az = math.degrees(math.atan2(STAIR_FLIGHTS[0]["y1"], STAIR_FLIGHTS[0]["x_top"]))
+    stair_half = math.degrees(math.atan2(STAIR_W / 2.0, WALK_IN + 12.0)) + 2.0
+    a.extend(railing(WALK_IN + 12.0, WALK_Z, stair_az + stair_half,
+                     360.0 + stair_az - stair_half, 32, height=100.0))
 
     # --- четыре мостика к стенам ------------------------------------------- #
     for az in (0.0, 90.0, 180.0, 270.0):
@@ -458,70 +547,70 @@ def gantry():
             br.add("dm_steel", box((ln, 12, 40), (WALK_OUT + ln / 2 - 10, side * (BRIDGE_W / 2 - 6),
                                                   WALK_Z - WALK_T - 20), chamfer=1.2))
         # опора мостика на стену
-        br.add("dm_steel_dark", box((40, BRIDGE_W + 30, 120), (HALF - 50, 0, WALK_Z - 90), chamfer=1.6))
-        br.add("dm_steel", box((150, 16, 16), (HALF - 90, 0, WALK_Z - 150), chamfer=1.0))
+        # опирание на стену — подушка в плоскости настила (раньше под мостиком
+        # висел блок 120 юнитов высотой и перекрывал проход по лестнице)
+        br.add("dm_steel_dark", box((46, BRIDGE_W + 30, 26), (HALF - 28, 0, WALK_Z - 16), chamfer=1.2))
+        br.add("dm_steel", box((150, 16, 16), (HALF - 120, 0, WALK_Z - WALK_T - 22), chamfer=1.0))
         a.extend(br.xf(rot=(0.0, 0.0, az)))
 
     # --- лестница вдоль стены -Y ------------------------------------------- #
-    y_outer, y_inner = -HALF + 20.0, -HALF + 20.0 + STAIR_W
-    f1 = stair_flight(75.0, WALK_Z, STEPS_PER_FLIGHT, y_outer, y_inner)
-    a.extend(f1)
-    # промежуточная площадка
-    land_x = 75.0 - STEP_TREAD * STEPS_PER_FLIGHT - LANDING_L / 2
-    land_z = WALK_Z - STEP_RISE * STEPS_PER_FLIGHT
-    a.add("dm_ribbed", box((LANDING_L, LANDING_W, 8), (land_x, y_outer + LANDING_W / 2, land_z - 4),
-                           chamfer=1.2, art_faces=("+z",)))
-    a.add("dm_steel", box((LANDING_L, LANDING_W, 34), (land_x, y_outer + LANDING_W / 2, land_z - 26),
-                          chamfer=1.4))
-    # ограждение площадки (три стороны, четвёртая — марши)
-    for (bx, by, bz, sx, sy) in (
-        (land_x, y_outer + 6, land_z + 55, LANDING_L, 10),
-        (land_x, y_outer + LANDING_W - 6, land_z + 55, LANDING_L, 10),
-        (land_x - LANDING_L / 2 + 5, y_outer + LANDING_W / 2, land_z + 55, 10, LANDING_W),
-    ):
-        a.add("dm_steel", box((sx, sy, 150), (bx, by, land_z + 75), chamfer=1.0))
-    # второй марш: обратно к -X, на 120 смещён по Y
-    y2_0, y2_1 = y_inner, y_inner + STAIR_W
-    f2 = stair_flight(land_x - LANDING_L / 2, land_z, STEPS_PER_FLIGHT, y2_0, y2_1)
-    a.extend(f2)
-    # опорные кронштейны маршей в стену
-    for i in range(5):
-        x = 40.0 - 160.0 * i
-        a.add("dm_steel_dark", box((70, 26, 18), (x, y_outer - 6, WALK_Z - 60 - 100 * i), chamfer=1.0))
-    for i in range(4):
-        x = -80.0 - 140.0 * i
-        a.add("dm_steel_dark", box((60, 26, 18), (x, y_inner + STAIR_W + 6, 400 - 90 * i), chamfer=1.0))
-
-    # --- консоли на обходе -------------------------------------------------- #
-    for az in (135.0, 180.0, 225.0):
-        con = console()
-        r = (WALK_IN + WALK_OUT) / 2
-        x, y = r * math.cos(math.radians(az)), r * math.sin(math.radians(az))
-        a.extend(con.xf(move=(x, y, WALK_Z), rot=(0.0, 0.0, az + 180.0)))
+    # Один марш: от пола у угла (−775) до кромки мостика (−75). Верх совпадает
+    # с кромкой настила, поэтому никто не идёт под мостиком и не бьётся головой.
+    fl = STAIR_FLIGHTS[0]
+    a.extend(stair_flight(fl["x_top"], fl["z_top"], fl["steps"],
+                          fl["y0"], fl["y1"], support=fl["support"], direction=fl["dir"]))
+    # нижняя площадка-башмак у пола: марш не обрывается «в воздухе»
+    x_bot = fl["x_top"] + fl["dir"] * STAIR_RUN
+    a.add("dm_steel_dark", box((70, fl["y1"] - fl["y0"] + 12, 10),
+                               (x_bot - fl["dir"] * 35.0, (fl["y0"] + fl["y1"]) / 2, 5.0), chamfer=1.0))
     return a
 
 
 def console():
+    """Рабочее место оператора: тумба-стол, наклонный пульт, приборная панель.
+
+    Стоит на полу (цоколь + башмаки), лицом к ядру; оператор — со стороны −Y.
+    Настоящий пульт вместо «коробки с кнопками»: столешница на 76 см, наклонный
+    пульт с тумблерами, панель с четырьмя круглыми приборами и экраном в
+    рамке, рычаг, кабельный стояк в пол, табурет.
+    """
     a = Asm()
-    a.add("dm_steel_dark", box((90, 150, 12), (0, 0, 6), chamfer=1.2))
-    a.add("dm_paint", box((80, 140, 40), (0, 0, 32), chamfer=1.6))
-    a.add("dm_paint_dark", box((76, 130, 6), (0, 0, 55), chamfer=0.8))
-    # корпус экрана
-    a.add("dm_steel", box((30, 130, 66), (-22, 0, 90), chamfer=1.4))
-    a.add("dm_glass_deep", box((6, 112, 50), (4, 0, 92), chamfer=0.6))
-    a.add("dm_lamp", box((4, 100, 4), (6, 0, 112), chamfer=0.4))
-    # кнопки и тумблеры
-    for i in range(6):
-        a.add("dm_brass", cylinder(3.2, 5.0, (10, -50 + 20 * i, 60), segments=8))
-    a.add("dm_copper", box((10, 40, 4), (12, 40, 58), chamfer=0.6))
-    # кабельный ввод
-    a.add("dm_steel_dark", box((20, 20, 20), (36, -50, 10), chamfer=1.0))
+    # --- основание и стол --------------------------------------------------- #
+    a.add("dm_steel_dark", box((102, 66, 6), (0, 0, 3), chamfer=1.0))
+    a.add("dm_paint", box((84, 52, 64), (0, 2, 38), chamfer=1.6))
+    a.add("dm_paint_dark", box((70, 8, 54), (0, -22, 36), chamfer=1.0))      # передняя стенка
+    a.add("dm_steel", box((94, 60, 6), (0, 2, 73), chamfer=1.0))             # столешница
+    # --- наклонный пульт с тумблерами -------------------------------------- #
+    a.add("dm_paint_dark", box((72, 40, 5), (0, 0, 80), chamfer=0.8))
+    for i in range(8):
+        x = -30.0 + 8.6 * i
+        a.add("dm_brass", cylinder(2.6, 6.0, (x, -13.0, 83), segments=8))
+        a.add("dm_brass", box((4.6, 4.6, 4.0), (x, -13.0, 87), chamfer=0.4))
+    # рычаг
+    a.add("dm_steel_dark", cylinder(6.0, 5.0, (28, 6, 82), segments=10))
+    a.add("dm_brass", transform(cylinder(2.6, 30.0, (0, 0, 15), segments=10),
+                                (28, 6, 84), (0, 12, 0)))
+    a.add("dm_brass", sphere(5.0, (28, 6, 100), segments=12, rings=6))
+    # --- приборная панель --------------------------------------------------- #
+    a.add("dm_steel_dark", box((88, 10, 54), (0, 25, 104), chamfer=1.2))
+    a.add("dm_paint", box((76, 4, 44), (0, 20, 104), chamfer=0.8))
+    a.add("dm_glass_deep", box((58, 3, 30), (0, 18, 108), chamfer=0.6))      # экран
+    for i in range(4):
+        x = -30.0 + 20.0 * i
+        a.add("dm_brass", transform(cylinder(7.0, 3.0, (0, 0, 0), segments=16), (x, 17, 86), (90, 0, 0)))
+        a.add("dm_steel", transform(cylinder(1.4, 6.0, (0, 0, 0), segments=6), (x, 20, 86), (90, 0, 0)))
+    a.add("dm_lamp", box((60, 2, 3), (0, 17, 126), chamfer=0.3))             # линейка подсветки панели
+    # --- кабельный стояк в пол ---------------------------------------------- #
+    a.add("dm_steel_dark", box((26, 20, 40), (-24, 24, 20), chamfer=1.0))
+    a.add("dm_paint_dark", box((34, 26, 5), (-24, 24, 2.5), chamfer=0.6))
+    # --- табурет ------------------------------------------------------------ #
+    a.add("dm_paint_dark", cylinder(16.0, 5.0, (0, -52, 46), segments=16))
+    for i in range(3):
+        ang = 120.0 * i + 30.0
+        x, y = 11.0 * math.cos(math.radians(ang)), -52 + 11.0 * math.sin(math.radians(ang))
+        a.add("dm_steel", cylinder(2.4, 44.0, (x, y, 22), segments=8))
     return a
 
-
-# --------------------------------------------------------------------------- #
-# сборка моделей
-# --------------------------------------------------------------------------- #
 
 def write_prop(name, asm, surfaceprop="metal", mass=2000, flags=(), note=""):
     modelsrc = os.path.join(OUT_ROOT, "modelsrc", "gr", "props", name)
@@ -623,10 +712,14 @@ def main(argv=None):
                  "note": "лапы цепляют сферу на z 470 по касательной, корона держит верх"},
         "gantry": {"walk_z": WALK_Z, "walk_radii": [WALK_IN, WALK_OUT], "sectors": RING_SECTORS,
                    "bridges_at_deg": [0, 90, 180, 270],
-                   "stair": {"rise": STEP_RISE, "tread": STEP_TREAD, "steps_per_flight": STEPS_PER_FLIGHT,
-                             "flights": 2, "landing": [LANDING_L, LANDING_W],
-                             "note": "два марша по 35 ступеней вдоль стены -Y, площадка-разворот"}},
-        "consoles": {"on_gantry_at_deg": [135, 180, 225], "facing": "к ядру"},
+                   "stair": {"rise": STEP_RISE, "tread": STEP_TREAD, "steps": STAIR_STEPS,
+                             "flights": 1, "run": STAIR_RUN, "drop": STAIR_DROP,
+                             "note": "один марш 70 ступеней вдоль стены -Y: низ у пола в углу, "
+                                     "верх ровно на кромке мостика az 270, опора — упоры в стену"}},
+        "consoles": {"placement": CONSOLE_PLACEMENTS, "radius": CONSOLE_RADIUS,
+                     "facing": "к ядру, оператор со стороны −Y локальных координат",
+                     "note": "на полу у настенных щитов, снаружи габарита обхода; "
+                             "с обхода консоли убраны — они перекрывали проход 90 юнитов"},
     }
     blob = json.dumps(report, indent=2, ensure_ascii=False)
     if args.report:

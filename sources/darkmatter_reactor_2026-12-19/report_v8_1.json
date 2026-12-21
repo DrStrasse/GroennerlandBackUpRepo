@@ -1,0 +1,493 @@
+{
+  "pack": "gr_darkmatter_reactor",
+  "compiled": false,
+  "game_executed": false,
+  "materials": {
+    "dm_glass_clear": {
+      "vmt": "models/gr/props/darkmatter/dm_glass_clear.vmt",
+      "vtf": {
+        "width": 256,
+        "height": 256,
+        "format": "BGRA8888"
+      },
+      "normal": true,
+      "surfaceprop": "glass",
+      "qc_flags": [],
+      "translucent": true
+    },
+    "dm_glass_tint": {
+      "vmt": "models/gr/props/darkmatter/dm_glass_tint.vmt",
+      "vtf": {
+        "width": 256,
+        "height": 256,
+        "format": "BGRA8888"
+      },
+      "normal": true,
+      "surfaceprop": "glass",
+      "qc_flags": [],
+      "translucent": true
+    },
+    "dm_glass_deep": {
+      "vmt": "models/gr/props/darkmatter/dm_glass_deep.vmt",
+      "vtf": {
+        "width": 256,
+        "height": 256,
+        "format": "BGRA8888"
+      },
+      "normal": true,
+      "surfaceprop": "glass",
+      "qc_flags": [],
+      "translucent": true
+    },
+    "dm_glass_frost": {
+      "vmt": "models/gr/props/darkmatter/dm_glass_frost.vmt",
+      "vtf": {
+        "width": 256,
+        "height": 256,
+        "format": "BGRA8888"
+      },
+      "normal": true,
+      "surfaceprop": "glass",
+      "qc_flags": [],
+      "translucent": true
+    },
+    "dm_steel": {
+      "vmt": "models/gr/props/darkmatter/dm_steel.vmt",
+      "vtf": {
+        "width": 256,
+        "height": 256,
+        "format": "BGRA8888"
+      },
+      "normal": true,
+      "surfaceprop": "metal",
+      "qc_flags": [],
+      "translucent": false
+    },
+    "dm_steel_dark": {
+      "vmt": "models/gr/props/darkmatter/dm_steel_dark.vmt",
+      "vtf": {
+        "width": 256,
+        "height": 256,
+        "format": "BGRA8888"
+      },
+      "normal": true,
+      "surfaceprop": "metal",
+      "qc_flags": [],
+      "translucent": false
+    },
+    "dm_brass": {
+      "vmt": "models/gr/props/darkmatter/dm_brass.vmt",
+      "vtf": {
+        "width": 256,
+        "height": 256,
+        "format": "BGRA8888"
+      },
+      "normal": true,
+      "surfaceprop": "metal",
+      "qc_flags": [],
+      "translucent": false
+    },
+    "dm_copper": {
+      "vmt": "models/gr/props/darkmatter/dm_copper.vmt",
+      "vtf": {
+        "width": 256,
+        "height": 256,
+        "format": "BGRA8888"
+      },
+      "normal": true,
+      "surfaceprop": "metal",
+      "qc_flags": [],
+      "translucent": false
+    },
+    "dm_ribbed": {
+      "vmt": "models/gr/props/darkmatter/dm_ribbed.vmt",
+      "vtf": {
+        "width": 256,
+        "height": 256,
+        "format": "BGRA8888"
+      },
+      "normal": true,
+      "surfaceprop": "metal",
+      "qc_flags": [],
+      "translucent": false
+    },
+    "dm_paint": {
+      "vmt": "models/gr/props/darkmatter/dm_paint.vmt",
+      "vtf": {
+        "width": 256,
+        "height": 256,
+        "format": "BGRA8888"
+      },
+      "normal": true,
+      "surfaceprop": "metal",
+      "qc_flags": [],
+      "translucent": false
+    },
+    "dm_paint_dark": {
+      "vmt": "models/gr/props/darkmatter/dm_paint_dark.vmt",
+      "vtf": {
+        "width": 256,
+        "height": 256,
+        "format": "BGRA8888"
+      },
+      "normal": true,
+      "surfaceprop": "metal",
+      "qc_flags": [],
+      "translucent": false
+    },
+    "dm_paint_red": {
+      "vmt": "models/gr/props/darkmatter/dm_paint_red.vmt",
+      "vtf": {
+        "width": 256,
+        "height": 256,
+        "format": "BGRA8888"
+      },
+      "normal": true,
+      "surfaceprop": "metal",
+      "qc_flags": [],
+      "translucent": false
+    },
+    "dm_concrete": {
+      "vmt": "models/gr/props/darkmatter/dm_concrete.vmt",
+      "vtf": {
+        "width": 256,
+        "height": 256,
+        "format": "BGRA8888"
+      },
+      "normal": true,
+      "surfaceprop": "concrete",
+      "qc_flags": [],
+      "translucent": false
+    },
+    "dm_plasma": {
+      "vmt": "models/gr/props/darkmatter/dm_plasma.vmt",
+      "vtf": {
+        "width": 256,
+        "height": 256,
+        "format": "BGRA8888"
+      },
+      "normal": false,
+      "surfaceprop": "glass",
+      "qc_flags": [],
+      "translucent": true
+    },
+    "dm_lamp": {
+      "vmt": "models/gr/props/darkmatter/dm_lamp.vmt",
+      "vtf": {
+        "width": 256,
+        "height": 256,
+        "format": "BGRA8888"
+      },
+      "normal": false,
+      "surfaceprop": "metal",
+      "qc_flags": [],
+      "translucent": false
+    }
+  },
+  "props": [
+    {
+      "name": "dm_reactor_hall",
+      "qc": "/tmp/dmr8c/gr_darkmatter_reactor/modelsrc/gr/props/dm_reactor_hall/dm_reactor_hall.qc",
+      "modelname": "gr/props/dm_reactor_hall/dm_reactor_hall.mdl",
+      "note": "куб-зал 1600×1600×1120: кессонный пол, панельные стены, фриз со светом, балки перекрытия, дверной проём",
+      "parts": [
+        {
+          "material": "dm_concrete",
+          "smd": "dm_reactor_hall_concrete.smd",
+          "triangles": 2816
+        },
+        {
+          "material": "dm_paint_dark",
+          "smd": "dm_reactor_hall_paint_dark.smd",
+          "triangles": 232
+        },
+        {
+          "material": "dm_paint",
+          "smd": "dm_reactor_hall_paint.smd",
+          "triangles": 1408
+        },
+        {
+          "material": "dm_steel_dark",
+          "smd": "dm_reactor_hall_steel_dark.smd",
+          "triangles": 2668
+        },
+        {
+          "material": "dm_steel",
+          "smd": "dm_reactor_hall_steel.smd",
+          "triangles": 1452
+        },
+        {
+          "material": "dm_lamp",
+          "smd": "dm_reactor_hall_lamp.smd",
+          "triangles": 1408
+        },
+        {
+          "material": "dm_brass",
+          "smd": "dm_reactor_hall_brass.smd",
+          "triangles": 680
+        },
+        {
+          "material": "dm_paint_red",
+          "smd": "dm_reactor_hall_paint_red.smd",
+          "triangles": 176
+        },
+        {
+          "material": "dm_copper",
+          "smd": "dm_reactor_hall_copper.smd",
+          "triangles": 352
+        }
+      ],
+      "bbox_units": [
+        1616.0,
+        1616.0,
+        1146.0
+      ],
+      "bbox_cm": [
+        4104.6,
+        4104.6,
+        2910.8
+      ],
+      "triangles": 11192
+    },
+    {
+      "name": "dm_reactor_core",
+      "qc": "/tmp/dmr8c/gr_darkmatter_reactor/modelsrc/gr/props/dm_reactor_core/dm_reactor_core.qc",
+      "modelname": "gr/props/dm_reactor_core/dm_reactor_core.mdl",
+      "note": "сферическое ядро: 3 стеклянные оболочки + плазма, каркас из 12 меридиан и 3 обручей, подиум, 6 лап, корона",
+      "parts": [
+        {
+          "material": "dm_concrete",
+          "smd": "dm_reactor_core_concrete.smd",
+          "triangles": 1024
+        },
+        {
+          "material": "dm_brass",
+          "smd": "dm_reactor_core_brass.smd",
+          "triangles": 2944
+        },
+        {
+          "material": "dm_steel",
+          "smd": "dm_reactor_core_steel.smd",
+          "triangles": 7912
+        },
+        {
+          "material": "dm_steel_dark",
+          "smd": "dm_reactor_core_steel_dark.smd",
+          "triangles": 2424
+        },
+        {
+          "material": "dm_copper",
+          "smd": "dm_reactor_core_copper.smd",
+          "triangles": 264
+        },
+        {
+          "material": "dm_glass_clear",
+          "smd": "dm_reactor_core_glass_clear.smd",
+          "triangles": 2208
+        },
+        {
+          "material": "dm_glass_tint",
+          "smd": "dm_reactor_core_glass_tint.smd",
+          "triangles": 1848
+        },
+        {
+          "material": "dm_glass_deep",
+          "smd": "dm_reactor_core_glass_deep.smd",
+          "triangles": 1520
+        },
+        {
+          "material": "dm_plasma",
+          "smd": "dm_reactor_core_plasma.smd",
+          "triangles": 1224
+        },
+        {
+          "material": "dm_glass_frost",
+          "smd": "dm_reactor_core_glass_frost.smd",
+          "triangles": 1440
+        },
+        {
+          "material": "dm_lamp",
+          "smd": "dm_reactor_core_lamp.smd",
+          "triangles": 512
+        }
+      ],
+      "bbox_units": [
+        1160.0,
+        1160.0,
+        1132.0
+      ],
+      "bbox_cm": [
+        2946.4,
+        2946.4,
+        2875.3
+      ],
+      "triangles": 23320
+    },
+    {
+      "name": "dm_reactor_gantry",
+      "qc": "/tmp/dmr8c/gr_darkmatter_reactor/modelsrc/gr/props/dm_reactor_gantry/dm_reactor_gantry.qc",
+      "modelname": "gr/props/dm_reactor_gantry/dm_reactor_gantry.mdl",
+      "note": "обход r 470…560 на z 560, 4 мостика к стенам, лестница 2×35 ступеней с площадкой, 3 консоли",
+      "parts": [
+        {
+          "material": "dm_ribbed",
+          "smd": "dm_reactor_gantry_ribbed.smd",
+          "triangles": 4408
+        },
+        {
+          "material": "dm_steel",
+          "smd": "dm_reactor_gantry_steel.smd",
+          "triangles": 10264
+        },
+        {
+          "material": "dm_steel_dark",
+          "smd": "dm_reactor_gantry_steel_dark.smd",
+          "triangles": 6224
+        }
+      ],
+      "bbox_units": [
+        1600.0,
+        1600.0,
+        706.0
+      ],
+      "bbox_cm": [
+        4064.0,
+        4064.0,
+        1793.1
+      ],
+      "triangles": 20896
+    },
+    {
+      "name": "dm_reactor_console",
+      "qc": "/tmp/dmr8c/gr_darkmatter_reactor/modelsrc/gr/props/dm_reactor_console/dm_reactor_console.qc",
+      "modelname": "gr/props/dm_reactor_console/dm_reactor_console.mdl",
+      "note": "консоль оператора: стол, экран под стеклом, кнопки, кабельный ввод",
+      "parts": [
+        {
+          "material": "dm_steel_dark",
+          "smd": "dm_reactor_console_steel_dark.smd",
+          "triangles": 172
+        },
+        {
+          "material": "dm_paint",
+          "smd": "dm_reactor_console_paint.smd",
+          "triangles": 88
+        },
+        {
+          "material": "dm_paint_dark",
+          "smd": "dm_reactor_console_paint_dark.smd",
+          "triangles": 196
+        },
+        {
+          "material": "dm_steel",
+          "smd": "dm_reactor_console_steel.smd",
+          "triangles": 236
+        },
+        {
+          "material": "dm_brass",
+          "smd": "dm_reactor_console_brass.smd",
+          "triangles": 1024
+        },
+        {
+          "material": "dm_glass_deep",
+          "smd": "dm_reactor_console_glass_deep.smd",
+          "triangles": 44
+        },
+        {
+          "material": "dm_lamp",
+          "smd": "dm_reactor_console_lamp.smd",
+          "triangles": 44
+        }
+      ],
+      "bbox_units": [
+        102.0,
+        105.0,
+        131.0
+      ],
+      "bbox_cm": [
+        259.1,
+        266.7,
+        332.7
+      ],
+      "triangles": 1804
+    }
+  ],
+  "layout": {
+    "hall": {
+      "interior_x": [
+        -800.0,
+        800.0
+      ],
+      "interior_y": [
+        -800.0,
+        800.0
+      ],
+      "height": 1120.0,
+      "wall_thickness": 40.0,
+      "floor_tiles": 64,
+      "note": "кессоны 200×200 со швом 6"
+    },
+    "core": {
+      "center_z": 560.0,
+      "radii": [
+        300.0,
+        262.0,
+        232.0,
+        150.0
+      ],
+      "dais_radius": 520.0,
+      "pedestal_top": 300.0,
+      "note": "лапы цепляют сферу на z 470 по касательной, корона держит верх"
+    },
+    "gantry": {
+      "walk_z": 560.0,
+      "walk_radii": [
+        470.0,
+        560.0
+      ],
+      "sectors": 24,
+      "bridges_at_deg": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "stair": {
+        "rise": 8.0,
+        "tread": 10.0,
+        "steps": 70,
+        "flights": 1,
+        "run": 700.0,
+        "drop": 560.0,
+        "note": "один марш 70 ступеней вдоль стены -Y: низ у пола в углу, верх ровно на кромке мостика az 270, опора — упоры в стену"
+      }
+    },
+    "consoles": {
+      "placement": [
+        {
+          "az": 55.0,
+          "radius": 700.0,
+          "yaw": 145.0
+        },
+        {
+          "az": 145.0,
+          "radius": 700.0,
+          "yaw": 235.0
+        },
+        {
+          "az": 235.0,
+          "radius": 700.0,
+          "yaw": 325.0
+        },
+        {
+          "az": 325.0,
+          "radius": 700.0,
+          "yaw": 415.0
+        }
+      ],
+      "radius": 700.0,
+      "facing": "к ядру, оператор со стороны −Y локальных координат",
+      "note": "на полу у настенных щитов, снаружи габарита обхода; с обхода консоли убраны — они перекрывали проход 90 юнитов"
+    }
+  }
+}

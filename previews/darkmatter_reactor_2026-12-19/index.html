@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="ru">
 <meta charset="utf-8">
-<title>ДМ-4 — реакторный зал — gr_darkmatter_reactor_v8</title>
+<title>ДМ-4 — реакторный зал — gr_darkmatter_reactor_v8_1</title>
 <style>
   :root { color-scheme: dark; }
   body { margin: 0; padding: 32px; background: #14151a; color: #e8ecf0;
@@ -19,12 +19,12 @@
 </style>
 <h1>ДМ-4 — реакторный зал (переработка с нуля)</h1>
 <p class="lead">
-  Пак <code>gr_darkmatter_reactor_v8</code> · 4 модели · 15 материалов ·
-  59 464 треугольника · куб-зал 1600 × 1600 × 1120 · сферическое ядро r 300 из
-  четырёх стёкол · обход r 470…560 · лестница 2 × 35 ступеней ·
+  Пак <code>gr_darkmatter_reactor_v8_1</code> · 4 модели · 15 материалов ·
+  57 212 треугольников · куб-зал 1600 × 1600 × 1120 · сферическое ядро r 300 из
+  четырёх стёкол · обход r 470…560 · марш 70 ступеней ·
   всё <code>$staticprop</code>, коллизия выпуклая · <code>compiled: false</code> ·
-  <a href="../../sources/darkmatter_reactor_2026-12-19/packs/gr_darkmatter_reactor_v8.zip">скачать zip</a> ·
-  <a href="../../reports/DM_REACTOR_V8_RU.md">отчёт по-русски</a>
+  <a href="../../sources/darkmatter_reactor_2026-12-19/packs/gr_darkmatter_reactor_v8_1.zip">скачать zip</a> ·
+  <a href="../../reports/DM_REACTOR_V8_1_RU.md">отчёт по-русски</a>
 </p>
 
 <h2>Зал</h2>
@@ -32,7 +32,7 @@
 <div class="grid">
   <figure><img src="room_interior_a.png"><figcaption>Разрез −28°: ядро на подиуме, обход r 470…560, потолочное кольцо</figcaption></figure>
   <figure><img src="room_interior_b.png"><figcaption>Разрез 34°: лестница у стены −Y, мостик 270°</figcaption></figure>
-  <figure><img src="room_interior_c.png"><figcaption>Разрез 118°: настенные щиты с лотками, консоли обхода</figcaption></figure>
+  <figure><img src="room_interior_c.png"><figcaption>Разрез 118°: настенные щиты с лотками по полу (пульты — отдельным пропом)</figcaption></figure>
 </div>
 
 <h2>Ядро</h2>
@@ -43,7 +43,13 @@
 </div>
 
 <h2>Обход и лестница</h2>
-<figure class="wide"><img src="sheet_gantry.png"><figcaption>Кольцо, мостики, лестница в двух ракурсах, консоли</figcaption></figure>
+<figure class="wide"><img src="sheet_gantry.png"><figcaption>Кольцо, мостики, марш (3/4, профиль, верх, низ), свободный обход, щит, пульт</figcaption></figure>
+<div class="grid">
+  <figure><img src="gantry_stair_top.png"><figcaption>Верх марша: верхняя ступень ровно на кромке настила az 270, проём в поручне напротив</figcaption></figure>
+  <figure><img src="gantry_stair_bottom.png"><figcaption>Низ марша: упор в пол у угла зала, упоры тетив в стену</figcaption></figure>
+  <figure><img src="gantry_walkway_clear.png"><figcaption>Обход свободен: ни пультов, ни терминалов на настиле</figcaption></figure>
+  <figure><img src="wall_cabinet.png"><figcaption>Настенный щит: корпус прижат к стене, кронштейны, лоток по полу</figcaption></figure>
+</div>
 
 <h2>Материалы</h2>
 <figure class="wide"><img src="materials_proof.png"><figcaption>15 материалов: albedo (у стекла видна альфа) + normal map</figcaption></figure>

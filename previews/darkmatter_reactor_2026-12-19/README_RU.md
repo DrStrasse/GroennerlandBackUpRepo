@@ -1,6 +1,6 @@
-# Превью: реакторный зал ДМ-4 v8 (2026-12-19)
+# Превью: реакторный зал ДМ-4 v8.1 (2026-12-19)
 
-Рендеры по тем же SMD и материалам, что в паке `gr_darkmatter_reactor_v8`.
+Рендеры по тем же SMD и материалам, что в паке `gr_darkmatter_reactor_v8_1`.
 Снято программным рендерером (`scripts/render_dm_reactor_previews.py` →
 `scripts/render_smd_software.py`): Blender/`bpy` в песочнице недоступны.
 
@@ -15,15 +15,17 @@
 |---|---|
 | `sheet_reactor.png` | лист по залу: два вида снаружи + три разреза + гермодверь |
 | `sheet_core.png` | лист по ядру: фронт, 3/4, макро стекла, подиум сверху |
-| `sheet_gantry.png` | лист по обходу: кольцо, лестница (3/4 и в профиль), две консоли |
+| `sheet_gantry.png` | лист по обходу: кольцо, марш (3/4, в профиль, верх, низ), свободный обход, щит на стене, пульт |
 | `materials_proof.png` | 15 материалов: albedo + normal map |
 | `room_exterior_a.png`, `room_exterior_b.png` | зал снаружи с двух азимутов |
 | `room_interior_a.png`, `room_interior_b.png`, `room_interior_c.png` | разрез зала: азимуты −28°, 34°, 118° |
 | `room_door.png` | гермодверь 260 × 420 в стене +X |
 | `core_front.png`, `core_threequarter.png`, `core_dais_top.png` | ядро и подиум |
 | `core_glass_macro.png` | макро: четыре стеклянные оболочки и плазма за ними |
-| `gantry_ring.png`, `gantry_stair.png`, `gantry_stair_side.png` | обход, мостики, лестница |
-| `console_on_ring.png`, `console_prop.png` | пульт на обходе и отдельным пропом |
+| `gantry_ring.png`, `gantry_stair.png`, `gantry_stair_side.png` | обход, мостики, марш |
+| `gantry_stair_top.png`, `gantry_stair_bottom.png` | верх марша на кромке настила az 270, низ марша на полу |
+| `gantry_walkway_clear.png` | обход без препятствий: пультов и терминалов на настиле нет |
+| `console_prop.png`, `wall_cabinet.png` | пульт оператора, настенный щит с лотком |
 
 ## Как сняты разрезы
 
