@@ -87,7 +87,7 @@
 
 | | |
 |---|---|
-| ![tribune](tribune_front.png) **tribune** — 213 × 172 × 122 см, 3 филёнки, карниз, пилястры | ![tribune 3/4](tribune_threequarter.png) **tribune** — 3/4 |
+| ![tribune](tribune_front.png) **tribune (v9)** — 141 × 80 × 125 см: плинт, база, поле с эмблемой 51 см, карниз, столешница 104 см, пюпитр 15° | ![tribune 3/4](tribune_threequarter.png) **tribune 3/4** — пилястры, филёнки, полка под микрофоны |
 
 ## Лозунг из букв
 

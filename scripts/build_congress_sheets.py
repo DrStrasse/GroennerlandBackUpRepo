@@ -107,14 +107,14 @@ def main():
         (p("mic_desk_60_head_front.png"), "настольный 60°", "наклоняется вся головка"),
     ]
     tribune = [
-        (p("tribune_front.png"), "tribune", "фронт, 213 × 172 × 122 см"),
-        (p("tribune_threequarter.png"), "tribune — 3/4", "пилястры, филёнки, карниз"),
-        (p("mic_floor_base_front.png"), "база стойки", "литая, точёная"),
-        (p("flag_desk_threequarter.png"), "flag_desk — 3/4", "кольца, фал, наконечник"),
+        (p("tribune_front.png"), "tribune — лицо", "141 × 80 × 125 см"),
+        (p("tribune_threequarter.png"), "tribune — 3/4", "пилястры, филёнка с эмблемой, карниз"),
+        (p("tribune_side.png"), "tribune — профиль", "пюпитр 15°, полка под микрофоны"),
+        (p("tribune_back.png"), "tribune — тыл", "люк на петлях, ступеней нет"),
     ]
 
     sheet(p("sheet_flags.png"), "GRÖNNERLAND — ФЛАГИ",
-          "рендеры по тем же SMD и текстурам, что в паке gr_congress_props_v7",
+          "рендеры по тем же SMD и текстурам, что в паке gr_congress_props_v9",
           [(flags[:3], 400), (flags[3:], 400)])
     sheet(p("sheet_banners.png"), "GRÖNNERLAND — ТРАНСПАРАНТЫ И БУКВЫ",
           "$staticprop, $contents \"solid\", коллизия — бокс-халл",
@@ -135,9 +135,9 @@ def main():
     sheet(p("sheet_mic_hinge.png"), "GRÖNNERLAND — ШАРНИР МИКРОФОНА v7 (крупный план)",
           "барабан и шайба v6 убраны: цапфы юбки головки входят между плечами точно на оси вращения",
           [(hinge[:3], 460), (hinge[3:], 460)])
-    sheet(p("sheet_tribune.png"), "GRÖNNERLAND — ТРИБУНА",
-          "пилястры с базами и капителями, три филёнки, карниз в три уступа",
-          [(tribune, 400)])
+    sheet(p("sheet_tribune.png"), "GRÖNNERLAND — ТРИБУНА (v9)",
+          "плинт, база, поле с эмблемой, карниз, столешница 104 см, пюпитр 15°",
+          [(tribune[:2], 420), (tribune[2:], 420)])
 
     overview = [
         (p("flag_desk_front.png"), "flag_desk", "44 см"),
@@ -145,16 +145,16 @@ def main():
         (p("flag_mast_front.png"), "flag_mast", "6.2 м"),
         (p("banner_wall_front.png"), "banner_wall", "163 × 320 см"),
         (p("banner_wide_front.png"), "banner_wide", "508 × 127 см"),
-        (p("tribune_threequarter.png"), "tribune", "122 см"),
+        (p("tribune_threequarter.png"), "tribune", "141 × 80 × 125 см"),
         (p("mic_desk_front.png"), "mic_desk", "0°"),
         (p("mic_desk_40_front.png"), "mic_desk_40", "40°"),
         (p("mic_desk_60_front.png"), "mic_desk_60", "60°"),
         (p("mic_floor_60_head_front.png"), "mic_floor_60", "стойка, 60° — вся головка"),
         (p("demo_slogan_threequarter.png"), "demo_slogan", "растяжка"),
     ]
-    sheet(p("sheet_all.png"), "GRÖNNERLAND — ПРОПЫ СЪЕЗДА v7",
-          "8 пропов (у микрофонов варианты наклона 0° / 40° / 60° = 12 моделей) + 50 букв/цифр · "
-          "новый шарнир микрофона (воротник + плечи + цапфы + винты) · гладкие нормали 40° · StudioMDL не запускался",
+    sheet(p("sheet_all.png"), "GRÖNNERLAND — ПРОПЫ СЪЕЗДА v9",
+          "58 моделей, 30 материалов · трибуна v9 без ступеней: плинт, база, пилястры, эмблема 51 см, "
+          "столешница 104 см, пюпитр 15° · StudioMDL не запускался",
           [(overview[:4], 380), (overview[4:8], 380), (overview[8:], 380)])
 
 

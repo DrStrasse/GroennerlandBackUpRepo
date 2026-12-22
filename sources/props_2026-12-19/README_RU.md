@@ -1,26 +1,44 @@
-# Пропы Грённерланда — исходники, паки v7 и v8 (2026-12-21)
+# Пропы Грённерланда — исходники, паки v7, v8 и v9 (2026-12-19)
 
-Здесь лежит всё, из чего собраны пак `gr_congress_props_v8` и предыдущий v7:
+Здесь лежит всё, из чего собраны пак `gr_congress_props_v9` и предыдущие v8 / v7:
 исходный логотип, референс зала съезда, готовые архивы и машинные отчёты.
 
 | Файл | Что это |
 |---|---|
-| `packs/gr_congress_props_v8.zip` | **актуальный** пак (ревизия 3): 58 моделей, 30 материалов, 88 500 треугольников, 22 263 569 байт, sha256 `2fc39372fade710161829fcae9fda9e116795b9caf2f7a8dc4fb6f196543d736` |
-| `report_v8.json` | отчёт сборки v8: детали по материалам, треугольники, VTF |
-| `packs/gr_congress_props_v7.zip` | предыдущая версия (шарнир микрофона), из неё в v8 перенесены микрофоны, трибуна, лозунг и алфавит |
+| `packs/gr_congress_props_v9.zip` | **актуальный** пак (ревизия 4): 58 моделей, 30 материалов, 87 858 треугольников, 21 937 899 байт, sha256 `7a67f7f68def649bcb9326e54339297cf3b1cbba0c4ab7132f8d82ddb4246b61` |
+| `report_v9.json` | отчёт сборки v9: детали по материалам, треугольники |
+| `packs/gr_congress_props_v8.zip` | предыдущая версия (ревизия 3): исходный рисунок символики, старая трибуна — оставлена для истории |
+| `report_v8.json` | отчёт v8 |
+| `packs/gr_congress_props_v7.zip` | версия до переделки символики; из неё в v8/v9 перенесены микрофоны, лозунг и алфавит |
 | `report.json` | отчёт v7 |
 
 Отчёт по v8: [`reports/CONGRESS_PROPS_V8_RU.md`](https://github.com/DrStrasse/GroennerlandBackUpRepo/blob/arena/7fc2cdb4-groennerlandbackuprepo/reports/CONGRESS_PROPS_V8_RU.md).
-Сборка v8:
+Сборка v9 (трибуна строится здесь, остальное переносится из v8):
 
 ```bash
-python3 scripts/build_congress_v8.py --out /tmp/cgv8 \
-    --carry <распакованный v7>/gr_congress_props_v7/modelsrc/gr/props \
-    --tex-size 512 --report /tmp/cgv8/report.json
-python3 scripts/check_smd_materials.py /tmp/cgv8/gr_congress_props_v8/modelsrc
-python3 scripts/render_props_v8.py --pack /tmp/cgv8/gr_congress_props_v8 \
-    --dir previews/props_2026-12-19/v8
+python3 scripts/build_congress_v8.py --out /tmp/cgv9 \
+    --carry <распакованный v8>/gr_congress_props_v8/modelsrc/gr/props \
+    --tex-size 512 --report /tmp/cgv9/report_v9.json
+python3 compile/user_compile_kit_v2_bundle/preflight.py \
+    --pack /tmp/cgv9/gr_congress_props_v9 \
+    --json compile/user_compile_kit_v2_bundle/PREFLIGHT_props.json
+python3 scripts/render_props_v8.py --pack /tmp/cgv9/gr_congress_props_v9 \
+    --dir previews/props_2026-12-19
+python3 scripts/build_congress_sheets.py --dir previews/props_2026-12-19
 ```
+
+**Ревизия 4 (v9): трибуна переделана.** Пользователь: «две лишних ступеньки
+внизу, плюс она выглядит ужасно, никакой логики, смысла, последовательности».
+Так и было: ступени поднимали на 34 см, а площадка оратора стояла на 104 см —
+идти по ним было некуда; корпус был 173 см в глубину (шкаф, а не трибуна);
+накладные филёнки висели за габаритом корпуса, а над столешницей торчала
+тонкая перекладина без опор. Новая трибуна 141 × 80 × 125 см собирается
+снизу вверх, каждая деталь стоит на предыдущей: плинт → ступенчатая база →
+корпус с четырьмя пилястрами и полем → эмблема в золотой раме → карниз в две
+ступени → столешница 104 см → пюпитр-клин 15° с губкой → два микрофонных
+гнезда. Ступеней нет: оратор стоит за трибуной на полу. Задняя стенка — люк на
+петлях (внутри кабель и усилитель). Подробно —
+[`reports/CONGRESS_PROPS_V9_RU.md`](https://github.com/DrStrasse/GroennerlandBackUpRepo/blob/arena/7fc2cdb4-groennerlandbackuprepo/reports/CONGRESS_PROPS_V9_RU.md).
 
 **Ревизия 3 пака v8 (2026-12-21): рисунок снова исходный.** Символика на
 полотнищах, панели и наградах была перерисована «по мотивам» и ушла от логотипа:

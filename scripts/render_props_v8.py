@@ -74,8 +74,11 @@ VIEWS = [
     # --- перенесённое из v7, теперь с текстурами ------------------------- #
     ("demo_slogan_front", "demo_slogan", 6.0, 3.0),
     ("demo_slogan_threequarter", "demo_slogan", 42.0, 10.0),
-    ("tribune_front", "tribune", 24.0, 4.0),
-    ("tribune_threequarter", "tribune", 58.0, 14.0),
+    # трибуна лицом к +X: азимут 200 — это её лицо, 20 — задняя стенка
+    ("tribune_front", "tribune", 200.0, 5.0),
+    ("tribune_threequarter", "tribune", 236.0, 15.0),
+    ("tribune_side", "tribune", 272.0, 8.0),
+    ("tribune_back", "tribune", 20.0, 12.0),
     ("mic_desk_front", "mic_desk", 92.0, 4.0),
     ("mic_desk_40_front", "mic_desk_40", 92.0, 4.0),
     ("mic_desk_60_front", "mic_desk_60", 92.0, 4.0),
@@ -126,8 +129,10 @@ TITLES = {
     "gr_badge_chest_threequarter": ("нагрудный знак 3/4", "толщина и булавка"),
     "demo_slogan_front": ("растяжка", "объёмные буквы на полотне"),
     "demo_slogan_threequarter": ("растяжка 3/4", "толщина букв, тени на ткани"),
-    "tribune_front": ("трибуна", "панель, поручень, микрофонные стойки"),
-    "tribune_threequarter": ("трибуна 3/4", "обшивка и рёбра"),
+    "tribune_front": ("трибуна, лицо", "плинт, база, поле с эмблемой, карниз, пюпитр"),
+    "tribune_threequarter": ("трибуна, 3/4", "пилястры, филёнки, козырёк пюпитра"),
+    "tribune_side": ("трибуна, профиль", "наклон пюпитра 15°, полка под микрофоны"),
+    "tribune_back": ("трибуна, тыл", "люк на петлях, ручка-защёлка, ступеней нет"),
     "mic_desk_front": ("микрофон настольный 0°", "головка в покое"),
     "mic_desk_40_front": ("настольный 40°", "наклоняется вся головка"),
     "mic_desk_60_front": ("настольный 60°", "предел шарнира"),
@@ -193,7 +198,10 @@ def main() -> int:
             continue
         lo, hi = tx.bbox_of(meshes)
         center = (lo + hi) / 2.0
-        tx.render_textured(meshes, textures, out / f"{name}.png", center, auto_span(meshes),
+        # трибуна занимает кадр целиком: для неё полукадр теснее, иначе объект
+        # теряется в поле, как было в превью v8
+        span = auto_span(meshes) * (0.82 if model == "tribune" else 1.0)
+        tx.render_textured(meshes, textures, out / f"{name}.png", center, span,
                            width=760, height=760, azimuth=az, elevation=el, ss=2)
         print(f"[textured] {name:32s} {model:18s} az {az:5.1f} el {el:4.1f}")
 
