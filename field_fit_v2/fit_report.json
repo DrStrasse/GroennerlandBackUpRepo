@@ -1,0 +1,512 @@
+{
+ "male_04_reference": {
+  "through_pct": 0.0,
+  "gap_p5": 0.46,
+  "gap_median": 0.99,
+  "gap_p95": 1.52,
+  "covered_pct": 100.0
+ },
+ "male_04": {
+  "helmet": {
+   "through_pct": 0.0,
+   "gap_p5": 0.46,
+   "gap_median": 0.99,
+   "gap_p95": 1.52,
+   "covered_pct": 100.0
+  },
+  "knee": {
+   "strap_gap_median": -0.05,
+   "strap_gap_max": 0.14,
+   "sunk_max": 1.73
+  },
+  "elbow": {
+   "strap_gap_median": -3.02,
+   "strap_gap_max": -0.76,
+   "sunk_max": 5.15
+  }
+ },
+ "male_07": {
+  "helmet": {
+   "through_pct": 0.0,
+   "gap_p5": 0.44,
+   "gap_median": 1.28,
+   "gap_p95": 1.99,
+   "covered_pct": 100.0
+  },
+  "knee": {
+   "strap_gap_median": -0.02,
+   "strap_gap_max": 4.11,
+   "sunk_max": 1.83
+  },
+  "elbow": {
+   "strap_gap_median": -2.72,
+   "strap_gap_max": -0.97,
+   "sunk_max": 4.01
+  }
+ },
+ "male_09": {
+  "helmet": {
+   "through_pct": 0.0,
+   "gap_p5": 0.42,
+   "gap_median": 1.12,
+   "gap_p95": 1.53,
+   "covered_pct": 100.0
+  },
+  "knee": {
+   "strap_gap_median": -0.02,
+   "strap_gap_max": 4.11,
+   "sunk_max": 1.83
+  },
+  "elbow": {
+   "strap_gap_median": -2.72,
+   "strap_gap_max": -0.97,
+   "sunk_max": 4.01
+  }
+ },
+ "female_01": {
+  "helmet": {
+   "before": {
+    "through_pct": 0.1,
+    "gap_p5": 0.28,
+    "gap_median": 1.3,
+    "gap_p95": 2.12,
+    "covered_pct": 100.0
+   },
+   "after": {
+    "through_pct": 0.3,
+    "gap_p5": 0.47,
+    "gap_median": 1.17,
+    "gap_p95": 1.89,
+    "covered_pct": 100.0
+   },
+   "extra_scale": 1.0,
+   "extra_dz": 0.0
+  },
+  "knee": {
+   "before": {
+    "strap_gap_median": -0.05,
+    "strap_gap_max": 4.83,
+    "sunk_max": 2.54
+   },
+   "after": {
+    "strap_gap_median": 0.08,
+    "strap_gap_max": 0.64,
+    "sunk_max": 1.02
+   }
+  },
+  "elbow": {
+   "before": {
+    "strap_gap_median": -1.84,
+    "strap_gap_max": 0.54,
+    "sunk_max": 3.06
+   },
+   "after": {
+    "strap_gap_median": -0.03,
+    "strap_gap_max": 0.73,
+    "sunk_max": 0.82
+   }
+  },
+  "hair_tucked_pct": 26.8
+ },
+ "female_02": {
+  "helmet": {
+   "before": {
+    "through_pct": 0.0,
+    "gap_p5": 0.79,
+    "gap_median": 1.68,
+    "gap_p95": 2.26,
+    "covered_pct": 100.0
+   },
+   "after": {
+    "through_pct": 0.0,
+    "gap_p5": 0.45,
+    "gap_median": 1.08,
+    "gap_p95": 2.16,
+    "covered_pct": 100.0
+   },
+   "extra_scale": 1.02,
+   "extra_dz": -0.15
+  },
+  "knee": {
+   "before": {
+    "strap_gap_median": -0.05,
+    "strap_gap_max": 4.83,
+    "sunk_max": 2.54
+   },
+   "after": {
+    "strap_gap_median": 0.08,
+    "strap_gap_max": 0.64,
+    "sunk_max": 1.02
+   }
+  },
+  "elbow": {
+   "before": {
+    "strap_gap_median": -1.83,
+    "strap_gap_max": 0.54,
+    "sunk_max": 3.05
+   },
+   "after": {
+    "strap_gap_median": -0.06,
+    "strap_gap_max": 0.53,
+    "sunk_max": 0.84
+   }
+  },
+  "hair_tucked_pct": 20.2
+ },
+ "female_03": {
+  "helmet": {
+   "before": {
+    "through_pct": 7.9,
+    "gap_p5": -0.21,
+    "gap_median": 1.73,
+    "gap_p95": 4.02,
+    "covered_pct": 100.0
+   },
+   "after": {
+    "through_pct": 0.0,
+    "gap_p5": 0.47,
+    "gap_median": 1.07,
+    "gap_p95": 1.89,
+    "covered_pct": 100.0
+   },
+   "extra_scale": 0.98,
+   "extra_dz": 0.15
+  },
+  "knee": {
+   "before": {
+    "strap_gap_median": -0.05,
+    "strap_gap_max": 4.83,
+    "sunk_max": 2.54
+   },
+   "after": {
+    "strap_gap_median": 0.08,
+    "strap_gap_max": 0.64,
+    "sunk_max": 1.02
+   }
+  },
+  "elbow": {
+   "before": {
+    "strap_gap_median": -1.83,
+    "strap_gap_max": 0.54,
+    "sunk_max": 3.05
+   },
+   "after": {
+    "strap_gap_median": -0.06,
+    "strap_gap_max": 0.53,
+    "sunk_max": 0.84
+   }
+  },
+  "hair_tucked_pct": 22.1
+ },
+ "female_04": {
+  "helmet": {
+   "before": {
+    "through_pct": 0.0,
+    "gap_p5": 0.25,
+    "gap_median": 1.56,
+    "gap_p95": 2.59,
+    "covered_pct": 100.0
+   },
+   "after": {
+    "through_pct": 0.0,
+    "gap_p5": 0.47,
+    "gap_median": 0.99,
+    "gap_p95": 1.85,
+    "covered_pct": 100.0
+   },
+   "extra_scale": 1.02,
+   "extra_dz": 0.0
+  },
+  "knee": {
+   "before": {
+    "strap_gap_median": -0.05,
+    "strap_gap_max": 4.83,
+    "sunk_max": 2.54
+   },
+   "after": {
+    "strap_gap_median": 0.08,
+    "strap_gap_max": 0.64,
+    "sunk_max": 1.02
+   }
+  },
+  "elbow": {
+   "before": {
+    "strap_gap_median": -0.95,
+    "strap_gap_max": 0.3,
+    "sunk_max": 3.07
+   },
+   "after": {
+    "strap_gap_median": 0.07,
+    "strap_gap_max": 0.37,
+    "sunk_max": 0.33
+   }
+  },
+  "hair_tucked_pct": 25.1
+ },
+ "female_06": {
+  "helmet": {
+   "before": {
+    "through_pct": 0.0,
+    "gap_p5": 0.49,
+    "gap_median": 1.8,
+    "gap_p95": 2.68,
+    "covered_pct": 100.0
+   },
+   "after": {
+    "through_pct": 0.0,
+    "gap_p5": 0.29,
+    "gap_median": 1.01,
+    "gap_p95": 1.87,
+    "covered_pct": 100.0
+   },
+   "extra_scale": 1.0,
+   "extra_dz": -0.15
+  },
+  "knee": {
+   "before": {
+    "strap_gap_median": -0.07,
+    "strap_gap_max": 4.84,
+    "sunk_max": 2.48
+   },
+   "after": {
+    "strap_gap_median": 0.08,
+    "strap_gap_max": 0.59,
+    "sunk_max": 1.01
+   }
+  },
+  "elbow": {
+   "before": {
+    "strap_gap_median": -0.95,
+    "strap_gap_max": 0.3,
+    "sunk_max": 3.07
+   },
+   "after": {
+    "strap_gap_median": 0.07,
+    "strap_gap_max": 0.37,
+    "sunk_max": 0.33
+   }
+  }
+ },
+ "female_07": {
+  "helmet": {
+   "before": {
+    "through_pct": 0.7,
+    "gap_p5": 0.29,
+    "gap_median": 2.39,
+    "gap_p95": 3.81,
+    "covered_pct": 100.0
+   },
+   "after": {
+    "through_pct": 0.0,
+    "gap_p5": 0.45,
+    "gap_median": 1.03,
+    "gap_p95": 2.31,
+    "covered_pct": 100.0
+   },
+   "extra_scale": 1.04,
+   "extra_dz": -0.3
+  },
+  "knee": {
+   "before": {
+    "strap_gap_median": -0.07,
+    "strap_gap_max": 4.84,
+    "sunk_max": 2.48
+   },
+   "after": {
+    "strap_gap_median": 0.08,
+    "strap_gap_max": 0.59,
+    "sunk_max": 1.01
+   }
+  },
+  "elbow": {
+   "before": {
+    "strap_gap_median": -0.95,
+    "strap_gap_max": 0.3,
+    "sunk_max": 3.07
+   },
+   "after": {
+    "strap_gap_median": 0.07,
+    "strap_gap_max": 0.37,
+    "sunk_max": 0.33
+   }
+  }
+ },
+ "female_fang": {
+  "helmet": {
+   "before": {
+    "through_pct": 0.0,
+    "gap_p5": 1.2,
+    "gap_median": 1.84,
+    "gap_p95": 2.49,
+    "covered_pct": 100.0
+   },
+   "after": {
+    "through_pct": 0.0,
+    "gap_p5": 0.44,
+    "gap_median": 0.94,
+    "gap_p95": 1.34,
+    "covered_pct": 100.0
+   },
+   "extra_scale": 1.02,
+   "extra_dz": -0.3
+  },
+  "knee": {
+   "before": {
+    "strap_gap_median": -0.07,
+    "strap_gap_max": 4.84,
+    "sunk_max": 2.48
+   },
+   "after": {
+    "strap_gap_median": 0.08,
+    "strap_gap_max": 0.59,
+    "sunk_max": 1.01
+   }
+  },
+  "elbow": {
+   "before": {
+    "strap_gap_median": -0.95,
+    "strap_gap_max": 0.3,
+    "sunk_max": 3.07
+   },
+   "after": {
+    "strap_gap_median": 0.07,
+    "strap_gap_max": 0.37,
+    "sunk_max": 0.33
+   }
+  },
+  "hair_tucked_pct": 55.3
+ },
+ "female_hawke": {
+  "helmet": {
+   "before": {
+    "through_pct": 0.0,
+    "gap_p5": 0.5,
+    "gap_median": 1.26,
+    "gap_p95": 1.77,
+    "covered_pct": 100.0
+   },
+   "after": {
+    "through_pct": 1.2,
+    "gap_p5": 0.42,
+    "gap_median": 0.99,
+    "gap_p95": 2.25,
+    "covered_pct": 100.0
+   },
+   "extra_scale": 1.08,
+   "extra_dz": -0.45
+  },
+  "knee": {
+   "before": {
+    "strap_gap_median": -0.07,
+    "strap_gap_max": 4.84,
+    "sunk_max": 2.48
+   },
+   "after": {
+    "strap_gap_median": 0.08,
+    "strap_gap_max": 0.59,
+    "sunk_max": 1.01
+   }
+  },
+  "elbow": {
+   "before": {
+    "strap_gap_median": -0.95,
+    "strap_gap_max": 0.3,
+    "sunk_max": 3.07
+   },
+   "after": {
+    "strap_gap_median": 0.07,
+    "strap_gap_max": 0.37,
+    "sunk_max": 0.33
+   }
+  },
+  "hair_tucked_pct": 59.1
+ },
+ "female_rochelle": {
+  "helmet": {
+   "before": {
+    "through_pct": 9.3,
+    "gap_p5": -0.49,
+    "gap_median": 2.41,
+    "gap_p95": 3.67,
+    "covered_pct": 100.0
+   },
+   "after": {
+    "through_pct": 0.1,
+    "gap_p5": 0.38,
+    "gap_median": 1.05,
+    "gap_p95": 5.93,
+    "covered_pct": 100.0
+   },
+   "extra_scale": 1.0,
+   "extra_dz": -0.15
+  },
+  "knee": {
+   "before": {
+    "strap_gap_median": -0.07,
+    "strap_gap_max": 4.84,
+    "sunk_max": 2.48
+   },
+   "after": {
+    "strap_gap_median": 0.08,
+    "strap_gap_max": 0.59,
+    "sunk_max": 1.01
+   }
+  },
+  "elbow": {
+   "before": {
+    "strap_gap_median": -0.95,
+    "strap_gap_max": 0.3,
+    "sunk_max": 3.07
+   },
+   "after": {
+    "strap_gap_median": 0.07,
+    "strap_gap_max": 0.37,
+    "sunk_max": 0.33
+   }
+  }
+ },
+ "female_zoey": {
+  "helmet": {
+   "before": {
+    "through_pct": 0.0,
+    "gap_p5": 0.55,
+    "gap_median": 2.59,
+    "gap_p95": 3.9,
+    "covered_pct": 100.0
+   },
+   "after": {
+    "through_pct": 0.0,
+    "gap_p5": 0.34,
+    "gap_median": 1.14,
+    "gap_p95": 2.05,
+    "covered_pct": 100.0
+   },
+   "extra_scale": 1.0,
+   "extra_dz": -0.3
+  },
+  "knee": {
+   "before": {
+    "strap_gap_median": -0.07,
+    "strap_gap_max": 4.84,
+    "sunk_max": 2.48
+   },
+   "after": {
+    "strap_gap_median": 0.08,
+    "strap_gap_max": 0.59,
+    "sunk_max": 1.01
+   }
+  },
+  "elbow": {
+   "before": {
+    "strap_gap_median": -0.95,
+    "strap_gap_max": 0.3,
+    "sunk_max": 3.07
+   },
+   "after": {
+    "strap_gap_median": 0.07,
+    "strap_gap_max": 0.38,
+    "sunk_max": 0.33
+   }
+  }
+ }
+}
