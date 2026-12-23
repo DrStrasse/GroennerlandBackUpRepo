@@ -48,5 +48,38 @@ class FastAgentTest(unittest.TestCase):
         self.assertIn('total_files_under=', r.stdout)
         self.assertLess(len(r.stdout), 8000)
 
+    def test_images_summary_only(self):
+        with tempfile.TemporaryDirectory() as d:
+            out = os.path.join(d, 'img.md')
+            r = run('images', 'HEAD:previews', '--out', out)
+            self.assertEqual(r.returncode, 0, r.stderr)
+            self.assertIn('images=', r.stdout)
+            self.assertLess(len(r.stdout.splitlines()), 3)
+            self.assertTrue(os.path.getsize(out) > 0)
+
+    def test_previewindex_no_render(self):
+        with tempfile.TemporaryDirectory() as d:
+            out = os.path.join(d, 'idx.html')
+            r = run('previewindex', 'HEAD', '--out', out)
+            self.assertEqual(r.returncode, 0, r.stderr)
+            self.assertIn('previews=', r.stdout)
+            self.assertIn('github.com', open(out).read())
+
+    def test_contactsheet_dummy_images(self):
+        with tempfile.TemporaryDirectory() as d:
+            open(os.path.join(d, 'a.png'), 'wb').write(b'not-a-png')
+            out = os.path.join(d, 'sheet.html')
+            r = run('contactsheet', d, '--out', out, '--limit', '5')
+            self.assertEqual(r.returncode, 0, r.stderr)
+            self.assertIn('sheet=1', r.stdout)
+
+    def test_publishprep_file(self):
+        with tempfile.TemporaryDirectory() as d:
+            out = os.path.join(d, 'prep.md')
+            r = run('publishprep', '--out', out)
+            self.assertEqual(r.returncode, 0, r.stderr)
+            self.assertIn('prep=', r.stdout)
+            self.assertIn('Publication prep', open(out).read())
+
 if __name__ == '__main__':
     unittest.main(verbosity=0)

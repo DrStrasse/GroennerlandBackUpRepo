@@ -14,6 +14,10 @@ Usage:
   fast_agent.py budget [PATH...]
   fast_agent.py selfcheck
   fast_agent.py handoff --task T --done D --next N [--files F] [--blocker B]
+  fast_agent.py images REF:DIR [--out FILE]
+  fast_agent.py previewindex REF --out FILE.html
+  fast_agent.py contactsheet DIR --out FILE.html [--limit N]
+  fast_agent.py publishprep [--base REF] --out FILE
 """
 import subprocess, sys, collections, os
 
@@ -201,9 +205,128 @@ def cmd_handoff(args):
     open(out, 'w', encoding='utf-8').write(text)
     print(f"handoff={out} bytes={len(text.encode())}")
 
+IMG_EXT = ('.png', '.jpg', '.jpeg', '.gif', '.webp', '.bmp')
+
+def _remote_base():
+    try:
+        url = git('remote', 'get-url', 'origin').strip()
+    except Exception:
+        return 'https://github.com/DrStrasse/GroennerlandBackUpRepo'
+    if url.startswith('git@github.com:'):
+        url = 'https://github.com/' + url[len('git@github.com:'):]
+    return url[:-4].rstrip('/') if url.endswith('.git') else url.rstrip('/')
+
+def cmd_images(args):
+    """images REF:DIR [--out FILE] — counts/sizes only; image contents never enter context."""
+    spec = next(a for a in args if ':' in a)
+    ref, path = split_ref(spec)
+    rows, htmls = [], []
+    for line in git('ls-tree', '-r', '-l', ref, '--', path).splitlines():
+        if '\t' not in line: continue
+        meta, p = line.split('\t', 1)
+        parts = meta.split()
+        size = int(parts[3]) if len(parts) > 3 and parts[3].isdigit() else 0
+        if p.lower().endswith(IMG_EXT): rows.append((size, p))
+        if p.lower().endswith('.html') and 'preview' in p.lower(): htmls.append(p)
+    rows.sort(reverse=True)
+    total = sum(s for s, _ in rows)
+    out = opt(args, '--out')
+    if out:
+        body = [f"# Images under {ref}:{path}", f"- images: {len(rows)}  total_bytes: {total} ({total/1e6:.1f} MB)",
+                f"- preview_html: {len(htmls)}", "", "## Largest", "| bytes | path |", "|---:|---|"]
+        body += [f"| {s} | {p} |" for s, p in rows[:20]]
+        body += ["", "## Preview HTML (first 100)"] + htmls[:100]
+        open(out, 'w', encoding='utf-8').write('\n'.join(body) + '\n')
+    print(f"images={len(rows)} totalMB={total/1e6:.1f} preview_html={len(htmls)} out={out or '-'}")
+
+def cmd_previewindex(args):
+    """previewindex REF --out FILE — HTML index linking to existing previews on GitHub.
+    No rendering, no image reading: only path names from ls-tree."""
+    from urllib.parse import quote
+    ref = next((a for a in args if not a.startswith('--') and a != opt(args, '--out')), 'HEAD')
+    out = opt(args, '--out', 'project_notes/PREVIEW_INDEX.html')
+    sha = git('rev-parse', ref).strip()
+    base = _remote_base()
+    files = git('ls-tree', '-r', '--name-only', ref).splitlines()
+    htmls = sorted(f for f in files if f.lower().endswith('.html') and 'preview' in f.lower())
+    imgs = [f for f in files if f.lower().endswith(IMG_EXT)]
+    items = '\n'.join(
+        f'<li><a href="{base}/blob/{sha}/{quote(p)}">{p}</a></li>' for p in htmls[:300])
+    html = (f"<!doctype html><meta charset=utf-8><title>Preview index {ref}</title>"
+            f"<h1>Preview index</h1><p>ref <code>{ref}</code> @ <code>{sha[:12]}</code> · "
+            f"preview_html={len(htmls)} · images={len(imgs)} (shown first {min(len(htmls),300)})</p>"
+            f"<ul>{items}</ul>")
+    open(out, 'w', encoding='utf-8').write(html)
+    print(f"previews={len(htmls)} images={len(imgs)} out={out} bytes={len(html.encode())}")
+
+def cmd_contactsheet(args):
+    """contactsheet DIR --out FILE.html [--limit N] — local images -> HTML with relative
+    links + optional PIL dimensions; image bytes are never loaded into agent context."""
+    from urllib.parse import quote
+    d = next((a for a in args if not a.startswith('--') and a != opt(args, '--out')), '.')
+    out = opt(args, '--out', os.path.join(d, 'contact_sheet.html'))
+    limit = int(opt(args, '--limit', '40') or 40)
+    found = []
+    for dp, dns, fns in os.walk(d):
+        dns[:] = [x for x in dns if x != '.git']
+        found += [os.path.join(dp, f) for f in sorted(fns) if f.lower().endswith(IMG_EXT)]
+    found.sort()
+    try:
+        from PIL import Image
+    except Exception:
+        Image = None
+    base_dir = os.path.dirname(os.path.abspath(out))
+    cards = []
+    for f in found[:limit]:
+        dims = '?'
+        if Image:
+            try:
+                with Image.open(f) as im: dims = f'{im.width}x{im.height}'
+            except Exception: pass
+        src = quote(os.path.relpath(os.path.abspath(f), base_dir).replace(os.sep, '/'))
+        cards.append(f'<figure><img src="{src}" loading="lazy"><figcaption>{f} ({dims})</figcaption></figure>')
+    html = ("<!doctype html><meta charset=utf-8><title>Contact sheet</title>"
+            "<style>body{font-family:sans-serif}figure{display:inline-block;width:240px;margin:8px}"
+            "img{width:100%}figcaption{font-size:11px;word-break:break-all}</style>"
+            f"<h1>Contact sheet</h1><p>{min(len(found),limit)} of {len(found)} images from {d}</p>" + ''.join(cards))
+    open(out, 'w', encoding='utf-8').write(html)
+    print(f"sheet={min(len(found),limit)} total={len(found)} out={out} bytes={len(html.encode())}")
+
+def cmd_publishprep(args):
+    """publishprep [--base REF] --out FILE — GitHub publication prep manifest, computed
+    locally; context gets one summary line."""
+    base = opt(args, '--base', 'origin/main')
+    out = opt(args, '--out', 'project_notes/PUBLICATION_PREP.md')
+    branch = git('branch', '--show-current').strip()
+    head = git('rev-parse', '--short', 'HEAD').strip()
+    date = git('show', '-s', '--format=%cs', 'HEAD').strip()
+    ahead = git('rev-list', '--count', f'{base}..HEAD').strip()
+    committed = git('diff', '--name-only', f'{base}...HEAD').splitlines() if ahead != '0' else []
+    dirty = []
+    for line in git('status', '--porcelain').splitlines():
+        p = line[3:].strip().strip('"')
+        if ' -> ' in p: p = p.split(' -> ')[-1]
+        dirty.append(p)
+    allp = list(dict.fromkeys(committed + dirty))
+    top = collections.Counter('/'.join(p.split('/')[:2]) for p in allp)
+    large = [(os.path.getsize(p), p) for p in allp if os.path.isfile(p) and os.path.getsize(p) > 5_000_000]
+    checks = {n: os.path.exists(n) for n in
+              ('AGENTS.md', 'project_notes/SESSION_HANDOFF.md', 'scripts/fast_agent.py', 'scripts/test_fast_agent.py')}
+    body = [f"# Publication prep — {date}", f"- branch: `{branch}` HEAD `{head}` ahead_of_{base}: {ahead}",
+            f"- changed_vs_base: {len(committed)}  dirty/untracked: {len(dirty)}  large_gt_5MB: {len(large)}",
+            "", "## Top dirs"] + [f"- {k}: {v}" for k, v in top.most_common(12)] + \
+           ["", "## Checklist"] + [f"- [{'x' if v else ' '}] {k} exists" for k, v in checks.items()] + \
+           ["## Large changed files"] + [f"- {s} bytes {p}" for s, p in sorted(large, reverse=True)[:20]] + \
+           ["", "## Changed files (first 200)"] + allp[:200]
+    if len(allp) > 200: body.append(f"...[{len(allp)-200} more]")
+    open(out, 'w', encoding='utf-8').write('\n'.join(body) + '\n')
+    print(f"prep={out} changed={len(committed)} dirty={len(dirty)} large={len(large)}")
+
 CMDS = {'branches': cmd_branches, 'headings': cmd_headings, 'show': cmd_show, 'ls': cmd_ls,
         'count': cmd_count, 'grep': cmd_grep, 'budget': cmd_budget,
-        'selfcheck': cmd_selfcheck, 'handoff': cmd_handoff}
+        'selfcheck': cmd_selfcheck, 'handoff': cmd_handoff, 'images': cmd_images,
+        'previewindex': cmd_previewindex, 'contactsheet': cmd_contactsheet,
+        'publishprep': cmd_publishprep}
 
 if __name__ == '__main__':
     if len(sys.argv) < 2 or sys.argv[1] not in CMDS:
