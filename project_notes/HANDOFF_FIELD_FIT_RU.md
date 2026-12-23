@@ -24,7 +24,7 @@
 venv: pip install numpy numba pillow scipy. Картинки читать по абсолютному пути и под новым именем (кэш).
 
 ## v3 (готово 2026-12-23)
-- Щитки: `pads_v3/` (скрипт `scripts/fit_pads_v3.py`).
+- Щитки: актуальная версия `pads_v4/` (`scripts/fit_pads_v4.py`), ждёт оценки; v3 отклонена.
 - Уборы всех 6 отделов: `headwear_v14/` (`apply_v14.py` поверх modelsrc с V13). Скрипты `fit_hats_v14.py` (`--fit`, `--merge`, `--retuck`, `--render`), `export_hats_v14.py --pack headwear_v14`.
 
 ## Дальше (если попросит пользователь)
