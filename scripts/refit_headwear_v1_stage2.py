@@ -100,6 +100,7 @@ def main():
     ap.add_argument("--owners", nargs="+", required=True)
     ap.add_argument("--report", required=True)
     ap.add_argument("--skip", nargs="*", default=[])
+    ap.add_argument("--suffix", default="")
     # skip entries: "owner:hat_type" - copy stage-1 file unchanged
     a = ap.parse_args()
     report = []
@@ -107,13 +108,13 @@ def main():
         bvh, centre = import_head(os.path.join(a.heads, owner, "common", "head.smd"))
         for dept in ("fg", "army", "gestapo", "komitet", "orpo", "party"):
             for ht in ("hat_peaked", "hat_cap", "hat_beret"):
-                src = os.path.join(a.stage1, "modelsrc", owner, dept, ht + ".smd")
+                src = os.path.join(a.stage1, "modelsrc", owner, dept, ht + a.suffix + ".smd")
                 if not os.path.exists(src):
                     continue
                 if f"{owner}:{ht}" in a.skip:
                     odir = os.path.join(a.outdir, "modelsrc", owner, dept)
                     os.makedirs(odir, exist_ok=True)
-                    import shutil; shutil.copyfile(src, os.path.join(odir, ht + ".smd"))
+                    import shutil; shutil.copyfile(src, os.path.join(odir, ht + a.suffix + ".smd"))
                     print(f"{owner} {dept} {ht}: SKIPPED (affine only)", flush=True)
                     report.append({"owner": owner, "dept": dept, "hat_type": ht,
                                    "source_stage1": src, "method": "affine_only_skip_stage2"})
@@ -182,7 +183,7 @@ def main():
                                   f"{n[0]:.7f} {n[1]:.7f} {n[2]:.7f} {u} {v} {bone} {boneid} {w}{rest}\n")
                 odir = os.path.join(a.outdir, "modelsrc", owner, dept)
                 os.makedirs(odir, exist_ok=True)
-                with open(os.path.join(odir, ht + ".smd"), "w") as f:
+                with open(os.path.join(odir, ht + a.suffix + ".smd"), "w") as f:
                     f.write(''.join(out))
                 print(f"{owner} {dept} {ht}: moved {moved}/{len(uniq)} uniq, maxdisp {maxd:.3f} SU", flush=True)
                 report.append({"owner": owner, "dept": dept, "hat_type": ht,

@@ -175,6 +175,7 @@ def main():
     ap.add_argument("--owners", nargs="+", required=True)
     ap.add_argument("--outdir", required=True)
     ap.add_argument("--report", required=True)
+    ap.add_argument("--suffix", default="")
     a = ap.parse_args()
     report = []
     std_depts = ["fg", "army", "gestapo", "komitet", "orpo"]
@@ -182,7 +183,7 @@ def main():
         head_path = os.path.join(a.heads, owner, "common", "head.smd")
         bvh, centre = import_head(head_path)
         for ht in ("hat_peaked", "hat_cap", "hat_beret"):
-            src = os.path.join(a.hats, owner, "fg", ht + ".smd")
+            src = os.path.join(a.hats, owner, "fg", ht + a.suffix + ".smd")
             lines, vtx = parse_hat(src)
             # sample unique positions for speed (stride to <=1600)
             uniq = list({pos for pos, _n, *_r in vtx.values()})
@@ -201,17 +202,17 @@ def main():
                            "before_sample": base_m, "after_sample": m, "stage1_ok": ok})
             # write all standard depts from their own original files
             for dept in std_depts:
-                dpath = os.path.join(a.hats, owner, dept, ht + ".smd")
+                dpath = os.path.join(a.hats, owner, dept, ht + a.suffix + ".smd")
                 if not os.path.exists(dpath):
                     continue
                 dlines, dvtx = parse_hat(dpath)
                 odir = os.path.join(a.outdir, "modelsrc", owner, dept)
                 os.makedirs(odir, exist_ok=True)
-                with open(os.path.join(odir, ht + ".smd"), "w") as f:
+                with open(os.path.join(odir, ht + a.suffix + ".smd"), "w") as f:
                     f.write(apply_transform(dlines, dvtx, params, centre))
             # party peaked: fit its own file (has extra mesh section)
             if ht == "hat_peaked":
-                ppath = os.path.join(a.hats, owner, "party", ht + ".smd")
+                ppath = os.path.join(a.hats, owner, "party", ht + a.suffix + ".smd")
                 plines, pvtx = parse_hat(ppath)
                 uniq = list({pos for pos, _n, *_r in pvtx.values()})
                 stride = max(1, len(uniq) // 800)
@@ -229,16 +230,16 @@ def main():
                                "before_sample": bm, "after_sample": m, "stage1_ok": ok})
                 odir = os.path.join(a.outdir, "modelsrc", owner, "party")
                 os.makedirs(odir, exist_ok=True)
-                with open(os.path.join(odir, ht + ".smd"), "w") as f:
+                with open(os.path.join(odir, ht + a.suffix + ".smd"), "w") as f:
                     f.write(apply_transform(plines, pvtx, params, centre))
             else:
                 # party cap/beret: geometry identical to fg -> same transform, from party file
-                ppath = os.path.join(a.hats, owner, "party", ht + ".smd")
+                ppath = os.path.join(a.hats, owner, "party", ht + a.suffix + ".smd")
                 if os.path.exists(ppath):
                     plines, pvtx = parse_hat(ppath)
                     odir = os.path.join(a.outdir, "modelsrc", owner, "party")
                     os.makedirs(odir, exist_ok=True)
-                    with open(os.path.join(odir, ht + ".smd"), "w") as f:
+                    with open(os.path.join(odir, ht + a.suffix + ".smd"), "w") as f:
                         f.write(apply_transform(plines, pvtx, params, centre))
     with open(a.report, "w") as f:
         json.dump(report, f, indent=2)
