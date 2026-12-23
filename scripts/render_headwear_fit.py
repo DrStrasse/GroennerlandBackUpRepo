@@ -48,7 +48,12 @@ def main():
     ap.add_argument("--dept", default="fg")
     ap.add_argument("--cases", nargs="+", required=True)  # owner:hat_type
     ap.add_argument("--outdir", required=True)
+    ap.add_argument("--views", nargs="*", default=None)
     a = ap.parse_args()
+    if a.views:
+        views = {k: VIEWS[k] for k in a.views if k in VIEWS}
+    else:
+        views = VIEWS
     os.makedirs(a.outdir, exist_ok=True)
     hm = flat_mat("FIT_HEAD", (0.45, 0.45, 0.48))
     mm = flat_mat("FIT_HAT", (0.95, 0.45, 0.05))
@@ -74,7 +79,7 @@ def main():
         dist = max(p.z for p in pts) - min(p.z for p in pts)
         bpy.data.worlds["World"].node_tree.nodes["Background"].inputs[0].default_value = (0.35, 0.35, 0.38, 1.0)
         bpy.data.worlds["World"].node_tree.nodes["Background"].inputs[1].default_value = 1.0
-        for name, (d, _rotz) in VIEWS.items():
+        for name, (d, _rotz) in views.items():
             cam = bpy.data.cameras.new(name); cam_obj = bpy.data.objects.new("Cam", cam)
             scene.collection.objects.link(cam_obj); scene.camera = cam_obj
             d = Vector(d).normalized()
