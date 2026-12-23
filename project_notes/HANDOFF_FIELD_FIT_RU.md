@@ -23,6 +23,9 @@
 Рабочий каталог (пример /tmp/w): `z/field` = распакованный field_sets_v1; `fix05/` = sparse checkout source_current (common/head.smd, common/fix05_bare_scalp.smd у hawke; fg: upper_long, native_f_pants_in_boots, native_f_hands_gloves, belt, project_f_rank_00, native_*_hair, fix05_hair_hat*); `v13out/` = вывод apply_headwear_patch.py; `men/male_0X/{body,head}.smd`.
 venv: pip install numpy numba pillow scipy. Картинки читать по абсолютному пути и под новым именем (кэш).
 
+## Сейчас в работе (v3)
+Пользователь просит довести до идеала: щитки (в т.ч. на изгибе) и уборы всех ведомств женщин. База уборов — V13.
+
 ## Дальше (если попросит пользователь)
 1. Вписать `field_hair.smd` и полевые группы в QC всех 50 женских моделей.
 2. Проверить сгибание колен/локтей (LBS по весам), затем StudioMDL/игра у пользователя.
