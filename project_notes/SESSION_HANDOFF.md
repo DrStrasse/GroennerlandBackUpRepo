@@ -1,20 +1,19 @@
 # SESSION_HANDOFF
 
-- branch: `arena/2cbfe01a-groennerlandbackuprepo` HEAD `68dfa735`
-- задача: workflow v3 previews+publication prep
-- сделано: images/previewindex/contactsheet/publishprep, tests, generated indexes
-- дальше: publish this commit; then rerun previewindex on new HEAD
-- файлы: scripts/fast_agent.py,AGENTS.md,project_notes/PREVIEW_INDEX.html,project_notes/PUBLICATION_PREP_2026-12-22.md
+- branch: `arena/2cbfe01a-groennerlandbackuprepo` HEAD `2852243e`
+- задача: preview indexes per project
+- сделано: indexes HEAD/main/civil-fix05/monorail/scifi/GR07 generated
+- дальше: none: publish this commit
+- файлы: project_notes/PREVIEW_INDEX*.html
 - блокер: нет
 
 ## dirty
 ```
- M AGENTS.md
- M project_notes/TOKEN_EFFICIENCY_AND_FAST_WORKFLOW_2026-12-22_RU.md
- M scripts/fast_agent.py
- M scripts/test_fast_agent.py
-?? project_notes/IMAGES_PREVIEWS_FAST.md
-?? project_notes/PREVIEWS_CONTACTSHEET.html
-?? project_notes/PREVIEW_INDEX.html
-?? project_notes/PUBLICATION_PREP_2026-12-22.md
+ M project_notes/PREVIEW_INDEX.html
+ M project_notes/PUBLICATION_PREP_2026-12-22.md
+?? project_notes/PREVIEW_INDEX_CIVIL_FIX05.html
+?? project_notes/PREVIEW_INDEX_GR07.html
+?? project_notes/PREVIEW_INDEX_MAIN.html
+?? project_notes/PREVIEW_INDEX_MONORAIL.html
+?? project_notes/PREVIEW_INDEX_SCIFI.html
 ```
