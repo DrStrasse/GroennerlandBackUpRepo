@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-23",
+  "branch": "arena/076a604c-groennerlandbackuprepo",
+  "host": {
+    "cpu": 2,
+    "ram_gib": 3.8,
+    "gpu": "none",
+    "python": "3.11.2",
+    "node": "22.22.3",
+    "missing_runtimes": ["docker", "ollama", "blender (binary)", "wine", "dotnet", "cargo", "git-lfs"],
+    "network": "github.com, api.github.com, pypi.org, registry.npmjs.org only; deb.debian.org and release-assets.githubusercontent.com unreachable",
+    "repo_state": "1869 files are Git LFS pointers (all 666 .vtf, all toolchain packages, pylib.abi3.so, sources_v35.zip)"
+  },
+  "native_toolchain": {
+    "bpy_4.5.9_pypi": {"installed": true, "version_string": "4.5.9 LTS", "method": "pip bpy==4.5.9 + stub X/GL libs (gcc) for headless background mode", "basic_ops": "PASS", "cycles_cpu_render_64px": "PASS (4426 byte PNG)"},
+    "bpy_5.0.1_pypi": {"installed": true, "version_string": "5.0.1", "method": "same stub approach", "note": "newer than LOCK (4.5.9); both register project tools"},
+    "SourceIO_pure_python_tests": {"ran": 108, "errors": 4, "skipped": 5, "error_causes": "3x pytest missing (fixed by pip install pytest), 1x pylib.abi3.so LFS pointer; kv1 parser 84/84 passed after pytest install"},
+    "SourceIO_registration_bpy": {"4.5.9": "PASS (from upstream clone /tmp; .so SHA256 ef0657a4... matches LFS pointer)", "5.0.1": "PASS"},
+    "BlenderSourceTools_datamodel": {"tests": 24, "result": "OK"},
+    "BlenderSourceTools_SMD_import": {"file": "compile/v15/modelsrc/humans/male_04/army/field/mesh/part_belt.smd (592331 B)", "4.5.9": "FINISHED, 1163 verts, 2029 polys", "5.0.1": "FINISHED, 1163 verts", "export": "not via filepath kwarg by design (scene.vs.export_list UI state)"},
+    "toolchain_restore_verify": "FAIL as expected: LFS pointers not pulled (run git lfs pull on a machine with git-lfs)"
+  },
+  "external_tools": {
+    "blender-open-mcp": {"installed": "pip install -e .[dev] PASS", "tests": "81 passed, 5 failed", "failures": "upstream bug: tests/test_addon.py lacks 'import threading' (TestMainThreadDispatch)", "addon_under_bpy_4.5.9": "LOAD+REGISTER PASS", "server_start_no_ollama": "PASS (FastMCP 4.2.11, :8000, default ollama/llama3.2)"},
+    "FreeCode-Ultra-Local-AI-Agent": {"npm_ci_and_build": "PASS (vite build, 35 modules)", "reality": "frontend-only template (name 'sandbox-workspace'); no Ollama, Fastify or Tauri code - README describes a backend that does not exist in the repo"},
+    "OpenMonoAgent.ai": {"tested": false, "blockers": "needs .NET SDK 10.0.403 + Docker + GPU", "license": "LICENSE file is real AGPL-3.0 (GitHub API NOASSERTION was wrong)", "model_catalog": "Qwen4-35B-A3B, Qwen3.8-27B, 'Muse Glimmer 1.5 30B' - names do not exist in any real catalog; unverifiable marketing"},
+    "DanDan4-max/image-to-3d": {"tested": false, "blockers": "Windows Setup.bat + AMD PyTorch; weights from Hugging Face (unreachable)"},
+    "ComfyUI-Trellis2": {"tested": false, "blockers": "needs ComfyUI + torch + GPU + model weights; requirements.txt unpinned"},
+    "PolyzonMaker": {"tested": false, "blockers": "Tauri/Rust (no cargo); STL/3MF print focus, not Source"}
+  },
+  "old_vs_new_models": {
+    "main_vs_women_fix05": "main is a strict subset of origin/characters/civil-service-women-full-fix05: identical blobs + 7822 added files, only SpecialFolderOriginals deleted. women-fix05 = 340 commits, 13924 files.",
+    "extension_counts": {
+      "main": {"smd": 1757, "qc": 93, "vtf": 666, "vmt": 594, "mdl": 16, "blend": 94},
+      "women-fix05": {"smd": 5140, "qc": 156, "vtf": 1257, "vmt": 1352, "mdl": 16, "blend": 94},
+      "props/cyberpunk-monorail-v01": {"smd": 3429, "qc": 296, "vtf": 822, "vmt": 750, "mdl": 16, "blend": 106}
+    },
+    "compile_v35": "no loose .qc/.smd; sources_v35.zip is an LFS pointer (241584392 B) whose oid matches README SHA256 5d7b734b...",
+    "check_source_project_on_main": "FAIL on all 8 variants, but errors are 'Invalid/POT texture' on files that are 131-byte LFS pointers, not real VTFs - missing payload, not texture defect",
+    "BACKUP_MANIFEST": "5569/5571 entries verified against HEAD blobs (3801 plain + 1768 LFS pointers); only GROENNERLAND_MEMORY.md and toolchain/NEXT_AGENT.md drifted (appended after manifest generation)",
+    "SourceIO_upstream_6.1.0": "cloned from GitHub; pylib.abi3.so SHA256 matches the backup LFS pointer exactly; code trees identical except binary assets (LFS pointers in backup)"
+  },
+  "not_tested": [
+    "Any LLM inference (no Ollama, no model hosts reachable)",
+    "MDL compilation (no studiomdl / Wine / game install)",
+    "GPU generation (TRELLIS.2, ComfyUI, OpenMono) - host has no GPU",
+    "Crowbar GUI"
+  ]
+}
