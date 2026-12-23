@@ -1,0 +1,78 @@
+{
+  "checked": "2026-12-23",
+  "latest_model_publication": {
+    "project": "Civil Service FIX05 / V13 headwear refit (women)",
+    "branch": "characters/civil-service-women-full-fix05",
+    "tip_commit": "1f408a9e91ad4581c010505e80a63a0cc1e77998",
+    "tip_date": "2026-12-21T10:41:16+00:00",
+    "branch_url": "https://github.com/DrStrasse/GroennerlandBackUpRepo/tree/characters/civil-service-women-full-fix05",
+    "commit_url": "https://github.com/DrStrasse/GroennerlandBackUpRepo/commit/1f408a9e91ad4581c010505e80a63a0cc1e77998",
+    "preview_url": "https://github.com/DrStrasse/GroennerlandBackUpRepo/blob/1f408a9e91ad4581c010505e80a63a0cc1e77998/projects/civil_service/female_fix05_full_sources/headwear_source_delivery_v13/preview/WOMEN_ALL_DEPARTMENTS_HEADWEAR_AND_RANKS_PREVIEW.html",
+    "requirements": "StudioMDL with >=48 material slots (all 66 models exceed old 32-slot limit); rank motion FAILED (open blocker); StudioMDL/GMod NOT_RUN by project",
+    "hash_verified": "LFS pointer oid == DELIVERY_RECEIPT.json sha256 for all three archives below"
+  },
+  "downloads": [
+    {
+      "id": "women-v13-primary",
+      "file": "CIVIL_SERVICE_WOMEN_10_CHARACTERS_6_DEPARTMENTS_FIX05_HEADWEAR_REFIT_V13_FULL_SOURCES.zip",
+      "path": "projects/civil_service/female_fix05_full_sources/headwear_source_delivery_v13/CIVIL_SERVICE_WOMEN_10_CHARACTERS_6_DEPARTMENTS_FIX05_HEADWEAR_REFIT_V13_FULL_SOURCES.zip",
+      "bytes": 1237104814,
+      "sha256": "e6e484b79bbcd6d0dfe3e09484966499986b841246ddc3f3bc7760ba384f84ee",
+      "models": 60,
+      "characters": 10,
+      "departments": 6,
+      "url": "https://github.com/DrStrasse/GroennerlandBackUpRepo/blob/1f408a9e91ad4581c010505e80a63a0cc1e77998/projects/civil_service/female_fix05_full_sources/headwear_source_delivery_v13/CIVIL_SERVICE_WOMEN_10_CHARACTERS_6_DEPARTMENTS_FIX05_HEADWEAR_REFIT_V13_FULL_SOURCES.zip"
+    },
+    {
+      "id": "men-v13-separate",
+      "file": "CIVIL_SERVICE_MEN_3_CHARACTERS_5_DEPARTMENTS_FULL_SOURCES_UNCHANGED_HOLSTER_AUDIT.zip",
+      "path": "projects/civil_service/men_original_sources_readonly_v13/CIVIL_SERVICE_MEN_3_CHARACTERS_5_DEPARTMENTS_FULL_SOURCES_UNCHANGED_HOLSTER_AUDIT.zip",
+      "bytes": 215941472,
+      "sha256": "0ad3c14cd9fdf16710aca7f5c4fa551c167d77bc30929e71bcc32fdb8839bd13",
+      "models": 15,
+      "characters": 3,
+      "departments": ["fg", "gestapo", "komitet", "orpo", "party"],
+      "note": "unchanged original sources; male Army QC intentionally absent",
+      "url": "https://github.com/DrStrasse/GroennerlandBackUpRepo/blob/1f408a9e91ad4581c010505e80a63a0cc1e77998/projects/civil_service/men_original_sources_readonly_v13/CIVIL_SERVICE_MEN_3_CHARACTERS_5_DEPARTMENTS_FULL_SOURCES_UNCHANGED_HOLSTER_AUDIT.zip"
+    },
+    {
+      "id": "women-fix05-candidate",
+      "file": "CIVIL_SERVICE_WOMEN_ALL_6_DEPARTMENTS_FIX05_SOURCES_CANDIDATE.zip",
+      "path": "projects/civil_service/female_fix05_full_sources/CIVIL_SERVICE_WOMEN_ALL_6_DEPARTMENTS_FIX05_SOURCES_CANDIDATE.zip",
+      "bytes": 1076165425,
+      "sha256": "8cd6441766ccc2f94898c0e02c3ac2c08a7d39a7d0cbdda09d47d9b637fb8bcb",
+      "models": 66,
+      "url": "https://github.com/DrStrasse/GroennerlandBackUpRepo/blob/1f408a9e91ad4581c010505e80a63a0cc1e77998/projects/civil_service/female_fix05_full_sources/CIVIL_SERVICE_WOMEN_ALL_6_DEPARTMENTS_FIX05_SOURCES_CANDIDATE.zip"
+    }
+  ],
+  "previous_complete_packages": [
+    {
+      "id": "v35-officers",
+      "file": "sources_v35.zip",
+      "path": "compile/v35/sources_v35.zip",
+      "ref": "499b6fa3c10a20347d34faee721d10d9bf73bdcb",
+      "bytes": 241584392,
+      "sha256": "5d7b734b1455c61c418574f70f6b91cac7e05540854406d92e18b3f521348528",
+      "url": "https://github.com/DrStrasse/GroennerlandBackUpRepo/blob/499b6fa3c10a20347d34faee721d10d9bf73bdcb/compile/v35/sources_v35.zip",
+      "readme_url": "https://github.com/DrStrasse/GroennerlandBackUpRepo/blob/499b6fa3c10a20347d34faee721d10d9bf73bdcb/compile/v35/README.md",
+      "note": "run install_materials.py before compiling; needs GMod StudioMDL with 64-material limit"
+    },
+    {
+      "id": "emblem-fg", "bytes": 4046206, "sha256": "5635a7c789afc6310aa1762b10b5462f70189109384898e0762f60bbf464fff0",
+      "url": "https://github.com/DrStrasse/GroennerlandBackUpRepo/blob/499b6fa3c10a20347d34faee721d10d9bf73bdcb/compile/emblems/v1/gr_emblem_fg_sources_v1.zip"
+    },
+    {
+      "id": "emblem-orpo", "bytes": 3245782, "sha256": "f12b0c9c3555b49c2ee38cbc2a9399a24236258d5f7b5f6070f620de71e2272e",
+      "url": "https://github.com/DrStrasse/GroennerlandBackUpRepo/blob/499b6fa3c10a20347d34faee721d10d9bf73bdcb/compile/emblems/v1/gr_emblem_orpo_sources_v1.zip"
+    },
+    {
+      "id": "emblem-gestapo", "bytes": 2909827, "sha256": "614a4a582c85978117ec546fbbcd4331c2bce64f451d23a43ad689cc6b381859",
+      "url": "https://github.com/DrStrasse/GroennerlandBackUpRepo/blob/499b6fa3c10a20347d34faee721d10d9bf73bdcb/compile/emblems/v1/gr_emblem_gestapo_sources_v1.zip"
+    },
+    {
+      "id": "emblem-komitet", "bytes": 2869932, "sha256": "72cae5b56a0cd53fe039f4dab109dbe9a74508c7f9876c8d902808e43219e860",
+      "url": "https://github.com/DrStrasse/GroennerlandBackUpRepo/blob/499b6fa3c10a20347d34faee721d10d9bf73bdcb/compile/emblems/v1/gr_emblem_komitet_sources_v1.zip"
+    }
+  ],
+  "github_releases": "none"
+}
