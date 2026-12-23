@@ -116,3 +116,18 @@ python3 scripts/fast_agent.py show origin/main:GROENNERLAND_MEMORY.md --grep hol
 - Подготовка GitHub-публикации: `fast_agent.py publishprep --out project_notes/PUBLICATION_PREP_<date>.md`
   перед релизным коммитом; затем commit+push в том же ходе, preview-index перезапустить на новом HEAD
   и запушить следом (ссылки строятся по sha).
+
+## 9. Конвейер подготовки публикации проектов (v4)
+
+На каждый проект/ветку, по порядку, всё — в файлы, в контекст только однострочные итоги:
+
+1. `fast_agent.py images <ref>:<dir> --out IMAGES_<proj>.md` — инвентарь рендеров.
+2. `fast_agent.py previewindex <ref> --out PREVIEW_INDEX_<proj>.html` — предпоказ.
+3. `fast_agent.py catalog --out PROJECT_CATALOG_<date>.md` — сводка по всем проектам одним прогоном
+   (tip/ahead/файлы/картинки/превью). `--refs a,b` — подмножество.
+4. `fast_agent.py publishprep --out PUBLICATION_PREP_<date>.md` + `handoff`, затем commit+push.
+
+Анти-петля: preview-index перегенерировать только когда изменился сам набор превью в том ref
+(сверить sha в шапке индекса через `grep`), а не после каждого нашего служебного коммита.
+Правки одного файла — строго последовательно, не параллельно (параллельные edit одного файла
+теряют вставки; урок v4: потерянный `catalog`, пойман тестом).

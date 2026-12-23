@@ -1,19 +1,21 @@
 # SESSION_HANDOFF
 
-- branch: `arena/2cbfe01a-groennerlandbackuprepo` HEAD `2852243e`
-- задача: preview indexes per project
-- сделано: indexes HEAD/main/civil-fix05/monorail/scifi/GR07 generated
-- дальше: none: publish this commit
-- файлы: project_notes/PREVIEW_INDEX*.html
+- branch: `arena/2cbfe01a-groennerlandbackuprepo` HEAD `89432c85`
+- задача: publication catalog v4
+- сделано: catalog fixed after parallel-edit loss; tests pass; images inventories generated
+- дальше: publish this commit
+- файлы: project_notes/PROJECT_CATALOG_2026-12-22.md,scripts/fast_agent.py
 - блокер: нет
 
 ## dirty
 ```
- M project_notes/PREVIEW_INDEX.html
+ M AGENTS.md
  M project_notes/PUBLICATION_PREP_2026-12-22.md
-?? project_notes/PREVIEW_INDEX_CIVIL_FIX05.html
-?? project_notes/PREVIEW_INDEX_GR07.html
-?? project_notes/PREVIEW_INDEX_MAIN.html
-?? project_notes/PREVIEW_INDEX_MONORAIL.html
-?? project_notes/PREVIEW_INDEX_SCIFI.html
+ M project_notes/SESSION_HANDOFF.md
+ M scripts/fast_agent.py
+ M scripts/test_fast_agent.py
+?? project_notes/IMAGES_CIVIL_FAST.md
+?? project_notes/IMAGES_MAIN_FAST.md
+?? project_notes/IMAGES_MONORAIL_FAST.md
+?? project_notes/PROJECT_CATALOG_2026-12-22.md
 ```

@@ -81,5 +81,13 @@ class FastAgentTest(unittest.TestCase):
             self.assertIn('prep=', r.stdout)
             self.assertIn('Publication prep', open(out).read())
 
+    def test_catalog_single_ref(self):
+        with tempfile.TemporaryDirectory() as d:
+            out = os.path.join(d, 'cat.md')
+            r = run('catalog', '--refs', 'HEAD', '--out', out)
+            self.assertEqual(r.returncode, 0, r.stderr)
+            self.assertIn('projects=1', r.stdout)
+            self.assertIn('total_preview_html', open(out).read())
+
 if __name__ == '__main__':
     unittest.main(verbosity=0)
