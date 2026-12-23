@@ -91,7 +91,8 @@ class Limb:
         np.maximum.at(G, (ti[ok], ai[ok]), r[ok])
         idx = distance_transform_edt(G == 0, return_distances=False, return_indices=True)
         G = G[tuple(idx)]
-        self.G = median_filter(G, 3, mode="wrap")
+        G = median_filter(G, 3, mode="wrap")
+        self.G = np.maximum(gaussian_filter1d(gaussian_filter1d(G, 1.2, axis=0, mode="wrap"), 0.8, axis=1), G - 0.05)
         return self
 
     def radius(self, th, ax):
@@ -113,7 +114,7 @@ def limbs(J, kind, body_pts):
         out[sign] = lb.surface(body_pts[body_pts[:, 0] * sign > 0.05], 6.0 if kind == "knee" else 3.6)
     return out
 
-def wrap_pad(pos, lbs, gap=0.06, axial_scale=1.0):
+def wrap_pad(pos, lbs, gap=0.12, axial_scale=1.0, flat=0.55):
     """put the pad's inner side on the limb, keeping each vertex's height above that inner side"""
     new = pos.copy()
     for sign, lb in lbs.items():
@@ -130,7 +131,9 @@ def wrap_pad(pos, lbs, gap=0.06, axial_scale=1.0):
         rp = np.interp((th + np.pi) / (2 * np.pi) * 36 - 0.5, i, rin, period=36)
         mid = (ax.min() + ax.max()) / 2
         ax2 = mid + (ax - mid) * axial_scale
-        r2 = lb.radius(th, ax2) + gap + np.maximum(r - rp, 0)
+        h = np.maximum(r - rp, 0)
+        h = np.where(h > 0.25, 0.25 + (h - 0.25) * flat, h)
+        r2 = lb.radius(th, ax2) + gap + h
         q = lb.b + ax2[:, None] * d + r2[:, None] * u
         new[side] = q.reshape(-1, 3, 3)
     return new
@@ -153,6 +156,10 @@ def pad_metrics(pos, lbs):
 # ------------------------------------------------------------ helmet
 def head_marks(path):
     names, mi, p, _ = R.load(path)
+    scalp = os.path.join(os.path.dirname(path), "fix05_bare_scalp.smd")
+    if "female_hawke" in path:          # hawke's head.smd is a face mask only: add the bare scalp
+        n2, mi2, p2, _ = R.load(scalp)
+        mi = np.concatenate([mi, mi2 + len(names)]); p = np.concatenate([p, p2]); names = names + ["scalp_skin"]*len(n2)
     skin = np.array([not ("hair" in m.lower() or "eyelash" in m.lower()) for m in names])[mi]
     eye = np.array(["eyeball" in m.lower() for m in names])[mi]
     mouth = np.array(["mouth" in m.lower() for m in names])[mi]
@@ -160,9 +167,13 @@ def head_marks(path):
     v = p[skin & ~eye].reshape(-1, 3)
     up = v[v[:, 2] > E[2] + 1.0]
     mz = p[mouth].reshape(-1, 3)[:, 2].mean() if mouth.any() else E[2] - 3.0   # fang/hawke: no mouth material
+    back = up[:, 1].min() + 8.6       # rochelle's bun is part of head.smd, not of the skull
+    up = up[up[:, 1] < back]
+    skull = sample(p[skin & ~eye], 12)
+    skull = skull[skull[:, 1] < back + 0.2]
     return dict(eye=E[2], mouth=mz, top=up[:, 2].max(),
                 cx=0.0, w=np.abs(up[:, 0]).max() * 2, y0=up[:, 1].min(), y1=up[:, 1].max(),
-                skull=sample(p[skin & ~eye], 12))
+                skull=skull)
 
 def transfer(pos, m, f):
     """male_04 helmet -> this head, by skull width/depth/height and eye-mouth distance"""
@@ -209,7 +220,7 @@ def clearance(helmet, h):
     """skull -> helmet distance along rays from the head centre, cm; crown = above the brow"""
     c = centre(h)
     pts = h["skull"][h["skull"][:, 2] > h["eye"] + 1.2]
-    pts = pts[:: max(1, len(pts) // 900)]
+    pts = pts[:: max(1, len(pts) // 2000)]
     d = np.linalg.norm(pts - c, axis=1)
     t = ray_hit(c, (pts - c) / d[:, None], shell(helmet, h))
     ok = np.isfinite(t)
@@ -221,25 +232,41 @@ def stats(helmet, h):
             "gap_median": round(float(np.median(g)), 2), "gap_p95": round(float(np.percentile(g, 95)), 2),
             "covered_pct": round(cov * 100, 1)}
 
-def fit_helmet(base, m, f, ref):
+def brim(helmet, h):
+    """height of the front edge of the dome above the eyes"""
+    v = shell(helmet, h).reshape(-1, 3)
+    v = v[np.abs(v[:, 0]) < 1.8]
+    v = v[v[:, 1] < v[:, 1].min() + 0.6]
+    return float(v[:, 2].min() - h["eye"])
+
+def strap_to_face(q, base, f):
+    """chinstrap: top follows the fitted dome, the lower part stays on this woman's chin"""
+    V = np.round(base.reshape(-1, 3), 3)
+    dome = set(map(tuple, np.round(shell(base, f).reshape(-1, 3), 3)))
+    loose = np.array([tuple(v) not in dome for v in V]).reshape(base.shape[:2])
+    w = np.clip((f["eye"] - base[..., 2]) / 3.0, 0, 1) * loose
+    return q + (base - q) * w[..., None]
+
+def fit_helmet(base, m, f, ref, ref_brim):
     c = centre(f); best = None
     for s in np.arange(0.92, 1.101, 0.02):
         for dz in np.arange(-0.9, 0.61, 0.15):
             q = c + (base - c) * s + np.array([0, 0, dz])
             st = stats(q, f)
+            br = brim(q, f)
             score = (abs(st["gap_median"] - ref["gap_median"]) + abs(st["gap_p5"] - ref["gap_p5"])
-                     + 0.4 * st["through_pct"] + 0.03 * abs(st["covered_pct"] - ref["covered_pct"]))
+                     + 3.0 * st["through_pct"] + 0.03 * abs(st["covered_pct"] - ref["covered_pct"]) + 3.0 * abs(br - ref_brim))
             if best is None or score < best[0]:
                 best = (score, q, float(round(s, 2)), float(round(dz, 2)))
-    return best[1:]
+    return strap_to_face(best[1], base, f), best[2], best[3]
 
 def tuck_hair(hair, helmet, h):
     """pull hair that sticks out of the helmet shell back under it"""
     c = centre(h); p = hair.reshape(-1, 3); v = p - c
     d = np.linalg.norm(v, axis=1); u = v / d[:, None]
     t = ray_hit(c, u, shell(helmet, h))
-    out = np.isfinite(t) & (d > t - 0.25) & (u[:, 2] > -0.05)
-    p2 = p.copy(); p2[out] = c + u[out] * (t[out] - 0.25)[:, None]
+    out = np.isfinite(t) & (d > t - 0.55) & (u[:, 2] > -0.25)
+    p2 = p.copy(); p2[out] = c + u[out] * (t[out] - 0.55)[:, None]
     return p2.reshape(-1, 3, 3), float(out.mean())
 
 # ------------------------------------------------------------ pipeline
@@ -276,9 +303,10 @@ def fit():
         head, _, _, src = paths(o); f = head_marks(head); knee, elbow = limb_sets(o); dst = os.path.join(out, o)
         r = report[o] = {}
         old = R.load(src + "/field_helmet.smd")[2]
-        new, s, dz = fit_helmet(transfer(male_helmet, m, f), m, f, ref)
+        new, s, dz = fit_helmet(transfer(male_helmet, m, f), m, f, ref, brim(male_helmet, m))
         write_smd(src + "/field_helmet.smd", dst + "/field_helmet.smd", new)
-        r["helmet"] = {"before": stats(old, f), "after": stats(new, f), "extra_scale": s, "extra_dz": dz}
+        r["helmet"] = {"brim_above_eyes": {"male_04": round(brim(male_helmet, m), 2), "before": round(brim(old, f), 2), "after": round(brim(new, f), 2)},
+                       "before": stats(old, f), "after": stats(new, f), "extra_scale": s, "extra_dz": dz}
         for name, lbs, ax in (("knee", knee, 1.0), ("elbow", elbow, 1.3)):
             f_in = src + "/part_%s.smd" % name; pos = R.load(f_in)[2]
             q = wrap_pad(pos, lbs, axial_scale=ax)
@@ -320,8 +348,10 @@ def renders(out):
             body, helmet, knee, elbow, hair = dress(o, ver)
             ms = body + [helmet] + ([hair] if hair else [])
             box = R.head_box(o, body); c = box[0]; box = ((c[0], c[1], c[2] + 0.3), 15)
+            headonly = [body[0], helmet] + ([hair] if hair else [])
             rows_h.append(cells(tag, ms, box, [("front", 0, 0), ("45", 45, 0), ("side", 90, 0), ("135", 135, 0),
-                                              ("back", 180, 0), ("other side", 270, 0), ("TOP", 0, 89), ("BOTTOM", 0, -89)]))
+                                              ("back", 180, 0), ("other side", 270, 0), ("TOP", 0, 89)])
+                          + cells(tag, headonly, box, [("BOTTOM, head only", 0, -89)]))
             rows_h.append(cells(tag, ms, box, [("above f", 0, 45), ("above 45", 45, 45), ("above side", 90, 45), ("above back", 180, 45),
                                               ("below f", 0, -35), ("below 45", 45, -35), ("below side", 90, -35), ("below back", 180, -35)]))
             full = body + [knee, elbow]

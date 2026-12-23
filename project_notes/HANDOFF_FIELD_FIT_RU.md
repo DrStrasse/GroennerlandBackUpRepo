@@ -14,7 +14,17 @@
 - Мужчины: `main`, `compile/v16/modelsrc/humans/...` (male_07/09 тело fg/parade содержит фуражку, вырезать).
 - Текстуры в LFS, из песочницы недоступны. Blender нет: рендер свой, `scripts/render_split_parts.py`.
 
-## Состояние
-- [ ] диагностика со всех углов
-- [ ] подгонка: шлем / колени / локти / волосы под шлемом
-- [ ] публикация SMD и рендеров
+## Состояние: v2 готова и опубликована
+- Модели: `field_fit_v2/field_fit_v2_female.zip`, инструкция `field_fit_v2/README.md`, цифры `field_fit_v2/fit_report.json`.
+- Рендеры: `previews/field_fit_v2/README.md`.
+- Скрипты: `scripts/fit_field_female.py` (`--fit`, `--render`), `scripts/render_split_parts.py`.
+
+## Как воспроизвести
+Рабочий каталог (пример /tmp/w): `z/field` = распакованный field_sets_v1; `fix05/` = sparse checkout source_current (common/head.smd, common/fix05_bare_scalp.smd у hawke; fg: upper_long, native_f_pants_in_boots, native_f_hands_gloves, belt, project_f_rank_00, native_*_hair, fix05_hair_hat*); `v13out/` = вывод apply_headwear_patch.py; `men/male_0X/{body,head}.smd`.
+venv: pip install numpy numba pillow scipy. Картинки читать по абсолютному пути и под новым именем (кэш).
+
+## Дальше (если попросит пользователь)
+1. Вписать `field_hair.smd` и полевые группы в QC всех 50 женских моделей.
+2. Проверить сгибание колен/локтей (LBS по весам), затем StudioMDL/игра у пользователя.
+3. Мелкие проколы: female_01/03/zoey, затылок female_07.
+4. Мужские налокотники (только с согласия пользователя).
