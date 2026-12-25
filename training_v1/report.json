@@ -1,0 +1,74 @@
+{
+ "mannequin": {
+  "tris": 2464,
+  "verts": 1242,
+  "non_manifold_edges": 0,
+  "degenerate_tris": 0,
+  "volume_cm3": 32730.8,
+  "normals_outward": true
+ },
+ "belt": {
+  "tris": 7864,
+  "verts": 3938,
+  "non_manifold_edges": 0,
+  "degenerate_tris": 0,
+  "volume_cm3": 489.3,
+  "normals_outward": true,
+  "belt_length_cm": 83.4,
+  "girth_cm": 77.7,
+  "gap_cm": 0.9,
+  "height_cm": 5.0,
+  "thick_cm": 1.1,
+  "torso_depth_cm": 10.6,
+  "torso_width_cm": 14.62,
+  "clearance_min_cm": 0.32,
+  "clearance_max_cm": 2.55
+ },
+ "knee_pad": {
+  "tris": 6628,
+  "verts": 3318,
+  "non_manifold_edges": 0,
+  "degenerate_tris": 0,
+  "volume_cm3": 181.0,
+  "normals_outward": true,
+  "centre_cm": [
+   7.9,
+   8.6,
+   40.0
+  ],
+  "limb_r_cm": 7.5,
+  "gap_cm": 0.35,
+  "cup_R_cm": 5.2,
+  "cup_H_cm": 3.4,
+  "strap_width_cm": 3.0
+ },
+ "elbow_pad": {
+  "tris": 6628,
+  "verts": 3318,
+  "non_manifold_edges": 0,
+  "degenerate_tris": 0,
+  "volume_cm3": 104.1,
+  "normals_outward": true,
+  "centre_cm": [
+   -4.7,
+   -23.5,
+   93.0
+  ],
+  "limb_r_cm": 4.6,
+  "gap_cm": 0.35,
+  "cup_R_cm": 4.2,
+  "cup_H_cm": 2.8,
+  "strap_width_cm": 2.6
+ },
+ "holster": {
+  "tris": 3176,
+  "verts": 1598,
+  "non_manifold_edges": 0,
+  "degenerate_tris": 0,
+  "volume_cm3": 219.2,
+  "normals_outward": true,
+  "angle_deg": -58.0,
+  "drop_cm": 15.0,
+  "belt_r_cm": 12.49
+ }
+}
