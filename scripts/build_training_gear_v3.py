@@ -249,6 +249,23 @@ def build_utility_pouch_v3(body: G.BodySurface, sl_belt, ang_deg, z_cm=101.2, si
         lp_u = np.tile(u_t, (len(lp_c), 1))
         P_lp, U_lp = G.swept_closed_strap(np.array(lp_c), lp_u, np.array(lp_n), width_cm=2.6, thick_cm=0.30, n_sec=8)
         b_cord.add_solid(P_lp, U_lp, bone='ValveBiped.Bip01_Pelvis', sub_name=f'pouch_belt_loop_{li}')
+        # BRIDGE plates (v4): webbing connectors from loop top/bottom segments INTO the pouch back
+        # wall above/below the belt — the keeper loop + bridges + back strips form ONE stitched
+        # attachment system instead of two floating rings behind the pouch (user QA!).
+        ctr_belt = np.array([sl_belt['ctr_xy'][0], sl_belt['ctr_xy'][1], 104.0])
+        r_wall = float(sl_belt['r'][idx_c]) + 1.52  # approx pouch back-wall radial distance at this angle
+        for bi, sz in enumerate((1.0, -1.0)):
+            b_ctr = ctr_belt + (r_wall + 0.10) * u_r + sz * (semi_z + 0.45) * np.array([0.0, 0.0, 1.0])
+            # NOTE: belt centre z=104 is loop centre; bridges sit just beyond loop top/bottom arcs
+            P_br, U_br = G.beveled_box([0.0, 0.0, 0.0], [2.4, 1.15, 1.5], bevel=0.12, rot_R=None, n_corner=2)
+            R_br = np.column_stack([u_t, u_r, np.array([0.0, 0.0, 1.0])])
+            b_cord.add_solid(P_br @ R_br.T + b_ctr[None, None, :], U_br, bone='ValveBiped.Bip01_Pelvis', sub_name=f'pouch_loop_bridge_{li}_{bi}')
+    # Vertical webbing strips flush on pouch back wall (pouch-local frame, stitched look, tie loops to pouch!)
+    R_pouch = G.rot_z(yaw)
+    for si, sx_l in enumerate((-3.0, 3.0)):
+        P_ws, U_ws = G.beveled_box([0.0, 0.0, 0.0], [2.6, 0.34, size_wdh[2] - 1.8], bevel=0.08, rot_R=None, n_corner=2)
+        c_ws = c_placed + R_pouch @ np.array([sx_l, -0.5 * size_wdh[1] - 0.10, 0.8])
+        b_cord.add_solid(P_ws @ R_pouch.T + c_ws[None, None, :], U_ws, bone='ValveBiped.Bip01_Pelvis', sub_name=f'pouch_back_strip_{si}')
     return b_cord, b_hw, c_placed
 
 
@@ -333,6 +350,9 @@ def build_knee_pad_v3(body: G.BodySurface, side='R'):
     sl_kn = body.slice_limb_band(r_th, r_ca, 0.985, span_frac=0.08, n_samples=3, max_rad=10.5, n_ang=72)
     sl_th_u = body.slice_limb_band(r_th, r_ca, 0.84, span_frac=0.12, n_samples=3, max_rad=10.5, n_ang=72)
     sl_ca_u = body.slice_limb_band(r_ca, r_ft, 0.16, span_frac=0.12, n_samples=3, max_rad=10.5, n_ang=72)
+    # Sleeve rings meeting at the joint line (v4 connection system: cup tabs + hinge straps ride on these!)
+    sl_slv_up = body.slice_limb_band(r_th, r_ca, 0.925, span_frac=0.18, n_samples=3, max_rad=10.5, n_ang=72)
+    sl_slv_lo = body.slice_limb_band(r_ca, r_ft, 0.075, span_frac=0.18, n_samples=3, max_rad=10.5, n_ang=72)
     region = f'{side}_leg'
     best = None
     for gap_cm in (0.72, 0.95, 1.20, 1.45, 1.70):
@@ -341,6 +361,8 @@ def build_knee_pad_v3(body: G.BodySurface, side='R'):
             gap_cm=gap_cm, strap_offsets_cm=(4.4, -4.4), strap_w_cm=3.0,
             add_ribs=True, bone_upper=bn_u, bone_lower=bn_l,
             upper_limb_profile=sl_th_u, lower_limb_profile=sl_ca_u,
+            sleeve_upper_profile=sl_slv_up, sleeve_lower_profile=sl_slv_lo,
+            sleeve_gap_cm=0.62, sleeve_thick_cm=0.40, sleeve_width_cm=4.6,
         )
         clr = _parts_clearance(body, parts, region)
         best = (parts, clr, gap_cm)
@@ -351,14 +373,17 @@ def build_knee_pad_v3(body: G.BodySurface, side='R'):
     b_cup = G.MeshBuilder(f'knee_pad_v3_{side}', 'polymer_pad')
     b_neo = G.MeshBuilder(f'knee_pad_v3_{side}_back', 'neoprene_dark')
     b_st = G.MeshBuilder(f'knee_pad_v3_{side}_straps', 'cordura_olive')
+    b_rv = G.MeshBuilder(f'knee_pad_v3_{side}_rivets', 'gunmetal_steel')
     for sn, P, U, bn in parts:
         if sn == 'pad_cup':
             b_cup.add_solid(P, U, bone=bn, sub_name=sn)
         elif sn == 'pad_backing':
             b_neo.add_solid(P, U, bone=bn, sub_name=sn)
+        elif 'rivet' in sn:
+            b_rv.add_solid(P, U, bone=bn, sub_name=sn)
         else:
             b_st.add_solid(P, U, bone=bn, sub_name=sn)
-    return b_cup, b_neo, b_st, sl_kn
+    return b_cup, b_neo, b_st, sl_kn, b_rv
 
 
 def build_elbow_pad_v3(body: G.BodySurface, side='L'):
@@ -378,6 +403,8 @@ def build_elbow_pad_v3(body: G.BodySurface, side='L'):
     el_prof['r'] = np.roll(sl_el['r'], n_a // 2)
     sl_ua_l = body.slice_limb_band(ua, fa, 0.78, span_frac=0.12, n_samples=3, max_rad=9.0, n_ang=72)
     sl_fa_u = body.slice_limb_band(fa, ha, 0.24, span_frac=0.12, n_samples=3, max_rad=9.0, n_ang=72)
+    sl_slv_up_e = body.slice_limb_band(ua, fa, 0.90, span_frac=0.18, n_samples=3, max_rad=9.0, n_ang=72)
+    sl_slv_lo_e = body.slice_limb_band(fa, ha, 0.10, span_frac=0.18, n_samples=3, max_rad=9.0, n_ang=72)
     region = f'{side}_arm'
     best = None
     for gap_cm in (0.62, 0.85, 1.10, 1.35, 1.60):
@@ -386,6 +413,8 @@ def build_elbow_pad_v3(body: G.BodySurface, side='L'):
             gap_cm=gap_cm, strap_offsets_cm=(3.4, -3.4), strap_w_cm=2.6,
             add_ribs=True, bone_upper=bn_u, bone_lower=bn_l,
             upper_limb_profile=sl_ua_l, lower_limb_profile=sl_fa_u,
+            sleeve_upper_profile=sl_slv_up_e, sleeve_lower_profile=sl_slv_lo_e,
+            sleeve_gap_cm=0.58, sleeve_thick_cm=0.38, sleeve_width_cm=4.0,
         )
         clr = _parts_clearance(body, parts_try, region)
         best = (parts_try, clr, gap_cm)
@@ -396,14 +425,17 @@ def build_elbow_pad_v3(body: G.BodySurface, side='L'):
     b_cup = G.MeshBuilder(f'elbow_pad_v3_{side}', 'polymer_pad')
     b_neo = G.MeshBuilder(f'elbow_pad_v3_{side}_back', 'neoprene_dark')
     b_st = G.MeshBuilder(f'elbow_pad_v3_{side}_straps', 'cordura_olive')
+    b_rv = G.MeshBuilder(f'elbow_pad_v3_{side}_rivets', 'gunmetal_steel')
     for sn, P, U, bn in parts:
         if sn == 'pad_cup':
             b_cup.add_solid(P, U, bone=bn, sub_name=sn)
         elif sn == 'pad_backing':
             b_neo.add_solid(P, U, bone=bn, sub_name=sn)
+        elif 'rivet' in sn:
+            b_rv.add_solid(P, U, bone=bn, sub_name=sn)
         else:
             b_st.add_solid(P, U, bone=bn, sub_name=sn)
-    return b_cup, b_neo, b_st, el_prof
+    return b_cup, b_neo, b_st, el_prof, b_rv
 
 
 def build_watch_v3(body: G.BodySurface):
@@ -807,13 +839,13 @@ def main():
 
     # 6. Knee Pads v3 Right & Left
     for side in ('R', 'L'):
-        kc, kn, ks, _ = build_knee_pad_v3(body_m04_off, side=side)
-        register_v3(f'knee_pad_v3_{side}', [kc, kn, ks], save_lods=True, clearance_region=f'{side}_leg', check_holster=False)
+        kc, kn, ks, _, kr = build_knee_pad_v3(body_m04_off, side=side)
+        register_v3(f'knee_pad_v3_{side}', [kc, kn, ks, kr], save_lods=True, clearance_region=f'{side}_leg', check_holster=False)
 
     # 7. Elbow Pads v3 Left & Right
     for side in ('L', 'R'):
-        ec, en, es, _ = build_elbow_pad_v3(body_m04_off, side=side)
-        register_v3(f'elbow_pad_v3_{side}', [ec, en, es], save_lods=True, clearance_region=f'{side}_arm', check_holster=False)
+        ec, en, es, _, er = build_elbow_pad_v3(body_m04_off, side=side)
+        register_v3(f'elbow_pad_v3_{side}', [ec, en, es, er], save_lods=True, clearance_region=f'{side}_arm', check_holster=False)
 
     # 8. Tactical Wristwatch v3 (left wrist)
     w_l, w_c, w_d, _ = build_watch_v3(body_m04_off)
@@ -900,13 +932,13 @@ def main():
         rad_diff_max = float((sl_o['r'] - sl_m4['r']).max())
         # Rebuild adaptive belt + knee pads directly fitted to male_07 / male_09!
         bl_o, bhw_o, _ = build_tactical_belt_v3(b_other, z_center=104.0, gap_cm=0.62, belt_w_cm=4.8)
-        kc_o, kn_o, ks_o, _ = build_knee_pad_v3(b_other, side='R')
+        kc_o, kn_o, ks_o, _, kr_o = build_knee_pad_v3(b_other, side='R')
         wl_o, wc_o, wd_o, _ = build_watch_v3(b_other)
         smd_other = combine_with_ref(b_other.smd, [bl_o, bhw_o, kc_o, kn_o, ks_o, wl_o, wc_o, wd_o])
         po = MODELS / f'adapted_kit_{tag}_v3.smd'
         S.write_smd(po, smd_other)
         qa_o_belt = G.run_strict_qa(combine_with_ref(b_other.smd, [bl_o, bhw_o]), body_surface=b_other, check_clearance=True, clearance_region='torso')
-        qa_o_knee = G.run_strict_qa(combine_with_ref(b_other.smd, [kc_o, kn_o, ks_o]), body_surface=b_other, check_clearance=True, clearance_region='R_leg')
+        qa_o_knee = G.run_strict_qa(combine_with_ref(b_other.smd, [kc_o, kn_o, ks_o, kr_o]), body_surface=b_other, check_clearance=True, clearance_region='R_leg')
         qa_o_watch = G.run_strict_qa(combine_with_ref(b_other.smd, [wl_o, wc_o, wd_o]), body_surface=b_other, check_clearance=True, clearance_region='L_arm')
         qa_report['cross_body_fit'][tag] = {
             'waist_perim_cm': round(sl_o['perim_cm'], 2),

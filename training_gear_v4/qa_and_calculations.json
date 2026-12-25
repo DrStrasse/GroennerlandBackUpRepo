@@ -1,0 +1,1213 @@
+{
+  "scale": "1 SU = 2.54 cm",
+  "base": "training_gear_v3 geometry + v4 connection systems (sleeves/tabs/hinge straps/rivets/bridges)",
+  "protected_user_holster": {
+    "sha256": "7db494838d05a92353e1707d845828ddb8ff3c99d5e2e83b98eea1ef010bf9c8",
+    "tris": 548,
+    "policy": "READ-ONLY canonical"
+  },
+  "models_v4": {
+    "tactical_belt_v4": {
+      "passed": true,
+      "tris": 9024,
+      "uniq_verts": 4538,
+      "verts_per_tri": 0.503,
+      "non_manifold_edges": 0,
+      "boundary_edges": 0,
+      "degenerate_tris": 0,
+      "duplicate_tris": 0,
+      "volume_cm3": 357.645,
+      "normals_outward": true,
+      "area_cm2": 1694.0,
+      "tri_density_mm2": 18.77,
+      "bbox_cm_min": [
+        -20.04,
+        -16.61,
+        101.15
+      ],
+      "bbox_cm_max": [
+        19.98,
+        16.42,
+        106.85
+      ],
+      "bbox_cm_ext": [
+        40.02,
+        33.03,
+        5.7
+      ],
+      "ctr_cm": [
+        -0.03,
+        -0.09,
+        104.0
+      ],
+      "uv_in_0_1": true,
+      "uv_degenerate_tris": 0,
+      "bad_bones": 0,
+      "max_weights_per_vert": 1,
+      "weight_sum_max_err": 0.0,
+      "unique_bones_used": [
+        "ValveBiped.Bip01_Pelvis"
+      ],
+      "clearance_min_cm": 0.392,
+      "clearance_median_cm": 1.467,
+      "min_dist_to_user_holster_cm": 0.006,
+      "file": "training_gear_v4/models/tactical_belt_v4.smd",
+      "lods": {
+        "lod1": {
+          "file": "training_gear_v4/models/lods/tactical_belt_v4_lod1.smd",
+          "tris": 578
+        },
+        "lod2": {
+          "file": "training_gear_v4/models/lods/tactical_belt_v4_lod2.smd",
+          "tris": 578
+        }
+      }
+    },
+    "utility_pouch_v4_L": {
+      "passed": true,
+      "tris": 2640,
+      "uniq_verts": 1342,
+      "verts_per_tri": 0.508,
+      "non_manifold_edges": 0,
+      "boundary_edges": 0,
+      "degenerate_tris": 0,
+      "duplicate_tris": 0,
+      "volume_cm3": 671.728,
+      "normals_outward": true,
+      "area_cm2": 1110.49,
+      "tri_density_mm2": 42.06,
+      "bbox_cm_min": [
+        10.0,
+        -20.85,
+        94.9
+      ],
+      "bbox_cm_max": [
+        23.25,
+        -8.3,
+        108.48
+      ],
+      "bbox_cm_ext": [
+        13.24,
+        12.54,
+        13.58
+      ],
+      "ctr_cm": [
+        16.62,
+        -14.58,
+        101.69
+      ],
+      "uv_in_0_1": true,
+      "uv_degenerate_tris": 0,
+      "bad_bones": 0,
+      "max_weights_per_vert": 1,
+      "weight_sum_max_err": 0.0,
+      "unique_bones_used": [
+        "ValveBiped.Bip01_Pelvis"
+      ],
+      "clearance_min_cm": 0.343,
+      "clearance_median_cm": 2.297,
+      "min_dist_to_user_holster_cm": 27.332,
+      "file": "training_gear_v4/models/utility_pouch_v4_L.smd",
+      "lods": {
+        "lod1": {
+          "file": "training_gear_v4/models/lods/utility_pouch_v4_L_lod1.smd",
+          "tris": 762
+        },
+        "lod2": {
+          "file": "training_gear_v4/models/lods/utility_pouch_v4_L_lod2.smd",
+          "tris": 572
+        }
+      }
+    },
+    "utility_pouch_v4_R": {
+      "passed": true,
+      "tris": 2640,
+      "uniq_verts": 1342,
+      "verts_per_tri": 0.508,
+      "non_manifold_edges": 0,
+      "boundary_edges": 0,
+      "degenerate_tris": 0,
+      "duplicate_tris": 0,
+      "volume_cm3": 671.728,
+      "normals_outward": true,
+      "area_cm2": 1110.49,
+      "tri_density_mm2": 42.06,
+      "bbox_cm_min": [
+        5.0,
+        12.86,
+        94.9
+      ],
+      "bbox_cm_max": [
+        17.87,
+        24.08,
+        108.48
+      ],
+      "bbox_cm_ext": [
+        12.87,
+        11.22,
+        13.58
+      ],
+      "ctr_cm": [
+        11.44,
+        18.47,
+        101.69
+      ],
+      "uv_in_0_1": true,
+      "uv_degenerate_tris": 0,
+      "bad_bones": 0,
+      "max_weights_per_vert": 1,
+      "weight_sum_max_err": 0.0,
+      "unique_bones_used": [
+        "ValveBiped.Bip01_Pelvis"
+      ],
+      "clearance_min_cm": 0.382,
+      "clearance_median_cm": 2.702,
+      "min_dist_to_user_holster_cm": 24.721,
+      "file": "training_gear_v4/models/utility_pouch_v4_R.smd",
+      "lods": {
+        "lod1": {
+          "file": "training_gear_v4/models/lods/utility_pouch_v4_R_lod1.smd",
+          "tris": 840
+        },
+        "lod2": {
+          "file": "training_gear_v4/models/lods/utility_pouch_v4_R_lod2.smd",
+          "tris": 569
+        }
+      }
+    },
+    "canteen_v4": {
+      "passed": true,
+      "tris": 1976,
+      "uniq_verts": 1004,
+      "verts_per_tri": 0.508,
+      "non_manifold_edges": 0,
+      "boundary_edges": 0,
+      "degenerate_tris": 0,
+      "duplicate_tris": 0,
+      "volume_cm3": 2733.49,
+      "normals_outward": true,
+      "area_cm2": 1900.54,
+      "tri_density_mm2": 96.18,
+      "bbox_cm_min": [
+        -23.15,
+        11.69,
+        91.71
+      ],
+      "bbox_cm_max": [
+        -7.63,
+        27.0,
+        112.48
+      ],
+      "bbox_cm_ext": [
+        15.52,
+        15.31,
+        20.77
+      ],
+      "ctr_cm": [
+        -15.39,
+        19.34,
+        102.1
+      ],
+      "uv_in_0_1": true,
+      "uv_degenerate_tris": 0,
+      "bad_bones": 0,
+      "max_weights_per_vert": 1,
+      "weight_sum_max_err": 0.0,
+      "unique_bones_used": [
+        "ValveBiped.Bip01_Pelvis"
+      ],
+      "clearance_min_cm": 0.646,
+      "clearance_median_cm": 9.061,
+      "min_dist_to_user_holster_cm": 4.544,
+      "file": "training_gear_v4/models/canteen_v4.smd",
+      "lods": {
+        "lod1": {
+          "file": "training_gear_v4/models/lods/canteen_v4_lod1.smd",
+          "tris": 715
+        },
+        "lod2": {
+          "file": "training_gear_v4/models/lods/canteen_v4_lod2.smd",
+          "tris": 390
+        }
+      }
+    },
+    "tactical_radio_v4": {
+      "passed": true,
+      "tris": 2324,
+      "uniq_verts": 1194,
+      "verts_per_tri": 0.514,
+      "non_manifold_edges": 0,
+      "boundary_edges": 0,
+      "degenerate_tris": 0,
+      "duplicate_tris": 0,
+      "volume_cm3": 670.627,
+      "normals_outward": true,
+      "area_cm2": 949.64,
+      "tri_density_mm2": 40.86,
+      "bbox_cm_min": [
+        18.69,
+        2.1,
+        97.7
+      ],
+      "bbox_cm_max": [
+        28.54,
+        10.27,
+        123.6
+      ],
+      "bbox_cm_ext": [
+        9.85,
+        8.17,
+        25.9
+      ],
+      "ctr_cm": [
+        23.62,
+        6.19,
+        110.65
+      ],
+      "uv_in_0_1": true,
+      "uv_degenerate_tris": 0,
+      "bad_bones": 0,
+      "max_weights_per_vert": 1,
+      "weight_sum_max_err": 0.0,
+      "unique_bones_used": [
+        "ValveBiped.Bip01_Pelvis"
+      ],
+      "clearance_min_cm": 0.588,
+      "clearance_median_cm": 9.13,
+      "min_dist_to_user_holster_cm": 36.519,
+      "file": "training_gear_v4/models/tactical_radio_v4.smd",
+      "lods": {
+        "lod1": {
+          "file": "training_gear_v4/models/lods/tactical_radio_v4_lod1.smd",
+          "tris": 661
+        },
+        "lod2": {
+          "file": "training_gear_v4/models/lods/tactical_radio_v4_lod2.smd",
+          "tris": 448
+        }
+      }
+    },
+    "field_knife_sheath_v4": {
+      "passed": true,
+      "tris": 2160,
+      "uniq_verts": 1102,
+      "verts_per_tri": 0.51,
+      "non_manifold_edges": 0,
+      "boundary_edges": 0,
+      "degenerate_tris": 0,
+      "duplicate_tris": 0,
+      "volume_cm3": 269.706,
+      "normals_outward": true,
+      "area_cm2": 649.21,
+      "tri_density_mm2": 30.06,
+      "bbox_cm_min": [
+        -17.88,
+        -19.64,
+        86.14
+      ],
+      "bbox_cm_max": [
+        -9.94,
+        -11.37,
+        112.69
+      ],
+      "bbox_cm_ext": [
+        7.94,
+        8.28,
+        26.55
+      ],
+      "ctr_cm": [
+        -13.91,
+        -15.5,
+        99.41
+      ],
+      "uv_in_0_1": true,
+      "uv_degenerate_tris": 0,
+      "bad_bones": 0,
+      "max_weights_per_vert": 1,
+      "weight_sum_max_err": 0.0,
+      "unique_bones_used": [
+        "ValveBiped.Bip01_Pelvis"
+      ],
+      "clearance_min_cm": 0.708,
+      "clearance_median_cm": 4.102,
+      "min_dist_to_user_holster_cm": 5.308,
+      "file": "training_gear_v4/models/field_knife_sheath_v4.smd",
+      "lods": {
+        "lod1": {
+          "file": "training_gear_v4/models/lods/field_knife_sheath_v4_lod1.smd",
+          "tris": 720
+        },
+        "lod2": {
+          "file": "training_gear_v4/models/lods/field_knife_sheath_v4_lod2.smd",
+          "tris": 418
+        }
+      }
+    },
+    "knee_pad_v4_R": {
+      "passed": true,
+      "tris": 7392,
+      "uniq_verts": 3732,
+      "verts_per_tri": 0.505,
+      "non_manifold_edges": 0,
+      "boundary_edges": 0,
+      "degenerate_tris": 0,
+      "duplicate_tris": 0,
+      "volume_cm3": 544.186,
+      "normals_outward": true,
+      "area_cm2": 2857.82,
+      "tri_density_mm2": 38.66,
+      "bbox_cm_min": [
+        -20.61,
+        -12.39,
+        43.38
+      ],
+      "bbox_cm_max": [
+        0.1,
+        11.26,
+        61.97
+      ],
+      "bbox_cm_ext": [
+        20.71,
+        23.65,
+        18.59
+      ],
+      "ctr_cm": [
+        -10.25,
+        -0.56,
+        52.67
+      ],
+      "uv_in_0_1": true,
+      "uv_degenerate_tris": 0,
+      "bad_bones": 0,
+      "max_weights_per_vert": 1,
+      "weight_sum_max_err": 0.0,
+      "unique_bones_used": [
+        "ValveBiped.Bip01_R_Calf",
+        "ValveBiped.Bip01_R_Thigh"
+      ],
+      "clearance_min_cm": 0.423,
+      "clearance_median_cm": 1.911,
+      "min_dist_to_user_holster_cm": null,
+      "file": "training_gear_v4/models/knee_pad_v4_R.smd",
+      "lods": {
+        "lod1": {
+          "file": "training_gear_v4/models/lods/knee_pad_v4_R_lod1.smd",
+          "tris": 1539
+        },
+        "lod2": {
+          "file": "training_gear_v4/models/lods/knee_pad_v4_R_lod2.smd",
+          "tris": 1341
+        }
+      }
+    },
+    "knee_pad_v4_L": {
+      "passed": true,
+      "tris": 7392,
+      "uniq_verts": 3732,
+      "verts_per_tri": 0.505,
+      "non_manifold_edges": 0,
+      "boundary_edges": 0,
+      "degenerate_tris": 0,
+      "duplicate_tris": 0,
+      "volume_cm3": 541.997,
+      "normals_outward": true,
+      "area_cm2": 2854.1,
+      "tri_density_mm2": 38.61,
+      "bbox_cm_min": [
+        0.22,
+        -12.62,
+        43.36
+      ],
+      "bbox_cm_max": [
+        20.82,
+        10.95,
+        61.96
+      ],
+      "bbox_cm_ext": [
+        20.6,
+        23.56,
+        18.59
+      ],
+      "ctr_cm": [
+        10.52,
+        -0.83,
+        52.66
+      ],
+      "uv_in_0_1": true,
+      "uv_degenerate_tris": 0,
+      "bad_bones": 0,
+      "max_weights_per_vert": 1,
+      "weight_sum_max_err": 0.0,
+      "unique_bones_used": [
+        "ValveBiped.Bip01_L_Calf",
+        "ValveBiped.Bip01_L_Thigh"
+      ],
+      "clearance_min_cm": 0.403,
+      "clearance_median_cm": 1.93,
+      "min_dist_to_user_holster_cm": null,
+      "file": "training_gear_v4/models/knee_pad_v4_L.smd",
+      "lods": {
+        "lod1": {
+          "file": "training_gear_v4/models/lods/knee_pad_v4_L_lod1.smd",
+          "tris": 1546
+        },
+        "lod2": {
+          "file": "training_gear_v4/models/lods/knee_pad_v4_L_lod2.smd",
+          "tris": 1328
+        }
+      }
+    },
+    "elbow_pad_v4_L": {
+      "passed": true,
+      "tris": 7392,
+      "uniq_verts": 3732,
+      "verts_per_tri": 0.505,
+      "non_manifold_edges": 0,
+      "boundary_edges": 0,
+      "degenerate_tris": 0,
+      "duplicate_tris": 0,
+      "volume_cm3": 354.109,
+      "normals_outward": true,
+      "area_cm2": 1943.71,
+      "tri_density_mm2": 26.29,
+      "bbox_cm_min": [
+        26.21,
+        -1.89,
+        113.76
+      ],
+      "bbox_cm_max": [
+        48.39,
+        16.2,
+        135.6
+      ],
+      "bbox_cm_ext": [
+        22.18,
+        18.1,
+        21.85
+      ],
+      "ctr_cm": [
+        37.3,
+        7.16,
+        124.68
+      ],
+      "uv_in_0_1": true,
+      "uv_degenerate_tris": 0,
+      "bad_bones": 0,
+      "max_weights_per_vert": 1,
+      "weight_sum_max_err": 0.0,
+      "unique_bones_used": [
+        "ValveBiped.Bip01_L_Forearm",
+        "ValveBiped.Bip01_L_UpperArm"
+      ],
+      "clearance_min_cm": 0.554,
+      "clearance_median_cm": 1.457,
+      "min_dist_to_user_holster_cm": null,
+      "file": "training_gear_v4/models/elbow_pad_v4_L.smd",
+      "lods": {
+        "lod1": {
+          "file": "training_gear_v4/models/lods/elbow_pad_v4_L_lod1.smd",
+          "tris": 1358
+        },
+        "lod2": {
+          "file": "training_gear_v4/models/lods/elbow_pad_v4_L_lod2.smd",
+          "tris": 1154
+        }
+      }
+    },
+    "elbow_pad_v4_R": {
+      "passed": true,
+      "tris": 7392,
+      "uniq_verts": 3732,
+      "verts_per_tri": 0.505,
+      "non_manifold_edges": 0,
+      "boundary_edges": 0,
+      "degenerate_tris": 0,
+      "duplicate_tris": 0,
+      "volume_cm3": 353.404,
+      "normals_outward": true,
+      "area_cm2": 1939.67,
+      "tri_density_mm2": 26.24,
+      "bbox_cm_min": [
+        -49.0,
+        -1.68,
+        114.38
+      ],
+      "bbox_cm_max": [
+        -26.74,
+        16.56,
+        136.09
+      ],
+      "bbox_cm_ext": [
+        22.26,
+        18.23,
+        21.71
+      ],
+      "ctr_cm": [
+        -37.87,
+        7.44,
+        125.24
+      ],
+      "uv_in_0_1": true,
+      "uv_degenerate_tris": 0,
+      "bad_bones": 0,
+      "max_weights_per_vert": 1,
+      "weight_sum_max_err": 0.0,
+      "unique_bones_used": [
+        "ValveBiped.Bip01_R_Forearm",
+        "ValveBiped.Bip01_R_UpperArm"
+      ],
+      "clearance_min_cm": 0.561,
+      "clearance_median_cm": 1.447,
+      "min_dist_to_user_holster_cm": null,
+      "file": "training_gear_v4/models/elbow_pad_v4_R.smd",
+      "lods": {
+        "lod1": {
+          "file": "training_gear_v4/models/lods/elbow_pad_v4_R_lod1.smd",
+          "tris": 1405
+        },
+        "lod2": {
+          "file": "training_gear_v4/models/lods/elbow_pad_v4_R_lod2.smd",
+          "tris": 1185
+        }
+      }
+    },
+    "watch_v4": {
+      "passed": true,
+      "tris": 3192,
+      "uniq_verts": 1618,
+      "verts_per_tri": 0.507,
+      "non_manifold_edges": 0,
+      "boundary_edges": 0,
+      "degenerate_tris": 0,
+      "duplicate_tris": 0,
+      "volume_cm3": 44.83,
+      "normals_outward": true,
+      "area_cm2": 250.37,
+      "tri_density_mm2": 7.84,
+      "bbox_cm_min": [
+        50.22,
+        -1.52,
+        101.76
+      ],
+      "bbox_cm_max": [
+        60.72,
+        12.63,
+        111.0
+      ],
+      "bbox_cm_ext": [
+        10.5,
+        14.15,
+        9.24
+      ],
+      "ctr_cm": [
+        55.47,
+        5.56,
+        106.38
+      ],
+      "uv_in_0_1": true,
+      "uv_degenerate_tris": 0,
+      "bad_bones": 0,
+      "max_weights_per_vert": 1,
+      "weight_sum_max_err": 0.0,
+      "unique_bones_used": [
+        "ValveBiped.Bip01_L_Forearm"
+      ],
+      "clearance_min_cm": 0.724,
+      "clearance_median_cm": 2.043,
+      "min_dist_to_user_holster_cm": null,
+      "file": "training_gear_v4/models/watch_v4.smd",
+      "lods": {
+        "lod1": {
+          "file": "training_gear_v4/models/lods/watch_v4_lod1.smd",
+          "tris": 1182
+        },
+        "lod2": {
+          "file": "training_gear_v4/models/lods/watch_v4_lod2.smd",
+          "tris": 638
+        }
+      }
+    },
+    "armband_v4_R": {
+      "passed": true,
+      "tris": 2016,
+      "uniq_verts": 1012,
+      "verts_per_tri": 0.502,
+      "non_manifold_edges": 0,
+      "boundary_edges": 0,
+      "degenerate_tris": 0,
+      "duplicate_tris": 0,
+      "volume_cm3": 211.94,
+      "normals_outward": true,
+      "area_cm2": 1248.11,
+      "tri_density_mm2": 61.91,
+      "bbox_cm_min": [
+        -37.42,
+        -3.18,
+        126.41
+      ],
+      "bbox_cm_max": [
+        -19.3,
+        14.38,
+        143.52
+      ],
+      "bbox_cm_ext": [
+        18.12,
+        17.56,
+        17.11
+      ],
+      "ctr_cm": [
+        -28.36,
+        5.6,
+        134.97
+      ],
+      "uv_in_0_1": true,
+      "uv_degenerate_tris": 0,
+      "bad_bones": 0,
+      "max_weights_per_vert": 1,
+      "weight_sum_max_err": 0.0,
+      "unique_bones_used": [
+        "ValveBiped.Bip01_R_UpperArm"
+      ],
+      "clearance_min_cm": 0.564,
+      "clearance_median_cm": 1.87,
+      "min_dist_to_user_holster_cm": null,
+      "file": "training_gear_v4/models/armband_v4_R.smd",
+      "lods": {
+        "lod1": {
+          "file": "training_gear_v4/models/lods/armband_v4_R_lod1.smd",
+          "tris": 744
+        },
+        "lod2": {
+          "file": "training_gear_v4/models/lods/armband_v4_R_lod2.smd",
+          "tris": 400
+        }
+      }
+    }
+  },
+  "assembled_kits": {
+    "male04_office_full_kit_v4": {
+      "passed": true,
+      "tris": 55540,
+      "uniq_verts": 28080,
+      "verts_per_tri": 0.506,
+      "non_manifold_edges": 0,
+      "boundary_edges": 0,
+      "degenerate_tris": 0,
+      "duplicate_tris": 0,
+      "volume_cm3": 7425.389,
+      "normals_outward": true,
+      "area_cm2": 18508.15,
+      "tri_density_mm2": 33.32,
+      "bbox_cm_min": [
+        -49.0,
+        -20.85,
+        43.36
+      ],
+      "bbox_cm_max": [
+        60.72,
+        27.0,
+        143.52
+      ],
+      "bbox_cm_ext": [
+        109.72,
+        47.85,
+        100.16
+      ],
+      "ctr_cm": [
+        5.86,
+        3.08,
+        93.44
+      ],
+      "uv_in_0_1": true,
+      "uv_degenerate_tris": 0,
+      "bad_bones": 0,
+      "max_weights_per_vert": 1,
+      "weight_sum_max_err": 0.0,
+      "unique_bones_used": [
+        "ValveBiped.Bip01_L_Calf",
+        "ValveBiped.Bip01_L_Forearm",
+        "ValveBiped.Bip01_L_Thigh",
+        "ValveBiped.Bip01_L_UpperArm",
+        "ValveBiped.Bip01_Pelvis",
+        "ValveBiped.Bip01_R_Calf",
+        "ValveBiped.Bip01_R_Forearm",
+        "ValveBiped.Bip01_R_Thigh",
+        "ValveBiped.Bip01_R_UpperArm"
+      ],
+      "clearance_min_cm": null,
+      "clearance_median_cm": null,
+      "min_dist_to_user_holster_cm": 0.006
+    },
+    "male04_field_full_kit_v4": {
+      "passed": true,
+      "tris": 55540,
+      "uniq_verts": 28080,
+      "verts_per_tri": 0.506,
+      "non_manifold_edges": 0,
+      "boundary_edges": 0,
+      "degenerate_tris": 0,
+      "duplicate_tris": 0,
+      "volume_cm3": 7432.358,
+      "normals_outward": true,
+      "area_cm2": 18522.72,
+      "tri_density_mm2": 33.35,
+      "bbox_cm_min": [
+        -49.0,
+        -19.25,
+        43.36
+      ],
+      "bbox_cm_max": [
+        60.72,
+        27.63,
+        143.52
+      ],
+      "bbox_cm_ext": [
+        109.72,
+        46.88,
+        100.16
+      ],
+      "ctr_cm": [
+        5.86,
+        4.19,
+        93.44
+      ],
+      "uv_in_0_1": true,
+      "uv_degenerate_tris": 0,
+      "bad_bones": 0,
+      "max_weights_per_vert": 1,
+      "weight_sum_max_err": 0.0,
+      "unique_bones_used": [
+        "ValveBiped.Bip01_L_Calf",
+        "ValveBiped.Bip01_L_Forearm",
+        "ValveBiped.Bip01_L_Thigh",
+        "ValveBiped.Bip01_L_UpperArm",
+        "ValveBiped.Bip01_Pelvis",
+        "ValveBiped.Bip01_R_Calf",
+        "ValveBiped.Bip01_R_Forearm",
+        "ValveBiped.Bip01_R_Thigh",
+        "ValveBiped.Bip01_R_UpperArm"
+      ],
+      "clearance_min_cm": null,
+      "clearance_median_cm": null,
+      "min_dist_to_user_holster_cm": 0.003
+    }
+  },
+  "cross_body_fit": {
+    "male_07_fg_parade": {
+      "belt_qa": {
+        "passed": true,
+        "tris": 9024,
+        "clr_min_cm": 0.455
+      },
+      "knee_R_qa": {
+        "passed": true,
+        "tris": 7392,
+        "clr_min_cm": 0.423
+      },
+      "watch_qa": {
+        "passed": true,
+        "tris": 3192,
+        "clr_min_cm": 0.758
+      },
+      "adapted_smd": "models/adapted_kit_male_07_fg_parade_v4.smd"
+    },
+    "male_09_fg_parade": {
+      "belt_qa": {
+        "passed": true,
+        "tris": 9024,
+        "clr_min_cm": 0.455
+      },
+      "knee_R_qa": {
+        "passed": true,
+        "tris": 7392,
+        "clr_min_cm": 0.423
+      },
+      "watch_qa": {
+        "passed": true,
+        "tris": 3192,
+        "clr_min_cm": 0.758
+      },
+      "adapted_smd": "models/adapted_kit_male_09_fg_parade_v4.smd"
+    }
+  },
+  "github_adapted": {
+    "gh_ammo_pouch_on_male04": {
+      "passed": false,
+      "tris": 2028,
+      "uniq_verts": 1068,
+      "verts_per_tri": 0.527,
+      "non_manifold_edges": 84,
+      "boundary_edges": 84,
+      "degenerate_tris": 0,
+      "duplicate_tris": 0,
+      "volume_cm3": 1224.133,
+      "normals_outward": true,
+      "area_cm2": 1243.65,
+      "tri_density_mm2": 61.32,
+      "bbox_cm_min": [
+        0.26,
+        -26.9,
+        105.0
+      ],
+      "bbox_cm_max": [
+        18.7,
+        -12.05,
+        131.0
+      ],
+      "bbox_cm_ext": [
+        18.44,
+        14.85,
+        26.0
+      ],
+      "ctr_cm": [
+        9.48,
+        -19.48,
+        118.0
+      ],
+      "uv_in_0_1": true,
+      "uv_degenerate_tris": 1,
+      "bad_bones": 0,
+      "max_weights_per_vert": 1,
+      "weight_sum_max_err": 0.0,
+      "unique_bones_used": [
+        "ValveBiped.Bip01_Spine2"
+      ],
+      "clearance_min_cm": 3.546,
+      "clearance_median_cm": 7.971,
+      "min_dist_to_user_holster_cm": null,
+      "file": "training_gear_v4/github_adapted/gh_ammo_pouch_on_male04.smd"
+    },
+    "gh_bms_gasmask_on_male04": {
+      "passed": false,
+      "tris": 3222,
+      "uniq_verts": 1734,
+      "verts_per_tri": 0.538,
+      "non_manifold_edges": 248,
+      "boundary_edges": 224,
+      "degenerate_tris": 0,
+      "duplicate_tris": 0,
+      "volume_cm3": 574.694,
+      "normals_outward": true,
+      "area_cm2": 2455.97,
+      "tri_density_mm2": 76.23,
+      "bbox_cm_min": [
+        -12.35,
+        -18.65,
+        156.07
+      ],
+      "bbox_cm_max": [
+        12.0,
+        9.29,
+        185.06
+      ],
+      "bbox_cm_ext": [
+        24.34,
+        27.94,
+        29.0
+      ],
+      "ctr_cm": [
+        -0.18,
+        -4.68,
+        170.56
+      ],
+      "uv_in_0_1": true,
+      "uv_degenerate_tris": 0,
+      "bad_bones": 0,
+      "max_weights_per_vert": 1,
+      "weight_sum_max_err": 0.0,
+      "unique_bones_used": [
+        "ValveBiped.Bip01_Head1"
+      ],
+      "clearance_min_cm": 0.002,
+      "clearance_median_cm": 3.186,
+      "min_dist_to_user_holster_cm": null,
+      "clearance_signed_cm": -9.451,
+      "clearance_metric": "unsigned surface distance (signed unreliable near head)",
+      "file": "training_gear_v4/github_adapted/gh_bms_gasmask_on_male04.smd"
+    },
+    "gh_cap_black_on_male04": {
+      "passed": false,
+      "tris": 2208,
+      "uniq_verts": 1114,
+      "verts_per_tri": 0.505,
+      "non_manifold_edges": 0,
+      "boundary_edges": 0,
+      "degenerate_tris": 0,
+      "duplicate_tris": 0,
+      "volume_cm3": 1419.654,
+      "normals_outward": true,
+      "area_cm2": 1958.25,
+      "tri_density_mm2": 88.69,
+      "bbox_cm_min": [
+        -11.44,
+        -13.57,
+        175.69
+      ],
+      "bbox_cm_max": [
+        11.04,
+        14.33,
+        191.81
+      ],
+      "bbox_cm_ext": [
+        22.48,
+        27.9,
+        16.12
+      ],
+      "ctr_cm": [
+        -0.2,
+        0.38,
+        183.75
+      ],
+      "uv_in_0_1": true,
+      "uv_degenerate_tris": 0,
+      "bad_bones": 0,
+      "max_weights_per_vert": 1,
+      "weight_sum_max_err": 0.0,
+      "unique_bones_used": [
+        "ValveBiped.Bip01_Head1"
+      ],
+      "clearance_min_cm": 0.0,
+      "clearance_median_cm": 0.191,
+      "min_dist_to_user_holster_cm": null,
+      "clearance_signed_cm": -1.238,
+      "clearance_metric": "unsigned surface distance (signed unreliable near head)",
+      "file": "training_gear_v4/github_adapted/gh_cap_black_on_male04.smd"
+    },
+    "gh_eq_radio_6b5_on_male04": {
+      "passed": false,
+      "tris": 1930,
+      "uniq_verts": 1003,
+      "verts_per_tri": 0.52,
+      "non_manifold_edges": 66,
+      "boundary_edges": 66,
+      "degenerate_tris": 0,
+      "duplicate_tris": 0,
+      "volume_cm3": 325.466,
+      "normals_outward": true,
+      "area_cm2": 328.75,
+      "tri_density_mm2": 17.03,
+      "bbox_cm_min": [
+        12.07,
+        -15.43,
+        105.41
+      ],
+      "bbox_cm_max": [
+        30.65,
+        4.1,
+        130.59
+      ],
+      "bbox_cm_ext": [
+        18.58,
+        19.52,
+        25.18
+      ],
+      "ctr_cm": [
+        21.36,
+        -5.66,
+        118.0
+      ],
+      "uv_in_0_1": true,
+      "uv_degenerate_tris": 2,
+      "bad_bones": 0,
+      "max_weights_per_vert": 3,
+      "weight_sum_max_err": 1e-06,
+      "unique_bones_used": [
+        "ValveBiped.Bip01_Head1",
+        "ValveBiped.Bip01_L_Clavicle",
+        "ValveBiped.Bip01_L_UpperArm",
+        "ValveBiped.Bip01_Neck1",
+        "ValveBiped.Bip01_Spine4"
+      ],
+      "clearance_min_cm": 1.85,
+      "clearance_median_cm": 10.719,
+      "min_dist_to_user_holster_cm": null,
+      "file": "training_gear_v4/github_adapted/gh_eq_radio_6b5_on_male04.smd"
+    },
+    "gh_mp_armband_on_male04": {
+      "passed": false,
+      "tris": 1152,
+      "uniq_verts": 576,
+      "verts_per_tri": 0.5,
+      "non_manifold_edges": 0,
+      "boundary_edges": 0,
+      "degenerate_tris": 0,
+      "duplicate_tris": 0,
+      "volume_cm3": 68.626,
+      "normals_outward": true,
+      "area_cm2": 1302.21,
+      "tri_density_mm2": 113.04,
+      "bbox_cm_min": [
+        -38.87,
+        -2.39,
+        123.46
+      ],
+      "bbox_cm_max": [
+        -22.24,
+        14.32,
+        151.89
+      ],
+      "bbox_cm_ext": [
+        16.63,
+        16.71,
+        28.42
+      ],
+      "ctr_cm": [
+        -30.56,
+        5.96,
+        137.67
+      ],
+      "uv_in_0_1": true,
+      "uv_degenerate_tris": 128,
+      "bad_bones": 0,
+      "max_weights_per_vert": 1,
+      "weight_sum_max_err": 0.0,
+      "unique_bones_used": [
+        "ValveBiped.Bip01_R_UpperArm"
+      ],
+      "clearance_min_cm": 0.003,
+      "clearance_median_cm": 1.5,
+      "min_dist_to_user_holster_cm": null,
+      "file": "training_gear_v4/github_adapted/gh_mp_armband_on_male04.smd"
+    },
+    "gh_officer_gear_on_male04": {
+      "passed": false,
+      "tris": 234,
+      "uniq_verts": 160,
+      "verts_per_tri": 0.684,
+      "non_manifold_edges": 78,
+      "boundary_edges": 78,
+      "degenerate_tris": 0,
+      "duplicate_tris": 0,
+      "volume_cm3": 4432.375,
+      "normals_outward": true,
+      "area_cm2": 1245.99,
+      "tri_density_mm2": 532.47,
+      "bbox_cm_min": [
+        -21.63,
+        -18.41,
+        102.16
+      ],
+      "bbox_cm_max": [
+        21.42,
+        17.71,
+        110.98
+      ],
+      "bbox_cm_ext": [
+        43.05,
+        36.12,
+        8.82
+      ],
+      "ctr_cm": [
+        -0.11,
+        -0.35,
+        106.57
+      ],
+      "uv_in_0_1": true,
+      "uv_degenerate_tris": 0,
+      "bad_bones": 0,
+      "max_weights_per_vert": 1,
+      "weight_sum_max_err": 0.0,
+      "unique_bones_used": [
+        "ValveBiped.Bip01_Spine"
+      ],
+      "clearance_min_cm": -0.281,
+      "clearance_median_cm": 2.992,
+      "min_dist_to_user_holster_cm": null,
+      "file": "training_gear_v4/github_adapted/gh_officer_gear_on_male04.smd"
+    },
+    "gh_uss_magazines_on_male04": {
+      "passed": false,
+      "tris": 10548,
+      "uniq_verts": 5886,
+      "verts_per_tri": 0.558,
+      "non_manifold_edges": 906,
+      "boundary_edges": 906,
+      "degenerate_tris": 0,
+      "duplicate_tris": 0,
+      "volume_cm3": 651.441,
+      "normals_outward": true,
+      "area_cm2": 1003.23,
+      "tri_density_mm2": 9.51,
+      "bbox_cm_min": [
+        -10.85,
+        -20.05,
+        128.14
+      ],
+      "bbox_cm_max": [
+        10.85,
+        -13.54,
+        143.86
+      ],
+      "bbox_cm_ext": [
+        21.7,
+        6.51,
+        15.72
+      ],
+      "ctr_cm": [
+        0.0,
+        -16.79,
+        136.0
+      ],
+      "uv_in_0_1": true,
+      "uv_degenerate_tris": 0,
+      "bad_bones": 0,
+      "max_weights_per_vert": 1,
+      "weight_sum_max_err": 0.0,
+      "unique_bones_used": [
+        "ValveBiped.Bip01_Spine4"
+      ],
+      "clearance_min_cm": 1.955,
+      "clearance_median_cm": 4.326,
+      "min_dist_to_user_holster_cm": null,
+      "file": "training_gear_v4/github_adapted/gh_uss_magazines_on_male04.smd"
+    },
+    "gh_vostok_watch_on_male04": {
+      "passed": false,
+      "tris": 2855,
+      "uniq_verts": 1653,
+      "verts_per_tri": 0.579,
+      "non_manifold_edges": 219,
+      "boundary_edges": 219,
+      "degenerate_tris": 0,
+      "duplicate_tris": 0,
+      "volume_cm3": 420.441,
+      "normals_outward": true,
+      "area_cm2": 205.84,
+      "tri_density_mm2": 7.21,
+      "bbox_cm_min": [
+        55.24,
+        -4.28,
+        107.09
+      ],
+      "bbox_cm_max": [
+        62.16,
+        2.22,
+        113.87
+      ],
+      "bbox_cm_ext": [
+        6.92,
+        6.5,
+        6.78
+      ],
+      "ctr_cm": [
+        58.7,
+        -1.03,
+        110.48
+      ],
+      "uv_in_0_1": true,
+      "uv_degenerate_tris": 1312,
+      "bad_bones": 0,
+      "max_weights_per_vert": 3,
+      "weight_sum_max_err": 0.0,
+      "unique_bones_used": [
+        "ValveBiped.Bip01_L_Finger0",
+        "ValveBiped.Bip01_L_Hand",
+        "ValveBiped.Bip01_L_Wrist"
+      ],
+      "clearance_min_cm": 0.756,
+      "clearance_median_cm": 5.264,
+      "min_dist_to_user_holster_cm": null,
+      "file": "training_gear_v4/github_adapted/gh_vostok_watch_on_male04.smd"
+    }
+  }
+}
