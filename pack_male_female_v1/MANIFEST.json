@@ -1,0 +1,37 @@
+{
+ "name": "gr_pack_male_female_v1",
+ "zip": "gr_pack_male_female_v1.zip",
+ "zip_bytes": 48399455,
+ "files": 308,
+ "bytes": 340511389,
+ "male_models": [
+  "humans/male_04 (army/sec/orpo/fg: field/office/parade)",
+  "humans/male_07",
+  "humans/male_09",
+  "cyborgs/core (parade/field/urban/winter/woodland)"
+ ],
+ "female_models": [
+  "female_01",
+  "female_02",
+  "female_03",
+  "female_04",
+  "female_06",
+  "female_07",
+  "female_fang",
+  "female_hawke",
+  "female_rochelle",
+  "female_zoey"
+ ],
+ "female_parts": [
+  "field_helmet.smd",
+  "field_hair.smd"
+ ],
+ "excluded": {
+  "part_knee.smd": "наколенники убраны по решению заказчика",
+  "part_elbow.smd": "налокотники убраны по решению заказчика"
+ },
+ "belt": "male_04/army/field/part_belt.smd = v7 (замкнутое кольцо вместо рваной стропы)",
+ "not_included": {
+  "female_bodies": "база civil-service-women-full-fix05 + V13 (2,7 ГБ, не влезает в GitHub)"
+ }
+}
