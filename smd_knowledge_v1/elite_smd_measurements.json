@@ -1,0 +1,2076 @@
+{
+  "male_04_field_body": {
+    "tris": 4405,
+    "uniq_verts": 2225,
+    "verts_per_tri": 0.505,
+    "mats": [
+      "palette"
+    ],
+    "bbox_su_min": [
+      -26.118,
+      -7.332,
+      -0.324
+    ],
+    "bbox_su_max": [
+      26.021,
+      7.54,
+      63.597
+    ],
+    "bbox_su_ext": [
+      52.14,
+      14.872,
+      63.921
+    ],
+    "ctr_su": [
+      -0.049,
+      0.104,
+      31.637
+    ],
+    "bbox_cm_ext": [
+      132.43,
+      37.77,
+      162.36
+    ],
+    "ctr_cm": [
+      -0.12,
+      0.26,
+      80.36
+    ],
+    "area_cm2": 26849.1,
+    "vol_cm3": 114015.05,
+    "normals_outward": true,
+    "tri_density_mm2": 609.51,
+    "tris_per_cm2": 0.164,
+    "dominant_face": "BACK(+Y)",
+    "area_sides_frac": {
+      "front_-Y": 0.264,
+      "back_+Y": 0.293,
+      "left_+X": 0.285,
+      "right_-X": 0.286,
+      "up_+Z": 0.105
+    },
+    "pca_tilt_from_Z_deg": 89.6,
+    "pca_yaw_XY_deg": 180.0,
+    "uv_mode": "atlas_0_1",
+    "uv_zero_area_frac": 0.0,
+    "top_bones": [
+      [
+        "ValveBiped.Bip01_R_Hand",
+        0.075
+      ],
+      [
+        "ValveBiped.Bip01_L_Hand",
+        0.072
+      ],
+      [
+        "ValveBiped.Bip01_Pelvis",
+        0.037
+      ],
+      [
+        "ValveBiped.Bip01_L_Calf",
+        0.035
+      ]
+    ],
+    "source_path": "compile/v16/modelsrc/humans/male_04/army/field/body.smd"
+  },
+  "male_04_office_body": {
+    "tris": 12347,
+    "uniq_verts": 6430,
+    "verts_per_tri": 0.521,
+    "mats": [
+      "tex_00",
+      "palette"
+    ],
+    "bbox_su_min": [
+      -26.411,
+      -8.351,
+      -0.079
+    ],
+    "bbox_su_max": [
+      26.319,
+      6.074,
+      74.558
+    ],
+    "bbox_su_ext": [
+      52.73,
+      14.425,
+      74.637
+    ],
+    "ctr_su": [
+      -0.046,
+      -1.139,
+      37.24
+    ],
+    "bbox_cm_ext": [
+      133.93,
+      36.64,
+      189.58
+    ],
+    "ctr_cm": [
+      -0.12,
+      -2.89,
+      94.59
+    ],
+    "area_cm2": 27317.62,
+    "vol_cm3": 81673.66,
+    "normals_outward": true,
+    "tri_density_mm2": 221.25,
+    "tris_per_cm2": 0.452,
+    "dominant_face": "FRONT(-Y)",
+    "area_sides_frac": {
+      "front_-Y": 0.278,
+      "back_+Y": 0.262,
+      "left_+X": 0.273,
+      "right_-X": 0.27,
+      "up_+Z": 0.119
+    },
+    "pca_tilt_from_Z_deg": 2.1,
+    "pca_yaw_XY_deg": -70.1,
+    "uv_mode": "atlas_0_1",
+    "uv_zero_area_frac": 0.0,
+    "top_bones": [
+      [
+        "ValveBiped.Bip01_Head1",
+        0.305
+      ],
+      [
+        "ValveBiped.Bip01_Spine4",
+        0.125
+      ],
+      [
+        "ValveBiped.Bip01_Pelvis",
+        0.039
+      ],
+      [
+        "ValveBiped.Bip01_Spine2",
+        0.032
+      ]
+    ],
+    "source_path": "compile/v16/modelsrc/humans/male_04/army/office/body.smd"
+  },
+  "male_04_parade_body": {
+    "tris": 18859,
+    "uniq_verts": 9752,
+    "verts_per_tri": 0.517,
+    "mats": [
+      "palette"
+    ],
+    "bbox_su_min": [
+      -26.411,
+      -8.351,
+      -0.079
+    ],
+    "bbox_su_max": [
+      26.319,
+      6.074,
+      74.558
+    ],
+    "bbox_su_ext": [
+      52.73,
+      14.425,
+      74.637
+    ],
+    "ctr_su": [
+      -0.046,
+      -1.139,
+      37.24
+    ],
+    "bbox_cm_ext": [
+      133.93,
+      36.64,
+      189.58
+    ],
+    "ctr_cm": [
+      -0.12,
+      -2.89,
+      94.59
+    ],
+    "area_cm2": 30297.22,
+    "vol_cm3": 89897.72,
+    "normals_outward": true,
+    "tri_density_mm2": 160.65,
+    "tris_per_cm2": 0.622,
+    "dominant_face": "FRONT(-Y)",
+    "area_sides_frac": {
+      "front_-Y": 0.284,
+      "back_+Y": 0.269,
+      "left_+X": 0.271,
+      "right_-X": 0.268,
+      "up_+Z": 0.109
+    },
+    "pca_tilt_from_Z_deg": 2.7,
+    "pca_yaw_XY_deg": -72.1,
+    "uv_mode": "atlas_0_1",
+    "uv_zero_area_frac": 0.0,
+    "top_bones": [
+      [
+        "ValveBiped.Bip01_Head1",
+        0.277
+      ],
+      [
+        "ValveBiped.Bip01_Spine4",
+        0.127
+      ],
+      [
+        "ValveBiped.Bip01_Spine",
+        0.11
+      ],
+      [
+        "ValveBiped.Bip01_Pelvis",
+        0.107
+      ]
+    ],
+    "source_path": "compile/v16/modelsrc/humans/male_04/army/parade/body.smd"
+  },
+  "cyborg_parade_body": {
+    "tris": 30811,
+    "uniq_verts": 16004,
+    "verts_per_tri": 0.519,
+    "mats": [
+      "palette",
+      "tex_00",
+      "tex_01"
+    ],
+    "bbox_su_min": [
+      -26.876,
+      -9.489,
+      -0.146
+    ],
+    "bbox_su_max": [
+      26.876,
+      7.411,
+      73.857
+    ],
+    "bbox_su_ext": [
+      53.751,
+      16.9,
+      74.003
+    ],
+    "ctr_su": [
+      0.0,
+      -1.039,
+      36.855
+    ],
+    "bbox_cm_ext": [
+      136.53,
+      42.93,
+      187.97
+    ],
+    "ctr_cm": [
+      0.0,
+      -2.64,
+      93.61
+    ],
+    "area_cm2": 41158.94,
+    "vol_cm3": 175112.13,
+    "normals_outward": true,
+    "tri_density_mm2": 133.59,
+    "tris_per_cm2": 0.749,
+    "dominant_face": "FRONT(-Y)",
+    "area_sides_frac": {
+      "front_-Y": 0.285,
+      "back_+Y": 0.277,
+      "left_+X": 0.237,
+      "right_-X": 0.238,
+      "up_+Z": 0.147
+    },
+    "pca_tilt_from_Z_deg": 2.3,
+    "pca_yaw_XY_deg": -89.8,
+    "uv_mode": "atlas_0_1",
+    "uv_zero_area_frac": 0.0,
+    "top_bones": [
+      [
+        "NPCMedium-Head",
+        0.501
+      ],
+      [
+        "NPCMedium-Spine2",
+        0.136
+      ],
+      [
+        "NPCMedium-Spine3",
+        0.021
+      ],
+      [
+        "NPCMedium-R-Foot",
+        0.018
+      ]
+    ],
+    "source_path": "compile/v16/modelsrc/cyborgs/core/parade/body.smd"
+  },
+  "TORSO_6B5_01": {
+    "tris": 15938,
+    "uniq_verts": 8142,
+    "verts_per_tri": 0.511,
+    "mats": [
+      "T_RU_6B5_01",
+      "T_RU_AK_6L20MAG_01",
+      "T_RU_HARNESS_01"
+    ],
+    "bbox_su_min": [
+      -8.704,
+      -8.21,
+      35.82
+    ],
+    "bbox_su_max": [
+      8.352,
+      8.254,
+      64.37
+    ],
+    "bbox_su_ext": [
+      17.056,
+      16.463,
+      28.55
+    ],
+    "ctr_su": [
+      -0.176,
+      0.022,
+      50.095
+    ],
+    "bbox_cm_ext": [
+      43.32,
+      41.82,
+      72.52
+    ],
+    "ctr_cm": [
+      -0.45,
+      0.06,
+      127.24
+    ],
+    "area_cm2": 16964.0,
+    "vol_cm3": 48531.64,
+    "normals_outward": true,
+    "tri_density_mm2": 106.44,
+    "tris_per_cm2": 0.94,
+    "dominant_face": "FRONT(-Y)",
+    "area_sides_frac": {
+      "front_-Y": 0.337,
+      "back_+Y": 0.324,
+      "left_+X": 0.222,
+      "right_-X": 0.221,
+      "up_+Z": 0.119
+    },
+    "pca_tilt_from_Z_deg": 26.0,
+    "pca_yaw_XY_deg": 90.9,
+    "uv_mode": "atlas_tiled",
+    "uv_zero_area_frac": 0.003,
+    "top_bones": [
+      [
+        "ValveBiped.Bip01_Spine1_PROC",
+        0.388
+      ],
+      [
+        "ValveBiped.Bip01_Spine4_PROC",
+        0.383
+      ],
+      [
+        "ValveBiped.Bip01_Spine2_PROC",
+        0.13
+      ],
+      [
+        "ValveBiped.Bip01_Pelvis_PROC",
+        0.028
+      ]
+    ],
+    "source_path": "TORSO_6B5_01.smd"
+  },
+  "EQ_BUTTPAD_01": {
+    "tris": 1781,
+    "uniq_verts": 941,
+    "verts_per_tri": 0.528,
+    "mats": [
+      "T_RU_BUTTPAD_01"
+    ],
+    "bbox_su_min": [
+      -6.987,
+      4.808,
+      30.113
+    ],
+    "bbox_su_max": [
+      6.991,
+      8.568,
+      45.34
+    ],
+    "bbox_su_ext": [
+      13.977,
+      3.76,
+      15.227
+    ],
+    "ctr_su": [
+      0.002,
+      6.688,
+      37.727
+    ],
+    "bbox_cm_ext": [
+      35.5,
+      9.55,
+      38.68
+    ],
+    "ctr_cm": [
+      0.01,
+      16.99,
+      95.83
+    ],
+    "area_cm2": 2654.65,
+    "vol_cm3": 2173.23,
+    "normals_outward": true,
+    "tri_density_mm2": 149.05,
+    "tris_per_cm2": 0.671,
+    "dominant_face": "BACK(+Y)",
+    "area_sides_frac": {
+      "front_-Y": 0.464,
+      "back_+Y": 0.464,
+      "left_+X": 0.044,
+      "right_-X": 0.041,
+      "up_+Z": 0.043
+    },
+    "pca_tilt_from_Z_deg": 6.7,
+    "pca_yaw_XY_deg": 51.6,
+    "uv_mode": "atlas_0_1",
+    "uv_zero_area_frac": 0.001,
+    "top_bones": [
+      [
+        "j_buttpad_01",
+        0.698
+      ],
+      [
+        "ValveBiped.Bip01_Pelvis_PROC",
+        0.15
+      ],
+      [
+        "ValveBiped.Bip01_Spine1_PROC",
+        0.098
+      ],
+      [
+        "ValveBiped.Bip01_Spine2_PROC",
+        0.054
+      ]
+    ],
+    "source_path": "EQ_BUTTPAD_01.smd"
+  },
+  "EQ_RADIO_01_6B5": {
+    "tris": 1930,
+    "uniq_verts": 1003,
+    "verts_per_tri": 0.52,
+    "mats": [
+      "T_RU_RADIO_EQUIP_01"
+    ],
+    "bbox_su_min": [
+      -0.719,
+      -5.543,
+      55.188
+    ],
+    "bbox_su_max": [
+      7.889,
+      3.5,
+      66.848
+    ],
+    "bbox_su_ext": [
+      8.608,
+      9.043,
+      11.661
+    ],
+    "ctr_su": [
+      3.585,
+      -1.022,
+      61.018
+    ],
+    "bbox_cm_ext": [
+      21.86,
+      22.97,
+      29.62
+    ],
+    "ctr_cm": [
+      9.1,
+      -2.59,
+      154.99
+    ],
+    "area_cm2": 455.01,
+    "vol_cm3": 547.86,
+    "normals_outward": true,
+    "tri_density_mm2": 23.58,
+    "tris_per_cm2": 4.242,
+    "dominant_face": "UP(+Z)",
+    "area_sides_frac": {
+      "front_-Y": 0.279,
+      "back_+Y": 0.259,
+      "left_+X": 0.215,
+      "right_-X": 0.213,
+      "up_+Z": 0.29
+    },
+    "pca_tilt_from_Z_deg": 41.7,
+    "pca_yaw_XY_deg": -107.9,
+    "uv_mode": "atlas_0_1",
+    "uv_zero_area_frac": 0.001,
+    "top_bones": [
+      [
+        "ValveBiped.Bip01_Spine4_PROC",
+        0.861
+      ],
+      [
+        "ValveBiped.Bip01_Head1",
+        0.067
+      ],
+      [
+        "ValveBiped.Bip01_L_Trapezius_PROC",
+        0.045
+      ],
+      [
+        "ValveBiped.Bip01_Neck1_PROC",
+        0.016
+      ]
+    ],
+    "source_path": "EQ_RADIO_01_6B5.smd"
+  },
+  "EQ_GASBAG_01_6B5": {
+    "tris": 3878,
+    "uniq_verts": 1949,
+    "verts_per_tri": 0.503,
+    "mats": [
+      "T_RU_GASBAG_01",
+      "T_RU_VOG25_BAG_01"
+    ],
+    "bbox_su_min": [
+      -13.773,
+      -6.45,
+      31.019
+    ],
+    "bbox_su_max": [
+      5.33,
+      12.716,
+      62.19
+    ],
+    "bbox_su_ext": [
+      19.103,
+      19.166,
+      31.171
+    ],
+    "ctr_su": [
+      -4.222,
+      3.133,
+      46.605
+    ],
+    "bbox_cm_ext": [
+      48.52,
+      48.68,
+      79.18
+    ],
+    "ctr_cm": [
+      -10.72,
+      7.96,
+      118.38
+    ],
+    "area_cm2": 4315.64,
+    "vol_cm3": 7690.39,
+    "normals_outward": true,
+    "tri_density_mm2": 111.29,
+    "tris_per_cm2": 0.899,
+    "dominant_face": "FRONT(-Y)",
+    "area_sides_frac": {
+      "front_-Y": 0.297,
+      "back_+Y": 0.296,
+      "left_+X": 0.291,
+      "right_-X": 0.281,
+      "up_+Z": 0.17
+    },
+    "pca_tilt_from_Z_deg": 31.5,
+    "pca_yaw_XY_deg": 150.4,
+    "uv_mode": "atlas_0_1",
+    "uv_zero_area_frac": 0.0,
+    "top_bones": [
+      [
+        "j_gasbag_01",
+        0.59
+      ],
+      [
+        "ValveBiped.Bip01_Spine4_PROC",
+        0.243
+      ],
+      [
+        "ValveBiped.Bip01_Spine1_PROC",
+        0.119
+      ],
+      [
+        "ValveBiped.Bip01_Spine2_PROC",
+        0.042
+      ]
+    ],
+    "source_path": "EQ_GASBAG_01_6B5.smd"
+  },
+  "EQ_VOG25BAG_01_6B5": {
+    "tris": 3645,
+    "uniq_verts": 1927,
+    "verts_per_tri": 0.529,
+    "mats": [
+      "T_RU_VOG25_BAG_01",
+      "T_RU_VOG25_SHELL_01"
+    ],
+    "bbox_su_min": [
+      -5.319,
+      -5.939,
+      35.572
+    ],
+    "bbox_su_max": [
+      11.358,
+      11.36,
+      61.951
+    ],
+    "bbox_su_ext": [
+      16.678,
+      17.3,
+      26.379
+    ],
+    "ctr_su": [
+      3.02,
+      2.711,
+      48.762
+    ],
+    "bbox_cm_ext": [
+      42.36,
+      43.94,
+      67.0
+    ],
+    "ctr_cm": [
+      7.67,
+      6.88,
+      123.86
+    ],
+    "area_cm2": 3998.09,
+    "vol_cm3": 2058.88,
+    "normals_outward": true,
+    "tri_density_mm2": 109.69,
+    "tris_per_cm2": 0.912,
+    "dominant_face": "FRONT(-Y)",
+    "area_sides_frac": {
+      "front_-Y": 0.306,
+      "back_+Y": 0.293,
+      "left_+X": 0.267,
+      "right_-X": 0.29,
+      "up_+Z": 0.198
+    },
+    "pca_tilt_from_Z_deg": 30.5,
+    "pca_yaw_XY_deg": 24.5,
+    "uv_mode": "atlas_0_1",
+    "uv_zero_area_frac": 0.004,
+    "top_bones": [
+      [
+        "j_bagleft_01",
+        0.734
+      ],
+      [
+        "ValveBiped.Bip01_Spine4_PROC",
+        0.173
+      ],
+      [
+        "ValveBiped.Bip01_Spine1_PROC",
+        0.067
+      ],
+      [
+        "ValveBiped.Bip01_Spine2_PROC",
+        0.023
+      ]
+    ],
+    "source_path": "EQ_VOG25BAG_01_6B5.smd"
+  },
+  "Ammo_Pouch": {
+    "tris": 2028,
+    "uniq_verts": 1068,
+    "verts_per_tri": 0.527,
+    "mats": [
+      "Body",
+      "Body_Metal"
+    ],
+    "bbox_su_min": [
+      1.387,
+      -7.953,
+      51.996
+    ],
+    "bbox_su_max": [
+      8.647,
+      -2.109,
+      62.231
+    ],
+    "bbox_su_ext": [
+      7.26,
+      5.845,
+      10.235
+    ],
+    "ctr_su": [
+      5.017,
+      -5.031,
+      57.113
+    ],
+    "bbox_cm_ext": [
+      18.44,
+      14.85,
+      26.0
+    ],
+    "ctr_cm": [
+      12.74,
+      -12.78,
+      145.07
+    ],
+    "area_cm2": 1243.65,
+    "vol_cm3": 1361.62,
+    "normals_outward": true,
+    "tri_density_mm2": 61.32,
+    "tris_per_cm2": 1.631,
+    "dominant_face": "FRONT(-Y)",
+    "area_sides_frac": {
+      "front_-Y": 0.398,
+      "back_+Y": 0.383,
+      "left_+X": 0.188,
+      "right_-X": 0.122,
+      "up_+Z": 0.058
+    },
+    "pca_tilt_from_Z_deg": 27.6,
+    "pca_yaw_XY_deg": 54.3,
+    "uv_mode": "atlas_0_1",
+    "uv_zero_area_frac": 0.0,
+    "top_bones": [
+      [
+        "ValveBiped.Bip01_Spine2",
+        1.0
+      ]
+    ],
+    "source_path": "Ammo_Pouch.smd"
+  },
+  "USS_Commander_Magazines": {
+    "tris": 10548,
+    "uniq_verts": 5886,
+    "verts_per_tri": 0.558,
+    "mats": [
+      "ch0900_00_Magazine"
+    ],
+    "bbox_su_min": [
+      -4.561,
+      -7.766,
+      51.28
+    ],
+    "bbox_su_max": [
+      3.981,
+      -5.203,
+      57.469
+    ],
+    "bbox_su_ext": [
+      8.542,
+      2.563,
+      6.189
+    ],
+    "ctr_su": [
+      -0.29,
+      -6.485,
+      54.375
+    ],
+    "bbox_cm_ext": [
+      21.7,
+      6.51,
+      15.72
+    ],
+    "ctr_cm": [
+      -0.74,
+      -16.47,
+      138.11
+    ],
+    "area_cm2": 1003.23,
+    "vol_cm3": 650.91,
+    "normals_outward": true,
+    "tri_density_mm2": 9.51,
+    "tris_per_cm2": 10.514,
+    "dominant_face": "BACK(+Y)",
+    "area_sides_frac": {
+      "front_-Y": 0.302,
+      "back_+Y": 0.304,
+      "left_+X": 0.155,
+      "right_-X": 0.12,
+      "up_+Z": 0.134
+    },
+    "pca_tilt_from_Z_deg": 89.5,
+    "pca_yaw_XY_deg": 177.3,
+    "uv_mode": "atlas_0_1",
+    "uv_zero_area_frac": 0.0,
+    "top_bones": [
+      [
+        "ValveBiped.Bip01_Spine4",
+        1.0
+      ]
+    ],
+    "source_path": "USS_Commander_Body_Magazines.smd"
+  },
+  "USS_Commander_Phone": {
+    "tris": 4494,
+    "uniq_verts": 2313,
+    "verts_per_tri": 0.515,
+    "mats": [
+      "ch0900_40_01_Upperbody01"
+    ],
+    "bbox_su_min": [
+      -3.521,
+      -5.799,
+      57.601
+    ],
+    "bbox_su_max": [
+      4.894,
+      -3.405,
+      62.435
+    ],
+    "bbox_su_ext": [
+      8.416,
+      2.394,
+      4.834
+    ],
+    "ctr_su": [
+      0.687,
+      -4.602,
+      60.018
+    ],
+    "bbox_cm_ext": [
+      21.38,
+      6.08,
+      12.28
+    ],
+    "ctr_cm": [
+      1.74,
+      -11.69,
+      152.45
+    ],
+    "area_cm2": 1221.15,
+    "vol_cm3": 324.69,
+    "normals_outward": true,
+    "tri_density_mm2": 27.17,
+    "tris_per_cm2": 3.68,
+    "dominant_face": "FRONT(-Y)",
+    "area_sides_frac": {
+      "front_-Y": 0.414,
+      "back_+Y": 0.412,
+      "left_+X": 0.063,
+      "right_-X": 0.061,
+      "up_+Z": 0.093
+    },
+    "pca_tilt_from_Z_deg": 84.6,
+    "pca_yaw_XY_deg": 178.4,
+    "uv_mode": "atlas_0_1",
+    "uv_zero_area_frac": 0.001,
+    "top_bones": [
+      [
+        "ValveBiped.Bip01_Spine4",
+        0.771
+      ],
+      [
+        "ValveBiped.Bip01_R_Trapezius",
+        0.1
+      ],
+      [
+        "ValveBiped.Bip01_L_Trapezius",
+        0.094
+      ],
+      [
+        "ValveBiped.Bip01_Neck1",
+        0.028
+      ]
+    ],
+    "source_path": "USS_Commander_Body_Phone.smd"
+  },
+  "USS_Commander_Radio": {
+    "tris": 16267,
+    "uniq_verts": 8340,
+    "verts_per_tri": 0.513,
+    "mats": [
+      "ch0900_40_01_Upperbody01",
+      "ch0900_40_00_PropsB"
+    ],
+    "bbox_su_min": [
+      3.324,
+      -7.119,
+      47.79
+    ],
+    "bbox_su_max": [
+      8.087,
+      -1.281,
+      70.115
+    ],
+    "bbox_su_ext": [
+      4.764,
+      5.838,
+      22.325
+    ],
+    "ctr_su": [
+      5.706,
+      -4.2,
+      58.953
+    ],
+    "bbox_cm_ext": [
+      12.1,
+      14.83,
+      56.71
+    ],
+    "ctr_cm": [
+      14.49,
+      -10.67,
+      149.74
+    ],
+    "area_cm2": 1730.66,
+    "vol_cm3": 886.86,
+    "normals_outward": true,
+    "tri_density_mm2": 10.64,
+    "tris_per_cm2": 9.399,
+    "dominant_face": "BACK(+Y)",
+    "area_sides_frac": {
+      "front_-Y": 0.39,
+      "back_+Y": 0.396,
+      "left_+X": 0.356,
+      "right_-X": 0.349,
+      "up_+Z": 0.075
+    },
+    "pca_tilt_from_Z_deg": 9.8,
+    "pca_yaw_XY_deg": 91.7,
+    "uv_mode": "atlas_0_1",
+    "uv_zero_area_frac": 0.031,
+    "top_bones": [
+      [
+        "ValveBiped.Bip01_Spine4",
+        0.989
+      ],
+      [
+        "ValveBiped.Bip01_L_Trapezius",
+        0.011
+      ]
+    ],
+    "source_path": "USS_Commander_Body_Radio.smd"
+  },
+  "USS_Elite_Carrier": {
+    "tris": 16077,
+    "uniq_verts": 8656,
+    "verts_per_tri": 0.538,
+    "mats": [
+      "ch0900_40_01_Upperbody01"
+    ],
+    "bbox_su_min": [
+      -7.693,
+      -8.472,
+      48.661
+    ],
+    "bbox_su_max": [
+      8.191,
+      8.132,
+      64.309
+    ],
+    "bbox_su_ext": [
+      15.884,
+      16.603,
+      15.649
+    ],
+    "ctr_su": [
+      0.249,
+      -0.17,
+      56.485
+    ],
+    "bbox_cm_ext": [
+      40.35,
+      42.17,
+      39.75
+    ],
+    "ctr_cm": [
+      0.63,
+      -0.43,
+      143.47
+    ],
+    "area_cm2": 12858.09,
+    "vol_cm3": 24625.63,
+    "normals_outward": true,
+    "tri_density_mm2": 79.98,
+    "tris_per_cm2": 1.25,
+    "dominant_face": "FRONT(-Y)",
+    "area_sides_frac": {
+      "front_-Y": 0.438,
+      "back_+Y": 0.383,
+      "left_+X": 0.094,
+      "right_-X": 0.095,
+      "up_+Z": 0.072
+    },
+    "pca_tilt_from_Z_deg": 70.0,
+    "pca_yaw_XY_deg": -92.0,
+    "uv_mode": "atlas_0_1",
+    "uv_zero_area_frac": 0.002,
+    "top_bones": [
+      [
+        "ValveBiped.Bip01_Spine4",
+        0.892
+      ],
+      [
+        "ValveBiped.Bip01_L_Trapezius",
+        0.037
+      ],
+      [
+        "ValveBiped.Bip01_Neck1",
+        0.034
+      ],
+      [
+        "ValveBiped.Bip01_R_Trapezius",
+        0.031
+      ]
+    ],
+    "source_path": "/tmp/github_extra/USS_Elite_Body_Carrier.smd"
+  },
+  "USS_Elite_Pouches": {
+    "tris": 28925,
+    "uniq_verts": 14649,
+    "verts_per_tri": 0.506,
+    "mats": [
+      "ch0900_40_00_PropsA",
+      "ch0900_40_00_PropsC",
+      "ch0100_50_00_Props"
+    ],
+    "bbox_su_min": [
+      -8.076,
+      -10.019,
+      43.246
+    ],
+    "bbox_su_max": [
+      11.534,
+      -1.758,
+      55.438
+    ],
+    "bbox_su_ext": [
+      19.611,
+      8.261,
+      12.192
+    ],
+    "ctr_su": [
+      1.729,
+      -5.888,
+      49.342
+    ],
+    "bbox_cm_ext": [
+      49.81,
+      20.98,
+      30.97
+    ],
+    "ctr_cm": [
+      4.39,
+      -14.96,
+      125.33
+    ],
+    "area_cm2": 3401.85,
+    "vol_cm3": 2810.99,
+    "normals_outward": true,
+    "tri_density_mm2": 11.76,
+    "tris_per_cm2": 8.503,
+    "dominant_face": "RIGHT(-X)",
+    "area_sides_frac": {
+      "front_-Y": 0.247,
+      "back_+Y": 0.256,
+      "left_+X": 0.259,
+      "right_-X": 0.271,
+      "up_+Z": 0.145
+    },
+    "pca_tilt_from_Z_deg": 75.0,
+    "pca_yaw_XY_deg": 168.5,
+    "uv_mode": "atlas_0_1",
+    "uv_zero_area_frac": 0.02,
+    "top_bones": [
+      [
+        "ValveBiped.Bip01_Spine4",
+        1.0
+      ]
+    ],
+    "source_path": "/tmp/github_extra/USS_Elite_Body_Pouches.smd"
+  },
+  "USS_Elite_Radio": {
+    "tris": 16267,
+    "uniq_verts": 8340,
+    "verts_per_tri": 0.513,
+    "mats": [
+      "ch0900_40_01_Upperbody01",
+      "ch0900_40_00_PropsB"
+    ],
+    "bbox_su_min": [
+      3.324,
+      -7.119,
+      47.79
+    ],
+    "bbox_su_max": [
+      8.088,
+      -1.281,
+      70.115
+    ],
+    "bbox_su_ext": [
+      4.764,
+      5.838,
+      22.325
+    ],
+    "ctr_su": [
+      5.706,
+      -4.2,
+      58.953
+    ],
+    "bbox_cm_ext": [
+      12.1,
+      14.83,
+      56.71
+    ],
+    "ctr_cm": [
+      14.49,
+      -10.67,
+      149.74
+    ],
+    "area_cm2": 1730.66,
+    "vol_cm3": 886.86,
+    "normals_outward": true,
+    "tri_density_mm2": 10.64,
+    "tris_per_cm2": 9.399,
+    "dominant_face": "BACK(+Y)",
+    "area_sides_frac": {
+      "front_-Y": 0.39,
+      "back_+Y": 0.396,
+      "left_+X": 0.356,
+      "right_-X": 0.349,
+      "up_+Z": 0.075
+    },
+    "pca_tilt_from_Z_deg": 9.8,
+    "pca_yaw_XY_deg": 91.7,
+    "uv_mode": "atlas_0_1",
+    "uv_zero_area_frac": 0.031,
+    "top_bones": [
+      [
+        "ValveBiped.Bip01_Spine4",
+        0.989
+      ],
+      [
+        "ValveBiped.Bip01_L_Trapezius",
+        0.011
+      ]
+    ],
+    "source_path": "/tmp/github_extra/USS_Elite_Body_Radio.smd"
+  },
+  "USS_Elite_Magazines": {
+    "tris": 10548,
+    "uniq_verts": 5886,
+    "verts_per_tri": 0.558,
+    "mats": [
+      "ch0900_00_Magazine"
+    ],
+    "bbox_su_min": [
+      -4.561,
+      -7.766,
+      51.28
+    ],
+    "bbox_su_max": [
+      3.981,
+      -5.203,
+      57.469
+    ],
+    "bbox_su_ext": [
+      8.542,
+      2.563,
+      6.189
+    ],
+    "ctr_su": [
+      -0.29,
+      -6.484,
+      54.375
+    ],
+    "bbox_cm_ext": [
+      21.7,
+      6.51,
+      15.72
+    ],
+    "ctr_cm": [
+      -0.74,
+      -16.47,
+      138.11
+    ],
+    "area_cm2": 1003.23,
+    "vol_cm3": 650.91,
+    "normals_outward": true,
+    "tri_density_mm2": 9.51,
+    "tris_per_cm2": 10.514,
+    "dominant_face": "BACK(+Y)",
+    "area_sides_frac": {
+      "front_-Y": 0.302,
+      "back_+Y": 0.304,
+      "left_+X": 0.155,
+      "right_-X": 0.12,
+      "up_+Z": 0.134
+    },
+    "pca_tilt_from_Z_deg": 89.5,
+    "pca_yaw_XY_deg": 177.3,
+    "uv_mode": "atlas_0_1",
+    "uv_zero_area_frac": 0.0,
+    "top_bones": [
+      [
+        "ValveBiped.Bip01_Spine4",
+        1.0
+      ]
+    ],
+    "source_path": "/tmp/github_extra/USS_Elite_Body_Magazines.smd"
+  },
+  "ITEM_WATCH_VOSTOK_01": {
+    "tris": 2855,
+    "uniq_verts": 1653,
+    "verts_per_tri": 0.579,
+    "mats": [
+      "T_RU_WATCHES_FICTIONAL_01",
+      "T_RU_WATCHES_GLASS_01"
+    ],
+    "bbox_su_min": [
+      17.817,
+      -7.145,
+      43.835
+    ],
+    "bbox_su_max": [
+      20.767,
+      -4.748,
+      46.503
+    ],
+    "bbox_su_ext": [
+      2.95,
+      2.397,
+      2.668
+    ],
+    "ctr_su": [
+      19.292,
+      -5.947,
+      45.169
+    ],
+    "bbox_cm_ext": [
+      7.49,
+      6.09,
+      6.78
+    ],
+    "ctr_cm": [
+      49.0,
+      -15.1,
+      114.73
+    ],
+    "area_cm2": 205.84,
+    "vol_cm3": 491.91,
+    "normals_outward": true,
+    "tri_density_mm2": 7.21,
+    "tris_per_cm2": 13.87,
+    "dominant_face": "UP(+Z)",
+    "area_sides_frac": {
+      "front_-Y": 0.21,
+      "back_+Y": 0.207,
+      "left_+X": 0.239,
+      "right_-X": 0.228,
+      "up_+Z": 0.376
+    },
+    "pca_tilt_from_Z_deg": 40.4,
+    "pca_yaw_XY_deg": -43.9,
+    "uv_mode": "atlas_tiled",
+    "uv_zero_area_frac": 0.0,
+    "top_bones": [
+      [
+        "ValveBiped.Bip01_L_Wrist",
+        0.821
+      ],
+      [
+        "ValveBiped.Bip01_L_Hand",
+        0.177
+      ],
+      [
+        "ValveBiped.Bip01_L_Finger0",
+        0.002
+      ]
+    ],
+    "source_path": "ITEM_WATCH_VOSTOK_01.smd"
+  },
+  "HE_HEADSET_01_MA": {
+    "tris": 1100,
+    "uniq_verts": 576,
+    "verts_per_tri": 0.524,
+    "mats": [
+      "T_RU_RADIO_EQUIP_01"
+    ],
+    "bbox_su_min": [
+      -3.255,
+      -3.902,
+      64.553
+    ],
+    "bbox_su_max": [
+      4.491,
+      4.062,
+      70.274
+    ],
+    "bbox_su_ext": [
+      7.746,
+      7.964,
+      5.72
+    ],
+    "ctr_su": [
+      0.618,
+      0.08,
+      67.414
+    ],
+    "bbox_cm_ext": [
+      19.68,
+      20.23,
+      14.53
+    ],
+    "ctr_cm": [
+      1.57,
+      0.2,
+      171.23
+    ],
+    "area_cm2": 487.12,
+    "vol_cm3": 785.71,
+    "normals_outward": true,
+    "tri_density_mm2": 44.28,
+    "tris_per_cm2": 2.258,
+    "dominant_face": "RIGHT(-X)",
+    "area_sides_frac": {
+      "front_-Y": 0.258,
+      "back_+Y": 0.207,
+      "left_+X": 0.314,
+      "right_-X": 0.323,
+      "up_+Z": 0.104
+    },
+    "pca_tilt_from_Z_deg": 65.4,
+    "pca_yaw_XY_deg": 173.6,
+    "uv_mode": "atlas_0_1",
+    "uv_zero_area_frac": 0.0,
+    "top_bones": [
+      [
+        "ValveBiped.Bip01_Head1",
+        1.0
+      ]
+    ],
+    "source_path": "HE_HEADSET_01_MA.smd"
+  },
+  "cap_black_male04": {
+    "tris": 2208,
+    "uniq_verts": 1114,
+    "verts_per_tri": 0.505,
+    "mats": [
+      "cap_black"
+    ],
+    "bbox_su_min": [
+      -4.502,
+      -5.541,
+      68.894
+    ],
+    "bbox_su_max": [
+      4.347,
+      5.444,
+      75.241
+    ],
+    "bbox_su_ext": [
+      8.849,
+      10.985,
+      6.347
+    ],
+    "ctr_su": [
+      -0.078,
+      -0.049,
+      72.067
+    ],
+    "bbox_cm_ext": [
+      22.48,
+      27.9,
+      16.12
+    ],
+    "ctr_cm": [
+      -0.2,
+      -0.12,
+      183.05
+    ],
+    "area_cm2": 1958.25,
+    "vol_cm3": 1419.65,
+    "normals_outward": true,
+    "tri_density_mm2": 88.69,
+    "tris_per_cm2": 1.128,
+    "dominant_face": "UP(+Z)",
+    "area_sides_frac": {
+      "front_-Y": 0.215,
+      "back_+Y": 0.18,
+      "left_+X": 0.198,
+      "right_-X": 0.233,
+      "up_+Z": 0.329
+    },
+    "pca_tilt_from_Z_deg": 88.7,
+    "pca_yaw_XY_deg": -179.4,
+    "uv_mode": "atlas_0_1",
+    "uv_zero_area_frac": 0.0,
+    "top_bones": [
+      [
+        "ValveBiped.Bip01_Head1",
+        1.0
+      ]
+    ],
+    "source_path": "decompiled/male04_dec/cap_black_male04.smd"
+  },
+  "officer_gear": {
+    "tris": 234,
+    "uniq_verts": 160,
+    "verts_per_tri": 0.684,
+    "mats": [
+      "gear"
+    ],
+    "bbox_su_min": [
+      -7.54,
+      -6.429,
+      40.221
+    ],
+    "bbox_su_max": [
+      7.457,
+      6.154,
+      43.692
+    ],
+    "bbox_su_ext": [
+      14.998,
+      12.583,
+      3.472
+    ],
+    "ctr_su": [
+      -0.042,
+      -0.138,
+      41.957
+    ],
+    "bbox_cm_ext": [
+      38.09,
+      31.96,
+      8.82
+    ],
+    "ctr_cm": [
+      -0.11,
+      -0.35,
+      106.57
+    ],
+    "area_cm2": 1054.17,
+    "vol_cm3": 3471.15,
+    "normals_outward": true,
+    "tri_density_mm2": 450.5,
+    "tris_per_cm2": 0.222,
+    "dominant_face": "FRONT(-Y)",
+    "area_sides_frac": {
+      "front_-Y": 0.239,
+      "back_+Y": 0.209,
+      "left_+X": 0.184,
+      "right_-X": 0.198,
+      "up_+Z": 0.156
+    },
+    "pca_tilt_from_Z_deg": 85.7,
+    "pca_yaw_XY_deg": -87.2,
+    "uv_mode": "atlas_0_1",
+    "uv_zero_area_frac": 0.0,
+    "top_bones": [
+      [
+        "ValveBiped.Bip01_Spine",
+        1.0
+      ]
+    ],
+    "source_path": "decompiled/male04_dec/officer_gear.smd"
+  },
+  "officer_pistol": {
+    "tris": 1532,
+    "uniq_verts": 814,
+    "verts_per_tri": 0.531,
+    "mats": [
+      "vichy"
+    ],
+    "bbox_su_min": [
+      -9.726,
+      -3.063,
+      34.942
+    ],
+    "bbox_su_max": [
+      -6.067,
+      4.077,
+      44.669
+    ],
+    "bbox_su_ext": [
+      3.658,
+      7.14,
+      9.727
+    ],
+    "ctr_su": [
+      -7.897,
+      0.507,
+      39.805
+    ],
+    "bbox_cm_ext": [
+      9.29,
+      18.14,
+      24.71
+    ],
+    "ctr_cm": [
+      -20.06,
+      1.29,
+      101.11
+    ],
+    "area_cm2": 1431.86,
+    "vol_cm3": -1107.18,
+    "normals_outward": false,
+    "tri_density_mm2": 93.46,
+    "tris_per_cm2": 1.07,
+    "dominant_face": "LEFT(+X)",
+    "area_sides_frac": {
+      "front_-Y": 0.104,
+      "back_+Y": 0.084,
+      "left_+X": 0.405,
+      "right_-X": 0.385,
+      "up_+Z": 0.097
+    },
+    "pca_tilt_from_Z_deg": 24.1,
+    "pca_yaw_XY_deg": 75.1,
+    "uv_mode": "atlas_0_1",
+    "uv_zero_area_frac": 0.0,
+    "top_bones": [
+      [
+        "ValveBiped.Bip01_Spine",
+        1.0
+      ]
+    ],
+    "source_path": "decompiled/male04_dec/officer_pistol.smd"
+  },
+  "user_holster": {
+    "tris": 548,
+    "uniq_verts": 316,
+    "verts_per_tri": 0.577,
+    "mats": [
+      "m04_fg_s_pal"
+    ],
+    "bbox_su_min": [
+      -8.96,
+      -3.025,
+      36.628
+    ],
+    "bbox_su_max": [
+      -5.959,
+      4.064,
+      46.339
+    ],
+    "bbox_su_ext": [
+      3.001,
+      7.09,
+      9.711
+    ],
+    "ctr_su": [
+      -7.459,
+      0.52,
+      41.484
+    ],
+    "bbox_cm_ext": [
+      7.62,
+      18.01,
+      24.67
+    ],
+    "ctr_cm": [
+      -18.95,
+      1.32,
+      105.37
+    ],
+    "area_cm2": 1386.26,
+    "vol_cm3": -1141.38,
+    "normals_outward": false,
+    "tri_density_mm2": 252.97,
+    "tris_per_cm2": 0.395,
+    "dominant_face": "LEFT(+X)",
+    "area_sides_frac": {
+      "front_-Y": 0.101,
+      "back_+Y": 0.08,
+      "left_+X": 0.411,
+      "right_-X": 0.393,
+      "up_+Z": 0.085
+    },
+    "pca_tilt_from_Z_deg": 24.1,
+    "pca_yaw_XY_deg": 78.8,
+    "uv_mode": "atlas_0_1",
+    "uv_zero_area_frac": 0.0,
+    "top_bones": [
+      [
+        "ValveBiped.Bip01_Spine",
+        1.0
+      ]
+    ],
+    "source_path": "source_assets/user_holster/holster.smd"
+  },
+  "MP_Armband": {
+    "tris": 1152,
+    "uniq_verts": 576,
+    "verts_per_tri": 0.5,
+    "mats": [
+      "mp_arm"
+    ],
+    "bbox_su_min": [
+      -15.148,
+      -0.786,
+      48.874
+    ],
+    "bbox_su_max": [
+      -8.912,
+      5.48,
+      59.531
+    ],
+    "bbox_su_ext": [
+      6.235,
+      6.266,
+      10.657
+    ],
+    "ctr_su": [
+      -12.03,
+      2.347,
+      54.203
+    ],
+    "bbox_cm_ext": [
+      15.84,
+      15.92,
+      27.07
+    ],
+    "ctr_cm": [
+      -30.56,
+      5.96,
+      137.67
+    ],
+    "area_cm2": 1181.14,
+    "vol_cm3": 59.28,
+    "normals_outward": true,
+    "tri_density_mm2": 102.53,
+    "tris_per_cm2": 0.975,
+    "dominant_face": "LEFT(+X)",
+    "area_sides_frac": {
+      "front_-Y": 0.261,
+      "back_+Y": 0.261,
+      "left_+X": 0.341,
+      "right_-X": 0.341,
+      "up_+Z": 0.292
+    },
+    "pca_tilt_from_Z_deg": 10.8,
+    "pca_yaw_XY_deg": 78.9,
+    "uv_mode": "atlas_0_1",
+    "uv_zero_area_frac": 0.111,
+    "top_bones": [
+      [
+        "ValveBiped.Bip01_R_UpperArm",
+        1.0
+      ]
+    ],
+    "source_path": "decompiled/male04_dec/MP_Armband.smd"
+  },
+  "LEGS_M88PANTS_02": {
+    "tris": 19898,
+    "uniq_verts": 10064,
+    "verts_per_tri": 0.506,
+    "mats": [
+      "T_RU_BELT_01",
+      "T_RU_M88PANTS_01",
+      "T_RU_BOOTS_01"
+    ],
+    "bbox_su_min": [
+      -11.105,
+      -6.354,
+      -0.08
+    ],
+    "bbox_su_max": [
+      10.538,
+      7.263,
+      45.497
+    ],
+    "bbox_su_ext": [
+      21.642,
+      13.616,
+      45.577
+    ],
+    "ctr_su": [
+      -0.284,
+      0.455,
+      22.708
+    ],
+    "bbox_cm_ext": [
+      54.97,
+      34.59,
+      115.76
+    ],
+    "ctr_cm": [
+      -0.72,
+      1.15,
+      57.68
+    ],
+    "area_cm2": 17193.75,
+    "vol_cm3": 71751.95,
+    "normals_outward": true,
+    "tri_density_mm2": 86.41,
+    "tris_per_cm2": 1.157,
+    "dominant_face": "FRONT(-Y)",
+    "area_sides_frac": {
+      "front_-Y": 0.285,
+      "back_+Y": 0.274,
+      "left_+X": 0.277,
+      "right_-X": 0.275,
+      "up_+Z": 0.121
+    },
+    "pca_tilt_from_Z_deg": 0.2,
+    "pca_yaw_XY_deg": -127.9,
+    "uv_mode": "atlas_0_1",
+    "uv_zero_area_frac": 0.0,
+    "top_bones": [
+      [
+        "ValveBiped.Bip01_L_Shin",
+        0.24
+      ],
+      [
+        "ValveBiped.Bip01_R_Shin",
+        0.231
+      ],
+      [
+        "ValveBiped.Bip01_L_Foot",
+        0.096
+      ],
+      [
+        "ValveBiped.Bip01_R_Foot",
+        0.09
+      ]
+    ],
+    "source_path": "LEGS_M88PANTS_02.smd"
+  },
+  "Military_Gasmask_BMS": {
+    "tris": 3222,
+    "uniq_verts": 1734,
+    "verts_per_tri": 0.538,
+    "mats": [
+      "Military_accessories",
+      "marine_shades_glass"
+    ],
+    "bbox_su_min": [
+      -4.862,
+      -7.185,
+      61.325
+    ],
+    "bbox_su_max": [
+      4.723,
+      3.814,
+      72.741
+    ],
+    "bbox_su_ext": [
+      9.584,
+      11.0,
+      11.416
+    ],
+    "ctr_su": [
+      -0.07,
+      -1.686,
+      67.033
+    ],
+    "bbox_cm_ext": [
+      24.34,
+      27.94,
+      29.0
+    ],
+    "ctr_cm": [
+      -0.18,
+      -4.28,
+      170.26
+    ],
+    "area_cm2": 2455.97,
+    "vol_cm3": 575.06,
+    "normals_outward": true,
+    "tri_density_mm2": 76.23,
+    "tris_per_cm2": 1.312,
+    "dominant_face": "RIGHT(-X)",
+    "area_sides_frac": {
+      "front_-Y": 0.25,
+      "back_+Y": 0.233,
+      "left_+X": 0.29,
+      "right_-X": 0.294,
+      "up_+Z": 0.139
+    },
+    "pca_tilt_from_Z_deg": 32.6,
+    "pca_yaw_XY_deg": -101.9,
+    "uv_mode": "atlas_0_1",
+    "uv_zero_area_frac": 0.0,
+    "top_bones": [
+      [
+        "ValveBiped.Bip01_Head1",
+        1.0
+      ]
+    ],
+    "source_path": "Military_access_Gasmask_BMS.smd"
+  },
+  "gestapo_armor": {
+    "tris": 632,
+    "uniq_verts": 407,
+    "verts_per_tri": 0.644,
+    "mats": [
+      "Chest_BM",
+      "recrue"
+    ],
+    "bbox_su_min": [
+      -8.017,
+      -6.133,
+      42.951
+    ],
+    "bbox_su_max": [
+      8.13,
+      7.446,
+      62.401
+    ],
+    "bbox_su_ext": [
+      16.147,
+      13.579,
+      19.45
+    ],
+    "ctr_su": [
+      0.057,
+      0.656,
+      52.676
+    ],
+    "bbox_cm_ext": [
+      41.01,
+      34.49,
+      49.4
+    ],
+    "ctr_cm": [
+      0.14,
+      1.67,
+      133.8
+    ],
+    "area_cm2": 7928.38,
+    "vol_cm3": 51057.01,
+    "normals_outward": true,
+    "tri_density_mm2": 1254.49,
+    "tris_per_cm2": 0.08,
+    "dominant_face": "BACK(+Y)",
+    "area_sides_frac": {
+      "front_-Y": 0.289,
+      "back_+Y": 0.307,
+      "left_+X": 0.104,
+      "right_-X": 0.104,
+      "up_+Z": 0.193
+    },
+    "pca_tilt_from_Z_deg": 10.1,
+    "pca_yaw_XY_deg": 108.8,
+    "uv_mode": "atlas_tiled",
+    "uv_zero_area_frac": 0.0,
+    "top_bones": [
+      [
+        "ValveBiped.Bip01_Spine4",
+        0.675
+      ],
+      [
+        "ValveBiped.Bip01_Spine1",
+        0.172
+      ],
+      [
+        "ValveBiped.Bip01_R_Clavicle",
+        0.058
+      ],
+      [
+        "ValveBiped.Bip01_L_Clavicle",
+        0.053
+      ]
+    ],
+    "source_path": "decompiled/male04_dec/gestapo_armor.smd"
+  },
+  "male04_hands_glove": {
+    "tris": 2696,
+    "uniq_verts": 1362,
+    "verts_per_tri": 0.505,
+    "mats": [
+      "arms_glove"
+    ],
+    "bbox_su_min": [
+      -26.411,
+      -1.029,
+      34.124
+    ],
+    "bbox_su_max": [
+      26.319,
+      4.317,
+      42.81
+    ],
+    "bbox_su_ext": [
+      52.73,
+      5.346,
+      8.686
+    ],
+    "ctr_su": [
+      -0.046,
+      1.644,
+      38.467
+    ],
+    "bbox_cm_ext": [
+      133.93,
+      13.58,
+      22.06
+    ],
+    "ctr_cm": [
+      -0.12,
+      4.18,
+      97.71
+    ],
+    "area_cm2": 1192.74,
+    "vol_cm3": 473.99,
+    "normals_outward": true,
+    "tri_density_mm2": 44.24,
+    "tris_per_cm2": 2.26,
+    "dominant_face": "LEFT(+X)",
+    "area_sides_frac": {
+      "front_-Y": 0.269,
+      "back_+Y": 0.258,
+      "left_+X": 0.323,
+      "right_-X": 0.322,
+      "up_+Z": 0.177
+    },
+    "pca_tilt_from_Z_deg": 89.8,
+    "pca_yaw_XY_deg": 180.0,
+    "uv_mode": "atlas_0_1",
+    "uv_zero_area_frac": 0.0,
+    "top_bones": [
+      [
+        "ValveBiped.Bip01_R_Hand",
+        0.115
+      ],
+      [
+        "ValveBiped.Bip01_L_Hand",
+        0.112
+      ],
+      [
+        "ValveBiped.Bip01_R_Finger02",
+        0.04
+      ],
+      [
+        "ValveBiped.Bip01_L_Finger02",
+        0.04
+      ]
+    ],
+    "source_path": "decompiled/male04_dec/hands_glove.smd"
+  },
+  "groenner_shirt_db": {
+    "tris": 712,
+    "uniq_verts": 377,
+    "verts_per_tri": 0.529,
+    "mats": [
+      "shirt_white_col"
+    ],
+    "bbox_su_min": [
+      -4.616,
+      -4.757,
+      52.818
+    ],
+    "bbox_su_max": [
+      4.292,
+      3.212,
+      63.859
+    ],
+    "bbox_su_ext": [
+      8.908,
+      7.969,
+      11.041
+    ],
+    "ctr_su": [
+      -0.162,
+      -0.772,
+      58.339
+    ],
+    "bbox_cm_ext": [
+      22.63,
+      20.24,
+      28.04
+    ],
+    "ctr_cm": [
+      -0.41,
+      -1.96,
+      148.18
+    ],
+    "area_cm2": 1112.65,
+    "vol_cm3": 13726.62,
+    "normals_outward": true,
+    "tri_density_mm2": 156.27,
+    "tris_per_cm2": 0.64,
+    "dominant_face": "FRONT(-Y)",
+    "area_sides_frac": {
+      "front_-Y": 0.503,
+      "back_+Y": 0.208,
+      "left_+X": 0.282,
+      "right_-X": 0.239,
+      "up_+Z": 0.174
+    },
+    "pca_tilt_from_Z_deg": 43.5,
+    "pca_yaw_XY_deg": 89.3,
+    "uv_mode": "atlas_0_1",
+    "uv_zero_area_frac": 0.003,
+    "top_bones": [
+      [
+        "ValveBiped.Bip01_Spine4",
+        0.958
+      ],
+      [
+        "ValveBiped.Bip01_Spine2",
+        0.039
+      ],
+      [
+        "ValveBiped.Bip01_R_Clavicle",
+        0.002
+      ],
+      [
+        "ValveBiped.Bip01_L_Clavicle",
+        0.001
+      ]
+    ],
+    "source_path": "groenner_source/Groenner/groenner_dec/shirt_db_white.smd"
+  },
+  "groenner_cap": {
+    "tris": 2208,
+    "uniq_verts": 1114,
+    "verts_per_tri": 0.505,
+    "mats": [
+      "m38formal_waffenss_s1_col",
+      "waffenfarbe_pipping"
+    ],
+    "bbox_su_min": [
+      -4.605,
+      -5.512,
+      68.727
+    ],
+    "bbox_su_max": [
+      4.881,
+      5.569,
+      75.275
+    ],
+    "bbox_su_ext": [
+      9.486,
+      11.081,
+      6.547
+    ],
+    "ctr_su": [
+      0.138,
+      0.028,
+      72.001
+    ],
+    "bbox_cm_ext": [
+      24.09,
+      28.14,
+      16.63
+    ],
+    "ctr_cm": [
+      0.35,
+      0.07,
+      182.88
+    ],
+    "area_cm2": 2375.45,
+    "vol_cm3": 1900.06,
+    "normals_outward": true,
+    "tri_density_mm2": 107.58,
+    "tris_per_cm2": 0.93,
+    "dominant_face": "UP(+Z)",
+    "area_sides_frac": {
+      "front_-Y": 0.193,
+      "back_+Y": 0.174,
+      "left_+X": 0.177,
+      "right_-X": 0.178,
+      "up_+Z": 0.296
+    },
+    "pca_tilt_from_Z_deg": 68.5,
+    "pca_yaw_XY_deg": -90.0,
+    "uv_mode": "atlas_tiled",
+    "uv_zero_area_frac": 0.002,
+    "top_bones": [
+      [
+        "ValveBiped.Bip01_Head1",
+        1.0
+      ]
+    ],
+    "source_path": "groenner_source/Groenner/groenner_dec/03_AGroennerS_cap.smd"
+  }
+}
