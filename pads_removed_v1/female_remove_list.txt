@@ -1,0 +1,25 @@
+# Женские боевые наборы: файлы щитков под удаление
+# команда: python3 scripts/remove_pads_v1.py --tree <modelsrc женской ветки> --apply
+female_01/army/part_knee.smd
+female_01/army/part_elbow.smd
+female_02/army/part_knee.smd
+female_02/army/part_elbow.smd
+female_03/army/part_knee.smd
+female_03/army/part_elbow.smd
+female_04/army/part_knee.smd
+female_04/army/part_elbow.smd
+female_06/army/part_knee.smd
+female_06/army/part_elbow.smd
+female_07/army/part_knee.smd
+female_07/army/part_elbow.smd
+female_fang/army/part_knee.smd
+female_fang/army/part_elbow.smd
+female_hawke/army/part_knee.smd
+female_hawke/army/part_elbow.smd
+female_rochelle/army/part_knee.smd
+female_rochelle/army/part_elbow.smd
+female_zoey/army/part_knee.smd
+female_zoey/army/part_elbow.smd
+
+# в QC женщин ссылок на part_knee/part_elbow НЕТ (проверено по civil_service_female_*_army.qc) —
+# значит в собранных моделях щитков и не было; удалить достаточно сами SMD.

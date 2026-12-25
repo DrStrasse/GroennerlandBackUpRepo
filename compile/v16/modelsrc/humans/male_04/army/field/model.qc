@@ -220,7 +220,7 @@ $bodygroup "helmet"
 }
 $bodygroup "knee"
 {
-    studio "part_knee.smd"
+// pads removed (user decision): studio "part_knee.smd"
     blank
 }
 $bodygroup "vest"

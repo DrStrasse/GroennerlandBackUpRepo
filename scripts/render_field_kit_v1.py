@@ -75,6 +75,7 @@ def main():
         add(ms, head, "head")
         d = os.path.join(a.work, "z/field/modelsrc", o, "army")
         add(ms, os.path.join(d, "field_helmet.smd"), "helmet", (52, 54, 50))
+        add(ms, os.path.join(d, "hat_cap.smd"), "helmet", (60, 58, 44))
         add(ms, os.path.join(d, "field_cap.smd"), "helmet", (60, 52, 46))
         for k in ("knee", "elbow"):
             add(ms, os.path.join(a.work, a.pads, o, "part_%s.smd" % k), k, (150, 122, 74))
