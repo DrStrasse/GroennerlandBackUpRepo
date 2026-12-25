@@ -23,6 +23,12 @@
 - Всё публиковать в GitHub сразу, без лишних вопросов. Отвечать по-русски. Беречь токены.
 - Мужские модели уже настроены, без разрешения не менять.
 
+## 2026-12-25 — batch3, training_v2 и combat_gear_v1 (ветка arena/0d14c3ae-groennerlandbackuprepo)
+- **`incoming_batch3_v1/`** + `previews/incoming_batch3/` (4 JPG): разобрана 3-я загрузка с `origin/main` (42 файла в корне, 100.96 МБ — не дублируются в git), аудит NatGuard (`NATGUARD_AUDIT_RU.md`: 10/37 SMD уже есть в корне, 27 отсутствуют — решение за пользователем).
+- **`training_v2/`**: игровой тренировочный комплект (`belt`, `knee_pad`, `elbow_pad`, `holster`) на реальном `male_04/army/field/body.smd` (58 костей `ValveBiped`, UV `[0..1]`, 512×512 PNG/VTF 7.2/VMT, LOD0/1/2, строгие QC, `report.json`, `README.md`, 3 рендера в `previews/`). Все 12 SMD: `nm=0, degen=0, uv_degen=0, vol>0, clearance_min >= +0.134 см`. Скрипт: `scripts/train_gear_v2.py`.
+- **`combat_gear_v1/`**: процедурный перенос на боевой комплект (`male_04/army/field/part_belt.smd`): боевой ремень с пряжкой и 5 замкнутыми шлёвками + жёстко сохранённые 2 передних подсумка + сохранённая нижняя разгрузочная стропа (`lower_unload_strap.smd` + эталон `lower_unload_strap_orig_preserved.smd`) + подвес кобуры с 2 замкнутыми петлями и свесом `14.8 см` (`combat_drop_mount.smd`) + нетронутая байт-в-байт копия `USER HOLSTER` (`parts/user_holster_canonical.smd`, SHA256 `7db49483...`). Существующие `part_vest`/`part_gear`/`compile/v16/` не тронуты, щитки в боёвку не возвращались. `qa.json`, `README.md` (фиксация всех решений по геометрии), 3 рендера before/after в `previews/`. Скрипт: `scripts/build_combat_gear_v1.py`.
+- Нативный StudioMDL и игра не запускались.
+
 ## v7 щитки (гнутая чашка) — 2026-12-23
 `scripts/fit_pads_v7.py`: чашка v6 переводится в цилиндрические координаты конечности и перегибается
 по дуге +-1,10 рад (радиус = одежда + 1,2 мм + профиль толщины 0..1,2 см), пряжки переносятся тем же

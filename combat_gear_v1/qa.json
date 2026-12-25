@@ -1,0 +1,634 @@
+{
+  "version": "combat_gear_v1",
+  "base_body": "compile/v16/modelsrc/humans/male_04/army/field/body.smd",
+  "protected_files_sha256": {
+    "body.smd": "4b0bbdb99062d7f1bfe79f8b8da08ff9a29adfc15c80fd190141c877ea96684d",
+    "part_belt_v16.smd": "01b81a5998f903880b34bd0cd4bf1d8ed6c9eea70964d6fa465d995d24b0758f",
+    "part_vest.smd": "ed17674fc2128db28f4aa5eb27d654f2798d3d0e6a85f4c0fd756b5597cdf93d",
+    "part_gear.smd": "35b95ebbb673386d9b5854a1114296bc07c5b398979e26f440ffaae83d4e665c",
+    "user_holster.smd": "7db494838d05a92353e1707d845828ddb8ff3c99d5e2e83b98eea1ef010bf9c8"
+  },
+  "user_holster_canonical_copy_sha256": "7db494838d05a92353e1707d845828ddb8ff3c99d5e2e83b98eea1ef010bf9c8",
+  "user_holster_untouched_byte_for_byte": true,
+  "native_studiomdl_executed": false,
+  "game_executed": false,
+  "original_part_belt_v16_baseline": {
+    "tris": 3291,
+    "non_manifold_edges": 9873,
+    "degenerate_tris": 0,
+    "volume_cm3": -474.92,
+    "normals_outward": false,
+    "clearance_min_cm": -0.617,
+    "clearance_max_cm": 5.715,
+    "components": 18
+  },
+  "parts": {
+    "combat_belt_only": {
+      "lod0": {
+        "tris": 3432,
+        "verts": 1738,
+        "non_manifold_edges": 0,
+        "degenerate_tris": 0,
+        "min_tri_area_cm2": 0.00139,
+        "volume_cm3": 583.95,
+        "normals_outward": true,
+        "uv_in_0_1": true,
+        "uv_min": [
+          0.02,
+          0.04
+        ],
+        "uv_max": [
+          0.95,
+          0.9132
+        ],
+        "uv_degenerate_tris": 0,
+        "weights_max_sum_err": 0.0,
+        "weights_bad_bones": 0,
+        "weights_max_influences": 2,
+        "clearance_min_cm": 0.306,
+        "clearance_median_cm": 1.887,
+        "clearance_max_cm": 5.961,
+        "bbox_cm": {
+          "x": [
+            -15.46,
+            14.27
+          ],
+          "y": [
+            -15.62,
+            14.56
+          ],
+          "z": [
+            86.77,
+            93.8
+          ]
+        },
+        "file": "parts/combat_belt_only.smd"
+      },
+      "lod1": {
+        "tris": 1568,
+        "verts": 798,
+        "non_manifold_edges": 0,
+        "degenerate_tris": 0,
+        "min_tri_area_cm2": 0.008483,
+        "volume_cm3": 485.46,
+        "normals_outward": true,
+        "uv_in_0_1": true,
+        "uv_min": [
+          0.02,
+          0.04
+        ],
+        "uv_max": [
+          0.9508,
+          0.9132
+        ],
+        "uv_degenerate_tris": 0,
+        "weights_max_sum_err": 0.0,
+        "weights_bad_bones": 0,
+        "weights_max_influences": 2,
+        "clearance_min_cm": 0.283,
+        "clearance_median_cm": 2.023,
+        "clearance_max_cm": 5.341,
+        "bbox_cm": {
+          "x": [
+            -15.39,
+            14.22
+          ],
+          "y": [
+            -15.62,
+            14.56
+          ],
+          "z": [
+            87.05,
+            93.51
+          ]
+        },
+        "file": "parts/lod1/combat_belt_only_lod1.smd"
+      },
+      "lod2": {
+        "tris": 816,
+        "verts": 416,
+        "non_manifold_edges": 0,
+        "degenerate_tris": 0,
+        "min_tri_area_cm2": 0.061994,
+        "volume_cm3": 475.73,
+        "normals_outward": true,
+        "uv_in_0_1": true,
+        "uv_min": [
+          0.02,
+          0.04
+        ],
+        "uv_max": [
+          0.9508,
+          0.9132
+        ],
+        "uv_degenerate_tris": 0,
+        "weights_max_sum_err": 0.0,
+        "weights_bad_bones": 0,
+        "weights_max_influences": 2,
+        "clearance_min_cm": 0.339,
+        "clearance_median_cm": 1.923,
+        "clearance_max_cm": 5.311,
+        "bbox_cm": {
+          "x": [
+            -15.39,
+            14.22
+          ],
+          "y": [
+            -15.62,
+            14.56
+          ],
+          "z": [
+            87.05,
+            93.51
+          ]
+        },
+        "file": "parts/lod2/combat_belt_only_lod2.smd"
+      }
+    },
+    "lower_unload_strap": {
+      "lod0": {
+        "tris": 2372,
+        "verts": 1188,
+        "non_manifold_edges": 0,
+        "degenerate_tris": 0,
+        "min_tri_area_cm2": 0.004039,
+        "volume_cm3": 434.76,
+        "normals_outward": true,
+        "uv_in_0_1": true,
+        "uv_min": [
+          0.02,
+          0.04
+        ],
+        "uv_max": [
+          0.95,
+          0.9149
+        ],
+        "uv_degenerate_tris": 0,
+        "weights_max_sum_err": 0.0,
+        "weights_bad_bones": 0,
+        "weights_max_influences": 2,
+        "clearance_min_cm": 0.272,
+        "clearance_median_cm": 1.609,
+        "clearance_max_cm": 3.259,
+        "bbox_cm": {
+          "x": [
+            -15.66,
+            14.3
+          ],
+          "y": [
+            -13.87,
+            15.2
+          ],
+          "z": [
+            76.45,
+            82.65
+          ]
+        },
+        "file": "parts/lower_unload_strap.smd"
+      },
+      "lod1": {
+        "tris": 932,
+        "verts": 468,
+        "non_manifold_edges": 0,
+        "degenerate_tris": 0,
+        "min_tri_area_cm2": 0.011886,
+        "volume_cm3": 438.23,
+        "normals_outward": true,
+        "uv_in_0_1": true,
+        "uv_min": [
+          0.02,
+          0.04
+        ],
+        "uv_max": [
+          0.9433,
+          0.9132
+        ],
+        "uv_degenerate_tris": 0,
+        "weights_max_sum_err": 0.0,
+        "weights_bad_bones": 0,
+        "weights_max_influences": 2,
+        "clearance_min_cm": 0.276,
+        "clearance_median_cm": 1.7,
+        "clearance_max_cm": 3.284,
+        "bbox_cm": {
+          "x": [
+            -15.64,
+            14.3
+          ],
+          "y": [
+            -13.87,
+            15.2
+          ],
+          "z": [
+            76.46,
+            82.64
+          ]
+        },
+        "file": "parts/lod1/lower_unload_strap_lod1.smd"
+      },
+      "lod2": {
+        "tris": 580,
+        "verts": 292,
+        "non_manifold_edges": 0,
+        "degenerate_tris": 0,
+        "min_tri_area_cm2": 0.049072,
+        "volume_cm3": 434.81,
+        "normals_outward": true,
+        "uv_in_0_1": true,
+        "uv_min": [
+          0.02,
+          0.04
+        ],
+        "uv_max": [
+          0.9433,
+          0.9132
+        ],
+        "uv_degenerate_tris": 0,
+        "weights_max_sum_err": 0.0,
+        "weights_bad_bones": 0,
+        "weights_max_influences": 2,
+        "clearance_min_cm": 0.281,
+        "clearance_median_cm": 1.732,
+        "clearance_max_cm": 3.284,
+        "bbox_cm": {
+          "x": [
+            -15.62,
+            14.3
+          ],
+          "y": [
+            -13.87,
+            15.2
+          ],
+          "z": [
+            76.8,
+            82.3
+          ]
+        },
+        "file": "parts/lod2/lower_unload_strap_lod2.smd"
+      }
+    },
+    "combat_drop_mount": {
+      "lod0": {
+        "tris": 1168,
+        "verts": 596,
+        "non_manifold_edges": 0,
+        "degenerate_tris": 0,
+        "min_tri_area_cm2": 0.009221,
+        "volume_cm3": 135.7,
+        "normals_outward": true,
+        "uv_in_0_1": true,
+        "uv_min": [
+          0.0548,
+          0.04
+        ],
+        "uv_max": [
+          0.9508,
+          0.9516
+        ],
+        "uv_degenerate_tris": 0,
+        "weights_max_sum_err": 0.0,
+        "weights_bad_bones": 0,
+        "weights_max_influences": 3,
+        "clearance_min_cm": 0.174,
+        "clearance_median_cm": 2.767,
+        "clearance_max_cm": 4.277,
+        "bbox_cm": {
+          "x": [
+            -18.11,
+            -12.8
+          ],
+          "y": [
+            -5.27,
+            6.7
+          ],
+          "z": [
+            75.25,
+            93.35
+          ]
+        },
+        "file": "parts/combat_drop_mount.smd"
+      },
+      "lod1": {
+        "tris": 688,
+        "verts": 356,
+        "non_manifold_edges": 0,
+        "degenerate_tris": 0,
+        "min_tri_area_cm2": 0.014237,
+        "volume_cm3": 115.72,
+        "normals_outward": true,
+        "uv_in_0_1": true,
+        "uv_min": [
+          0.0548,
+          0.04
+        ],
+        "uv_max": [
+          0.9508,
+          0.9516
+        ],
+        "uv_degenerate_tris": 0,
+        "weights_max_sum_err": 0.0,
+        "weights_bad_bones": 0,
+        "weights_max_influences": 3,
+        "clearance_min_cm": 0.196,
+        "clearance_median_cm": 2.749,
+        "clearance_max_cm": 4.275,
+        "bbox_cm": {
+          "x": [
+            -18.11,
+            -12.8
+          ],
+          "y": [
+            -5.27,
+            6.7
+          ],
+          "z": [
+            75.25,
+            93.35
+          ]
+        },
+        "file": "parts/lod1/combat_drop_mount_lod1.smd"
+      },
+      "lod2": {
+        "tris": 272,
+        "verts": 144,
+        "non_manifold_edges": 0,
+        "degenerate_tris": 0,
+        "min_tri_area_cm2": 0.167214,
+        "volume_cm3": 77.24,
+        "normals_outward": true,
+        "uv_in_0_1": true,
+        "uv_min": [
+          0.0548,
+          0.04
+        ],
+        "uv_max": [
+          0.9508,
+          0.9416
+        ],
+        "uv_degenerate_tris": 0,
+        "weights_max_sum_err": 0.0,
+        "weights_bad_bones": 0,
+        "weights_max_influences": 3,
+        "clearance_min_cm": 0.174,
+        "clearance_median_cm": 2.395,
+        "clearance_max_cm": 4.076,
+        "bbox_cm": {
+          "x": [
+            -17.85,
+            -12.8
+          ],
+          "y": [
+            -5.27,
+            6.7
+          ],
+          "z": [
+            75.25,
+            93.14
+          ]
+        },
+        "file": "parts/lod2/combat_drop_mount_lod2.smd"
+      }
+    },
+    "combat_belt_and_dropmount": {
+      "lod0": {
+        "tris": 6972,
+        "verts": 3522,
+        "non_manifold_edges": 0,
+        "degenerate_tris": 0,
+        "min_tri_area_cm2": 0.00139,
+        "volume_cm3": 1154.4,
+        "normals_outward": true,
+        "uv_in_0_1": true,
+        "uv_min": [
+          0.02,
+          0.04
+        ],
+        "uv_max": [
+          0.9508,
+          0.9516
+        ],
+        "uv_degenerate_tris": 0,
+        "weights_max_sum_err": 0.0,
+        "weights_bad_bones": 0,
+        "weights_max_influences": 3,
+        "clearance_min_cm": 0.174,
+        "clearance_median_cm": 1.88,
+        "clearance_max_cm": 5.961,
+        "bbox_cm": {
+          "x": [
+            -18.11,
+            14.3
+          ],
+          "y": [
+            -15.62,
+            15.2
+          ],
+          "z": [
+            75.25,
+            93.8
+          ]
+        },
+        "file": "parts/combat_belt_and_dropmount.smd"
+      },
+      "lod1": {
+        "tris": 3188,
+        "verts": 1622,
+        "non_manifold_edges": 0,
+        "degenerate_tris": 0,
+        "min_tri_area_cm2": 0.008483,
+        "volume_cm3": 1039.41,
+        "normals_outward": true,
+        "uv_in_0_1": true,
+        "uv_min": [
+          0.02,
+          0.04
+        ],
+        "uv_max": [
+          0.9508,
+          0.9516
+        ],
+        "uv_degenerate_tris": 0,
+        "weights_max_sum_err": 0.0,
+        "weights_bad_bones": 0,
+        "weights_max_influences": 3,
+        "clearance_min_cm": 0.196,
+        "clearance_median_cm": 2.027,
+        "clearance_max_cm": 5.341,
+        "bbox_cm": {
+          "x": [
+            -18.11,
+            14.3
+          ],
+          "y": [
+            -15.62,
+            15.2
+          ],
+          "z": [
+            75.25,
+            93.51
+          ]
+        },
+        "file": "parts/lod1/combat_belt_and_dropmount_lod1.smd"
+      },
+      "lod2": {
+        "tris": 1668,
+        "verts": 852,
+        "non_manifold_edges": 0,
+        "degenerate_tris": 0,
+        "min_tri_area_cm2": 0.049072,
+        "volume_cm3": 987.78,
+        "normals_outward": true,
+        "uv_in_0_1": true,
+        "uv_min": [
+          0.02,
+          0.04
+        ],
+        "uv_max": [
+          0.9508,
+          0.9416
+        ],
+        "uv_degenerate_tris": 0,
+        "weights_max_sum_err": 0.0,
+        "weights_bad_bones": 0,
+        "weights_max_influences": 3,
+        "clearance_min_cm": 0.174,
+        "clearance_median_cm": 1.918,
+        "clearance_max_cm": 5.311,
+        "bbox_cm": {
+          "x": [
+            -17.85,
+            14.3
+          ],
+          "y": [
+            -15.62,
+            15.2
+          ],
+          "z": [
+            75.25,
+            93.51
+          ]
+        },
+        "file": "parts/lod2/combat_belt_and_dropmount_lod2.smd"
+      }
+    }
+  },
+  "materials": {
+    "combat_belt": {
+      "material": "models/groennerland/combat_gear_v1/combat_belt",
+      "vmt": "combat_belt.vmt",
+      "diffuse_png": "combat_belt.png",
+      "diffuse_vtf": {
+        "file": "combat_belt.vtf",
+        "w": 512,
+        "h": 512,
+        "mip_levels": 10,
+        "flags": "0x0"
+      },
+      "normal_png": "combat_belt_normal.png",
+      "normal_vtf": {
+        "file": "combat_belt_normal.vtf",
+        "w": 512,
+        "h": 512,
+        "mip_levels": 10,
+        "flags": "0x80"
+      }
+    },
+    "lower_unload_strap": {
+      "material": "models/groennerland/combat_gear_v1/lower_unload_strap",
+      "vmt": "lower_unload_strap.vmt",
+      "diffuse_png": "lower_unload_strap.png",
+      "diffuse_vtf": {
+        "file": "lower_unload_strap.vtf",
+        "w": 512,
+        "h": 512,
+        "mip_levels": 10,
+        "flags": "0x0"
+      },
+      "normal_png": "lower_unload_strap_normal.png",
+      "normal_vtf": {
+        "file": "lower_unload_strap_normal.vtf",
+        "w": 512,
+        "h": 512,
+        "mip_levels": 10,
+        "flags": "0x80"
+      }
+    },
+    "combat_drop_mount": {
+      "material": "models/groennerland/combat_gear_v1/combat_drop_mount",
+      "vmt": "combat_drop_mount.vmt",
+      "diffuse_png": "combat_drop_mount.png",
+      "diffuse_vtf": {
+        "file": "combat_drop_mount.vtf",
+        "w": 512,
+        "h": 512,
+        "mip_levels": 10,
+        "flags": "0x0"
+      },
+      "normal_png": "combat_drop_mount_normal.png",
+      "normal_vtf": {
+        "file": "combat_drop_mount_normal.vtf",
+        "w": 512,
+        "h": 512,
+        "mip_levels": 10,
+        "flags": "0x80"
+      }
+    }
+  },
+  "geometry_decisions": {
+    "preserved_front_pouches": {
+      "front_pouch_right": {
+        "source_comps": [
+          3,
+          5,
+          8
+        ],
+        "tris": 208,
+        "rigid_translation_cm": [
+          -0.34,
+          -0.566,
+          0.0
+        ],
+        "rigid_translation_mm": 6.6
+      },
+      "front_pouch_left": {
+        "source_comps": [
+          4,
+          6,
+          9
+        ],
+        "tris": 208,
+        "rigid_translation_cm": [
+          0.139,
+          -0.208,
+          0.0
+        ],
+        "rigid_translation_mm": 2.5
+      }
+    },
+    "lower_unload_strap": {
+      "z_center_cm": 79.55,
+      "height_cm": 5.2,
+      "thick_cm": 0.9,
+      "gap_cm": 0.72,
+      "buckle_front_angle_deg": -90.0,
+      "keeper_angles_deg": [
+        -45.0,
+        45.0,
+        90.0
+      ]
+    },
+    "holster_drop_mount": {
+      "belt_loop_angles_deg": [
+        162.0,
+        -162.0
+      ],
+      "belt_loops_closed": true,
+      "drop_from_belt_center_cm": 14.8,
+      "z_belt_center_cm": 90.25,
+      "z_shroud_bottom_cm": 75.45,
+      "z_holster_retention_cm": 76.85,
+      "r_shroud_upper_in_cm": 15.19,
+      "r_shroud_lower_in_cm": 14.94
+    }
+  }
+}

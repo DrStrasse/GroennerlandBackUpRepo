@@ -1,0 +1,249 @@
+{
+ "batch3_qc": {
+  "commander_pm.qc": {
+   "modelname": "Arty/Resident Evil Requiem/Characters/Umbrella Security Service/Commander/Commander_PM.mdl",
+   "have_studio": [
+    "USS_Commander_Arm.smd",
+    "USS_Commander_Body.smd",
+    "USS_Commander_Body_Carrier.smd",
+    "USS_Commander_Body_Magazines.smd",
+    "USS_Commander_Body_Phone.smd",
+    "USS_Commander_Body_Pouches.smd",
+    "USS_Commander_Body_Radio.smd",
+    "USS_Commander_Glove.smd",
+    "USS_Commander_head.smd"
+   ],
+   "missing_studio": [
+    "USS_Glove_R.smd",
+    "USS_Lowerbody.smd",
+    "USS_Lowerbody_Chemlights.smd",
+    "USS_Lowerbody_Handgun.smd",
+    "USS_Lowerbody_Holster.smd",
+    "USS_Lowerbody_Magazines.smd",
+    "USS_Lowerbody_Tourniquets.smd"
+   ],
+   "have_anim": [],
+   "missing_anim": [
+    {
+     "name": "ragdoll",
+     "kind": "$sequence",
+     "smd": "commander_pm_anims/ragdoll.smd"
+    }
+   ],
+   "have_coll": [
+    "commander_pm_physics.smd"
+   ],
+   "missing_coll": [],
+   "have_vrd": [
+    "commander_pm.vrd"
+   ],
+   "missing_vrd": [],
+   "compilable_standalone": false
+  },
+  "darth_vader.qc": {
+   "modelname": "player/darth_vader.mdl",
+   "have_studio": [
+    "Vader.smd"
+   ],
+   "missing_studio": [],
+   "have_anim": [],
+   "missing_anim": [
+    {
+     "name": "ragdoll",
+     "kind": "$sequence",
+     "smd": "darth_vader_anims/ragdoll.smd"
+    }
+   ],
+   "have_coll": [
+    "darth_vader_physics.smd"
+   ],
+   "missing_coll": [],
+   "have_vrd": [
+    "darth_vader.vrd"
+   ],
+   "missing_vrd": [],
+   "compilable_standalone": false
+  },
+  "deathtrooper.qc": {
+   "modelname": "DeathTrooper.mdl",
+   "have_studio": [
+    "Ammo_Pouch.smd",
+    "Gloves.smd",
+    "Helmet.smd",
+    "Neuro-Saav Macromotion Monitor.smd",
+    "Vest.smd",
+    "armor.smd",
+    "belt.smd",
+    "pauldron.smd",
+    "suit.smd"
+   ],
+   "missing_studio": [],
+   "have_anim": [],
+   "missing_anim": [
+    {
+     "name": "a_proportions_corrective_animation",
+     "kind": "$animation",
+     "smd": "deathtrooper_anims/a_proportions_corrective_animation.smd"
+    },
+    {
+     "name": "a_proportions",
+     "kind": "$animation",
+     "smd": "deathtrooper_anims/a_proportions.smd"
+    },
+    {
+     "name": "reference",
+     "kind": "$sequence",
+     "smd": "deathtrooper_anims/reference.smd"
+    },
+    {
+     "name": "ragdoll",
+     "kind": "$sequence",
+     "smd": "deathtrooper_anims/ragdoll.smd"
+    }
+   ],
+   "have_coll": [
+    "deathtrooper_physics.smd"
+   ],
+   "missing_coll": [],
+   "have_vrd": [],
+   "missing_vrd": [],
+   "compilable_standalone": false
+  },
+  "grunt_ragdoll.qc": {
+   "modelname": "Arty/Resident Evil Requiem/Characters/The Connections/Umbrella Security Service/Elite/Grunt_Ragdoll.mdl",
+   "have_studio": [],
+   "missing_studio": [
+    "USS_Elite_Body.smd",
+    "USS_Elite_Body_Carrier.smd",
+    "USS_Elite_Body_Magazines.smd",
+    "USS_Elite_Body_Phone.smd",
+    "USS_Elite_Body_Pouches.smd",
+    "USS_Elite_Body_Radio.smd",
+    "USS_Elite_Gloves.smd",
+    "USS_Elite_Head.smd",
+    "USS_Elite_Head_Chimera.smd",
+    "USS_Elite_Head_Chimera_Mount.smd",
+    "USS_Elite_Head_Chimera_Wire.smd",
+    "USS_Elite_Hose.smd",
+    "USS_Elite_Pack.smd",
+    "USS_Lowerbody.smd",
+    "USS_Lowerbody_Chemlights.smd",
+    "USS_Lowerbody_Handgun.smd",
+    "USS_Lowerbody_Holster.smd",
+    "USS_Lowerbody_Magazines.smd",
+    "USS_Lowerbody_Tourniquets.smd"
+   ],
+   "have_anim": [],
+   "missing_anim": [
+    {
+     "name": "ragdoll",
+     "kind": "$sequence",
+     "smd": "grunt_ragdoll_anims/ragdoll.smd"
+    }
+   ],
+   "have_coll": [
+    "grunt_ragdoll_physics.smd"
+   ],
+   "missing_coll": [],
+   "have_vrd": [
+    "grunt_ragdoll.vrd"
+   ],
+   "missing_vrd": [],
+   "compilable_standalone": false
+  }
+ },
+ "natguard_after_7996fbb": {
+  "natguard_01.qc": {
+   "total_required": 27,
+   "present_in_incoming_natguard_v1": 2,
+   "found_in_root_7996fbb": [
+    "Military_accessories_Gloves.smd",
+    "Military_accessories_Cap.smd",
+    "Military_accessories_Beret_new.smd",
+    "Military_access_Gasmask_BMS.smd",
+    "Military_acces_Glasses01_BMS.smd",
+    "Military_acces_Glasses02_BMS.smd",
+    "Military_accessories_holster.smd"
+   ],
+   "still_missing": [
+    "Military_male_Body.smd",
+    "Military_male_Body_backpack01.smd",
+    "Military_male_Body_backpack02.smd",
+    "Military_male_Body_utility_vest.smd",
+    "Military_male_Body_backpack01_utility_vest.smd",
+    "Military_male_Body_backpack02_utility_vest.smd",
+    "Military_male_Body_vest.smd",
+    "Military_male_Body_backpack01_vest.smd",
+    "Military_male_Body_backpack02_vest.smd",
+    "Military_male_sleeves.smd",
+    "Military_male_rolled_sleeves.smd",
+    "Military_male_Hand.smd",
+    "Militray_acces_Helmet01_Head_BMS.smd",
+    "Militray_acces_Helmet01_GogglesU_Head_BMS.smd",
+    "Militray_acces_Helmet01_GogglesD_Head_BMS.smd",
+    "Militray_acces_Helmet02_Head_BMS.smd",
+    "Militray_acces_Helmet02_GogglesU_Head_BMS.smd",
+    "Militray_acces_Helmet02_GogglesD_Head_BMS.smd"
+   ]
+  },
+  "natguard_02.qc": {
+   "total_required": 27,
+   "present_in_incoming_natguard_v1": 2,
+   "found_in_root_7996fbb": [
+    "Military_accessories_Gloves.smd",
+    "Military_accessories_Cap.smd",
+    "Military_accessories_Beret_new.smd",
+    "Military_access_Gasmask_Skimask.smd",
+    "Military_acces_Glasses01_Skimask.smd",
+    "Military_acces_Glasses02_Skimask.smd",
+    "Military_accessories_holster.smd"
+   ],
+   "still_missing": [
+    "Military_male_Body.smd",
+    "Military_male_Body_backpack01.smd",
+    "Military_male_Body_backpack02.smd",
+    "Military_male_Body_utility_vest.smd",
+    "Military_male_Body_backpack01_utility_vest.smd",
+    "Military_male_Body_backpack02_utility_vest.smd",
+    "Military_male_Body_vest.smd",
+    "Military_male_Body_backpack01_vest.smd",
+    "Military_male_Body_backpack02_vest.smd",
+    "Military_male_sleeves.smd",
+    "Military_male_rolled_sleeves.smd",
+    "Military_male_Hand.smd",
+    "Militray_acces_Helmet01_Head_Skimask.smd",
+    "Militray_acces_Helmet01_GogglesU_Head_Skimask.smd",
+    "Militray_acces_Helmet01_GogglesD_Head_Skimask.smd",
+    "Militray_acces_Helmet02_Head_Skimask.smd",
+    "Militray_acces_Helmet02_GogglesU_Head_Skimask.smd",
+    "Militray_acces_Helmet02_GogglesD_Head_Skimask.smd"
+   ]
+  },
+  "natguard_mopp_01.qc": {
+   "total_required": 7,
+   "present_in_incoming_natguard_v1": 2,
+   "found_in_root_7996fbb": [
+    "Military_accessories_Gloves.smd",
+    "Military_accessories_holster.smd"
+   ],
+   "still_missing": [
+    "Military_male_Body_Mopp.smd",
+    "Militray_Body_Mopp_acces_Helmet01.smd",
+    "Militray_Body_Mopp_acces_Helmet02.smd"
+   ]
+  },
+  "natguard_mopp_01_od.qc": {
+   "total_required": 7,
+   "present_in_incoming_natguard_v1": 2,
+   "found_in_root_7996fbb": [
+    "Military_accessories_Gloves.smd",
+    "Military_accessories_holster.smd"
+   ],
+   "still_missing": [
+    "Military_male_Body_Mopp.smd",
+    "Militray_Body_Mopp_acces_Helmet01.smd",
+    "Militray_Body_Mopp_acces_Helmet02.smd"
+   ]
+  }
+ }
+}

@@ -1,0 +1,6290 @@
+{
+ "commits": {
+  "1d2647f": {
+   "hash": "1d2647f15fc9d485e3d9fdec49657048873eb253",
+   "date": "2026-12-25 14:00:52 +0300",
+   "subject": "Add files via upload",
+   "files": [
+    "EQ_BUTTPAD_01.smd",
+    "EQ_GASBAG_01_6B5.smd",
+    "EQ_RADIO_01_6B5.smd",
+    "EQ_VOG25BAG_01_6B5.smd",
+    "cloth_sleeves_6b5_a3.vrd"
+   ]
+  },
+  "08a858e": {
+   "hash": "08a858e6ef5cfc25f87ffccf8884187e03abc45d",
+   "date": "2026-12-25 14:01:29 +0300",
+   "subject": "Add files via upload",
+   "files": [
+    "PATCH_KGB_01.smd",
+    "TORSO_6B5_01.smd",
+    "TORSO_LEATHERJACKET_02.smd",
+    "TORSO_M88COLLAR_02.smd",
+    "TORSO_SLEEVE_M88_01.smd",
+    "TORSO_SLEEVE_M88_02.smd",
+    "TORSO_SLEEVE_M88_03.smd"
+   ]
+  },
+  "33ef8b5": {
+   "hash": "33ef8b5be2a45737c8ced1b7d34df6e4ffbe6319",
+   "date": "2026-12-25 14:05:57 +0300",
+   "subject": "Add files via upload",
+   "files": [
+    "Ammo_Pouch.smd",
+    "Gloves.smd",
+    "Helmet.smd",
+    "Neuro-Saav Macromotion Monitor.smd",
+    "Vest.smd",
+    "armor.smd",
+    "belt.smd",
+    "deathtrooper.qc",
+    "deathtrooper_physics.smd",
+    "pauldron.smd",
+    "suit.smd"
+   ]
+  },
+  "83a8b9b": {
+   "hash": "83a8b9bf5865a8b8724a4c36462ff9b35ddc41b9",
+   "date": "2026-12-25 14:06:24 +0300",
+   "subject": "Add files via upload",
+   "files": [
+    "Vader.smd",
+    "darth_vader.qc",
+    "darth_vader.vrd",
+    "darth_vader_physics.smd"
+   ]
+  },
+  "dac3749": {
+   "hash": "dac3749bee50dad5ce024ed6107736117e912e5a",
+   "date": "2026-12-25 14:08:59 +0300",
+   "subject": "Add files via upload",
+   "files": [
+    "commander_pm.qc",
+    "commander_pm.vrd",
+    "commander_pm_physics.smd",
+    "grunt_ragdoll.qc",
+    "grunt_ragdoll.vrd",
+    "grunt_ragdoll_physics.smd"
+   ]
+  },
+  "aa742ab": {
+   "hash": "aa742ab9c354ae187b62de330c751c3f4fec9020",
+   "date": "2026-12-25 14:11:05 +0300",
+   "subject": "Add files via upload",
+   "files": [
+    "USS_Commander_Arm.smd",
+    "USS_Commander_Body.smd",
+    "USS_Commander_Body_Carrier.smd",
+    "USS_Commander_Body_Magazines.smd",
+    "USS_Commander_Body_Phone.smd"
+   ]
+  },
+  "f677701": {
+   "hash": "f677701fb7422ed9d4218ddb599c3a7cba2e748a",
+   "date": "2026-12-25 14:12:41 +0300",
+   "subject": "Add files via upload",
+   "files": [
+    "USS_Commander_Body_Pouches.smd",
+    "USS_Commander_Body_Radio.smd",
+    "USS_Commander_Glove.smd",
+    "USS_Commander_head.smd"
+   ]
+  }
+ },
+ "smds": {
+  "Ammo_Pouch.smd": {
+   "kind": "mesh",
+   "tris": 2028,
+   "verts": 6084,
+   "bones": 54,
+   "used_bones": 1,
+   "root_bones": [
+    "ValveBiped.Bip01_Pelvis"
+   ],
+   "non_valvebiped_bones": [],
+   "bone_names": [
+    "ValveBiped.Bip01_Pelvis",
+    "ValveBiped.Bip01_L_Thigh",
+    "ValveBiped.Bip01_L_Calf",
+    "ValveBiped.Bip01_L_Foot",
+    "ValveBiped.Bip01_R_Thigh",
+    "ValveBiped.Bip01_R_Calf",
+    "ValveBiped.Bip01_R_Foot",
+    "ValveBiped.Bip01_Spine",
+    "ValveBiped.Bip01_Spine1",
+    "ValveBiped.Bip01_Spine2",
+    "ValveBiped.Bip01_Spine4",
+    "ValveBiped.Bip01_Neck1",
+    "ValveBiped.Bip01_Head1",
+    "ValveBiped.forward",
+    "ValveBiped.Bip01_L_Clavicle",
+    "ValveBiped.Bip01_L_UpperArm",
+    "ValveBiped.Bip01_L_Forearm",
+    "ValveBiped.Bip01_L_Hand",
+    "ValveBiped.Anim_Attachment_LH",
+    "ValveBiped.Bip01_R_Clavicle",
+    "ValveBiped.Bip01_R_UpperArm",
+    "ValveBiped.Bip01_R_Forearm",
+    "ValveBiped.Bip01_R_Hand",
+    "ValveBiped.Anim_Attachment_RH",
+    "ValveBiped.Bip01_L_Toe0",
+    "ValveBiped.Bip01_R_Toe0",
+    "ValveBiped.Bip01_L_Finger2",
+    "ValveBiped.Bip01_L_Finger21",
+    "ValveBiped.Bip01_L_Finger22",
+    "ValveBiped.Bip01_L_Finger1",
+    "ValveBiped.Bip01_L_Finger11",
+    "ValveBiped.Bip01_L_Finger12",
+    "ValveBiped.Bip01_L_Finger0",
+    "ValveBiped.Bip01_L_Finger01",
+    "ValveBiped.Bip01_L_Finger4",
+    "ValveBiped.Bip01_L_Finger41",
+    "ValveBiped.Bip01_L_Finger42",
+    "ValveBiped.Bip01_L_Finger3",
+    "ValveBiped.Bip01_L_Finger31",
+    "ValveBiped.Bip01_L_Finger32",
+    "ValveBiped.Bip01_R_Finger2",
+    "ValveBiped.Bip01_R_Finger21",
+    "ValveBiped.Bip01_R_Finger22",
+    "ValveBiped.Bip01_R_Finger1",
+    "ValveBiped.Bip01_R_Finger11",
+    "ValveBiped.Bip01_R_Finger12",
+    "ValveBiped.Bip01_R_Finger0",
+    "ValveBiped.Bip01_R_Finger01",
+    "ValveBiped.Bip01_R_Finger4",
+    "ValveBiped.Bip01_R_Finger41",
+    "ValveBiped.Bip01_R_Finger42",
+    "ValveBiped.Bip01_R_Finger3",
+    "ValveBiped.Bip01_R_Finger31",
+    "ValveBiped.Bip01_R_Finger32"
+   ],
+   "used_bone_names": [
+    "ValveBiped.Bip01_Spine2"
+   ],
+   "materials": [
+    "Body",
+    "Body_Metal"
+   ],
+   "bbox_min_cm": [
+    2.64,
+    -15.15,
+    99.05
+   ],
+   "bbox_max_cm": [
+    16.47,
+    -4.02,
+    118.55
+   ],
+   "dims_cm": [
+    13.83,
+    11.13,
+    19.5
+   ],
+   "degenerate_tris": 0,
+   "non_manifold_edges_welded": 84,
+   "size_bytes": 590177,
+   "sha256": "f437e3ed193b9cc391e4a6b36dbe604ca9a32ce45f827f5781af9782e4c1b7ae",
+   "error": null,
+   "commit": "33ef8b5"
+  },
+  "EQ_BUTTPAD_01.smd": {
+   "kind": "mesh",
+   "tris": 1781,
+   "verts": 5343,
+   "bones": 86,
+   "used_bones": 4,
+   "root_bones": [
+    "ValveBiped.Bip01_Pelvis"
+   ],
+   "non_valvebiped_bones": [
+    "j_helmet_01",
+    "j_chinstrap_01",
+    "j_back_01",
+    "j_groin_01",
+    "j_buttpad_01",
+    "j_bagleft_01",
+    "j_gasbag_01",
+    "j_chinstrap_01r",
+    "j_chinstrap_02r",
+    "j_chinstrap_01l",
+    "j_chinstrap_02l"
+   ],
+   "bone_names": [
+    "ValveBiped.Bip01_Pelvis",
+    "ValveBiped.Bip01_Spine1",
+    "ValveBiped.Bip01_Spine2",
+    "ValveBiped.Bip01_Spine4",
+    "ValveBiped.Bip01_Neck1",
+    "ValveBiped.Bip01_Head1",
+    "ValveBiped.Bip01_Spine4_PROC",
+    "ValveBiped.Bip01_Pelvis_PROC",
+    "ValveBiped.Bip01_L_Thigh",
+    "ValveBiped.Bip01_L_Hip",
+    "ValveBiped.Bip01_R_Thigh",
+    "ValveBiped.Bip01_R_Hip",
+    "ValveBiped.Bip01_Spine1_PROC",
+    "ValveBiped.Bip01_Spine2_PROC",
+    "ValveBiped.Bip01_R_Clavicle",
+    "ValveBiped.Bip01_R_Trapezius_PROC",
+    "ValveBiped.Bip01_R_UpperArm",
+    "ValveBiped.Bip01_R_Forearm",
+    "ValveBiped.Bip01_R_Elbow_PROC",
+    "ValveBiped.Bip01_R_Shoulder_PROC",
+    "ValveBiped.Bip01_L_Clavicle",
+    "ValveBiped.Bip01_L_Trapezius_PROC",
+    "ValveBiped.Bip01_L_UpperArm",
+    "ValveBiped.Bip01_L_Forearm",
+    "ValveBiped.Bip01_L_Wrist",
+    "ValveBiped.Bip01_L_Elbow_PROC",
+    "ValveBiped.Bip01_L_Shoulder_PROC",
+    "ValveBiped.Bip01_Neck1_PROC",
+    "ValveBiped.Bip01_R_Ulna",
+    "ValveBiped.Bip01_R_Hand",
+    "ValveBiped.Bip01_R_Finger3",
+    "ValveBiped.Bip01_R_Finger31",
+    "ValveBiped.Bip01_R_Finger32",
+    "ValveBiped.Bip01_R_Finger4",
+    "ValveBiped.Bip01_R_Finger41",
+    "ValveBiped.Bip01_R_Finger42",
+    "ValveBiped.Bip01_R_Finger1",
+    "ValveBiped.Bip01_R_Finger11",
+    "ValveBiped.Bip01_R_Finger12",
+    "ValveBiped.Bip01_R_Finger0",
+    "ValveBiped.Bip01_R_Finger01",
+    "ValveBiped.Bip01_R_Finger02",
+    "ValveBiped.Bip01_R_Finger2",
+    "ValveBiped.Bip01_R_Finger21",
+    "ValveBiped.Bip01_R_Finger22",
+    "ValveBiped.Bip01_R_Wrist",
+    "ValveBiped.Bip01_L_Ulna",
+    "ValveBiped.Bip01_L_Hand",
+    "ValveBiped.Bip01_L_Finger3",
+    "ValveBiped.Bip01_L_Finger31",
+    "ValveBiped.Bip01_L_Finger32",
+    "ValveBiped.Bip01_L_Finger4",
+    "ValveBiped.Bip01_L_Finger41",
+    "ValveBiped.Bip01_L_Finger42",
+    "ValveBiped.Bip01_L_Finger1",
+    "ValveBiped.Bip01_L_Finger11",
+    "ValveBiped.Bip01_L_Finger12",
+    "ValveBiped.Bip01_L_Finger0",
+    "ValveBiped.Bip01_L_Finger01",
+    "ValveBiped.Bip01_L_Finger02",
+    "ValveBiped.Bip01_L_Finger2",
+    "ValveBiped.Bip01_L_Finger21",
+    "ValveBiped.Bip01_L_Finger22",
+    "ValveBiped.Bip01_L_Calf",
+    "ValveBiped.Bip01_L_Foot",
+    "ValveBiped.Bip01_L_Knee",
+    "ValveBiped.Bip01_L_Shin",
+    "ValveBiped.Bip01_R_Calf",
+    "ValveBiped.Bip01_R_Foot",
+    "ValveBiped.Bip01_R_Knee",
+    "ValveBiped.Bip01_R_Shin",
+    "ValveBiped.Bip01_L_Toe0",
+    "ValveBiped.Bip01_R_Toe0",
+    "j_helmet_01",
+    "j_chinstrap_01",
+    "j_back_01",
+    "j_groin_01",
+    "j_buttpad_01",
+    "j_bagleft_01",
+    "j_gasbag_01",
+    "j_chinstrap_01r",
+    "j_chinstrap_02r",
+    "j_chinstrap_01l",
+    "j_chinstrap_02l",
+    "ValveBiped.Bip01_R_Bicep",
+    "ValveBiped.Bip01_L_Bicep"
+   ],
+   "used_bone_names": [
+    "ValveBiped.Bip01_Pelvis_PROC",
+    "ValveBiped.Bip01_Spine1_PROC",
+    "ValveBiped.Bip01_Spine2_PROC",
+    "j_buttpad_01"
+   ],
+   "materials": [
+    "T_RU_BUTTPAD_01"
+   ],
+   "bbox_min_cm": [
+    -13.31,
+    9.16,
+    57.37
+   ],
+   "bbox_max_cm": [
+    13.32,
+    16.32,
+    86.37
+   ],
+   "dims_cm": [
+    26.63,
+    7.16,
+    29.01
+   ],
+   "degenerate_tris": 0,
+   "non_manifold_edges_welded": 107,
+   "size_bytes": 581960,
+   "sha256": "7150af819e6215c0bb32d12ccb1a0b5b9df90f489c3c97ffb1addb800920ab03",
+   "error": null,
+   "commit": "1d2647f"
+  },
+  "EQ_GASBAG_01_6B5.smd": {
+   "kind": "mesh",
+   "tris": 3878,
+   "verts": 11634,
+   "bones": 86,
+   "used_bones": 6,
+   "root_bones": [
+    "ValveBiped.Bip01_Pelvis"
+   ],
+   "non_valvebiped_bones": [
+    "j_helmet_01",
+    "j_chinstrap_01",
+    "j_back_01",
+    "j_groin_01",
+    "j_buttpad_01",
+    "j_bagleft_01",
+    "j_gasbag_01",
+    "j_chinstrap_01r",
+    "j_chinstrap_02r",
+    "j_chinstrap_01l",
+    "j_chinstrap_02l"
+   ],
+   "bone_names": [
+    "ValveBiped.Bip01_Pelvis",
+    "ValveBiped.Bip01_Spine1",
+    "ValveBiped.Bip01_Spine2",
+    "ValveBiped.Bip01_Spine4",
+    "ValveBiped.Bip01_Neck1",
+    "ValveBiped.Bip01_Head1",
+    "ValveBiped.Bip01_Spine4_PROC",
+    "ValveBiped.Bip01_Pelvis_PROC",
+    "ValveBiped.Bip01_L_Thigh",
+    "ValveBiped.Bip01_L_Hip",
+    "ValveBiped.Bip01_R_Thigh",
+    "ValveBiped.Bip01_R_Hip",
+    "ValveBiped.Bip01_Spine1_PROC",
+    "ValveBiped.Bip01_Spine2_PROC",
+    "ValveBiped.Bip01_R_Clavicle",
+    "ValveBiped.Bip01_R_Trapezius_PROC",
+    "ValveBiped.Bip01_R_UpperArm",
+    "ValveBiped.Bip01_R_Forearm",
+    "ValveBiped.Bip01_R_Elbow_PROC",
+    "ValveBiped.Bip01_R_Shoulder_PROC",
+    "ValveBiped.Bip01_L_Clavicle",
+    "ValveBiped.Bip01_L_Trapezius_PROC",
+    "ValveBiped.Bip01_L_UpperArm",
+    "ValveBiped.Bip01_L_Forearm",
+    "ValveBiped.Bip01_L_Wrist",
+    "ValveBiped.Bip01_L_Elbow_PROC",
+    "ValveBiped.Bip01_L_Shoulder_PROC",
+    "ValveBiped.Bip01_Neck1_PROC",
+    "ValveBiped.Bip01_R_Ulna",
+    "ValveBiped.Bip01_R_Hand",
+    "ValveBiped.Bip01_R_Finger3",
+    "ValveBiped.Bip01_R_Finger31",
+    "ValveBiped.Bip01_R_Finger32",
+    "ValveBiped.Bip01_R_Finger4",
+    "ValveBiped.Bip01_R_Finger41",
+    "ValveBiped.Bip01_R_Finger42",
+    "ValveBiped.Bip01_R_Finger1",
+    "ValveBiped.Bip01_R_Finger11",
+    "ValveBiped.Bip01_R_Finger12",
+    "ValveBiped.Bip01_R_Finger0",
+    "ValveBiped.Bip01_R_Finger01",
+    "ValveBiped.Bip01_R_Finger02",
+    "ValveBiped.Bip01_R_Finger2",
+    "ValveBiped.Bip01_R_Finger21",
+    "ValveBiped.Bip01_R_Finger22",
+    "ValveBiped.Bip01_R_Wrist",
+    "ValveBiped.Bip01_L_Ulna",
+    "ValveBiped.Bip01_L_Hand",
+    "ValveBiped.Bip01_L_Finger3",
+    "ValveBiped.Bip01_L_Finger31",
+    "ValveBiped.Bip01_L_Finger32",
+    "ValveBiped.Bip01_L_Finger4",
+    "ValveBiped.Bip01_L_Finger41",
+    "ValveBiped.Bip01_L_Finger42",
+    "ValveBiped.Bip01_L_Finger1",
+    "ValveBiped.Bip01_L_Finger11",
+    "ValveBiped.Bip01_L_Finger12",
+    "ValveBiped.Bip01_L_Finger0",
+    "ValveBiped.Bip01_L_Finger01",
+    "ValveBiped.Bip01_L_Finger02",
+    "ValveBiped.Bip01_L_Finger2",
+    "ValveBiped.Bip01_L_Finger21",
+    "ValveBiped.Bip01_L_Finger22",
+    "ValveBiped.Bip01_L_Calf",
+    "ValveBiped.Bip01_L_Foot",
+    "ValveBiped.Bip01_L_Knee",
+    "ValveBiped.Bip01_L_Shin",
+    "ValveBiped.Bip01_R_Calf",
+    "ValveBiped.Bip01_R_Foot",
+    "ValveBiped.Bip01_R_Knee",
+    "ValveBiped.Bip01_R_Shin",
+    "ValveBiped.Bip01_L_Toe0",
+    "ValveBiped.Bip01_R_Toe0",
+    "j_helmet_01",
+    "j_chinstrap_01",
+    "j_back_01",
+    "j_groin_01",
+    "j_buttpad_01",
+    "j_bagleft_01",
+    "j_gasbag_01",
+    "j_chinstrap_01r",
+    "j_chinstrap_02r",
+    "j_chinstrap_01l",
+    "j_chinstrap_02l",
+    "ValveBiped.Bip01_R_Bicep",
+    "ValveBiped.Bip01_L_Bicep"
+   ],
+   "used_bone_names": [
+    "ValveBiped.Bip01_L_Trapezius_PROC",
+    "ValveBiped.Bip01_Pelvis_PROC",
+    "ValveBiped.Bip01_Spine1_PROC",
+    "ValveBiped.Bip01_Spine2_PROC",
+    "ValveBiped.Bip01_Spine4_PROC",
+    "j_gasbag_01"
+   ],
+   "materials": [
+    "T_RU_GASBAG_01",
+    "T_RU_VOG25_BAG_01"
+   ],
+   "bbox_min_cm": [
+    -26.24,
+    -12.29,
+    59.09
+   ],
+   "bbox_max_cm": [
+    10.15,
+    24.22,
+    118.47
+   ],
+   "dims_cm": [
+    36.39,
+    36.51,
+    59.38
+   ],
+   "degenerate_tris": 0,
+   "non_manifold_edges_welded": 0,
+   "size_bytes": 1257528,
+   "sha256": "c7364ffc2b501646ddb5006bc704cb356c6233fb5b25f971188c40a1dee74476",
+   "error": null,
+   "commit": "1d2647f"
+  },
+  "EQ_RADIO_01_6B5.smd": {
+   "kind": "mesh",
+   "tris": 1930,
+   "verts": 5790,
+   "bones": 86,
+   "used_bones": 5,
+   "root_bones": [
+    "ValveBiped.Bip01_Pelvis"
+   ],
+   "non_valvebiped_bones": [
+    "j_helmet_01",
+    "j_chinstrap_01",
+    "j_back_01",
+    "j_groin_01",
+    "j_buttpad_01",
+    "j_bagleft_01",
+    "j_gasbag_01",
+    "j_chinstrap_01r",
+    "j_chinstrap_02r",
+    "j_chinstrap_01l",
+    "j_chinstrap_02l"
+   ],
+   "bone_names": [
+    "ValveBiped.Bip01_Pelvis",
+    "ValveBiped.Bip01_Spine1",
+    "ValveBiped.Bip01_Spine2",
+    "ValveBiped.Bip01_Spine4",
+    "ValveBiped.Bip01_Neck1",
+    "ValveBiped.Bip01_Head1",
+    "ValveBiped.Bip01_Spine4_PROC",
+    "ValveBiped.Bip01_Pelvis_PROC",
+    "ValveBiped.Bip01_L_Thigh",
+    "ValveBiped.Bip01_L_Hip",
+    "ValveBiped.Bip01_R_Thigh",
+    "ValveBiped.Bip01_R_Hip",
+    "ValveBiped.Bip01_Spine1_PROC",
+    "ValveBiped.Bip01_Spine2_PROC",
+    "ValveBiped.Bip01_R_Clavicle",
+    "ValveBiped.Bip01_R_Trapezius_PROC",
+    "ValveBiped.Bip01_R_UpperArm",
+    "ValveBiped.Bip01_R_Forearm",
+    "ValveBiped.Bip01_R_Elbow_PROC",
+    "ValveBiped.Bip01_R_Shoulder_PROC",
+    "ValveBiped.Bip01_L_Clavicle",
+    "ValveBiped.Bip01_L_Trapezius_PROC",
+    "ValveBiped.Bip01_L_UpperArm",
+    "ValveBiped.Bip01_L_Forearm",
+    "ValveBiped.Bip01_L_Wrist",
+    "ValveBiped.Bip01_L_Elbow_PROC",
+    "ValveBiped.Bip01_L_Shoulder_PROC",
+    "ValveBiped.Bip01_Neck1_PROC",
+    "ValveBiped.Bip01_R_Ulna",
+    "ValveBiped.Bip01_R_Hand",
+    "ValveBiped.Bip01_R_Finger3",
+    "ValveBiped.Bip01_R_Finger31",
+    "ValveBiped.Bip01_R_Finger32",
+    "ValveBiped.Bip01_R_Finger4",
+    "ValveBiped.Bip01_R_Finger41",
+    "ValveBiped.Bip01_R_Finger42",
+    "ValveBiped.Bip01_R_Finger1",
+    "ValveBiped.Bip01_R_Finger11",
+    "ValveBiped.Bip01_R_Finger12",
+    "ValveBiped.Bip01_R_Finger0",
+    "ValveBiped.Bip01_R_Finger01",
+    "ValveBiped.Bip01_R_Finger02",
+    "ValveBiped.Bip01_R_Finger2",
+    "ValveBiped.Bip01_R_Finger21",
+    "ValveBiped.Bip01_R_Finger22",
+    "ValveBiped.Bip01_R_Wrist",
+    "ValveBiped.Bip01_L_Ulna",
+    "ValveBiped.Bip01_L_Hand",
+    "ValveBiped.Bip01_L_Finger3",
+    "ValveBiped.Bip01_L_Finger31",
+    "ValveBiped.Bip01_L_Finger32",
+    "ValveBiped.Bip01_L_Finger4",
+    "ValveBiped.Bip01_L_Finger41",
+    "ValveBiped.Bip01_L_Finger42",
+    "ValveBiped.Bip01_L_Finger1",
+    "ValveBiped.Bip01_L_Finger11",
+    "ValveBiped.Bip01_L_Finger12",
+    "ValveBiped.Bip01_L_Finger0",
+    "ValveBiped.Bip01_L_Finger01",
+    "ValveBiped.Bip01_L_Finger02",
+    "ValveBiped.Bip01_L_Finger2",
+    "ValveBiped.Bip01_L_Finger21",
+    "ValveBiped.Bip01_L_Finger22",
+    "ValveBiped.Bip01_L_Calf",
+    "ValveBiped.Bip01_L_Foot",
+    "ValveBiped.Bip01_L_Knee",
+    "ValveBiped.Bip01_L_Shin",
+    "ValveBiped.Bip01_R_Calf",
+    "ValveBiped.Bip01_R_Foot",
+    "ValveBiped.Bip01_R_Knee",
+    "ValveBiped.Bip01_R_Shin",
+    "ValveBiped.Bip01_L_Toe0",
+    "ValveBiped.Bip01_R_Toe0",
+    "j_helmet_01",
+    "j_chinstrap_01",
+    "j_back_01",
+    "j_groin_01",
+    "j_buttpad_01",
+    "j_bagleft_01",
+    "j_gasbag_01",
+    "j_chinstrap_01r",
+    "j_chinstrap_02r",
+    "j_chinstrap_01l",
+    "j_chinstrap_02l",
+    "ValveBiped.Bip01_R_Bicep",
+    "ValveBiped.Bip01_L_Bicep"
+   ],
+   "used_bone_names": [
+    "ValveBiped.Bip01_Head1",
+    "ValveBiped.Bip01_L_Shoulder_PROC",
+    "ValveBiped.Bip01_L_Trapezius_PROC",
+    "ValveBiped.Bip01_Neck1_PROC",
+    "ValveBiped.Bip01_Spine4_PROC"
+   ],
+   "materials": [
+    "T_RU_RADIO_EQUIP_01"
+   ],
+   "bbox_min_cm": [
+    -1.37,
+    -10.56,
+    105.13
+   ],
+   "bbox_max_cm": [
+    15.03,
+    6.67,
+    127.35
+   ],
+   "dims_cm": [
+    16.4,
+    17.23,
+    22.21
+   ],
+   "degenerate_tris": 0,
+   "non_manifold_edges_welded": 66,
+   "size_bytes": 621631,
+   "sha256": "549f74850e8f2fbb56bbd978c2bdfa0a22e31cf40307cd91e997fbed0707484e",
+   "error": null,
+   "commit": "1d2647f"
+  },
+  "EQ_VOG25BAG_01_6B5.smd": {
+   "kind": "mesh",
+   "tris": 3645,
+   "verts": 10935,
+   "bones": 86,
+   "used_bones": 7,
+   "root_bones": [
+    "ValveBiped.Bip01_Pelvis"
+   ],
+   "non_valvebiped_bones": [
+    "j_helmet_01",
+    "j_chinstrap_01",
+    "j_back_01",
+    "j_groin_01",
+    "j_buttpad_01",
+    "j_bagleft_01",
+    "j_gasbag_01",
+    "j_chinstrap_01r",
+    "j_chinstrap_02r",
+    "j_chinstrap_01l",
+    "j_chinstrap_02l"
+   ],
+   "bone_names": [
+    "ValveBiped.Bip01_Pelvis",
+    "ValveBiped.Bip01_Spine1",
+    "ValveBiped.Bip01_Spine2",
+    "ValveBiped.Bip01_Spine4",
+    "ValveBiped.Bip01_Neck1",
+    "ValveBiped.Bip01_Head1",
+    "ValveBiped.Bip01_Spine4_PROC",
+    "ValveBiped.Bip01_Pelvis_PROC",
+    "ValveBiped.Bip01_L_Thigh",
+    "ValveBiped.Bip01_L_Hip",
+    "ValveBiped.Bip01_R_Thigh",
+    "ValveBiped.Bip01_R_Hip",
+    "ValveBiped.Bip01_Spine1_PROC",
+    "ValveBiped.Bip01_Spine2_PROC",
+    "ValveBiped.Bip01_R_Clavicle",
+    "ValveBiped.Bip01_R_Trapezius_PROC",
+    "ValveBiped.Bip01_R_UpperArm",
+    "ValveBiped.Bip01_R_Forearm",
+    "ValveBiped.Bip01_R_Elbow_PROC",
+    "ValveBiped.Bip01_R_Shoulder_PROC",
+    "ValveBiped.Bip01_L_Clavicle",
+    "ValveBiped.Bip01_L_Trapezius_PROC",
+    "ValveBiped.Bip01_L_UpperArm",
+    "ValveBiped.Bip01_L_Forearm",
+    "ValveBiped.Bip01_L_Wrist",
+    "ValveBiped.Bip01_L_Elbow_PROC",
+    "ValveBiped.Bip01_L_Shoulder_PROC",
+    "ValveBiped.Bip01_Neck1_PROC",
+    "ValveBiped.Bip01_R_Ulna",
+    "ValveBiped.Bip01_R_Hand",
+    "ValveBiped.Bip01_R_Finger3",
+    "ValveBiped.Bip01_R_Finger31",
+    "ValveBiped.Bip01_R_Finger32",
+    "ValveBiped.Bip01_R_Finger4",
+    "ValveBiped.Bip01_R_Finger41",
+    "ValveBiped.Bip01_R_Finger42",
+    "ValveBiped.Bip01_R_Finger1",
+    "ValveBiped.Bip01_R_Finger11",
+    "ValveBiped.Bip01_R_Finger12",
+    "ValveBiped.Bip01_R_Finger0",
+    "ValveBiped.Bip01_R_Finger01",
+    "ValveBiped.Bip01_R_Finger02",
+    "ValveBiped.Bip01_R_Finger2",
+    "ValveBiped.Bip01_R_Finger21",
+    "ValveBiped.Bip01_R_Finger22",
+    "ValveBiped.Bip01_R_Wrist",
+    "ValveBiped.Bip01_L_Ulna",
+    "ValveBiped.Bip01_L_Hand",
+    "ValveBiped.Bip01_L_Finger3",
+    "ValveBiped.Bip01_L_Finger31",
+    "ValveBiped.Bip01_L_Finger32",
+    "ValveBiped.Bip01_L_Finger4",
+    "ValveBiped.Bip01_L_Finger41",
+    "ValveBiped.Bip01_L_Finger42",
+    "ValveBiped.Bip01_L_Finger1",
+    "ValveBiped.Bip01_L_Finger11",
+    "ValveBiped.Bip01_L_Finger12",
+    "ValveBiped.Bip01_L_Finger0",
+    "ValveBiped.Bip01_L_Finger01",
+    "ValveBiped.Bip01_L_Finger02",
+    "ValveBiped.Bip01_L_Finger2",
+    "ValveBiped.Bip01_L_Finger21",
+    "ValveBiped.Bip01_L_Finger22",
+    "ValveBiped.Bip01_L_Calf",
+    "ValveBiped.Bip01_L_Foot",
+    "ValveBiped.Bip01_L_Knee",
+    "ValveBiped.Bip01_L_Shin",
+    "ValveBiped.Bip01_R_Calf",
+    "ValveBiped.Bip01_R_Foot",
+    "ValveBiped.Bip01_R_Knee",
+    "ValveBiped.Bip01_R_Shin",
+    "ValveBiped.Bip01_L_Toe0",
+    "ValveBiped.Bip01_R_Toe0",
+    "j_helmet_01",
+    "j_chinstrap_01",
+    "j_back_01",
+    "j_groin_01",
+    "j_buttpad_01",
+    "j_bagleft_01",
+    "j_gasbag_01",
+    "j_chinstrap_01r",
+    "j_chinstrap_02r",
+    "j_chinstrap_01l",
+    "j_chinstrap_02l",
+    "ValveBiped.Bip01_R_Bicep",
+    "ValveBiped.Bip01_L_Bicep"
+   ],
+   "used_bone_names": [
+    "ValveBiped.Bip01_R_Shoulder_PROC",
+    "ValveBiped.Bip01_R_Trapezius_PROC",
+    "ValveBiped.Bip01_R_UpperArm",
+    "ValveBiped.Bip01_Spine1_PROC",
+    "ValveBiped.Bip01_Spine2_PROC",
+    "ValveBiped.Bip01_Spine4_PROC",
+    "j_bagleft_01"
+   ],
+   "materials": [
+    "T_RU_VOG25_BAG_01",
+    "T_RU_VOG25_SHELL_01"
+   ],
+   "bbox_min_cm": [
+    -10.13,
+    -11.31,
+    67.77
+   ],
+   "bbox_max_cm": [
+    21.64,
+    21.64,
+    118.02
+   ],
+   "dims_cm": [
+    31.77,
+    32.96,
+    50.25
+   ],
+   "degenerate_tris": 0,
+   "non_manifold_edges_welded": 129,
+   "size_bytes": 1198663,
+   "sha256": "a0875cb7b678dc611fd1ba466b00587c7cfe51f12702f7089d9c3236edae4092",
+   "error": null,
+   "commit": "1d2647f"
+  },
+  "Gloves.smd": {
+   "kind": "mesh",
+   "tris": 6890,
+   "verts": 20670,
+   "bones": 54,
+   "used_bones": 32,
+   "root_bones": [
+    "ValveBiped.Bip01_Pelvis"
+   ],
+   "non_valvebiped_bones": [],
+   "bone_names": [
+    "ValveBiped.Bip01_Pelvis",
+    "ValveBiped.Bip01_L_Thigh",
+    "ValveBiped.Bip01_L_Calf",
+    "ValveBiped.Bip01_L_Foot",
+    "ValveBiped.Bip01_R_Thigh",
+    "ValveBiped.Bip01_R_Calf",
+    "ValveBiped.Bip01_R_Foot",
+    "ValveBiped.Bip01_Spine",
+    "ValveBiped.Bip01_Spine1",
+    "ValveBiped.Bip01_Spine2",
+    "ValveBiped.Bip01_Spine4",
+    "ValveBiped.Bip01_Neck1",
+    "ValveBiped.Bip01_Head1",
+    "ValveBiped.forward",
+    "ValveBiped.Bip01_L_Clavicle",
+    "ValveBiped.Bip01_L_UpperArm",
+    "ValveBiped.Bip01_L_Forearm",
+    "ValveBiped.Bip01_L_Hand",
+    "ValveBiped.Anim_Attachment_LH",
+    "ValveBiped.Bip01_R_Clavicle",
+    "ValveBiped.Bip01_R_UpperArm",
+    "ValveBiped.Bip01_R_Forearm",
+    "ValveBiped.Bip01_R_Hand",
+    "ValveBiped.Anim_Attachment_RH",
+    "ValveBiped.Bip01_L_Toe0",
+    "ValveBiped.Bip01_R_Toe0",
+    "ValveBiped.Bip01_L_Finger2",
+    "ValveBiped.Bip01_L_Finger21",
+    "ValveBiped.Bip01_L_Finger22",
+    "ValveBiped.Bip01_L_Finger1",
+    "ValveBiped.Bip01_L_Finger11",
+    "ValveBiped.Bip01_L_Finger12",
+    "ValveBiped.Bip01_L_Finger0",
+    "ValveBiped.Bip01_L_Finger01",
+    "ValveBiped.Bip01_L_Finger4",
+    "ValveBiped.Bip01_L_Finger41",
+    "ValveBiped.Bip01_L_Finger42",
+    "ValveBiped.Bip01_L_Finger3",
+    "ValveBiped.Bip01_L_Finger31",
+    "ValveBiped.Bip01_L_Finger32",
+    "ValveBiped.Bip01_R_Finger2",
+    "ValveBiped.Bip01_R_Finger21",
+    "ValveBiped.Bip01_R_Finger22",
+    "ValveBiped.Bip01_R_Finger1",
+    "ValveBiped.Bip01_R_Finger11",
+    "ValveBiped.Bip01_R_Finger12",
+    "ValveBiped.Bip01_R_Finger0",
+    "ValveBiped.Bip01_R_Finger01",
+    "ValveBiped.Bip01_R_Finger4",
+    "ValveBiped.Bip01_R_Finger41",
+    "ValveBiped.Bip01_R_Finger42",
+    "ValveBiped.Bip01_R_Finger3",
+    "ValveBiped.Bip01_R_Finger31",
+    "ValveBiped.Bip01_R_Finger32"
+   ],
+   "used_bone_names": [
+    "ValveBiped.Bip01_L_Finger0",
+    "ValveBiped.Bip01_L_Finger01",
+    "ValveBiped.Bip01_L_Finger1",
+    "ValveBiped.Bip01_L_Finger11",
+    "ValveBiped.Bip01_L_Finger12",
+    "ValveBiped.Bip01_L_Finger2",
+    "ValveBiped.Bip01_L_Finger21",
+    "ValveBiped.Bip01_L_Finger22",
+    "ValveBiped.Bip01_L_Finger3",
+    "ValveBiped.Bip01_L_Finger31",
+    "ValveBiped.Bip01_L_Finger32",
+    "ValveBiped.Bip01_L_Finger4",
+    "ValveBiped.Bip01_L_Finger41",
+    "ValveBiped.Bip01_L_Finger42",
+    "ValveBiped.Bip01_L_Forearm",
+    "ValveBiped.Bip01_L_Hand",
+    "ValveBiped.Bip01_R_Finger0",
+    "ValveBiped.Bip01_R_Finger01",
+    "ValveBiped.Bip01_R_Finger1",
+    "ValveBiped.Bip01_R_Finger11",
+    "ValveBiped.Bip01_R_Finger12",
+    "ValveBiped.Bip01_R_Finger2",
+    "ValveBiped.Bip01_R_Finger21",
+    "ValveBiped.Bip01_R_Finger22",
+    "ValveBiped.Bip01_R_Finger3",
+    "ValveBiped.Bip01_R_Finger31",
+    "ValveBiped.Bip01_R_Finger32",
+    "ValveBiped.Bip01_R_Finger4",
+    "ValveBiped.Bip01_R_Finger41",
+    "ValveBiped.Bip01_R_Finger42",
+    "ValveBiped.Bip01_R_Forearm",
+    "ValveBiped.Bip01_R_Hand"
+   ],
+   "materials": [
+    "Gloves"
+   ],
+   "bbox_min_cm": [
+    -44.63,
+    -27.14,
+    75.42
+   ],
+   "bbox_max_cm": [
+    44.63,
+    -12.6,
+    90.11
+   ],
+   "dims_cm": [
+    89.25,
+    14.54,
+    14.69
+   ],
+   "degenerate_tris": 0,
+   "non_manifold_edges_welded": 6,
+   "size_bytes": 2205265,
+   "sha256": "8cafc4d2c8b2f2e8f8abe6aa01c5b852d08e893ec7262b17914664ef4ae81a71",
+   "error": null,
+   "commit": "33ef8b5"
+  },
+  "Helmet.smd": {
+   "kind": "mesh",
+   "tris": 4482,
+   "verts": 13446,
+   "bones": 54,
+   "used_bones": 4,
+   "root_bones": [
+    "ValveBiped.Bip01_Pelvis"
+   ],
+   "non_valvebiped_bones": [],
+   "bone_names": [
+    "ValveBiped.Bip01_Pelvis",
+    "ValveBiped.Bip01_L_Thigh",
+    "ValveBiped.Bip01_L_Calf",
+    "ValveBiped.Bip01_L_Foot",
+    "ValveBiped.Bip01_R_Thigh",
+    "ValveBiped.Bip01_R_Calf",
+    "ValveBiped.Bip01_R_Foot",
+    "ValveBiped.Bip01_Spine",
+    "ValveBiped.Bip01_Spine1",
+    "ValveBiped.Bip01_Spine2",
+    "ValveBiped.Bip01_Spine4",
+    "ValveBiped.Bip01_Neck1",
+    "ValveBiped.Bip01_Head1",
+    "ValveBiped.forward",
+    "ValveBiped.Bip01_L_Clavicle",
+    "ValveBiped.Bip01_L_UpperArm",
+    "ValveBiped.Bip01_L_Forearm",
+    "ValveBiped.Bip01_L_Hand",
+    "ValveBiped.Anim_Attachment_LH",
+    "ValveBiped.Bip01_R_Clavicle",
+    "ValveBiped.Bip01_R_UpperArm",
+    "ValveBiped.Bip01_R_Forearm",
+    "ValveBiped.Bip01_R_Hand",
+    "ValveBiped.Anim_Attachment_RH",
+    "ValveBiped.Bip01_L_Toe0",
+    "ValveBiped.Bip01_R_Toe0",
+    "ValveBiped.Bip01_L_Finger2",
+    "ValveBiped.Bip01_L_Finger21",
+    "ValveBiped.Bip01_L_Finger22",
+    "ValveBiped.Bip01_L_Finger1",
+    "ValveBiped.Bip01_L_Finger11",
+    "ValveBiped.Bip01_L_Finger12",
+    "ValveBiped.Bip01_L_Finger0",
+    "ValveBiped.Bip01_L_Finger01",
+    "ValveBiped.Bip01_L_Finger4",
+    "ValveBiped.Bip01_L_Finger41",
+    "ValveBiped.Bip01_L_Finger42",
+    "ValveBiped.Bip01_L_Finger3",
+    "ValveBiped.Bip01_L_Finger31",
+    "ValveBiped.Bip01_L_Finger32",
+    "ValveBiped.Bip01_R_Finger2",
+    "ValveBiped.Bip01_R_Finger21",
+    "ValveBiped.Bip01_R_Finger22",
+    "ValveBiped.Bip01_R_Finger1",
+    "ValveBiped.Bip01_R_Finger11",
+    "ValveBiped.Bip01_R_Finger12",
+    "ValveBiped.Bip01_R_Finger0",
+    "ValveBiped.Bip01_R_Finger01",
+    "ValveBiped.Bip01_R_Finger4",
+    "ValveBiped.Bip01_R_Finger41",
+    "ValveBiped.Bip01_R_Finger42",
+    "ValveBiped.Bip01_R_Finger3",
+    "ValveBiped.Bip01_R_Finger31",
+    "ValveBiped.Bip01_R_Finger32"
+   ],
+   "used_bone_names": [
+    "ValveBiped.Bip01_Head1",
+    "ValveBiped.Bip01_Neck1",
+    "ValveBiped.Bip01_Spine2",
+    "ValveBiped.Bip01_Spine4"
+   ],
+   "materials": [
+    "Helmet",
+    "Helmet_Metal"
+   ],
+   "bbox_min_cm": [
+    -9.18,
+    -14.6,
+    118.67
+   ],
+   "bbox_max_cm": [
+    8.71,
+    7.56,
+    140.14
+   ],
+   "dims_cm": [
+    17.89,
+    22.16,
+    21.47
+   ],
+   "degenerate_tris": 0,
+   "non_manifold_edges_welded": 388,
+   "size_bytes": 1341529,
+   "sha256": "e33f46831190f0dd76185cf983d7dddbd7ac8ba56490069d6f2591c8bf2e2014",
+   "error": null,
+   "commit": "33ef8b5"
+  },
+  "Neuro-Saav Macromotion Monitor.smd": {
+   "kind": "mesh",
+   "tris": 2471,
+   "verts": 7413,
+   "bones": 54,
+   "used_bones": 1,
+   "root_bones": [
+    "ValveBiped.Bip01_Pelvis"
+   ],
+   "non_valvebiped_bones": [],
+   "bone_names": [
+    "ValveBiped.Bip01_Pelvis",
+    "ValveBiped.Bip01_L_Thigh",
+    "ValveBiped.Bip01_L_Calf",
+    "ValveBiped.Bip01_L_Foot",
+    "ValveBiped.Bip01_R_Thigh",
+    "ValveBiped.Bip01_R_Calf",
+    "ValveBiped.Bip01_R_Foot",
+    "ValveBiped.Bip01_Spine",
+    "ValveBiped.Bip01_Spine1",
+    "ValveBiped.Bip01_Spine2",
+    "ValveBiped.Bip01_Spine4",
+    "ValveBiped.Bip01_Neck1",
+    "ValveBiped.Bip01_Head1",
+    "ValveBiped.forward",
+    "ValveBiped.Bip01_L_Clavicle",
+    "ValveBiped.Bip01_L_UpperArm",
+    "ValveBiped.Bip01_L_Forearm",
+    "ValveBiped.Bip01_L_Hand",
+    "ValveBiped.Anim_Attachment_LH",
+    "ValveBiped.Bip01_R_Clavicle",
+    "ValveBiped.Bip01_R_UpperArm",
+    "ValveBiped.Bip01_R_Forearm",
+    "ValveBiped.Bip01_R_Hand",
+    "ValveBiped.Anim_Attachment_RH",
+    "ValveBiped.Bip01_L_Toe0",
+    "ValveBiped.Bip01_R_Toe0",
+    "ValveBiped.Bip01_L_Finger2",
+    "ValveBiped.Bip01_L_Finger21",
+    "ValveBiped.Bip01_L_Finger22",
+    "ValveBiped.Bip01_L_Finger1",
+    "ValveBiped.Bip01_L_Finger11",
+    "ValveBiped.Bip01_L_Finger12",
+    "ValveBiped.Bip01_L_Finger0",
+    "ValveBiped.Bip01_L_Finger01",
+    "ValveBiped.Bip01_L_Finger4",
+    "ValveBiped.Bip01_L_Finger41",
+    "ValveBiped.Bip01_L_Finger42",
+    "ValveBiped.Bip01_L_Finger3",
+    "ValveBiped.Bip01_L_Finger31",
+    "ValveBiped.Bip01_L_Finger32",
+    "ValveBiped.Bip01_R_Finger2",
+    "ValveBiped.Bip01_R_Finger21",
+    "ValveBiped.Bip01_R_Finger22",
+    "ValveBiped.Bip01_R_Finger1",
+    "ValveBiped.Bip01_R_Finger11",
+    "ValveBiped.Bip01_R_Finger12",
+    "ValveBiped.Bip01_R_Finger0",
+    "ValveBiped.Bip01_R_Finger01",
+    "ValveBiped.Bip01_R_Finger4",
+    "ValveBiped.Bip01_R_Finger41",
+    "ValveBiped.Bip01_R_Finger42",
+    "ValveBiped.Bip01_R_Finger3",
+    "ValveBiped.Bip01_R_Finger31",
+    "ValveBiped.Bip01_R_Finger32"
+   ],
+   "used_bone_names": [
+    "ValveBiped.Bip01_Head1"
+   ],
+   "materials": [
+    "NSM"
+   ],
+   "bbox_min_cm": [
+    6.91,
+    -9.36,
+    128.65
+   ],
+   "bbox_max_cm": [
+    9.24,
+    2.04,
+    133.06
+   ],
+   "dims_cm": [
+    2.33,
+    11.4,
+    4.41
+   ],
+   "degenerate_tris": 0,
+   "non_manifold_edges_welded": 27,
+   "size_bytes": 722452,
+   "sha256": "1949ea41a46061360c24fe1cb7f4039ed3d0ef2f2d6aa0f28d3f31712e9d4f43",
+   "error": null,
+   "commit": "33ef8b5"
+  },
+  "PATCH_KGB_01.smd": {
+   "kind": "mesh",
+   "tris": 168,
+   "verts": 504,
+   "bones": 86,
+   "used_bones": 3,
+   "root_bones": [
+    "ValveBiped.Bip01_Pelvis"
+   ],
+   "non_valvebiped_bones": [
+    "j_helmet_01",
+    "j_chinstrap_01",
+    "j_back_01",
+    "j_groin_01",
+    "j_buttpad_01",
+    "j_bagleft_01",
+    "j_gasbag_01",
+    "j_chinstrap_01r",
+    "j_chinstrap_02r",
+    "j_chinstrap_01l",
+    "j_chinstrap_02l"
+   ],
+   "bone_names": [
+    "ValveBiped.Bip01_Pelvis",
+    "ValveBiped.Bip01_Spine1",
+    "ValveBiped.Bip01_Spine2",
+    "ValveBiped.Bip01_Spine4",
+    "ValveBiped.Bip01_Neck1",
+    "ValveBiped.Bip01_Head1",
+    "ValveBiped.Bip01_Spine4_PROC",
+    "ValveBiped.Bip01_Pelvis_PROC",
+    "ValveBiped.Bip01_L_Thigh",
+    "ValveBiped.Bip01_L_Hip",
+    "ValveBiped.Bip01_R_Thigh",
+    "ValveBiped.Bip01_R_Hip",
+    "ValveBiped.Bip01_Spine1_PROC",
+    "ValveBiped.Bip01_Spine2_PROC",
+    "ValveBiped.Bip01_R_Clavicle",
+    "ValveBiped.Bip01_R_Trapezius_PROC",
+    "ValveBiped.Bip01_R_UpperArm",
+    "ValveBiped.Bip01_R_Forearm",
+    "ValveBiped.Bip01_R_Elbow_PROC",
+    "ValveBiped.Bip01_R_Shoulder_PROC",
+    "ValveBiped.Bip01_L_Clavicle",
+    "ValveBiped.Bip01_L_Trapezius_PROC",
+    "ValveBiped.Bip01_L_UpperArm",
+    "ValveBiped.Bip01_L_Forearm",
+    "ValveBiped.Bip01_L_Wrist",
+    "ValveBiped.Bip01_L_Elbow_PROC",
+    "ValveBiped.Bip01_L_Shoulder_PROC",
+    "ValveBiped.Bip01_Neck1_PROC",
+    "ValveBiped.Bip01_R_Ulna",
+    "ValveBiped.Bip01_R_Hand",
+    "ValveBiped.Bip01_R_Finger3",
+    "ValveBiped.Bip01_R_Finger31",
+    "ValveBiped.Bip01_R_Finger32",
+    "ValveBiped.Bip01_R_Finger4",
+    "ValveBiped.Bip01_R_Finger41",
+    "ValveBiped.Bip01_R_Finger42",
+    "ValveBiped.Bip01_R_Finger1",
+    "ValveBiped.Bip01_R_Finger11",
+    "ValveBiped.Bip01_R_Finger12",
+    "ValveBiped.Bip01_R_Finger0",
+    "ValveBiped.Bip01_R_Finger01",
+    "ValveBiped.Bip01_R_Finger02",
+    "ValveBiped.Bip01_R_Finger2",
+    "ValveBiped.Bip01_R_Finger21",
+    "ValveBiped.Bip01_R_Finger22",
+    "ValveBiped.Bip01_R_Wrist",
+    "ValveBiped.Bip01_L_Ulna",
+    "ValveBiped.Bip01_L_Hand",
+    "ValveBiped.Bip01_L_Finger3",
+    "ValveBiped.Bip01_L_Finger31",
+    "ValveBiped.Bip01_L_Finger32",
+    "ValveBiped.Bip01_L_Finger4",
+    "ValveBiped.Bip01_L_Finger41",
+    "ValveBiped.Bip01_L_Finger42",
+    "ValveBiped.Bip01_L_Finger1",
+    "ValveBiped.Bip01_L_Finger11",
+    "ValveBiped.Bip01_L_Finger12",
+    "ValveBiped.Bip01_L_Finger0",
+    "ValveBiped.Bip01_L_Finger01",
+    "ValveBiped.Bip01_L_Finger02",
+    "ValveBiped.Bip01_L_Finger2",
+    "ValveBiped.Bip01_L_Finger21",
+    "ValveBiped.Bip01_L_Finger22",
+    "ValveBiped.Bip01_L_Calf",
+    "ValveBiped.Bip01_L_Foot",
+    "ValveBiped.Bip01_L_Knee",
+    "ValveBiped.Bip01_L_Shin",
+    "ValveBiped.Bip01_R_Calf",
+    "ValveBiped.Bip01_R_Foot",
+    "ValveBiped.Bip01_R_Knee",
+    "ValveBiped.Bip01_R_Shin",
+    "ValveBiped.Bip01_L_Toe0",
+    "ValveBiped.Bip01_R_Toe0",
+    "j_helmet_01",
+    "j_chinstrap_01",
+    "j_back_01",
+    "j_groin_01",
+    "j_buttpad_01",
+    "j_bagleft_01",
+    "j_gasbag_01",
+    "j_chinstrap_01r",
+    "j_chinstrap_02r",
+    "j_chinstrap_01l",
+    "j_chinstrap_02l",
+    "ValveBiped.Bip01_R_Bicep",
+    "ValveBiped.Bip01_L_Bicep"
+   ],
+   "used_bone_names": [
+    "ValveBiped.Bip01_L_Forearm",
+    "ValveBiped.Bip01_L_Shoulder_PROC",
+    "ValveBiped.Bip01_L_UpperArm"
+   ],
+   "materials": [
+    "T_RU_KGB_PATCH_01"
+   ],
+   "bbox_min_cm": [
+    24.39,
+    -0.87,
+    100.36
+   ],
+   "bbox_max_cm": [
+    29.2,
+    5.09,
+    105.2
+   ],
+   "dims_cm": [
+    4.81,
+    5.97,
+    4.84
+   ],
+   "degenerate_tris": 0,
+   "non_manifold_edges_welded": 0,
+   "size_bytes": 67300,
+   "sha256": "4ee866f92030e901d7cec729d03eed3ce5209f5f148c3856dd6c69dc0c398f68",
+   "error": null,
+   "commit": "08a858e"
+  },
+  "TORSO_6B5_01.smd": {
+   "kind": "mesh",
+   "tris": 15938,
+   "verts": 47814,
+   "bones": 86,
+   "used_bones": 12,
+   "root_bones": [
+    "ValveBiped.Bip01_Pelvis"
+   ],
+   "non_valvebiped_bones": [
+    "j_helmet_01",
+    "j_chinstrap_01",
+    "j_back_01",
+    "j_groin_01",
+    "j_buttpad_01",
+    "j_bagleft_01",
+    "j_gasbag_01",
+    "j_chinstrap_01r",
+    "j_chinstrap_02r",
+    "j_chinstrap_01l",
+    "j_chinstrap_02l"
+   ],
+   "bone_names": [
+    "ValveBiped.Bip01_Pelvis",
+    "ValveBiped.Bip01_Spine1",
+    "ValveBiped.Bip01_Spine2",
+    "ValveBiped.Bip01_Spine4",
+    "ValveBiped.Bip01_Neck1",
+    "ValveBiped.Bip01_Head1",
+    "ValveBiped.Bip01_Spine4_PROC",
+    "ValveBiped.Bip01_Pelvis_PROC",
+    "ValveBiped.Bip01_L_Thigh",
+    "ValveBiped.Bip01_L_Hip",
+    "ValveBiped.Bip01_R_Thigh",
+    "ValveBiped.Bip01_R_Hip",
+    "ValveBiped.Bip01_Spine1_PROC",
+    "ValveBiped.Bip01_Spine2_PROC",
+    "ValveBiped.Bip01_R_Clavicle",
+    "ValveBiped.Bip01_R_Trapezius_PROC",
+    "ValveBiped.Bip01_R_UpperArm",
+    "ValveBiped.Bip01_R_Forearm",
+    "ValveBiped.Bip01_R_Elbow_PROC",
+    "ValveBiped.Bip01_R_Shoulder_PROC",
+    "ValveBiped.Bip01_L_Clavicle",
+    "ValveBiped.Bip01_L_Trapezius_PROC",
+    "ValveBiped.Bip01_L_UpperArm",
+    "ValveBiped.Bip01_L_Forearm",
+    "ValveBiped.Bip01_L_Wrist",
+    "ValveBiped.Bip01_L_Elbow_PROC",
+    "ValveBiped.Bip01_L_Shoulder_PROC",
+    "ValveBiped.Bip01_Neck1_PROC",
+    "ValveBiped.Bip01_R_Ulna",
+    "ValveBiped.Bip01_R_Hand",
+    "ValveBiped.Bip01_R_Finger3",
+    "ValveBiped.Bip01_R_Finger31",
+    "ValveBiped.Bip01_R_Finger32",
+    "ValveBiped.Bip01_R_Finger4",
+    "ValveBiped.Bip01_R_Finger41",
+    "ValveBiped.Bip01_R_Finger42",
+    "ValveBiped.Bip01_R_Finger1",
+    "ValveBiped.Bip01_R_Finger11",
+    "ValveBiped.Bip01_R_Finger12",
+    "ValveBiped.Bip01_R_Finger0",
+    "ValveBiped.Bip01_R_Finger01",
+    "ValveBiped.Bip01_R_Finger02",
+    "ValveBiped.Bip01_R_Finger2",
+    "ValveBiped.Bip01_R_Finger21",
+    "ValveBiped.Bip01_R_Finger22",
+    "ValveBiped.Bip01_R_Wrist",
+    "ValveBiped.Bip01_L_Ulna",
+    "ValveBiped.Bip01_L_Hand",
+    "ValveBiped.Bip01_L_Finger3",
+    "ValveBiped.Bip01_L_Finger31",
+    "ValveBiped.Bip01_L_Finger32",
+    "ValveBiped.Bip01_L_Finger4",
+    "ValveBiped.Bip01_L_Finger41",
+    "ValveBiped.Bip01_L_Finger42",
+    "ValveBiped.Bip01_L_Finger1",
+    "ValveBiped.Bip01_L_Finger11",
+    "ValveBiped.Bip01_L_Finger12",
+    "ValveBiped.Bip01_L_Finger0",
+    "ValveBiped.Bip01_L_Finger01",
+    "ValveBiped.Bip01_L_Finger02",
+    "ValveBiped.Bip01_L_Finger2",
+    "ValveBiped.Bip01_L_Finger21",
+    "ValveBiped.Bip01_L_Finger22",
+    "ValveBiped.Bip01_L_Calf",
+    "ValveBiped.Bip01_L_Foot",
+    "ValveBiped.Bip01_L_Knee",
+    "ValveBiped.Bip01_L_Shin",
+    "ValveBiped.Bip01_R_Calf",
+    "ValveBiped.Bip01_R_Foot",
+    "ValveBiped.Bip01_R_Knee",
+    "ValveBiped.Bip01_R_Shin",
+    "ValveBiped.Bip01_L_Toe0",
+    "ValveBiped.Bip01_R_Toe0",
+    "j_helmet_01",
+    "j_chinstrap_01",
+    "j_back_01",
+    "j_groin_01",
+    "j_buttpad_01",
+    "j_bagleft_01",
+    "j_gasbag_01",
+    "j_chinstrap_01r",
+    "j_chinstrap_02r",
+    "j_chinstrap_01l",
+    "j_chinstrap_02l",
+    "ValveBiped.Bip01_R_Bicep",
+    "ValveBiped.Bip01_L_Bicep"
+   ],
+   "used_bone_names": [
+    "ValveBiped.Bip01_L_Shoulder_PROC",
+    "ValveBiped.Bip01_L_Trapezius_PROC",
+    "ValveBiped.Bip01_L_UpperArm",
+    "ValveBiped.Bip01_Neck1_PROC",
+    "ValveBiped.Bip01_Pelvis_PROC",
+    "ValveBiped.Bip01_R_Shoulder_PROC",
+    "ValveBiped.Bip01_R_Trapezius_PROC",
+    "ValveBiped.Bip01_Spine1_PROC",
+    "ValveBiped.Bip01_Spine2_PROC",
+    "ValveBiped.Bip01_Spine4_PROC",
+    "j_back_01",
+    "j_groin_01"
+   ],
+   "materials": [
+    "T_RU_6B5_01",
+    "T_RU_AK_6L20MAG_01",
+    "T_RU_HARNESS_01"
+   ],
+   "bbox_min_cm": [
+    -16.58,
+    -15.64,
+    68.24
+   ],
+   "bbox_max_cm": [
+    15.91,
+    15.72,
+    122.62
+   ],
+   "dims_cm": [
+    32.49,
+    31.36,
+    54.39
+   ],
+   "degenerate_tris": 0,
+   "non_manifold_edges_welded": 348,
+   "size_bytes": 5702991,
+   "sha256": "bace7da218e5f1078d9aef9681926bad5d8585f155c59c6fe6a30b0cfe746558",
+   "error": null,
+   "commit": "08a858e"
+  },
+  "TORSO_LEATHERJACKET_02.smd": {
+   "kind": "mesh",
+   "tris": 3761,
+   "verts": 11283,
+   "bones": 73,
+   "used_bones": 21,
+   "root_bones": [
+    "ValveBiped.Bip01_Pelvis"
+   ],
+   "non_valvebiped_bones": [],
+   "bone_names": [
+    "ValveBiped.Bip01_Pelvis",
+    "ValveBiped.Bip01_Spine1",
+    "ValveBiped.Bip01_Spine2",
+    "ValveBiped.Bip01_Spine4",
+    "ValveBiped.Bip01_Neck1",
+    "ValveBiped.Bip01_Head1",
+    "ValveBiped.Bip01_Spine4_PROC",
+    "ValveBiped.Bip01_Pelvis_PROC",
+    "ValveBiped.Bip01_L_Thigh",
+    "ValveBiped.Bip01_L_Hip",
+    "ValveBiped.Bip01_R_Thigh",
+    "ValveBiped.Bip01_R_Hip",
+    "ValveBiped.Bip01_Spine1_PROC",
+    "ValveBiped.Bip01_Spine2_PROC",
+    "ValveBiped.Bip01_R_Clavicle",
+    "ValveBiped.Bip01_R_Trapezius_PROC",
+    "ValveBiped.Bip01_R_UpperArm",
+    "ValveBiped.Bip01_R_Forearm",
+    "ValveBiped.Bip01_R_Elbow_PROC",
+    "ValveBiped.Bip01_R_Shoulder_PROC",
+    "ValveBiped.Bip01_L_Clavicle",
+    "ValveBiped.Bip01_L_Trapezius_PROC",
+    "ValveBiped.Bip01_L_UpperArm",
+    "ValveBiped.Bip01_L_Forearm",
+    "ValveBiped.Bip01_L_Wrist",
+    "ValveBiped.Bip01_L_Elbow_PROC",
+    "ValveBiped.Bip01_L_Shoulder_PROC",
+    "ValveBiped.Bip01_Neck1_PROC",
+    "ValveBiped.Bip01_R_Ulna",
+    "ValveBiped.Bip01_R_Hand",
+    "ValveBiped.Bip01_R_Finger3",
+    "ValveBiped.Bip01_R_Finger31",
+    "ValveBiped.Bip01_R_Finger32",
+    "ValveBiped.Bip01_R_Finger4",
+    "ValveBiped.Bip01_R_Finger41",
+    "ValveBiped.Bip01_R_Finger42",
+    "ValveBiped.Bip01_R_Finger1",
+    "ValveBiped.Bip01_R_Finger11",
+    "ValveBiped.Bip01_R_Finger12",
+    "ValveBiped.Bip01_R_Finger0",
+    "ValveBiped.Bip01_R_Finger01",
+    "ValveBiped.Bip01_R_Finger02",
+    "ValveBiped.Bip01_R_Finger2",
+    "ValveBiped.Bip01_R_Finger21",
+    "ValveBiped.Bip01_R_Finger22",
+    "ValveBiped.Bip01_R_Wrist",
+    "ValveBiped.Bip01_L_Ulna",
+    "ValveBiped.Bip01_L_Hand",
+    "ValveBiped.Bip01_L_Finger3",
+    "ValveBiped.Bip01_L_Finger31",
+    "ValveBiped.Bip01_L_Finger32",
+    "ValveBiped.Bip01_L_Finger4",
+    "ValveBiped.Bip01_L_Finger41",
+    "ValveBiped.Bip01_L_Finger42",
+    "ValveBiped.Bip01_L_Finger1",
+    "ValveBiped.Bip01_L_Finger11",
+    "ValveBiped.Bip01_L_Finger12",
+    "ValveBiped.Bip01_L_Finger0",
+    "ValveBiped.Bip01_L_Finger01",
+    "ValveBiped.Bip01_L_Finger02",
+    "ValveBiped.Bip01_L_Finger2",
+    "ValveBiped.Bip01_L_Finger21",
+    "ValveBiped.Bip01_L_Finger22",
+    "ValveBiped.Bip01_L_Calf",
+    "ValveBiped.Bip01_L_Foot",
+    "ValveBiped.Bip01_L_Knee",
+    "ValveBiped.Bip01_L_Shin",
+    "ValveBiped.Bip01_R_Calf",
+    "ValveBiped.Bip01_R_Foot",
+    "ValveBiped.Bip01_R_Knee",
+    "ValveBiped.Bip01_R_Shin",
+    "ValveBiped.Bip01_L_Toe0",
+    "ValveBiped.Bip01_R_Toe0"
+   ],
+   "used_bone_names": [
+    "ValveBiped.Bip01_L_Elbow_PROC",
+    "ValveBiped.Bip01_L_Finger01",
+    "ValveBiped.Bip01_L_Forearm",
+    "ValveBiped.Bip01_L_Hand",
+    "ValveBiped.Bip01_L_Shoulder_PROC",
+    "ValveBiped.Bip01_L_Trapezius_PROC",
+    "ValveBiped.Bip01_L_Ulna",
+    "ValveBiped.Bip01_L_UpperArm",
+    "ValveBiped.Bip01_L_Wrist",
+    "ValveBiped.Bip01_Neck1_PROC",
+    "ValveBiped.Bip01_R_Elbow_PROC",
+    "ValveBiped.Bip01_R_Forearm",
+    "ValveBiped.Bip01_R_Hand",
+    "ValveBiped.Bip01_R_Shoulder_PROC",
+    "ValveBiped.Bip01_R_Trapezius_PROC",
+    "ValveBiped.Bip01_R_Ulna",
+    "ValveBiped.Bip01_R_UpperArm",
+    "ValveBiped.Bip01_R_Wrist",
+    "ValveBiped.Bip01_Spine1_PROC",
+    "ValveBiped.Bip01_Spine2_PROC",
+    "ValveBiped.Bip01_Spine4_PROC"
+   ],
+   "materials": [
+    "T_RU_CIV_JACKET_01"
+   ],
+   "bbox_min_cm": [
+    -40.96,
+    -15.19,
+    80.65
+   ],
+   "bbox_max_cm": [
+    39.47,
+    11.22,
+    123.16
+   ],
+   "dims_cm": [
+    80.43,
+    26.41,
+    42.51
+   ],
+   "degenerate_tris": 0,
+   "non_manifold_edges_welded": 121,
+   "size_bytes": 1353863,
+   "sha256": "9bb4e950d400f53d1ad9d4cd4eeee9225b221406fa63e70d9224d33511a1149f",
+   "error": null,
+   "commit": "08a858e"
+  },
+  "TORSO_M88COLLAR_02.smd": {
+   "kind": "mesh",
+   "tris": 1059,
+   "verts": 3177,
+   "bones": 86,
+   "used_bones": 4,
+   "root_bones": [
+    "ValveBiped.Bip01_Pelvis"
+   ],
+   "non_valvebiped_bones": [
+    "j_helmet_01",
+    "j_chinstrap_01",
+    "j_back_01",
+    "j_groin_01",
+    "j_buttpad_01",
+    "j_bagleft_01",
+    "j_gasbag_01",
+    "j_chinstrap_01r",
+    "j_chinstrap_02r",
+    "j_chinstrap_01l",
+    "j_chinstrap_02l"
+   ],
+   "bone_names": [
+    "ValveBiped.Bip01_Pelvis",
+    "ValveBiped.Bip01_Spine1",
+    "ValveBiped.Bip01_Spine2",
+    "ValveBiped.Bip01_Spine4",
+    "ValveBiped.Bip01_Neck1",
+    "ValveBiped.Bip01_Head1",
+    "ValveBiped.Bip01_Spine4_PROC",
+    "ValveBiped.Bip01_Pelvis_PROC",
+    "ValveBiped.Bip01_L_Thigh",
+    "ValveBiped.Bip01_L_Hip",
+    "ValveBiped.Bip01_R_Thigh",
+    "ValveBiped.Bip01_R_Hip",
+    "ValveBiped.Bip01_Spine1_PROC",
+    "ValveBiped.Bip01_Spine2_PROC",
+    "ValveBiped.Bip01_R_Clavicle",
+    "ValveBiped.Bip01_R_Trapezius_PROC",
+    "ValveBiped.Bip01_R_UpperArm",
+    "ValveBiped.Bip01_R_Forearm",
+    "ValveBiped.Bip01_R_Elbow_PROC",
+    "ValveBiped.Bip01_R_Shoulder_PROC",
+    "ValveBiped.Bip01_L_Clavicle",
+    "ValveBiped.Bip01_L_Trapezius_PROC",
+    "ValveBiped.Bip01_L_UpperArm",
+    "ValveBiped.Bip01_L_Forearm",
+    "ValveBiped.Bip01_L_Wrist",
+    "ValveBiped.Bip01_L_Elbow_PROC",
+    "ValveBiped.Bip01_L_Shoulder_PROC",
+    "ValveBiped.Bip01_Neck1_PROC",
+    "ValveBiped.Bip01_R_Ulna",
+    "ValveBiped.Bip01_R_Hand",
+    "ValveBiped.Bip01_R_Finger3",
+    "ValveBiped.Bip01_R_Finger31",
+    "ValveBiped.Bip01_R_Finger32",
+    "ValveBiped.Bip01_R_Finger4",
+    "ValveBiped.Bip01_R_Finger41",
+    "ValveBiped.Bip01_R_Finger42",
+    "ValveBiped.Bip01_R_Finger1",
+    "ValveBiped.Bip01_R_Finger11",
+    "ValveBiped.Bip01_R_Finger12",
+    "ValveBiped.Bip01_R_Finger0",
+    "ValveBiped.Bip01_R_Finger01",
+    "ValveBiped.Bip01_R_Finger02",
+    "ValveBiped.Bip01_R_Finger2",
+    "ValveBiped.Bip01_R_Finger21",
+    "ValveBiped.Bip01_R_Finger22",
+    "ValveBiped.Bip01_R_Wrist",
+    "ValveBiped.Bip01_L_Ulna",
+    "ValveBiped.Bip01_L_Hand",
+    "ValveBiped.Bip01_L_Finger3",
+    "ValveBiped.Bip01_L_Finger31",
+    "ValveBiped.Bip01_L_Finger32",
+    "ValveBiped.Bip01_L_Finger4",
+    "ValveBiped.Bip01_L_Finger41",
+    "ValveBiped.Bip01_L_Finger42",
+    "ValveBiped.Bip01_L_Finger1",
+    "ValveBiped.Bip01_L_Finger11",
+    "ValveBiped.Bip01_L_Finger12",
+    "ValveBiped.Bip01_L_Finger0",
+    "ValveBiped.Bip01_L_Finger01",
+    "ValveBiped.Bip01_L_Finger02",
+    "ValveBiped.Bip01_L_Finger2",
+    "ValveBiped.Bip01_L_Finger21",
+    "ValveBiped.Bip01_L_Finger22",
+    "ValveBiped.Bip01_L_Calf",
+    "ValveBiped.Bip01_L_Foot",
+    "ValveBiped.Bip01_L_Knee",
+    "ValveBiped.Bip01_L_Shin",
+    "ValveBiped.Bip01_R_Calf",
+    "ValveBiped.Bip01_R_Foot",
+    "ValveBiped.Bip01_R_Knee",
+    "ValveBiped.Bip01_R_Shin",
+    "ValveBiped.Bip01_L_Toe0",
+    "ValveBiped.Bip01_R_Toe0",
+    "j_helmet_01",
+    "j_chinstrap_01",
+    "j_back_01",
+    "j_groin_01",
+    "j_buttpad_01",
+    "j_bagleft_01",
+    "j_gasbag_01",
+    "j_chinstrap_01r",
+    "j_chinstrap_02r",
+    "j_chinstrap_01l",
+    "j_chinstrap_02l",
+    "ValveBiped.Bip01_R_Bicep",
+    "ValveBiped.Bip01_L_Bicep"
+   ],
+   "used_bone_names": [
+    "ValveBiped.Bip01_L_Trapezius_PROC",
+    "ValveBiped.Bip01_Neck1_PROC",
+    "ValveBiped.Bip01_R_Trapezius_PROC",
+    "ValveBiped.Bip01_Spine4_PROC"
+   ],
+   "materials": [
+    "T_RU_M88UNIFORM_01"
+   ],
+   "bbox_min_cm": [
+    -7.59,
+    -6.02,
+    108.95
+   ],
+   "bbox_max_cm": [
+    6.77,
+    8.09,
+    122.35
+   ],
+   "dims_cm": [
+    14.36,
+    14.11,
+    13.4
+   ],
+   "degenerate_tris": 0,
+   "non_manifold_edges_welded": 33,
+   "size_bytes": 369050,
+   "sha256": "977c2b3cfa8b6aed549e82b4546918947390e66772cc3896022efba513e4ea66",
+   "error": null,
+   "commit": "08a858e"
+  },
+  "TORSO_SLEEVE_M88_01.smd": {
+   "kind": "mesh",
+   "tris": 4881,
+   "verts": 14643,
+   "bones": 86,
+   "used_bones": 22,
+   "root_bones": [
+    "ValveBiped.Bip01_Pelvis"
+   ],
+   "non_valvebiped_bones": [
+    "j_helmet_01",
+    "j_chinstrap_01",
+    "j_back_01",
+    "j_groin_01",
+    "j_buttpad_01",
+    "j_bagleft_01",
+    "j_gasbag_01",
+    "j_chinstrap_01r",
+    "j_chinstrap_02r",
+    "j_chinstrap_01l",
+    "j_chinstrap_02l"
+   ],
+   "bone_names": [
+    "ValveBiped.Bip01_Pelvis",
+    "ValveBiped.Bip01_Spine1",
+    "ValveBiped.Bip01_Spine2",
+    "ValveBiped.Bip01_Spine4",
+    "ValveBiped.Bip01_Neck1",
+    "ValveBiped.Bip01_Head1",
+    "ValveBiped.Bip01_Spine4_PROC",
+    "ValveBiped.Bip01_Pelvis_PROC",
+    "ValveBiped.Bip01_L_Thigh",
+    "ValveBiped.Bip01_L_Hip",
+    "ValveBiped.Bip01_R_Thigh",
+    "ValveBiped.Bip01_R_Hip",
+    "ValveBiped.Bip01_Spine1_PROC",
+    "ValveBiped.Bip01_Spine2_PROC",
+    "ValveBiped.Bip01_R_Clavicle",
+    "ValveBiped.Bip01_R_Trapezius_PROC",
+    "ValveBiped.Bip01_R_UpperArm",
+    "ValveBiped.Bip01_R_Forearm",
+    "ValveBiped.Bip01_R_Elbow_PROC",
+    "ValveBiped.Bip01_R_Shoulder_PROC",
+    "ValveBiped.Bip01_L_Clavicle",
+    "ValveBiped.Bip01_L_Trapezius_PROC",
+    "ValveBiped.Bip01_L_UpperArm",
+    "ValveBiped.Bip01_L_Forearm",
+    "ValveBiped.Bip01_L_Wrist",
+    "ValveBiped.Bip01_L_Elbow_PROC",
+    "ValveBiped.Bip01_L_Shoulder_PROC",
+    "ValveBiped.Bip01_Neck1_PROC",
+    "ValveBiped.Bip01_R_Ulna",
+    "ValveBiped.Bip01_R_Hand",
+    "ValveBiped.Bip01_R_Finger3",
+    "ValveBiped.Bip01_R_Finger31",
+    "ValveBiped.Bip01_R_Finger32",
+    "ValveBiped.Bip01_R_Finger4",
+    "ValveBiped.Bip01_R_Finger41",
+    "ValveBiped.Bip01_R_Finger42",
+    "ValveBiped.Bip01_R_Finger1",
+    "ValveBiped.Bip01_R_Finger11",
+    "ValveBiped.Bip01_R_Finger12",
+    "ValveBiped.Bip01_R_Finger0",
+    "ValveBiped.Bip01_R_Finger01",
+    "ValveBiped.Bip01_R_Finger02",
+    "ValveBiped.Bip01_R_Finger2",
+    "ValveBiped.Bip01_R_Finger21",
+    "ValveBiped.Bip01_R_Finger22",
+    "ValveBiped.Bip01_R_Wrist",
+    "ValveBiped.Bip01_L_Ulna",
+    "ValveBiped.Bip01_L_Hand",
+    "ValveBiped.Bip01_L_Finger3",
+    "ValveBiped.Bip01_L_Finger31",
+    "ValveBiped.Bip01_L_Finger32",
+    "ValveBiped.Bip01_L_Finger4",
+    "ValveBiped.Bip01_L_Finger41",
+    "ValveBiped.Bip01_L_Finger42",
+    "ValveBiped.Bip01_L_Finger1",
+    "ValveBiped.Bip01_L_Finger11",
+    "ValveBiped.Bip01_L_Finger12",
+    "ValveBiped.Bip01_L_Finger0",
+    "ValveBiped.Bip01_L_Finger01",
+    "ValveBiped.Bip01_L_Finger02",
+    "ValveBiped.Bip01_L_Finger2",
+    "ValveBiped.Bip01_L_Finger21",
+    "ValveBiped.Bip01_L_Finger22",
+    "ValveBiped.Bip01_L_Calf",
+    "ValveBiped.Bip01_L_Foot",
+    "ValveBiped.Bip01_L_Knee",
+    "ValveBiped.Bip01_L_Shin",
+    "ValveBiped.Bip01_R_Calf",
+    "ValveBiped.Bip01_R_Foot",
+    "ValveBiped.Bip01_R_Knee",
+    "ValveBiped.Bip01_R_Shin",
+    "ValveBiped.Bip01_L_Toe0",
+    "ValveBiped.Bip01_R_Toe0",
+    "j_helmet_01",
+    "j_chinstrap_01",
+    "j_back_01",
+    "j_groin_01",
+    "j_buttpad_01",
+    "j_bagleft_01",
+    "j_gasbag_01",
+    "j_chinstrap_01r",
+    "j_chinstrap_02r",
+    "j_chinstrap_01l",
+    "j_chinstrap_02l",
+    "ValveBiped.Bip01_R_Bicep",
+    "ValveBiped.Bip01_L_Bicep"
+   ],
+   "used_bone_names": [
+    "ValveBiped.Bip01_L_Elbow_PROC",
+    "ValveBiped.Bip01_L_Finger01",
+    "ValveBiped.Bip01_L_Forearm",
+    "ValveBiped.Bip01_L_Hand",
+    "ValveBiped.Bip01_L_Shoulder_PROC",
+    "ValveBiped.Bip01_L_Trapezius_PROC",
+    "ValveBiped.Bip01_L_Ulna",
+    "ValveBiped.Bip01_L_UpperArm",
+    "ValveBiped.Bip01_L_Wrist",
+    "ValveBiped.Bip01_Neck1_PROC",
+    "ValveBiped.Bip01_Pelvis_PROC",
+    "ValveBiped.Bip01_R_Elbow_PROC",
+    "ValveBiped.Bip01_R_Forearm",
+    "ValveBiped.Bip01_R_Hand",
+    "ValveBiped.Bip01_R_Shoulder_PROC",
+    "ValveBiped.Bip01_R_Trapezius_PROC",
+    "ValveBiped.Bip01_R_Ulna",
+    "ValveBiped.Bip01_R_UpperArm",
+    "ValveBiped.Bip01_R_Wrist",
+    "ValveBiped.Bip01_Spine1_PROC",
+    "ValveBiped.Bip01_Spine2_PROC",
+    "ValveBiped.Bip01_Spine4_PROC"
+   ],
+   "materials": [
+    "T_RU_M88UNIFORM_01"
+   ],
+   "bbox_min_cm": [
+    -39.99,
+    -14.75,
+    82.58
+   ],
+   "bbox_max_cm": [
+    40.03,
+    12.26,
+    116.59
+   ],
+   "dims_cm": [
+    80.02,
+    27.01,
+    34.01
+   ],
+   "degenerate_tris": 0,
+   "non_manifold_edges_welded": 121,
+   "size_bytes": 1755527,
+   "sha256": "09852e70930271dd2b2f24a86bd3c048b6913c6870571fad1a46508285b457b3",
+   "error": null,
+   "commit": "08a858e"
+  },
+  "TORSO_SLEEVE_M88_02.smd": {
+   "kind": "mesh",
+   "tris": 4881,
+   "verts": 14643,
+   "bones": 86,
+   "used_bones": 22,
+   "root_bones": [
+    "ValveBiped.Bip01_Pelvis"
+   ],
+   "non_valvebiped_bones": [
+    "j_helmet_01",
+    "j_chinstrap_01",
+    "j_back_01",
+    "j_groin_01",
+    "j_buttpad_01",
+    "j_bagleft_01",
+    "j_gasbag_01",
+    "j_chinstrap_01r",
+    "j_chinstrap_02r",
+    "j_chinstrap_01l",
+    "j_chinstrap_02l"
+   ],
+   "bone_names": [
+    "ValveBiped.Bip01_Pelvis",
+    "ValveBiped.Bip01_Spine1",
+    "ValveBiped.Bip01_Spine2",
+    "ValveBiped.Bip01_Spine4",
+    "ValveBiped.Bip01_Neck1",
+    "ValveBiped.Bip01_Head1",
+    "ValveBiped.Bip01_Spine4_PROC",
+    "ValveBiped.Bip01_Pelvis_PROC",
+    "ValveBiped.Bip01_L_Thigh",
+    "ValveBiped.Bip01_L_Hip",
+    "ValveBiped.Bip01_R_Thigh",
+    "ValveBiped.Bip01_R_Hip",
+    "ValveBiped.Bip01_Spine1_PROC",
+    "ValveBiped.Bip01_Spine2_PROC",
+    "ValveBiped.Bip01_R_Clavicle",
+    "ValveBiped.Bip01_R_Trapezius_PROC",
+    "ValveBiped.Bip01_R_UpperArm",
+    "ValveBiped.Bip01_R_Forearm",
+    "ValveBiped.Bip01_R_Elbow_PROC",
+    "ValveBiped.Bip01_R_Shoulder_PROC",
+    "ValveBiped.Bip01_L_Clavicle",
+    "ValveBiped.Bip01_L_Trapezius_PROC",
+    "ValveBiped.Bip01_L_UpperArm",
+    "ValveBiped.Bip01_L_Forearm",
+    "ValveBiped.Bip01_L_Wrist",
+    "ValveBiped.Bip01_L_Elbow_PROC",
+    "ValveBiped.Bip01_L_Shoulder_PROC",
+    "ValveBiped.Bip01_Neck1_PROC",
+    "ValveBiped.Bip01_R_Ulna",
+    "ValveBiped.Bip01_R_Hand",
+    "ValveBiped.Bip01_R_Finger3",
+    "ValveBiped.Bip01_R_Finger31",
+    "ValveBiped.Bip01_R_Finger32",
+    "ValveBiped.Bip01_R_Finger4",
+    "ValveBiped.Bip01_R_Finger41",
+    "ValveBiped.Bip01_R_Finger42",
+    "ValveBiped.Bip01_R_Finger1",
+    "ValveBiped.Bip01_R_Finger11",
+    "ValveBiped.Bip01_R_Finger12",
+    "ValveBiped.Bip01_R_Finger0",
+    "ValveBiped.Bip01_R_Finger01",
+    "ValveBiped.Bip01_R_Finger02",
+    "ValveBiped.Bip01_R_Finger2",
+    "ValveBiped.Bip01_R_Finger21",
+    "ValveBiped.Bip01_R_Finger22",
+    "ValveBiped.Bip01_R_Wrist",
+    "ValveBiped.Bip01_L_Ulna",
+    "ValveBiped.Bip01_L_Hand",
+    "ValveBiped.Bip01_L_Finger3",
+    "ValveBiped.Bip01_L_Finger31",
+    "ValveBiped.Bip01_L_Finger32",
+    "ValveBiped.Bip01_L_Finger4",
+    "ValveBiped.Bip01_L_Finger41",
+    "ValveBiped.Bip01_L_Finger42",
+    "ValveBiped.Bip01_L_Finger1",
+    "ValveBiped.Bip01_L_Finger11",
+    "ValveBiped.Bip01_L_Finger12",
+    "ValveBiped.Bip01_L_Finger0",
+    "ValveBiped.Bip01_L_Finger01",
+    "ValveBiped.Bip01_L_Finger02",
+    "ValveBiped.Bip01_L_Finger2",
+    "ValveBiped.Bip01_L_Finger21",
+    "ValveBiped.Bip01_L_Finger22",
+    "ValveBiped.Bip01_L_Calf",
+    "ValveBiped.Bip01_L_Foot",
+    "ValveBiped.Bip01_L_Knee",
+    "ValveBiped.Bip01_L_Shin",
+    "ValveBiped.Bip01_R_Calf",
+    "ValveBiped.Bip01_R_Foot",
+    "ValveBiped.Bip01_R_Knee",
+    "ValveBiped.Bip01_R_Shin",
+    "ValveBiped.Bip01_L_Toe0",
+    "ValveBiped.Bip01_R_Toe0",
+    "j_helmet_01",
+    "j_chinstrap_01",
+    "j_back_01",
+    "j_groin_01",
+    "j_buttpad_01",
+    "j_bagleft_01",
+    "j_gasbag_01",
+    "j_chinstrap_01r",
+    "j_chinstrap_02r",
+    "j_chinstrap_01l",
+    "j_chinstrap_02l",
+    "ValveBiped.Bip01_R_Bicep",
+    "ValveBiped.Bip01_L_Bicep"
+   ],
+   "used_bone_names": [
+    "ValveBiped.Bip01_L_Elbow_PROC",
+    "ValveBiped.Bip01_L_Finger01",
+    "ValveBiped.Bip01_L_Forearm",
+    "ValveBiped.Bip01_L_Hand",
+    "ValveBiped.Bip01_L_Shoulder_PROC",
+    "ValveBiped.Bip01_L_Trapezius_PROC",
+    "ValveBiped.Bip01_L_Ulna",
+    "ValveBiped.Bip01_L_UpperArm",
+    "ValveBiped.Bip01_L_Wrist",
+    "ValveBiped.Bip01_Neck1_PROC",
+    "ValveBiped.Bip01_Pelvis_PROC",
+    "ValveBiped.Bip01_R_Elbow_PROC",
+    "ValveBiped.Bip01_R_Forearm",
+    "ValveBiped.Bip01_R_Hand",
+    "ValveBiped.Bip01_R_Shoulder_PROC",
+    "ValveBiped.Bip01_R_Trapezius_PROC",
+    "ValveBiped.Bip01_R_Ulna",
+    "ValveBiped.Bip01_R_UpperArm",
+    "ValveBiped.Bip01_R_Wrist",
+    "ValveBiped.Bip01_Spine1_PROC",
+    "ValveBiped.Bip01_Spine2_PROC",
+    "ValveBiped.Bip01_Spine4_PROC"
+   ],
+   "materials": [
+    "T_RU_M88UNIFORM_01"
+   ],
+   "bbox_min_cm": [
+    -39.99,
+    -14.55,
+    82.58
+   ],
+   "bbox_max_cm": [
+    39.24,
+    12.26,
+    116.59
+   ],
+   "dims_cm": [
+    79.23,
+    26.81,
+    34.01
+   ],
+   "degenerate_tris": 0,
+   "non_manifold_edges_welded": 135,
+   "size_bytes": 1754304,
+   "sha256": "91b234c2d0f614f405782988f73397753d544367329f81fe0a3b3984eb4a3c62",
+   "error": null,
+   "commit": "08a858e"
+  },
+  "TORSO_SLEEVE_M88_03.smd": {
+   "kind": "mesh",
+   "tris": 3569,
+   "verts": 10707,
+   "bones": 86,
+   "used_bones": 17,
+   "root_bones": [
+    "ValveBiped.Bip01_Pelvis"
+   ],
+   "non_valvebiped_bones": [
+    "j_helmet_01",
+    "j_chinstrap_01",
+    "j_back_01",
+    "j_groin_01",
+    "j_buttpad_01",
+    "j_bagleft_01",
+    "j_gasbag_01",
+    "j_chinstrap_01r",
+    "j_chinstrap_02r",
+    "j_chinstrap_01l",
+    "j_chinstrap_02l"
+   ],
+   "bone_names": [
+    "ValveBiped.Bip01_Pelvis",
+    "ValveBiped.Bip01_Spine1",
+    "ValveBiped.Bip01_Spine2",
+    "ValveBiped.Bip01_Spine4",
+    "ValveBiped.Bip01_Neck1",
+    "ValveBiped.Bip01_Head1",
+    "ValveBiped.Bip01_Spine4_PROC",
+    "ValveBiped.Bip01_Pelvis_PROC",
+    "ValveBiped.Bip01_L_Thigh",
+    "ValveBiped.Bip01_L_Hip",
+    "ValveBiped.Bip01_R_Thigh",
+    "ValveBiped.Bip01_R_Hip",
+    "ValveBiped.Bip01_Spine1_PROC",
+    "ValveBiped.Bip01_Spine2_PROC",
+    "ValveBiped.Bip01_R_Clavicle",
+    "ValveBiped.Bip01_R_Trapezius_PROC",
+    "ValveBiped.Bip01_R_UpperArm",
+    "ValveBiped.Bip01_R_Forearm",
+    "ValveBiped.Bip01_R_Elbow_PROC",
+    "ValveBiped.Bip01_R_Shoulder_PROC",
+    "ValveBiped.Bip01_L_Clavicle",
+    "ValveBiped.Bip01_L_Trapezius_PROC",
+    "ValveBiped.Bip01_L_UpperArm",
+    "ValveBiped.Bip01_L_Forearm",
+    "ValveBiped.Bip01_L_Wrist",
+    "ValveBiped.Bip01_L_Elbow_PROC",
+    "ValveBiped.Bip01_L_Shoulder_PROC",
+    "ValveBiped.Bip01_Neck1_PROC",
+    "ValveBiped.Bip01_R_Ulna",
+    "ValveBiped.Bip01_R_Hand",
+    "ValveBiped.Bip01_R_Finger3",
+    "ValveBiped.Bip01_R_Finger31",
+    "ValveBiped.Bip01_R_Finger32",
+    "ValveBiped.Bip01_R_Finger4",
+    "ValveBiped.Bip01_R_Finger41",
+    "ValveBiped.Bip01_R_Finger42",
+    "ValveBiped.Bip01_R_Finger1",
+    "ValveBiped.Bip01_R_Finger11",
+    "ValveBiped.Bip01_R_Finger12",
+    "ValveBiped.Bip01_R_Finger0",
+    "ValveBiped.Bip01_R_Finger01",
+    "ValveBiped.Bip01_R_Finger02",
+    "ValveBiped.Bip01_R_Finger2",
+    "ValveBiped.Bip01_R_Finger21",
+    "ValveBiped.Bip01_R_Finger22",
+    "ValveBiped.Bip01_R_Wrist",
+    "ValveBiped.Bip01_L_Ulna",
+    "ValveBiped.Bip01_L_Hand",
+    "ValveBiped.Bip01_L_Finger3",
+    "ValveBiped.Bip01_L_Finger31",
+    "ValveBiped.Bip01_L_Finger32",
+    "ValveBiped.Bip01_L_Finger4",
+    "ValveBiped.Bip01_L_Finger41",
+    "ValveBiped.Bip01_L_Finger42",
+    "ValveBiped.Bip01_L_Finger1",
+    "ValveBiped.Bip01_L_Finger11",
+    "ValveBiped.Bip01_L_Finger12",
+    "ValveBiped.Bip01_L_Finger0",
+    "ValveBiped.Bip01_L_Finger01",
+    "ValveBiped.Bip01_L_Finger02",
+    "ValveBiped.Bip01_L_Finger2",
+    "ValveBiped.Bip01_L_Finger21",
+    "ValveBiped.Bip01_L_Finger22",
+    "ValveBiped.Bip01_L_Calf",
+    "ValveBiped.Bip01_L_Foot",
+    "ValveBiped.Bip01_L_Knee",
+    "ValveBiped.Bip01_L_Shin",
+    "ValveBiped.Bip01_R_Calf",
+    "ValveBiped.Bip01_R_Foot",
+    "ValveBiped.Bip01_R_Knee",
+    "ValveBiped.Bip01_R_Shin",
+    "ValveBiped.Bip01_L_Toe0",
+    "ValveBiped.Bip01_R_Toe0",
+    "j_helmet_01",
+    "j_chinstrap_01",
+    "j_back_01",
+    "j_groin_01",
+    "j_buttpad_01",
+    "j_bagleft_01",
+    "j_gasbag_01",
+    "j_chinstrap_01r",
+    "j_chinstrap_02r",
+    "j_chinstrap_01l",
+    "j_chinstrap_02l",
+    "ValveBiped.Bip01_R_Bicep",
+    "ValveBiped.Bip01_L_Bicep"
+   ],
+   "used_bone_names": [
+    "ValveBiped.Bip01_L_Elbow_PROC",
+    "ValveBiped.Bip01_L_Forearm",
+    "ValveBiped.Bip01_L_Shoulder_PROC",
+    "ValveBiped.Bip01_L_Trapezius_PROC",
+    "ValveBiped.Bip01_L_Ulna",
+    "ValveBiped.Bip01_L_UpperArm",
+    "ValveBiped.Bip01_Neck1_PROC",
+    "ValveBiped.Bip01_Pelvis_PROC",
+    "ValveBiped.Bip01_R_Elbow_PROC",
+    "ValveBiped.Bip01_R_Forearm",
+    "ValveBiped.Bip01_R_Shoulder_PROC",
+    "ValveBiped.Bip01_R_Trapezius_PROC",
+    "ValveBiped.Bip01_R_Ulna",
+    "ValveBiped.Bip01_R_UpperArm",
+    "ValveBiped.Bip01_Spine1_PROC",
+    "ValveBiped.Bip01_Spine2_PROC",
+    "ValveBiped.Bip01_Spine4_PROC"
+   ],
+   "materials": [
+    "T_RU_M88UNIFORM_01",
+    "T_RU_ROLLEDSLEEVE_01"
+   ],
+   "bbox_min_cm": [
+    -33.71,
+    -7.65,
+    85.22
+   ],
+   "bbox_max_cm": [
+    35.43,
+    12.26,
+    116.59
+   ],
+   "dims_cm": [
+    69.14,
+    19.91,
+    31.37
+   ],
+   "degenerate_tris": 0,
+   "non_manifold_edges_welded": 135,
+   "size_bytes": 1299174,
+   "sha256": "4d8d61f31b70a2ccbdf4a22219b18469d673b7227c96177e0ffc2559e210b23e",
+   "error": null,
+   "commit": "08a858e"
+  },
+  "USS_Commander_Arm.smd": {
+   "kind": "mesh",
+   "tris": 31616,
+   "verts": 94848,
+   "bones": 66,
+   "used_bones": 18,
+   "root_bones": [
+    "ValveBiped.Bip01_Pelvis"
+   ],
+   "non_valvebiped_bones": [
+    "j_helmet",
+    "j_nvg"
+   ],
+   "bone_names": [
+    "ValveBiped.Bip01_Pelvis",
+    "ValveBiped.Bip01_Spine",
+    "ValveBiped.Bip01_Spine1",
+    "ValveBiped.Bip01_Spine2",
+    "ValveBiped.Bip01_Spine4",
+    "ValveBiped.Bip01_Neck1",
+    "ValveBiped.Bip01_Head1",
+    "ValveBiped.forward",
+    "ValveBiped.Bip01_R_Clavicle",
+    "ValveBiped.Bip01_R_UpperArm",
+    "ValveBiped.Bip01_R_Forearm",
+    "ValveBiped.Bip01_R_Hand",
+    "ValveBiped.Anim_Attachment_RH",
+    "ValveBiped.Bip01_L_Clavicle",
+    "ValveBiped.Bip01_L_UpperArm",
+    "ValveBiped.Bip01_L_Forearm",
+    "ValveBiped.Bip01_L_Hand",
+    "ValveBiped.Anim_Attachment_LH",
+    "ValveBiped.Bip01_R_Thigh",
+    "ValveBiped.Bip01_R_Calf",
+    "ValveBiped.Bip01_R_Foot",
+    "ValveBiped.Bip01_R_Toe0",
+    "ValveBiped.Bip01_L_Thigh",
+    "ValveBiped.Bip01_L_Calf",
+    "ValveBiped.Bip01_L_Foot",
+    "ValveBiped.Bip01_L_Toe0",
+    "ValveBiped.Bip01_L_Finger4",
+    "ValveBiped.Bip01_L_Finger41",
+    "ValveBiped.Bip01_L_Finger42",
+    "ValveBiped.Bip01_L_Finger3",
+    "ValveBiped.Bip01_L_Finger31",
+    "ValveBiped.Bip01_L_Finger32",
+    "ValveBiped.Bip01_L_Finger2",
+    "ValveBiped.Bip01_L_Finger21",
+    "ValveBiped.Bip01_L_Finger22",
+    "ValveBiped.Bip01_L_Finger1",
+    "ValveBiped.Bip01_L_Finger11",
+    "ValveBiped.Bip01_L_Finger12",
+    "ValveBiped.Bip01_L_Finger0",
+    "ValveBiped.Bip01_L_Finger01",
+    "ValveBiped.Bip01_L_Finger02",
+    "ValveBiped.Bip01_R_Finger4",
+    "ValveBiped.Bip01_R_Finger41",
+    "ValveBiped.Bip01_R_Finger42",
+    "ValveBiped.Bip01_R_Finger3",
+    "ValveBiped.Bip01_R_Finger31",
+    "ValveBiped.Bip01_R_Finger32",
+    "ValveBiped.Bip01_R_Finger2",
+    "ValveBiped.Bip01_R_Finger21",
+    "ValveBiped.Bip01_R_Finger22",
+    "ValveBiped.Bip01_R_Finger1",
+    "ValveBiped.Bip01_R_Finger11",
+    "ValveBiped.Bip01_R_Finger12",
+    "ValveBiped.Bip01_R_Finger0",
+    "ValveBiped.Bip01_R_Finger01",
+    "ValveBiped.Bip01_R_Finger02",
+    "ValveBiped.Bip01_L_Ulna",
+    "ValveBiped.Bip01_R_Ulna",
+    "ValveBiped.Bip01_R_Shoulder",
+    "ValveBiped.Bip01_L_Shoulder",
+    "ValveBiped.Bip01_R_Wrist",
+    "ValveBiped.Bip01_L_Wrist",
+    "j_helmet",
+    "j_nvg",
+    "ValveBiped.Bip01_R_Trapezius",
+    "ValveBiped.Bip01_L_Trapezius"
+   ],
+   "used_bone_names": [
+    "ValveBiped.Bip01_L_Finger0",
+    "ValveBiped.Bip01_L_Finger01",
+    "ValveBiped.Bip01_L_Finger02",
+    "ValveBiped.Bip01_L_Finger1",
+    "ValveBiped.Bip01_L_Finger11",
+    "ValveBiped.Bip01_L_Finger12",
+    "ValveBiped.Bip01_L_Finger2",
+    "ValveBiped.Bip01_L_Finger21",
+    "ValveBiped.Bip01_L_Finger22",
+    "ValveBiped.Bip01_L_Finger3",
+    "ValveBiped.Bip01_L_Finger31",
+    "ValveBiped.Bip01_L_Finger32",
+    "ValveBiped.Bip01_L_Finger4",
+    "ValveBiped.Bip01_L_Finger41",
+    "ValveBiped.Bip01_L_Finger42",
+    "ValveBiped.Bip01_L_Hand",
+    "ValveBiped.Bip01_L_Ulna",
+    "ValveBiped.Bip01_L_Wrist"
+   ],
+   "materials": [
+    "ch0100_02_60_00"
+   ],
+   "bbox_min_cm": [
+    35.33,
+    -1.74,
+    65.02
+   ],
+   "bbox_max_cm": [
+    50.47,
+    8.42,
+    85.12
+   ],
+   "dims_cm": [
+    15.13,
+    10.15,
+    20.1
+   ],
+   "degenerate_tris": 0,
+   "non_manifold_edges_welded": 60,
+   "size_bytes": 11030499,
+   "sha256": "c14b22a7e9371759d26c7b3ba426160c5a4cec35f017d6b11b11c74cfc51ad9f",
+   "error": null,
+   "commit": "aa742ab"
+  },
+  "USS_Commander_Body.smd": {
+   "kind": "mesh",
+   "tris": 20502,
+   "verts": 61506,
+   "bones": 66,
+   "used_bones": 19,
+   "root_bones": [
+    "ValveBiped.Bip01_Pelvis"
+   ],
+   "non_valvebiped_bones": [
+    "j_helmet",
+    "j_nvg"
+   ],
+   "bone_names": [
+    "ValveBiped.Bip01_Pelvis",
+    "ValveBiped.Bip01_Spine",
+    "ValveBiped.Bip01_Spine1",
+    "ValveBiped.Bip01_Spine2",
+    "ValveBiped.Bip01_Spine4",
+    "ValveBiped.Bip01_Neck1",
+    "ValveBiped.Bip01_Head1",
+    "ValveBiped.forward",
+    "ValveBiped.Bip01_R_Clavicle",
+    "ValveBiped.Bip01_R_UpperArm",
+    "ValveBiped.Bip01_R_Forearm",
+    "ValveBiped.Bip01_R_Hand",
+    "ValveBiped.Anim_Attachment_RH",
+    "ValveBiped.Bip01_L_Clavicle",
+    "ValveBiped.Bip01_L_UpperArm",
+    "ValveBiped.Bip01_L_Forearm",
+    "ValveBiped.Bip01_L_Hand",
+    "ValveBiped.Anim_Attachment_LH",
+    "ValveBiped.Bip01_R_Thigh",
+    "ValveBiped.Bip01_R_Calf",
+    "ValveBiped.Bip01_R_Foot",
+    "ValveBiped.Bip01_R_Toe0",
+    "ValveBiped.Bip01_L_Thigh",
+    "ValveBiped.Bip01_L_Calf",
+    "ValveBiped.Bip01_L_Foot",
+    "ValveBiped.Bip01_L_Toe0",
+    "ValveBiped.Bip01_L_Finger4",
+    "ValveBiped.Bip01_L_Finger41",
+    "ValveBiped.Bip01_L_Finger42",
+    "ValveBiped.Bip01_L_Finger3",
+    "ValveBiped.Bip01_L_Finger31",
+    "ValveBiped.Bip01_L_Finger32",
+    "ValveBiped.Bip01_L_Finger2",
+    "ValveBiped.Bip01_L_Finger21",
+    "ValveBiped.Bip01_L_Finger22",
+    "ValveBiped.Bip01_L_Finger1",
+    "ValveBiped.Bip01_L_Finger11",
+    "ValveBiped.Bip01_L_Finger12",
+    "ValveBiped.Bip01_L_Finger0",
+    "ValveBiped.Bip01_L_Finger01",
+    "ValveBiped.Bip01_L_Finger02",
+    "ValveBiped.Bip01_R_Finger4",
+    "ValveBiped.Bip01_R_Finger41",
+    "ValveBiped.Bip01_R_Finger42",
+    "ValveBiped.Bip01_R_Finger3",
+    "ValveBiped.Bip01_R_Finger31",
+    "ValveBiped.Bip01_R_Finger32",
+    "ValveBiped.Bip01_R_Finger2",
+    "ValveBiped.Bip01_R_Finger21",
+    "ValveBiped.Bip01_R_Finger22",
+    "ValveBiped.Bip01_R_Finger1",
+    "ValveBiped.Bip01_R_Finger11",
+    "ValveBiped.Bip01_R_Finger12",
+    "ValveBiped.Bip01_R_Finger0",
+    "ValveBiped.Bip01_R_Finger01",
+    "ValveBiped.Bip01_R_Finger02",
+    "ValveBiped.Bip01_L_Ulna",
+    "ValveBiped.Bip01_R_Ulna",
+    "ValveBiped.Bip01_R_Shoulder",
+    "ValveBiped.Bip01_L_Shoulder",
+    "ValveBiped.Bip01_R_Wrist",
+    "ValveBiped.Bip01_L_Wrist",
+    "j_helmet",
+    "j_nvg",
+    "ValveBiped.Bip01_R_Trapezius",
+    "ValveBiped.Bip01_L_Trapezius"
+   ],
+   "used_bone_names": [
+    "ValveBiped.Bip01_Head1",
+    "ValveBiped.Bip01_L_Finger0",
+    "ValveBiped.Bip01_L_Hand",
+    "ValveBiped.Bip01_L_Shoulder",
+    "ValveBiped.Bip01_L_Trapezius",
+    "ValveBiped.Bip01_L_Ulna",
+    "ValveBiped.Bip01_L_UpperArm",
+    "ValveBiped.Bip01_L_Wrist",
+    "ValveBiped.Bip01_Neck1",
+    "ValveBiped.Bip01_Pelvis",
+    "ValveBiped.Bip01_R_Hand",
+    "ValveBiped.Bip01_R_Shoulder",
+    "ValveBiped.Bip01_R_Trapezius",
+    "ValveBiped.Bip01_R_Ulna",
+    "ValveBiped.Bip01_R_UpperArm",
+    "ValveBiped.Bip01_R_Wrist",
+    "ValveBiped.Bip01_Spine",
+    "ValveBiped.Bip01_Spine2",
+    "ValveBiped.Bip01_Spine4"
+   ],
+   "materials": [
+    "ch0900_40_00_Upperbody"
+   ],
+   "bbox_min_cm": [
+    -44.84,
+    -11.55,
+    75.51
+   ],
+   "bbox_max_cm": [
+    44.99,
+    12.4,
+    125.26
+   ],
+   "dims_cm": [
+    89.83,
+    23.95,
+    49.75
+   ],
+   "degenerate_tris": 0,
+   "non_manifold_edges_welded": 168,
+   "size_bytes": 7555641,
+   "sha256": "1733539e0c556e8bf66e214526f98b6808ab3a68bce03d4dc443477828941031",
+   "error": null,
+   "commit": "aa742ab"
+  },
+  "USS_Commander_Body_Carrier.smd": {
+   "kind": "mesh",
+   "tris": 16077,
+   "verts": 48231,
+   "bones": 66,
+   "used_bones": 6,
+   "root_bones": [
+    "ValveBiped.Bip01_Pelvis"
+   ],
+   "non_valvebiped_bones": [
+    "j_helmet",
+    "j_nvg"
+   ],
+   "bone_names": [
+    "ValveBiped.Bip01_Pelvis",
+    "ValveBiped.Bip01_Spine",
+    "ValveBiped.Bip01_Spine1",
+    "ValveBiped.Bip01_Spine2",
+    "ValveBiped.Bip01_Spine4",
+    "ValveBiped.Bip01_Neck1",
+    "ValveBiped.Bip01_Head1",
+    "ValveBiped.forward",
+    "ValveBiped.Bip01_R_Clavicle",
+    "ValveBiped.Bip01_R_UpperArm",
+    "ValveBiped.Bip01_R_Forearm",
+    "ValveBiped.Bip01_R_Hand",
+    "ValveBiped.Anim_Attachment_RH",
+    "ValveBiped.Bip01_L_Clavicle",
+    "ValveBiped.Bip01_L_UpperArm",
+    "ValveBiped.Bip01_L_Forearm",
+    "ValveBiped.Bip01_L_Hand",
+    "ValveBiped.Anim_Attachment_LH",
+    "ValveBiped.Bip01_R_Thigh",
+    "ValveBiped.Bip01_R_Calf",
+    "ValveBiped.Bip01_R_Foot",
+    "ValveBiped.Bip01_R_Toe0",
+    "ValveBiped.Bip01_L_Thigh",
+    "ValveBiped.Bip01_L_Calf",
+    "ValveBiped.Bip01_L_Foot",
+    "ValveBiped.Bip01_L_Toe0",
+    "ValveBiped.Bip01_L_Finger4",
+    "ValveBiped.Bip01_L_Finger41",
+    "ValveBiped.Bip01_L_Finger42",
+    "ValveBiped.Bip01_L_Finger3",
+    "ValveBiped.Bip01_L_Finger31",
+    "ValveBiped.Bip01_L_Finger32",
+    "ValveBiped.Bip01_L_Finger2",
+    "ValveBiped.Bip01_L_Finger21",
+    "ValveBiped.Bip01_L_Finger22",
+    "ValveBiped.Bip01_L_Finger1",
+    "ValveBiped.Bip01_L_Finger11",
+    "ValveBiped.Bip01_L_Finger12",
+    "ValveBiped.Bip01_L_Finger0",
+    "ValveBiped.Bip01_L_Finger01",
+    "ValveBiped.Bip01_L_Finger02",
+    "ValveBiped.Bip01_R_Finger4",
+    "ValveBiped.Bip01_R_Finger41",
+    "ValveBiped.Bip01_R_Finger42",
+    "ValveBiped.Bip01_R_Finger3",
+    "ValveBiped.Bip01_R_Finger31",
+    "ValveBiped.Bip01_R_Finger32",
+    "ValveBiped.Bip01_R_Finger2",
+    "ValveBiped.Bip01_R_Finger21",
+    "ValveBiped.Bip01_R_Finger22",
+    "ValveBiped.Bip01_R_Finger1",
+    "ValveBiped.Bip01_R_Finger11",
+    "ValveBiped.Bip01_R_Finger12",
+    "ValveBiped.Bip01_R_Finger0",
+    "ValveBiped.Bip01_R_Finger01",
+    "ValveBiped.Bip01_R_Finger02",
+    "ValveBiped.Bip01_L_Ulna",
+    "ValveBiped.Bip01_R_Ulna",
+    "ValveBiped.Bip01_R_Shoulder",
+    "ValveBiped.Bip01_L_Shoulder",
+    "ValveBiped.Bip01_R_Wrist",
+    "ValveBiped.Bip01_L_Wrist",
+    "j_helmet",
+    "j_nvg",
+    "ValveBiped.Bip01_R_Trapezius",
+    "ValveBiped.Bip01_L_Trapezius"
+   ],
+   "used_bone_names": [
+    "ValveBiped.Bip01_L_Trapezius",
+    "ValveBiped.Bip01_Neck1",
+    "ValveBiped.Bip01_R_Trapezius",
+    "ValveBiped.Bip01_Spine",
+    "ValveBiped.Bip01_Spine2",
+    "ValveBiped.Bip01_Spine4"
+   ],
+   "materials": [
+    "ch0900_40_01_Upperbody01"
+   ],
+   "bbox_min_cm": [
+    -14.66,
+    -16.14,
+    92.7
+   ],
+   "bbox_max_cm": [
+    15.6,
+    15.49,
+    122.51
+   ],
+   "dims_cm": [
+    30.26,
+    31.63,
+    29.81
+   ],
+   "degenerate_tris": 0,
+   "non_manifold_edges_welded": 1173,
+   "size_bytes": 5514303,
+   "sha256": "fa80b59b94ca0d32f3ca7aa264f67eb2b3b791662a15fd86d5b4a109bfb0a7a0",
+   "error": null,
+   "commit": "aa742ab"
+  },
+  "USS_Commander_Body_Magazines.smd": {
+   "kind": "mesh",
+   "tris": 10548,
+   "verts": 31644,
+   "bones": 66,
+   "used_bones": 1,
+   "root_bones": [
+    "ValveBiped.Bip01_Pelvis"
+   ],
+   "non_valvebiped_bones": [
+    "j_helmet",
+    "j_nvg"
+   ],
+   "bone_names": [
+    "ValveBiped.Bip01_Pelvis",
+    "ValveBiped.Bip01_Spine",
+    "ValveBiped.Bip01_Spine1",
+    "ValveBiped.Bip01_Spine2",
+    "ValveBiped.Bip01_Spine4",
+    "ValveBiped.Bip01_Neck1",
+    "ValveBiped.Bip01_Head1",
+    "ValveBiped.forward",
+    "ValveBiped.Bip01_R_Clavicle",
+    "ValveBiped.Bip01_R_UpperArm",
+    "ValveBiped.Bip01_R_Forearm",
+    "ValveBiped.Bip01_R_Hand",
+    "ValveBiped.Anim_Attachment_RH",
+    "ValveBiped.Bip01_L_Clavicle",
+    "ValveBiped.Bip01_L_UpperArm",
+    "ValveBiped.Bip01_L_Forearm",
+    "ValveBiped.Bip01_L_Hand",
+    "ValveBiped.Anim_Attachment_LH",
+    "ValveBiped.Bip01_R_Thigh",
+    "ValveBiped.Bip01_R_Calf",
+    "ValveBiped.Bip01_R_Foot",
+    "ValveBiped.Bip01_R_Toe0",
+    "ValveBiped.Bip01_L_Thigh",
+    "ValveBiped.Bip01_L_Calf",
+    "ValveBiped.Bip01_L_Foot",
+    "ValveBiped.Bip01_L_Toe0",
+    "ValveBiped.Bip01_L_Finger4",
+    "ValveBiped.Bip01_L_Finger41",
+    "ValveBiped.Bip01_L_Finger42",
+    "ValveBiped.Bip01_L_Finger3",
+    "ValveBiped.Bip01_L_Finger31",
+    "ValveBiped.Bip01_L_Finger32",
+    "ValveBiped.Bip01_L_Finger2",
+    "ValveBiped.Bip01_L_Finger21",
+    "ValveBiped.Bip01_L_Finger22",
+    "ValveBiped.Bip01_L_Finger1",
+    "ValveBiped.Bip01_L_Finger11",
+    "ValveBiped.Bip01_L_Finger12",
+    "ValveBiped.Bip01_L_Finger0",
+    "ValveBiped.Bip01_L_Finger01",
+    "ValveBiped.Bip01_L_Finger02",
+    "ValveBiped.Bip01_R_Finger4",
+    "ValveBiped.Bip01_R_Finger41",
+    "ValveBiped.Bip01_R_Finger42",
+    "ValveBiped.Bip01_R_Finger3",
+    "ValveBiped.Bip01_R_Finger31",
+    "ValveBiped.Bip01_R_Finger32",
+    "ValveBiped.Bip01_R_Finger2",
+    "ValveBiped.Bip01_R_Finger21",
+    "ValveBiped.Bip01_R_Finger22",
+    "ValveBiped.Bip01_R_Finger1",
+    "ValveBiped.Bip01_R_Finger11",
+    "ValveBiped.Bip01_R_Finger12",
+    "ValveBiped.Bip01_R_Finger0",
+    "ValveBiped.Bip01_R_Finger01",
+    "ValveBiped.Bip01_R_Finger02",
+    "ValveBiped.Bip01_L_Ulna",
+    "ValveBiped.Bip01_R_Ulna",
+    "ValveBiped.Bip01_R_Shoulder",
+    "ValveBiped.Bip01_L_Shoulder",
+    "ValveBiped.Bip01_R_Wrist",
+    "ValveBiped.Bip01_L_Wrist",
+    "j_helmet",
+    "j_nvg",
+    "ValveBiped.Bip01_R_Trapezius",
+    "ValveBiped.Bip01_L_Trapezius"
+   ],
+   "used_bone_names": [
+    "ValveBiped.Bip01_Spine4"
+   ],
+   "materials": [
+    "ch0900_00_Magazine"
+   ],
+   "bbox_min_cm": [
+    -8.69,
+    -14.79,
+    97.69
+   ],
+   "bbox_max_cm": [
+    7.58,
+    -9.91,
+    109.48
+   ],
+   "dims_cm": [
+    16.27,
+    4.88,
+    11.79
+   ],
+   "degenerate_tris": 0,
+   "non_manifold_edges_welded": 906,
+   "size_bytes": 3193740,
+   "sha256": "4cd4c3d8412b78589b5c5c6bb9e18168bed3c589ac2c20a32da1e0dcdaa660b5",
+   "error": null,
+   "commit": "aa742ab"
+  },
+  "USS_Commander_Body_Phone.smd": {
+   "kind": "mesh",
+   "tris": 4494,
+   "verts": 13482,
+   "bones": 66,
+   "used_bones": 5,
+   "root_bones": [
+    "ValveBiped.Bip01_Pelvis"
+   ],
+   "non_valvebiped_bones": [
+    "j_helmet",
+    "j_nvg"
+   ],
+   "bone_names": [
+    "ValveBiped.Bip01_Pelvis",
+    "ValveBiped.Bip01_Spine",
+    "ValveBiped.Bip01_Spine1",
+    "ValveBiped.Bip01_Spine2",
+    "ValveBiped.Bip01_Spine4",
+    "ValveBiped.Bip01_Neck1",
+    "ValveBiped.Bip01_Head1",
+    "ValveBiped.forward",
+    "ValveBiped.Bip01_R_Clavicle",
+    "ValveBiped.Bip01_R_UpperArm",
+    "ValveBiped.Bip01_R_Forearm",
+    "ValveBiped.Bip01_R_Hand",
+    "ValveBiped.Anim_Attachment_RH",
+    "ValveBiped.Bip01_L_Clavicle",
+    "ValveBiped.Bip01_L_UpperArm",
+    "ValveBiped.Bip01_L_Forearm",
+    "ValveBiped.Bip01_L_Hand",
+    "ValveBiped.Anim_Attachment_LH",
+    "ValveBiped.Bip01_R_Thigh",
+    "ValveBiped.Bip01_R_Calf",
+    "ValveBiped.Bip01_R_Foot",
+    "ValveBiped.Bip01_R_Toe0",
+    "ValveBiped.Bip01_L_Thigh",
+    "ValveBiped.Bip01_L_Calf",
+    "ValveBiped.Bip01_L_Foot",
+    "ValveBiped.Bip01_L_Toe0",
+    "ValveBiped.Bip01_L_Finger4",
+    "ValveBiped.Bip01_L_Finger41",
+    "ValveBiped.Bip01_L_Finger42",
+    "ValveBiped.Bip01_L_Finger3",
+    "ValveBiped.Bip01_L_Finger31",
+    "ValveBiped.Bip01_L_Finger32",
+    "ValveBiped.Bip01_L_Finger2",
+    "ValveBiped.Bip01_L_Finger21",
+    "ValveBiped.Bip01_L_Finger22",
+    "ValveBiped.Bip01_L_Finger1",
+    "ValveBiped.Bip01_L_Finger11",
+    "ValveBiped.Bip01_L_Finger12",
+    "ValveBiped.Bip01_L_Finger0",
+    "ValveBiped.Bip01_L_Finger01",
+    "ValveBiped.Bip01_L_Finger02",
+    "ValveBiped.Bip01_R_Finger4",
+    "ValveBiped.Bip01_R_Finger41",
+    "ValveBiped.Bip01_R_Finger42",
+    "ValveBiped.Bip01_R_Finger3",
+    "ValveBiped.Bip01_R_Finger31",
+    "ValveBiped.Bip01_R_Finger32",
+    "ValveBiped.Bip01_R_Finger2",
+    "ValveBiped.Bip01_R_Finger21",
+    "ValveBiped.Bip01_R_Finger22",
+    "ValveBiped.Bip01_R_Finger1",
+    "ValveBiped.Bip01_R_Finger11",
+    "ValveBiped.Bip01_R_Finger12",
+    "ValveBiped.Bip01_R_Finger0",
+    "ValveBiped.Bip01_R_Finger01",
+    "ValveBiped.Bip01_R_Finger02",
+    "ValveBiped.Bip01_L_Ulna",
+    "ValveBiped.Bip01_R_Ulna",
+    "ValveBiped.Bip01_R_Shoulder",
+    "ValveBiped.Bip01_L_Shoulder",
+    "ValveBiped.Bip01_R_Wrist",
+    "ValveBiped.Bip01_L_Wrist",
+    "j_helmet",
+    "j_nvg",
+    "ValveBiped.Bip01_R_Trapezius",
+    "ValveBiped.Bip01_L_Trapezius"
+   ],
+   "used_bone_names": [
+    "ValveBiped.Bip01_L_Clavicle",
+    "ValveBiped.Bip01_L_Trapezius",
+    "ValveBiped.Bip01_Neck1",
+    "ValveBiped.Bip01_R_Trapezius",
+    "ValveBiped.Bip01_Spine4"
+   ],
+   "materials": [
+    "ch0900_40_01_Upperbody01"
+   ],
+   "bbox_min_cm": [
+    -6.71,
+    -11.05,
+    109.73
+   ],
+   "bbox_max_cm": [
+    9.32,
+    -6.49,
+    118.94
+   ],
+   "dims_cm": [
+    16.03,
+    4.56,
+    9.21
+   ],
+   "degenerate_tris": 0,
+   "non_manifold_edges_welded": 118,
+   "size_bytes": 1694086,
+   "sha256": "338891ab52e10d99d75de33260e2d07e4dd2d920bb09b86768f0061f61514794",
+   "error": null,
+   "commit": "aa742ab"
+  },
+  "USS_Commander_Body_Pouches.smd": {
+   "kind": "mesh",
+   "tris": 28925,
+   "verts": 86775,
+   "bones": 66,
+   "used_bones": 2,
+   "root_bones": [
+    "ValveBiped.Bip01_Pelvis"
+   ],
+   "non_valvebiped_bones": [
+    "j_helmet",
+    "j_nvg"
+   ],
+   "bone_names": [
+    "ValveBiped.Bip01_Pelvis",
+    "ValveBiped.Bip01_Spine",
+    "ValveBiped.Bip01_Spine1",
+    "ValveBiped.Bip01_Spine2",
+    "ValveBiped.Bip01_Spine4",
+    "ValveBiped.Bip01_Neck1",
+    "ValveBiped.Bip01_Head1",
+    "ValveBiped.forward",
+    "ValveBiped.Bip01_R_Clavicle",
+    "ValveBiped.Bip01_R_UpperArm",
+    "ValveBiped.Bip01_R_Forearm",
+    "ValveBiped.Bip01_R_Hand",
+    "ValveBiped.Anim_Attachment_RH",
+    "ValveBiped.Bip01_L_Clavicle",
+    "ValveBiped.Bip01_L_UpperArm",
+    "ValveBiped.Bip01_L_Forearm",
+    "ValveBiped.Bip01_L_Hand",
+    "ValveBiped.Anim_Attachment_LH",
+    "ValveBiped.Bip01_R_Thigh",
+    "ValveBiped.Bip01_R_Calf",
+    "ValveBiped.Bip01_R_Foot",
+    "ValveBiped.Bip01_R_Toe0",
+    "ValveBiped.Bip01_L_Thigh",
+    "ValveBiped.Bip01_L_Calf",
+    "ValveBiped.Bip01_L_Foot",
+    "ValveBiped.Bip01_L_Toe0",
+    "ValveBiped.Bip01_L_Finger4",
+    "ValveBiped.Bip01_L_Finger41",
+    "ValveBiped.Bip01_L_Finger42",
+    "ValveBiped.Bip01_L_Finger3",
+    "ValveBiped.Bip01_L_Finger31",
+    "ValveBiped.Bip01_L_Finger32",
+    "ValveBiped.Bip01_L_Finger2",
+    "ValveBiped.Bip01_L_Finger21",
+    "ValveBiped.Bip01_L_Finger22",
+    "ValveBiped.Bip01_L_Finger1",
+    "ValveBiped.Bip01_L_Finger11",
+    "ValveBiped.Bip01_L_Finger12",
+    "ValveBiped.Bip01_L_Finger0",
+    "ValveBiped.Bip01_L_Finger01",
+    "ValveBiped.Bip01_L_Finger02",
+    "ValveBiped.Bip01_R_Finger4",
+    "ValveBiped.Bip01_R_Finger41",
+    "ValveBiped.Bip01_R_Finger42",
+    "ValveBiped.Bip01_R_Finger3",
+    "ValveBiped.Bip01_R_Finger31",
+    "ValveBiped.Bip01_R_Finger32",
+    "ValveBiped.Bip01_R_Finger2",
+    "ValveBiped.Bip01_R_Finger21",
+    "ValveBiped.Bip01_R_Finger22",
+    "ValveBiped.Bip01_R_Finger1",
+    "ValveBiped.Bip01_R_Finger11",
+    "ValveBiped.Bip01_R_Finger12",
+    "ValveBiped.Bip01_R_Finger0",
+    "ValveBiped.Bip01_R_Finger01",
+    "ValveBiped.Bip01_R_Finger02",
+    "ValveBiped.Bip01_L_Ulna",
+    "ValveBiped.Bip01_R_Ulna",
+    "ValveBiped.Bip01_R_Shoulder",
+    "ValveBiped.Bip01_L_Shoulder",
+    "ValveBiped.Bip01_R_Wrist",
+    "ValveBiped.Bip01_L_Wrist",
+    "j_helmet",
+    "j_nvg",
+    "ValveBiped.Bip01_R_Trapezius",
+    "ValveBiped.Bip01_L_Trapezius"
+   ],
+   "used_bone_names": [
+    "ValveBiped.Bip01_Spine2",
+    "ValveBiped.Bip01_Spine4"
+   ],
+   "materials": [
+    "ch0900_40_00_PropsA",
+    "ch0900_40_00_PropsC",
+    "ch0100_50_00_Props"
+   ],
+   "bbox_min_cm": [
+    -15.39,
+    -19.09,
+    82.38
+   ],
+   "bbox_max_cm": [
+    21.97,
+    -3.35,
+    105.61
+   ],
+   "dims_cm": [
+    37.36,
+    15.74,
+    23.23
+   ],
+   "degenerate_tris": 0,
+   "non_manifold_edges_welded": 301,
+   "size_bytes": 9141910,
+   "sha256": "f6e419fbf6b84a169b2f68343ff7c594d8d16a462c858aec9a21dad982b77cf9",
+   "error": null,
+   "commit": "f677701"
+  },
+  "USS_Commander_Body_Radio.smd": {
+   "kind": "mesh",
+   "tris": 16267,
+   "verts": 48801,
+   "bones": 66,
+   "used_bones": 2,
+   "root_bones": [
+    "ValveBiped.Bip01_Pelvis"
+   ],
+   "non_valvebiped_bones": [
+    "j_helmet",
+    "j_nvg"
+   ],
+   "bone_names": [
+    "ValveBiped.Bip01_Pelvis",
+    "ValveBiped.Bip01_Spine",
+    "ValveBiped.Bip01_Spine1",
+    "ValveBiped.Bip01_Spine2",
+    "ValveBiped.Bip01_Spine4",
+    "ValveBiped.Bip01_Neck1",
+    "ValveBiped.Bip01_Head1",
+    "ValveBiped.forward",
+    "ValveBiped.Bip01_R_Clavicle",
+    "ValveBiped.Bip01_R_UpperArm",
+    "ValveBiped.Bip01_R_Forearm",
+    "ValveBiped.Bip01_R_Hand",
+    "ValveBiped.Anim_Attachment_RH",
+    "ValveBiped.Bip01_L_Clavicle",
+    "ValveBiped.Bip01_L_UpperArm",
+    "ValveBiped.Bip01_L_Forearm",
+    "ValveBiped.Bip01_L_Hand",
+    "ValveBiped.Anim_Attachment_LH",
+    "ValveBiped.Bip01_R_Thigh",
+    "ValveBiped.Bip01_R_Calf",
+    "ValveBiped.Bip01_R_Foot",
+    "ValveBiped.Bip01_R_Toe0",
+    "ValveBiped.Bip01_L_Thigh",
+    "ValveBiped.Bip01_L_Calf",
+    "ValveBiped.Bip01_L_Foot",
+    "ValveBiped.Bip01_L_Toe0",
+    "ValveBiped.Bip01_L_Finger4",
+    "ValveBiped.Bip01_L_Finger41",
+    "ValveBiped.Bip01_L_Finger42",
+    "ValveBiped.Bip01_L_Finger3",
+    "ValveBiped.Bip01_L_Finger31",
+    "ValveBiped.Bip01_L_Finger32",
+    "ValveBiped.Bip01_L_Finger2",
+    "ValveBiped.Bip01_L_Finger21",
+    "ValveBiped.Bip01_L_Finger22",
+    "ValveBiped.Bip01_L_Finger1",
+    "ValveBiped.Bip01_L_Finger11",
+    "ValveBiped.Bip01_L_Finger12",
+    "ValveBiped.Bip01_L_Finger0",
+    "ValveBiped.Bip01_L_Finger01",
+    "ValveBiped.Bip01_L_Finger02",
+    "ValveBiped.Bip01_R_Finger4",
+    "ValveBiped.Bip01_R_Finger41",
+    "ValveBiped.Bip01_R_Finger42",
+    "ValveBiped.Bip01_R_Finger3",
+    "ValveBiped.Bip01_R_Finger31",
+    "ValveBiped.Bip01_R_Finger32",
+    "ValveBiped.Bip01_R_Finger2",
+    "ValveBiped.Bip01_R_Finger21",
+    "ValveBiped.Bip01_R_Finger22",
+    "ValveBiped.Bip01_R_Finger1",
+    "ValveBiped.Bip01_R_Finger11",
+    "ValveBiped.Bip01_R_Finger12",
+    "ValveBiped.Bip01_R_Finger0",
+    "ValveBiped.Bip01_R_Finger01",
+    "ValveBiped.Bip01_R_Finger02",
+    "ValveBiped.Bip01_L_Ulna",
+    "ValveBiped.Bip01_R_Ulna",
+    "ValveBiped.Bip01_R_Shoulder",
+    "ValveBiped.Bip01_L_Shoulder",
+    "ValveBiped.Bip01_R_Wrist",
+    "ValveBiped.Bip01_L_Wrist",
+    "j_helmet",
+    "j_nvg",
+    "ValveBiped.Bip01_R_Trapezius",
+    "ValveBiped.Bip01_L_Trapezius"
+   ],
+   "used_bone_names": [
+    "ValveBiped.Bip01_L_Trapezius",
+    "ValveBiped.Bip01_Spine4"
+   ],
+   "materials": [
+    "ch0900_40_01_Upperbody01",
+    "ch0900_40_00_PropsB"
+   ],
+   "bbox_min_cm": [
+    6.33,
+    -13.56,
+    91.04
+   ],
+   "bbox_max_cm": [
+    15.41,
+    -2.44,
+    133.57
+   ],
+   "dims_cm": [
+    9.07,
+    11.12,
+    42.53
+   ],
+   "degenerate_tris": 0,
+   "non_manifold_edges_welded": 421,
+   "size_bytes": 4956658,
+   "sha256": "ace996ad7e5009429b48709098e1eb97b56315dd6d96e3556f7d3daf47806a61",
+   "error": null,
+   "commit": "f677701"
+  },
+  "USS_Commander_Glove.smd": {
+   "kind": "mesh",
+   "tris": 15826,
+   "verts": 47478,
+   "bones": 66,
+   "used_bones": 18,
+   "root_bones": [
+    "ValveBiped.Bip01_Pelvis"
+   ],
+   "non_valvebiped_bones": [
+    "j_helmet",
+    "j_nvg"
+   ],
+   "bone_names": [
+    "ValveBiped.Bip01_Pelvis",
+    "ValveBiped.Bip01_Spine",
+    "ValveBiped.Bip01_Spine1",
+    "ValveBiped.Bip01_Spine2",
+    "ValveBiped.Bip01_Spine4",
+    "ValveBiped.Bip01_Neck1",
+    "ValveBiped.Bip01_Head1",
+    "ValveBiped.forward",
+    "ValveBiped.Bip01_R_Clavicle",
+    "ValveBiped.Bip01_R_UpperArm",
+    "ValveBiped.Bip01_R_Forearm",
+    "ValveBiped.Bip01_R_Hand",
+    "ValveBiped.Anim_Attachment_RH",
+    "ValveBiped.Bip01_L_Clavicle",
+    "ValveBiped.Bip01_L_UpperArm",
+    "ValveBiped.Bip01_L_Forearm",
+    "ValveBiped.Bip01_L_Hand",
+    "ValveBiped.Anim_Attachment_LH",
+    "ValveBiped.Bip01_R_Thigh",
+    "ValveBiped.Bip01_R_Calf",
+    "ValveBiped.Bip01_R_Foot",
+    "ValveBiped.Bip01_R_Toe0",
+    "ValveBiped.Bip01_L_Thigh",
+    "ValveBiped.Bip01_L_Calf",
+    "ValveBiped.Bip01_L_Foot",
+    "ValveBiped.Bip01_L_Toe0",
+    "ValveBiped.Bip01_L_Finger4",
+    "ValveBiped.Bip01_L_Finger41",
+    "ValveBiped.Bip01_L_Finger42",
+    "ValveBiped.Bip01_L_Finger3",
+    "ValveBiped.Bip01_L_Finger31",
+    "ValveBiped.Bip01_L_Finger32",
+    "ValveBiped.Bip01_L_Finger2",
+    "ValveBiped.Bip01_L_Finger21",
+    "ValveBiped.Bip01_L_Finger22",
+    "ValveBiped.Bip01_L_Finger1",
+    "ValveBiped.Bip01_L_Finger11",
+    "ValveBiped.Bip01_L_Finger12",
+    "ValveBiped.Bip01_L_Finger0",
+    "ValveBiped.Bip01_L_Finger01",
+    "ValveBiped.Bip01_L_Finger02",
+    "ValveBiped.Bip01_R_Finger4",
+    "ValveBiped.Bip01_R_Finger41",
+    "ValveBiped.Bip01_R_Finger42",
+    "ValveBiped.Bip01_R_Finger3",
+    "ValveBiped.Bip01_R_Finger31",
+    "ValveBiped.Bip01_R_Finger32",
+    "ValveBiped.Bip01_R_Finger2",
+    "ValveBiped.Bip01_R_Finger21",
+    "ValveBiped.Bip01_R_Finger22",
+    "ValveBiped.Bip01_R_Finger1",
+    "ValveBiped.Bip01_R_Finger11",
+    "ValveBiped.Bip01_R_Finger12",
+    "ValveBiped.Bip01_R_Finger0",
+    "ValveBiped.Bip01_R_Finger01",
+    "ValveBiped.Bip01_R_Finger02",
+    "ValveBiped.Bip01_L_Ulna",
+    "ValveBiped.Bip01_R_Ulna",
+    "ValveBiped.Bip01_R_Shoulder",
+    "ValveBiped.Bip01_L_Shoulder",
+    "ValveBiped.Bip01_R_Wrist",
+    "ValveBiped.Bip01_L_Wrist",
+    "j_helmet",
+    "j_nvg",
+    "ValveBiped.Bip01_R_Trapezius",
+    "ValveBiped.Bip01_L_Trapezius"
+   ],
+   "used_bone_names": [
+    "ValveBiped.Bip01_L_Finger0",
+    "ValveBiped.Bip01_L_Finger01",
+    "ValveBiped.Bip01_L_Finger02",
+    "ValveBiped.Bip01_L_Finger1",
+    "ValveBiped.Bip01_L_Finger11",
+    "ValveBiped.Bip01_L_Finger12",
+    "ValveBiped.Bip01_L_Finger2",
+    "ValveBiped.Bip01_L_Finger21",
+    "ValveBiped.Bip01_L_Finger22",
+    "ValveBiped.Bip01_L_Finger3",
+    "ValveBiped.Bip01_L_Finger31",
+    "ValveBiped.Bip01_L_Finger32",
+    "ValveBiped.Bip01_L_Finger4",
+    "ValveBiped.Bip01_L_Finger41",
+    "ValveBiped.Bip01_L_Finger42",
+    "ValveBiped.Bip01_L_Hand",
+    "ValveBiped.Bip01_L_Ulna",
+    "ValveBiped.Bip01_L_Wrist"
+   ],
+   "materials": [
+    "ch0900_01_00_Glove",
+    "ch0100_01_01_Arm"
+   ],
+   "bbox_min_cm": [
+    38.71,
+    -1.83,
+    64.6
+   ],
+   "bbox_max_cm": [
+    50.63,
+    8.69,
+    81.44
+   ],
+   "dims_cm": [
+    11.92,
+    10.51,
+    16.85
+   ],
+   "degenerate_tris": 0,
+   "non_manifold_edges_welded": 124,
+   "size_bytes": 5766071,
+   "sha256": "03dacb3cc5158370395b08083fcc9ad5c40861504e611438166f8b31e8261cd0",
+   "error": null,
+   "commit": "f677701"
+  },
+  "USS_Commander_head.smd": {
+   "kind": "mesh",
+   "tris": 38067,
+   "verts": 114201,
+   "bones": 66,
+   "used_bones": 5,
+   "root_bones": [
+    "ValveBiped.Bip01_Pelvis"
+   ],
+   "non_valvebiped_bones": [
+    "j_helmet",
+    "j_nvg"
+   ],
+   "bone_names": [
+    "ValveBiped.Bip01_Pelvis",
+    "ValveBiped.Bip01_Spine",
+    "ValveBiped.Bip01_Spine1",
+    "ValveBiped.Bip01_Spine2",
+    "ValveBiped.Bip01_Spine4",
+    "ValveBiped.Bip01_Neck1",
+    "ValveBiped.Bip01_Head1",
+    "ValveBiped.forward",
+    "ValveBiped.Bip01_R_Clavicle",
+    "ValveBiped.Bip01_R_UpperArm",
+    "ValveBiped.Bip01_R_Forearm",
+    "ValveBiped.Bip01_R_Hand",
+    "ValveBiped.Anim_Attachment_RH",
+    "ValveBiped.Bip01_L_Clavicle",
+    "ValveBiped.Bip01_L_UpperArm",
+    "ValveBiped.Bip01_L_Forearm",
+    "ValveBiped.Bip01_L_Hand",
+    "ValveBiped.Anim_Attachment_LH",
+    "ValveBiped.Bip01_R_Thigh",
+    "ValveBiped.Bip01_R_Calf",
+    "ValveBiped.Bip01_R_Foot",
+    "ValveBiped.Bip01_R_Toe0",
+    "ValveBiped.Bip01_L_Thigh",
+    "ValveBiped.Bip01_L_Calf",
+    "ValveBiped.Bip01_L_Foot",
+    "ValveBiped.Bip01_L_Toe0",
+    "ValveBiped.Bip01_L_Finger4",
+    "ValveBiped.Bip01_L_Finger41",
+    "ValveBiped.Bip01_L_Finger42",
+    "ValveBiped.Bip01_L_Finger3",
+    "ValveBiped.Bip01_L_Finger31",
+    "ValveBiped.Bip01_L_Finger32",
+    "ValveBiped.Bip01_L_Finger2",
+    "ValveBiped.Bip01_L_Finger21",
+    "ValveBiped.Bip01_L_Finger22",
+    "ValveBiped.Bip01_L_Finger1",
+    "ValveBiped.Bip01_L_Finger11",
+    "ValveBiped.Bip01_L_Finger12",
+    "ValveBiped.Bip01_L_Finger0",
+    "ValveBiped.Bip01_L_Finger01",
+    "ValveBiped.Bip01_L_Finger02",
+    "ValveBiped.Bip01_R_Finger4",
+    "ValveBiped.Bip01_R_Finger41",
+    "ValveBiped.Bip01_R_Finger42",
+    "ValveBiped.Bip01_R_Finger3",
+    "ValveBiped.Bip01_R_Finger31",
+    "ValveBiped.Bip01_R_Finger32",
+    "ValveBiped.Bip01_R_Finger2",
+    "ValveBiped.Bip01_R_Finger21",
+    "ValveBiped.Bip01_R_Finger22",
+    "ValveBiped.Bip01_R_Finger1",
+    "ValveBiped.Bip01_R_Finger11",
+    "ValveBiped.Bip01_R_Finger12",
+    "ValveBiped.Bip01_R_Finger0",
+    "ValveBiped.Bip01_R_Finger01",
+    "ValveBiped.Bip01_R_Finger02",
+    "ValveBiped.Bip01_L_Ulna",
+    "ValveBiped.Bip01_R_Ulna",
+    "ValveBiped.Bip01_R_Shoulder",
+    "ValveBiped.Bip01_L_Shoulder",
+    "ValveBiped.Bip01_R_Wrist",
+    "ValveBiped.Bip01_L_Wrist",
+    "j_helmet",
+    "j_nvg",
+    "ValveBiped.Bip01_R_Trapezius",
+    "ValveBiped.Bip01_L_Trapezius"
+   ],
+   "used_bone_names": [
+    "ValveBiped.Bip01_Head1",
+    "ValveBiped.Bip01_L_Trapezius",
+    "ValveBiped.Bip01_Neck1",
+    "ValveBiped.Bip01_R_Trapezius",
+    "ValveBiped.Bip01_Spine4"
+   ],
+   "materials": [
+    "ch0900_10_01_HelmetA",
+    "ch0900_10_01_HelmetA_Glass"
+   ],
+   "bbox_min_cm": [
+    -8.34,
+    -18.3,
+    114.81
+   ],
+   "bbox_max_cm": [
+    8.95,
+    7.49,
+    141.6
+   ],
+   "dims_cm": [
+    17.29,
+    25.79,
+    26.79
+   ],
+   "degenerate_tris": 0,
+   "non_manifold_edges_welded": 668,
+   "size_bytes": 11852138,
+   "sha256": "cc04257504327093c4760306b2bfe637eb2dbf57b4553c5a49deaa8c341c090a",
+   "error": null,
+   "commit": "f677701"
+  },
+  "Vader.smd": {
+   "kind": "mesh",
+   "tris": 24245,
+   "verts": 72735,
+   "bones": 56,
+   "used_bones": 53,
+   "root_bones": [
+    "ValveBiped.Bip01_Pelvis"
+   ],
+   "non_valvebiped_bones": [],
+   "bone_names": [
+    "ValveBiped.Bip01_Pelvis",
+    "ValveBiped.Bip01_Spine",
+    "ValveBiped.Bip01_Spine1",
+    "ValveBiped.Bip01_Spine2",
+    "ValveBiped.Bip01_Spine4",
+    "ValveBiped.Bip01_Neck1",
+    "ValveBiped.Bip01_Head1",
+    "ValveBiped.forward",
+    "ValveBiped.Bip01_R_Clavicle",
+    "ValveBiped.Bip01_R_UpperArm",
+    "ValveBiped.Bip01_R_Forearm",
+    "ValveBiped.Bip01_R_Hand",
+    "ValveBiped.Anim_Attachment_RH",
+    "ValveBiped.Bip01_R_Finger2",
+    "ValveBiped.Bip01_R_Finger21",
+    "ValveBiped.Bip01_R_Finger22",
+    "ValveBiped.Bip01_R_Finger1",
+    "ValveBiped.Bip01_R_Finger11",
+    "ValveBiped.Bip01_R_Finger12",
+    "ValveBiped.Bip01_R_Finger0",
+    "ValveBiped.Bip01_R_Finger01",
+    "ValveBiped.Bip01_R_Finger02",
+    "ValveBiped.Bip01_R_Ulna",
+    "ValveBiped.Bip01_R_Wrist",
+    "ValveBiped.Bip01_R_Shoulder",
+    "ValveBiped.Bip01_R_Bicep",
+    "ValveBiped.Bip01_R_Elbow",
+    "ValveBiped.Bip01_R_Trapezius",
+    "ValveBiped.Bip01_L_Clavicle",
+    "ValveBiped.Bip01_L_UpperArm",
+    "ValveBiped.Bip01_L_Forearm",
+    "ValveBiped.Bip01_L_Hand",
+    "ValveBiped.Anim_Attachment_LH",
+    "ValveBiped.Bip01_L_Finger2",
+    "ValveBiped.Bip01_L_Finger21",
+    "ValveBiped.Bip01_L_Finger22",
+    "ValveBiped.Bip01_L_Finger1",
+    "ValveBiped.Bip01_L_Finger11",
+    "ValveBiped.Bip01_L_Finger12",
+    "ValveBiped.Bip01_L_Finger0",
+    "ValveBiped.Bip01_L_Finger01",
+    "ValveBiped.Bip01_L_Finger02",
+    "ValveBiped.Bip01_L_Ulna",
+    "ValveBiped.Bip01_L_Wrist",
+    "ValveBiped.Bip01_L_Elbow",
+    "ValveBiped.Bip01_L_Shoulder",
+    "ValveBiped.Bip01_L_Bicep",
+    "ValveBiped.Bip01_L_Trapezius",
+    "ValveBiped.Bip01_R_Thigh",
+    "ValveBiped.Bip01_R_Calf",
+    "ValveBiped.Bip01_R_Foot",
+    "ValveBiped.Bip01_R_Toe0",
+    "ValveBiped.Bip01_L_Thigh",
+    "ValveBiped.Bip01_L_Calf",
+    "ValveBiped.Bip01_L_Foot",
+    "ValveBiped.Bip01_L_Toe0"
+   ],
+   "used_bone_names": [
+    "ValveBiped.Bip01_Head1",
+    "ValveBiped.Bip01_L_Bicep",
+    "ValveBiped.Bip01_L_Calf",
+    "ValveBiped.Bip01_L_Clavicle",
+    "ValveBiped.Bip01_L_Elbow",
+    "ValveBiped.Bip01_L_Finger0",
+    "ValveBiped.Bip01_L_Finger01",
+    "ValveBiped.Bip01_L_Finger02",
+    "ValveBiped.Bip01_L_Finger1",
+    "ValveBiped.Bip01_L_Finger11",
+    "ValveBiped.Bip01_L_Finger12",
+    "ValveBiped.Bip01_L_Finger2",
+    "ValveBiped.Bip01_L_Finger21",
+    "ValveBiped.Bip01_L_Finger22",
+    "ValveBiped.Bip01_L_Foot",
+    "ValveBiped.Bip01_L_Forearm",
+    "ValveBiped.Bip01_L_Hand",
+    "ValveBiped.Bip01_L_Shoulder",
+    "ValveBiped.Bip01_L_Thigh",
+    "ValveBiped.Bip01_L_Toe0",
+    "ValveBiped.Bip01_L_Trapezius",
+    "ValveBiped.Bip01_L_Ulna",
+    "ValveBiped.Bip01_L_UpperArm",
+    "ValveBiped.Bip01_L_Wrist",
+    "ValveBiped.Bip01_Neck1",
+    "ValveBiped.Bip01_Pelvis",
+    "ValveBiped.Bip01_R_Bicep",
+    "ValveBiped.Bip01_R_Calf",
+    "ValveBiped.Bip01_R_Clavicle",
+    "ValveBiped.Bip01_R_Elbow",
+    "ValveBiped.Bip01_R_Finger0",
+    "ValveBiped.Bip01_R_Finger01",
+    "ValveBiped.Bip01_R_Finger02",
+    "ValveBiped.Bip01_R_Finger1",
+    "ValveBiped.Bip01_R_Finger11",
+    "ValveBiped.Bip01_R_Finger12",
+    "ValveBiped.Bip01_R_Finger2",
+    "ValveBiped.Bip01_R_Finger21",
+    "ValveBiped.Bip01_R_Finger22",
+    "ValveBiped.Bip01_R_Foot",
+    "ValveBiped.Bip01_R_Forearm",
+    "ValveBiped.Bip01_R_Hand",
+    "ValveBiped.Bip01_R_Shoulder",
+    "ValveBiped.Bip01_R_Thigh",
+    "ValveBiped.Bip01_R_Toe0",
+    "ValveBiped.Bip01_R_Trapezius",
+    "ValveBiped.Bip01_R_Ulna",
+    "ValveBiped.Bip01_R_UpperArm",
+    "ValveBiped.Bip01_R_Wrist",
+    "ValveBiped.Bip01_Spine",
+    "ValveBiped.Bip01_Spine1",
+    "ValveBiped.Bip01_Spine2",
+    "ValveBiped.Bip01_Spine4"
+   ],
+   "materials": [
+    "vaderskirt_C",
+    "vaderBody_C",
+    "vaderHelmet_C",
+    "vaderCape_C"
+   ],
+   "bbox_min_cm": [
+    -49.92,
+    -16.45,
+    0.07
+   ],
+   "bbox_max_cm": [
+    49.97,
+    31.93,
+    138.11
+   ],
+   "dims_cm": [
+    99.89,
+    48.38,
+    138.05
+   ],
+   "degenerate_tris": 2854,
+   "non_manifold_edges_welded": 3271,
+   "size_bytes": 8160808,
+   "sha256": "b78754f9f12ec627001acda4fd8cd92ed0f177c73f1140918f072928f4329066",
+   "error": null,
+   "commit": "83a8b9b"
+  },
+  "Vest.smd": {
+   "kind": "mesh",
+   "tris": 8702,
+   "verts": 26106,
+   "bones": 54,
+   "used_bones": 4,
+   "root_bones": [
+    "ValveBiped.Bip01_Pelvis"
+   ],
+   "non_valvebiped_bones": [],
+   "bone_names": [
+    "ValveBiped.Bip01_Pelvis",
+    "ValveBiped.Bip01_L_Thigh",
+    "ValveBiped.Bip01_L_Calf",
+    "ValveBiped.Bip01_L_Foot",
+    "ValveBiped.Bip01_R_Thigh",
+    "ValveBiped.Bip01_R_Calf",
+    "ValveBiped.Bip01_R_Foot",
+    "ValveBiped.Bip01_Spine",
+    "ValveBiped.Bip01_Spine1",
+    "ValveBiped.Bip01_Spine2",
+    "ValveBiped.Bip01_Spine4",
+    "ValveBiped.Bip01_Neck1",
+    "ValveBiped.Bip01_Head1",
+    "ValveBiped.forward",
+    "ValveBiped.Bip01_L_Clavicle",
+    "ValveBiped.Bip01_L_UpperArm",
+    "ValveBiped.Bip01_L_Forearm",
+    "ValveBiped.Bip01_L_Hand",
+    "ValveBiped.Anim_Attachment_LH",
+    "ValveBiped.Bip01_R_Clavicle",
+    "ValveBiped.Bip01_R_UpperArm",
+    "ValveBiped.Bip01_R_Forearm",
+    "ValveBiped.Bip01_R_Hand",
+    "ValveBiped.Anim_Attachment_RH",
+    "ValveBiped.Bip01_L_Toe0",
+    "ValveBiped.Bip01_R_Toe0",
+    "ValveBiped.Bip01_L_Finger2",
+    "ValveBiped.Bip01_L_Finger21",
+    "ValveBiped.Bip01_L_Finger22",
+    "ValveBiped.Bip01_L_Finger1",
+    "ValveBiped.Bip01_L_Finger11",
+    "ValveBiped.Bip01_L_Finger12",
+    "ValveBiped.Bip01_L_Finger0",
+    "ValveBiped.Bip01_L_Finger01",
+    "ValveBiped.Bip01_L_Finger4",
+    "ValveBiped.Bip01_L_Finger41",
+    "ValveBiped.Bip01_L_Finger42",
+    "ValveBiped.Bip01_L_Finger3",
+    "ValveBiped.Bip01_L_Finger31",
+    "ValveBiped.Bip01_L_Finger32",
+    "ValveBiped.Bip01_R_Finger2",
+    "ValveBiped.Bip01_R_Finger21",
+    "ValveBiped.Bip01_R_Finger22",
+    "ValveBiped.Bip01_R_Finger1",
+    "ValveBiped.Bip01_R_Finger11",
+    "ValveBiped.Bip01_R_Finger12",
+    "ValveBiped.Bip01_R_Finger0",
+    "ValveBiped.Bip01_R_Finger01",
+    "ValveBiped.Bip01_R_Finger4",
+    "ValveBiped.Bip01_R_Finger41",
+    "ValveBiped.Bip01_R_Finger42",
+    "ValveBiped.Bip01_R_Finger3",
+    "ValveBiped.Bip01_R_Finger31",
+    "ValveBiped.Bip01_R_Finger32"
+   ],
+   "used_bone_names": [
+    "ValveBiped.Bip01_Pelvis",
+    "ValveBiped.Bip01_Spine",
+    "ValveBiped.Bip01_Spine1",
+    "ValveBiped.Bip01_Spine2"
+   ],
+   "materials": [
+    "Body",
+    "Body_Metal"
+   ],
+   "bbox_min_cm": [
+    -16.42,
+    -23.0,
+    77.32
+   ],
+   "bbox_max_cm": [
+    15.66,
+    7.06,
+    112.88
+   ],
+   "dims_cm": [
+    32.08,
+    30.06,
+    35.55
+   ],
+   "degenerate_tris": 0,
+   "non_manifold_edges_welded": 143,
+   "size_bytes": 2526501,
+   "sha256": "808ea43be6e3fb04eb910f6c7a0b9c10fe0b3f447689e67ba254ddb4d3196f95",
+   "error": null,
+   "commit": "33ef8b5"
+  },
+  "armor.smd": {
+   "kind": "mesh",
+   "tris": 24729,
+   "verts": 74187,
+   "bones": 54,
+   "used_bones": 18,
+   "root_bones": [
+    "ValveBiped.Bip01_Pelvis"
+   ],
+   "non_valvebiped_bones": [],
+   "bone_names": [
+    "ValveBiped.Bip01_Pelvis",
+    "ValveBiped.Bip01_L_Thigh",
+    "ValveBiped.Bip01_L_Calf",
+    "ValveBiped.Bip01_L_Foot",
+    "ValveBiped.Bip01_R_Thigh",
+    "ValveBiped.Bip01_R_Calf",
+    "ValveBiped.Bip01_R_Foot",
+    "ValveBiped.Bip01_Spine",
+    "ValveBiped.Bip01_Spine1",
+    "ValveBiped.Bip01_Spine2",
+    "ValveBiped.Bip01_Spine4",
+    "ValveBiped.Bip01_Neck1",
+    "ValveBiped.Bip01_Head1",
+    "ValveBiped.forward",
+    "ValveBiped.Bip01_L_Clavicle",
+    "ValveBiped.Bip01_L_UpperArm",
+    "ValveBiped.Bip01_L_Forearm",
+    "ValveBiped.Bip01_L_Hand",
+    "ValveBiped.Anim_Attachment_LH",
+    "ValveBiped.Bip01_R_Clavicle",
+    "ValveBiped.Bip01_R_UpperArm",
+    "ValveBiped.Bip01_R_Forearm",
+    "ValveBiped.Bip01_R_Hand",
+    "ValveBiped.Anim_Attachment_RH",
+    "ValveBiped.Bip01_L_Toe0",
+    "ValveBiped.Bip01_R_Toe0",
+    "ValveBiped.Bip01_L_Finger2",
+    "ValveBiped.Bip01_L_Finger21",
+    "ValveBiped.Bip01_L_Finger22",
+    "ValveBiped.Bip01_L_Finger1",
+    "ValveBiped.Bip01_L_Finger11",
+    "ValveBiped.Bip01_L_Finger12",
+    "ValveBiped.Bip01_L_Finger0",
+    "ValveBiped.Bip01_L_Finger01",
+    "ValveBiped.Bip01_L_Finger4",
+    "ValveBiped.Bip01_L_Finger41",
+    "ValveBiped.Bip01_L_Finger42",
+    "ValveBiped.Bip01_L_Finger3",
+    "ValveBiped.Bip01_L_Finger31",
+    "ValveBiped.Bip01_L_Finger32",
+    "ValveBiped.Bip01_R_Finger2",
+    "ValveBiped.Bip01_R_Finger21",
+    "ValveBiped.Bip01_R_Finger22",
+    "ValveBiped.Bip01_R_Finger1",
+    "ValveBiped.Bip01_R_Finger11",
+    "ValveBiped.Bip01_R_Finger12",
+    "ValveBiped.Bip01_R_Finger0",
+    "ValveBiped.Bip01_R_Finger01",
+    "ValveBiped.Bip01_R_Finger4",
+    "ValveBiped.Bip01_R_Finger41",
+    "ValveBiped.Bip01_R_Finger42",
+    "ValveBiped.Bip01_R_Finger3",
+    "ValveBiped.Bip01_R_Finger31",
+    "ValveBiped.Bip01_R_Finger32"
+   ],
+   "used_bone_names": [
+    "ValveBiped.Bip01_L_Calf",
+    "ValveBiped.Bip01_L_Clavicle",
+    "ValveBiped.Bip01_L_Foot",
+    "ValveBiped.Bip01_L_Forearm",
+    "ValveBiped.Bip01_L_Thigh",
+    "ValveBiped.Bip01_L_Toe0",
+    "ValveBiped.Bip01_L_UpperArm",
+    "ValveBiped.Bip01_Pelvis",
+    "ValveBiped.Bip01_R_Calf",
+    "ValveBiped.Bip01_R_Clavicle",
+    "ValveBiped.Bip01_R_Foot",
+    "ValveBiped.Bip01_R_Forearm",
+    "ValveBiped.Bip01_R_Thigh",
+    "ValveBiped.Bip01_R_Toe0",
+    "ValveBiped.Bip01_R_UpperArm",
+    "ValveBiped.Bip01_Spine",
+    "ValveBiped.Bip01_Spine1",
+    "ValveBiped.Bip01_Spine2"
+   ],
+   "materials": [
+    "Body",
+    "Body_Metal"
+   ],
+   "bbox_min_cm": [
+    -41.99,
+    -19.55,
+    -0.64
+   ],
+   "bbox_max_cm": [
+    41.99,
+    14.04,
+    121.35
+   ],
+   "dims_cm": [
+    83.98,
+    33.59,
+    121.98
+   ],
+   "degenerate_tris": 2,
+   "non_manifold_edges_welded": 68,
+   "size_bytes": 7381993,
+   "sha256": "8737eaa2a29b4bfbb0121bb6234a4ba2d69aaabd9d59198520857fe228c79c03",
+   "error": null,
+   "commit": "33ef8b5"
+  },
+  "belt.smd": {
+   "kind": "mesh",
+   "tris": 4648,
+   "verts": 13944,
+   "bones": 54,
+   "used_bones": 2,
+   "root_bones": [
+    "ValveBiped.Bip01_Pelvis"
+   ],
+   "non_valvebiped_bones": [],
+   "bone_names": [
+    "ValveBiped.Bip01_Pelvis",
+    "ValveBiped.Bip01_L_Thigh",
+    "ValveBiped.Bip01_L_Calf",
+    "ValveBiped.Bip01_L_Foot",
+    "ValveBiped.Bip01_R_Thigh",
+    "ValveBiped.Bip01_R_Calf",
+    "ValveBiped.Bip01_R_Foot",
+    "ValveBiped.Bip01_Spine",
+    "ValveBiped.Bip01_Spine1",
+    "ValveBiped.Bip01_Spine2",
+    "ValveBiped.Bip01_Spine4",
+    "ValveBiped.Bip01_Neck1",
+    "ValveBiped.Bip01_Head1",
+    "ValveBiped.forward",
+    "ValveBiped.Bip01_L_Clavicle",
+    "ValveBiped.Bip01_L_UpperArm",
+    "ValveBiped.Bip01_L_Forearm",
+    "ValveBiped.Bip01_L_Hand",
+    "ValveBiped.Anim_Attachment_LH",
+    "ValveBiped.Bip01_R_Clavicle",
+    "ValveBiped.Bip01_R_UpperArm",
+    "ValveBiped.Bip01_R_Forearm",
+    "ValveBiped.Bip01_R_Hand",
+    "ValveBiped.Anim_Attachment_RH",
+    "ValveBiped.Bip01_L_Toe0",
+    "ValveBiped.Bip01_R_Toe0",
+    "ValveBiped.Bip01_L_Finger2",
+    "ValveBiped.Bip01_L_Finger21",
+    "ValveBiped.Bip01_L_Finger22",
+    "ValveBiped.Bip01_L_Finger1",
+    "ValveBiped.Bip01_L_Finger11",
+    "ValveBiped.Bip01_L_Finger12",
+    "ValveBiped.Bip01_L_Finger0",
+    "ValveBiped.Bip01_L_Finger01",
+    "ValveBiped.Bip01_L_Finger4",
+    "ValveBiped.Bip01_L_Finger41",
+    "ValveBiped.Bip01_L_Finger42",
+    "ValveBiped.Bip01_L_Finger3",
+    "ValveBiped.Bip01_L_Finger31",
+    "ValveBiped.Bip01_L_Finger32",
+    "ValveBiped.Bip01_R_Finger2",
+    "ValveBiped.Bip01_R_Finger21",
+    "ValveBiped.Bip01_R_Finger22",
+    "ValveBiped.Bip01_R_Finger1",
+    "ValveBiped.Bip01_R_Finger11",
+    "ValveBiped.Bip01_R_Finger12",
+    "ValveBiped.Bip01_R_Finger0",
+    "ValveBiped.Bip01_R_Finger01",
+    "ValveBiped.Bip01_R_Finger4",
+    "ValveBiped.Bip01_R_Finger41",
+    "ValveBiped.Bip01_R_Finger42",
+    "ValveBiped.Bip01_R_Finger3",
+    "ValveBiped.Bip01_R_Finger31",
+    "ValveBiped.Bip01_R_Finger32"
+   ],
+   "used_bone_names": [
+    "ValveBiped.Bip01_Pelvis",
+    "ValveBiped.Bip01_R_Thigh"
+   ],
+   "materials": [
+    "Body",
+    "Body_Metal"
+   ],
+   "bbox_min_cm": [
+    -18.32,
+    -17.07,
+    64.08
+   ],
+   "bbox_max_cm": [
+    16.73,
+    10.57,
+    82.5
+   ],
+   "dims_cm": [
+    35.04,
+    27.64,
+    18.42
+   ],
+   "degenerate_tris": 0,
+   "non_manifold_edges_welded": 16,
+   "size_bytes": 1356591,
+   "sha256": "e4f96c6a037bc8cb1a99835e282a50d4ab36a66d407538350d2c7b536db6bc69",
+   "error": null,
+   "commit": "33ef8b5"
+  },
+  "commander_pm_physics.smd": {
+   "kind": "physics",
+   "tris": 764,
+   "verts": 2292,
+   "bones": 66,
+   "used_bones": 0,
+   "root_bones": [
+    "ValveBiped.Bip01_Pelvis"
+   ],
+   "non_valvebiped_bones": [
+    "j_helmet",
+    "j_nvg"
+   ],
+   "bone_names": [
+    "ValveBiped.Bip01_Pelvis",
+    "ValveBiped.Bip01_Spine",
+    "ValveBiped.Bip01_Spine1",
+    "ValveBiped.Bip01_Spine2",
+    "ValveBiped.Bip01_Spine4",
+    "ValveBiped.Bip01_Neck1",
+    "ValveBiped.Bip01_Head1",
+    "ValveBiped.forward",
+    "ValveBiped.Bip01_R_Clavicle",
+    "ValveBiped.Bip01_R_UpperArm",
+    "ValveBiped.Bip01_R_Forearm",
+    "ValveBiped.Bip01_R_Hand",
+    "ValveBiped.Anim_Attachment_RH",
+    "ValveBiped.Bip01_L_Clavicle",
+    "ValveBiped.Bip01_L_UpperArm",
+    "ValveBiped.Bip01_L_Forearm",
+    "ValveBiped.Bip01_L_Hand",
+    "ValveBiped.Anim_Attachment_LH",
+    "ValveBiped.Bip01_R_Thigh",
+    "ValveBiped.Bip01_R_Calf",
+    "ValveBiped.Bip01_R_Foot",
+    "ValveBiped.Bip01_R_Toe0",
+    "ValveBiped.Bip01_L_Thigh",
+    "ValveBiped.Bip01_L_Calf",
+    "ValveBiped.Bip01_L_Foot",
+    "ValveBiped.Bip01_L_Toe0",
+    "ValveBiped.Bip01_L_Finger4",
+    "ValveBiped.Bip01_L_Finger41",
+    "ValveBiped.Bip01_L_Finger42",
+    "ValveBiped.Bip01_L_Finger3",
+    "ValveBiped.Bip01_L_Finger31",
+    "ValveBiped.Bip01_L_Finger32",
+    "ValveBiped.Bip01_L_Finger2",
+    "ValveBiped.Bip01_L_Finger21",
+    "ValveBiped.Bip01_L_Finger22",
+    "ValveBiped.Bip01_L_Finger1",
+    "ValveBiped.Bip01_L_Finger11",
+    "ValveBiped.Bip01_L_Finger12",
+    "ValveBiped.Bip01_L_Finger0",
+    "ValveBiped.Bip01_L_Finger01",
+    "ValveBiped.Bip01_L_Finger02",
+    "ValveBiped.Bip01_R_Finger4",
+    "ValveBiped.Bip01_R_Finger41",
+    "ValveBiped.Bip01_R_Finger42",
+    "ValveBiped.Bip01_R_Finger3",
+    "ValveBiped.Bip01_R_Finger31",
+    "ValveBiped.Bip01_R_Finger32",
+    "ValveBiped.Bip01_R_Finger2",
+    "ValveBiped.Bip01_R_Finger21",
+    "ValveBiped.Bip01_R_Finger22",
+    "ValveBiped.Bip01_R_Finger1",
+    "ValveBiped.Bip01_R_Finger11",
+    "ValveBiped.Bip01_R_Finger12",
+    "ValveBiped.Bip01_R_Finger0",
+    "ValveBiped.Bip01_R_Finger01",
+    "ValveBiped.Bip01_R_Finger02",
+    "ValveBiped.Bip01_L_Ulna",
+    "ValveBiped.Bip01_R_Ulna",
+    "ValveBiped.Bip01_R_Shoulder",
+    "ValveBiped.Bip01_L_Shoulder",
+    "ValveBiped.Bip01_R_Wrist",
+    "ValveBiped.Bip01_L_Wrist",
+    "j_helmet",
+    "j_nvg",
+    "ValveBiped.Bip01_R_Trapezius",
+    "ValveBiped.Bip01_L_Trapezius"
+   ],
+   "used_bone_names": [],
+   "materials": [
+    "phy"
+   ],
+   "bbox_min_cm": [
+    -49.93,
+    -15.07,
+    0.26
+   ],
+   "bbox_max_cm": [
+    50.33,
+    12.27,
+    138.01
+   ],
+   "dims_cm": [
+    100.26,
+    27.34,
+    137.75
+   ],
+   "degenerate_tris": 0,
+   "non_manifold_edges_welded": 0,
+   "size_bytes": 170236,
+   "sha256": "c52e9851774899a8fcd8be0fe8bf4c1f4dbc763482596603db7c8a84868cc434",
+   "error": null,
+   "commit": "dac3749"
+  },
+  "darth_vader_physics.smd": {
+   "kind": "physics",
+   "tris": 762,
+   "verts": 2286,
+   "bones": 56,
+   "used_bones": 0,
+   "root_bones": [
+    "ValveBiped.Bip01_Pelvis"
+   ],
+   "non_valvebiped_bones": [],
+   "bone_names": [
+    "ValveBiped.Bip01_Pelvis",
+    "ValveBiped.Bip01_Spine",
+    "ValveBiped.Bip01_Spine1",
+    "ValveBiped.Bip01_Spine2",
+    "ValveBiped.Bip01_Spine4",
+    "ValveBiped.Bip01_Neck1",
+    "ValveBiped.Bip01_Head1",
+    "ValveBiped.forward",
+    "ValveBiped.Bip01_R_Clavicle",
+    "ValveBiped.Bip01_R_UpperArm",
+    "ValveBiped.Bip01_R_Forearm",
+    "ValveBiped.Bip01_R_Hand",
+    "ValveBiped.Anim_Attachment_RH",
+    "ValveBiped.Bip01_R_Finger2",
+    "ValveBiped.Bip01_R_Finger21",
+    "ValveBiped.Bip01_R_Finger22",
+    "ValveBiped.Bip01_R_Finger1",
+    "ValveBiped.Bip01_R_Finger11",
+    "ValveBiped.Bip01_R_Finger12",
+    "ValveBiped.Bip01_R_Finger0",
+    "ValveBiped.Bip01_R_Finger01",
+    "ValveBiped.Bip01_R_Finger02",
+    "ValveBiped.Bip01_R_Ulna",
+    "ValveBiped.Bip01_R_Wrist",
+    "ValveBiped.Bip01_R_Shoulder",
+    "ValveBiped.Bip01_R_Bicep",
+    "ValveBiped.Bip01_R_Elbow",
+    "ValveBiped.Bip01_R_Trapezius",
+    "ValveBiped.Bip01_L_Clavicle",
+    "ValveBiped.Bip01_L_UpperArm",
+    "ValveBiped.Bip01_L_Forearm",
+    "ValveBiped.Bip01_L_Hand",
+    "ValveBiped.Anim_Attachment_LH",
+    "ValveBiped.Bip01_L_Finger2",
+    "ValveBiped.Bip01_L_Finger21",
+    "ValveBiped.Bip01_L_Finger22",
+    "ValveBiped.Bip01_L_Finger1",
+    "ValveBiped.Bip01_L_Finger11",
+    "ValveBiped.Bip01_L_Finger12",
+    "ValveBiped.Bip01_L_Finger0",
+    "ValveBiped.Bip01_L_Finger01",
+    "ValveBiped.Bip01_L_Finger02",
+    "ValveBiped.Bip01_L_Ulna",
+    "ValveBiped.Bip01_L_Wrist",
+    "ValveBiped.Bip01_L_Elbow",
+    "ValveBiped.Bip01_L_Shoulder",
+    "ValveBiped.Bip01_L_Bicep",
+    "ValveBiped.Bip01_L_Trapezius",
+    "ValveBiped.Bip01_R_Thigh",
+    "ValveBiped.Bip01_R_Calf",
+    "ValveBiped.Bip01_R_Foot",
+    "ValveBiped.Bip01_R_Toe0",
+    "ValveBiped.Bip01_L_Thigh",
+    "ValveBiped.Bip01_L_Calf",
+    "ValveBiped.Bip01_L_Foot",
+    "ValveBiped.Bip01_L_Toe0"
+   ],
+   "used_bone_names": [],
+   "materials": [
+    "phy"
+   ],
+   "bbox_min_cm": [
+    -49.93,
+    -15.07,
+    0.24
+   ],
+   "bbox_max_cm": [
+    50.33,
+    12.27,
+    138.01
+   ],
+   "dims_cm": [
+    100.26,
+    27.34,
+    137.77
+   ],
+   "degenerate_tris": 0,
+   "non_manifold_edges_welded": 0,
+   "size_bytes": 168837,
+   "sha256": "813bffe0887b082aed17508c39edd13875a8dafddd33e94d5079a4543dbe04f6",
+   "error": null,
+   "commit": "83a8b9b"
+  },
+  "deathtrooper_physics.smd": {
+   "kind": "physics",
+   "tris": 3714,
+   "verts": 11142,
+   "bones": 54,
+   "used_bones": 0,
+   "root_bones": [
+    "ValveBiped.Bip01_Pelvis"
+   ],
+   "non_valvebiped_bones": [],
+   "bone_names": [
+    "ValveBiped.Bip01_Pelvis",
+    "ValveBiped.Bip01_L_Thigh",
+    "ValveBiped.Bip01_L_Calf",
+    "ValveBiped.Bip01_L_Foot",
+    "ValveBiped.Bip01_R_Thigh",
+    "ValveBiped.Bip01_R_Calf",
+    "ValveBiped.Bip01_R_Foot",
+    "ValveBiped.Bip01_Spine",
+    "ValveBiped.Bip01_Spine1",
+    "ValveBiped.Bip01_Spine2",
+    "ValveBiped.Bip01_Spine4",
+    "ValveBiped.Bip01_Neck1",
+    "ValveBiped.Bip01_Head1",
+    "ValveBiped.forward",
+    "ValveBiped.Bip01_L_Clavicle",
+    "ValveBiped.Bip01_L_UpperArm",
+    "ValveBiped.Bip01_L_Forearm",
+    "ValveBiped.Bip01_L_Hand",
+    "ValveBiped.Anim_Attachment_LH",
+    "ValveBiped.Bip01_R_Clavicle",
+    "ValveBiped.Bip01_R_UpperArm",
+    "ValveBiped.Bip01_R_Forearm",
+    "ValveBiped.Bip01_R_Hand",
+    "ValveBiped.Anim_Attachment_RH",
+    "ValveBiped.Bip01_L_Toe0",
+    "ValveBiped.Bip01_R_Toe0",
+    "ValveBiped.Bip01_L_Finger2",
+    "ValveBiped.Bip01_L_Finger21",
+    "ValveBiped.Bip01_L_Finger22",
+    "ValveBiped.Bip01_L_Finger1",
+    "ValveBiped.Bip01_L_Finger11",
+    "ValveBiped.Bip01_L_Finger12",
+    "ValveBiped.Bip01_L_Finger0",
+    "ValveBiped.Bip01_L_Finger01",
+    "ValveBiped.Bip01_L_Finger4",
+    "ValveBiped.Bip01_L_Finger41",
+    "ValveBiped.Bip01_L_Finger42",
+    "ValveBiped.Bip01_L_Finger3",
+    "ValveBiped.Bip01_L_Finger31",
+    "ValveBiped.Bip01_L_Finger32",
+    "ValveBiped.Bip01_R_Finger2",
+    "ValveBiped.Bip01_R_Finger21",
+    "ValveBiped.Bip01_R_Finger22",
+    "ValveBiped.Bip01_R_Finger1",
+    "ValveBiped.Bip01_R_Finger11",
+    "ValveBiped.Bip01_R_Finger12",
+    "ValveBiped.Bip01_R_Finger0",
+    "ValveBiped.Bip01_R_Finger01",
+    "ValveBiped.Bip01_R_Finger4",
+    "ValveBiped.Bip01_R_Finger41",
+    "ValveBiped.Bip01_R_Finger42",
+    "ValveBiped.Bip01_R_Finger3",
+    "ValveBiped.Bip01_R_Finger31",
+    "ValveBiped.Bip01_R_Finger32"
+   ],
+   "used_bone_names": [],
+   "materials": [
+    "phy"
+   ],
+   "bbox_min_cm": [
+    -45.02,
+    -25.18,
+    -0.24
+   ],
+   "bbox_max_cm": [
+    45.03,
+    12.41,
+    139.07
+   ],
+   "dims_cm": [
+    90.05,
+    37.59,
+    139.31
+   ],
+   "degenerate_tris": 0,
+   "non_manifold_edges_welded": 0,
+   "size_bytes": 800691,
+   "sha256": "66234c94a03fa6a762536246e801fbebfe522d21887d893269e9ece87c9e285f",
+   "error": null,
+   "commit": "33ef8b5"
+  },
+  "grunt_ragdoll_physics.smd": {
+   "kind": "physics",
+   "tris": 862,
+   "verts": 2586,
+   "bones": 66,
+   "used_bones": 0,
+   "root_bones": [
+    "ValveBiped.Bip01_Pelvis"
+   ],
+   "non_valvebiped_bones": [
+    "j_helmet",
+    "j_nvg"
+   ],
+   "bone_names": [
+    "ValveBiped.Bip01_Pelvis",
+    "ValveBiped.Bip01_Spine",
+    "ValveBiped.Bip01_Spine1",
+    "ValveBiped.Bip01_Spine2",
+    "ValveBiped.Bip01_Spine4",
+    "ValveBiped.Bip01_Neck1",
+    "ValveBiped.Bip01_Head1",
+    "ValveBiped.forward",
+    "ValveBiped.Bip01_R_Clavicle",
+    "ValveBiped.Bip01_R_UpperArm",
+    "ValveBiped.Bip01_R_Forearm",
+    "ValveBiped.Bip01_R_Hand",
+    "ValveBiped.Anim_Attachment_RH",
+    "ValveBiped.Bip01_L_Clavicle",
+    "ValveBiped.Bip01_L_UpperArm",
+    "ValveBiped.Bip01_L_Forearm",
+    "ValveBiped.Bip01_L_Hand",
+    "ValveBiped.Anim_Attachment_LH",
+    "ValveBiped.Bip01_R_Thigh",
+    "ValveBiped.Bip01_R_Calf",
+    "ValveBiped.Bip01_R_Foot",
+    "ValveBiped.Bip01_R_Toe0",
+    "ValveBiped.Bip01_L_Thigh",
+    "ValveBiped.Bip01_L_Calf",
+    "ValveBiped.Bip01_L_Foot",
+    "ValveBiped.Bip01_L_Toe0",
+    "ValveBiped.Bip01_L_Finger4",
+    "ValveBiped.Bip01_L_Finger41",
+    "ValveBiped.Bip01_L_Finger42",
+    "ValveBiped.Bip01_L_Finger3",
+    "ValveBiped.Bip01_L_Finger31",
+    "ValveBiped.Bip01_L_Finger32",
+    "ValveBiped.Bip01_L_Finger2",
+    "ValveBiped.Bip01_L_Finger21",
+    "ValveBiped.Bip01_L_Finger22",
+    "ValveBiped.Bip01_L_Finger1",
+    "ValveBiped.Bip01_L_Finger11",
+    "ValveBiped.Bip01_L_Finger12",
+    "ValveBiped.Bip01_L_Finger0",
+    "ValveBiped.Bip01_L_Finger01",
+    "ValveBiped.Bip01_L_Finger02",
+    "ValveBiped.Bip01_R_Finger4",
+    "ValveBiped.Bip01_R_Finger41",
+    "ValveBiped.Bip01_R_Finger42",
+    "ValveBiped.Bip01_R_Finger3",
+    "ValveBiped.Bip01_R_Finger31",
+    "ValveBiped.Bip01_R_Finger32",
+    "ValveBiped.Bip01_R_Finger2",
+    "ValveBiped.Bip01_R_Finger21",
+    "ValveBiped.Bip01_R_Finger22",
+    "ValveBiped.Bip01_R_Finger1",
+    "ValveBiped.Bip01_R_Finger11",
+    "ValveBiped.Bip01_R_Finger12",
+    "ValveBiped.Bip01_R_Finger0",
+    "ValveBiped.Bip01_R_Finger01",
+    "ValveBiped.Bip01_R_Finger02",
+    "ValveBiped.Bip01_L_Ulna",
+    "ValveBiped.Bip01_R_Ulna",
+    "ValveBiped.Bip01_R_Shoulder",
+    "ValveBiped.Bip01_L_Shoulder",
+    "ValveBiped.Bip01_R_Wrist",
+    "ValveBiped.Bip01_L_Wrist",
+    "j_helmet",
+    "j_nvg",
+    "ValveBiped.Bip01_R_Trapezius",
+    "ValveBiped.Bip01_L_Trapezius"
+   ],
+   "used_bone_names": [],
+   "materials": [
+    "phy"
+   ],
+   "bbox_min_cm": [
+    -48.88,
+    -11.77,
+    0.26
+   ],
+   "bbox_max_cm": [
+    49.04,
+    8.94,
+    133.72
+   ],
+   "dims_cm": [
+    97.92,
+    20.71,
+    133.46
+   ],
+   "degenerate_tris": 0,
+   "non_manifold_edges_welded": 0,
+   "size_bytes": 190573,
+   "sha256": "489d6b794ac7680907d26011f8c7092f09b942fa559ef80a10ce2ab842231e12",
+   "error": null,
+   "commit": "dac3749"
+  },
+  "pauldron.smd": {
+   "kind": "mesh",
+   "tris": 3902,
+   "verts": 11706,
+   "bones": 54,
+   "used_bones": 4,
+   "root_bones": [
+    "ValveBiped.Bip01_Pelvis"
+   ],
+   "non_valvebiped_bones": [],
+   "bone_names": [
+    "ValveBiped.Bip01_Pelvis",
+    "ValveBiped.Bip01_L_Thigh",
+    "ValveBiped.Bip01_L_Calf",
+    "ValveBiped.Bip01_L_Foot",
+    "ValveBiped.Bip01_R_Thigh",
+    "ValveBiped.Bip01_R_Calf",
+    "ValveBiped.Bip01_R_Foot",
+    "ValveBiped.Bip01_Spine",
+    "ValveBiped.Bip01_Spine1",
+    "ValveBiped.Bip01_Spine2",
+    "ValveBiped.Bip01_Spine4",
+    "ValveBiped.Bip01_Neck1",
+    "ValveBiped.Bip01_Head1",
+    "ValveBiped.forward",
+    "ValveBiped.Bip01_L_Clavicle",
+    "ValveBiped.Bip01_L_UpperArm",
+    "ValveBiped.Bip01_L_Forearm",
+    "ValveBiped.Bip01_L_Hand",
+    "ValveBiped.Anim_Attachment_LH",
+    "ValveBiped.Bip01_R_Clavicle",
+    "ValveBiped.Bip01_R_UpperArm",
+    "ValveBiped.Bip01_R_Forearm",
+    "ValveBiped.Bip01_R_Hand",
+    "ValveBiped.Anim_Attachment_RH",
+    "ValveBiped.Bip01_L_Toe0",
+    "ValveBiped.Bip01_R_Toe0",
+    "ValveBiped.Bip01_L_Finger2",
+    "ValveBiped.Bip01_L_Finger21",
+    "ValveBiped.Bip01_L_Finger22",
+    "ValveBiped.Bip01_L_Finger1",
+    "ValveBiped.Bip01_L_Finger11",
+    "ValveBiped.Bip01_L_Finger12",
+    "ValveBiped.Bip01_L_Finger0",
+    "ValveBiped.Bip01_L_Finger01",
+    "ValveBiped.Bip01_L_Finger4",
+    "ValveBiped.Bip01_L_Finger41",
+    "ValveBiped.Bip01_L_Finger42",
+    "ValveBiped.Bip01_L_Finger3",
+    "ValveBiped.Bip01_L_Finger31",
+    "ValveBiped.Bip01_L_Finger32",
+    "ValveBiped.Bip01_R_Finger2",
+    "ValveBiped.Bip01_R_Finger21",
+    "ValveBiped.Bip01_R_Finger22",
+    "ValveBiped.Bip01_R_Finger1",
+    "ValveBiped.Bip01_R_Finger11",
+    "ValveBiped.Bip01_R_Finger12",
+    "ValveBiped.Bip01_R_Finger0",
+    "ValveBiped.Bip01_R_Finger01",
+    "ValveBiped.Bip01_R_Finger4",
+    "ValveBiped.Bip01_R_Finger41",
+    "ValveBiped.Bip01_R_Finger42",
+    "ValveBiped.Bip01_R_Finger3",
+    "ValveBiped.Bip01_R_Finger31",
+    "ValveBiped.Bip01_R_Finger32"
+   ],
+   "used_bone_names": [
+    "ValveBiped.Bip01_Head1",
+    "ValveBiped.Bip01_Neck1",
+    "ValveBiped.Bip01_R_Clavicle",
+    "ValveBiped.Bip01_Spine2"
+   ],
+   "materials": [
+    "Body",
+    "Body_Metal"
+   ],
+   "bbox_min_cm": [
+    -28.08,
+    -10.9,
+    100.81
+   ],
+   "bbox_max_cm": [
+    7.88,
+    10.25,
+    122.81
+   ],
+   "dims_cm": [
+    35.96,
+    21.15,
+    22.0
+   ],
+   "degenerate_tris": 0,
+   "non_manifold_edges_welded": 0,
+   "size_bytes": 1203887,
+   "sha256": "b77a951804018a39838deb403b4a22dac33696060bc6ba685f39fe8ba9dd0b37",
+   "error": null,
+   "commit": "33ef8b5"
+  },
+  "suit.smd": {
+   "kind": "mesh",
+   "tris": 7093,
+   "verts": 21279,
+   "bones": 54,
+   "used_bones": 17,
+   "root_bones": [
+    "ValveBiped.Bip01_Pelvis"
+   ],
+   "non_valvebiped_bones": [],
+   "bone_names": [
+    "ValveBiped.Bip01_Pelvis",
+    "ValveBiped.Bip01_L_Thigh",
+    "ValveBiped.Bip01_L_Calf",
+    "ValveBiped.Bip01_L_Foot",
+    "ValveBiped.Bip01_R_Thigh",
+    "ValveBiped.Bip01_R_Calf",
+    "ValveBiped.Bip01_R_Foot",
+    "ValveBiped.Bip01_Spine",
+    "ValveBiped.Bip01_Spine1",
+    "ValveBiped.Bip01_Spine2",
+    "ValveBiped.Bip01_Spine4",
+    "ValveBiped.Bip01_Neck1",
+    "ValveBiped.Bip01_Head1",
+    "ValveBiped.forward",
+    "ValveBiped.Bip01_L_Clavicle",
+    "ValveBiped.Bip01_L_UpperArm",
+    "ValveBiped.Bip01_L_Forearm",
+    "ValveBiped.Bip01_L_Hand",
+    "ValveBiped.Anim_Attachment_LH",
+    "ValveBiped.Bip01_R_Clavicle",
+    "ValveBiped.Bip01_R_UpperArm",
+    "ValveBiped.Bip01_R_Forearm",
+    "ValveBiped.Bip01_R_Hand",
+    "ValveBiped.Anim_Attachment_RH",
+    "ValveBiped.Bip01_L_Toe0",
+    "ValveBiped.Bip01_R_Toe0",
+    "ValveBiped.Bip01_L_Finger2",
+    "ValveBiped.Bip01_L_Finger21",
+    "ValveBiped.Bip01_L_Finger22",
+    "ValveBiped.Bip01_L_Finger1",
+    "ValveBiped.Bip01_L_Finger11",
+    "ValveBiped.Bip01_L_Finger12",
+    "ValveBiped.Bip01_L_Finger0",
+    "ValveBiped.Bip01_L_Finger01",
+    "ValveBiped.Bip01_L_Finger4",
+    "ValveBiped.Bip01_L_Finger41",
+    "ValveBiped.Bip01_L_Finger42",
+    "ValveBiped.Bip01_L_Finger3",
+    "ValveBiped.Bip01_L_Finger31",
+    "ValveBiped.Bip01_L_Finger32",
+    "ValveBiped.Bip01_R_Finger2",
+    "ValveBiped.Bip01_R_Finger21",
+    "ValveBiped.Bip01_R_Finger22",
+    "ValveBiped.Bip01_R_Finger1",
+    "ValveBiped.Bip01_R_Finger11",
+    "ValveBiped.Bip01_R_Finger12",
+    "ValveBiped.Bip01_R_Finger0",
+    "ValveBiped.Bip01_R_Finger01",
+    "ValveBiped.Bip01_R_Finger4",
+    "ValveBiped.Bip01_R_Finger41",
+    "ValveBiped.Bip01_R_Finger42",
+    "ValveBiped.Bip01_R_Finger3",
+    "ValveBiped.Bip01_R_Finger31",
+    "ValveBiped.Bip01_R_Finger32"
+   ],
+   "used_bone_names": [
+    "ValveBiped.Bip01_Head1",
+    "ValveBiped.Bip01_L_Calf",
+    "ValveBiped.Bip01_L_Clavicle",
+    "ValveBiped.Bip01_L_Forearm",
+    "ValveBiped.Bip01_L_Thigh",
+    "ValveBiped.Bip01_L_UpperArm",
+    "ValveBiped.Bip01_Neck1",
+    "ValveBiped.Bip01_Pelvis",
+    "ValveBiped.Bip01_R_Calf",
+    "ValveBiped.Bip01_R_Clavicle",
+    "ValveBiped.Bip01_R_Forearm",
+    "ValveBiped.Bip01_R_Thigh",
+    "ValveBiped.Bip01_R_UpperArm",
+    "ValveBiped.Bip01_Spine",
+    "ValveBiped.Bip01_Spine1",
+    "ValveBiped.Bip01_Spine2",
+    "ValveBiped.Bip01_Spine4"
+   ],
+   "materials": [
+    "Body",
+    "Body_Metal"
+   ],
+   "bbox_min_cm": [
+    -38.47,
+    -13.81,
+    26.86
+   ],
+   "bbox_max_cm": [
+    38.67,
+    9.95,
+    125.0
+   ],
+   "dims_cm": [
+    77.14,
+    23.75,
+    98.14
+   ],
+   "degenerate_tris": 0,
+   "non_manifold_edges_welded": 89,
+   "size_bytes": 2287159,
+   "sha256": "e1c0aba185fa512118de83c424452819cfb75b8cecab3b50bb93eab9e148ee4d",
+   "error": null,
+   "commit": "33ef8b5"
+  }
+ },
+ "qcs": {
+  "commander_pm.qc": {
+   "modelname": "Arty/Resident Evil Requiem/Characters/Umbrella Security Service/Commander/Commander_PM.mdl",
+   "cdmaterials": [
+    "Arty/Resident Evil Requiem/Characters/Umbrella Security Service/Commander/",
+    "Arty/Resident Evil Requiem/Characters/Umbrella Security Service/Commander/Head/"
+   ],
+   "includemodel": [
+    "m_anm.mdl"
+   ],
+   "surfaceprop": "flesh",
+   "scale": "1",
+   "bodygroups": [
+    {
+     "name": "Commander",
+     "options": [
+      [
+       "studio",
+       "USS_Commander_head.smd"
+      ]
+     ]
+    },
+    {
+     "name": "USS_Commander_Body",
+     "options": [
+      [
+       "studio",
+       "USS_Commander_Body.smd"
+      ]
+     ]
+    },
+    {
+     "name": "Arms",
+     "options": [
+      [
+       "studio",
+       "USS_Commander_Glove.smd"
+      ],
+      [
+       "studio",
+       "USS_Commander_Arm.smd"
+      ]
+     ]
+    },
+    {
+     "name": "Glove R",
+     "options": [
+      [
+       "studio",
+       "USS_Glove_R.smd"
+      ]
+     ]
+    },
+    {
+     "name": "USS_Lowerbody",
+     "options": [
+      [
+       "studio",
+       "USS_Lowerbody.smd"
+      ]
+     ]
+    },
+    {
+     "name": "Carrier Magazines",
+     "options": [
+      [
+       "studio",
+       "USS_Commander_Body_Magazines.smd"
+      ],
+      [
+       "blank",
+       null
+      ]
+     ]
+    },
+    {
+     "name": "Tablet",
+     "options": [
+      [
+       "studio",
+       "USS_Commander_Body_Phone.smd"
+      ],
+      [
+       "blank",
+       null
+      ]
+     ]
+    },
+    {
+     "name": "Carrier Pouches",
+     "options": [
+      [
+       "studio",
+       "USS_Commander_Body_Pouches.smd"
+      ],
+      [
+       "blank",
+       null
+      ]
+     ]
+    },
+    {
+     "name": "Radio",
+     "options": [
+      [
+       "studio",
+       "USS_Commander_Body_Radio.smd"
+      ],
+      [
+       "blank",
+       null
+      ]
+     ]
+    },
+    {
+     "name": "Carrier",
+     "options": [
+      [
+       "studio",
+       "USS_Commander_Body_Carrier.smd"
+      ],
+      [
+       "blank",
+       null
+      ]
+     ]
+    },
+    {
+     "name": "Chemlights",
+     "options": [
+      [
+       "studio",
+       "USS_Lowerbody_Chemlights.smd"
+      ],
+      [
+       "blank",
+       null
+      ]
+     ]
+    },
+    {
+     "name": "Handgun",
+     "options": [
+      [
+       "studio",
+       "USS_Lowerbody_Handgun.smd"
+      ],
+      [
+       "blank",
+       null
+      ]
+     ]
+    },
+    {
+     "name": "Magazines",
+     "options": [
+      [
+       "studio",
+       "USS_Lowerbody_Magazines.smd"
+      ],
+      [
+       "blank",
+       null
+      ]
+     ]
+    },
+    {
+     "name": "Tourniquets",
+     "options": [
+      [
+       "studio",
+       "USS_Lowerbody_Tourniquets.smd"
+      ],
+      [
+       "blank",
+       null
+      ]
+     ]
+    },
+    {
+     "name": "Holster",
+     "options": [
+      [
+       "studio",
+       "USS_Lowerbody_Holster.smd"
+      ],
+      [
+       "blank",
+       null
+      ]
+     ]
+    }
+   ],
+   "bodygroup_count": 15,
+   "eyeballs": 0,
+   "attachments": [
+    "eyes",
+    "mouth",
+    "chest",
+    "forward",
+    "anim_attachment_RH",
+    "anim_attachment_LH",
+    "anim_attachment_head"
+   ],
+   "hbox_count": 17,
+   "definebone_count": 66,
+   "collision_mass": 0.0,
+   "collision_rootbone": " ",
+   "studio_present": [
+    "USS_Commander_Arm.smd",
+    "USS_Commander_Body.smd",
+    "USS_Commander_Body_Carrier.smd",
+    "USS_Commander_Body_Magazines.smd",
+    "USS_Commander_Body_Phone.smd",
+    "USS_Commander_Body_Pouches.smd",
+    "USS_Commander_Body_Radio.smd",
+    "USS_Commander_Glove.smd",
+    "USS_Commander_head.smd"
+   ],
+   "studio_missing": [
+    "USS_Glove_R.smd",
+    "USS_Lowerbody.smd",
+    "USS_Lowerbody_Chemlights.smd",
+    "USS_Lowerbody_Handgun.smd",
+    "USS_Lowerbody_Holster.smd",
+    "USS_Lowerbody_Magazines.smd",
+    "USS_Lowerbody_Tourniquets.smd"
+   ],
+   "anim_present": [],
+   "anim_missing": [
+    {
+     "name": "ragdoll",
+     "kind": "$sequence",
+     "smd": "commander_pm_anims/ragdoll.smd"
+    }
+   ],
+   "coll_present": [
+    "commander_pm_physics.smd"
+   ],
+   "coll_missing": [],
+   "vrd_present": [
+    "commander_pm.vrd"
+   ],
+   "vrd_missing": [],
+   "all_missing": [
+    {
+     "kind": "studio_smd",
+     "file": "USS_Glove_R.smd"
+    },
+    {
+     "kind": "studio_smd",
+     "file": "USS_Lowerbody.smd"
+    },
+    {
+     "kind": "studio_smd",
+     "file": "USS_Lowerbody_Chemlights.smd"
+    },
+    {
+     "kind": "studio_smd",
+     "file": "USS_Lowerbody_Handgun.smd"
+    },
+    {
+     "kind": "studio_smd",
+     "file": "USS_Lowerbody_Holster.smd"
+    },
+    {
+     "kind": "studio_smd",
+     "file": "USS_Lowerbody_Magazines.smd"
+    },
+    {
+     "kind": "studio_smd",
+     "file": "USS_Lowerbody_Tourniquets.smd"
+    },
+    {
+     "kind": "animation_smd",
+     "file": "commander_pm_anims/ragdoll.smd",
+     "seq": "ragdoll"
+    }
+   ],
+   "compilable_standalone": false,
+   "size_bytes": 17450,
+   "sha256": "4e707e2a27961d6225ea390d7655fc1a3a587abbb26914fba484ee63e4d845d9",
+   "commit": "dac3749"
+  },
+  "darth_vader.qc": {
+   "modelname": "player/darth_vader.mdl",
+   "cdmaterials": [
+    "models/player/darthvader/"
+   ],
+   "includemodel": [
+    "m_anm.mdl"
+   ],
+   "surfaceprop": "flesh",
+   "scale": "1",
+   "bodygroups": [
+    {
+     "name": "Vader",
+     "options": [
+      [
+       "studio",
+       "Vader.smd"
+      ]
+     ]
+    }
+   ],
+   "bodygroup_count": 1,
+   "eyeballs": 0,
+   "attachments": [
+    "eyes",
+    "mouth",
+    "chest",
+    "forward",
+    "anim_attachment_RH",
+    "anim_attachment_LH",
+    "anim_attachment_head"
+   ],
+   "hbox_count": 17,
+   "definebone_count": 56,
+   "collision_mass": 0.0,
+   "collision_rootbone": " ",
+   "studio_present": [
+    "Vader.smd"
+   ],
+   "studio_missing": [],
+   "anim_present": [],
+   "anim_missing": [
+    {
+     "name": "ragdoll",
+     "kind": "$sequence",
+     "smd": "darth_vader_anims/ragdoll.smd"
+    }
+   ],
+   "coll_present": [
+    "darth_vader_physics.smd"
+   ],
+   "coll_missing": [],
+   "vrd_present": [
+    "darth_vader.vrd"
+   ],
+   "vrd_missing": [],
+   "all_missing": [
+    {
+     "kind": "animation_smd",
+     "file": "darth_vader_anims/ragdoll.smd",
+     "seq": "ragdoll"
+    }
+   ],
+   "compilable_standalone": false,
+   "size_bytes": 13809,
+   "sha256": "9ca84529d50f4bd95520d048a786e5973164122674a2bcc936c0688d703984ce",
+   "commit": "83a8b9b"
+  },
+  "deathtrooper.qc": {
+   "modelname": "DeathTrooper.mdl",
+   "cdmaterials": [
+    "Nada/DeathTrooper/"
+   ],
+   "includemodel": [
+    "m_anm.mdl"
+   ],
+   "surfaceprop": "flesh",
+   "scale": "1",
+   "bodygroups": [
+    {
+     "name": "Helmet",
+     "options": [
+      [
+       "studio",
+       "Helmet.smd"
+      ]
+     ]
+    },
+    {
+     "name": "Pauldron",
+     "options": [
+      [
+       "blank",
+       null
+      ],
+      [
+       "studio",
+       "pauldron.smd"
+      ]
+     ]
+    },
+    {
+     "name": "Ammo Pouch",
+     "options": [
+      [
+       "blank",
+       null
+      ],
+      [
+       "studio",
+       "Ammo_Pouch.smd"
+      ]
+     ]
+    },
+    {
+     "name": "Armor",
+     "options": [
+      [
+       "studio",
+       "armor.smd"
+      ]
+     ]
+    },
+    {
+     "name": "Chest Rig",
+     "options": [
+      [
+       "blank",
+       null
+      ],
+      [
+       "studio",
+       "Vest.smd"
+      ]
+     ]
+    },
+    {
+     "name": "Suit",
+     "options": [
+      [
+       "studio",
+       "suit.smd"
+      ]
+     ]
+    },
+    {
+     "name": "Belt",
+     "options": [
+      [
+       "studio",
+       "belt.smd"
+      ]
+     ]
+    },
+    {
+     "name": "Gloves",
+     "options": [
+      [
+       "studio",
+       "Gloves.smd"
+      ]
+     ]
+    },
+    {
+     "name": "NSM Monitor",
+     "options": [
+      [
+       "studio",
+       "Neuro-Saav Macromotion Monitor.smd"
+      ],
+      [
+       "blank",
+       null
+      ]
+     ]
+    }
+   ],
+   "bodygroup_count": 9,
+   "eyeballs": 0,
+   "attachments": [
+    "eyes",
+    "mouth",
+    "chest",
+    "forward",
+    "anim_attachment_RH",
+    "anim_attachment_LH",
+    "anim_attachment_head"
+   ],
+   "hbox_count": 20,
+   "definebone_count": 54,
+   "collision_mass": 65.0,
+   "collision_rootbone": "valvebiped.bip01_pelvis",
+   "studio_present": [
+    "Ammo_Pouch.smd",
+    "Gloves.smd",
+    "Helmet.smd",
+    "Neuro-Saav Macromotion Monitor.smd",
+    "Vest.smd",
+    "armor.smd",
+    "belt.smd",
+    "pauldron.smd",
+    "suit.smd"
+   ],
+   "studio_missing": [],
+   "anim_present": [],
+   "anim_missing": [
+    {
+     "name": "a_proportions_corrective_animation",
+     "kind": "$animation",
+     "smd": "deathtrooper_anims/a_proportions_corrective_animation.smd"
+    },
+    {
+     "name": "a_proportions",
+     "kind": "$animation",
+     "smd": "deathtrooper_anims/a_proportions.smd"
+    },
+    {
+     "name": "reference",
+     "kind": "$sequence",
+     "smd": "deathtrooper_anims/reference.smd"
+    },
+    {
+     "name": "ragdoll",
+     "kind": "$sequence",
+     "smd": "deathtrooper_anims/ragdoll.smd"
+    }
+   ],
+   "coll_present": [
+    "deathtrooper_physics.smd"
+   ],
+   "coll_missing": [],
+   "vrd_present": [],
+   "vrd_missing": [],
+   "all_missing": [
+    {
+     "kind": "animation_smd",
+     "file": "deathtrooper_anims/a_proportions_corrective_animation.smd",
+     "seq": "a_proportions_corrective_animation"
+    },
+    {
+     "kind": "animation_smd",
+     "file": "deathtrooper_anims/a_proportions.smd",
+     "seq": "a_proportions"
+    },
+    {
+     "kind": "animation_smd",
+     "file": "deathtrooper_anims/reference.smd",
+     "seq": "reference"
+    },
+    {
+     "kind": "animation_smd",
+     "file": "deathtrooper_anims/ragdoll.smd",
+     "seq": "ragdoll"
+    }
+   ],
+   "compilable_standalone": false,
+   "size_bytes": 16830,
+   "sha256": "c62bf718ecd7fa4247aca9a6c6ab2940c1aa59b3e4cf50dc8384d38acae33da3",
+   "commit": "33ef8b5"
+  },
+  "grunt_ragdoll.qc": {
+   "modelname": "Arty/Resident Evil Requiem/Characters/The Connections/Umbrella Security Service/Elite/Grunt_Ragdoll.mdl",
+   "cdmaterials": [
+    "Arty/Resident Evil Requiem/Characters/The Connections/Umbrella Security Service/Elite/",
+    "Arty/Resident Evil Requiem/Characters/The Connections/Umbrella Security Service/Elite/Head/"
+   ],
+   "includemodel": [
+    "m_anm.mdl"
+   ],
+   "surfaceprop": "flesh",
+   "scale": "1",
+   "bodygroups": [
+    {
+     "name": "Elite",
+     "options": [
+      [
+       "studio",
+       "USS_Elite_Head.smd"
+      ]
+     ]
+    },
+    {
+     "name": "Body",
+     "options": [
+      [
+       "studio",
+       "USS_Elite_Body.smd"
+      ],
+      [
+       "blank",
+       null
+      ]
+     ]
+    },
+    {
+     "name": "Arms",
+     "options": [
+      [
+       "studio",
+       "USS_Elite_Gloves.smd"
+      ],
+      [
+       "blank",
+       null
+      ]
+     ]
+    },
+    {
+     "name": "USS_Lowerbody",
+     "options": [
+      [
+       "studio",
+       "USS_Lowerbody.smd"
+      ],
+      [
+       "blank",
+       null
+      ]
+     ]
+    },
+    {
+     "name": "Nods",
+     "options": [
+      [
+       "studio",
+       "USS_Elite_Head_Chimera.smd"
+      ],
+      [
+       "blank",
+       null
+      ]
+     ]
+    },
+    {
+     "name": "Nods Wires",
+     "options": [
+      [
+       "studio",
+       "USS_Elite_Head_Chimera_Wire.smd"
+      ],
+      [
+       "blank",
+       null
+      ]
+     ]
+    },
+    {
+     "name": "Mount",
+     "options": [
+      [
+       "studio",
+       "USS_Elite_Head_Chimera_Mount.smd"
+      ],
+      [
+       "blank",
+       null
+      ]
+     ]
+    },
+    {
+     "name": "Carrier Magazines",
+     "options": [
+      [
+       "studio",
+       "USS_Elite_Body_Magazines.smd"
+      ],
+      [
+       "blank",
+       null
+      ]
+     ]
+    },
+    {
+     "name": "Tablet",
+     "options": [
+      [
+       "studio",
+       "USS_Elite_Body_Phone.smd"
+      ],
+      [
+       "blank",
+       null
+      ]
+     ]
+    },
+    {
+     "name": "Hose",
+     "options": [
+      [
+       "studio",
+       "USS_Elite_Hose.smd"
+      ],
+      [
+       "blank",
+       null
+      ]
+     ]
+    },
+    {
+     "name": "Carrier Pouches",
+     "options": [
+      [
+       "studio",
+       "USS_Elite_Body_Pouches.smd"
+      ],
+      [
+       "blank",
+       null
+      ]
+     ]
+    },
+    {
+     "name": "Radio",
+     "options": [
+      [
+       "studio",
+       "USS_Elite_Body_Radio.smd"
+      ],
+      [
+       "blank",
+       null
+      ]
+     ]
+    },
+    {
+     "name": "Pack",
+     "options": [
+      [
+       "studio",
+       "USS_Elite_Pack.smd"
+      ],
+      [
+       "blank",
+       null
+      ]
+     ]
+    },
+    {
+     "name": "Carrier",
+     "options": [
+      [
+       "studio",
+       "USS_Elite_Body_Carrier.smd"
+      ],
+      [
+       "blank",
+       null
+      ]
+     ]
+    },
+    {
+     "name": "Chemlights",
+     "options": [
+      [
+       "studio",
+       "USS_Lowerbody_Chemlights.smd"
+      ],
+      [
+       "blank",
+       null
+      ]
+     ]
+    },
+    {
+     "name": "Handgun",
+     "options": [
+      [
+       "studio",
+       "USS_Lowerbody_Handgun.smd"
+      ],
+      [
+       "blank",
+       null
+      ]
+     ]
+    },
+    {
+     "name": "Magazines",
+     "options": [
+      [
+       "studio",
+       "USS_Lowerbody_Magazines.smd"
+      ],
+      [
+       "blank",
+       null
+      ]
+     ]
+    },
+    {
+     "name": "Tourniquets",
+     "options": [
+      [
+       "studio",
+       "USS_Lowerbody_Tourniquets.smd"
+      ],
+      [
+       "blank",
+       null
+      ]
+     ]
+    },
+    {
+     "name": "Holster",
+     "options": [
+      [
+       "studio",
+       "USS_Lowerbody_Holster.smd"
+      ],
+      [
+       "blank",
+       null
+      ]
+     ]
+    }
+   ],
+   "bodygroup_count": 19,
+   "eyeballs": 0,
+   "attachments": [
+    "eyes",
+    "mouth",
+    "chest",
+    "forward",
+    "anim_attachment_RH",
+    "anim_attachment_LH",
+    "anim_attachment_head"
+   ],
+   "hbox_count": 17,
+   "definebone_count": 66,
+   "collision_mass": 65.0,
+   "collision_rootbone": "valvebiped.bip01_pelvis",
+   "studio_present": [],
+   "studio_missing": [
+    "USS_Elite_Body.smd",
+    "USS_Elite_Body_Carrier.smd",
+    "USS_Elite_Body_Magazines.smd",
+    "USS_Elite_Body_Phone.smd",
+    "USS_Elite_Body_Pouches.smd",
+    "USS_Elite_Body_Radio.smd",
+    "USS_Elite_Gloves.smd",
+    "USS_Elite_Head.smd",
+    "USS_Elite_Head_Chimera.smd",
+    "USS_Elite_Head_Chimera_Mount.smd",
+    "USS_Elite_Head_Chimera_Wire.smd",
+    "USS_Elite_Hose.smd",
+    "USS_Elite_Pack.smd",
+    "USS_Lowerbody.smd",
+    "USS_Lowerbody_Chemlights.smd",
+    "USS_Lowerbody_Handgun.smd",
+    "USS_Lowerbody_Holster.smd",
+    "USS_Lowerbody_Magazines.smd",
+    "USS_Lowerbody_Tourniquets.smd"
+   ],
+   "anim_present": [],
+   "anim_missing": [
+    {
+     "name": "ragdoll",
+     "kind": "$sequence",
+     "smd": "grunt_ragdoll_anims/ragdoll.smd"
+    }
+   ],
+   "coll_present": [
+    "grunt_ragdoll_physics.smd"
+   ],
+   "coll_missing": [],
+   "vrd_present": [
+    "grunt_ragdoll.vrd"
+   ],
+   "vrd_missing": [],
+   "all_missing": [
+    {
+     "kind": "studio_smd",
+     "file": "USS_Elite_Body.smd"
+    },
+    {
+     "kind": "studio_smd",
+     "file": "USS_Elite_Body_Carrier.smd"
+    },
+    {
+     "kind": "studio_smd",
+     "file": "USS_Elite_Body_Magazines.smd"
+    },
+    {
+     "kind": "studio_smd",
+     "file": "USS_Elite_Body_Phone.smd"
+    },
+    {
+     "kind": "studio_smd",
+     "file": "USS_Elite_Body_Pouches.smd"
+    },
+    {
+     "kind": "studio_smd",
+     "file": "USS_Elite_Body_Radio.smd"
+    },
+    {
+     "kind": "studio_smd",
+     "file": "USS_Elite_Gloves.smd"
+    },
+    {
+     "kind": "studio_smd",
+     "file": "USS_Elite_Head.smd"
+    },
+    {
+     "kind": "studio_smd",
+     "file": "USS_Elite_Head_Chimera.smd"
+    },
+    {
+     "kind": "studio_smd",
+     "file": "USS_Elite_Head_Chimera_Mount.smd"
+    },
+    {
+     "kind": "studio_smd",
+     "file": "USS_Elite_Head_Chimera_Wire.smd"
+    },
+    {
+     "kind": "studio_smd",
+     "file": "USS_Elite_Hose.smd"
+    },
+    {
+     "kind": "studio_smd",
+     "file": "USS_Elite_Pack.smd"
+    },
+    {
+     "kind": "studio_smd",
+     "file": "USS_Lowerbody.smd"
+    },
+    {
+     "kind": "studio_smd",
+     "file": "USS_Lowerbody_Chemlights.smd"
+    },
+    {
+     "kind": "studio_smd",
+     "file": "USS_Lowerbody_Handgun.smd"
+    },
+    {
+     "kind": "studio_smd",
+     "file": "USS_Lowerbody_Holster.smd"
+    },
+    {
+     "kind": "studio_smd",
+     "file": "USS_Lowerbody_Magazines.smd"
+    },
+    {
+     "kind": "studio_smd",
+     "file": "USS_Lowerbody_Tourniquets.smd"
+    },
+    {
+     "kind": "animation_smd",
+     "file": "grunt_ragdoll_anims/ragdoll.smd",
+     "seq": "ragdoll"
+    }
+   ],
+   "compilable_standalone": false,
+   "size_bytes": 17445,
+   "sha256": "d6c8a53e9ef57c12ab2194353fa5f377d43a8e630a6e22fa914218dd40ea5e97",
+   "commit": "dac3749"
+  }
+ },
+ "vrds": {
+  "cloth_sleeves_6b5_a3.vrd": {
+   "size_bytes": 9378,
+   "sha256": "8bd9b3449ed54b641e0ec3a7aa7a6f40ad88a92d6e83ff05d9947f6d81e33e64",
+   "helpers_count": 20,
+   "helper_names": [
+    "Bip01_Spine4_PROC",
+    "Bip01_L_Hip",
+    "Bip01_R_Hip",
+    "Bip01_Spine1_PROC",
+    "Bip01_Spine2_PROC",
+    "Bip01_R_Trapezius_PROC",
+    "Bip01_R_Elbow_PROC",
+    "Bip01_R_Shoulder_PROC",
+    "Bip01_L_Trapezius_PROC",
+    "Bip01_L_Wrist",
+    "Bip01_L_Elbow_PROC",
+    "Bip01_L_Shoulder_PROC",
+    "Bip01_Neck1_PROC",
+    "Bip01_R_Ulna",
+    "Bip01_R_Wrist",
+    "Bip01_L_Ulna",
+    "Bip01_L_Knee",
+    "Bip01_L_Shin",
+    "Bip01_R_Knee",
+    "Bip01_R_Shin"
+   ],
+   "valvebiped_prefixed_helpers": 0,
+   "bare_bip01_helpers": 20,
+   "namespace_warning": true,
+   "bone_resolution_check": {
+    "EQ_GASBAG_01_6B5.smd": {
+     "ok": false,
+     "issues_count": 80,
+     "sample_issues": [
+      [
+       "helper",
+       "Bip01_Spine4_PROC",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "parent",
+       "Bip01_Spine4",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "driver_parent",
+       "Bip01_Spine2",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "driver",
+       "Bip01_Spine4",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "helper",
+       "Bip01_L_Hip",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "parent",
+       "Bip01_L_Thigh",
+       "needs_ValveBiped_prefix"
+      ]
+     ]
+    },
+    "EQ_RADIO_01_6B5.smd": {
+     "ok": false,
+     "issues_count": 80,
+     "sample_issues": [
+      [
+       "helper",
+       "Bip01_Spine4_PROC",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "parent",
+       "Bip01_Spine4",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "driver_parent",
+       "Bip01_Spine2",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "driver",
+       "Bip01_Spine4",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "helper",
+       "Bip01_L_Hip",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "parent",
+       "Bip01_L_Thigh",
+       "needs_ValveBiped_prefix"
+      ]
+     ]
+    },
+    "EQ_VOG25BAG_01_6B5.smd": {
+     "ok": false,
+     "issues_count": 80,
+     "sample_issues": [
+      [
+       "helper",
+       "Bip01_Spine4_PROC",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "parent",
+       "Bip01_Spine4",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "driver_parent",
+       "Bip01_Spine2",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "driver",
+       "Bip01_Spine4",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "helper",
+       "Bip01_L_Hip",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "parent",
+       "Bip01_L_Thigh",
+       "needs_ValveBiped_prefix"
+      ]
+     ]
+    },
+    "TORSO_6B5_01.smd": {
+     "ok": false,
+     "issues_count": 80,
+     "sample_issues": [
+      [
+       "helper",
+       "Bip01_Spine4_PROC",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "parent",
+       "Bip01_Spine4",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "driver_parent",
+       "Bip01_Spine2",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "driver",
+       "Bip01_Spine4",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "helper",
+       "Bip01_L_Hip",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "parent",
+       "Bip01_L_Thigh",
+       "needs_ValveBiped_prefix"
+      ]
+     ]
+    },
+    "TORSO_LEATHERJACKET_02.smd": {
+     "ok": false,
+     "issues_count": 80,
+     "sample_issues": [
+      [
+       "helper",
+       "Bip01_Spine4_PROC",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "parent",
+       "Bip01_Spine4",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "driver_parent",
+       "Bip01_Spine2",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "driver",
+       "Bip01_Spine4",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "helper",
+       "Bip01_L_Hip",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "parent",
+       "Bip01_L_Thigh",
+       "needs_ValveBiped_prefix"
+      ]
+     ]
+    },
+    "TORSO_M88COLLAR_02.smd": {
+     "ok": false,
+     "issues_count": 80,
+     "sample_issues": [
+      [
+       "helper",
+       "Bip01_Spine4_PROC",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "parent",
+       "Bip01_Spine4",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "driver_parent",
+       "Bip01_Spine2",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "driver",
+       "Bip01_Spine4",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "helper",
+       "Bip01_L_Hip",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "parent",
+       "Bip01_L_Thigh",
+       "needs_ValveBiped_prefix"
+      ]
+     ]
+    },
+    "TORSO_SLEEVE_M88_01.smd": {
+     "ok": false,
+     "issues_count": 80,
+     "sample_issues": [
+      [
+       "helper",
+       "Bip01_Spine4_PROC",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "parent",
+       "Bip01_Spine4",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "driver_parent",
+       "Bip01_Spine2",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "driver",
+       "Bip01_Spine4",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "helper",
+       "Bip01_L_Hip",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "parent",
+       "Bip01_L_Thigh",
+       "needs_ValveBiped_prefix"
+      ]
+     ]
+    },
+    "TORSO_SLEEVE_M88_02.smd": {
+     "ok": false,
+     "issues_count": 80,
+     "sample_issues": [
+      [
+       "helper",
+       "Bip01_Spine4_PROC",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "parent",
+       "Bip01_Spine4",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "driver_parent",
+       "Bip01_Spine2",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "driver",
+       "Bip01_Spine4",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "helper",
+       "Bip01_L_Hip",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "parent",
+       "Bip01_L_Thigh",
+       "needs_ValveBiped_prefix"
+      ]
+     ]
+    },
+    "TORSO_SLEEVE_M88_03.smd": {
+     "ok": false,
+     "issues_count": 80,
+     "sample_issues": [
+      [
+       "helper",
+       "Bip01_Spine4_PROC",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "parent",
+       "Bip01_Spine4",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "driver_parent",
+       "Bip01_Spine2",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "driver",
+       "Bip01_Spine4",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "helper",
+       "Bip01_L_Hip",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "parent",
+       "Bip01_L_Thigh",
+       "needs_ValveBiped_prefix"
+      ]
+     ]
+    }
+   },
+   "commit": "1d2647f"
+  },
+  "commander_pm.vrd": {
+   "size_bytes": 5034,
+   "sha256": "8e1cf9e3789a0a42c395bd0cfd6465da07925a19c95b12e693cb53b1901c0438",
+   "helpers_count": 8,
+   "helper_names": [
+    "Bip01_L_Ulna",
+    "Bip01_R_Ulna",
+    "Bip01_R_Shoulder",
+    "Bip01_L_Shoulder",
+    "Bip01_R_Wrist",
+    "Bip01_L_Wrist",
+    "Bip01_R_Trapezius",
+    "Bip01_L_Trapezius"
+   ],
+   "valvebiped_prefixed_helpers": 0,
+   "bare_bip01_helpers": 8,
+   "namespace_warning": true,
+   "bone_resolution_check": {
+    "USS_Commander_Arm.smd": {
+     "ok": false,
+     "issues_count": 32,
+     "sample_issues": [
+      [
+       "helper",
+       "Bip01_L_Ulna",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "parent",
+       "Bip01_L_Forearm",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "driver_parent",
+       "Bip01_L_Forearm",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "driver",
+       "Bip01_L_Hand",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "helper",
+       "Bip01_R_Ulna",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "parent",
+       "Bip01_R_Forearm",
+       "needs_ValveBiped_prefix"
+      ]
+     ]
+    },
+    "USS_Commander_Body.smd": {
+     "ok": false,
+     "issues_count": 32,
+     "sample_issues": [
+      [
+       "helper",
+       "Bip01_L_Ulna",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "parent",
+       "Bip01_L_Forearm",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "driver_parent",
+       "Bip01_L_Forearm",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "driver",
+       "Bip01_L_Hand",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "helper",
+       "Bip01_R_Ulna",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "parent",
+       "Bip01_R_Forearm",
+       "needs_ValveBiped_prefix"
+      ]
+     ]
+    },
+    "USS_Commander_Body_Carrier.smd": {
+     "ok": false,
+     "issues_count": 32,
+     "sample_issues": [
+      [
+       "helper",
+       "Bip01_L_Ulna",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "parent",
+       "Bip01_L_Forearm",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "driver_parent",
+       "Bip01_L_Forearm",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "driver",
+       "Bip01_L_Hand",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "helper",
+       "Bip01_R_Ulna",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "parent",
+       "Bip01_R_Forearm",
+       "needs_ValveBiped_prefix"
+      ]
+     ]
+    },
+    "USS_Commander_Body_Magazines.smd": {
+     "ok": false,
+     "issues_count": 32,
+     "sample_issues": [
+      [
+       "helper",
+       "Bip01_L_Ulna",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "parent",
+       "Bip01_L_Forearm",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "driver_parent",
+       "Bip01_L_Forearm",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "driver",
+       "Bip01_L_Hand",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "helper",
+       "Bip01_R_Ulna",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "parent",
+       "Bip01_R_Forearm",
+       "needs_ValveBiped_prefix"
+      ]
+     ]
+    },
+    "USS_Commander_Body_Phone.smd": {
+     "ok": false,
+     "issues_count": 32,
+     "sample_issues": [
+      [
+       "helper",
+       "Bip01_L_Ulna",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "parent",
+       "Bip01_L_Forearm",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "driver_parent",
+       "Bip01_L_Forearm",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "driver",
+       "Bip01_L_Hand",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "helper",
+       "Bip01_R_Ulna",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "parent",
+       "Bip01_R_Forearm",
+       "needs_ValveBiped_prefix"
+      ]
+     ]
+    },
+    "USS_Commander_Body_Pouches.smd": {
+     "ok": false,
+     "issues_count": 32,
+     "sample_issues": [
+      [
+       "helper",
+       "Bip01_L_Ulna",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "parent",
+       "Bip01_L_Forearm",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "driver_parent",
+       "Bip01_L_Forearm",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "driver",
+       "Bip01_L_Hand",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "helper",
+       "Bip01_R_Ulna",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "parent",
+       "Bip01_R_Forearm",
+       "needs_ValveBiped_prefix"
+      ]
+     ]
+    },
+    "USS_Commander_Body_Radio.smd": {
+     "ok": false,
+     "issues_count": 32,
+     "sample_issues": [
+      [
+       "helper",
+       "Bip01_L_Ulna",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "parent",
+       "Bip01_L_Forearm",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "driver_parent",
+       "Bip01_L_Forearm",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "driver",
+       "Bip01_L_Hand",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "helper",
+       "Bip01_R_Ulna",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "parent",
+       "Bip01_R_Forearm",
+       "needs_ValveBiped_prefix"
+      ]
+     ]
+    },
+    "USS_Commander_Glove.smd": {
+     "ok": false,
+     "issues_count": 32,
+     "sample_issues": [
+      [
+       "helper",
+       "Bip01_L_Ulna",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "parent",
+       "Bip01_L_Forearm",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "driver_parent",
+       "Bip01_L_Forearm",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "driver",
+       "Bip01_L_Hand",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "helper",
+       "Bip01_R_Ulna",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "parent",
+       "Bip01_R_Forearm",
+       "needs_ValveBiped_prefix"
+      ]
+     ]
+    },
+    "USS_Commander_head.smd": {
+     "ok": false,
+     "issues_count": 32,
+     "sample_issues": [
+      [
+       "helper",
+       "Bip01_L_Ulna",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "parent",
+       "Bip01_L_Forearm",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "driver_parent",
+       "Bip01_L_Forearm",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "driver",
+       "Bip01_L_Hand",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "helper",
+       "Bip01_R_Ulna",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "parent",
+       "Bip01_R_Forearm",
+       "needs_ValveBiped_prefix"
+      ]
+     ]
+    },
+    "commander_pm_physics.smd": {
+     "ok": false,
+     "issues_count": 32,
+     "sample_issues": [
+      [
+       "helper",
+       "Bip01_L_Ulna",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "parent",
+       "Bip01_L_Forearm",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "driver_parent",
+       "Bip01_L_Forearm",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "driver",
+       "Bip01_L_Hand",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "helper",
+       "Bip01_R_Ulna",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "parent",
+       "Bip01_R_Forearm",
+       "needs_ValveBiped_prefix"
+      ]
+     ]
+    }
+   },
+   "commit": "dac3749"
+  },
+  "darth_vader.vrd": {
+   "size_bytes": 6484,
+   "sha256": "90bd0468c01bd1260d6b935e7a4af6a54761d02b07e4998f5ff69e0e7153a9ab",
+   "helpers_count": 12,
+   "helper_names": [
+    "Bip01_R_Ulna",
+    "Bip01_R_Wrist",
+    "Bip01_R_Shoulder",
+    "Bip01_R_Bicep",
+    "Bip01_R_Elbow",
+    "Bip01_R_Trapezius",
+    "Bip01_L_Ulna",
+    "Bip01_L_Wrist",
+    "Bip01_L_Elbow",
+    "Bip01_L_Shoulder",
+    "Bip01_L_Bicep",
+    "Bip01_L_Trapezius"
+   ],
+   "valvebiped_prefixed_helpers": 0,
+   "bare_bip01_helpers": 12,
+   "namespace_warning": true,
+   "bone_resolution_check": {
+    "Vader.smd": {
+     "ok": false,
+     "issues_count": 48,
+     "sample_issues": [
+      [
+       "helper",
+       "Bip01_R_Ulna",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "parent",
+       "Bip01_R_Forearm",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "driver_parent",
+       "Bip01_R_Forearm",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "driver",
+       "Bip01_R_Hand",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "helper",
+       "Bip01_R_Wrist",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "parent",
+       "Bip01_R_Forearm",
+       "needs_ValveBiped_prefix"
+      ]
+     ]
+    },
+    "darth_vader_physics.smd": {
+     "ok": false,
+     "issues_count": 48,
+     "sample_issues": [
+      [
+       "helper",
+       "Bip01_R_Ulna",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "parent",
+       "Bip01_R_Forearm",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "driver_parent",
+       "Bip01_R_Forearm",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "driver",
+       "Bip01_R_Hand",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "helper",
+       "Bip01_R_Wrist",
+       "needs_ValveBiped_prefix"
+      ],
+      [
+       "parent",
+       "Bip01_R_Forearm",
+       "needs_ValveBiped_prefix"
+      ]
+     ]
+    }
+   },
+   "commit": "83a8b9b"
+  }
+ },
+ "materials": [
+  "Body",
+  "Body_Metal",
+  "Gloves",
+  "Helmet",
+  "Helmet_Metal",
+  "NSM",
+  "T_RU_6B5_01",
+  "T_RU_AK_6L20MAG_01",
+  "T_RU_BUTTPAD_01",
+  "T_RU_CIV_JACKET_01",
+  "T_RU_GASBAG_01",
+  "T_RU_HARNESS_01",
+  "T_RU_KGB_PATCH_01",
+  "T_RU_M88UNIFORM_01",
+  "T_RU_RADIO_EQUIP_01",
+  "T_RU_ROLLEDSLEEVE_01",
+  "T_RU_VOG25_BAG_01",
+  "T_RU_VOG25_SHELL_01",
+  "ch0100_01_01_Arm",
+  "ch0100_02_60_00",
+  "ch0100_50_00_Props",
+  "ch0900_00_Magazine",
+  "ch0900_01_00_Glove",
+  "ch0900_10_01_HelmetA",
+  "ch0900_10_01_HelmetA_Glass",
+  "ch0900_40_00_PropsA",
+  "ch0900_40_00_PropsB",
+  "ch0900_40_00_PropsC",
+  "ch0900_40_00_Upperbody",
+  "ch0900_40_01_Upperbody01",
+  "phy",
+  "vaderBody_C",
+  "vaderCape_C",
+  "vaderHelmet_C",
+  "vaderskirt_C"
+ ],
+ "male_04_reference_bones": 58,
+ "natguard_audit": {
+  "original_missing_count": 37,
+  "found_in_root_7996fbb": {
+   "Military_acces_Glasses01_BMS.smd": {
+    "tris": 300,
+    "bones": 56,
+    "used_bones": 1,
+    "materials": [
+     "Military_accessories",
+     "marine_shades_glass"
+    ],
+    "matches_56bone_natguard": true,
+    "size_bytes": 98774
+   },
+   "Military_acces_Glasses01_Skimask.smd": {
+    "tris": 300,
+    "bones": 56,
+    "used_bones": 1,
+    "materials": [
+     "Military_accessories",
+     "marine_shades_glass"
+    ],
+    "matches_56bone_natguard": true,
+    "size_bytes": 98767
+   },
+   "Military_acces_Glasses02_BMS.smd": {
+    "tris": 726,
+    "bones": 56,
+    "used_bones": 1,
+    "materials": [
+     "Military_accessories",
+     "marine_shades_glass"
+    ],
+    "matches_56bone_natguard": true,
+    "size_bytes": 230380
+   },
+   "Military_acces_Glasses02_Skimask.smd": {
+    "tris": 726,
+    "bones": 56,
+    "used_bones": 1,
+    "materials": [
+     "Military_accessories",
+     "marine_shades_glass"
+    ],
+    "matches_56bone_natguard": true,
+    "size_bytes": 230468
+   },
+   "Military_access_Gasmask_BMS.smd": {
+    "tris": 3222,
+    "bones": 56,
+    "used_bones": 1,
+    "materials": [
+     "Military_accessories",
+     "marine_shades_glass"
+    ],
+    "matches_56bone_natguard": true,
+    "size_bytes": 1004332
+   },
+   "Military_access_Gasmask_Skimask.smd": {
+    "tris": 3222,
+    "bones": 56,
+    "used_bones": 1,
+    "materials": [
+     "Military_accessories",
+     "marine_shades_glass"
+    ],
+    "matches_56bone_natguard": true,
+    "size_bytes": 1004307
+   },
+   "Military_accessories_Beret_new.smd": {
+    "tris": 668,
+    "bones": 56,
+    "used_bones": 1,
+    "materials": [
+     "Military_accessories"
+    ],
+    "matches_56bone_natguard": true,
+    "size_bytes": 212193
+   },
+   "Military_accessories_Cap.smd": {
+    "tris": 668,
+    "bones": 56,
+    "used_bones": 1,
+    "materials": [
+     "NationalGuardBody"
+    ],
+    "matches_56bone_natguard": true,
+    "size_bytes": 209730
+   },
+   "Military_accessories_Gloves.smd": {
+    "tris": 1788,
+    "bones": 56,
+    "used_bones": 34,
+    "materials": [
+     "Military_accessories"
+    ],
+    "matches_56bone_natguard": true,
+    "size_bytes": 640554
+   },
+   "Military_accessories_holster.smd": {
+    "tris": 108,
+    "bones": 56,
+    "used_bones": 4,
+    "materials": [
+     "Military_accessories"
+    ],
+    "matches_56bone_natguard": true,
+    "size_bytes": 41375
+   }
+  },
+  "still_missing_count": 27,
+  "still_missing": [
+   "Military_male_Body.smd",
+   "Military_male_Body_Mopp.smd",
+   "Military_male_Body_backpack01.smd",
+   "Military_male_Body_backpack01_utility_vest.smd",
+   "Military_male_Body_backpack01_vest.smd",
+   "Military_male_Body_backpack02.smd",
+   "Military_male_Body_backpack02_utility_vest.smd",
+   "Military_male_Body_backpack02_vest.smd",
+   "Military_male_Body_utility_vest.smd",
+   "Military_male_Body_vest.smd",
+   "Military_male_Hand.smd",
+   "Military_male_rolled_sleeves.smd",
+   "Military_male_sleeves.smd",
+   "Militray_Body_Mopp_acces_Helmet01.smd",
+   "Militray_Body_Mopp_acces_Helmet02.smd",
+   "Militray_acces_Helmet01_GogglesD_Head_BMS.smd",
+   "Militray_acces_Helmet01_GogglesD_Head_Skimask.smd",
+   "Militray_acces_Helmet01_GogglesU_Head_BMS.smd",
+   "Militray_acces_Helmet01_GogglesU_Head_Skimask.smd",
+   "Militray_acces_Helmet01_Head_BMS.smd",
+   "Militray_acces_Helmet01_Head_Skimask.smd",
+   "Militray_acces_Helmet02_GogglesD_Head_BMS.smd",
+   "Militray_acces_Helmet02_GogglesD_Head_Skimask.smd",
+   "Militray_acces_Helmet02_GogglesU_Head_BMS.smd",
+   "Militray_acces_Helmet02_GogglesU_Head_Skimask.smd",
+   "Militray_acces_Helmet02_Head_BMS.smd",
+   "Militray_acces_Helmet02_Head_Skimask.smd"
+  ],
+  "per_qc": {
+   "natguard_01.qc": {
+    "total_required": 27,
+    "present_in_incoming_natguard_v1": 2,
+    "found_in_root_7996fbb": [
+     "Military_accessories_Gloves.smd",
+     "Military_accessories_Cap.smd",
+     "Military_accessories_Beret_new.smd",
+     "Military_access_Gasmask_BMS.smd",
+     "Military_acces_Glasses01_BMS.smd",
+     "Military_acces_Glasses02_BMS.smd",
+     "Military_accessories_holster.smd"
+    ],
+    "still_missing": [
+     "Military_male_Body.smd",
+     "Military_male_Body_backpack01.smd",
+     "Military_male_Body_backpack02.smd",
+     "Military_male_Body_utility_vest.smd",
+     "Military_male_Body_backpack01_utility_vest.smd",
+     "Military_male_Body_backpack02_utility_vest.smd",
+     "Military_male_Body_vest.smd",
+     "Military_male_Body_backpack01_vest.smd",
+     "Military_male_Body_backpack02_vest.smd",
+     "Military_male_sleeves.smd",
+     "Military_male_rolled_sleeves.smd",
+     "Military_male_Hand.smd",
+     "Militray_acces_Helmet01_Head_BMS.smd",
+     "Militray_acces_Helmet01_GogglesU_Head_BMS.smd",
+     "Militray_acces_Helmet01_GogglesD_Head_BMS.smd",
+     "Militray_acces_Helmet02_Head_BMS.smd",
+     "Militray_acces_Helmet02_GogglesU_Head_BMS.smd",
+     "Militray_acces_Helmet02_GogglesD_Head_BMS.smd"
+    ]
+   },
+   "natguard_02.qc": {
+    "total_required": 27,
+    "present_in_incoming_natguard_v1": 2,
+    "found_in_root_7996fbb": [
+     "Military_accessories_Gloves.smd",
+     "Military_accessories_Cap.smd",
+     "Military_accessories_Beret_new.smd",
+     "Military_access_Gasmask_Skimask.smd",
+     "Military_acces_Glasses01_Skimask.smd",
+     "Military_acces_Glasses02_Skimask.smd",
+     "Military_accessories_holster.smd"
+    ],
+    "still_missing": [
+     "Military_male_Body.smd",
+     "Military_male_Body_backpack01.smd",
+     "Military_male_Body_backpack02.smd",
+     "Military_male_Body_utility_vest.smd",
+     "Military_male_Body_backpack01_utility_vest.smd",
+     "Military_male_Body_backpack02_utility_vest.smd",
+     "Military_male_Body_vest.smd",
+     "Military_male_Body_backpack01_vest.smd",
+     "Military_male_Body_backpack02_vest.smd",
+     "Military_male_sleeves.smd",
+     "Military_male_rolled_sleeves.smd",
+     "Military_male_Hand.smd",
+     "Militray_acces_Helmet01_Head_Skimask.smd",
+     "Militray_acces_Helmet01_GogglesU_Head_Skimask.smd",
+     "Militray_acces_Helmet01_GogglesD_Head_Skimask.smd",
+     "Militray_acces_Helmet02_Head_Skimask.smd",
+     "Militray_acces_Helmet02_GogglesU_Head_Skimask.smd",
+     "Militray_acces_Helmet02_GogglesD_Head_Skimask.smd"
+    ]
+   },
+   "natguard_mopp_01.qc": {
+    "total_required": 7,
+    "present_in_incoming_natguard_v1": 2,
+    "found_in_root_7996fbb": [
+     "Military_accessories_Gloves.smd",
+     "Military_accessories_holster.smd"
+    ],
+    "still_missing": [
+     "Military_male_Body_Mopp.smd",
+     "Militray_Body_Mopp_acces_Helmet01.smd",
+     "Militray_Body_Mopp_acces_Helmet02.smd"
+    ]
+   },
+   "natguard_mopp_01_od.qc": {
+    "total_required": 7,
+    "present_in_incoming_natguard_v1": 2,
+    "found_in_root_7996fbb": [
+     "Military_accessories_Gloves.smd",
+     "Military_accessories_holster.smd"
+    ],
+    "still_missing": [
+     "Military_male_Body_Mopp.smd",
+     "Militray_Body_Mopp_acces_Helmet01.smd",
+     "Militray_Body_Mopp_acces_Helmet02.smd"
+    ]
+   }
+  }
+ }
+}

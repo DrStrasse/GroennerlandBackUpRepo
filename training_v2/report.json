@@ -1,0 +1,688 @@
+{
+  "version": "training_gear_v2",
+  "base_body": "compile/v16/modelsrc/humans/male_04/army/field/body.smd",
+  "base_body_sha256": "4b0bbdb99062d7f1bfe79f8b8da08ff9a29adfc15c80fd190141c877ea96684d",
+  "body_bones": 58,
+  "parts": {
+    "belt": {
+      "lod0": {
+        "tris": 2820,
+        "verts": 1420,
+        "non_manifold_edges": 0,
+        "degenerate_tris": 0,
+        "min_tri_area_cm2": 0.006344,
+        "volume_cm3": 462.29,
+        "normals_outward": true,
+        "uv_in_0_1": true,
+        "uv_min": [
+          0.02,
+          0.04
+        ],
+        "uv_max": [
+          0.95,
+          0.9098
+        ],
+        "uv_degenerate_tris": 0,
+        "weights_max_sum_err": 0.0,
+        "weights_bad_bones": 0,
+        "weights_max_influences": 2,
+        "clearance_min_cm": 0.323,
+        "clearance_median_cm": 1.709,
+        "clearance_max_cm": 4.318,
+        "bbox_cm": {
+          "x": [
+            -15.46,
+            14.27
+          ],
+          "y": [
+            -15.52,
+            14.54
+          ],
+          "z": [
+            87.22,
+            93.28
+          ]
+        },
+        "gap_cm": 0.78,
+        "height_cm": 5.0,
+        "thick_cm": 1.0,
+        "file": "parts/belt.smd"
+      },
+      "lod1": {
+        "tris": 1268,
+        "verts": 644,
+        "non_manifold_edges": 0,
+        "degenerate_tris": 0,
+        "min_tri_area_cm2": 0.014119,
+        "volume_cm3": 466.51,
+        "normals_outward": true,
+        "uv_in_0_1": true,
+        "uv_min": [
+          0.02,
+          0.04
+        ],
+        "uv_max": [
+          0.9433,
+          0.9098
+        ],
+        "uv_degenerate_tris": 0,
+        "weights_max_sum_err": 0.0,
+        "weights_bad_bones": 0,
+        "weights_max_influences": 2,
+        "clearance_min_cm": 0.326,
+        "clearance_median_cm": 1.882,
+        "clearance_max_cm": 4.314,
+        "bbox_cm": {
+          "x": [
+            -15.39,
+            14.22
+          ],
+          "y": [
+            -15.52,
+            14.54
+          ],
+          "z": [
+            87.23,
+            93.27
+          ]
+        },
+        "gap_cm": 0.78,
+        "height_cm": 5.0,
+        "thick_cm": 1.0,
+        "file": "parts/lod1/belt_lod1.smd"
+      },
+      "lod2": {
+        "tris": 708,
+        "verts": 356,
+        "non_manifold_edges": 0,
+        "degenerate_tris": 0,
+        "min_tri_area_cm2": 0.068062,
+        "volume_cm3": 461.87,
+        "normals_outward": true,
+        "uv_in_0_1": true,
+        "uv_min": [
+          0.02,
+          0.04
+        ],
+        "uv_max": [
+          0.9433,
+          0.9098
+        ],
+        "uv_degenerate_tris": 0,
+        "weights_max_sum_err": 0.0,
+        "weights_bad_bones": 0,
+        "weights_max_influences": 2,
+        "clearance_min_cm": 0.326,
+        "clearance_median_cm": 1.808,
+        "clearance_max_cm": 4.314,
+        "bbox_cm": {
+          "x": [
+            -15.39,
+            14.22
+          ],
+          "y": [
+            -15.52,
+            14.54
+          ],
+          "z": [
+            87.35,
+            93.15
+          ]
+        },
+        "gap_cm": 0.78,
+        "height_cm": 5.0,
+        "thick_cm": 1.0,
+        "file": "parts/lod2/belt_lod2.smd"
+      }
+    },
+    "knee_pad": {
+      "lod0": {
+        "tris": 3176,
+        "verts": 1596,
+        "non_manifold_edges": 0,
+        "degenerate_tris": 0,
+        "min_tri_area_cm2": 0.002663,
+        "volume_cm3": 186.21,
+        "normals_outward": true,
+        "uv_in_0_1": true,
+        "uv_min": [
+          0.0567,
+          0.04
+        ],
+        "uv_max": [
+          0.9643,
+          0.9474
+        ],
+        "uv_degenerate_tris": 0,
+        "weights_max_sum_err": 0.0,
+        "weights_bad_bones": 0,
+        "weights_max_influences": 2,
+        "clearance_min_cm": 0.163,
+        "clearance_median_cm": 1.13,
+        "clearance_max_cm": 4.459,
+        "bbox_cm": {
+          "x": [
+            -17.12,
+            -1.49
+          ],
+          "y": [
+            -10.26,
+            11.98
+          ],
+          "z": [
+            33.6,
+            45.77
+          ]
+        },
+        "knee_center_cm": [
+          -9.11,
+          2.61,
+          39.65
+        ],
+        "patella_r_cm": 8.63,
+        "strap_gap_cm": 0.55,
+        "file": "parts/knee_pad.smd"
+      },
+      "lod1": {
+        "tris": 1280,
+        "verts": 648,
+        "non_manifold_edges": 0,
+        "degenerate_tris": 0,
+        "min_tri_area_cm2": 0.006871,
+        "volume_cm3": 188.2,
+        "normals_outward": true,
+        "uv_in_0_1": true,
+        "uv_min": [
+          0.0567,
+          0.04
+        ],
+        "uv_max": [
+          0.9611,
+          0.9474
+        ],
+        "uv_degenerate_tris": 0,
+        "weights_max_sum_err": 0.0,
+        "weights_bad_bones": 0,
+        "weights_max_influences": 2,
+        "clearance_min_cm": 0.163,
+        "clearance_median_cm": 1.233,
+        "clearance_max_cm": 4.461,
+        "bbox_cm": {
+          "x": [
+            -17.12,
+            -1.49
+          ],
+          "y": [
+            -10.26,
+            11.99
+          ],
+          "z": [
+            33.59,
+            45.78
+          ]
+        },
+        "knee_center_cm": [
+          -9.11,
+          2.61,
+          39.65
+        ],
+        "patella_r_cm": 8.63,
+        "strap_gap_cm": 0.55,
+        "file": "parts/lod1/knee_pad_lod1.smd"
+      },
+      "lod2": {
+        "tris": 664,
+        "verts": 340,
+        "non_manifold_edges": 0,
+        "degenerate_tris": 0,
+        "min_tri_area_cm2": 0.057178,
+        "volume_cm3": 182.87,
+        "normals_outward": true,
+        "uv_in_0_1": true,
+        "uv_min": [
+          0.062,
+          0.04
+        ],
+        "uv_max": [
+          0.9567,
+          0.9474
+        ],
+        "uv_degenerate_tris": 0,
+        "weights_max_sum_err": 0.0,
+        "weights_bad_bones": 0,
+        "weights_max_influences": 2,
+        "clearance_min_cm": 0.163,
+        "clearance_median_cm": 1.134,
+        "clearance_max_cm": 4.429,
+        "bbox_cm": {
+          "x": [
+            -17.12,
+            -1.5
+          ],
+          "y": [
+            -10.24,
+            11.99
+          ],
+          "z": [
+            33.59,
+            45.78
+          ]
+        },
+        "knee_center_cm": [
+          -9.11,
+          2.61,
+          39.65
+        ],
+        "patella_r_cm": 8.63,
+        "strap_gap_cm": 0.55,
+        "file": "parts/lod2/knee_pad_lod2.smd"
+      }
+    },
+    "elbow_pad": {
+      "lod0": {
+        "tris": 3176,
+        "verts": 1596,
+        "non_manifold_edges": 0,
+        "degenerate_tris": 0,
+        "min_tri_area_cm2": 0.002371,
+        "volume_cm3": 110.11,
+        "normals_outward": true,
+        "uv_in_0_1": true,
+        "uv_min": [
+          0.0587,
+          0.04
+        ],
+        "uv_max": [
+          0.9643,
+          0.9514
+        ],
+        "uv_degenerate_tris": 0,
+        "weights_max_sum_err": 0.0,
+        "weights_bad_bones": 0,
+        "weights_max_influences": 2,
+        "clearance_min_cm": 0.134,
+        "clearance_median_cm": 1.008,
+        "clearance_max_cm": 3.275,
+        "bbox_cm": {
+          "x": [
+            20.25,
+            34.77
+          ],
+          "y": [
+            -1.38,
+            13.62
+          ],
+          "z": [
+            86.22,
+            100.1
+          ]
+        },
+        "elbow_center_cm": [
+          27.39,
+          5.67,
+          93.01
+        ],
+        "olecranon_r_cm": 4.92,
+        "strap_gap_cm": 0.5,
+        "file": "parts/elbow_pad.smd"
+      },
+      "lod1": {
+        "tris": 1280,
+        "verts": 648,
+        "non_manifold_edges": 0,
+        "degenerate_tris": 0,
+        "min_tri_area_cm2": 0.003629,
+        "volume_cm3": 111.41,
+        "normals_outward": true,
+        "uv_in_0_1": true,
+        "uv_min": [
+          0.0587,
+          0.04
+        ],
+        "uv_max": [
+          0.9611,
+          0.9506
+        ],
+        "uv_degenerate_tris": 0,
+        "weights_max_sum_err": 0.0,
+        "weights_bad_bones": 0,
+        "weights_max_influences": 2,
+        "clearance_min_cm": 0.134,
+        "clearance_median_cm": 1.122,
+        "clearance_max_cm": 3.288,
+        "bbox_cm": {
+          "x": [
+            20.15,
+            34.81
+          ],
+          "y": [
+            -1.46,
+            13.62
+          ],
+          "z": [
+            86.21,
+            100.12
+          ]
+        },
+        "elbow_center_cm": [
+          27.39,
+          5.67,
+          93.01
+        ],
+        "olecranon_r_cm": 4.92,
+        "strap_gap_cm": 0.5,
+        "file": "parts/lod1/elbow_pad_lod1.smd"
+      },
+      "lod2": {
+        "tris": 664,
+        "verts": 340,
+        "non_manifold_edges": 0,
+        "degenerate_tris": 0,
+        "min_tri_area_cm2": 0.136588,
+        "volume_cm3": 108.12,
+        "normals_outward": true,
+        "uv_in_0_1": true,
+        "uv_min": [
+          0.0639,
+          0.04
+        ],
+        "uv_max": [
+          0.9567,
+          0.9474
+        ],
+        "uv_degenerate_tris": 0,
+        "weights_max_sum_err": 0.0,
+        "weights_bad_bones": 0,
+        "weights_max_influences": 2,
+        "clearance_min_cm": 0.298,
+        "clearance_median_cm": 0.992,
+        "clearance_max_cm": 3.248,
+        "bbox_cm": {
+          "x": [
+            20.15,
+            34.88
+          ],
+          "y": [
+            -1.46,
+            13.59
+          ],
+          "z": [
+            86.22,
+            100.12
+          ]
+        },
+        "elbow_center_cm": [
+          27.39,
+          5.67,
+          93.01
+        ],
+        "olecranon_r_cm": 4.92,
+        "strap_gap_cm": 0.5,
+        "file": "parts/lod2/elbow_pad_lod2.smd"
+      }
+    },
+    "holster": {
+      "lod0": {
+        "tris": 1928,
+        "verts": 980,
+        "non_manifold_edges": 0,
+        "degenerate_tris": 0,
+        "min_tri_area_cm2": 0.004037,
+        "volume_cm3": 364.39,
+        "normals_outward": true,
+        "uv_in_0_1": true,
+        "uv_min": [
+          0.0706,
+          0.04
+        ],
+        "uv_max": [
+          0.9684,
+          0.9507
+        ],
+        "uv_degenerate_tris": 0,
+        "weights_max_sum_err": 0.0,
+        "weights_bad_bones": 0,
+        "weights_max_influences": 3,
+        "clearance_min_cm": 0.256,
+        "clearance_median_cm": 3.197,
+        "clearance_max_cm": 7.741,
+        "bbox_cm": {
+          "x": [
+            -19.35,
+            -5.85
+          ],
+          "y": [
+            -10.24,
+            10.96
+          ],
+          "z": [
+            60.85,
+            93.27
+          ]
+        },
+        "angle_deg": -164.0,
+        "drop_cm": 17.0,
+        "belt_loop_angles_deg": [
+          -176.5,
+          -151.5
+        ],
+        "belt_r_out_cm": 15.05,
+        "thigh_center_cm": [
+          -7.72,
+          0.36,
+          62.0
+        ],
+        "thigh_strap_z_cm": 62.0,
+        "thigh_strap_arc_deg": [
+          -100.0,
+          100.0
+        ],
+        "thigh_strap_closed_endcaps": true,
+        "thigh_strap_gap_cm": 0.72,
+        "file": "parts/holster.smd"
+      },
+      "lod1": {
+        "tris": 972,
+        "verts": 502,
+        "non_manifold_edges": 0,
+        "degenerate_tris": 0,
+        "min_tri_area_cm2": 0.008419,
+        "volume_cm3": 310.69,
+        "normals_outward": true,
+        "uv_in_0_1": true,
+        "uv_min": [
+          0.0706,
+          0.04
+        ],
+        "uv_max": [
+          0.9684,
+          0.9474
+        ],
+        "uv_degenerate_tris": 0,
+        "weights_max_sum_err": 0.0,
+        "weights_bad_bones": 0,
+        "weights_max_influences": 3,
+        "clearance_min_cm": 0.26,
+        "clearance_median_cm": 3.394,
+        "clearance_max_cm": 7.681,
+        "bbox_cm": {
+          "x": [
+            -19.34,
+            -5.85
+          ],
+          "y": [
+            -10.24,
+            10.91
+          ],
+          "z": [
+            60.85,
+            93.26
+          ]
+        },
+        "angle_deg": -164.0,
+        "drop_cm": 17.0,
+        "belt_loop_angles_deg": [
+          -176.5,
+          -151.5
+        ],
+        "belt_r_out_cm": 15.05,
+        "thigh_center_cm": [
+          -7.72,
+          0.36,
+          62.0
+        ],
+        "thigh_strap_z_cm": 62.0,
+        "thigh_strap_arc_deg": [
+          -100.0,
+          100.0
+        ],
+        "thigh_strap_closed_endcaps": true,
+        "thigh_strap_gap_cm": 0.72,
+        "file": "parts/lod1/holster_lod1.smd"
+      },
+      "lod2": {
+        "tris": 440,
+        "verts": 234,
+        "non_manifold_edges": 0,
+        "degenerate_tris": 0,
+        "min_tri_area_cm2": 0.095366,
+        "volume_cm3": 203.39,
+        "normals_outward": true,
+        "uv_in_0_1": true,
+        "uv_min": [
+          0.0706,
+          0.04
+        ],
+        "uv_max": [
+          0.9684,
+          0.9324
+        ],
+        "uv_degenerate_tris": 0,
+        "weights_max_sum_err": 0.0,
+        "weights_bad_bones": 0,
+        "weights_max_influences": 3,
+        "clearance_min_cm": 0.268,
+        "clearance_median_cm": 2.466,
+        "clearance_max_cm": 7.65,
+        "bbox_cm": {
+          "x": [
+            -19.23,
+            -5.85
+          ],
+          "y": [
+            -10.24,
+            10.91
+          ],
+          "z": [
+            60.85,
+            92.98
+          ]
+        },
+        "angle_deg": -164.0,
+        "drop_cm": 17.0,
+        "belt_loop_angles_deg": [
+          -176.5,
+          -151.5
+        ],
+        "belt_r_out_cm": 15.05,
+        "thigh_center_cm": [
+          -7.72,
+          0.36,
+          62.0
+        ],
+        "thigh_strap_z_cm": 62.0,
+        "thigh_strap_arc_deg": [
+          -100.0,
+          100.0
+        ],
+        "thigh_strap_closed_endcaps": true,
+        "thigh_strap_gap_cm": 0.72,
+        "file": "parts/lod2/holster_lod2.smd"
+      }
+    }
+  },
+  "materials": {
+    "belt": {
+      "material": "models/groennerland/training_gear_v2/belt",
+      "vmt": "belt.vmt",
+      "diffuse_png": "belt.png",
+      "diffuse_vtf": {
+        "file": "belt.vtf",
+        "w": 512,
+        "h": 512,
+        "mip_levels": 10,
+        "flags": "0x0"
+      },
+      "normal_png": "belt_normal.png",
+      "normal_vtf": {
+        "file": "belt_normal.vtf",
+        "w": 512,
+        "h": 512,
+        "mip_levels": 10,
+        "flags": "0x80"
+      }
+    },
+    "knee_pad": {
+      "material": "models/groennerland/training_gear_v2/knee_pad",
+      "vmt": "knee_pad.vmt",
+      "diffuse_png": "knee_pad.png",
+      "diffuse_vtf": {
+        "file": "knee_pad.vtf",
+        "w": 512,
+        "h": 512,
+        "mip_levels": 10,
+        "flags": "0x0"
+      },
+      "normal_png": "knee_pad_normal.png",
+      "normal_vtf": {
+        "file": "knee_pad_normal.vtf",
+        "w": 512,
+        "h": 512,
+        "mip_levels": 10,
+        "flags": "0x80"
+      }
+    },
+    "elbow_pad": {
+      "material": "models/groennerland/training_gear_v2/elbow_pad",
+      "vmt": "elbow_pad.vmt",
+      "diffuse_png": "elbow_pad.png",
+      "diffuse_vtf": {
+        "file": "elbow_pad.vtf",
+        "w": 512,
+        "h": 512,
+        "mip_levels": 10,
+        "flags": "0x0"
+      },
+      "normal_png": "elbow_pad_normal.png",
+      "normal_vtf": {
+        "file": "elbow_pad_normal.vtf",
+        "w": 512,
+        "h": 512,
+        "mip_levels": 10,
+        "flags": "0x80"
+      }
+    },
+    "holster": {
+      "material": "models/groennerland/training_gear_v2/holster",
+      "vmt": "holster.vmt",
+      "diffuse_png": "holster.png",
+      "diffuse_vtf": {
+        "file": "holster.vtf",
+        "w": 512,
+        "h": 512,
+        "mip_levels": 10,
+        "flags": "0x0"
+      },
+      "normal_png": "holster_normal.png",
+      "normal_vtf": {
+        "file": "holster_normal.vtf",
+        "w": 512,
+        "h": 512,
+        "mip_levels": 10,
+        "flags": "0x80"
+      }
+    }
+  },
+  "native_studiomdl_executed": false,
+  "game_executed": false
+}

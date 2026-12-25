@@ -1,0 +1,18 @@
+// Strict USER_QC_RULES.md drop-in replacement / addition snippet for male_04/army/field/model.qc
+// Replace `studio "part_belt.smd"` inside $bodygroup "belt" ONLY if approved by user.
+// Canonical USER HOLSTER is untouched and listed as an optional separate bodygroup.
+
+$bodygroup "belt"
+{
+
+studio "combat_belt_and_dropmount.smd"
+blank
+
+}
+$bodygroup "user_holster_canonical"
+{
+
+studio "user_holster_canonical.smd"
+blank
+
+}
