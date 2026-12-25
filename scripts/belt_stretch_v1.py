@@ -34,10 +34,10 @@ def torso_profile(cloth_pts, zc, nbin=NBIN):
     return cx, cy, prof
 
 
-def stretch(src, dst, gap_cm=0.50, thin_cm=1.1):
-    """Only the thin strap pieces of the belt are seated on the tunic (inner face at gap_cm);
-    thick pieces (pouches, holster hanger, buckle) keep their place. Radial shift only, and the
-    shift is limited so that nothing is ever pushed inside the body."""
+def stretch(src, dst, gap_cm=0.50, thin_cm=1.1, zbin=24, smooth=2.0):
+    """Seat the belt on the tunic with a SMOOTH radial offset field, so neighbouring pieces (strap,
+    buckle, pouch, holster hanger) keep touching each other - no tears near the holster.
+    Nothing is cut or added: the same vertices / triangles / UVs / weights."""
     s = P.Smd(src)
     pos = s.pos.copy()
     body = P.Smd(os.path.join(os.path.dirname(src), "body.smd"))
@@ -48,33 +48,42 @@ def stretch(src, dst, gap_cm=0.50, thin_cm=1.1):
     r = np.hypot(pos[:, 0] - cx, pos[:, 1] - cy)
     k = ((th + np.pi) / (2 * np.pi) * NBIN).astype(int) % NBIN
     lab = P.components(pos)
-    moved = 0
-    shift = np.zeros(len(pos))
+    # desired shift: only thin (strap) pieces define it, thick pieces ride the same field
+    want = np.full(len(pos), np.nan)
     for l in np.unique(lab):
         m = lab == l
-        thick = float(np.ptp(r[m]))
-        if thick > thin_cm / CM:            # pouch / buckle / hanger: do not touch
+        if float(np.ptp(r[m])) > thin_cm / CM:
             continue
         inner = float(np.percentile(r[m], 3))
         d = (prof[k[m]] + gap_cm / CM) - inner
-        d = np.clip(d, -1.0, 1.0)           # <= 1,9 cm per pass, outwards or inwards
-        shift[m] = d
-        moved += int(m.sum())
-    r_new = np.maximum(r + shift, prof[k] + 0.30 / CM)     # never inside the tunic
+        want[m] = np.clip(d, -1.0, 1.0)
+    # smooth field over (theta x z) so the belt moves as one piece
+    # ONE shared field per angular sector (no height bins): every piece of the belt in a sector moves by
+    # the same amount, so nothing can tear away near the holster
+    from scipy.ndimage import gaussian_filter
+    G = np.full(NBIN, np.nan)
+    for q in range(NBIN):
+        m = (k == q) & ~np.isnan(want)
+        if m.any():
+            G[q] = np.mean(want[m])
+    idx = np.arange(NBIN)
+    have = ~np.isnan(G)
+    G = np.interp(idx, idx[have], G[have], period=NBIN)
+    G = gaussian_filter(G, smooth, mode="wrap")
+    shift = np.clip(G[k], -1.0, 1.0)
+    r_new = np.maximum(r + shift, prof[k] + 0.30 / CM)      # never inside the tunic
     pos[:, 0] = cx + np.cos(th) * r_new
     pos[:, 1] = cy + np.sin(th) * r_new
     out = os.path.join(dst, "part_belt.smd")
     os.makedirs(dst, exist_ok=True)
     s.save(out, pos, s.w)
     from scipy.spatial import cKDTree
-    tree = cKDTree(cloth_pts)
-    dd, jj = tree.query(pos)
+    dd, _ = cKDTree(cloth_pts).query(pos)
     return s, pos, {"verts": int(len(pos)), "tris": int(len(pos) // 3),
-                    "strap_verts_moved": moved,
                     "shift_cm_min": round(float(shift.min() * CM), 2),
                     "shift_cm_max": round(float(shift.max() * CM), 2),
                     "clearance_med_cm": round(float(np.median(dd) * CM), 2),
-                    "clearance_p90_cm": round(float(np.percentile(dd, 90) * CM), 2)}
+                    "clearance_p10_cm": round(float(np.percentile(dd, 10) * CM), 2)}
 
 
 def render(src_dir, dst_dir, out_png):
@@ -96,8 +105,8 @@ def render(src_dir, dst_dir, out_png):
             p_, n_, _ = R.mesh(path, "vest")
             ms.append((p_, n_, np.tile(np.array(col, float), (len(p_), 1))))
         cells = []
-        for az in (0, 40, 90, 300):
-            cells.append(("%s az%d" % (tag, az), R.render(ms, az, (560, 560), (ctr, 15), el=3)))
+        for az in (300, 315, 330, 345):
+            cells.append(("%s az%d" % (tag, az), R.render(ms, az, (560, 560), (ctr, 11), el=2)))
         rows.append(cells)
     R.sheet("waist belt: before / after", rows, out_png)
 
