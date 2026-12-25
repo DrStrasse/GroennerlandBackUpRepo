@@ -82,7 +82,10 @@ def profile(cloth_pts, zc, ca, cb, nb=NBIN, pct=92):
     prof = np.array([np.percentile(r[b == k], pct) if (b == k).any() else np.nan for k in range(nb)])
     idx = np.arange(nb); have = ~np.isnan(prof)
     prof = np.interp(idx, idx[have], prof[have], period=nb)
-    return cx, cy, np.convolve(np.r_[prof[-4:], prof, prof[:4]], np.ones(9) / 9, "same")[4:-4]
+    prof = np.convolve(np.r_[prof[-4:], prof, prof[:4]], np.ones(9) / 9, "same")[4:-4]
+    # cap local bulges (arms / holster side): the belt must follow the waist, not stick out
+    prof = np.minimum(prof, np.median(prof) + 1.2 / CM)
+    return cx, cy, prof
 
 
 def build(src, dst, gap=0.40, height=5.2, thick=1.0, thin=1.2):
@@ -106,9 +109,42 @@ def build(src, dst, gap=0.40, height=5.2, thick=1.0, thin=1.2):
         raise SystemExit("no strap found")
     z0 = float(np.median(pos[strap, 2]))
     zb, zt = z0 - height / 2 / CM, z0 + height / 2 / CM
-    # keep every triangle that has no strap vertex: buckle, pouch, holster hanger stay as they are
-    keep = [tuple(V[3 * i + k] for k in range(3)) for i in range(len(V) // 3)
-            if not strap[3 * i:3 * i + 3].any()]
+    # keep every triangle that has no strap vertex: buckle, pouch, holster hanger.
+    # each detail piece is shifted rigidly outwards so that it sits on the new belt (not inside it)
+    Rout_all = prof[((th + np.pi) / (2 * np.pi) * NBIN).astype(int) % NBIN] + (gap + thick) / CM
+
+    def shift_detail(p):
+        m = (np.hypot(pos[:, 0] - cx, pos[:, 1] - cy) < np.hypot(p[0] - cx, p[1] - cy) + 1.6 / CM)
+        return p
+
+    keep = []
+    ci = 0
+    lab_tri = lab.reshape(-1, 3)
+    seen = {}
+    for i in range(len(V) // 3):
+        sl = slice(3 * i, 3 * i + 3)
+        if strap[sl].any():
+            continue
+        l = int(lab_tri[i][0])
+        if l not in seen:
+            m = (lab == l)
+            rr = np.hypot(pos[m, 0] - cx, pos[m, 1] - cy)
+            kk2 = ((th[m] + np.pi) / (2 * np.pi) * NBIN).astype(int) % NBIN
+            d = float(np.clip(np.min(Rout_all[kk2] - rr), -0.5, 0.5))
+            seen[l] = d
+        d = seen[l]
+        tri = []
+        for k in range(3):
+            p_, n_, uv_, w_ = V[3 * i + k]
+            r0 = np.hypot(p_[0] - cx, p_[1] - cy)
+            if r0 > 1e-6:
+                k2 = ((np.arctan2(p_[1] - cy, p_[0] - cx) + np.pi) / (2 * np.pi) * NBIN).astype(int) % NBIN
+                r1 = np.maximum(r0 + d, Rout_all[k2] - 0.02 / CM)
+            else:
+                r1 = r0
+            a2 = np.arctan2(p_[1] - cy, p_[0] - cx)
+            tri.append(([cx + np.cos(a2) * r1, cy + np.sin(a2) * r1, p_[2]], list(n_), list(uv_), dict(w_)))
+        keep.append(tuple(tri))
     # texture + weights for the new strap: nearest original strap vertex
     tree = cKDTree(pos[strap])
     kk = np.where(strap)[0]
