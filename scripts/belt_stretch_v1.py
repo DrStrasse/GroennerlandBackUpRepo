@@ -34,7 +34,10 @@ def torso_profile(cloth_pts, zc, nbin=NBIN):
     return cx, cy, prof
 
 
-def stretch(src, dst):
+def stretch(src, dst, gap_cm=0.50, thin_cm=1.1):
+    """Only the thin strap pieces of the belt are seated on the tunic (inner face at gap_cm);
+    thick pieces (pouches, holster hanger, buckle) keep their place. Radial shift only, and the
+    shift is limited so that nothing is ever pushed inside the body."""
     s = P.Smd(src)
     pos = s.pos.copy()
     body = P.Smd(os.path.join(os.path.dirname(src), "body.smd"))
@@ -44,37 +47,48 @@ def stretch(src, dst):
     th = np.arctan2(pos[:, 1] - cy, pos[:, 0] - cx)
     r = np.hypot(pos[:, 0] - cx, pos[:, 1] - cy)
     k = ((th + np.pi) / (2 * np.pi) * NBIN).astype(int) % NBIN
-    # inner surface of the belt for every sector -> shift the whole sector so it sits on the tunic
-    inner = np.full(NBIN, np.nan)
-    for i in range(NBIN):
-        m = (k == i) & (np.abs(pos[:, 2] - zc) < 2.6 / CM)
-        if m.sum() >= 3:
-            inner[i] = np.percentile(r[m], 3)
-    have = ~np.isnan(inner)
-    inner = np.interp(np.arange(NBIN), np.arange(NBIN)[have], inner[have], period=NBIN)
-    shift = np.clip(prof + GAP_CM / CM - inner, 0.0, 2.0)      # only outwards, never into the body
-    r_new = r + shift[k]
+    lab = P.components(pos)
+    moved = 0
+    shift = np.zeros(len(pos))
+    for l in np.unique(lab):
+        m = lab == l
+        thick = float(np.ptp(r[m]))
+        if thick > thin_cm / CM:            # pouch / buckle / hanger: do not touch
+            continue
+        inner = float(np.percentile(r[m], 3))
+        d = (prof[k[m]] + gap_cm / CM) - inner
+        d = np.clip(d, -1.0, 1.0)           # <= 1,9 cm per pass, outwards or inwards
+        shift[m] = d
+        moved += int(m.sum())
+    r_new = np.maximum(r + shift, prof[k] + 0.30 / CM)     # never inside the tunic
     pos[:, 0] = cx + np.cos(th) * r_new
     pos[:, 1] = cy + np.sin(th) * r_new
     out = os.path.join(dst, "part_belt.smd")
     os.makedirs(dst, exist_ok=True)
     s.save(out, pos, s.w)
+    from scipy.spatial import cKDTree
+    tree = cKDTree(cloth_pts)
+    dd, jj = tree.query(pos)
     return s, pos, {"verts": int(len(pos)), "tris": int(len(pos) // 3),
+                    "strap_verts_moved": moved,
                     "shift_cm_min": round(float(shift.min() * CM), 2),
                     "shift_cm_max": round(float(shift.max() * CM), 2),
-                    "shift_cm_med": round(float(np.median(shift * CM)), 2)}
+                    "clearance_med_cm": round(float(np.median(dd) * CM), 2),
+                    "clearance_p90_cm": round(float(np.percentile(dd, 90) * CM), 2)}
 
 
 def render(src_dir, dst_dir, out_png):
     J = F.joints(os.path.join(src_dir, "head.smd"))
-    ctr = J["ValveBiped.Bip01_Spine1"] + np.array([0, 0, -2.2 * CM])
+    ctr = J["ValveBiped.Bip01_Spine1"] + np.array([0, 0, -2.4 * CM])
     base = []
     for name, part, col in (("body.smd", "body", None), ("head.smd", "head", None),
                             ("part_helmet.smd", "helmet", (52, 54, 50))):
         p_, n_, c_ = R.mesh(os.path.join(src_dir, name), part)
         base.append((p_, n_, c_ if col is None else np.tile(np.array(col, float), (len(p_), 1))))
     os.makedirs(os.path.dirname(out_png) or ".", exist_ok=True)
-    for tag, belt in (("before", os.path.join(src_dir, "part_belt.smd")), ("v4", os.path.join(dst_dir, "part_belt.smd"))):
+    rows = []
+    for tag, belt in (("before", os.path.join(src_dir, "part_belt.smd")),
+                      ("v4 (belt pulled onto the tunic)", os.path.join(dst_dir, "part_belt.smd"))):
         ms = list(base)
         for path, col in ((os.path.join(src_dir, "part_gear.smd"), (78, 74, 52)),
                           (os.path.join(src_dir, "part_vest.smd"), (92, 88, 62)),
@@ -82,9 +96,10 @@ def render(src_dir, dst_dir, out_png):
             p_, n_, _ = R.mesh(path, "vest")
             ms.append((p_, n_, np.tile(np.array(col, float), (len(p_), 1))))
         cells = []
-        for az in (0, 45, 90, 135, 180, 225, 270, 315):
-            cells.append(("%s az%d" % (tag, az), R.render(ms, az, (300, 300), (ctr, 22), el=4)))
-        R.sheet("%s: waist belt" % tag, [cells], os.path.join(os.path.dirname(out_png), "%s.jpg" % tag))
+        for az in (0, 40, 90, 300):
+            cells.append(("%s az%d" % (tag, az), R.render(ms, az, (560, 560), (ctr, 15), el=3)))
+        rows.append(cells)
+    R.sheet("waist belt: before / after", rows, out_png)
 
 
 def main():
