@@ -382,7 +382,7 @@ def _parts_clearance(body: G.BodySurface, parts, region):
     return float(body.signed_clearance_cm(P_all, region=region).min())
 
 
-def build_knee_pad_v3(body: G.BodySurface, side='R', detail=False):
+def build_knee_pad_v3(body: G.BodySurface, side='R', detail=False, alta_style=False):
     pre = 'R' if side == 'R' else 'L'
     bn_u = f'ValveBiped.Bip01_{pre}_Thigh'
     bn_l = f'ValveBiped.Bip01_{pre}_Calf'
@@ -398,12 +398,15 @@ def build_knee_pad_v3(body: G.BodySurface, side='R', detail=False):
     best = None
     for gap_cm in (0.72, 0.95, 1.20, 1.45, 1.70):
         parts = G.sculpted_limb_pad(
-            sl_kn, cup_w_cm=11.4, cup_h_cm=13.0, cup_depth_cm=1.8, cup_thick_cm=0.55,
-            gap_cm=gap_cm, strap_offsets_cm=(4.4, -4.4), strap_w_cm=3.0,
+            sl_kn, cup_w_cm=(13.8 if alta_style else 11.4), cup_h_cm=(14.8 if alta_style else 13.0),
+            cup_depth_cm=(1.25 if alta_style else 1.8), cup_thick_cm=0.55,
+            gap_cm=gap_cm, strap_offsets_cm=((6.8, -6.8) if alta_style else (4.4, -4.4)),
+            strap_w_cm=(3.6 if alta_style else 3.0),
             add_ribs=True, bone_upper=bn_u, bone_lower=bn_l,
             upper_limb_profile=sl_th_u, lower_limb_profile=sl_ca_u,
             sleeve_upper_profile=sl_slv_up, sleeve_lower_profile=sl_slv_lo,
             sleeve_gap_cm=0.62, sleeve_thick_cm=0.40, sleeve_width_cm=4.6, detail=detail,
+            alta_style=alta_style,
         )
         clr = _parts_clearance(body, parts, region)
         best = (parts, clr, gap_cm)
@@ -416,7 +419,7 @@ def build_knee_pad_v3(body: G.BodySurface, side='R', detail=False):
     b_st = G.MeshBuilder(f'knee_pad_v3_{side}_straps', 'cordura_olive')
     b_rv = G.MeshBuilder(f'knee_pad_v3_{side}_rivets', 'gunmetal_steel')
     for sn, P, U, bn in parts:
-        if sn == 'pad_cup':
+        if sn.startswith('pad_cup'):
             b_cup.add_solid(P, U, bone=bn, sub_name=sn)
         elif sn == 'pad_backing' or ('sleeve' in sn and 'binding' not in sn):
             b_neo.add_solid(P, U, bone=bn, sub_name=sn)
@@ -427,7 +430,7 @@ def build_knee_pad_v3(body: G.BodySurface, side='R', detail=False):
     return b_cup, b_neo, b_st, sl_kn, b_rv
 
 
-def build_elbow_pad_v3(body: G.BodySurface, side='L', detail=False):
+def build_elbow_pad_v3(body: G.BodySurface, side='L', detail=False, alta_style=False):
     pre = 'L' if side == 'L' else 'R'
     bn_u = f'ValveBiped.Bip01_{pre}_UpperArm'
     bn_l = f'ValveBiped.Bip01_{pre}_Forearm'
@@ -450,12 +453,15 @@ def build_elbow_pad_v3(body: G.BodySurface, side='L', detail=False):
     best = None
     for gap_cm in (0.62, 0.85, 1.10, 1.35, 1.60):
         parts_try = G.sculpted_limb_pad(
-            el_prof, cup_w_cm=9.0, cup_h_cm=10.4, cup_depth_cm=1.7, cup_thick_cm=0.48,
-            gap_cm=gap_cm, strap_offsets_cm=(3.4, -3.4), strap_w_cm=2.6,
+            el_prof, cup_w_cm=(10.4 if alta_style else 9.0), cup_h_cm=(11.2 if alta_style else 10.4),
+            cup_depth_cm=(1.1 if alta_style else 1.7), cup_thick_cm=0.48,
+            gap_cm=gap_cm, strap_offsets_cm=((5.4, -5.4) if alta_style else (3.4, -3.4)),
+            strap_w_cm=(3.0 if alta_style else 2.6),
             add_ribs=True, bone_upper=bn_u, bone_lower=bn_l,
             upper_limb_profile=sl_ua_l, lower_limb_profile=sl_fa_u,
             sleeve_upper_profile=sl_slv_up_e, sleeve_lower_profile=sl_slv_lo_e,
             sleeve_gap_cm=0.58, sleeve_thick_cm=0.38, sleeve_width_cm=4.0, detail=detail,
+            alta_style=alta_style,
         )
         clr = _parts_clearance(body, parts_try, region)
         best = (parts_try, clr, gap_cm)
@@ -468,7 +474,7 @@ def build_elbow_pad_v3(body: G.BodySurface, side='L', detail=False):
     b_st = G.MeshBuilder(f'elbow_pad_v3_{side}_straps', 'cordura_olive')
     b_rv = G.MeshBuilder(f'elbow_pad_v3_{side}_rivets', 'gunmetal_steel')
     for sn, P, U, bn in parts:
-        if sn == 'pad_cup':
+        if sn.startswith('pad_cup'):
             b_cup.add_solid(P, U, bone=bn, sub_name=sn)
         elif sn == 'pad_backing' or ('sleeve' in sn and 'binding' not in sn):
             b_neo.add_solid(P, U, bone=bn, sub_name=sn)

@@ -1896,7 +1896,7 @@ def sculpted_limb_pad(limb_profile, cup_w_cm=11.4, cup_h_cm=13.2, cup_depth_cm=3
                       add_ribs=True, bone_upper='', bone_lower='', bone_cup=None,
                       upper_limb_profile=None, lower_limb_profile=None,
                       sleeve_upper_profile=None, sleeve_lower_profile=None,
-                      sleeve_gap_cm=0.50, sleeve_thick_cm=0.40, sleeve_width_cm=5.2, detail=False):
+                      sleeve_gap_cm=0.50, sleeve_thick_cm=0.40, sleeve_width_cm=5.2, detail=False, alta_style=False):
     """High-craftsmanship anatomical knee/elbow pad fitted to REAL 360-degree limb_profile!
     Follows RULES_RU.md & QC_PADS_V4_RU.md:
     - Rigid sculpted dome cup on ONE bone (bone_cup = upper bone!) -> zero shear/angle distortion at 90°!
@@ -1917,7 +1917,7 @@ def sculpted_limb_pad(limb_profile, cup_w_cm=11.4, cup_h_cm=13.2, cup_depth_cm=3
     r_fwd_body = float(r_arr[idx_fwd])
     # Place cup front crown cleanly ahead of body surface by (gap_cm + backing_thick + cup_thick)
     backing_thick = 0.55
-    cup_back_dist = r_fwd_body + gap_cm + backing_thick
+    cup_back_dist = r_fwd_body + gap_cm + backing_thick + (0.85 if alta_style else 0.0)  # alta: cap over foam sectors
     # Cup origin near rear rim of cup (rim ~0.15*depth ahead of cup_back_dist; crown = rim + depth!)
     c = c_limb + (cup_back_dist + 0.15 * cup_depth_cm) * f
 
@@ -1925,14 +1925,19 @@ def sculpted_limb_pad(limb_profile, cup_w_cm=11.4, cup_h_cm=13.2, cup_depth_cm=3
     rx_c, rz_c = 0.5 * cup_w_cm, 0.5 * cup_h_cm
     def eval_cup_pt(u_n, v_n, thick_off):
         r2 = min(1.0, u_n * u_n + v_n * v_n)
-        dome = (max(0.0, 1.0 - r2) ** 0.62)  # flatter shell, dome->0 at rim (was 0.47 ball!)
+        dome = (max(0.0, 1.0 - r2) ** (0.92 if alta_style else 0.62))  # alta: flat plate crown, steep rim falloff
         x_loc = u_n * rx_c
         z_loc = v_n * rz_c
         rib = 0.0
         if add_ribs and r2 < 0.78:
-            rib = 0.28 * (math.exp(-((u_n - 0.30) / 0.12) ** 2) +
-                          math.exp(-((u_n + 0.30) / 0.12) ** 2) +
-                          0.75 * math.exp(-(u_n / 0.11) ** 2)) * (1.0 - r2 / 0.78)
+            if alta_style:  # horizontal stiffening ribs (Viper/Alta shell), low profile
+                rib = 0.16 * (math.exp(-((v_n - 0.34) / 0.11) ** 2) +
+                              math.exp(-((v_n + 0.34) / 0.11) ** 2) +
+                              0.8 * math.exp(-((v_n) / 0.12) ** 2)) * (1.0 - r2 / 0.78)
+            else:
+                rib = 0.28 * (math.exp(-((u_n - 0.30) / 0.12) ** 2) +
+                              math.exp(-((u_n + 0.30) / 0.12) ** 2) +
+                              0.75 * math.exp(-(u_n / 0.11) ** 2)) * (1.0 - r2 / 0.78)
         y_loc = cup_depth_cm * dome + rib - thick_off
         return c + x_loc * s + y_loc * f + z_loc * u
 
@@ -1985,8 +1990,8 @@ def sculpted_limb_pad(limb_profile, cup_w_cm=11.4, cup_h_cm=13.2, cup_depth_cm=3
             uvs.append([[u0, v0], [u1, v0], [u1, v1]])
     # Rolled rim
     rim_mid = 0.5 * (r_out[-1] + r_in[-1])
-    rim_out = r_out[-1] + 0.24 * (r_out[-1] - rim_mid)
-    rim_in = r_in[-1] + 0.24 * (r_in[-1] - rim_mid)
+    rim_out = r_out[-1] + (0.55 if alta_style else 0.24) * (r_out[-1] - rim_mid)
+    rim_in = r_in[-1] + (0.55 if alta_style else 0.24) * (r_in[-1] - rim_mid)
     for it in range(nt):
         itn = (it + 1) % nt
         tris.append([r_out[-1, it], rim_out[it], rim_out[itn]])
@@ -2013,7 +2018,7 @@ def sculpted_limb_pad(limb_profile, cup_w_cm=11.4, cup_h_cm=13.2, cup_depth_cm=3
             ang = 2.0 * math.pi * it / nt
             un, vn = sc * math.cos(ang), sc * math.sin(ang)
             r2 = min(1.0, un * un + vn * vn)
-            dome = (max(0.0, 1.0 - r2) ** 0.62)  # flatter shell, dome->0 at rim (was 0.47 ball!)
+            dome = (max(0.0, 1.0 - r2) ** (0.92 if alta_style else 0.62))
             # Keep backing flat-hugging on leg side (y_min >= cup_back_dist - cup_back_dist_ref)
             y_from_cup_origin = cup_depth_cm * dome - (cup_thick_cm + backing_thick * t_th)
             # Clamp rear of backing so it never goes deeper than (r_fwd_body + gap_cm) from c_limb!
@@ -2027,6 +2032,91 @@ def sculpted_limb_pad(limb_profile, cup_w_cm=11.4, cup_h_cm=13.2, cup_depth_cm=3
     bk_rings_ccw = [r[::-1] for r in bk_rings[::-1]]
     P_bk, U_bk = loft_closed_solid(np.array(bk_rings_ccw))
     parts.append(('pad_backing', P_bk, U_bk, bone_cup))
+
+    if alta_style:
+        # --- ALTA-STYLE (learned from real AltaCONTOUR/Viper photos 2026-12-25) ---
+        # Front foam body in TWO sections (upper/lower bone) with a 1.6cm fabric interval at
+        # the joint axis instead of v4 hinge plates. Cap sits in a pocket on the sections.
+        def _sector(prof, off_u, width_s, b_tgt, nm, r_off=0.18, binding=True):
+            u_s = np.asarray(prof['u_axis'], dtype=np.float64); u_s /= np.linalg.norm(u_s)
+            f_s = np.asarray(prof['fwd_axis'], dtype=np.float64); f_s = f_s - np.dot(f_s, u_s) * u_s; f_s /= np.linalg.norm(f_s)
+            s_s = np.cross(u_s, f_s); s_s /= np.linalg.norm(s_s)
+            r_s = np.asarray(prof['r'], dtype=np.float64)
+            r_floor = float(np.percentile(r_s, 75))
+            c_s = c_limb + off_u * u_s
+            angs = np.linspace(0.5 * math.pi - 2.0, 0.5 * math.pi + 2.0, 25)
+            ctrs, ups, rads, dlist = [], [], [], []
+            for a in angs:
+                d_out = math.cos(a) * s + math.sin(a) * f  # GLOBAL cap frame (elbow fwd is flipped!)
+                a_p = math.atan2(float(np.dot(d_out, f_s)), float(np.dot(d_out, s_s))) % (2 * math.pi)
+                idx_a = int(round(a_p / (2 * math.pi) * len(r_s))) % len(r_s)
+                r_base = max(float(r_s[idx_a]), r_floor) + sleeve_gap_cm + sleeve_thick_cm + 0.18  # sleeve outer
+                r_ctr = r_base + r_off + 0.35  # sector inner face r_off above sleeve outer, thick 0.70
+                ctrs.append(c_s + r_ctr * d_out); ups.append(u_s); rads.append(d_out); dlist.append(d_out)
+            P_sc, U_sc = swept_closed_strap(np.array(ctrs), np.array(ups), np.array(rads),
+                                            width_cm=width_s, thick_cm=0.70, n_sec=10)
+            parts.append((nm, P_sc, U_sc, b_tgt))
+            for ei, e_off in enumerate((-(0.5 * width_s - 0.15), (0.5 * width_s - 0.15)) if binding else ()):
+                pts = [ct + e_off * u_s + 0.30 * d for ct, d in zip(ctrs, dlist)]
+                P_pp, U_pp = piping_along_path(pts, radius_cm=0.17, closed=False, n_rad=8)
+                parts.append((f'{nm}_binding_{ei}', P_pp, U_pp, b_tgt))
+        _sec_dist = 0.32 * cup_h_cm
+        _sec_w = 0.52 * cup_h_cm
+        if sleeve_upper_profile is not None:
+            _sector(sleeve_upper_profile, 0.8 - _sec_dist, _sec_w, bone_upper, 'pad_sector_upper')
+        if sleeve_lower_profile is not None:
+            _sector(sleeve_lower_profile, 0.8 + _sec_dist, _sec_w, bone_lower, 'pad_sector_lower')
+        if sleeve_upper_profile is not None:
+            _sector(sleeve_upper_profile, 0.55, 1.7, bone_upper, 'pad_sector_mid', r_off=0.10, binding=False)
+        # Side fabric GUSSETS connecting sections across the axis (split at axis, like v4.1 hinge,
+        # but woven strap): upper half on bone_cup, lower half on bone_lower. Front interval opens
+        # at bend while sides stay connected - real Alta gusset logic.
+        if sleeve_upper_profile is not None and sleeve_lower_profile is not None:
+            def _gusset_arc(pt_a, pt_b, ctr_ref, u_ref, r_ref, b_tgt, nm):
+                def _rad(pt):
+                    rel = pt - ctr_ref
+                    rel = rel - float(np.dot(rel, u_ref)) * u_ref
+                    return rel / max(np.linalg.norm(rel), 1e-9)
+                d_a, d_b = _rad(pt_a), _rad(pt_b)
+                d_mid = d_a + d_b; d_mid = d_mid - float(np.dot(d_mid, u_ref)) * u_ref
+                d_mid /= max(np.linalg.norm(d_mid), 1e-9)
+                ang_mid = math.atan2(float(np.dot(d_mid, f)), float(np.dot(d_mid, s))) % (2 * math.pi)
+                idx_m = int(round(ang_mid / (2 * math.pi) * len(r_ref))) % len(r_ref)
+                r_mid = float(r_ref[idx_m]) + sleeve_gap_cm + sleeve_thick_cm + 0.78
+                u_mid_v = 0.5 * (float(np.dot(pt_a - ctr_ref, u_ref)) + float(np.dot(pt_b - ctr_ref, u_ref)))
+                pt_mid = ctr_ref + r_mid * d_mid + u_mid_v * u_ref
+                ext_a = pt_a + (pt_a - pt_mid) / max(np.linalg.norm(pt_a - pt_mid), 1e-9) * 0.5
+                ext_b = pt_b + (pt_b - pt_mid) / max(np.linalg.norm(pt_b - pt_mid), 1e-9) * 0.5
+                path = np.array([ext_a, pt_a, pt_mid, pt_b, ext_b])
+                rads = np.array([_rad(q) for q in path])
+                ups = np.tile(u_ref, (len(path), 1))
+                P_g2, U_g2 = swept_closed_strap(path, ups, rads, width_cm=2.6, thick_cm=0.30, n_sec=8)
+                parts.append((nm, P_g2, U_g2, b_tgt))
+            prof_lo_g = sleeve_lower_profile
+            c_lo_g = np.asarray(prof_lo_g['ctr'], dtype=np.float64)
+            u_lo_g = np.asarray(prof_lo_g['u_axis'], dtype=np.float64); u_lo_g /= np.linalg.norm(u_lo_g)
+            r_lo_g = np.asarray(prof_lo_g['r'], dtype=np.float64)
+            for sgn, nm_side in [(1.0, 'p'), (-1.0, 'm')]:
+                rim_pt_g = eval_cup_pt(sgn * 0.97, -0.30, 0.5 * cup_thick_cm)
+                idx_sk = 0 if sgn > 0 else int(round(0.5 * len(r_arr))) % len(r_arr)
+                pt_axis_g = c_limb + sgn * (float(r_arr[idx_sk]) + sleeve_gap_cm + sleeve_thick_cm + 0.64) * s
+                _gusset_arc(rim_pt_g, pt_axis_g, c_limb, u, r_arr, bone_cup, f'pad_gusset_upper_{nm_side}')
+                rel_rim_g = rim_pt_g - c_lo_g
+                rel_perp_g = rel_rim_g - float(np.dot(rel_rim_g, u_lo_g)) * u_lo_g
+                rel_perp_g = rel_perp_g / max(np.linalg.norm(rel_perp_g), 1e-9)
+                idx_sl_g = 0 if sgn > 0 else int(round(0.5 * len(r_lo_g))) % len(r_lo_g)
+                pt_sleeve_g = c_lo_g + (float(r_lo_g[idx_sl_g]) + sleeve_gap_cm + sleeve_thick_cm + 0.78) * rel_perp_g
+                pt_axis_lo_g = c_lo_g + (float(r_lo_g[idx_sl_g]) + sleeve_gap_cm + sleeve_thick_cm + 0.64) * rel_perp_g + u_lo_g * float(np.dot(pt_axis_g - c_lo_g, u_lo_g))
+                _gusset_arc(pt_axis_lo_g, pt_sleeve_g, c_lo_g, u_lo_g, r_lo_g, bone_lower, f'pad_gusset_lower_{nm_side}')
+        # Rolled bead ring around cap rim (Alta cap signature) + 6 grommet eyelets
+        _bead = [eval_cup_pt(0.94 * math.cos(2 * math.pi * i / 36), 0.94 * math.sin(2 * math.pi * i / 36), -0.06) for i in range(36)]
+        P_bd, U_bd = piping_along_path(_bead, radius_cm=0.20, closed=True, n_rad=10)
+        parts.append(('pad_cupbead', P_bd, U_bd, bone_cup))
+        for gi, (un_, vn_) in enumerate([(-0.52, 0.72), (0.52, 0.72), (-0.85, 0.0), (0.85, 0.0), (-0.52, -0.72), (0.52, -0.72)]):
+            ctr_g = eval_cup_pt(un_, vn_, -0.02)
+            n_g = f + (un_ * s + vn_ * u) * 0.45; n_g = n_g / np.linalg.norm(n_g)
+            P_g, U_g = disc_part(ctr_g, n_g, s, 0.40, 0.20, n=16)
+            parts.append((f'pad_rivet_grommet_{gi}', P_g, U_g, bone_cup))
 
     # ============ CONNECTION SYSTEM (v4): sleeve rings + cup tabs + hinge straps + rivets ============
     # Real knee/elbow pads are ONE garment: a neoprene sleeve wraps the limb, the rigid cup is
@@ -2052,7 +2142,7 @@ def sculpted_limb_pad(limb_profile, cup_w_cm=11.4, cup_h_cm=13.2, cup_depth_cm=3
         P_r, U_r = swept_closed_strap(np.array(ctrs), np.array(ups), np.array(rads),
                                       width_cm=width_cm, thick_cm=thick_r, n_sec=10)
         parts.append((nm, P_r, U_r, b_target))
-        if detail:
+        if detail and not alta_style:
             # Contrasting bound edges on both sleeve rims + a back seam strip (micro-detail v5)
             for bi_, off_ in enumerate((-(0.5 * width_cm - 0.28), (0.5 * width_cm - 0.28))):
                 _bi = list(range(0, len(th_s), 2))  # binding piping: half-res ring is plenty smooth!
@@ -2083,7 +2173,7 @@ def sculpted_limb_pad(limb_profile, cup_w_cm=11.4, cup_h_cm=13.2, cup_depth_cm=3
 
     # Cup->upper-sleeve connector tabs (rigid UPPER bone: top tabs + upper side tabs, all above joint axis!)
     tab_specs = [(-0.48, 0.80), (0.48, 0.80), (-0.88, 0.38), (0.88, 0.38)]  # rivets/tabs inset from rim edge
-    if has_sleeve_up:
+    if has_sleeve_up and not alta_style:
         for ti, (un_, vn_) in enumerate(tab_specs):
             rim_pt = eval_cup_pt(un_, vn_, 0.0)
             tab_ctr = rim_pt - 0.55 * f
@@ -2104,7 +2194,7 @@ def sculpted_limb_pad(limb_profile, cup_w_cm=11.4, cup_h_cm=13.2, cup_depth_cm=3
     # from cup side rim down to the side point ON the joint axis; lower half rigid with the LOWER
     # sleeve from that axis point down. Both tips sit within ~1cm of the axis, so at 90deg bend
     # they stay neighbours (hinge knuckle) instead of one long plate swinging away from the cup!
-    if has_sleeve_lo:
+    if has_sleeve_lo and not alta_style:
         prof_lo = sleeve_lower_profile
         c_lo = np.asarray(prof_lo['ctr'], dtype=np.float64)
 
@@ -2171,25 +2261,37 @@ def sculpted_limb_pad(limb_profile, cup_w_cm=11.4, cup_h_cm=13.2, cup_depth_cm=3
         th_s = np.linspace(0.0, 2.0 * math.pi, n_s, endpoint=False)
         r_safe = float(np.max(r_l)) + gap_cm + 0.42  # strictly outside entire limb cross-section + strap half-thick!
         ctrs, ups, rads = [], [], []
-        for a in th_s:
-            d_out = math.cos(a) * s_l + math.sin(a) * f_l
-            # Raycast along d_out in actual limb profile (theta=0 is +side, pi/2 is +fwd!)
-            # Take max(actual r(a), 96th percentile) + gap + thick/2 -> 100% outside!
-            idx_a = int(round(a / (2.0 * math.pi) * len(r_l))) % len(r_l)
-            if (s_idx == 0 and has_sleeve_up) or (s_idx == 1 and has_sleeve_lo):
-                # Strap encircles OVER the sleeve: inner surface embedded 0.10 into sleeve outer wall!
-                r_here = max(float(r_l[idx_a]), float(np.percentile(r_l, 75))) + sleeve_gap_cm + sleeve_thick_cm + 0.21 - 0.10
-            else:
-                r_here = max(float(r_l[idx_a]), float(np.percentile(r_l, 75))) + gap_cm + 0.42
-            ctrs.append(c_l + r_here * d_out)
-            ups.append(u_l)
-            rads.append(d_out)
-        ctrs.append(ctrs[0]); ups.append(u_l); rads.append(rads[0])
+        if alta_style:
+            # Crease arc in GLOBAL cap frame: alpha from crease dir (-f); tab end +72deg just outside
+            # foam edge, far end -60deg dives under opposite foam edge. NO front segment (real Alta!)
+            for alpha in np.linspace(1.26, -1.05, 25):
+                d_out = math.cos(alpha) * (-f) + math.sin(alpha) * s
+                d_out = d_out / max(np.linalg.norm(d_out), 1e-9)
+                a_lp = math.atan2(float(np.dot(d_out, f_l)), float(np.dot(d_out, s_l))) % (2 * math.pi)
+                idx_a = int(round(a_lp / (2.0 * math.pi) * len(r_l))) % len(r_l)
+                if (s_idx == 0 and has_sleeve_up) or (s_idx == 1 and has_sleeve_lo):
+                    r_here = max(float(r_l[idx_a]), float(np.percentile(r_l, 75))) + sleeve_gap_cm + sleeve_thick_cm + 0.21 - 0.10
+                else:
+                    r_here = max(float(r_l[idx_a]), float(np.percentile(r_l, 75))) + gap_cm + 0.42
+                ctrs.append(c_l + r_here * d_out); ups.append(u_l); rads.append(d_out)
+        else:
+            for a in th_s:
+                d_out = math.cos(a) * s_l + math.sin(a) * f_l
+                idx_a = int(round(a / (2.0 * math.pi) * len(r_l))) % len(r_l)
+                if (s_idx == 0 and has_sleeve_up) or (s_idx == 1 and has_sleeve_lo):
+                    r_here = max(float(r_l[idx_a]), float(np.percentile(r_l, 75))) + sleeve_gap_cm + sleeve_thick_cm + 0.21 - 0.10
+                else:
+                    r_here = max(float(r_l[idx_a]), float(np.percentile(r_l, 75))) + gap_cm + 0.42
+                ctrs.append(c_l + r_here * d_out)
+                ups.append(u_l)
+                rads.append(d_out)
+        if not alta_style:
+            ctrs.append(ctrs[0]); ups.append(u_l); rads.append(rads[0])
         P_st, U_st = swept_closed_strap(np.array(ctrs), np.array(ups), np.array(rads),
-                                        width_cm=strap_w_cm, thick_cm=0.42, n_sec=10)
+                                        width_cm=((4.2 if s_idx == 0 else 3.2) if alta_style else strap_w_cm), thick_cm=0.42, n_sec=10)
         parts.append((f'pad_strap_{"upper" if s_idx==0 else "lower"}', P_st, U_st, b_target))
         # Stitch patch peeking out from under strap front (reinforced bartack rectangle on sleeve!)
-        if (s_idx == 0 and has_sleeve_up) or (s_idx == 1 and has_sleeve_lo):
+        if not alta_style and ((s_idx == 0 and has_sleeve_up) or (s_idx == 1 and has_sleeve_lo)):
             r_patch = max(float(r_l[int(round(0.5 * math.pi / (2 * math.pi) * len(r_l))) % len(r_l)]), float(np.percentile(r_l, 75))) + sleeve_gap_cm + sleeve_thick_cm + 0.04
             P_pt, U_pt = _box_at(c_l + r_patch * f_l, [3.1, 0.24, strap_w_cm + 0.5], [s_l, f_l, u_l], bevel=0.08)
             parts.append((f'pad_stitch_patch_{"upper" if s_idx==0 else "lower"}', P_pt, U_pt, b_target))
@@ -2204,20 +2306,43 @@ def sculpted_limb_pad(limb_profile, cup_w_cm=11.4, cup_h_cm=13.2, cup_depth_cm=3
                     P_rv2, U_rv2 = disc_part(patch_ctr + s_l * rs2_ + u_l * (ru2_ * strap_w_cm) + f_l * 0.18, f_l, s_l, 0.29, 0.30, n=14)
                     parts.append((f'pad_patch_rivet_{_nm4}_{ri_}', P_rv2, U_rv2, b_target))
         # Tactical buckle SEATED on strap outer surface at its own angle (never hovering via global r_safe!)
-        b_ang = 0.22 if s_idx == 0 else -0.22
+        b_ang = -0.26 if alta_style else (0.22 if s_idx == 0 else -0.22)
         b_dir = math.cos(b_ang) * s_l + math.sin(b_ang) * f_l
-        idx_b = int(round((b_ang % (2 * math.pi)) / (2 * math.pi) * len(r_l))) % len(r_l)
+        if alta_style:
+            b_dir = math.cos(1.26) * (-f) + math.sin(1.26) * s
+            b_dir = b_dir / max(np.linalg.norm(b_dir), 1e-9)
+            _a_lp = math.atan2(float(np.dot(b_dir, f_l)), float(np.dot(b_dir, s_l))) % (2 * math.pi)
+            idx_b = int(round(_a_lp / (2 * math.pi) * len(r_l))) % len(r_l)
+        else:
+            idx_b = int(round((b_ang % (2 * math.pi)) / (2 * math.pi) * len(r_l))) % len(r_l)
         if (s_idx == 0 and has_sleeve_up) or (s_idx == 1 and has_sleeve_lo):
             r_b_here = max(float(r_l[idx_b]), float(np.percentile(r_l, 75))) + sleeve_gap_cm + sleeve_thick_cm + 0.21 - 0.10
         else:
             r_b_here = max(float(r_l[idx_b]), float(np.percentile(r_l, 75))) + gap_cm + 0.42
-        b_rad = r_b_here + 0.21 + 0.275 - 0.12  # strap half-thick + buckle half-thick - embed
-        b_pos = c_l + b_rad * b_dir
-        R_bk = np.column_stack([u_l, b_dir, np.cross(u_l, b_dir)])
-        P_bk2, U_bk2 = beveled_box([0.0, 0.0, 0.0], [strap_w_cm + 0.45, 0.55, 2.1], bevel=0.14, rot_R=R_bk, n_corner=2)
-        P_bk2 = P_bk2 + b_pos[None, None, :]
-        parts.append((f'pad_strap_buckle_{"upper" if s_idx==0 else "lower"}', P_bk2, U_bk2, b_target))
-        if detail:
+        if alta_style:
+            b_pos = c_l + (r_b_here + 0.21 + 0.02) * b_dir  # triangle tab sits ON strap outer at its end
+        else:
+            b_rad = r_b_here + 0.21 + 0.275 - 0.12  # strap half-thick + buckle half-thick - embed
+            b_pos = c_l + b_rad * b_dir
+            R_bk = np.column_stack([u_l, b_dir, np.cross(u_l, b_dir)])
+            P_bk2, U_bk2 = beveled_box([0.0, 0.0, 0.0], [strap_w_cm + 0.45, 0.55, 2.1], bevel=0.14, rot_R=R_bk, n_corner=2)
+            P_bk2 = P_bk2 + b_pos[None, None, :]
+            parts.append((f'pad_strap_buckle_{"upper" if s_idx==0 else "lower"}', P_bk2, U_bk2, b_target))
+        if alta_style:
+            # AltaLok triangle: apex toward the joint, base over the strap slot, ONE round post at apex
+            _sgn = 1.0 if s_idx == 0 else -1.0  # apex toward joint (u_l points distal)
+            _side_t = np.cross(b_dir, u_l); _side_t = _side_t / max(np.linalg.norm(_side_t), 1e-9)
+            _tab_c = b_pos + b_dir * 0.02
+            _sw = 4.2 if s_idx == 0 else 3.2
+            _tri = np.array([[-0.40 * _sw, -0.30 * _sw * _sgn], [0.40 * _sw, -0.30 * _sw * _sgn], [0.0, 0.36 * _sw * _sgn]])
+            _rings_t = []
+            for _rr in (0.0, 0.32):
+                _rings_t.append(_tab_c[None, :] + _tri[:, 0:1] * _side_t[None, :] + _tri[:, 1:2] * u_l[None, :] + _rr * b_dir[None, :])
+            P_t, U_t = loft_closed_solid(np.array(_rings_t))
+            parts.append((f'pad_sector_tab_{"upper" if s_idx==0 else "lower"}', P_t, U_t, b_target))  # cordura tab (plastic, not steel)
+            P_tp, U_tp = disc_part(_tab_c + u_l * (0.20 * _sw * _sgn) + b_dir * 0.40, b_dir, u_l, 0.52, 0.24, n=18)
+            parts.append((f'pad_rivet_tabpost_{"upper" if s_idx==0 else "lower"}', P_tp, U_tp, b_target))
+        if detail and not alta_style:
             P_pb, U_pb = micro_box(b_pos + b_dir * 0.36, [strap_w_cm * 0.72, 0.20, 0.38], [u_l, b_dir, np.cross(u_l, b_dir)])
             parts.append((f'pad_buckle_rivet_pin_{"upper" if s_idx==0 else "lower"}', P_pb, U_pb, b_target))
 
