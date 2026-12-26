@@ -1127,6 +1127,67 @@ def beveled_box(center, size_xyz, bevel=0.25, rot_R=None, n_corner=3):
     return P, U
 
 
+def _orth(u, ref):
+    """Unit vector along u, orthogonalised against ref."""
+    u = np.asarray(u, dtype=np.float64).copy()
+    ref = np.asarray(ref, dtype=np.float64)
+    u = u - float(np.dot(u, ref)) * ref / max(float(np.dot(ref, ref)), 1e-12)
+    n = np.linalg.norm(u)
+    return u / n if n > 1e-9 else np.array([1.0, 0.0, 0.0])
+
+
+def placed_box(center, size_xyz, axes_cols, bevel=0.08, n_corner=2):
+    """Beveled box built AT ORIGIN then manually transformed (rot_R offset bug avoided). axes_cols = [x_dir, y_dir, z_dir] matching size_xyz."""
+    P, U = beveled_box([0.0, 0.0, 0.0], size_xyz, bevel=bevel, rot_R=None, n_corner=n_corner)
+    R = np.column_stack([np.asarray(a, dtype=np.float64) for a in axes_cols])
+    return P @ R.T + np.asarray(center, dtype=np.float64)[None, None, :], U
+
+
+def micro_box(center, size_xyz, axes_cols):
+    """Cheap chamfered micro-box (~48 tris): stitch dashes, bartack bars, knurl teeth.
+    axes_cols = [x_dir, y_dir, z_dir] matching size_xyz; lofted 4-ring rect with end chamfers."""
+    ax = np.asarray(axes_cols[0], dtype=np.float64); ay = np.asarray(axes_cols[1], dtype=np.float64); az = np.asarray(axes_cols[2], dtype=np.float64)
+    hx, hy, hz = size_xyz[0] * 0.5, size_xyz[1] * 0.5, size_xyz[2] * 0.5
+    cut = min(hx, hy) * 0.45
+    rect = np.array([[hx - cut, hy], [hx, hy - cut], [hx, -(hy - cut)], [hx - cut, -hy],
+                     [-(hx - cut), -hy], [-hx, -(hy - cut)], [-hx, hy - cut], [-(hx - cut), hy]], dtype=np.float64)
+    rings = []
+    for zz, sc in [(-hz, 0.78), (-0.55 * hz, 1.0), (0.55 * hz, 1.0), (hz, 0.78)]:
+        pts = (np.asarray(center, dtype=np.float64)[None, :] + (rect[:, 0] * sc)[:, None] * ax[None, :]
+               + (rect[:, 1] * sc)[:, None] * ay[None, :] + zz * az[None, :])
+        rings.append(pts)
+    return loft_closed_solid(np.array(rings))
+
+
+def disc_part(center, axis_dir, u_ref, radius, height, n=16, r_end_frac=0.82):
+    """Short lofted cylinder (rivet heads, pins, studs, eyelets): axis along axis_dir."""
+    a = np.asarray(axis_dir, dtype=np.float64); a = a / max(np.linalg.norm(a), 1e-9)
+    u = _orth(u_ref, a); v = np.cross(a, u)
+    h = float(height)
+    rings = []
+    for off, rr in [(-0.5 * h, radius * r_end_frac), (-0.18 * h, radius), (0.18 * h, radius), (0.5 * h, radius * r_end_frac)]:
+        th = np.linspace(0, 2 * math.pi, n, endpoint=False)
+        rings.append(np.asarray(center, dtype=np.float64)[None, :] + off * a[None, :]
+                     + rr * (np.cos(th)[:, None] * u[None, :] + np.sin(th)[:, None] * v[None, :]))
+    return loft_closed_solid(np.array(rings))
+
+
+def torus_part(center, axis_dir, u_ref, R, r_tube, n=24, m=10, axis_scale=1.0):
+    """Closed torus (wrapped loft, no caps): muzzle rings, caseback seams, grip rings.
+    axis_scale flattens the tube along the axis (<1 = oval bead)."""
+    a = np.asarray(axis_dir, dtype=np.float64); a = a / max(np.linalg.norm(a), 1e-9)
+    u = _orth(u_ref, a); v = np.cross(a, u)
+    rings = []
+    for i in range(n + 1):
+        th = 2 * math.pi * i / n
+        er = math.cos(th) * u + math.sin(th) * v
+        C = np.asarray(center, dtype=np.float64) + R * er
+        ph = np.linspace(0, 2 * math.pi, m, endpoint=False)
+        rings.append(C[None, :] + r_tube * (np.cos(ph)[:, None] * er[None, :]
+                                            + (axis_scale * np.sin(ph))[:, None] * a[None, :]))
+    return loft_closed_solid(np.array(rings), cap_start=False, cap_end=False)
+
+
 def superellipsoid_solid(center, radii_xyz, e_xy=0.55, e_z=0.55, nu=28, nv=16, rot_R=None):
     """Watertight smooth rounded solid (single pole per top/bottom -> 0 degenerate tris)."""
     center = np.asarray(center, dtype=np.float64)
@@ -1432,7 +1493,7 @@ def piping_along_path(pts, radius_cm=0.14, closed=False, n_rad=8):
 # 4. TACTICAL EQUIPMENT ASSEMBLIES (LEARNED FROM GITHUB SMDs!)
 # =============================================================================
 
-def tactical_canteen(center, yaw_rad=0.0, tilt_rad=0.0):
+def tactical_canteen(center, yaw_rad=0.0, tilt_rad=0.0, detail=False):
     """Anatomical military field canteen in fabric cover (local +Y=front, +Z=up, +X=side).
     Features characteristic kidney-concave waist contour, threaded cap, flapped fabric cover,
     stitched edge piping, metal snap, and two closed rear belt attachment loops."""
@@ -1536,13 +1597,35 @@ def tactical_canteen(center, yaw_rad=0.0, tilt_rad=0.0):
         P_lp, U_lp = swept_closed_strap(c_arc, u_x, r_out, width_cm=2.4, thick_cm=0.45, n_sec=8)
         parts.append((f'canteen_belt_loop_{int(np.sign(sx))}', P_lp, U_lp))
 
+    if detail:
+        _AX = [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]]
+        # Knurled screw cap: 10 grip ribs around the cap barrel
+        for ki_ in range(10):
+            aa_ = 2 * math.pi * ki_ / 10 + 0.2
+            rad_k = np.array([math.cos(aa_), math.sin(aa_), 0.0])
+            tan_k = np.array([-math.sin(aa_), math.cos(aa_), 0.0])
+            P_k, U_k = micro_box([2.50 * math.cos(aa_), 0.30 + 2.50 * math.sin(aa_), 0.62 * H], [0.55, 0.20, 1.10], [tan_k, rad_k, [0.0, 0.0, 1.0]])
+            parts.append((f'canteen_cap_knurl_{ki_}', P_k, U_k))
+        # Round snap stud on the flap snap base
+        P_ss, U_ss = disc_part([0.0, 0.58 * D + 0.24, -0.06 * H], [0.0, 1.0, 0.0], [1.0, 0.0, 0.0], 0.34, 0.30, n=14)
+        parts.append(('canteen_snap_stud', P_ss, U_ss))
+        # Stitch columns down both flap edges + a stitch row along the cover bottom front
+        si_ = 0
+        for sx_ in (-3.65, 3.65):
+            for z_ in np.arange(-2.5, 5.1, 1.15):
+                P_d, U_d = micro_box([sx_, 0.54 * D + 0.30, float(z_)], [0.34, 0.14, 0.62], _AX)
+                parts.append((f'canteen_flap_stitch_{si_}', P_d, U_d)); si_ += 1
+        for x_ in np.arange(-4.0, 4.01, 1.3):
+            P_d, U_d = micro_box([float(x_), 4.14, -7.4], [0.62, 0.14, 0.32], _AX)
+            parts.append((f'canteen_cover_stitch_{si_}', P_d, U_d)); si_ += 1
+
     out = []
     for sn, P, U in parts:
         out.append((sn, P @ R.T + center[None, None, :], U))
     return out
 
 
-def tactical_radio(center, yaw_rad=0.0, pitch_rad=0.0, roll_rad=0.0):
+def tactical_radio(center, yaw_rad=0.0, pitch_rad=0.0, roll_rad=0.0, detail=False):
     """Detailed handheld tactical military radio in belt pouch (inspired by EQ_RADIO_01_6B5 & USS_Elite_Radio):
     - Chamfered rugged radio body (6.4 x 4.4 x 12.8 cm)
     - Recessed speaker grille with 5 crisp horizontal louvers on front face (+Y)
@@ -1623,13 +1706,30 @@ def tactical_radio(center, yaw_rad=0.0, pitch_rad=0.0, roll_rad=0.0):
     P_lp, U_lp = swept_closed_strap(loop_c, u_x, r_y, width_cm=3.6, thick_cm=0.45, n_sec=8)
     parts.append(('radio_belt_loop', P_lp, U_lp))
 
+    if detail:
+        # Antenna base knurl teeth + knob index mark + holster flap rivets + bottom stitch row
+        for ki_ in range(8):
+            aa_ = 2 * math.pi * ki_ / 8 + 0.39
+            rad_k = np.array([math.cos(aa_), math.sin(aa_), 0.0])
+            tan_k = np.array([-math.sin(aa_), math.cos(aa_), 0.0])
+            P_k, U_k = micro_box([1.65 + 0.58 * math.cos(aa_), 0.58 * math.sin(aa_), 7.30], [0.30, 0.18, 0.55], [tan_k, rad_k, [0.0, 0.0, 1.0]])
+            parts.append((f'radio_antenna_knurl_{ki_}', P_k, U_k))
+        P_im, U_im = micro_box([-1.00, 0.0, 8.62], [0.70, 0.22, 0.14], [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]])
+        parts.append(('radio_knob_indicator', P_im, U_im))
+        for ri_, rx_ in enumerate((-2.2, 2.2)):
+            P_r, U_r = disc_part([rx_, 2.92, -1.0], [0.0, 1.0, 0.0], [1.0, 0.0, 0.0], 0.26, 0.30, n=14)
+            parts.append((f'radio_holster_rivet_{ri_}', P_r, U_r))
+        for si_, x_ in enumerate(np.arange(-2.4, 2.41, 1.2)):
+            P_d, U_d = micro_box([float(x_), 2.70, -5.6], [0.62, 0.14, 0.30], [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]])
+            parts.append((f'radio_holster_stitch_{si_}', P_d, U_d))
+
     out = []
     for sn, P, U in parts:
         out.append((sn, P @ R.T + center[None, None, :], U))
     return out
 
 
-def field_knife_in_sheath(center, yaw_rad=0.0, cant_rad=0.0, lean_rad=0.0):
+def field_knife_in_sheath(center, yaw_rad=0.0, cant_rad=0.0, lean_rad=0.0, detail=False):
     """Detailed military field knife in rigid/molded belt sheath (local +Y=outer face, +Z=up toward grip):
     - Ergonomic ribbed handle (11.5 cm) with contoured guard & pommel
     - Contoured tapered sheath (14.5 cm) with stiffener spine & drainage tip
@@ -1717,6 +1817,74 @@ def field_knife_in_sheath(center, yaw_rad=0.0, cant_rad=0.0, lean_rad=0.0):
         P_lp, U_lp = swept_closed_strap(lp_c, u_x, r_b, width_cm=3.2, thick_cm=0.45, n_sec=8)
         parts.append((f'knife_belt_loop_{int(zl>0)}', P_lp, U_lp))
 
+    # ================= MICRO-DETAIL (v5): stitches, rivets, steel throat/tip, bayonet fittings =================
+    if detail:
+        _AX = [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]]
+        _zs = np.array([-14.0, -12.84, -9.65, -4.575, -0.95, 0.5])
+        _front = np.array([1.10, 1.285, 1.169, 1.027, 1.055, 1.10])   # sheath front-face y(z) from ring table
+        _hw = np.array([0.95, 1.85, 2.15, 2.25, 2.45, 2.50])
+        def _fy(z): return float(np.interp(z, _zs, _front))
+        def _hwz(z): return float(np.interp(z, _zs, _hw))
+        # Stitch rows flanking the front spine rib + along both sheath side edges (raised dashes!)
+        si_ = 0
+        for sx_ in (-0.80, 0.80):
+            for z_ in np.arange(-12.6, -1.3, 0.95):
+                P_d, U_d = micro_box([sx_, _fy(z_) + 0.02, float(z_)], [0.36, 0.18, 0.60], _AX)
+                parts.append((f'knife_sheath_stitch_rib{si_}', P_d, U_d)); si_ += 1
+        for sx_ in (-1.0, 1.0):
+            for z_ in np.arange(-12.2, -1.1, 1.25):
+                P_d, U_d = micro_box([sx_ * (_hwz(z_) - 0.38), _fy(z_) + 0.02, float(z_)], [0.36, 0.18, 0.60], _AX)
+                parts.append((f'knife_sheath_stitch_edge{si_}', P_d, U_d)); si_ += 1
+        # 3 steel rivets down the spine rib
+        for ri_, z_ in enumerate((-10.6, -6.8, -3.0)):
+            P_r, U_r = disc_part([0.0, 1.30, z_], [0.0, 1.0, 0.0], [1.0, 0.0, 0.0], 0.30, 0.34, n=14)
+            parts.append((f'knife_sheath_rivet_{ri_}', P_r, U_r))
+        # Steel throat band over the sheath mouth + its 4 rivets + dark mouth liner strips
+        P_tb, U_tb = placed_box([0.0, 0.0, 0.78], [5.7, 2.9, 0.80], _AX, bevel=0.18)
+        parts.append(('knife_guard_throat_band', P_tb, U_tb))
+        for ri_, (gx_, gy_, gz_, ax_) in enumerate([(-1.95, 1.40, 0.78, [0, 1, 0]), (1.95, 1.40, 0.78, [0, 1, 0]),
+                                                    (-2.82, 0.0, 0.78, [-1, 0, 0]), (2.82, 0.0, 0.78, [1, 0, 0])]):
+            u_ref = [1.0, 0.0, 0.0] if ax_[1] != 0 else [0.0, 1.0, 0.0]
+            P_r, U_r = disc_part([gx_, gy_, gz_], ax_, u_ref, 0.24, 0.30, n=12)
+            parts.append((f'knife_throat_rivet_{ri_}', P_r, U_r))
+        for sy_ in (-1.28, 1.28):
+            P_ml, U_ml = micro_box([0.0, sy_, 1.20], [4.8, 0.36, 0.16], _AX)
+            parts.append((f'knife_sheath_mouth_liner_{int(sy_ > 0)}', P_ml, U_ml))
+        # Steel tip ferrule (lofted taper hugging the sheath point) + drainage eyelet on its front
+        ferr = []
+        for zz_, hw2_, hd2_, yc_ in [(-14.25, 0.98, 0.60, 0.55), (-13.60, 1.62, 0.86, 0.52),
+                                     (-12.70, 1.98, 0.98, 0.48), (-12.15, 2.12, 1.04, 0.46)]:
+            c2_ = _round_rect_2d(hw2_, hd2_, min(hw2_, hd2_) * 0.45, n_corner=3)
+            ferr.append(np.column_stack([c2_[:, 0], c2_[:, 1] + yc_, np.full(len(c2_), zz_)]))
+        P_fe, U_fe = loft_closed_solid(np.array(ferr))
+        parts.append(('knife_sheath_tip_guard', P_fe, U_fe))
+        P_de, U_de = disc_part([0.0, 1.40, -13.0], [0.0, 1.0, 0.0], [1.0, 0.0, 0.0], 0.27, 0.30, n=14)
+        parts.append(('knife_sheath_rivet_eyelet', P_de, U_de))
+        # Hanger plate: 4 corner rivets + 2 bartack stitch bars at plate ends
+        for ri_, (hx_, hz_) in enumerate([(-1.65, 1.85), (1.65, 1.85), (-1.65, -5.0), (1.65, -5.0)]):
+            P_r, U_r = disc_part([hx_, -1.56, hz_], [0.0, -1.0, 0.0], [1.0, 0.0, 0.0], 0.30, 0.30, n=14)
+            parts.append((f'knife_hanger_rivet_{ri_}', P_r, U_r))
+        for bi_, hz_ in enumerate((1.95, -5.15)):
+            P_b, U_b = micro_box([0.0, -1.62, hz_], [3.2, 0.16, 0.42], _AX)
+            parts.append((f'knife_hanger_stitch_{bi_}', P_b, U_b))
+        # Handle scale pins (steel, through both grip faces) — bayonet grip construction!
+        for pi_, (pz_, py_) in enumerate([(4.2, 0.16), (7.0, 0.25), (9.8, 0.16)]):
+            for sx_ in (-1.0, 1.0):
+                P_r, U_r = disc_part([sx_ * 1.72, py_, pz_], [sx_, 0.0, 0.0], [0.0, 1.0, 0.0], 0.32, 0.40, n=14)
+                parts.append((f'knife_handle_rivet_{pi_}_{int(sx_ > 0)}', P_r, U_r))
+        # Bayonet pommel latch button (round, on pommel front face)
+        P_lb, U_lb = disc_part([0.95, 1.38, 12.35], [0.0, 1.0, 0.0], [1.0, 0.0, 0.0], 0.36, 0.34, n=14)
+        parts.append(('knife_pommel_latch', P_lb, U_lb))
+        # Crossguard muzzle ring at the right guard end (barrel ring — the bayonet signature!)
+        P_mr, U_mr = torus_part([3.05, 0.0, 1.45], [0.0, 0.0, 1.0], [1.0, 0.0, 0.0], 0.95, 0.27, n=22, m=9)
+        parts.append(('knife_guard_muzzle_ring', P_mr, U_mr))
+        # Retention strap: stitch dashes along its top edge + round snap stud on the square snap base
+        for xi_, x_ in enumerate(np.arange(-1.2, 1.21, 0.6)):
+            P_d, U_d = micro_box([float(x_), 1.72, 4.82], [0.42, 0.14, 0.24], _AX)
+            parts.append((f'knife_retention_stitch_{xi_}', P_d, U_d))
+        P_ss, U_ss = disc_part([0.0, 1.92, 4.1], [0.0, 1.0, 0.0], [1.0, 0.0, 0.0], 0.40, 0.34, n=16)
+        parts.append(('knife_snap_stud', P_ss, U_ss))
+
     out = []
     for sn, P, U in parts:
         out.append((sn, P @ R.T + center[None, None, :], U))
@@ -1728,7 +1896,7 @@ def sculpted_limb_pad(limb_profile, cup_w_cm=11.4, cup_h_cm=13.2, cup_depth_cm=3
                       add_ribs=True, bone_upper='', bone_lower='', bone_cup=None,
                       upper_limb_profile=None, lower_limb_profile=None,
                       sleeve_upper_profile=None, sleeve_lower_profile=None,
-                      sleeve_gap_cm=0.50, sleeve_thick_cm=0.40, sleeve_width_cm=5.2):
+                      sleeve_gap_cm=0.50, sleeve_thick_cm=0.40, sleeve_width_cm=5.2, detail=False):
     """High-craftsmanship anatomical knee/elbow pad fitted to REAL 360-degree limb_profile!
     Follows RULES_RU.md & QC_PADS_V4_RU.md:
     - Rigid sculpted dome cup on ONE bone (bone_cup = upper bone!) -> zero shear/angle distortion at 90°!
@@ -1873,16 +2041,31 @@ def sculpted_limb_pad(limb_profile, cup_w_cm=11.4, cup_h_cm=13.2, cup_depth_cm=3
         n_s = 48
         th_s = np.linspace(0.0, 2.0 * math.pi, n_s, endpoint=False)
         r_floor = float(np.percentile(r_l, 75))  # band-centre drift undercovers some quadrants: raise floor!
-        ctrs, ups, rads = [], [], []
+        ctrs, ups, rads, rs_ = [], [], [], []
         for a in th_s:
             d_out = math.cos(a) * s_l + math.sin(a) * f_l
             idx_a = int(round(a / (2.0 * math.pi) * len(r_l))) % len(r_l)
             r_here = max(float(r_l[idx_a]), r_floor) + gap_r + 0.5 * thick_r + 0.18  # +0.18 drift safety
+            rs_.append(r_here)
             ctrs.append(c_l + r_here * d_out); ups.append(u_l); rads.append(d_out)
         ctrs.append(ctrs[0]); ups.append(u_l); rads.append(rads[0])
         P_r, U_r = swept_closed_strap(np.array(ctrs), np.array(ups), np.array(rads),
                                       width_cm=width_cm, thick_cm=thick_r, n_sec=10)
         parts.append((nm, P_r, U_r, b_target))
+        if detail:
+            # Contrasting bound edges on both sleeve rims + a back seam strip (micro-detail v5)
+            for bi_, off_ in enumerate((-(0.5 * width_cm - 0.28), (0.5 * width_cm - 0.28))):
+                _bi = list(range(0, len(th_s), 2))  # binding piping: half-res ring is plenty smooth!
+                b_ctrs = [c_l + (rs_[i] + 0.04) * (math.cos(float(th_s[i])) * s_l + math.sin(float(th_s[i])) * f_l) + off_ * u_l
+                          for i in _bi]
+                b_ups = [ups[i] for i in _bi]; b_rads = [rads[i] for i in _bi]
+                b_ctrs.append(b_ctrs[0]); b_ups.append(b_ups[0]); b_rads.append(b_rads[0])
+                P_b, U_b = swept_closed_strap(np.array(b_ctrs), np.array(b_ups), np.array(b_rads),
+                                              width_cm=0.50, thick_cm=thick_r + 0.16, n_sec=8)
+                parts.append((f'{nm}_binding_{bi_}', P_b, U_b, b_target))
+            r_back = float(rs_[int(round(0.75 * len(rs_))) % len(rs_)])  # th=3pi/2 -> -f_l (back)
+            P_sm, U_sm = micro_box(c_l - (r_back + 0.08) * f_l, [1.7, 0.34, width_cm - 1.0], [s_l, f_l, u_l])
+            parts.append((f'{nm}_seam', P_sm, U_sm, b_target))
         return c_l, u_l, f_l, s_l, r_l
 
     def _box_at(center, size_xyz, R_cols, bevel=0.10, n_corner=2):
@@ -1964,6 +2147,13 @@ def sculpted_limb_pad(limb_profile, cup_w_cm=11.4, cup_h_cm=13.2, cup_depth_cm=3
             pt_sleeve = c_lo + (float(r_lo[idx_sl]) + sleeve_gap_cm + sleeve_thick_cm + 0.33) * rel_perp
             _hinge_arc(rim_pt, pt_axis, c_limb, u, r_arr, bone_cup, f'pad_hinge_upper_{nm_side}')
             _hinge_arc(pt_axis, pt_sleeve, c_lo, u_lo, r_lo, bone_lower, f'pad_hinge_lower_{nm_side}')
+            if detail:
+                # Steel hinge PIN through both plate tips at the joint axis + its cap head (v5)
+                out_r = sgn * s
+                P_pn, U_pn = disc_part(pt_axis + out_r * 0.30, out_r, u, 0.40, 0.85, n=16)
+                parts.append((f'pad_hinge_rivet_pin_{nm_side}', P_pn, U_pn, bone_cup))
+                P_cp, U_cp = disc_part(pt_axis + out_r * 0.82, out_r, u, 0.57, 0.30, n=16)
+                parts.append((f'pad_hinge_rivet_cap_{nm_side}', P_cp, U_cp, bone_cup))
 
     # TWO closed encircling straps fitted directly to REAL limb profiles!
     for s_idx, (z_off, lp_override, b_target) in enumerate([
@@ -2003,6 +2193,16 @@ def sculpted_limb_pad(limb_profile, cup_w_cm=11.4, cup_h_cm=13.2, cup_depth_cm=3
             r_patch = max(float(r_l[int(round(0.5 * math.pi / (2 * math.pi) * len(r_l))) % len(r_l)]), float(np.percentile(r_l, 75))) + sleeve_gap_cm + sleeve_thick_cm + 0.04
             P_pt, U_pt = _box_at(c_l + r_patch * f_l, [3.1, 0.24, strap_w_cm + 0.5], [s_l, f_l, u_l], bevel=0.08)
             parts.append((f'pad_stitch_patch_{"upper" if s_idx==0 else "lower"}', P_pt, U_pt, b_target))
+            if detail:
+                # Bartack stitch bars across the patch + 4 steel rivets pinning strap->sleeve at its corners (v5 junction detail!)
+                patch_ctr = c_l + r_patch * f_l
+                _nm4 = "upper" if s_idx == 0 else "lower"
+                for bi_, bu_ in enumerate((-0.30, 0.0, 0.30)):
+                    P_ba, U_ba = micro_box(patch_ctr + f_l * 0.16 + u_l * (bu_ * strap_w_cm), [2.7, 0.16, 0.36], [s_l, f_l, u_l])
+                    parts.append((f'pad_stitchbar_{_nm4}_{bi_}', P_ba, U_ba, b_target))
+                for ri_, (rs2_, ru2_) in enumerate([(-1.15, -0.32), (1.15, -0.32), (-1.15, 0.32), (1.15, 0.32)]):
+                    P_rv2, U_rv2 = disc_part(patch_ctr + s_l * rs2_ + u_l * (ru2_ * strap_w_cm) + f_l * 0.18, f_l, s_l, 0.29, 0.30, n=14)
+                    parts.append((f'pad_patch_rivet_{_nm4}_{ri_}', P_rv2, U_rv2, b_target))
         # Tactical buckle SEATED on strap outer surface at its own angle (never hovering via global r_safe!)
         b_ang = 0.22 if s_idx == 0 else -0.22
         b_dir = math.cos(b_ang) * s_l + math.sin(b_ang) * f_l
@@ -2017,11 +2217,14 @@ def sculpted_limb_pad(limb_profile, cup_w_cm=11.4, cup_h_cm=13.2, cup_depth_cm=3
         P_bk2, U_bk2 = beveled_box([0.0, 0.0, 0.0], [strap_w_cm + 0.45, 0.55, 2.1], bevel=0.14, rot_R=R_bk, n_corner=2)
         P_bk2 = P_bk2 + b_pos[None, None, :]
         parts.append((f'pad_strap_buckle_{"upper" if s_idx==0 else "lower"}', P_bk2, U_bk2, b_target))
+        if detail:
+            P_pb, U_pb = micro_box(b_pos + b_dir * 0.36, [strap_w_cm * 0.72, 0.20, 0.38], [u_l, b_dir, np.cross(u_l, b_dir)])
+            parts.append((f'pad_buckle_rivet_pin_{"upper" if s_idx==0 else "lower"}', P_pb, U_pb, b_target))
 
     return parts
 
 
-def tactical_wristwatch(center, u_axis, fwd_axis, side_axis, wrist_r_cm=None, gap_cm=0.45, dial_dir=None, dial_rad=None, wrist_profile=None):
+def tactical_wristwatch(center, u_axis, fwd_axis, side_axis, wrist_r_cm=None, gap_cm=0.45, dial_dir=None, dial_rad=None, wrist_profile=None, detail=False):
     """High-detail military wristwatch (inspired by ITEM_WATCH_VOSTOK_01) fitted to EXACT wrist anatomy!"""
     c = np.asarray(center, dtype=np.float64)
     u = np.asarray(u_axis, dtype=np.float64); u /= np.linalg.norm(u)
@@ -2107,6 +2310,47 @@ def tactical_wristwatch(center, u_axis, fwd_axis, side_axis, wrist_r_cm=None, ga
         for sz in (-1.0, 1.0):
             P_lg, U_lg = beveled_box([sx * 1.38, -0.28, sz * 1.95], [0.64, 0.55, 0.90], bevel=0.14, rot_R=None, n_corner=2)
             parts.append((f'watch_lug_{int(sx)}_{int(sz)}', _wlocal(P_lg), U_lg))
+
+    # ================= MICRO-DETAIL (v5): bezel screws, knurled crown, lug screws, caseback seam, strap eyelets + buckle =================
+    if detail:
+        # 4 bezel screws on the top face of the bezel frame bars (case-local frame, then _wlocal)
+        for si_, (bx_, bz_) in enumerate([(-1.56, -1.66), (1.56, -1.66), (-1.56, 1.66), (1.56, 1.66)]):
+            P_s, U_s = disc_part([bx_, 0.93, bz_], [0.0, 1.0, 0.0], [1.0, 0.0, 0.0], 0.17, 0.18, n=12)
+            parts.append((f'watch_screw_bezel_{si_}', _wlocal(P_s), U_s))
+        # Knurled crown: 10 grip teeth around the crown barrel + stem collar
+        for ki_ in range(10):
+            aa_ = 2 * math.pi * ki_ / 10 + 0.31
+            rad_k = np.array([0.0, math.cos(aa_), math.sin(aa_)])
+            tan_k = np.array([0.0, -math.sin(aa_), math.cos(aa_)])
+            P_k, U_k = micro_box([-2.12, 0.42 * math.cos(aa_), 0.42 * math.sin(aa_)], [0.46, 0.18, 0.22],
+                                 [[1.0, 0.0, 0.0], rad_k, tan_k])
+            parts.append((f'watch_crown_knurl_{ki_}', _wlocal(P_k), U_k))
+        P_st2, U_st2 = disc_part([-1.78, 0.0, 0.0], [-1.0, 0.0, 0.0], [0.0, 1.0, 0.0], 0.27, 0.55, n=14)
+        parts.append(('watch_crown_stem', _wlocal(P_st2), U_st2))
+        # Lug screws on the outer faces of all 4 lugs
+        for si_, (sx_, sz_) in enumerate([(-1.0, -1.0), (1.0, -1.0), (-1.0, 1.0), (1.0, 1.0)]):
+            P_s, U_s = disc_part([sx_ * 1.72, -0.28, sz_ * 1.95], [sx_, 0.0, 0.0], [0.0, 1.0, 0.0], 0.19, 0.20, n=12)
+            parts.append((f'watch_lug_screw_{si_}', _wlocal(P_s), U_s))
+        # Caseback seam bead around the case flank
+        P_cb2, U_cb2 = torus_part([0.0, -0.32, 0.0], [0.0, 1.0, 0.0], [1.0, 0.0, 0.0], 1.84, 0.15, n=26, m=8, axis_scale=0.65)
+        parts.append(('watch_caseback_seam', _wlocal(P_cb2), U_cb2))
+        # Strap eyelets (steel) along the tail arc at the wrist underside + buckle frame past them (world frame!)
+        idx_bot = int(np.argmin(np.abs(th - 1.5 * math.pi)))
+        for ei_, di_ in enumerate((-4, -2, 0)):
+            ii_ = (idx_bot + di_) % len(th)
+            P_e, U_e = disc_part(np.asarray(ctrs[ii_]) + np.asarray(rads[ii_]) * 0.19, rads[ii_], u, 0.20, 0.24, n=12)
+            parts.append((f'watch_strap_eyelet_{ei_}', P_e, U_e))
+        ib_ = (idx_bot + 5) % len(th)
+        rad_b = np.asarray(rads[ib_], dtype=np.float64)
+        tan_b = np.cross(rad_b, u); tan_b /= max(np.linalg.norm(tan_b), 1e-9)
+        ctr_bk = np.asarray(ctrs[ib_], dtype=np.float64) + rad_b * 0.47
+        _AXb = [tan_b, rad_b, u]
+        for bi_, (off_t_, off_u_, sz_) in enumerate([(-0.85, 0.0, [0.30, 0.30, 2.35]), (0.85, 0.0, [0.30, 0.30, 2.35]),
+                                                     (0.0, -1.05, [2.0, 0.30, 0.30]), (0.0, 1.05, [2.0, 0.30, 0.30])]):
+            P_bk3, U_bk3 = placed_box(ctr_bk + tan_b * off_t_ + u * off_u_, sz_, _AXb, bevel=0.07)
+            parts.append((f'watch_buckle_bar_{bi_}', P_bk3, U_bk3))
+        P_bp, U_bp = placed_box(ctr_bk, [0.34, 0.34, 2.10], _AXb, bevel=0.07)
+        parts.append(('watch_buckle_pin', P_bp, U_bp))
     return parts
 
 

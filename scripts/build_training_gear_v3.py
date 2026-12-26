@@ -103,7 +103,7 @@ def make_special_textures(tex_dir: Path):
 # =============================================================================
 # 2. DETAILED MODEL CONSTRUCTORS (BUILT FROM GITHUB MEASUREMENTS & RULES!)
 # =============================================================================
-def build_tactical_belt_v3(body: G.BodySurface, z_center=104.0, gap_cm=0.52, belt_w_cm=4.8):
+def build_tactical_belt_v3(body: G.BodySurface, z_center=104.0, gap_cm=0.52, belt_w_cm=4.8, detail=False):
     """High-detail military/officer leather & webbing belt fitted to EXACT torso envelope across z_center +- belt_w/2!"""
     sl = body.slice_torso_z_band(z_center - 0.5 * belt_w_cm - 0.3, z_center + 0.5 * belt_w_cm + 0.3, n_z=5, n_ang=72)
     ctr_xy = sl['ctr_xy']
@@ -201,10 +201,29 @@ def build_tactical_belt_v3(body: G.BodySurface, z_center=104.0, gap_cm=0.52, bel
     P_tc, U_tc = G.beveled_box(p_tip, [1.15, 0.44, belt_w_cm * 0.80], bevel=0.14,
                                rot_R=np.column_stack([np.array([-math.sin(a_tip), math.cos(a_tip), 0.0]), u_r, np.array([0.0, 0.0, 1.0])]), n_corner=2)
     b_steel.add_solid(P_tc, U_tc, bone='ValveBiped.Bip01_Pelvis', sub_name='belt_tip_cap')
+
+    if detail:
+        # MICRO-DETAIL (v5): twin stitch-dash rows inside the edge cords, keeper rivets, buckle roller pin
+        for sz in (-1.0, 1.0):
+            for k_d, a_deg in enumerate(range(-180, 180, 12)):
+                a_d = math.radians(a_deg)
+                p_d, u_d = belt_pt(a_d, extra_r=0.5 * thick + 0.02)
+                tan_d = np.array([-math.sin(a_d), math.cos(a_d), 0.0])
+                c_d = p_d + np.array([0.0, 0.0, sz * (0.5 * belt_w_cm - 0.55)])
+                P_d, U_d = G.micro_box(c_d, [1.15, 0.16, 0.34], [tan_d, u_d, np.array([0.0, 0.0, 1.0])])
+                b_leather.add_solid(P_d, U_d, bone='ValveBiped.Bip01_Pelvis', sub_name=f'belt_stitch_{int(sz)}_{k_d}')
+        for idx_k, ang_deg in enumerate([-104.0, -76.0, 22.0, 158.0, -162.0]):
+            ang_k = math.radians(ang_deg)
+            p_k2, u_k2 = belt_pt(ang_k, extra_r=0.05)
+            tan_k2 = np.array([-math.sin(ang_k), math.cos(ang_k), 0.0])
+            P_r, U_r = G.disc_part(p_k2 + u_k2 * 0.58, u_k2, tan_k2, 0.27, 0.26, n=14)
+            b_steel.add_solid(P_r, U_r, bone='ValveBiped.Bip01_Pelvis', sub_name=f'belt_keeper_rivet_{idx_k}')
+        P_ro, U_ro = G.disc_part(p_bk + u_bk * 0.05, u_tan_bk, np.array([0.0, 0.0, 1.0]), 0.30, 3.6, n=14)
+        b_steel.add_solid(P_ro, U_ro, bone='ValveBiped.Bip01_Pelvis', sub_name='belt_buckle_roller')
     return b_leather, b_steel, sl
 
 
-def build_utility_pouch_v3(body: G.BodySurface, sl_belt, ang_deg, z_cm=101.2, size_wdh=(10.2, 5.4, 12.6), min_clr=0.50):
+def build_utility_pouch_v3(body: G.BodySurface, sl_belt, ang_deg, z_cm=101.2, size_wdh=(10.2, 5.4, 12.6), min_clr=0.50, detail=False):
     """Curved bellows tactical utility pouch with overhanging flap, piping, closure tab, snap, and 2 closed belt loops."""
     ang = math.radians(ang_deg)
     yaw = ang - 0.5 * math.pi  # local +Y faces radially outward!
@@ -231,6 +250,7 @@ def build_utility_pouch_v3(body: G.BodySurface, sl_belt, ang_deg, z_cm=101.2, si
     W, D, H = size_wdh
     semi_rad, semi_z = 0.66, 2.77  # belt half-thick 0.29 / half-width 2.40 + loop half-thick 0.15 + clearance
     r_belt_ctr0 = float(sl_belt['r'][idx]) + 0.70 + 0.29  # belt centreline radius at pouch angle
+    bridge_list = []
     for li, sx in enumerate((-3.0, 3.0)):
         # Each loop centred on belt centreline at ITS OWN angle (tangent offset rotates the frame!)
         # +0.42cm radial lift absorbs per-height torso-centre drift in the exact QA radial test!
@@ -260,50 +280,69 @@ def build_utility_pouch_v3(body: G.BodySurface, sl_belt, ang_deg, z_cm=101.2, si
             P_br, U_br = G.beveled_box([0.0, 0.0, 0.0], [2.4, 1.15, 1.5], bevel=0.12, rot_R=None, n_corner=2)
             R_br = np.column_stack([u_t, u_r, np.array([0.0, 0.0, 1.0])])
             b_cord.add_solid(P_br @ R_br.T + b_ctr[None, None, :], U_br, bone='ValveBiped.Bip01_Pelvis', sub_name=f'pouch_loop_bridge_{li}_{bi}')
+            bridge_list.append((b_ctr.copy(), u_r.copy(), u_t.copy()))
     # Vertical webbing strips flush on pouch back wall (pouch-local frame, stitched look, tie loops to pouch!)
     R_pouch = G.rot_z(yaw)
     for si, sx_l in enumerate((-3.0, 3.0)):
         P_ws, U_ws = G.beveled_box([0.0, 0.0, 0.0], [2.6, 0.34, size_wdh[2] - 1.8], bevel=0.08, rot_R=None, n_corner=2)
         c_ws = c_placed + R_pouch @ np.array([sx_l, -0.5 * size_wdh[1] - 0.10, 0.8])
         b_cord.add_solid(P_ws @ R_pouch.T + c_ws[None, None, :], U_ws, bone='ValveBiped.Bip01_Pelvis', sub_name=f'pouch_back_strip_{si}')
+    if detail:
+        # MICRO-DETAIL (v5): stitch bars + centre rivet on every bridge face, stitch bars on back strips, drain eyelet
+        for bi_, (b_ctr, u_r, u_t) in enumerate(bridge_list):
+            for sj_, zo_ in enumerate((-0.38, 0.38)):
+                P_ba, U_ba = G.micro_box(b_ctr + u_r * 0.60 + np.array([0.0, 0.0, zo_]), [2.0, 0.16, 0.30], [u_t, u_r, np.array([0.0, 0.0, 1.0])])
+                b_cord.add_solid(P_ba, U_ba, bone='ValveBiped.Bip01_Pelvis', sub_name=f'pouch_bridge_stitch_{bi_}_{sj_}')
+            P_rv3, U_rv3 = G.disc_part(b_ctr + u_r * 0.62, u_r, u_t, 0.28, 0.30, n=14)
+            b_hw.add_solid(P_rv3, U_rv3, bone='ValveBiped.Bip01_Pelvis', sub_name=f'pouch_bridge_rivet_{bi_}')
+        _AXp = [R_pouch @ np.array([1.0, 0.0, 0.0]), R_pouch @ np.array([0.0, 1.0, 0.0]), R_pouch @ np.array([0.0, 0.0, 1.0])]
+        for si_, sx_l in enumerate((-3.0, 3.0)):
+            for zi_, zz_ in enumerate(np.arange(-3.2, 4.41, 1.55)):
+                c_ba = c_placed + R_pouch @ np.array([sx_l, -0.5 * size_wdh[1] - 0.33, 0.8 + float(zz_)])
+                P_ba, U_ba = G.micro_box(c_ba, [2.2, 0.14, 0.30], _AXp)
+                b_cord.add_solid(P_ba, U_ba, bone='ValveBiped.Bip01_Pelvis', sub_name=f'pouch_strip_stitch_{si_}_{zi_}')
+        P_eye, U_eye = G.disc_part(c_placed + np.array([0.0, 0.0, -0.5 * size_wdh[2] - 0.02]), [0.0, 0.0, -1.0], [1.0, 0.0, 0.0], 0.34, 0.34, n=14)
+        b_hw.add_solid(P_eye, U_eye, bone='ValveBiped.Bip01_Pelvis', sub_name='pouch_drain_eyelet')
     return b_cord, b_hw, c_placed
 
 
-def build_canteen_v3(body: G.BodySurface, sl_belt, ang_deg=128.0, z_cm=100.5, min_clr=0.50):
+def build_canteen_v3(body: G.BodySurface, sl_belt, ang_deg=128.0, z_cm=100.5, min_clr=0.50, detail=False):
     ang = math.radians(ang_deg)
     yaw = ang - 0.5 * math.pi
     idx = int(round((ang % (2 * math.pi)) / (2 * math.pi) * len(sl_belt['r']))) % len(sl_belt['r'])
     r_init = float(sl_belt['r'][idx]) + 4.8
     c_init = np.array([sl_belt['ctr_xy'][0] + r_init * math.cos(ang), sl_belt['ctr_xy'][1] + r_init * math.sin(ang), z_cm])
     out_dir = np.array([math.cos(ang), math.sin(ang), 0.0])
-    c_placed = body.place_with_clearance(lambda c: [P for _, P, _ in G.tactical_canteen(c, yaw_rad=yaw, tilt_rad=0.04)],
+    c_placed = body.place_with_clearance(lambda c: [P for _, P, _ in G.tactical_canteen(c, yaw_rad=yaw, tilt_rad=0.04, detail=detail)],
                                          c_init, out_dir, min_clr=min_clr, region='torso')
-    parts = G.tactical_canteen(c_placed, yaw_rad=yaw, tilt_rad=0.04)
+    parts = G.tactical_canteen(c_placed, yaw_rad=yaw, tilt_rad=0.04, detail=detail)
     b_fab = G.MeshBuilder('canteen_v3', 'cordura_tan')
     b_cap = G.MeshBuilder('canteen_v3_hw', 'polymer_pad')
     for sn, P, U in parts:
-        if sn in ('canteen_body', 'canteen_cap'):
+        if sn in ('canteen_body', 'canteen_cap') or 'snap' in sn or 'knurl' in sn:
             b_cap.add_solid(P, U, bone='ValveBiped.Bip01_Pelvis', sub_name=sn)
         else:
             b_fab.add_solid(P, U, bone='ValveBiped.Bip01_Pelvis', sub_name=sn)
     return b_fab, b_cap, c_placed
 
 
-def build_tactical_radio_v3(body: G.BodySurface, sl_belt, ang_deg=12.0, z_cm=103.8, min_clr=0.50):
+def build_tactical_radio_v3(body: G.BodySurface, sl_belt, ang_deg=12.0, z_cm=103.8, min_clr=0.50, detail=False):
     ang = math.radians(ang_deg)
     yaw = ang - 0.5 * math.pi
     idx = int(round((ang % (2 * math.pi)) / (2 * math.pi) * len(sl_belt['r']))) % len(sl_belt['r'])
     r_init = float(sl_belt['r'][idx]) + 6.6
     c_init = np.array([sl_belt['ctr_xy'][0] + r_init * math.cos(ang), sl_belt['ctr_xy'][1] + r_init * math.sin(ang), z_cm])
     out_dir = np.array([math.cos(ang), math.sin(ang), 0.0])
-    c_placed = body.place_with_clearance(lambda c: [P for _, P, _ in G.tactical_radio(c, yaw_rad=yaw)],
+    c_placed = body.place_with_clearance(lambda c: [P for _, P, _ in G.tactical_radio(c, yaw_rad=yaw, detail=detail)],
                                          c_init, out_dir, min_clr=min_clr, region='torso')
-    parts = G.tactical_radio(c_placed, yaw_rad=yaw)
+    parts = G.tactical_radio(c_placed, yaw_rad=yaw, detail=detail)
     b_body = G.MeshBuilder('tactical_radio_v3', 'polymer_pad')
     b_hol = G.MeshBuilder('tactical_radio_v3_holster', 'cordura_olive')
     b_st = G.MeshBuilder('tactical_radio_v3_hw', 'gunmetal_steel')
     for sn, P, U in parts:
-        if 'holster' in sn or 'loop' in sn:
+        if 'rivet' in sn:
+            b_st.add_solid(P, U, bone='ValveBiped.Bip01_Pelvis', sub_name=sn)
+        elif 'holster' in sn or 'loop' in sn:
             b_hol.add_solid(P, U, bone='ValveBiped.Bip01_Pelvis', sub_name=sn)
         elif 'antenna' in sn or 'knob' in sn:
             b_st.add_solid(P, U, bone='ValveBiped.Bip01_Pelvis', sub_name=sn)
@@ -312,21 +351,23 @@ def build_tactical_radio_v3(body: G.BodySurface, sl_belt, ang_deg=12.0, z_cm=103
     return b_body, b_hol, b_st, c_placed
 
 
-def build_field_knife_sheath_v3(body: G.BodySurface, sl_belt, ang_deg=-136.0, z_cm=99.8, cant_rad=0.22, min_clr=0.50):
+def build_field_knife_sheath_v3(body: G.BodySurface, sl_belt, ang_deg=-136.0, z_cm=99.8, cant_rad=0.22, min_clr=0.50, detail=False):
     ang = math.radians(ang_deg)
     yaw = ang - 0.5 * math.pi
     idx = int(round((ang % (2 * math.pi)) / (2 * math.pi) * len(sl_belt['r']))) % len(sl_belt['r'])
     r_init = float(sl_belt['r'][idx]) + 4.3
     c_init = np.array([sl_belt['ctr_xy'][0] + r_init * math.cos(ang), sl_belt['ctr_xy'][1] + r_init * math.sin(ang), z_cm])
     out_dir = np.array([math.cos(ang), math.sin(ang), 0.0])
-    c_placed = body.place_with_clearance(lambda c: [P for _, P, _ in G.field_knife_in_sheath(c, yaw_rad=yaw, cant_rad=cant_rad)],
+    c_placed = body.place_with_clearance(lambda c: [P for _, P, _ in G.field_knife_in_sheath(c, yaw_rad=yaw, cant_rad=cant_rad, detail=detail)],
                                          c_init, out_dir, min_clr=min_clr, region='torso')
-    parts = G.field_knife_in_sheath(c_placed, yaw_rad=yaw, cant_rad=cant_rad)
+    parts = G.field_knife_in_sheath(c_placed, yaw_rad=yaw, cant_rad=cant_rad, detail=detail)
     b_sh = G.MeshBuilder('field_knife_sheath_v3', 'polymer_pad')
     b_gr = G.MeshBuilder('field_knife_sheath_v3_grip', 'belt_leather')
     b_st = G.MeshBuilder('field_knife_sheath_v3_hw', 'gunmetal_steel')
     for sn, P, U in parts:
-        if 'handle' in sn or 'retention' in sn or 'loop' in sn:
+        if 'rivet' in sn:
+            b_st.add_solid(P, U, bone='ValveBiped.Bip01_Pelvis', sub_name=sn)
+        elif 'handle' in sn or 'retention' in sn or 'loop' in sn:
             b_gr.add_solid(P, U, bone='ValveBiped.Bip01_Pelvis', sub_name=sn)
         elif 'guard' in sn or 'pommel' in sn or 'snap' in sn:
             b_st.add_solid(P, U, bone='ValveBiped.Bip01_Pelvis', sub_name=sn)
@@ -341,7 +382,7 @@ def _parts_clearance(body: G.BodySurface, parts, region):
     return float(body.signed_clearance_cm(P_all, region=region).min())
 
 
-def build_knee_pad_v3(body: G.BodySurface, side='R'):
+def build_knee_pad_v3(body: G.BodySurface, side='R', detail=False):
     pre = 'R' if side == 'R' else 'L'
     bn_u = f'ValveBiped.Bip01_{pre}_Thigh'
     bn_l = f'ValveBiped.Bip01_{pre}_Calf'
@@ -362,7 +403,7 @@ def build_knee_pad_v3(body: G.BodySurface, side='R'):
             add_ribs=True, bone_upper=bn_u, bone_lower=bn_l,
             upper_limb_profile=sl_th_u, lower_limb_profile=sl_ca_u,
             sleeve_upper_profile=sl_slv_up, sleeve_lower_profile=sl_slv_lo,
-            sleeve_gap_cm=0.62, sleeve_thick_cm=0.40, sleeve_width_cm=4.6,
+            sleeve_gap_cm=0.62, sleeve_thick_cm=0.40, sleeve_width_cm=4.6, detail=detail,
         )
         clr = _parts_clearance(body, parts, region)
         best = (parts, clr, gap_cm)
@@ -377,16 +418,16 @@ def build_knee_pad_v3(body: G.BodySurface, side='R'):
     for sn, P, U, bn in parts:
         if sn == 'pad_cup':
             b_cup.add_solid(P, U, bone=bn, sub_name=sn)
-        elif sn == 'pad_backing':
+        elif sn == 'pad_backing' or ('sleeve' in sn and 'binding' not in sn):
             b_neo.add_solid(P, U, bone=bn, sub_name=sn)
-        elif 'rivet' in sn:
+        elif 'rivet' in sn or 'buckle' in sn:
             b_rv.add_solid(P, U, bone=bn, sub_name=sn)
         else:
             b_st.add_solid(P, U, bone=bn, sub_name=sn)
     return b_cup, b_neo, b_st, sl_kn, b_rv
 
 
-def build_elbow_pad_v3(body: G.BodySurface, side='L'):
+def build_elbow_pad_v3(body: G.BodySurface, side='L', detail=False):
     pre = 'L' if side == 'L' else 'R'
     bn_u = f'ValveBiped.Bip01_{pre}_UpperArm'
     bn_l = f'ValveBiped.Bip01_{pre}_Forearm'
@@ -414,7 +455,7 @@ def build_elbow_pad_v3(body: G.BodySurface, side='L'):
             add_ribs=True, bone_upper=bn_u, bone_lower=bn_l,
             upper_limb_profile=sl_ua_l, lower_limb_profile=sl_fa_u,
             sleeve_upper_profile=sl_slv_up_e, sleeve_lower_profile=sl_slv_lo_e,
-            sleeve_gap_cm=0.58, sleeve_thick_cm=0.38, sleeve_width_cm=4.0,
+            sleeve_gap_cm=0.58, sleeve_thick_cm=0.38, sleeve_width_cm=4.0, detail=detail,
         )
         clr = _parts_clearance(body, parts_try, region)
         best = (parts_try, clr, gap_cm)
@@ -429,16 +470,16 @@ def build_elbow_pad_v3(body: G.BodySurface, side='L'):
     for sn, P, U, bn in parts:
         if sn == 'pad_cup':
             b_cup.add_solid(P, U, bone=bn, sub_name=sn)
-        elif sn == 'pad_backing':
+        elif sn == 'pad_backing' or ('sleeve' in sn and 'binding' not in sn):
             b_neo.add_solid(P, U, bone=bn, sub_name=sn)
-        elif 'rivet' in sn:
+        elif 'rivet' in sn or 'buckle' in sn:
             b_rv.add_solid(P, U, bone=bn, sub_name=sn)
         else:
             b_st.add_solid(P, U, bone=bn, sub_name=sn)
     return b_cup, b_neo, b_st, el_prof, b_rv
 
 
-def build_watch_v3(body: G.BodySurface):
+def build_watch_v3(body: G.BodySurface, detail=False):
     l_fa, l_ha = body.joint('L_Forearm'), body.joint('L_Hand')
     # BAND profile across the 1.95cm strap width (single slice clipped by +-0.5cm where wrist tapers!)
     sl_wr = body.slice_limb_band(l_fa, l_ha, 0.88, span_frac=0.16, n_samples=4, max_rad=8.5, n_ang=72)
@@ -449,7 +490,7 @@ def build_watch_v3(body: G.BodySurface):
         parts_try = G.tactical_wristwatch(
             sl_wr['ctr'], sl_wr['u_axis'], sl_wr['fwd_axis'], sl_wr['side_axis'],
             gap_cm=gap_cm, dial_dir=d_dir,
-            dial_rad=float(sl_wr['r'].max()) + 0.68 + (gap_cm - 0.52), wrist_profile=sl_wr,
+            dial_rad=float(sl_wr['r'].max()) + 0.68 + (gap_cm - 0.52), wrist_profile=sl_wr, detail=detail,
         )
         clr = _parts_clearance(body, parts_try, 'L_arm')
         best = (parts_try, clr, gap_cm)
@@ -461,7 +502,7 @@ def build_watch_v3(body: G.BodySurface):
     b_case = G.MeshBuilder('watch_v3_case', 'gunmetal_steel')
     b_dial = G.MeshBuilder('watch_v3_dial', 'dial_enamel')
     for sn, P, U in parts:
-        if 'strap' in sn:
+        if 'strap' in sn and 'eyelet' not in sn:
             b_leath.add_solid(P, U, bone='ValveBiped.Bip01_L_Forearm', sub_name=sn)
         elif 'dial' in sn:
             b_dial.add_solid(P, U, bone='ValveBiped.Bip01_L_Forearm', sub_name=sn)
