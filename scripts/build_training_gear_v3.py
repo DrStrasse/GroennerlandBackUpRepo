@@ -437,7 +437,7 @@ def build_elbow_pad_v3(body: G.BodySurface, side='L', detail=False, alta_style=F
     ua, fa, ha = body.joint(f'{pre}_UpperArm'), body.joint(f'{pre}_Forearm'), body.joint(f'{pre}_Hand')
     # Elbow tip points backward (+Y), so flip fwd_axis to +Y (rear elbow point!) for proper anatomical elbow protection!
     # BAND envelope around elbow (t=0.97) + band strap profiles: single slices clip when cup/straps span cm of arm!
-    sl_el = body.slice_limb_band(ua, fa, 0.97, span_frac=0.10, n_samples=3, max_rad=9.0, n_ang=72)
+    sl_el = body.slice_limb_band(ua, fa, (0.99 if alta_style else 0.97), span_frac=0.10, n_samples=3, max_rad=9.0, n_ang=72)
     # Elbow protective cup wraps the posterior/lateral olecranon (+Y back of arm)!
     el_prof = dict(sl_el)
     el_prof['fwd_axis'] = -sl_el['fwd_axis']  # +Y (back of elbow!)
@@ -445,23 +445,28 @@ def build_elbow_pad_v3(body: G.BodySurface, side='L', detail=False, alta_style=F
     # Re-index r array reversed/flipped by pi (n_ang/2) so theta=pi/2 is +Y (posterior elbow!)
     n_a = len(sl_el['r'])
     el_prof['r'] = np.roll(sl_el['r'], n_a // 2)
-    sl_ua_l = body.slice_limb_band(ua, fa, 0.78, span_frac=0.12, n_samples=3, max_rad=9.0, n_ang=72)
-    sl_fa_u = body.slice_limb_band(fa, ha, 0.24, span_frac=0.12, n_samples=3, max_rad=9.0, n_ang=72)
+    sl_ua_l = body.slice_limb_band(ua, fa, (0.87 if alta_style else 0.78), span_frac=0.12, n_samples=3, max_rad=9.0, n_ang=72)
+    sl_fa_u = body.slice_limb_band(fa, ha, (0.13 if alta_style else 0.24), span_frac=0.12, n_samples=3, max_rad=9.0, n_ang=72)
     sl_slv_up_e = body.slice_limb_band(ua, fa, 0.90, span_frac=0.18, n_samples=3, max_rad=9.0, n_ang=72)
     sl_slv_lo_e = body.slice_limb_band(fa, ha, 0.10, span_frac=0.18, n_samples=3, max_rad=9.0, n_ang=72)
     region = f'{side}_arm'
     best = None
     for gap_cm in (0.62, 0.85, 1.10, 1.35, 1.60):
         parts_try = G.sculpted_limb_pad(
-            el_prof, cup_w_cm=(10.4 if alta_style else 9.0), cup_h_cm=(11.2 if alta_style else 10.4),
-            cup_depth_cm=(1.1 if alta_style else 1.7), cup_thick_cm=0.48,
-            gap_cm=gap_cm, strap_offsets_cm=((5.4, -5.4) if alta_style else (3.4, -3.4)),
-            strap_w_cm=(3.0 if alta_style else 2.6),
+            el_prof, cup_w_cm=(11.4 if alta_style else 9.0), cup_h_cm=(8.8 if alta_style else 10.4),
+            cup_depth_cm=(1.5 if alta_style else 1.7), cup_thick_cm=0.48,
+            gap_cm=gap_cm, strap_offsets_cm=((3.9, -3.9) if alta_style else (3.4, -3.4)),
+            strap_w_cm=(2.8 if alta_style else 2.6),
             add_ribs=True, bone_upper=bn_u, bone_lower=bn_l,
             upper_limb_profile=sl_ua_l, lower_limb_profile=sl_fa_u,
             sleeve_upper_profile=sl_slv_up_e, sleeve_lower_profile=sl_slv_lo_e,
-            sleeve_gap_cm=0.58, sleeve_thick_cm=0.38, sleeve_width_cm=4.0, detail=detail,
+            sleeve_gap_cm=(0.48 if alta_style else 0.58), sleeve_thick_cm=0.38, sleeve_width_cm=(3.6 if alta_style else 4.0), detail=detail,
             alta_style=alta_style,
+            alta_cup_wrap_cm=(6.5 if alta_style else 0.0), alta_grommet_spec=('none' if alta_style else '6'),
+            alta_sec_dist_cm=(3.1 if alta_style else None), alta_sec_w_cm=(4.6 if alta_style else None),
+            alta_sector_halfang=(1.85 if alta_style else 2.0),
+            alta_strap_w_upper_cm=(3.4 if alta_style else None), alta_strap_w_lower_cm=(2.8 if alta_style else None),
+            alta_gusset_w_cm=(0.0 if alta_style else 2.6), alta_tab_scale=(0.75 if alta_style else 1.0), alta_strap_full_ring=alta_style,
         )
         clr = _parts_clearance(body, parts_try, region)
         best = (parts_try, clr, gap_cm)
