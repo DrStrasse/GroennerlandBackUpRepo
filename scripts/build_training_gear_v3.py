@@ -194,6 +194,9 @@ def build_tactical_belt_v3(body: G.BodySurface, z_center=104.0, gap_cm=0.52, bel
         # Small crisp beveled metal grommet
         P_e, U_e = G.beveled_box(p_e, [0.55, 0.22, 0.65], bevel=0.07, rot_R=np.column_stack([np.array([-math.sin(a_e), math.cos(a_e), 0.0]), u_r, np.array([0.0, 0.0, 1.0])]), n_corner=2)
         b_steel.add_solid(P_e, U_e, bone='ValveBiped.Bip01_Pelvis', sub_name=f'belt_eyelet_{k_e}')
+        # dark punched hole centred on the eyelet outer face (v12)
+        P_h, U_h = G.disc_part(p_e + u_r * 0.13, u_r, np.array([-math.sin(a_e), math.cos(a_e), 0.0]), 0.17, 0.07, n=12)
+        b_leather.add_solid(P_h, U_h, bone='ValveBiped.Bip01_Pelvis', sub_name=f'belt_eyelet_hole_{k_e}')
 
     # Metal end tip cap at end of tongue
     a_tip = ang_f + 0.53

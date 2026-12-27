@@ -3326,6 +3326,22 @@ def alice_mag_pouch_v11(center, size_wdh, yaw_rad=0.0, tilt_rad=0.0, side_bellow
     P_body, U_body = loft_closed_solid(np.array(rings), cap_start=True, cap_end=True)
     parts.append(('pouch_body', P_body, U_body))
 
+    # Bottom edge piping ring following the lowest body section
+    tz_b = 0.045
+    hw_b2, hd_b2 = prof(tz_b)
+    z_b = -0.5 * H + H * tz_b
+    path_b = []
+    for iu in range(24):
+        a_ = 2.0 * math.pi * iu / 24
+        ca_, sa_ = math.cos(a_), math.sin(a_)
+        xb_ = hw_b2 * 1.015 * (1.0 if ca_ >= 0 else -1.0) * abs(ca_) ** (2.0 / e_exp)
+        yb_ = hd_b2 * 1.015 * (1.0 if sa_ >= 0 else -1.0) * abs(sa_) ** (2.0 / e_exp)
+        if yb_ > 0:
+            yb_ += pillow(xb_, tz_b)
+        path_b.append([xb_, yb_, z_b])
+    P_bp, U_bp = piping_along_path(np.array(path_b, dtype=np.float64), radius_cm=0.12, closed=True, n_rad=6)
+    parts.append(('pouch_bottom_piping', P_bp, U_bp))
+
     # Front flap: proud panel (bottom edge at ~10% H) + top wrap over the lid
     tz_f = 0.72
     hw_f, hd_f = prof(tz_f)
@@ -3371,6 +3387,14 @@ def alice_mag_pouch_v11(center, size_wdh, yaw_rad=0.0, tilt_rad=0.0, side_bellow
         y_ = _se_front_y(float(x_), hw_b, hd_b, e_exp) + pillow(float(x_), 0.09) + 0.02
         P_d, U_d = micro_box([float(x_), y_, -0.5 * H + 1.05], [0.62, 0.13, 0.30], _AX)
         parts.append((f'pouch_hem_stitch_{si}', P_d, U_d)); si += 1
+    for sgn_x in (-1.0, 1.0):  # side-face stitch columns following the bellows pleat
+        for z_ in np.arange(-4.4, 4.41, 1.15):
+            tz_ = (float(z_) + 0.5 * H) / H
+            hw_z, hd_z = prof(tz_)
+            pleat_z = math.sin(math.pi * tz_) ** 1.5 if side_bellows else 0.0
+            x_ = sgn_x * (hw_z * (1.0 - 0.085 * pleat_z) - 0.04)
+            P_d, U_d = micro_box([x_, 0.0, float(z_)], [0.12, 0.30, 0.62], _AX)
+            parts.append((f'pouch_side_stitch_{si}', P_d, U_d)); si += 1
 
     return [(sn, P @ R.T + center[None, None, :], U) for sn, P, U in parts]
 
@@ -3517,6 +3541,12 @@ def lc2_canteen_cover_v11(center, yaw_rad=0.0, tilt_rad=0.0, detail=False):
             y_ = _se_front_y(float(x_), hw_h, hd_h, e_exp) + 0.04
             P_d, U_d = micro_box([float(x_), y_, -7.55], [0.62, 0.13, 0.30], _AX)
             parts.append((f'canteen_hem_stitch_{si_}', P_d, U_d)); si_ += 1
+        for x_ in np.arange(-1.9, 3.71, 1.15):  # pocket flap stitch row
+            P_d, U_d = micro_box([float(x_), y_pk + 0.50, -1.78], [0.62, 0.13, 0.30], _AX)
+            parts.append((f'canteen_pocket_stitch_{si_}', P_d, U_d)); si_ += 1
+        # Drain grommet at the cover bottom centre
+        P_gr, U_gr = disc_part([0.0, 0.0, -8.62], [0.0, 0.0, -1.0], [1.0, 0.0, 0.0], 0.46, 0.18, n=16)
+        parts.append(('canteen_drain_grommet', P_gr, U_gr))
 
     return [(sn, P @ R.T + center[None, None, :], U) for sn, P, U in parts]
 
@@ -3579,6 +3609,16 @@ def prc148_radio_v11(center, yaw_rad=0.0, pitch_rad=0.0, roll_rad=0.0, detail=Fa
         blade.append(np.column_stack([-2.0 + 0.12 * (t_ ** 1.4) + rx_ * np.cos(th), -0.35 * (t_ ** 1.6) + ry_ * np.sin(th), np.full(14, zb)]))
     P_bl, U_bl = loft_closed_solid(np.array(blade))
     parts.append(('radio_antenna', P_bl, U_bl))
+    for fi_, zb_ in enumerate((12.6, 16.4)):  # blade ferrule rings
+        t_ = (zb_ - 8.1) / 11.3
+        fr = []
+        for zz_ in (zb_ - 0.55, zb_ + 0.55):
+            rx_ = 0.40 - 0.27 * t_ + 0.05
+            ry_ = 0.19 - 0.13 * t_ + 0.05
+            th = np.linspace(0, 2 * math.pi, 14, endpoint=False)
+            fr.append(np.column_stack([-2.0 + 0.12 * (t_ ** 1.4) + rx_ * np.cos(th), -0.35 * (t_ ** 1.6) + ry_ * np.sin(th), np.full(14, zz_)]))
+        P_fr, U_fr = loft_closed_solid(np.array(fr))
+        parts.append((f'radio_antenna_ferrule_{fi_}', P_fr, U_fr))
     for kname_, kx_ in (('radio_knob_vol', 0.15), ('radio_knob_chan', 2.15)):
         kr = []
         for zk_, rk_ in [(7.0, 0.98), (7.18, 1.02), (8.25, 1.02), (8.45, 0.88)]:
@@ -3604,6 +3644,15 @@ def prc148_radio_v11(center, yaw_rad=0.0, pitch_rad=0.0, roll_rad=0.0, detail=Fa
         parts.append((f'radio_ptt_guard_{int(gz_)}', P_gr2, U_gr2))
     P_ap, U_ap = disc_part([-W * 0.53, 0.25, 3.6], [-1.0, 0.0, 0.0], [0.0, 1.0, 0.0], 0.85, 0.32, n=16)
     parts.append(('radio_accessory_cap', P_ap, U_ap))
+
+    # Rear battery seam + latch + screws (upper back face, above the loop backplate)
+    P_bs, U_bs = beveled_box([0.0, -D * 0.5 - 0.04, 4.35], [5.6, 0.16, 0.26], bevel=0.06, n_corner=1)
+    parts.append(('radio_battery_seam', P_bs, U_bs))
+    P_bl2, U_bl2 = beveled_box([0.0, -D * 0.5 - 0.16, 5.55], [2.3, 0.42, 1.15], bevel=0.12, n_corner=2)
+    parts.append(('radio_battery_latch', P_bl2, U_bl2))
+    for sj_, scx_ in enumerate((-2.45, 2.45)):
+        P_scr2, U_scr2 = disc_part([scx_, -D * 0.5 - 0.10, 6.35], [0.0, -1.0, 0.0], [1.0, 0.0, 0.0], 0.27, 0.16, n=12)
+        parts.append((f'radio_screw_back_{sj_}', P_scr2, U_scr2))
 
     # Fabric belt holster sleeve (lower) + flap + closed rear belt loop (v10 coords)
     P_slv, U_slv = beveled_box([0.0, 0.0, -3.0], [W + 0.95, D + 0.95, 6.4], bevel=0.50, n_corner=3)
@@ -3670,6 +3719,12 @@ def field_knife_in_sheath_v11(center, yaw_rad=0.0, cant_rad=0.0, lean_rad=0.0, d
             y_ = -1.32 - 0.10 * (float(z_) + 9.3)
             P_d, U_d = micro_box([sx_, y_, float(z_)], [0.28, 0.12, 0.58], _AX)
             extra.append((f'knife_pocket_stitch_{si_}', P_d, U_d)); si_ += 1
+    for x_ in np.arange(-1.15, 1.16, 0.77):  # pocket flap stitch row
+        P_d, U_d = micro_box([float(x_), -1.56, -7.15], [0.5, 0.12, 0.26], _AX)
+        extra.append((f'knife_pocket_stitch_f{si_}', P_d, U_d)); si_ += 1
+    for x_ in np.arange(-2.1, 2.11, 0.85):  # throat collar stitch row (front)
+        P_d, U_d = micro_box([float(x_), 1.34, 0.45], [0.55, 0.12, 0.28], _AX)
+        extra.append((f'knife_throat_stitch_{si_}', P_d, U_d)); si_ += 1
     parts = parts + [(sn, P @ R.T + center[None, None, :], U) for sn, P, U in extra]
     return parts
 
