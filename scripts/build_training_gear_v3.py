@@ -223,7 +223,26 @@ def build_tactical_belt_v3(body: G.BodySurface, z_center=104.0, gap_cm=0.52, bel
     return b_leather, b_steel, sl
 
 
-def build_utility_pouch_v3(body: G.BodySurface, sl_belt, ang_deg, z_cm=101.2, size_wdh=(10.2, 5.4, 12.6), min_clr=0.50, detail=False):
+def build_pouch_attachment_pts(sl_belt, ang, yaw, c_placed_init, r_offset=1.52):
+    """v10: CENTRE-RELATIVE attachment vertices (back strips + their stitch micro-detail)
+    as a function of pouch centre — so place_with_clearance covers core + strips/stitches.
+    Belt-anchored loops/bridges are NOT included (fixed to belt; see note below)."""
+    pts = []
+    # NOTE: belt-anchored loops/bridges are NOT searched here — they are fixed to the
+    # belt; moving the pouch centre cannot change their clearance (v10 bug: pushed pouch 8cm out).
+    R_pouch = G.rot_z(yaw)
+    for sx_l in (-3.0, 3.0):
+        P_ws, U_ws = G.beveled_box([0.0, 0.0, 0.0], [2.6, 0.34, 12.6 - 1.8], bevel=0.08, rot_R=None, n_corner=2)
+        c_ws = c_placed_init + R_pouch @ np.array([sx_l, -0.5 * 5.4 - 0.10, 0.8])
+        pts.append(P_ws @ R_pouch.T + c_ws[None, None, :])
+        _AXp = [R_pouch @ np.array([1.0, 0.0, 0.0]), R_pouch @ np.array([0.0, 1.0, 0.0]), R_pouch @ np.array([0.0, 0.0, 1.0])]
+        for zz_ in np.arange(-3.2, 4.41, 1.55):
+            P_ba, _ = G.micro_box(c_placed_init + R_pouch @ np.array([sx_l, -0.5 * 5.4 - 0.24, 0.8 + float(zz_)]), [2.2, 0.14, 0.30], _AXp)
+            pts.append(P_ba)
+    return pts
+
+
+def build_utility_pouch_v3(body: G.BodySurface, sl_belt, ang_deg, z_cm=101.2, size_wdh=(10.2, 5.4, 12.6), min_clr=0.50, detail=False, belt_ctr_off=0.99):
     """Curved bellows tactical utility pouch with overhanging flap, piping, closure tab, snap, and 2 closed belt loops."""
     ang = math.radians(ang_deg)
     yaw = ang - 0.5 * math.pi  # local +Y faces radially outward!
@@ -231,11 +250,14 @@ def build_utility_pouch_v3(body: G.BodySurface, sl_belt, ang_deg, z_cm=101.2, si
     r_init = float(sl_belt['r'][idx]) + 3.8
     c_init = np.array([sl_belt['ctr_xy'][0] + r_init * math.cos(ang), sl_belt['ctr_xy'][1] + r_init * math.sin(ang), z_cm])
     out_dir = np.array([math.cos(ang), math.sin(ang), 0.0])
-
-    # Curved attachment back-plate / spacer connecting pouch cleanly onto belt outer surface!
-    parts0 = G.curved_flapped_pouch(c_init, size_wdh, yaw_rad=yaw, tilt_rad=0.0, side_bellows=True)
-    c_placed = body.place_with_clearance(lambda c: [P for _, P, _ in G.curved_flapped_pouch(c, size_wdh, yaw_rad=yaw, tilt_rad=0.0, side_bellows=True)],
+    # v10: pouch placement clearance covers CORE + the whole loop/bridge/stitch attachment system
+    #      (previously only the core was searched — stitches ended up 0.145cm from the hip surface).
+    _att = build_pouch_attachment_pts(sl_belt, ang, yaw, c_placed_init=c_init, r_offset=1.52)
+    c_placed = body.place_with_clearance(lambda c: [P for _, P, _ in G.curved_flapped_pouch(c, size_wdh, yaw_rad=yaw, tilt_rad=0.0, side_bellows=True)] + build_pouch_attachment_pts(sl_belt, ang, yaw, c_placed_init=c, r_offset=1.52),
                                          c_init, out_dir, min_clr=min_clr, region='torso')
+    # rebuild parts0-consistent core (kept for parity; c_placed now clearance-safe incl. attachments)
+
+    parts0 = G.curved_flapped_pouch(c_init, size_wdh, yaw_rad=yaw, tilt_rad=0.0, side_bellows=True)
     parts = G.curved_flapped_pouch(c_placed, size_wdh, yaw_rad=yaw, tilt_rad=0.0, side_bellows=True)
     b_cord = G.MeshBuilder('utility_pouch_v3', 'cordura_olive')
     b_hw = G.MeshBuilder('utility_pouch_v3_hw', 'gunmetal_steel')
@@ -245,11 +267,11 @@ def build_utility_pouch_v3(body: G.BodySurface, sl_belt, ang_deg, z_cm=101.2, si
         else:
             b_cord.add_solid(P, U, bone='ValveBiped.Bip01_Pelvis', sub_name=sn)
     # 2 CLOSED belt-encircling keeper loops: elliptical path in (radial, Z) plane centred
-    # EXACTLY on the belt centreline (belt gap 0.70 + half-thick 0.29) from the band envelope.
+    # EXACTLY on the belt centreline (belt gap + half-thick = belt_ctr_off) from the band envelope.
     # Old free-hanging rear loops extended 2.9cm behind the pouch back wall INTO the hips (clr -1.7/-2.1!).
     W, D, H = size_wdh
-    semi_rad, semi_z = 0.66, 2.77  # belt half-thick 0.29 / half-width 2.40 + loop half-thick 0.15 + clearance
-    r_belt_ctr0 = float(sl_belt['r'][idx]) + 0.70 + 0.29  # belt centreline radius at pouch angle
+    semi_rad, semi_z = 0.47, 2.64  # v10: channel = belt section (0.29/2.40) + 0.18/0.24 clearance + strap half 0.12
+    r_belt_ctr0 = float(sl_belt['r'][idx]) + belt_ctr_off  # belt centreline radius at pouch angle
     bridge_list = []
     for li, sx in enumerate((-3.0, 3.0)):
         # Each loop centred on belt centreline at ITS OWN angle (tangent offset rotates the frame!)
@@ -258,7 +280,7 @@ def build_utility_pouch_v3(body: G.BodySurface, sl_belt, ang_deg, z_cm=101.2, si
         idx_c = int(round((ang_c % (2 * math.pi)) / (2 * math.pi) * len(sl_belt['r']))) % len(sl_belt['r'])
         u_r = np.array([math.cos(ang_c), math.sin(ang_c), 0.0])
         u_t = np.array([-math.sin(ang_c), math.cos(ang_c), 0.0])
-        r_belt_ctr = float(sl_belt['r'][idx_c]) + 0.70 + 0.29 + 0.42
+        r_belt_ctr = float(sl_belt['r'][idx_c]) + belt_ctr_off + 0.18  # v10: small lift so loop inner strap clears the hip surface (belt still in channel)
         C0 = np.array([sl_belt['ctr_xy'][0], sl_belt['ctr_xy'][1], 104.0]) + r_belt_ctr * u_r
         lp_c, lp_n = [], []
         for a_l in np.linspace(0, 2 * math.pi, 20, endpoint=False):
@@ -267,17 +289,17 @@ def build_utility_pouch_v3(body: G.BodySurface, sl_belt, ang_deg, z_cm=101.2, si
             lp_n.append(n_l / np.linalg.norm(n_l))
         lp_c.append(lp_c[0]); lp_n.append(lp_n[0])
         lp_u = np.tile(u_t, (len(lp_c), 1))
-        P_lp, U_lp = G.swept_closed_strap(np.array(lp_c), lp_u, np.array(lp_n), width_cm=2.6, thick_cm=0.30, n_sec=8)
+        P_lp, U_lp = G.swept_closed_strap(np.array(lp_c), lp_u, np.array(lp_n), width_cm=2.6, thick_cm=0.24, n_sec=8)
         b_cord.add_solid(P_lp, U_lp, bone='ValveBiped.Bip01_Pelvis', sub_name=f'pouch_belt_loop_{li}')
         # BRIDGE plates (v4): webbing connectors from loop top/bottom segments INTO the pouch back
         # wall above/below the belt — the keeper loop + bridges + back strips form ONE stitched
         # attachment system instead of two floating rings behind the pouch (user QA!).
         ctr_belt = np.array([sl_belt['ctr_xy'][0], sl_belt['ctr_xy'][1], 104.0])
-        r_wall = float(sl_belt['r'][idx_c]) + 1.52  # approx pouch back-wall radial distance at this angle
+        r_wall = float(sl_belt['r'][idx_c]) + belt_ctr_off + 0.53  # pouch back-wall radial dist. (belt outer face + 0.24)
         for bi, sz in enumerate((1.0, -1.0)):
-            b_ctr = ctr_belt + (r_wall + 0.10) * u_r + sz * (semi_z + 0.45) * np.array([0.0, 0.0, 1.0])
+            b_ctr = ctr_belt + (r_wall + 0.28) * u_r + sz * (semi_z + 0.45) * np.array([0.0, 0.0, 1.0])  # v10: longer bridge reach
             # NOTE: belt centre z=104 is loop centre; bridges sit just beyond loop top/bottom arcs
-            P_br, U_br = G.beveled_box([0.0, 0.0, 0.0], [2.4, 1.15, 1.5], bevel=0.12, rot_R=None, n_corner=2)
+            P_br, U_br = G.beveled_box([0.0, 0.0, 0.0], [2.4, 1.5, 1.5], bevel=0.12, rot_R=None, n_corner=2)
             R_br = np.column_stack([u_t, u_r, np.array([0.0, 0.0, 1.0])])
             b_cord.add_solid(P_br @ R_br.T + b_ctr[None, None, :], U_br, bone='ValveBiped.Bip01_Pelvis', sub_name=f'pouch_loop_bridge_{li}_{bi}')
             bridge_list.append((b_ctr.copy(), u_r.copy(), u_t.copy()))
@@ -291,14 +313,14 @@ def build_utility_pouch_v3(body: G.BodySurface, sl_belt, ang_deg, z_cm=101.2, si
         # MICRO-DETAIL (v5): stitch bars + centre rivet on every bridge face, stitch bars on back strips, drain eyelet
         for bi_, (b_ctr, u_r, u_t) in enumerate(bridge_list):
             for sj_, zo_ in enumerate((-0.38, 0.38)):
-                P_ba, U_ba = G.micro_box(b_ctr + u_r * 0.60 + np.array([0.0, 0.0, zo_]), [2.0, 0.16, 0.30], [u_t, u_r, np.array([0.0, 0.0, 1.0])])
+                P_ba, U_ba = G.micro_box(b_ctr + u_r * 0.78 + np.array([0.0, 0.0, zo_]), [2.0, 0.16, 0.30], [u_t, u_r, np.array([0.0, 0.0, 1.0])])
                 b_cord.add_solid(P_ba, U_ba, bone='ValveBiped.Bip01_Pelvis', sub_name=f'pouch_bridge_stitch_{bi_}_{sj_}')
-            P_rv3, U_rv3 = G.disc_part(b_ctr + u_r * 0.62, u_r, u_t, 0.28, 0.30, n=14)
+            P_rv3, U_rv3 = G.disc_part(b_ctr + u_r * 0.80, u_r, u_t, 0.28, 0.30, n=14)
             b_hw.add_solid(P_rv3, U_rv3, bone='ValveBiped.Bip01_Pelvis', sub_name=f'pouch_bridge_rivet_{bi_}')
         _AXp = [R_pouch @ np.array([1.0, 0.0, 0.0]), R_pouch @ np.array([0.0, 1.0, 0.0]), R_pouch @ np.array([0.0, 0.0, 1.0])]
         for si_, sx_l in enumerate((-3.0, 3.0)):
             for zi_, zz_ in enumerate(np.arange(-3.2, 4.41, 1.55)):
-                c_ba = c_placed + R_pouch @ np.array([sx_l, -0.5 * size_wdh[1] - 0.33, 0.8 + float(zz_)])
+                c_ba = c_placed + R_pouch @ np.array([sx_l, -0.5 * size_wdh[1] - 0.24, 0.8 + float(zz_)])  # v10: stitches embedded (clearance limiter fix)
                 P_ba, U_ba = G.micro_box(c_ba, [2.2, 0.14, 0.30], _AXp)
                 b_cord.add_solid(P_ba, U_ba, bone='ValveBiped.Bip01_Pelvis', sub_name=f'pouch_strip_stitch_{si_}_{zi_}')
         P_eye, U_eye = G.disc_part(c_placed + np.array([0.0, 0.0, -0.5 * size_wdh[2] - 0.02]), [0.0, 0.0, -1.0], [1.0, 0.0, 0.0], 0.34, 0.34, n=14)

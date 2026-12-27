@@ -1395,7 +1395,7 @@ def military_frame_buckle(center, width_cm=6.2, height_cm=5.2, thick_cm=0.72, ro
     return out
 
 
-def swept_closed_strap(centers, up_vecs, rad_vecs, width_cm, thick_cm, n_sec=12, corner_frac=0.28):
+def swept_closed_strap(centers, up_vecs, rad_vecs, width_cm, thick_cm, n_sec=8, corner_frac=0.28):  # v10: default section 12->8
     """Watertight swept strap along 3D centers with cross-section (width along up_vecs, thick along rad_vecs).
     Closes automatically if first & last center coincide."""
     centers = np.asarray(centers, dtype=np.float64)
@@ -1567,35 +1567,22 @@ def tactical_canteen(center, yaw_rad=0.0, tilt_rad=0.0, detail=False):
     # Snap button on flap
     P_sn, U_sn = beveled_box([0.0, 0.58 * D, -0.06 * H], [1.4, 0.45, 1.4], bevel=0.14, n_corner=3)
     parts.append(('canteen_snap', P_sn, U_sn))
-    # Two closed rear belt loops (-Y back face)
-    for sx in (-0.30 * W, 0.30 * W):
-        loop_pts = []
-        for k in range(16):
-            a = 2.0 * math.pi * k / 16
-            loop_pts.append([sx, -0.53 * D - 0.85 * (1.0 - math.cos(a)), 2.35 * math.sin(a)])
-        # Better: closed rectangular loop along YZ around a horizontal belt bar!
-        l_rings = []
-        th_l = np.linspace(0, 2 * math.pi, 18, endpoint=False)
-        for s_t in [-1.1, 1.1]:
-            # Build a true closed hollow rectangular strap around YZ
-            pass
-        # Construct solid closed belt keeper strap (front wall on back face, outer arch around belt, bottom return)
-        c_arc = np.array([
-            [sx, -0.50 * D,  2.9],
-            [sx, -0.66 * D,  2.7],
-            [sx, -0.74 * D,  1.2],
-            [sx, -0.76 * D,  0.0],
-            [sx, -0.74 * D, -1.4],
-            [sx, -0.66 * D, -2.7],
-            [sx, -0.50 * D, -2.9],  # tunnel ~1.8cm behind back face (was 4.6cm hanging handle!)
-        ])
-        up_l = np.tile([0.0, 1.0, 0.0], (len(c_arc), 1))  # actually thickness along Y, width along Z!
-        rad_l = np.tile([0.0, -1.0, 0.0], (len(c_arc), 1))
-        # Let's orient strap cross-section cleanly: width along X (2.4 cm), thickness along path normal in YZ!
-        u_x = np.tile([1.0, 0.0, 0.0], (len(c_arc), 1))
-        r_out = np.tile([0.0, -1.0, 0.0], (len(c_arc), 1))
-        P_lp, U_lp = swept_closed_strap(c_arc, u_x, r_out, width_cm=2.4, thick_cm=0.45, n_sec=8)
+    # Two CLOSED ellipse belt loops tangent to the cover back at upper back (local z=+5.5):
+    # channel = belt cross-section (half-height 2.64, half-depth 0.55) so the belt band
+    # (4.8 wide x 0.58 thick) passes through with ~0.12 clearance all round (v10 logic).
+    for sx in (-0.26 * W, 0.26 * W):
+        lp_c, lp_n = [], []
+        for a_l in np.linspace(0, 2 * math.pi, 24, endpoint=False):
+            lp_c.append([sx, -4.67 + 0.62 * math.sin(a_l), 5.5 + 2.64 * math.cos(a_l)])
+            n_l = np.array([0.0, math.sin(a_l) / 0.62, math.cos(a_l) / 2.64])
+            lp_n.append(n_l / np.linalg.norm(n_l))
+        lp_c.append(lp_c[0]); lp_n.append(lp_n[0])
+        u_x = np.tile([1.0, 0.0, 0.0], (len(lp_c), 1))
+        P_lp, U_lp = swept_closed_strap(np.array(lp_c), u_x, np.array(lp_n), width_cm=2.4, thick_cm=0.24, n_sec=8)
         parts.append((f'canteen_belt_loop_{int(np.sign(sx))}', P_lp, U_lp))
+        for bz_ in (5.5 + 2.64, 5.5 - 2.64):
+            P_b, U_b = beveled_box([sx, -4.28, bz_], [2.4, 0.95, 0.85], bevel=0.10, n_corner=2)
+            parts.append((f'canteen_loop_bridge_{int(np.sign(sx))}', P_b, U_b))
 
     if detail:
         _AX = [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]]
@@ -1693,18 +1680,19 @@ def tactical_radio(center, yaw_rad=0.0, pitch_rad=0.0, roll_rad=0.0, detail=Fals
     parts.append(('radio_holster_sleeve', P_slv, U_slv))
     P_rfl, U_rfl = beveled_box([0.0, 0.5 * (D + 0.95), -1.0], [W * 0.82, 0.42, 3.2], bevel=0.14, n_corner=2)
     parts.append(('radio_holster_flap', P_rfl, U_rfl))
-    # Closed belt loop on back (-Y)
-    loop_c = np.array([
-        [0.0, -0.48 * (D + 0.95),  2.2],
-        [0.0, -0.85 * (D + 0.95),  2.0],
-        [0.0, -1.12 * (D + 0.95),  0.2],
-        [0.0, -0.85 * (D + 0.95), -1.6],
-        [0.0, -0.48 * (D + 0.95), -1.8],
-    ])
-    u_x = np.tile([1.0, 0.0, 0.0], (len(loop_c), 1))
-    r_y = np.tile([0.0, -1.0, 0.0], (len(loop_c), 1))
-    P_lp, U_lp = swept_closed_strap(loop_c, u_x, r_y, width_cm=3.6, thick_cm=0.45, n_sec=8)
+    # Closed ellipse belt loop on back (-Y): channel = belt cross-section (half-height
+    # 2.64, half-depth 0.55), tangent to holster sleeve back via a stitched backplate (v10).
+    lp_c, lp_n = [], []
+    for a_l in np.linspace(0, 2 * math.pi, 24, endpoint=False):
+        lp_c.append([0.0, -3.35 + 0.55 * math.sin(a_l), 0.4 + 2.64 * math.cos(a_l)])
+        n_l = np.array([0.0, math.sin(a_l) / 0.55, math.cos(a_l) / 2.64])
+        lp_n.append(n_l / np.linalg.norm(n_l))
+    lp_c.append(lp_c[0]); lp_n.append(lp_n[0])
+    u_x = np.tile([1.0, 0.0, 0.0], (len(lp_c), 1))
+    P_lp, U_lp = swept_closed_strap(np.array(lp_c), u_x, np.array(lp_n), width_cm=3.6, thick_cm=0.24, n_sec=8)
     parts.append(('radio_belt_loop', P_lp, U_lp))
+    P_bp10, U_bp10 = beveled_box([0.0, -2.95, 0.2], [3.8, 0.55, 5.2], bevel=0.10, n_corner=2)
+    parts.append(('radio_loop_backplate', P_bp10, U_bp10))
 
     if detail:
         # Antenna base knurl teeth + knob index mark + holster flap rivets + bottom stitch row
@@ -1733,7 +1721,7 @@ def field_knife_in_sheath(center, yaw_rad=0.0, cant_rad=0.0, lean_rad=0.0, detai
     """Detailed military field knife in rigid/molded belt sheath (local +Y=outer face, +Z=up toward grip):
     - Ergonomic ribbed handle (11.5 cm) with contoured guard & pommel
     - Contoured tapered sheath (14.5 cm) with stiffener spine & drainage tip
-    - Retention strap with snap around upper handle + TWO closed belt hanger straps!"""
+    - Retention strap with snap around upper handle + ONE closed belt hanger loop!"""
     center = np.asarray(center, dtype=np.float64)
     R = rot_z(yaw_rad) @ rot_y(lean_rad) @ rot_x(cant_rad)
     parts = []
@@ -1804,18 +1792,18 @@ def field_knife_in_sheath(center, yaw_rad=0.0, cant_rad=0.0, lean_rad=0.0, detai
     # 5. Belt hanger backplate + TWO closed belt loops (-Y side)
     P_hp, U_hp = beveled_box([0.0, -1.35, -1.6], [4.2, 0.48, 7.6], bevel=0.14, n_corner=2)
     parts.append(('knife_hanger_plate', P_hp, U_hp))
-    for zl in (1.4, -3.4):
-        lp_c = np.array([
-            [0.0, -1.45, zl + 2.3],
-            [0.0, -2.45, zl + 2.1],
-            [0.0, -3.20, zl + 0.2],
-            [0.0, -2.45, zl - 1.9],
-            [0.0, -1.45, zl - 2.1],
-        ])
-        u_x = np.tile([1.0, 0.0, 0.0], (len(lp_c), 1))
-        r_b = np.tile([0.0, -1.0, 0.0], (len(lp_c), 1))
-        P_lp, U_lp = swept_closed_strap(lp_c, u_x, r_b, width_cm=3.2, thick_cm=0.45, n_sec=8)
-        parts.append((f'knife_belt_loop_{int(zl>0)}', P_lp, U_lp))
+    # ONE closed ellipse belt loop encircling the belt band (channel half-height 2.64,
+    # half-depth 0.55) tangent to the hanger plate back — the belt passes through it at
+    # belt centre height; the old twin arcs (centres 4.8cm apart) could never both engage (v10).
+    lp_c, lp_n = [], []
+    for a_l in np.linspace(0, 2 * math.pi, 24, endpoint=False):
+        lp_c.append([0.0, -2.26 + 0.55 * math.sin(a_l), -0.2 + 2.64 * math.cos(a_l)])
+        n_l = np.array([0.0, math.sin(a_l) / 0.55, math.cos(a_l) / 2.64])
+        lp_n.append(n_l / np.linalg.norm(n_l))
+    lp_c.append(lp_c[0]); lp_n.append(lp_n[0])
+    u_x = np.tile([1.0, 0.0, 0.0], (len(lp_c), 1))
+    P_lp, U_lp = swept_closed_strap(np.array(lp_c), u_x, np.array(lp_n), width_cm=4.2, thick_cm=0.24, n_sec=8)
+    parts.append(('knife_belt_loop', P_lp, U_lp))
 
     # ================= MICRO-DETAIL (v5): stitches, rivets, steel throat/tip, bayonet fittings =================
     if detail:
@@ -2840,6 +2828,428 @@ def cloth_armband_parts(arm_profile, width_cm=10.16, gap_cm=0.45, thick_cm=0.16,
         parts.extend(panel_patch(theta_cl, 0.40, width_cm - 1.4, ro_base - 0.03, band_mat, 'closure_flap'))
         for zi in (-0.18 * width_cm, 0.18 * width_cm):
             P_sn, U_sn = disc_part(surfP(theta_cl + 0.18, zi, ro_base + 0.12), radial(theta_cl), u, 0.50, 0.20, n=16)
+            parts.append(('gunmetal_steel', 'closure_snap', P_sn, U_sn))
+    if safety_pins:
+        for zi in (-2.4, 2.4)[:safety_pins]:
+            safety_pin(theta_cl, zi)
+    return parts
+
+
+
+# ================= v10 armband: per-station tapered cloth brassard =================
+
+def band_profile_stations(body, p0, p1, t_center, z_lo, z_hi, n_st=15, n_ang=72, max_rad=7.6):
+    """Arm contours at stations along the bone axis (z relative to t_center, cm).
+
+    Each station is sliced on its own centre, so the lofted band follows the true
+    taper and centre drift of the limb (v9 used one max-envelope contour = rigid tube).
+    """
+    p0a, p1a = np.asarray(p0, dtype=np.float64), np.asarray(p1, dtype=np.float64)
+    u = p1a - p0a
+    L = float(np.linalg.norm(u)); u = u / L
+    sl_c = body.slice_limb(p0a, p1a, float(t_center), n_ang=n_ang, max_rad=max_rad)
+    c0 = np.asarray(sl_c['ctr'], dtype=np.float64)
+    f = np.asarray(sl_c['fwd_axis'], dtype=np.float64); f = f - np.dot(f, u) * u; f /= np.linalg.norm(f)
+    s = np.cross(u, f); s /= np.linalg.norm(s)
+    th = np.linspace(0.0, 2.0 * math.pi, n_ang, endpoint=False)
+    zs = np.linspace(z_lo, z_hi, n_st)
+    ctrs, rs = [], []
+    ctr_prev = c0
+    for z_ in zs:
+        t_ = float(np.clip(t_center + z_ / L, 0.03, 0.97))
+        sl = body.slice_limb(p0a, p1a, t_, ctr_init=ctr_prev, n_ang=n_ang, max_rad=max_rad)
+        ctr_i = np.asarray(sl['ctr'], dtype=np.float64)
+        ctr_prev = ctr_i
+        rel = np.asarray(sl['pts3d'], dtype=np.float64) - ctr_i[None, :]
+        rel_p = rel - (rel @ u)[:, None] * u[None, :]
+        ang = np.arctan2(rel_p @ f, rel_p @ s) % (2.0 * math.pi)
+        rad = np.linalg.norm(rel_p, axis=1)
+        ang_ext = np.concatenate([ang - 2 * math.pi, ang, ang + 2 * math.pi])
+        rad_ext = np.concatenate([rad, rad, rad])
+        order = np.argsort(ang_ext)
+        r_i = np.interp(th, ang_ext[order], rad_ext[order])
+        r_s = r_i.copy()
+        for _sh in (-1, 1):
+            r_s = np.maximum(r_s, np.roll(r_i, _sh))
+        r_s = np.minimum(r_s, 1.35 * float(np.median(r_s)))
+        ctrs.append(ctr_i); rs.append(r_s)
+    rs = np.array(rs)
+    # shoulder-zone safety margin on the BACK hemisphere only: near the torso merge
+    # the back surface bulges between stations (front/peak must stay snug) (v10 fix)
+    _outw = np.array([-1.0 if c0[0] < 0 else 1.0, 0.0, 0.0])
+    _outw = _outw - np.dot(_outw, u) * u; _outw /= np.linalg.norm(_outw)
+    _th_out = math.atan2(float(np.dot(_outw, f)), float(np.dot(_outw, s)))
+    _delta = (th - _th_out + math.pi) % (2 * math.pi) - math.pi
+    _backw = np.clip((np.abs(_delta) - 1.7) / 0.9, 0.0, 1.0)
+    for _i, _z in enumerate(zs):
+        _t = float(np.clip(t_center + _z / L, 0.0, 1.0))
+        _m = 1.0 * float(np.clip((0.62 - _t) / 0.50, 0.0, 1.0))
+        if _m > 0:
+            rs[_i] = rs[_i] + _m * _backw
+    # safety: a station band must cover the limb between stations too (0.97 neighbour max)
+    rs2 = rs.copy()
+    for i in range(len(rs)):
+        if i > 0:
+            rs2[i] = np.maximum(rs2[i], 0.97 * rs[i - 1])
+        if i < len(rs) - 1:
+            rs2[i] = np.maximum(rs2[i], 0.97 * rs[i + 1])
+    return {'zs': zs, 'ctrs': np.array(ctrs), 'rs': rs2, 'th': th, 'u': u, 'f': f, 's': s,
+            'L': L, 'c0': c0, 't_center': float(t_center)}
+
+
+def armband_t_center(p0, p1, bottom_above_elbow_cm, width_cm):
+    """t_center (from shoulder joint) so the band lower edge sits bottom_above_elbow_cm
+    above the elbow joint along the bone axis."""
+    L = float(np.linalg.norm(np.asarray(p1, float) - np.asarray(p0, float)))
+    return 1.0 - (bottom_above_elbow_cm + 0.5 * width_cm) / L
+
+
+def cloth_armband_parts_v10(body, p0, p1, t_center, width_cm=10.16, peak_cm=0.0,
+                            gap_cm=0.65, thick_cm=0.16, band_mat='armband_wool_navy',
+                            symbol=None, symbol_mat='applique_white', symbol2_mat=None,
+                            stitch_mat=None, closure='snaps', panel_mat=None,
+                            safety_pins=0, seam_back=False, flat_amt=0.30):
+    """Cloth brassard v10: per-station tapered band with flattened front panel, side
+    fold dents, bottom-edge flare and edge waviness; felt applique ribbons with exact
+    TOTAL symbol sizes and dashed perimeter stitching. Returns [(mat, sub, P, U)]."""
+    p0a, p1a = np.asarray(p0, float), np.asarray(p1, float)
+    prof = band_profile_stations(body, p0a, p1a, t_center,
+                                 -(0.5 * width_cm + peak_cm + 1.5), 0.5 * width_cm + 1.5)
+    zs = prof['zs']; ctrs = prof['ctrs']; rs = prof['rs']; th = prof['th']
+    u = prof['u']; f = prof['f']; s = prof['s']; M = len(th)
+    c0 = prof['c0']
+
+    def _seg(z):
+        i = int(np.clip(np.searchsorted(zs, z) - 1, 0, len(zs) - 2))
+        fr = float(np.clip((z - zs[i]) / max(zs[i + 1] - zs[i], 1e-9), 0.0, 1.0))
+        return i, fr
+
+    def ctr_at(z):
+        i, fr = _seg(z)
+        return ctrs[i] * (1 - fr) + ctrs[i + 1] * fr
+
+    def r_at(theta, z):
+        i, fr = _seg(z)
+        r_z = rs[i] * (1 - fr) + rs[i + 1] * fr
+        th_ext = np.concatenate([th - 2 * math.pi, th, th + 2 * math.pi])
+        r_ext = np.concatenate([r_z, r_z, r_z])
+        return float(np.interp(np.mod(theta, 2 * math.pi), th_ext, r_ext))
+
+    def radial(theta):
+        return math.cos(theta) * s + math.sin(theta) * f
+
+    def tang(theta):
+        return -math.sin(theta) * s + math.cos(theta) * f
+
+    def angdiff(a, b):
+        return (a - b + math.pi) % (2 * math.pi) - math.pi
+
+    _out_w = np.array([-1.0 if c0[0] < 0 else 1.0, 0.0, 0.0])
+    out = _out_w - np.dot(_out_w, u) * u; out /= np.linalg.norm(out)
+    theta_out = math.atan2(float(np.dot(out, f)), float(np.dot(out, s)))
+
+    def peak_shape(theta):
+        d = abs(angdiff(theta, theta_out)) / 1.05
+        if d >= 1.0:
+            return 0.0
+        return (0.5 + 0.5 * math.cos(math.pi * d)) ** 1.35
+
+    _L_arm = prof['L']
+    _t_top_edge = t_center - 0.5 * width_cm / _L_arm
+    _scallop_amp = 2.4 * float(np.clip((0.55 - _t_top_edge) / 0.25, 0.0, 1.0))
+
+    def z_top(theta):
+        # top (shoulder-side) edge scallops toward the elbow at the back-medial side
+        # when the edge approaches the armpit junction (cloth bends into the armpit)
+        _d = abs(angdiff(theta, theta_out))
+        return (-0.5 * width_cm - peak_cm * peak_shape(theta)
+                + _scallop_amp * math.exp(-(((_d - math.pi) / 0.85) ** 2)))
+
+    def z_bot(theta):
+        return 0.5 * width_cm
+
+    def surfP(theta, z, extra):
+        zt, zb = z_top(theta), z_bot(theta)
+        d_top = max(z - zt, 0.0); d_bot = max(zb - z, 0.0)
+        dz = 0.10 * math.sin(3 * theta + 0.7) * (math.exp(-(d_top / 1.1) ** 2) + math.exp(-(d_bot / 1.1) ** 2))
+        ze = z + dz
+        d = angdiff(theta, theta_out)
+        dr = -flat_amt * math.exp(-(d / 0.95) ** 2)
+        frac = float(np.clip((ze - zt) / max(zb - zt, 1e-6), 0.0, 1.0))
+        fold_c = 1.35 + 0.10 * math.sin(ze * 0.55)
+        fold_amp = 0.12 * (0.55 + 0.45 * math.sin(math.pi * frac))
+        dr += -fold_amp * (math.exp(-((d - fold_c) / 0.28) ** 2) + math.exp(-((d + fold_c) / 0.28) ** 2))
+        dr += 0.20 * math.exp(-(d_bot / 1.3) ** 2) * (0.40 + 0.60 * math.exp(-(d / 1.6) ** 2))
+        dr += -0.07 * math.exp(-(d_top / 0.9) ** 2)
+        return ctr_at(ze) + (r_at(theta, ze) + gap_cm + extra + dr) * radial(theta)
+
+    # ---- band solid: outer/inner grids + edge strips ----
+    n_row = 6
+    O = np.zeros((M, n_row, 3)); I = np.zeros((M, n_row, 3))
+    for j, t_ in enumerate(th):
+        zt, zb = z_top(t_), z_bot(t_)
+        for irow in range(n_row):
+            zz = zt + (zb - zt) * irow / (n_row - 1)
+            O[j, irow] = surfP(t_, zz, thick_cm)
+            I[j, irow] = surfP(t_, zz, 0.0)
+    tris, uvs = [], []
+    for j in range(M):
+        jn = (j + 1) % M
+        u0, u1 = 0.998 * j / M, 0.998 * (j + 1) / M
+        for irow in range(n_row - 1):
+            v0 = irow / (n_row - 1); v1 = (irow + 1) / (n_row - 1)
+            a_, b_, c_, d_ = O[j, irow], O[jn, irow], O[jn, irow + 1], O[j, irow + 1]
+            tris.append([a_, c_, b_]); tris.append([a_, d_, c_])
+            uvs.append([[u0, v0], [u1, v1], [u1, v0]]); uvs.append([[u0, v0], [u0, v1], [u1, v1]])
+            a_, b_, c_, d_ = I[j, irow], I[jn, irow], I[jn, irow + 1], I[j, irow + 1]
+            tris.append([a_, b_, c_]); tris.append([a_, c_, d_])
+            uvs.append([[u0, v0], [u1, v0], [u1, v1]]); uvs.append([[u0, v0], [u1, v1], [u0, v1]])
+        # top edge strip (row 0) and bottom edge strip (row n_row-1)
+        a_, b_, c_, d_ = O[j, 0], O[jn, 0], I[jn, 0], I[j, 0]
+        tris.append([a_, b_, c_]); tris.append([a_, c_, d_])
+        uvs.append([[u0, 0.0], [u1, 0.0], [u1, 0.02]]); uvs.append([[u0, 0.0], [u1, 0.02], [u0, 0.02]])
+        a_, b_, c_, d_ = O[j, n_row - 1], O[jn, n_row - 1], I[jn, n_row - 1], I[j, n_row - 1]
+        tris.append([a_, c_, b_]); tris.append([a_, d_, c_])
+        uvs.append([[u0, 1.0], [u1, 0.98], [u1, 1.0]]); uvs.append([[u0, 1.0], [u0, 0.98], [u1, 0.98]])
+    parts = [(band_mat, 'band', np.array(tris), np.array(uvs))]
+    ro_base = thick_cm  # extra offset of band outer surface
+
+    def panel_patch(theta_c, half_arc_rad, height_cm, extra_base, mat, subname, z_c=0.0, thick_p=0.20):
+        ths = np.linspace(theta_c - half_arc_rad, theta_c + half_arc_rad, 13)
+        rings = []
+        for zz in (z_c - 0.5 * height_cm, z_c, z_c + 0.5 * height_cm):
+            outer = np.array([surfP(t_, zz, extra_base + thick_p) for t_ in ths])
+            inner = np.array([surfP(t_, zz, extra_base) for t_ in ths[::-1]])
+            rings.append(np.vstack([outer, inner]))
+        P_p, U_p = loft_closed_solid(np.array(rings))
+        return [(mat, subname, P_p, U_p)]
+
+    # ---- swept felt ribbons + perimeter stitch dashes ----
+    up_vec = -u
+    right_vec = np.cross(up_vec, out); right_vec /= np.linalg.norm(right_vec)
+    right_sign = 1.0 if float(np.dot(right_vec, tang(theta_out))) >= 0 else -1.0
+    r_mid = r_at(theta_out, 0.0) + gap_cm + thick_cm
+
+    def to_sz(lx, ly):
+        return theta_out + right_sign * lx / r_mid, -ly
+
+    def ribbon_sz(pts_tz, width_r, extra, thick_r, mat, subname):
+        S_pts = [surfP(t_, z_, extra) for t_, z_ in pts_tz]
+        rings = []
+        for i, (t_, z_) in enumerate(pts_tz):
+            N_ = radial(t_)
+            if i == 0:
+                T_ = S_pts[1] - S_pts[0]
+            elif i == len(S_pts) - 1:
+                T_ = S_pts[-1] - S_pts[-2]
+            else:
+                T_ = S_pts[i + 1] - S_pts[i - 1]
+            T_ = T_ - np.dot(T_, N_) * N_
+            nT = np.linalg.norm(T_)
+            T_ = T_ / nT if nT > 1e-9 else tang(t_)
+            A_ = np.cross(T_, N_); A_ /= np.linalg.norm(A_)
+            C_ = S_pts[i]
+            rings.append(np.array([C_ - A_ * width_r / 2, C_ + A_ * width_r / 2,
+                                   C_ + A_ * width_r / 2 + N_ * thick_r, C_ - A_ * width_r / 2 + N_ * thick_r]))
+        P_r, U_r = loft_closed_solid(np.array(rings))
+        return (mat, subname, P_r, U_r)
+
+    def tube_sz(pts_tz, radius, extra, mat, subname, closed=False, n_side=6):
+        S_pts = [surfP(t_, z_, extra) for t_, z_ in pts_tz]
+        Np = len(S_pts)
+        rings = []
+        for i, t_ in enumerate([p_[0] for p_ in pts_tz]):
+            N_ = radial(t_)
+            if closed:
+                T_ = S_pts[(i + 1) % Np] - S_pts[(i - 1) % Np]
+            elif i == 0:
+                T_ = S_pts[1] - S_pts[0]
+            elif i == Np - 1:
+                T_ = S_pts[-1] - S_pts[-2]
+            else:
+                T_ = S_pts[i + 1] - S_pts[i - 1]
+            T_ = T_ - np.dot(T_, N_) * N_
+            nT = np.linalg.norm(T_)
+            T_ = T_ / nT if nT > 1e-9 else tang(t_)
+            Ea = np.cross(T_, N_); Ea /= np.linalg.norm(Ea)
+            Eb = np.cross(T_, Ea)
+            ring = []
+            for k in range(n_side):
+                a_ = 2 * math.pi * k / n_side
+                ring.append(S_pts[i] + radius * (math.cos(a_) * Ea + math.sin(a_) * Eb))
+            rings.append(np.array(ring))
+        if closed:
+            rings.append(rings[0].copy())
+        P_t, U_t = loft_closed_solid(np.array(rings), cap_start=not closed, cap_end=not closed)
+        return (mat, subname, P_t, U_t)
+
+    def _chaikin(pts):
+        if len(pts) < 3:
+            return pts
+        out_p = [pts[0]]
+        for a_, b_ in zip(pts[:-1], pts[1:]):
+            out_p.append((0.75 * a_[0] + 0.25 * b_[0], 0.75 * a_[1] + 0.25 * b_[1]))
+            out_p.append((0.25 * a_[0] + 0.75 * b_[0], 0.25 * a_[1] + 0.75 * b_[1]))
+        out_p.append(pts[-1])
+        return out_p
+
+    def _stitch_dashes(pts_ls, cy, extra_top, mat, subname):
+        # pts_ls: letter-space dense polyline (one edge of the applique); dashes 0.34 on / 0.30 off
+        pts_tz = [to_sz(lx, ly + cy) for lx, ly in pts_ls]
+        P3 = [surfP(t_, z_, extra_top) for t_, z_ in pts_tz]
+        seg = [float(np.linalg.norm(P3[i + 1] - P3[i])) for i in range(len(P3) - 1)]
+        total = sum(seg)
+        def _interp_tz(s_target):
+            acc = 0.0
+            for i, ln in enumerate(seg):
+                if acc + ln >= s_target:
+                    fr = 0.0 if ln < 1e-9 else (s_target - acc) / ln
+                    return (pts_tz[i][0] * (1 - fr) + pts_tz[i + 1][0] * fr,
+                            pts_tz[i][1] * (1 - fr) + pts_tz[i + 1][1] * fr), i
+                acc += ln
+            return pts_tz[-1], len(seg) - 1
+        s0 = 0.0
+        emitted = []
+        while s0 < total - 0.05:
+            s1 = min(s0 + 0.34, total)
+            if s1 - s0 < 0.17:
+                s0 += 0.64
+                continue
+            dash = [_interp_tz(s0)[0]]
+            acc = 0.0
+            for i, ln in enumerate(seg):
+                acc += ln
+                if s0 < acc < s1:
+                    dash.append(pts_tz[i + 1])
+            dash.append(_interp_tz(s1)[0])
+            # drop near-duplicate consecutive points (3D distance > 0.055cm)
+            dd = [dash[0]]
+            _prev3 = surfP(dash[0][0], dash[0][1], extra_top)
+            for p_ in dash[1:]:
+                _p3 = surfP(p_[0], p_[1], extra_top)
+                if float(np.linalg.norm(_p3 - _prev3)) > 0.055:
+                    dd.append(p_); _prev3 = _p3
+            if len(dd) >= 2:
+                emitted.append(tube_sz(dd, 0.042, extra_top, mat, subname))
+            s0 += 0.64
+        return emitted
+
+    def ribbon_letter(pts_l, width_r, mat, subname, cy=0.0, extra=None, thick_r=0.14, stitch=None):
+        dense = [pts_l[0]]
+        for a_, b_ in zip(pts_l[:-1], pts_l[1:]):
+            seg_len = math.hypot(b_[0] - a_[0], b_[1] - a_[1])
+            nseg = max(1, int(math.ceil(seg_len / 0.45)))
+            for k in range(1, nseg + 1):
+                dense.append((a_[0] + (b_[0] - a_[0]) * k / nseg, a_[1] + (b_[1] - a_[1]) * k / nseg))
+        dense = _chaikin(dense)
+        pts_tz = [to_sz(lx, ly + cy) for lx, ly in dense]
+        ex = ro_base - 0.05 if extra is None else extra
+        parts.append(ribbon_sz(pts_tz, width_r, ex, thick_r, mat, subname))
+        if stitch:
+            for sgn in (-1.0, 1.0):
+                edge = []
+                for i, p_ in enumerate(dense):
+                    if i == 0:
+                        tv = (dense[1][0] - p_[0], dense[1][1] - p_[1])
+                    elif i == len(dense) - 1:
+                        tv = (p_[0] - dense[i - 1][0], p_[1] - dense[i - 1][1])
+                    else:
+                        tv = (dense[i + 1][0] - dense[i - 1][0], dense[i + 1][1] - dense[i - 1][1])
+                    tn = math.hypot(tv[0], tv[1])
+                    if tn < 1e-9:
+                        edge.append(p_); continue
+                    nv = (-tv[1] / tn, tv[0] / tn)
+                    off = sgn * max(width_r / 2 - 0.17, 0.02)
+                    edge.append((p_[0] + nv[0] * off, p_[1] + nv[1] * off))
+                parts.extend(_stitch_dashes(edge, cy, ex + thick_r - 0.035, stitch, subname + '_st'))
+
+    GLYPH = {
+        'M': [[(-0.30, -0.5), (-0.30, 0.5)], [(-0.30, 0.5), (0.0, -0.15)],
+              [(0.30, 0.5), (0.0, -0.15)], [(0.30, -0.5), (0.30, 0.5)]],
+        'P': [[(-0.28, -0.5), (-0.28, 0.5)],
+              [(-0.28, 0.5), (0.14, 0.5), (0.26, 0.36), (0.28, 0.14), (0.28, -0.02), (0.16, -0.14), (-0.28, -0.14)]],
+        'G': [[(-0.28, 0.5), (-0.28, -0.5), (0.24, -0.5), (0.24, -0.05), (-0.02, -0.05)],
+              [(-0.28, 0.5), (0.22, 0.5), (0.30, 0.43)]],
+        'U': [[(-0.28, 0.5), (-0.28, -0.30), (-0.17, -0.45), (0.0, -0.5), (0.17, -0.45), (0.28, -0.30), (0.28, 0.5)]],
+        'I': [[(0.0, -0.5), (0.0, 0.5)]],
+        'D': [[(-0.28, -0.5), (-0.28, 0.5)],
+              [(-0.28, 0.5), (0.10, 0.5), (0.22, 0.37), (0.28, 0.16), (0.28, -0.16), (0.22, -0.37), (0.10, -0.5), (-0.28, -0.5)]],
+        'E': [[(-0.26, -0.5), (-0.26, 0.5)], [(-0.26, 0.5), (0.28, 0.5)],
+              [(-0.26, 0.03), (0.18, 0.03)], [(-0.26, -0.5), (0.28, -0.5)]],
+    }
+    ADV = {'M': 0.74, 'P': 0.68, 'G': 0.72, 'U': 0.68, 'I': 0.32, 'D': 0.70, 'E': 0.64}
+
+    def text_ribbons(text, H_total, stroke, mat, subname, cy=0.0, extra=None, stitch=None):
+        # H_total INCLUDES the stroke width (regulation letter height); centreline = H_total - stroke
+        Hc = H_total - stroke
+        gap_t = 0.16 * H_total
+        total_w = sum(ADV[ch_] * H_total for ch_ in text) + gap_t * (len(text) - 1)
+        pen = -total_w / 2
+        for ch_ in text:
+            for poly in GLYPH[ch_]:
+                pts_l = [(pen + px * Hc + ADV[ch_] * H_total / 2, py * Hc) for px, py in poly]
+                ribbon_letter(pts_l, stroke, mat, subname, cy=cy, extra=extra, stitch=stitch)
+            pen += ADV[ch_] * H_total + gap_t
+
+    def safety_pin(theta_c, z_c):
+        roff_p = ro_base + 0.02
+        pts_e = []
+        for k in range(22):
+            ph = 2 * math.pi * k / 22
+            pts_e.append((theta_c + (2.54 / r_mid) * math.cos(ph), z_c + 0.62 * math.sin(ph)))
+        parts.append(tube_sz(pts_e, 0.085, roff_p, 'gunmetal_steel', 'safety_pin', closed=True))
+        bar = [(theta_c + 2.05 / r_mid, z_c - 0.62), (theta_c + 2.05 / r_mid, z_c + 0.62)]
+        parts.append(tube_sz(bar, 0.085, roff_p, 'gunmetal_steel', 'safety_pin_bar'))
+
+    # ---- applique symbols (exact TOTAL sizes) ----
+    if symbol == 'MP' and not panel_mat:
+        text_ribbons('MP', 6.35, 1.27, symbol_mat, 'applique_mp', stitch=stitch_mat)
+    elif symbol == 'cross':
+        # one-piece red felt Geneva cross: overall 6.4cm (~63% of band, worn photos), arm 2.13cm
+        Ov, Aw = 3.2, 2.13
+        ribbon_letter([(0, -Ov), (0, Ov)], Aw, symbol_mat, 'applique_cross', stitch=None)
+        ribbon_letter([(-Ov, 0), (Ov, 0)], Aw, symbol_mat, 'applique_cross', extra=ro_base - 0.03, stitch=None)
+        if stitch_mat:
+            ha, hf, d_ = Aw / 2, Ov, 0.18
+            poly = [(-ha + d_, hf - d_), (ha - d_, hf - d_), (ha - d_, ha - d_), (hf - d_, ha - d_),
+                    (hf - d_, -ha + d_), (ha - d_, -ha + d_), (ha - d_, -hf + d_), (-ha + d_, -hf + d_),
+                    (-ha + d_, -ha + d_), (-hf + d_, -ha + d_), (-hf + d_, ha - d_), (-ha + d_, ha - d_),
+                    (-ha + d_, hf - d_)]
+            dense_p = []
+            for a_, b_ in zip(poly[:-1], poly[1:]):
+                seg_len = math.hypot(b_[0] - a_[0], b_[1] - a_[1])
+                nseg = max(1, int(math.ceil(seg_len / 0.45)))
+                for k in range(nseg):
+                    dense_p.append((a_[0] + (b_[0] - a_[0]) * k / nseg, a_[1] + (b_[1] - a_[1]) * k / nseg))
+            dense_p.append(poly[-1])
+            parts.extend(_stitch_dashes(dense_p, 0.0, ro_base - 0.03 + 0.14 - 0.035, stitch_mat, 'applique_cross_st'))
+    elif symbol == 'diamond':
+        loop_d = [(0, 2.54), (2.05, 0), (0, -2.54), (-2.05, 0), (0, 2.54)]
+        ribbon_letter(loop_d, 0.50, symbol_mat, 'applique_diamond', cy=8.0)
+        if symbol2_mat:
+            P_dc, U_dc = disc_part(surfP(theta_out, -8.0, ro_base + 0.03), radial(theta_out), u, 0.85, 0.18, n=18)
+            parts.append((symbol2_mat, 'applique_disc', P_dc, U_dc))
+            text_ribbons('GUIDE', 2.9, 0.52, symbol2_mat, 'applique_text', cy=3.2)
+    if panel_mat:
+        parts.extend(panel_patch(theta_out, 4.10 / r_mid, 4.8, ro_base - 0.04, panel_mat, 'id_panel'))
+        if symbol == 'MP':
+            text_ribbons('MP', 3.33, 0.62, symbol_mat, 'applique_mp', extra=ro_base + 0.11, stitch=None)
+
+    # ---- closure at inner-back side + optional back seam ----
+    theta_cl = theta_out - right_sign * 2.65
+    if seam_back:
+        pts_seam = [(theta_cl, -0.5 * width_cm + 0.9), (theta_cl, 0.0), (theta_cl, 0.5 * width_cm - 0.9)]
+        parts.append(ribbon_sz(pts_seam, 0.34, ro_base - 0.03, 0.09, 'thread_grey', 'back_seam'))
+    if closure == 'velcro':
+        parts.extend(panel_patch(theta_cl, 0.52, width_cm - 2.6, ro_base - 0.04, 'neoprene_dark', 'closure_velcro'))
+        parts.extend(panel_patch(theta_cl + right_sign * 0.72, 0.40, 3.4, ro_base + 0.12, 'neoprene_dark', 'closure_tongue'))
+    elif closure == 'velcro2':
+        for zc_ in (-0.24 * width_cm, 0.24 * width_cm):
+            parts.extend(panel_patch(theta_cl, 0.55, 0.34 * width_cm, ro_base - 0.04, 'neoprene_dark', 'closure_velcro', z_c=zc_))
+            parts.extend(panel_patch(theta_cl + right_sign * 0.78, 0.42, 2.4, ro_base + 0.12, 'neoprene_dark', 'closure_tongue', z_c=zc_))
+    elif closure == 'snaps':
+        for zf_ in (-0.34, -0.11, 0.11, 0.34):
+            P_sn, U_sn = disc_part(surfP(theta_cl, zf_ * width_cm, ro_base + 0.08), radial(theta_cl), u, 0.72, 0.20, n=16)
             parts.append(('gunmetal_steel', 'closure_snap', P_sn, U_sn))
     if safety_pins:
         for zi in (-2.4, 2.4)[:safety_pins]:
