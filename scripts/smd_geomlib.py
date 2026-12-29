@@ -311,9 +311,117 @@ def point_to_mesh_signed_dist(pts, tris):
 
 
 @njit(cache=False)
+def closest_tri_bary(pts, tris):
+    """Closest point on mesh per point + winning triangle index + barycentric coords."""
+    n_pts = pts.shape[0]; n_tris = tris.shape[0]
+    Q = np.empty((n_pts, 3), dtype=np.float64)
+    TID = np.empty(n_pts, dtype=np.int64)
+    BAR = np.empty((n_pts, 3), dtype=np.float64)
+    for i in range(n_pts):
+        px, py, pz = pts[i, 0], pts[i, 1], pts[i, 2]
+        best_d2 = 1e18; best_j = 0
+        bq0 = bq1 = bq2 = 0.0; bb0, bb1, bb2 = 1.0, 0.0, 0.0
+        for j in range(n_tris):
+            ax, ay, az = tris[j, 0, 0], tris[j, 0, 1], tris[j, 0, 2]
+            bx, by, bz = tris[j, 1, 0], tris[j, 1, 1], tris[j, 1, 2]
+            cx, cy, cz = tris[j, 2, 0], tris[j, 2, 1], tris[j, 2, 2]
+            abx, aby, abz = bx - ax, by - ay, bz - az
+            acx, acy, acz = cx - ax, cy - ay, cz - az
+            apx, apy, apz = px - ax, py - ay, pz - az
+            d1 = abx * apx + aby * apy + abz * apz
+            d2 = acx * apx + acy * apy + acz * apz
+            if d1 <= 0.0 and d2 <= 0.0:
+                qx, qy, qz = ax, ay, az; w0, w1, w2 = 1.0, 0.0, 0.0
+            else:
+                bpx, bpy, bpz = px - bx, py - by, pz - bz
+                d3 = abx * bpx + aby * bpy + abz * bpz
+                d4 = acx * bpx + acy * bpy + acz * bpz
+                if d3 >= 0.0 and d4 <= d3:
+                    qx, qy, qz = bx, by, bz; w0, w1, w2 = 0.0, 1.0, 0.0
+                else:
+                    vc = d1 * d4 - d3 * d2
+                    if vc <= 0.0 and d1 >= 0.0 and d3 <= 0.0:
+                        v = d1 / (d1 - d3)
+                        qx, qy, qz = ax + v * abx, ay + v * aby, az + v * abz; w0, w1, w2 = 1.0 - v, v, 0.0
+                    else:
+                        cpx, cpy, cpz = px - cx, py - cy, pz - cz
+                        d5 = abx * cpx + aby * cpy + abz * cpz
+                        d6 = acx * cpx + acy * cpy + acz * cpz
+                        if d6 >= 0.0 and d5 <= d6:
+                            qx, qy, qz = cx, cy, cz; w0, w1, w2 = 0.0, 0.0, 1.0
+                        else:
+                            vb = d5 * d2 - d1 * d6
+                            if vb <= 0.0 and d2 >= 0.0 and d6 <= 0.0:
+                                w = d2 / (d2 - d6)
+                                qx, qy, qz = ax + w * acx, ay + w * acy, az + w * acz; w0, w1, w2 = 1.0 - w, 0.0, w
+                            else:
+                                va = d3 * d6 - d5 * d4
+                                if va <= 0.0 and (d4 - d3) >= 0.0 and (d5 - d6) >= 0.0:
+                                    w = (d4 - d3) / ((d4 - d3) + (d5 - d6))
+                                    qx, qy, qz = bx + w * (cx - bx), by + w * (cy - by), bz + w * (cz - bz); w0, w1, w2 = 0.0, 1.0 - w, w
+                                else:
+                                    denom = 1.0 / (va + vb + vc)
+                                    v = vb * denom; w = vc * denom
+                                    qx, qy, qz = ax + abx * v + acx * w, ay + aby * v + acy * w, az + abz * v + acz * w; w0, w1, w2 = 1.0 - v - w, v, w
+            dx, dy, dz = px - qx, py - qy, pz - qz
+            d2_val = dx * dx + dy * dy + dz * dz
+            if d2_val < best_d2:
+                best_d2 = d2_val; best_j = j
+                bq0, bq1, bq2 = qx, qy, qz; bb0, bb1, bb2 = w0, w1, w2
+        Q[i, 0], Q[i, 1], Q[i, 2] = bq0, bq1, bq2
+        TID[i] = best_j
+        BAR[i, 0], BAR[i, 1], BAR[i, 2] = bb0, bb1, bb2
+    return Q, TID, BAR
+
+
+def _vertex_pseudonormals(tris):
+    """Angle-weighted welded vertex normals per triangle corner, shape (T,3,3),
+    following the outward orientation of `tris`."""
+    T = tris.shape[0]
+    fn = np.cross(tris[:, 1] - tris[:, 0], tris[:, 2] - tris[:, 0])
+    fl = np.linalg.norm(fn, axis=1, keepdims=True); fl[fl < 1e-12] = 1e12
+    fn = fn / fl
+    A, B, C = tris[:, 0], tris[:, 1], tris[:, 2]
+    def _ang(u, v):
+        cc = np.einsum('ij,ij->i', u, v) / np.maximum(np.linalg.norm(u, axis=1) * np.linalg.norm(v, axis=1), 1e-12)
+        return np.arccos(np.clip(cc, -1.0, 1.0))
+    wts = np.stack([_ang(B - A, C - A), _ang(C - B, A - B), _ang(A - C, B - C)], axis=1).reshape(-1)
+    V = tris.reshape(-1, 3)
+    _, inv = np.unique(np.round(V * 200.0).astype(np.int64), axis=0, return_inverse=True)
+    acc = np.zeros((int(inv.max()) + 1, 3))
+    np.add.at(acc, inv, np.repeat(fn, 3, axis=0) * wts[:, None])
+    acc /= np.maximum(np.linalg.norm(acc, axis=1, keepdims=True), 1e-12)
+    return acc[inv].reshape(T, 3, 3)
+
+
+@njit(cache=False)
 def point_to_mesh_unsigned_dist(pts, tris):
     """Exact unsigned Euclidean distance (cm) from pts to mesh triangles."""
     return np.abs(point_to_mesh_signed_dist(pts, tris))
+
+
+def _ray_parity_inside(pts, tris):
+    """Inside/outside test by +X ray crossing parity (Moeller-Trumbore, chunked).
+    Robust where nearest-face-normal signs fail (pelvis crest, shoulder ridge):
+    odd crossings = inside."""
+    pts = np.asarray(pts, dtype=np.float64)
+    A = tris[:, 0]; B = tris[:, 1]; C = tris[:, 2]
+    e1 = B - A; e2 = C - A
+    pvec = np.cross(np.array([1.0, 0.0, 0.0]), e2)
+    det = np.einsum('ij,ij->i', e1, pvec)
+    ok = np.abs(det) > 1e-12
+    inv = np.zeros_like(det); inv[ok] = 1.0 / det[ok]
+    out = np.zeros(len(pts), dtype=bool)
+    for s0 in range(0, len(pts), 32):
+        P = pts[s0:s0 + 32]
+        tvec = P[:, None, :] - A[None, :, :]
+        u = np.einsum('ntj,tj->nt', tvec, pvec) * inv[None, :]
+        qvec = np.cross(tvec, e1[None, :, :])
+        v = qvec[:, :, 0] * inv[None, :]
+        t = np.einsum('ntj,tj->nt', qvec, e2) * inv[None, :]
+        hit = ok[None, :] & (u >= -1e-9) & (v >= -1e-9) & (u + v <= 1.0 + 1e-9) & (t > 1e-7)
+        out[s0:s0 + 32] = (hit.sum(axis=1) % 2) == 1
+    return out
 
 
 class BodySurface:
@@ -615,12 +723,20 @@ class BodySurface:
                 zq = round(pz)
                 if zq not in z_cache:
                     # Ensure arm exclusion scales down at chest level (z > 115 -> |x| <= 21.5)
-                    tr_use = t_tris if pz <= 115.0 else self.tris_all[(ctrs[:, 2] >= 45.0) & (np.abs(ctrs[:, 0]) <= 23.0)]
+                    if pz <= 115.0:
+                        tr_use = t_tris
+                    elif pz <= 142.0:
+                        tr_use = self.tris_all[(ctrs[:, 2] >= 45.0) & (np.abs(ctrs[:, 0]) <= 23.0)]
+                    else:
+                        # Shoulder/neck heights (suspenders over the shoulder ridge): exclude
+                        # hanging A-pose arms and the head above the neck so the radial
+                        # envelope measures the trapezius/shoulder surface, not arm/head cuts.
+                        tr_use = self.tris_all[(ctrs[:, 2] >= 45.0) & (ctrs[:, 2] <= 162.0) & (np.abs(ctrs[:, 0]) <= 15.5)]
                     segs = slice_tris_plane(tr_use, np.array([0.0, 0.0, float(zq)]), np.array([0.0, 0.0, 1.0]))
                     if len(segs) >= 3:
                         p2 = segs[:, :, :2].reshape(-1, 2)
                         # Filter to torso core around x=0
-                        p2 = p2[np.abs(p2[:, 0]) <= 22.5]
+                        p2 = p2[np.abs(p2[:, 0]) <= (22.5 if pz <= 142.0 else 16.0)]
                         if len(p2) >= 3:
                             cx = 0.5 * (p2[:, 0].min() + p2[:, 0].max())
                             cy = 0.5 * (p2[:, 1].min() + p2[:, 1].max())
@@ -696,7 +812,15 @@ class BodySurface:
                     out[i] = ud_all[i]
             return out
         else:
-            return point_to_mesh_signed_dist(pts, self.tris_all)
+            # Exact unsigned distance + pseudonormal sign at the closest point
+            # (interpolated angle-weighted vertex normals): robust at pelvis crest
+            # and shoulder ridge where single-face signs fail.
+            _q, _tidx, _bary = closest_tri_bary(pts, self.tris_all)
+            _VN = _vertex_pseudonormals(self.tris_all)
+            _pn = np.einsum('ni,nij->nj', _bary, _VN[_tidx])
+            _pn /= np.maximum(np.linalg.norm(_pn, axis=1, keepdims=True), 1e-12)
+            _sgn = np.einsum('ij,ij->i', pts - _q, _pn) >= 0
+            return np.where(_sgn, ud_all, -ud_all)
 
     def bone_palette(self):
         return {n for n, _ in self.nodes.values()}
@@ -3728,6 +3852,308 @@ def field_knife_in_sheath_v11(center, yaw_rad=0.0, cant_rad=0.0, lean_rad=0.0, d
     parts = parts + [(sn, P @ R.T + center[None, None, :], U) for sn, P, U in extra]
     return parts
 
+
+def mesh_closest_point(tris, p):
+    a, b, c = tris[:, 0], tris[:, 1], tris[:, 2]
+    ab, ac = b - a, c - a
+    ap = p - a
+    d1 = np.einsum('ij,ij->i', ab, ap); d2 = np.einsum('ij,ij->i', ac, ap)
+    # plane projection
+    n = np.cross(ab, ac); nl = np.linalg.norm(n, axis=1); nl[nl < 1e-12] = 1e12
+    n = n / nl[:, None]
+    q_plane = p - np.einsum('ij,ij->i', n, ap)[:, None] * n
+    aq = q_plane - a
+    uu = np.einsum('ij,ij->i', ab, ab); vv = np.einsum('ij,ij->i', ac, ac); uv = np.einsum('ij,ij->i', ab, ac)
+    w0 = np.einsum('ij,ij->i', aq, ab); w1 = np.einsum('ij,ij->i', aq, ac)
+    den = uv * uv - uu * vv; den[np.abs(den) < 1e-12] = 1e12
+    s = (uv * w1 - vv * w0) / den; t = (uv * w0 - uu * w1) / den
+    inside = (s >= 0) & (t >= 0) & (s + t <= 1)
+    def seg(p1, p2):
+        e = p2 - p1; tt = np.clip(np.einsum('ij,ij->i', p - p1, e) / np.maximum(np.einsum('ij,ij->i', e, e), 1e-12), 0, 1)
+        return p1 + tt[:, None] * e
+    cands = [seg(a, b), seg(b, c), seg(c, a)]
+    best = None; bestd = None
+    for q in cands:
+        d = np.linalg.norm(q - p, axis=1)
+        if best is None: best, bestd = q, d
+        else:
+            m = d < bestd; best[m] = q[m]; bestd[m] = d[m]
+    dpl = np.linalg.norm(q_plane - p, axis=1)
+    use_pl = inside & (dpl <= bestd)
+    best[use_pl] = q_plane[use_pl]
+    i = int(np.argmin(np.where(use_pl, dpl, bestd)))
+    return best[i]
+
+def mesh_closest_point_full(tris, p):
+    """Closest point on mesh + index of the winning triangle (for its face normal)."""
+    a, b, c = tris[:, 0], tris[:, 1], tris[:, 2]
+    ab, ac = b - a, c - a
+    ap = p - a
+    n = np.cross(ab, ac); nl = np.linalg.norm(n, axis=1); nl[nl < 1e-12] = 1e12
+    n = n / nl[:, None]
+    q_plane = p - np.einsum('ij,ij->i', n, ap)[:, None] * n
+    aq = q_plane - a
+    uu = np.einsum('ij,ij->i', ab, ab); vv = np.einsum('ij,ij->i', ac, ac); uv = np.einsum('ij,ij->i', ab, ac)
+    w0 = np.einsum('ij,ij->i', aq, ab); w1 = np.einsum('ij,ij->i', aq, ac)
+    den = uv * uv - uu * vv; den[np.abs(den) < 1e-12] = 1e12
+    ss = (uv * w1 - vv * w0) / den; tt = (uv * w0 - uu * w1) / den
+    inside = (ss >= 0) & (tt >= 0) & (ss + tt <= 1)
+    def seg(p1, p2):
+        e = p2 - p1; tq = np.clip(np.einsum('ij,ij->i', p - p1, e) / np.maximum(np.einsum('ij,ij->i', e, e), 1e-12), 0, 1)
+        return p1 + tq[:, None] * e
+    cand = [seg(a, b), seg(b, c), seg(c, a), q_plane]
+    D = np.stack([np.linalg.norm(q - p, axis=1) for q in cand], axis=1)
+    D[~inside, 3] = np.inf
+    flat = int(np.argmin(D)); ti, ci = divmod(flat, 4)
+    return cand[ci][ti], ti
+
+
+def _catmull_rom(ctrl, per=3):
+    P = [ctrl[0]] + list(ctrl) + [ctrl[-1]]
+    out = []
+    for i in range(1, len(P) - 2):
+        p0, p1, p2, p3 = P[i - 1], P[i], P[i + 1], P[i + 2]
+        for j in range(per):
+            t = j / per; t2, t3 = t * t, t * t * t
+            out.append(0.5 * ((2 * p1) + (-p0 + p2) * t + (2 * p0 - 5 * p1 + 4 * p2 - p3) * t2 + (-p0 + 3 * p1 - 3 * p2 + p3) * t3))
+    out.append(ctrl[-1].copy())
+    return out
+
+def _susp_ring_pt(bod, z, x_tgt, front):
+    sl = bod.slice_torso_z(float(z), n_ang=160)
+    P2 = sl['pts2d']; ct = sl['ctr_xy']
+    m = (P2[:, 1] < ct[1]) if front else (P2[:, 1] > ct[1])
+    idx = np.where(m)[0]
+    j = idx[np.argmin(np.abs(P2[idx, 0] - x_tgt))]
+    return np.array([P2[j, 0], P2[j, 1], float(z)]), ct
+
+def _smoothstep01(u):
+    u = np.clip(u, 0, 1); return u * u * (3 - 2 * u)
+
+def _susp_ribbon_var(centers, Wv, Nv, widths, thicks, snap_tris=None, snap_gaps=None):
+    rings = []
+    for i in range(len(centers)):
+        hw, ht = widths[i] * 0.5, thicks[i] * 0.5
+        cr = min(ht * 0.85, hw * 0.40)
+        s2 = _round_rect_2d(hw, ht, cr, n_corner=2)
+        ring = centers[i] + s2[:, 0:1] * Wv[i] + s2[:, 1:2] * Nv[i]
+        if snap_tris is not None:
+            for jv in range(len(ring)):
+                q, ti = mesh_closest_point_full(snap_tris, ring[jv] - Nv[i] * 0.9)
+                if np.linalg.norm(q - ring[jv]) < 3.0:
+                    fv = snap_tris[ti]
+                    nq = np.cross(fv[1] - fv[0], fv[2] - fv[0])
+                    nq = nq / max(np.linalg.norm(nq), 1e-12)
+                    ring[jv] = q + nq * (snap_gaps[i] + (s2[jv, 1] + ht))
+        rings.append(ring)
+    arc = np.concatenate([[0], np.cumsum(np.linalg.norm(np.diff(centers, axis=0), axis=1))])
+    arcn = 0.03 + 0.94 * arc / max(float(arc[-1]), 1e-9)  # cap centres take v=0/1 (non-degenerate cap UVs)
+    M = len(rings[0]); trisP = []; trisU = []
+    for i in range(len(rings) - 1):
+        for j in range(M):
+            j2 = (j + 1) % M
+            a, b = rings[i][j], rings[i][j2]; c, d = rings[i + 1][j2], rings[i + 1][j]
+            trisP += [a, b, c, a, c, d]
+            ua, ub, uc, ud = (j / M, arcn[i]), ((j + 1) % M / M, arcn[i]), ((j + 1) % M / M, arcn[i + 1]), (j / M, arcn[i + 1])
+            trisU += [ua, ub, uc, ua, uc, ud]
+    for ri, flip in ((0, False), (len(rings) - 1, True)):
+        cen = rings[ri].mean(axis=0); v = arcn[ri]
+        for j in range(M):
+            j2 = (j + 1) % M
+            if flip: trisP += [cen, rings[ri][j], rings[ri][j2]]
+            else: trisP += [cen, rings[ri][j2], rings[ri][j]]
+            cu = (0.5, 0.0 if ri == 0 else 1.0)
+            trisU += [cu, (j / M, v), ((j + 1) % M / M, v)] if not flip else [cu, ((j + 1) % M / M, v), (j / M, v)]
+    P = np.array(trisP, dtype=np.float64).reshape(-1, 3, 3); U = np.array(trisU, dtype=np.float64).reshape(-1, 3, 2)
+    vol = float(np.einsum('ij,ij->i', P[:, 0], np.cross(P[:, 1], P[:, 2])).sum() / 6.0)
+    if vol < 0:
+        P = P[:, [0, 2, 1]]; U = U[:, [0, 2, 1]]
+    return P, U
+
+def _susp_strap_parts(bod, side, side_name, belt_gap, over):
+    _env = bod.slice_torso_z_band(100.5, 108.5, n_z=5, n_ang=160)
+    _env_ctr = _env['ctr_xy']; _env_r = _env['r']
+    def _env_at(th):
+        u = (th % (2.0 * math.pi)) / (2.0 * math.pi) * len(_env_r)
+        i0 = int(u) % len(_env_r); f = u - int(u)
+        return float(_env_r[i0] * (1 - f) + _env_r[(i0 + 1) % len(_env_r)] * f)
+    def _extra_at(p3):
+        dxy = p3[:2] - _env_ctr
+        return max(_env_at(math.atan2(dxy[1], dxy[0])) - float(np.linalg.norm(dxy)), 0.0)
+    def _zs(z0, z1, step_dir):
+        zs = []; z = float(z0)
+        while (z <= z1 + 1e-9) if step_dir > 0 else (z >= z1 - 1e-9):
+            zs.append(round(z, 3))
+            z += step_dir * (1.15 if (z < 112.0 or z > 134.0) else 2.3)
+        return zs
+    # Apex probe first (highest shoulder-ridge vertex near the strap line); front/back
+    # ring stations then follow torso slices over the trapezius slope up to apex-2cm, so
+    # only the short crest segment needs interpolation+projection (guesses <1cm off-surface).
+    V = bod.tris_all.reshape(-1, 3)
+    m = (np.sign(V[:, 0]) == side) & (np.abs(V[:, 0]) > 9.0) & (np.abs(V[:, 0]) < 15.0) & (V[:, 2] > 143) & (V[:, 2] < 160) & (np.abs(V[:, 1]) < 11)
+    apex = V[m][np.argmax(V[m][:, 2])].copy()
+    z_top = float(apex[2] - 2.0)
+    pts, cts = [], []
+    for z in _zs(104.5, z_top, +1):
+        if z <= 139.0:
+            xt = side * 9.2
+        else:
+            xt = side * 9.2 + (float(apex[0]) - side * 9.2) * _smoothstep01((z - 139.0) / max(z_top - 139.0, 1.0))
+        p, ct = _susp_ring_pt(bod, float(z), xt, True); pts.append(p); cts.append(ct)
+    F = pts[-1].copy(); ctF = cts[-1]
+    Bk, ctB = _susp_ring_pt(bod, z_top, float(apex[0]), False)
+    for fr in (0.34, 0.67):
+        pts.append(F + (apex - F) * fr + np.array([0, 0, 0.25])); cts.append(ctF)
+    pts.append(apex.copy()); cts.append(ctF)
+    for fr in (0.67, 0.34):
+        pts.append(Bk + (apex - Bk) * fr + np.array([0, 0, 0.25])); cts.append(ctB)
+    pts.append(Bk); cts.append(ctB)
+    for z in _zs(z_top - 1.15, 104.5, -1):
+        if z > 139.0:
+            xt = float(apex[0]) + (side * 11.0 - float(apex[0])) * (1.0 - _smoothstep01((z - 139.0) / max(z_top - 139.0, 1.0)))
+        else:
+            xt = side * (11.0 - (139.0 - float(z)) * (22.2 / 34.5))
+        p, ct = _susp_ring_pt(bod, float(z), xt, False); pts.append(p); cts.append(ct)
+    S = np.array(pts); CT = np.array(cts)
+    # light smoothing, then re-project every station onto the mesh
+    S1 = S.copy()
+    _sm = S[:, 2] <= 137.0
+    S1[1:-1] = np.where(_sm[1:-1, None], 0.25 * S[:-2] + 0.5 * S[1:-1] + 0.25 * S[2:], S[1:-1])
+    S = S1
+    for i in range(len(S)):
+        S[i] = mesh_closest_point(bod.tris_all, S[i])
+    # frames
+    T = np.gradient(S, axis=0); T /= np.maximum(np.linalg.norm(T, axis=1, keepdims=True), 1e-12)
+    radial = S[:, :2] - CT; radial = np.column_stack([radial, np.zeros(len(S))])
+    radial /= np.maximum(np.linalg.norm(radial, axis=1, keepdims=True), 1e-12)
+    s_blend = _smoothstep01((S[:, 2] - 140.0) / 9.0)
+    n_ref = radial * (1 - s_blend[:, None]) + np.array([0, 0, 1.0]) * s_blend[:, None]
+    W = np.cross(T, n_ref); W /= np.maximum(np.linalg.norm(W, axis=1, keepdims=True), 1e-12)
+    for i in range(1, len(W)):
+        if np.dot(W[i], W[i - 1]) < 0: W[i] = -W[i]
+    N = np.cross(W, T); N /= np.maximum(np.linalg.norm(N, axis=1, keepdims=True), 1e-12)
+    arc = np.concatenate([[0], np.cumsum(np.linalg.norm(np.diff(S, axis=0), axis=1))])
+    i_apex = int(np.argmin(np.linalg.norm(S - apex, axis=1)))
+    f_pad = _smoothstep01((11.0 - np.abs(arc - arc[i_apex])) / 3.0)
+    widths = 3.8 + 1.3 * f_pad; thicks = 0.34 + 0.28 * f_pad
+    # crossing bump for the over strap
+    back_mask = S[:, 2] < 139.0
+    back_idx = np.where(back_mask & (np.arange(len(S)) > i_apex))[0]
+    i_cross = int(back_idx[np.argmin(np.abs(S[back_idx, 0]))]) if len(back_idx) else i_apex
+    bump = 0.44 * np.exp(-((np.arange(len(S)) - i_cross) / 3.0) ** 2) if over else np.zeros(len(S))
+    u_belt = _smoothstep01((S[:, 2] - 106.0) / 7.0)
+    belt_off = belt_gap + 0.58 + thicks * 0.5
+    off = (1 - u_belt) * belt_off + u_belt * (0.34 + thicks * 0.5 + bump) + 0.62 * _smoothstep01((S[:, 2] - 136.0) / 8.0)
+    off = off + np.array([_extra_at(S[i]) for i in range(len(S))]) * (1 - u_belt)
+    C = S + N * off[:, None]
+    parts = []
+    P_r, U_r = _susp_ribbon_var(C, W, N, widths, thicks, snap_tris=bod.tris_all, snap_gaps=(off - thicks * 0.5))
+    parts.append((f'susp_strap_{side_name}', P_r, U_r))
+    # edge stitch rows
+    si = 0; arc_last = -10.0
+    buckle_idx = []
+    front_b = int(np.argmin(np.abs(S[:, 2] - 121.0)))
+    back_b_candidates = [i for i in range(i_apex + 1, len(S)) if S[i, 2] < 139.0]
+    back_b = int(back_b_candidates[int(np.argmin(np.abs(S[back_b_candidates, 2] - 132.0)))]) if back_b_candidates else front_b
+    buckle_idx = [front_b, back_b]
+    for i in range(len(S)):
+        if S[i, 2] < 108.5 or arc[i] - arc_last < 1.5: continue
+        if any(abs(i - bi) <= 2 for bi in buckle_idx): continue
+        arc_last = arc[i]
+        for sgn in (-1.0, 1.0):
+            ctr = C[i] + W[i] * (sgn * (widths[i] * 0.5 - 0.32)) + N[i] * (thicks[i] * 0.5 + 0.07 + 0.18 * _smoothstep01((S[i, 2] - 134.0) / 8.0))
+            P_d, U_d = micro_box(ctr, [0.66, 0.14, 0.10], [T[i], W[i], N[i]])
+            parts.append((f'susp_stitch_{side_name}{si}', P_d, U_d)); si += 1
+    # pad cross stitches
+    for pi in (i_apex - 2, i_apex, i_apex + 2):
+        if pi < 0 or pi >= len(S): continue
+        for dw in np.arange(-(widths[pi] * 0.5 - 0.45), widths[pi] * 0.5 - 0.44, 0.95):
+            ctr = C[pi] + W[pi] * float(dw) + N[pi] * (thicks[pi] * 0.5 + 0.03)
+            P_d, U_d = micro_box(ctr, [0.14, 0.62, 0.09], [T[pi], W[pi], N[pi]])
+            parts.append((f'susp_padstitch_{side_name}{si}', P_d, U_d)); si += 1
+    # slide buckles (front + back)
+    for bj, bi in enumerate(buckle_idx):
+        tag = f'susp_buckle{side_name}{bj}'
+        for sgn in (-1.0, 1.0):
+            ctr = C[bi] + W[bi] * (sgn * (widths[bi] * 0.5 + 0.28)) + N[bi] * 0.85
+            P_b, U_b = micro_box(ctr, [3.9, 0.50, 0.90], [T[bi], W[bi], N[bi]])
+            parts.append((tag + f'_s{int(sgn>0)}', P_b, U_b))
+        for sgn in (-1.0, 1.0):
+            ctr = C[bi] + T[bi] * (sgn * 2.15) + N[bi] * 0.85
+            P_b, U_b = micro_box(ctr, [0.50, widths[bi] + 0.95, 0.90], [T[bi], W[bi], N[bi]])
+            parts.append((tag + f'_e{int(sgn>0)}', P_b, U_b))
+        ctr = C[bi] + N[bi] * 0.85
+        P_b, U_b = micro_box(ctr, [0.45, widths[bi] + 0.45, 0.72], [T[bi], W[bi], N[bi]])
+        parts.append((tag + '_x', P_b, U_b))
+    # hooks at both ends
+    for end_tag, i in (('f', 0), ('b', len(S) - 1)):
+        ct = CT[i]
+        rad = np.array([S[i, 0] - ct[0], S[i, 1] - ct[1], 0.0]); rad /= max(np.linalg.norm(rad), 1e-12)
+        tang = np.array([-rad[1], rad[0], 0.0])
+        up = np.array([0, 0, 1.0])
+        nm = f'susp_hook{end_tag}{side_name}'
+        P_h, U_h = micro_box(C[i] + N[i] * 0.30 + T[i] * 0.4, [2.2, 1.9, 0.30], [T[i], W[i], N[i]])
+        parts.append((nm + 'plate', P_h, U_h))
+        P_p, U_p = disc_part(C[i] + N[i] * 0.42, W[i], T[i], 0.20, 2.3, n=10)
+        parts.append((nm + 'pin', P_p, U_p))
+        belt_out = belt_gap + 0.58
+        Ct_tip = S[i] + rad * (belt_out - 0.15 + _extra_at(S[i])); Ct_tip[2] = 107.05
+        P_t, U_t = micro_box(Ct_tip, [1.5, 1.7, 0.34], [-rad, tang, up])
+        parts.append((nm + 'tip', P_t, U_t))
+        Cc = Ct_tip + rad * 0.85 + np.array([0, 0, -0.85])
+        P_l, U_l = micro_box(Cc, [0.34, 1.7, 1.9], [rad, tang, up])
+        parts.append((nm + 'link', P_l, U_l))
+    az_f = math.degrees(math.atan2(S[0, 1] - CT[0, 1], S[0, 0] - CT[0, 0]))
+    az_b = math.degrees(math.atan2(S[-1, 1] - CT[-1, 1], S[-1, 0] - CT[-1, 0]))
+    # Final push-out (2 passes): lift any vertex lying <0.34 cm along its closest face
+    # normal (slope-break chord cutting / crease projections / grazing side verts) to
+    # exactly 0.34. Deterministic in position: coincident verts move identically.
+    _VN = _vertex_pseudonormals(bod.tris_all)
+    for _pass in range(2):
+        for _pi in range(len(parts)):
+            _sn, _P, _U = parts[_pi]
+            _V = _P.reshape(-1, 3)
+            _sd0 = point_to_mesh_signed_dist(_V, bod.tris_all)
+            _ud = np.abs(_sd0)
+            _cand = np.where((_sd0 < 0.42) & (_ud < 2.2))[0]
+            if len(_cand) == 0:
+                continue
+            _uniq, _inv = np.unique(_V[_cand], axis=0, return_inverse=True)
+            _fix = {}
+            for _ui in range(len(_uniq)):
+                _p = _uniq[_ui]
+                _q, _ti = mesh_closest_point_full(bod.tris_all, _p)
+                _fv = bod.tris_all[_ti]
+                _v0, _v1, _v2 = _fv[1] - _fv[0], _fv[2] - _fv[0], _q - _fv[0]
+                _d00 = float(np.dot(_v0, _v0)); _d01 = float(np.dot(_v0, _v1)); _d11 = float(np.dot(_v1, _v1))
+                _d20 = float(np.dot(_v2, _v0)); _d21 = float(np.dot(_v2, _v1))
+                _den = _d00 * _d11 - _d01 * _d01
+                if abs(_den) < 1e-12:
+                    continue
+                _bb = (_d11 * _d20 - _d01 * _d21) / _den; _bc = (_d00 * _d21 - _d01 * _d20) / _den
+                _pn = (1.0 - _bb - _bc) * _VN[_ti, 0] + _bb * _VN[_ti, 1] + _bc * _VN[_ti, 2]
+                _pn = _pn / max(np.linalg.norm(_pn), 1e-12)
+                _d = float(np.dot(_p - _q, _pn))
+                if _d < 0.42:
+                    _fix[_ui] = _p + _pn * min(0.42 - _d, 2.6)
+            if _fix:
+                _new = _V.copy()
+                for _ci, _ui in enumerate(_inv):
+                    if _ui in _fix:
+                        _new[_cand[_ci]] = _fix[_ui]
+                parts[_pi] = (_sn, _new.reshape(_P.shape), _U)
+    return parts
+
+
+def lc2_suspenders_v13(bod, belt_gap=0.88, detail=True):
+    """LC-2 suspenders (v13): two shoulder straps following torso slices + mesh projection over
+    the shoulder ridge; front ends hook the belt front (az ~-54/-126), back tails CROSS (X) and
+    hook belt back opposite sides (az ~+130/+50). Padded shoulder sections (width/thickness swell +
+    conforming underside snapped to the body mesh), edge stitching, slide buckles front+back,
+    hook plates/pins/tips over the belt band. belt_gap = belt builder gap for this body
+    (office 0.88 / field 1.03 / cross 0.80). Returns [(name, P, U)] in world cm on `bod`."""
+    return (_susp_strap_parts(bod, +1, 'L', belt_gap, False)
+            + _susp_strap_parts(bod, -1, 'R', belt_gap, True))
 
 def make_band_material(out_dir, name, base_rgb, stitch_rgb=(200, 195, 180), size=1024, seed=42,
                        weave_x=3.5, weave_y=14.0, stitch_strength=1.0, phong_exp=12, phong_boost=0.35):
