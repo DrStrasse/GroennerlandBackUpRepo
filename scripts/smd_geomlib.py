@@ -3141,9 +3141,12 @@ def cloth_armband_parts_v10(body, p0, p1, t_center, width_cm=10.16, peak_cm=0.0,
     ro_base = thick_cm  # extra offset of band outer surface
 
     def panel_patch(theta_c, half_arc_rad, height_cm, extra_base, mat, subname, z_c=0.0, thick_p=0.20):
-        ths = np.linspace(theta_c - half_arc_rad, theta_c + half_arc_rad, 13)
+        # v16: denser loft grid (25 theta x 7 z rings; was 13 x 3). The coarse panel top
+        # facet planes deviated from the true surfP surface by >0.05cm and poked through
+        # the seated applique letters on the D panel (visible macro steps in letter stems).
+        ths = np.linspace(theta_c - half_arc_rad, theta_c + half_arc_rad, 25)
         rings = []
-        for zz in (z_c - 0.5 * height_cm, z_c, z_c + 0.5 * height_cm):
+        for zz in np.linspace(z_c - 0.5 * height_cm, z_c + 0.5 * height_cm, 7):
             outer = np.array([surfP(t_, zz, extra_base + thick_p) for t_ in ths])
             inner = np.array([surfP(t_, zz, extra_base) for t_ in ths[::-1]])
             rings.append(np.vstack([outer, inner]))
@@ -3262,53 +3265,63 @@ def cloth_armband_parts_v10(body, p0, p1, t_center, width_cm=10.16, peak_cm=0.0,
 
     # ---- v14: single-mesh outline applique (union of stroke rectangles -> earcut -> extrude) ----
     def _glyph_polys(text, H_total, stroke, cy=0.0):
-        # v15: designed typographic outlines in unit space (height 1.0 incl. stroke),
+        # v15/v16: designed typographic outlines in unit space (height 1.0 incl. stroke),
         # scaled to the regulation TOTAL letter height. One clean ring per glyph
-        # (holes for P/D counters, C+spur union for G) — no stroke buffers/ribbon joins.
+        # (holes for P/D counters, C+spur+stem union for G) — no stroke buffers/ribbon joins.
+        # v16: concentric-arc counters/curves, uniform stroke; see DEFECTS_AND_FIXES_RU.md.
         from shapely.geometry import Polygon as _SP
         from shapely.ops import unary_union as _uu
         st = stroke / H_total
-        ADV15 = {'M': 0.80, 'P': 0.68, 'G': 0.74, 'U': 0.70, 'I': 0.30, 'D': 0.72, 'E': 0.62}
+        ADV16 = {'M': 0.80, 'P': 0.68, 'G': 0.74, 'U': 0.70, 'I': 0.30, 'D': 0.72, 'E': 0.62}
 
         def _arc(cx, cy_, rx, ry, a0, a1, n):
             return [(cx + rx * math.cos(math.radians(a0 + (a1 - a0) * k / n)),
                      cy_ + ry * math.sin(math.radians(a0 + (a1 - a0) * k / n))) for k in range(n + 1)]
 
         def _glyph_unit(ch_):
+            # v16 precision pass: uniform stroke st everywhere; concentric arcs for all
+            # counters/curves; P bowl = full ellipse half (no -58deg jog); U inner arc
+            # concentric with outer (v15 centre offset made bottom bar 0.23 vs st 0.17);
+            # G spur thickness = st centred on y=0 and overlapped into the ring (v15 spur
+            # floated disjoint), plus right vertical stem united with the ring terminal.
             if ch_ == 'M':
-                return _SP([(-0.36, -0.5), (-0.36, 0.5), (-0.36 + st, 0.5), (0, -0.06),
+                return _SP([(-0.36, -0.5), (-0.36, 0.5), (-0.36 + st, 0.5), (0, -0.04),
                             (0.36 - st, 0.5), (0.36, 0.5), (0.36, -0.5), (0.36 - st, -0.5),
-                            (0, -0.06 - 1.35 * st), (-0.36 + st, -0.5)])
+                            (0, -0.04 - 1.25 * st), (-0.36 + st, -0.5)])
             if ch_ == 'P':
-                _yt, _yb = 0.5 - st, -0.07 + st
-                _outer = [(-0.31, -0.5), (-0.31, 0.5), (0.01, 0.5)] + \
-                         _arc(0.01, 0.20, 0.30, 0.30, 90, -58, 6)[1:] + \
-                         [(0.08, -0.07), (-0.31 + st, -0.07), (-0.31 + st, -0.5)]
-                _hole = [(-0.31 + st, _yb), (-0.31 + st, _yt), (0.01, _yt)] + \
-                        _arc(0.01, 0.5 * (_yt + _yb), 0.30 - st - 0.02, 0.5 * (_yt - _yb), 90, -90, 5)[1:-1] + \
-                        [(0.01, _yb)]
+                _cx, _cyb, _rx, _ry = 0.01, 0.23, 0.30, 0.27  # bowl: top 0.50, bottom -0.04
+                _yt, _yb = _cyb + (_ry - st), _cyb - (_ry - st)
+                _outer = ([(-0.31, -0.5), (-0.31, 0.5), (_cx, 0.5)]
+                          + _arc(_cx, _cyb, _rx, _ry, 90, -90, 9)[1:]
+                          + [(-0.31 + st, -0.04), (-0.31 + st, -0.5)])
+                _hole = ([(-0.31 + st, _yb), (-0.31 + st, _yt), (_cx, _yt)]
+                         + _arc(_cx, _cyb, _rx - st, _ry - st, 90, -90, 7)[1:-1]
+                         + [(_cx, _yb)])
                 return _SP(_outer, [_hole])
             if ch_ == 'U':
-                _ring = [(-0.31, 0.5), (-0.31, -0.22)] + _arc(0, -0.22, 0.31, 0.28, 180, 360, 7)[1:] + \
-                        [(0.31, 0.5), (0.31 - st, 0.5), (0.31 - st, -0.16)] + \
-                        _arc(0, -0.16, 0.31 - st, 0.28 - st, 0, -180, 6)[1:] + [(-0.31 + st, 0.5)]
+                _ring = ([(-0.31, 0.5), (-0.31, -0.20)]
+                         + _arc(0, -0.20, 0.31, 0.30, 180, 360, 9)[1:]
+                         + [(0.31, 0.5), (0.31 - st, 0.5), (0.31 - st, -0.20)]
+                         + _arc(0, -0.20, 0.31 - st, 0.30 - st, 0, -180, 7)[1:]
+                         + [(-0.31 + st, 0.5)])
                 return _SP(_ring)
             if ch_ == 'D':
-                _outer = [(-0.33, -0.5), (-0.33, 0.5), (-0.02, 0.5)] + \
-                         _arc(-0.02, 0, 0.35, 0.5, 90, -90, 8)[1:]
-                _hole = [(-0.33 + st, -0.5 + st), (-0.33 + st, 0.5 - st), (-0.02, 0.5 - st)] + \
-                        _arc(-0.02, 0, 0.35 - st, 0.5 - st, 90, -90, 7)[1:-1] + [(-0.02, -0.5 + st)]
+                _outer = ([(-0.33, -0.5), (-0.33, 0.5), (-0.02, 0.5)]
+                          + _arc(-0.02, 0, 0.35, 0.5, 90, -90, 10)[1:])
+                _hole = ([(-0.33 + st, -0.5 + st), (-0.33 + st, 0.5 - st), (-0.02, 0.5 - st)]
+                         + _arc(-0.02, 0, 0.35 - st, 0.5 - st, 90, -90, 9)[1:-1]
+                         + [(-0.02, -0.5 + st)])
                 return _SP(_outer, [_hole])
             if ch_ == 'G':
-                _cring = _SP(_arc(0.02, 0, 0.32, 0.5, 55, 305, 14) +
-                             _arc(0.02, 0, 0.32 - st, 0.5 - st, 305, 55, 14))
-                _spur = _SP([(-0.04, -0.05), (0.34, -0.05), (0.34, 0.13), (-0.04, 0.13)])
-                return _uu([_cring, _spur])
+                _cring = _SP(_arc(0.0, 0, 0.33, 0.5, 52, 308, 18)
+                             + _arc(0.0, 0, 0.33 - st, 0.5 - st, 308, 52, 18))
+                _spur = _SP([(-0.19, -st / 2), (0.33, -st / 2), (0.33, st / 2), (-0.19, st / 2)])
+                _stem = _SP([(0.33 - st, -0.38), (0.33, -0.38), (0.33, st / 2), (0.33 - st, st / 2)])
+                return _uu([_cring, _spur, _stem])
             if ch_ == 'E':
-                _my = 0.02
                 return _SP([(-0.28, -0.5), (-0.28, 0.5), (0.28, 0.5), (0.28, 0.5 - st),
-                            (-0.28 + st, 0.5 - st), (-0.28 + st, _my + st / 2), (0.16, _my + st / 2),
-                            (0.16, _my - st / 2), (-0.28 + st, _my - st / 2), (-0.28 + st, -0.5 + st),
+                            (-0.28 + st, 0.5 - st), (-0.28 + st, st / 2), (0.15, st / 2),
+                            (0.15, -st / 2), (-0.28 + st, -st / 2), (-0.28 + st, -0.5 + st),
                             (0.28, -0.5 + st), (0.28, -0.5)])
             if ch_ == 'I':
                 _hw = max(st, 0.18) / 2
@@ -3316,12 +3329,12 @@ def cloth_armband_parts_v10(body, p0, p1, t_center, width_cm=10.16, peak_cm=0.0,
             raise KeyError(ch_)
 
         gap_t = 0.16 * H_total
-        total_w = sum(ADV15[ch_] * H_total for ch_ in text) + gap_t * (len(text) - 1)
+        total_w = sum(ADV16[ch_] * H_total for ch_ in text) + gap_t * (len(text) - 1)
         pen = -total_w / 2
         out_polys = []
         for ch_ in text:
             _gu = _glyph_unit(ch_)
-            _cx = pen + ADV15[ch_] * H_total / 2
+            _cx = pen + ADV16[ch_] * H_total / 2
             def _scale(pts, _cx=_cx):
                 return [(_cx + _x * H_total, _y * H_total + cy) for _x, _y in pts]
             _geoms = [_gu] if _gu.geom_type == 'Polygon' else list(_gu.geoms)
@@ -3331,7 +3344,7 @@ def cloth_armband_parts_v10(body, p0, p1, t_center, width_cm=10.16, peak_cm=0.0,
                 _holes = [_scale(list(_r.coords[:-1])) for _r in _g.interiors]
                 _parts.append(_SP(_ext, _holes))
             out_polys.append(_uu(_parts) if len(_parts) > 1 else _parts[0])
-            pen += ADV15[ch_] * H_total + gap_t
+            pen += ADV16[ch_] * H_total + gap_t
         return out_polys
 
     def _applique_solid(poly_, extra_base, thick_r, mat_, subname):
@@ -3346,6 +3359,24 @@ def cloth_armband_parts_v10(body, p0, p1, t_center, width_cm=10.16, peak_cm=0.0,
                 _rings.append([(float(x_), float(y_)) for x_, y_ in _ri.coords[:-1]])
             _rings = [[_p for _i, _p in enumerate(_r) if _i == 0 or math.hypot(_p[0] - _r[_i - 1][0], _p[1] - _r[_i - 1][1]) > 0.02] for _r in _rings]
             _rings = [_r for _r in _rings if len(_r) >= 3 and math.hypot(_r[-1][0] - _r[0][0], _r[-1][1] - _r[0][1]) > 0.02]
+            # v16: drop collinear ring points BEFORE earcut. mapbox_earcut silently merges
+            # collinear boundary runs (drops the middle vertex); walls are built from _loops,
+            # so a merged earcut edge vs split loop edges subdivided to different vertices
+            # along the same line -> 96 unmatched edges (G stem/spur junction, QA nm=96).
+            def _decollinear(_r_):
+                _out_, _n_ = [], len(_r_)
+                for _i_ in range(_n_):
+                    _a_ = _r_[_i_ - 1]; _b_ = _r_[_i_]; _c_ = _r_[(_i_ + 1) % _n_]
+                    _ux, _uy = _b_[0] - _a_[0], _b_[1] - _a_[1]
+                    _vx, _vy = _c_[0] - _b_[0], _c_[1] - _b_[1]
+                    _lu, _lv = math.hypot(_ux, _uy), math.hypot(_vx, _vy)
+                    if _lu > 1e-12 and _lv > 1e-12 and abs(_ux * _vy - _uy * _vx) / (_lu * _lv) < 1e-7 \
+                            and (_ux * _vx + _uy * _vy) / (_lu * _lv) > 0:
+                        continue
+                    _out_.append(_b_)
+                return _out_
+            _rings = [_decollinear(_r) for _r in _rings]
+            _rings = [_r for _r in _rings if len(_r) >= 3]
             if not _rings:
                 continue
             _V2, _ring_ends, _loops = [], [], []
