@@ -153,8 +153,8 @@ def build_tactical_belt_v3(body: G.BodySurface, z_center=104.0, gap_cm=0.52, bel
         w_loop = 1.45  # keeper strap width along belt tangent
         for a_l in th_l:
             # Loop in (Z, radial) plane
-            dz = (0.5 * belt_w_cm + 0.24) * math.cos(a_l)
-            dr = (0.5 * thick + 0.22) * math.sin(a_l)
+            dz = (0.5 * belt_w_cm + 0.11) * math.cos(a_l)  # v14: keeper loop inner face kisses strap edge (was 0.13 float)
+            dr = (0.5 * thick + 0.08) * math.sin(a_l)  # v14: keeper loop inner face 0.02 off strap face
             pos_l = p_k + dz * np.array([0.0, 0.0, 1.0]) + dr * u_rad
             n_l = (math.cos(a_l) / (0.5 * belt_w_cm + 0.24)) * np.array([0.0, 0.0, 1.0]) + (math.sin(a_l) / (0.5 * thick + 0.22)) * u_rad
             n_l /= np.linalg.norm(n_l)
@@ -180,7 +180,7 @@ def build_tactical_belt_v3(body: G.BodySurface, z_center=104.0, gap_cm=0.52, bel
 
     # Metal hardware sub-builder: double-prong military buckle + 5 metal eyelets + metal tip cap!
     b_steel = G.MeshBuilder('tactical_belt_v3_hw', 'gunmetal_steel')
-    p_bk, u_bk = belt_pt(ang_f, extra_r=0.5 * thick + 0.52)
+    p_bk, u_bk = belt_pt(ang_f, extra_r=0.5 * thick + 0.38)  # v14: buckle frame back kisses strap outer face
     # Buckle oriented STRICTLY tangent to belt front (local X=along belt tangent, Y=outward normal -Y, Z=up)
     u_tan_bk = np.array([-math.sin(ang_f), math.cos(ang_f), 0.0])
     R_bk = np.column_stack([u_tan_bk, u_bk, np.array([0.0, 0.0, 1.0])])
@@ -190,12 +190,12 @@ def build_tactical_belt_v3(body: G.BodySurface, z_center=104.0, gap_cm=0.52, bel
     # 5 metal eyelet grommets along belt tongue!
     for k_e in range(5):
         a_e = ang_f + 0.13 + k_e * 0.072
-        p_e, u_r = belt_pt(a_e, extra_r=0.5 * thick + 0.52)
+        p_e, u_r = belt_pt(a_e, extra_r=0.5 * thick + 0.35)  # v14: eyelets embedded 0.06 into tongue (were floating 0.11)
         # Small crisp beveled metal grommet
         P_e, U_e = G.beveled_box(p_e, [0.55, 0.22, 0.65], bevel=0.07, rot_R=np.column_stack([np.array([-math.sin(a_e), math.cos(a_e), 0.0]), u_r, np.array([0.0, 0.0, 1.0])]), n_corner=2)
         b_steel.add_solid(P_e, U_e, bone='ValveBiped.Bip01_Pelvis', sub_name=f'belt_eyelet_{k_e}')
         # dark punched hole centred on the eyelet outer face (v12)
-        P_h, U_h = G.disc_part(p_e + u_r * 0.13, u_r, np.array([-math.sin(a_e), math.cos(a_e), 0.0]), 0.17, 0.07, n=12)
+        P_h, U_h = G.disc_part(p_e + u_r * 0.085, u_r, np.array([-math.sin(a_e), math.cos(a_e), 0.0]), 0.17, 0.07, n=12)  # v14: hole disc face ~flush with eyelet front
         b_leather.add_solid(P_h, U_h, bone='ValveBiped.Bip01_Pelvis', sub_name=f'belt_eyelet_hole_{k_e}')
 
     # Metal end tip cap at end of tongue
@@ -207,22 +207,26 @@ def build_tactical_belt_v3(body: G.BodySurface, z_center=104.0, gap_cm=0.52, bel
 
     if detail:
         # MICRO-DETAIL (v5): twin stitch-dash rows inside the edge cords, keeper rivets, buckle roller pin
+        # v14: realistic stitch pitch ~1.55cm placed by arc length (was 12deg ~ 10cm sparse ticks)
+        _thd = np.linspace(-math.pi, math.pi, 1441)
+        _ring_pts = np.array([belt_pt(float(_a))[0] for _a in _thd])
+        _cum = np.concatenate([[0.0], np.cumsum(np.linalg.norm(np.diff(_ring_pts, axis=0), axis=1))])
+        _stitch_angs = np.interp(np.arange(0.0, float(_cum[-1]), 1.55), _cum, _thd)
         for sz in (-1.0, 1.0):
-            for k_d, a_deg in enumerate(range(-180, 180, 12)):
-                a_d = math.radians(a_deg)
+            for k_d, a_d in enumerate(_stitch_angs):
+                a_d = float(a_d)
                 p_d, u_d = belt_pt(a_d, extra_r=0.5 * thick + 0.02)
                 tan_d = np.array([-math.sin(a_d), math.cos(a_d), 0.0])
                 c_d = p_d + np.array([0.0, 0.0, sz * (0.5 * belt_w_cm - 0.55)])
-                P_d, U_d = G.micro_box(c_d, [1.15, 0.16, 0.34], [tan_d, u_d, np.array([0.0, 0.0, 1.0])])
+                P_d, U_d = G.micro_box(c_d, [0.9, 0.16, 0.34], [tan_d, u_d, np.array([0.0, 0.0, 1.0])])
                 b_leather.add_solid(P_d, U_d, bone='ValveBiped.Bip01_Pelvis', sub_name=f'belt_stitch_{int(sz)}_{k_d}')
         for idx_k, ang_deg in enumerate([-104.0, -76.0, 22.0, 158.0, -162.0]):
             ang_k = math.radians(ang_deg)
             p_k2, u_k2 = belt_pt(ang_k, extra_r=0.05)
             tan_k2 = np.array([-math.sin(ang_k), math.cos(ang_k), 0.0])
-            P_r, U_r = G.disc_part(p_k2 + u_k2 * 0.58, u_k2, tan_k2, 0.27, 0.26, n=14)
+            P_r, U_r = G.disc_part(p_k2 + u_k2 * 0.47, u_k2, tan_k2, 0.27, 0.26, n=14)  # v14: rivet reseated on tightened keeper
             b_steel.add_solid(P_r, U_r, bone='ValveBiped.Bip01_Pelvis', sub_name=f'belt_keeper_rivet_{idx_k}')
-        P_ro, U_ro = G.disc_part(p_bk + u_bk * 0.05, u_tan_bk, np.array([0.0, 0.0, 1.0]), 0.30, 3.6, n=14)
-        b_steel.add_solid(P_ro, U_ro, bone='ValveBiped.Bip01_Pelvis', sub_name='belt_buckle_roller')
+        # v14: floating roller disc removed (its cut ends hung visibly in the buckle windows)
     return b_leather, b_steel, sl
 
 

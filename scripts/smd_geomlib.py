@@ -1510,9 +1510,11 @@ def military_frame_buckle(center, width_cm=6.2, height_cm=5.2, thick_cm=0.72, ro
     # Center vertical bar
     P, U = beveled_box([0.0, 0.02, 0.0], [bar_t * 0.92, thick_cm * 0.94, height_cm - bar_t], bevel=0.10, n_corner=2)
     parts.append(('buckle_centerbar', P, U))
-    # Roller prong tongue resting across front (+Y) of center bar
-    P, U = beveled_box([0.0, thick_cm * 0.45, -0.15], [bar_t * 0.72, 0.34, height_cm * 0.78], bevel=0.08, n_corner=2)
-    parts.append(('buckle_prong', P, U))
+    # v14: twin prongs hinged on the center bar front, fronts flush with the rails
+    for _psx in (-1.0, 1.0):
+        P, U = beveled_box([_psx * bar_t * 0.61, thick_cm * 0.5 - 0.13, -0.15],
+                           [0.34, 0.26, height_cm * 0.74], bevel=0.06, n_corner=2)
+        parts.append((f'buckle_prong_{1 if _psx > 0 else -1}', P, U))
     out = []
     for sn, P, U in parts:
         out.append((sn, P @ R.T + center[None, None, :], U))
@@ -3258,6 +3260,168 @@ def cloth_armband_parts_v10(body, p0, p1, t_center, width_cm=10.16, peak_cm=0.0,
             s0 += 0.64
         return emitted
 
+    # ---- v14: single-mesh outline applique (union of stroke rectangles -> earcut -> extrude) ----
+    def _seg_rect(a_, b_, s_):
+        from shapely.geometry import Polygon as _SP
+        _dx, _dy = b_[0] - a_[0], b_[1] - a_[1]
+        _L = math.hypot(_dx, _dy)
+        if _L < 1e-9:
+            return None
+        _nx, _ny = -_dy / _L * s_ / 2, _dx / _L * s_ / 2
+        return _SP([(a_[0] + _nx, a_[1] + _ny), (b_[0] + _nx, b_[1] + _ny),
+                    (b_[0] - _nx, b_[1] - _ny), (a_[0] - _nx, a_[1] - _ny)])
+
+    def _glyph_polys(text, H_total, stroke, cy=0.0):
+        # v14c: glyph outline = union of GEOS buffers of the (CR-densified) centrelines.
+        # Buffer offset rings stay simple where pairwise rectangle unions pinched/micro-stepped.
+        from shapely.geometry import LineString as _LS
+        from shapely.ops import unary_union as _uu
+        Hc = H_total - stroke
+        gap_t = 0.16 * H_total
+        total_w = sum(ADV[ch_] * H_total for ch_ in text) + gap_t * (len(text) - 1)
+        pen = -total_w / 2
+        _step = max(0.25, 0.35 * stroke)
+        out_polys = []
+        for ch_ in text:
+            _parts = []
+            for poly_ in GLYPH[ch_]:
+                pts_l = [(pen + px * Hc + ADV[ch_] * H_total / 2, py * Hc + cy) for px, py in poly_]
+                if len(pts_l) >= 3:
+                    _ext = [pts_l[0]] + list(pts_l) + [pts_l[-1]]
+                    _dense = [pts_l[0]]
+                    for _i in range(1, len(_ext) - 2):
+                        _p0, _p1, _p2, _p3 = _ext[_i - 1], _ext[_i], _ext[_i + 1], _ext[_i + 2]
+                        _sl = math.hypot(_p2[0] - _p1[0], _p2[1] - _p1[1])
+                        _ns = max(2, int(math.ceil(_sl / _step)))
+                        for _k in range(1, _ns + 1):
+                            _t = _k / _ns; _t2 = _t * _t; _t3 = _t2 * _t
+                            _dense.append(tuple(0.5 * ((2 * _p1[_d]) + (-_p0[_d] + _p2[_d]) * _t
+                                                       + (2 * _p0[_d] - 5 * _p1[_d] + 4 * _p2[_d] - _p3[_d]) * _t2
+                                                       + (-_p0[_d] + 3 * _p1[_d] - 3 * _p2[_d] + _p3[_d]) * _t3) for _d in (0, 1)))
+                else:
+                    _dense = pts_l
+                _parts.append(_LS(_dense).buffer(stroke / 2, cap_style=2, join_style=2, mitre_limit=3.0))
+            _u = _uu(_parts).simplify(0.04, preserve_topology=True)
+            out_polys.append(_u)
+            pen += ADV[ch_] * H_total + gap_t
+        return out_polys
+
+    def _applique_solid(poly_, extra_base, thick_r, mat_, subname):
+        import mapbox_earcut as _ec
+        _geoms = [poly_] if poly_.geom_type == 'Polygon' else list(poly_.geoms)
+        _P_all, _U_all = [], []
+        for _g in _geoms:
+            if _g.is_empty:
+                continue
+            _rings = [[(float(x_), float(y_)) for x_, y_ in _g.exterior.coords[:-1]]]
+            for _ri in _g.interiors:
+                _rings.append([(float(x_), float(y_)) for x_, y_ in _ri.coords[:-1]])
+            _rings = [[_p for _i, _p in enumerate(_r) if _i == 0 or math.hypot(_p[0] - _r[_i - 1][0], _p[1] - _r[_i - 1][1]) > 0.02] for _r in _rings]
+            _rings = [_r for _r in _rings if len(_r) >= 3 and math.hypot(_r[-1][0] - _r[0][0], _r[-1][1] - _r[0][1]) > 0.02]
+            if not _rings:
+                continue
+            _V2, _ring_ends, _loops = [], [], []
+            for _ring in _rings:
+                _s0 = len(_V2)
+                _loops.append(list(range(_s0, _s0 + len(_ring))))
+                _V2.extend(_ring)
+                _ring_ends.append(len(_V2))
+            _idx = _ec.triangulate_float64(np.asarray(_V2, dtype=np.float64), np.asarray(_ring_ends, dtype=np.uint32))
+            _T2 = [(int(_idx[_i]), int(_idx[_i + 1]), int(_idx[_i + 2])) for _i in range(0, len(_idx), 3)]
+            for _sub in range(2):
+                _Vold = _V2
+                _emap = {}
+                _Vnew = list(_Vold)
+                def _mid(_i, _j, _Vold=_Vold, _emap=_emap, _Vnew=_Vnew):
+                    _k = (_i, _j) if _i < _j else (_j, _i)
+                    _m = _emap.get(_k)
+                    if _m is None:
+                        _m = len(_Vnew)
+                        _emap[_k] = _m
+                        _Vnew.append(((_Vold[_i][0] + _Vold[_j][0]) * 0.5, (_Vold[_i][1] + _Vold[_j][1]) * 0.5))
+                    return _m
+                _Tnew = []
+                for _a, _b, _c in _T2:
+                    _mab, _mbc, _mca = _mid(_a, _b), _mid(_b, _c), _mid(_c, _a)
+                    _Tnew.append((_a, _mab, _mca)); _Tnew.append((_mab, _b, _mbc))
+                    _Tnew.append((_mca, _mbc, _c)); _Tnew.append((_mab, _mbc, _mca))
+                _Lnew = []
+                for _lp in _loops:
+                    _nl = []
+                    for _i in range(len(_lp)):
+                        _a = _lp[_i]; _b = _lp[(_i + 1) % len(_lp)]
+                        _nl.append(_a); _nl.append(_mid(_a, _b))
+                    _Lnew.append(_nl)
+                _V2, _T2, _loops = _Vnew, _Tnew, _Lnew
+            _lx = np.array([v[0] for v in _V2]); _ly = np.array([v[1] for v in _V2])
+            _u0, _u1 = float(_lx.min()), float(_lx.max()); _v0, _v1 = float(_ly.min()), float(_ly.max())
+            _du = max(_u1 - _u0, 1e-6); _dv = max(_v1 - _v0, 1e-6)
+            def _map3(_extra):
+                _out = np.zeros((len(_V2), 3))
+                for _i in range(len(_V2)):
+                    _t, _z = to_sz(float(_lx[_i]), float(_ly[_i]))
+                    _out[_i] = surfP(_t, _z, _extra)
+                return _out
+            _Pb = _map3(extra_base); _Pt = _map3(extra_base + thick_r)
+            _Pt3, _Ut3 = [], []
+            def _uv2(_i):
+                # v14: keep inside MeshBuilder clip [0.002, 0.998] so bbox-edge verts never collapse
+                return [0.004 + 0.992 * (_lx[_i] - _u0) / _du, 0.004 + 0.992 * (_ly[_i] - _v0) / _dv]
+            for _a, _b, _c in _T2:
+                _Pt3.append([_Pt[_a], _Pt[_b], _Pt[_c]]); _Ut3.append([_uv2(_a), _uv2(_b), _uv2(_c)])
+            for _a, _b, _c in _T2:
+                _Pt3.append([_Pb[_a], _Pb[_c], _Pb[_b]]); _Ut3.append([_uv2(_a), _uv2(_c), _uv2(_b)])
+            for _lp in _loops:
+                _cum = [0.0]
+                for _i in range(len(_lp)):
+                    _a = _lp[_i]; _b = _lp[(_i + 1) % len(_lp)]
+                    _cum.append(_cum[-1] + math.hypot(float(_lx[_b] - _lx[_a]), float(_ly[_b] - _ly[_a])))
+                _tot = max(_cum[-1], 1e-6)
+                for _i in range(len(_lp)):
+                    _a = _lp[_i]; _b = _lp[(_i + 1) % len(_lp)]
+                    _ua = 0.996 * _cum[_i] / _tot; _ub = 0.996 * _cum[_i + 1] / _tot  # stay inside MeshBuilder clip [0.002, 0.998]
+                    _Pt3.append([_Pb[_a], _Pb[_b], _Pt[_b]]); _Ut3.append([[_ua, 0.0], [_ub, 0.0], [_ub, 1.0]])
+                    _Pt3.append([_Pb[_a], _Pt[_b], _Pt[_a]]); _Ut3.append([[_ua, 0.0], [_ub, 1.0], [_ua, 1.0]])
+            _P_arr = np.array(_Pt3); _U_arr = np.array(_Ut3)
+            _vol = float(np.einsum('ij,ij->', _P_arr[:, 0, :], np.cross(_P_arr[:, 1, :], _P_arr[:, 2, :])).sum() / 6.0)
+            if _vol < 0:
+                _P_arr = _P_arr[:, [0, 2, 1], :]; _U_arr = _U_arr[:, [0, 2, 1], :]
+            _P_all.append(_P_arr); _U_all.append(_U_arr)
+        if not _P_all:
+            return []
+        return [(mat_, subname, np.concatenate(_P_all, axis=0), np.concatenate(_U_all, axis=0))]
+
+    def _applique_stitch(poly_, extra_top, stitch_mat_, subname, inset):
+        _geoms = [poly_] if poly_.geom_type == 'Polygon' else list(poly_.geoms)
+        _out = []
+        for _g in _geoms:
+            if _g.is_empty:
+                continue
+            _ins = _g.buffer(-inset)
+            _sgs = [_ins] if _ins.geom_type == 'Polygon' else (list(_ins.geoms) if not _ins.is_empty else [])
+            for _sg in _sgs:
+                if _sg.is_empty or _sg.area < 0.05:
+                    continue
+                _ring = [(float(x_), float(y_)) for x_, y_ in _sg.exterior.coords[:-1]]
+                _dense = []
+                for _i in range(len(_ring)):
+                    _a = _ring[_i]; _b = _ring[(_i + 1) % len(_ring)]
+                    _seg = math.hypot(_b[0] - _a[0], _b[1] - _a[1])
+                    _ns = max(1, int(math.ceil(_seg / 0.4)))
+                    for _k in range(_ns):
+                        _dense.append((_a[0] + (_b[0] - _a[0]) * _k / _ns, _a[1] + (_b[1] - _a[1]) * _k / _ns))
+                _dense.append(_dense[0])
+                _out.extend(_stitch_dashes(_dense, 0.0, extra_top, stitch_mat_, subname))
+        return _out
+
+    def _text_applique(text, H_total, stroke, mat_, subname, cy=0.0, extra=None, stitch=None):
+        _ex = ro_base - 0.05 if extra is None else extra
+        _inset = min(0.30, 0.32 * stroke)
+        for _pl in _glyph_polys(text, H_total, stroke, cy=cy):
+            parts.extend(_applique_solid(_pl, _ex, 0.14, mat_, subname))
+            if stitch:
+                parts.extend(_applique_stitch(_pl, _ex + 0.14 - 0.035, stitch, subname + '_st', _inset))
+
     def ribbon_letter(pts_l, width_r, mat, subname, cy=0.0, extra=None, thick_r=0.14, stitch=None):
         dense = [pts_l[0]]
         for a_, b_ in zip(pts_l[:-1], pts_l[1:]):
@@ -3325,39 +3489,32 @@ def cloth_armband_parts_v10(body, p0, p1, t_center, width_cm=10.16, peak_cm=0.0,
         bar = [(theta_c + 2.05 / r_mid, z_c - 0.62), (theta_c + 2.05 / r_mid, z_c + 0.62)]
         parts.append(tube_sz(bar, 0.085, roff_p, 'gunmetal_steel', 'safety_pin_bar'))
 
-    # ---- applique symbols (exact TOTAL sizes) ----
+    # ---- applique symbols (exact TOTAL sizes; v14: single-mesh outline solids, no ribbon overlaps) ----
     if symbol == 'MP' and not panel_mat:
-        text_ribbons('MP', 6.35, 1.27, symbol_mat, 'applique_mp', stitch=stitch_mat)
+        _text_applique('MP', 6.35, 1.27, symbol_mat, 'applique_mp', stitch=stitch_mat)
     elif symbol == 'cross':
         # one-piece red felt Geneva cross: overall 6.4cm (~63% of band, worn photos), arm 2.13cm
+        from shapely.ops import unary_union as _uu_cross
+        from shapely.geometry import Polygon as _SPc
         Ov, Aw = 3.2, 2.13
-        ribbon_letter([(0, -Ov), (0, Ov)], Aw, symbol_mat, 'applique_cross', stitch=None)
-        ribbon_letter([(-Ov, 0), (Ov, 0)], Aw, symbol_mat, 'applique_cross', extra=ro_base - 0.03, stitch=None)
+        _cross_poly = _uu_cross([_SPc([(-Aw / 2, -Ov), (Aw / 2, -Ov), (Aw / 2, Ov), (-Aw / 2, Ov)]),
+                                 _SPc([(-Ov, -Aw / 2), (Ov, -Aw / 2), (Ov, Aw / 2), (-Ov, Aw / 2)])])
+        parts.extend(_applique_solid(_cross_poly, ro_base - 0.05, 0.14, symbol_mat, 'applique_cross'))
         if stitch_mat:
-            ha, hf, d_ = Aw / 2, Ov, 0.18
-            poly = [(-ha + d_, hf - d_), (ha - d_, hf - d_), (ha - d_, ha - d_), (hf - d_, ha - d_),
-                    (hf - d_, -ha + d_), (ha - d_, -ha + d_), (ha - d_, -hf + d_), (-ha + d_, -hf + d_),
-                    (-ha + d_, -ha + d_), (-hf + d_, -ha + d_), (-hf + d_, ha - d_), (-ha + d_, ha - d_),
-                    (-ha + d_, hf - d_)]
-            dense_p = []
-            for a_, b_ in zip(poly[:-1], poly[1:]):
-                seg_len = math.hypot(b_[0] - a_[0], b_[1] - a_[1])
-                nseg = max(1, int(math.ceil(seg_len / 0.45)))
-                for k in range(nseg):
-                    dense_p.append((a_[0] + (b_[0] - a_[0]) * k / nseg, a_[1] + (b_[1] - a_[1]) * k / nseg))
-            dense_p.append(poly[-1])
-            parts.extend(_stitch_dashes(dense_p, 0.0, ro_base - 0.03 + 0.14 - 0.035, stitch_mat, 'applique_cross_st'))
+            parts.extend(_applique_stitch(_cross_poly, ro_base - 0.05 + 0.14 - 0.035, stitch_mat, 'applique_cross_st', 0.30))
     elif symbol == 'diamond':
-        loop_d = [(0, 2.54), (2.05, 0), (0, -2.54), (-2.05, 0), (0, 2.54)]
-        ribbon_letter(loop_d, 0.50, symbol_mat, 'applique_diamond', cy=8.0)
+        from shapely.geometry import Polygon as _SPd, Point as _SPdPt
+        _dia_outer = _SPd([(0, 10.54), (2.05, 8.0), (0, 5.46), (-2.05, 8.0)])
+        _dia_ring = _dia_outer.difference(_dia_outer.buffer(-0.50, join_style=2))
+        parts.extend(_applique_solid(_dia_ring, ro_base - 0.05, 0.14, symbol_mat, 'applique_diamond'))
         if symbol2_mat:
-            P_dc, U_dc = disc_part(surfP(theta_out, -8.0, ro_base + 0.03), radial(theta_out), u, 0.85, 0.18, n=18)
-            parts.append((symbol2_mat, 'applique_disc', P_dc, U_dc))
-            text_ribbons('GUIDE', 2.9, 0.52, symbol2_mat, 'applique_text', cy=3.2)
+            _dot_poly = _SPdPt(0, 8.0).buffer(0.85, quad_segs=10)
+            parts.extend(_applique_solid(_dot_poly, ro_base - 0.05, 0.14, symbol2_mat, 'applique_disc'))
+            _text_applique('GUIDE', 2.9, 0.52, symbol2_mat, 'applique_text', cy=3.2)
     if panel_mat:
         parts.extend(panel_patch(theta_out, 4.10 / r_mid, 4.8, ro_base - 0.04, panel_mat, 'id_panel'))
         if symbol == 'MP':
-            text_ribbons('MP', 3.33, 0.62, symbol_mat, 'applique_mp', extra=ro_base + 0.11, stitch=None)
+            _text_applique('MP', 3.33, 0.62, symbol_mat, 'applique_mp', extra=ro_base + 0.11)
 
     # ---- closure at inner-back side + optional back seam ----
     theta_cl = theta_out - right_sign * 2.65
@@ -3500,7 +3657,7 @@ def alice_mag_pouch_v11(center, size_wdh, yaw_rad=0.0, tilt_rad=0.0, side_bellow
             P_d, U_d = micro_box([sx_, flap_front_y + 0.03, float(z_)], [0.30, 0.13, 0.62], _AX)
             parts.append((f'pouch_flap_stitch_s{si}', P_d, U_d)); si += 1
     for sx_ in (-0.26 * W, 0.26 * W):  # body front panel seams below flap
-        for z_ in np.arange(-5.15, -0.75, 1.15):
+        for z_ in np.arange(-4.6, -0.75, 1.15):  # v14: start above hem row (corner dash overlap fix)
             tz_ = (float(z_) + 0.5 * H) / H
             hw_z, hd_z = prof(tz_)
             y_ = _se_front_y(sx_, hw_z, hd_z, e_exp) + pillow(sx_, tz_) + 0.02
@@ -3693,27 +3850,28 @@ def prc148_radio_v11(center, yaw_rad=0.0, pitch_rad=0.0, roll_rad=0.0, detail=Fa
     P_fp, U_fp = beveled_box([0.0, D * 0.5 + 0.08, 2.4], [5.9, 0.45, 9.2], bevel=0.38, n_corner=3)
     parts.append(('radio_faceplate', P_fp, U_fp))
     fy = D * 0.5 + 0.30
+    _fp_front = D * 0.5 + 0.08 + 0.225  # v14: faceplate front face plane (all front smalls reseat on it)
     for k_, zs_ in enumerate((6.18, 6.50, 6.82)):
-        P_sl, U_sl = beveled_box([0.0, fy, zs_], [4.7, 0.16, 0.24], bevel=0.06, n_corner=1)  # v11b: gaps between slots (touching faces welded -> nm)
+        P_sl, U_sl = beveled_box([0.0, _fp_front + 0.03 - 0.08, zs_], [4.7, 0.16, 0.24], bevel=0.06, n_corner=1)  # v14: proud only 0.03 (reads as slot, no raised bar)
         parts.append((f'radio_speaker_slot_{k_}', P_sl, U_sl))
     P_bz, U_bz = beveled_box([0.0, fy + 0.08, 4.85], [4.75, 0.28, 2.35], bevel=0.32, n_corner=3)
     parts.append(('radio_lcd_bezel', P_bz, U_bz))
-    P_sc, U_sc = beveled_box([0.0, fy + 0.24, 4.85], [4.15, 0.14, 1.75], bevel=0.10, n_corner=2)
+    P_sc, U_sc = beveled_box([0.0, fy + 0.08 + 0.14 - 0.03 - 0.07, 4.85], [4.15, 0.14, 1.75], bevel=0.10, n_corner=2)  # v14: screen recessed 0.03 below bezel front
     parts.append(('radio_lcd_screen', P_sc, U_sc))
     bi = 0
     for zr_ in (3.45, 2.45):
         for xc_ in (-1.85, 0.0, 1.85):
-            P_kb, U_kb = beveled_box([xc_, fy + 0.30, zr_], [1.65, 0.50, 0.95], bevel=0.38, n_corner=3)
+            P_kb, U_kb = beveled_box([xc_, _fp_front - 0.15 + 0.25, zr_], [1.65, 0.50, 0.95], bevel=0.38, n_corner=3)  # v14: keys embedded 0.15 (were floating 0.045)
             parts.append((f'radio_button_{bi}', P_kb, U_kb)); bi += 1
-    P_alt, U_alt = disc_part([-1.85, fy + 0.30, 1.35], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0], 0.66, 0.44, n=18)
+    P_alt, U_alt = disc_part([-1.85, _fp_front - 0.10 + 0.22, 1.35], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0], 0.66, 0.44, n=18)  # v14: ALT embedded 0.10
     parts.append(('radio_button_alt', P_alt, U_alt))
-    P_np, U_np = beveled_box([1.05, fy + 0.10, 1.35], [3.1, 0.22, 0.85], bevel=0.10, n_corner=2)
+    P_np, U_np = beveled_box([1.05, _fp_front - 0.08 + 0.11, 1.35], [3.1, 0.22, 0.85], bevel=0.10, n_corner=2)  # v14: nameplate embedded 0.08
     parts.append(('radio_nameplate', P_np, U_np))
     # Six faceplate screws with slots
     for sj_, (scx_, scz_) in enumerate([(-2.55, 6.55), (2.55, 6.55), (-2.55, 2.95), (2.55, 2.95), (-2.55, -1.55), (2.55, -1.55)]):
-        P_scr, U_scr = disc_part([scx_, fy + 0.16, scz_], [0.0, 1.0, 0.0], [1.0, 0.0, 0.0], 0.27, 0.16, n=12)
+        P_scr, U_scr = disc_part([scx_, _fp_front - 0.06 + 0.08, scz_], [0.0, 1.0, 0.0], [1.0, 0.0, 0.0], 0.27, 0.16, n=12)  # v14: screw heads embedded 0.06 (were floating)
         parts.append((f'radio_screw_{sj_}', P_scr, U_scr))
-        P_slot, U_slot = micro_box([scx_, fy + 0.25, scz_], [0.36, 0.08, 0.11], [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]])
+        P_slot, U_slot = micro_box([scx_, _fp_front - 0.06 + 0.16 + 0.01 - 0.04, scz_], [0.36, 0.08, 0.11], [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]])  # v14: slot insert proud 0.01 only
         parts.append((f'radio_screw_slot_{sj_}', P_slot, U_slot))
 
     # Top deck: antenna collar + blade whip (left), volume + channel knobs (knurled)
@@ -3755,18 +3913,18 @@ def prc148_radio_v11(center, yaw_rad=0.0, pitch_rad=0.0, roll_rad=0.0, detail=Fa
                 aa_ = 2 * math.pi * ki_ / 12 + 0.13
                 rad_k = np.array([math.cos(aa_), math.sin(aa_), 0.0])
                 tan_k = np.array([-math.sin(aa_), math.cos(aa_), 0.0])
-                P_k, U_k = micro_box([kx_ + 1.04 * math.cos(aa_), 1.04 * math.sin(aa_), 7.72], [0.34, 0.16, 1.15], [tan_k, rad_k, [0.0, 0.0, 1.0]])
+                P_k, U_k = micro_box([kx_ + 1.04 * math.cos(aa_), 1.04 * math.sin(aa_), 7.70], [0.34, 0.16, 1.05], [tan_k, rad_k, [0.0, 0.0, 1.0]])  # v14: ribs end inside knob straight section
                 parts.append((f'{kname_}_knurl_{ki_}', P_k, U_k))
-            P_im, U_im = micro_box([kx_, 0.55, 8.48], [0.75, 0.20, 0.10], [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]])
+            P_im, U_im = micro_box([kx_, 0.55, 8.44], [0.75, 0.20, 0.10], [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]])  # v14: indicator embedded 0.06
             parts.append((f'{kname_}_indicator', P_im, U_im))
 
     # Side PTT (+X) with guard rails; accessory connector cap (-X)
-    P_pt, U_pt = beveled_box([W * 0.53, 0.25, 4.6], [0.55, 2.0, 3.0], bevel=0.18, n_corner=2)
+    P_pt, U_pt = beveled_box([W * 0.49 + 0.45, 0.25, 4.6], [0.55, 2.0, 3.0], bevel=0.18, n_corner=2)  # v14: PTT seated on bumper front face (was passing through)
     parts.append(('radio_ptt_btn', P_pt, U_pt))
     for gz_ in (6.35, 2.85):
-        P_gr2, U_gr2 = beveled_box([W * 0.53, 0.25, gz_], [0.50, 2.3, 0.55], bevel=0.14, n_corner=2)
+        P_gr2, U_gr2 = beveled_box([W * 0.49 + 0.425, 0.25, gz_], [0.50, 2.3, 0.55], bevel=0.14, n_corner=2)  # v14: guards seated on bumper front face
         parts.append((f'radio_ptt_guard_{int(gz_)}', P_gr2, U_gr2))
-    P_ap, U_ap = disc_part([-W * 0.53, 0.25, 3.6], [-1.0, 0.0, 0.0], [0.0, 1.0, 0.0], 0.85, 0.32, n=16)
+    P_ap, U_ap = disc_part([-(W * 0.49 + 0.265), 0.25, 3.6], [-1.0, 0.0, 0.0], [0.0, 1.0, 0.0], 0.85, 0.32, n=16)  # v14: cap seated on bumper front face
     parts.append(('radio_accessory_cap', P_ap, U_ap))
 
     # Rear battery seam + latch + screws (upper back face, above the loop backplate)
@@ -3775,7 +3933,7 @@ def prc148_radio_v11(center, yaw_rad=0.0, pitch_rad=0.0, roll_rad=0.0, detail=Fa
     P_bl2, U_bl2 = beveled_box([0.0, -D * 0.5 - 0.16, 5.55], [2.3, 0.42, 1.15], bevel=0.12, n_corner=2)
     parts.append(('radio_battery_latch', P_bl2, U_bl2))
     for sj_, scx_ in enumerate((-2.45, 2.45)):
-        P_scr2, U_scr2 = disc_part([scx_, -D * 0.5 - 0.10, 6.35], [0.0, -1.0, 0.0], [1.0, 0.0, 0.0], 0.27, 0.16, n=12)
+        P_scr2, U_scr2 = disc_part([scx_, -D * 0.5 - 0.02, 6.35], [0.0, -1.0, 0.0], [1.0, 0.0, 0.0], 0.27, 0.16, n=12)  # v14: back screws embedded 0.06
         parts.append((f'radio_screw_back_{sj_}', P_scr2, U_scr2))
 
     # Fabric belt holster sleeve (lower) + flap + closed rear belt loop (v10 coords)
