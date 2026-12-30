@@ -3261,49 +3261,77 @@ def cloth_armband_parts_v10(body, p0, p1, t_center, width_cm=10.16, peak_cm=0.0,
         return emitted
 
     # ---- v14: single-mesh outline applique (union of stroke rectangles -> earcut -> extrude) ----
-    def _seg_rect(a_, b_, s_):
-        from shapely.geometry import Polygon as _SP
-        _dx, _dy = b_[0] - a_[0], b_[1] - a_[1]
-        _L = math.hypot(_dx, _dy)
-        if _L < 1e-9:
-            return None
-        _nx, _ny = -_dy / _L * s_ / 2, _dx / _L * s_ / 2
-        return _SP([(a_[0] + _nx, a_[1] + _ny), (b_[0] + _nx, b_[1] + _ny),
-                    (b_[0] - _nx, b_[1] - _ny), (a_[0] - _nx, a_[1] - _ny)])
-
     def _glyph_polys(text, H_total, stroke, cy=0.0):
-        # v14c: glyph outline = union of GEOS buffers of the (CR-densified) centrelines.
-        # Buffer offset rings stay simple where pairwise rectangle unions pinched/micro-stepped.
-        from shapely.geometry import LineString as _LS
+        # v15: designed typographic outlines in unit space (height 1.0 incl. stroke),
+        # scaled to the regulation TOTAL letter height. One clean ring per glyph
+        # (holes for P/D counters, C+spur union for G) — no stroke buffers/ribbon joins.
+        from shapely.geometry import Polygon as _SP
         from shapely.ops import unary_union as _uu
-        Hc = H_total - stroke
+        st = stroke / H_total
+        ADV15 = {'M': 0.80, 'P': 0.68, 'G': 0.74, 'U': 0.70, 'I': 0.30, 'D': 0.72, 'E': 0.62}
+
+        def _arc(cx, cy_, rx, ry, a0, a1, n):
+            return [(cx + rx * math.cos(math.radians(a0 + (a1 - a0) * k / n)),
+                     cy_ + ry * math.sin(math.radians(a0 + (a1 - a0) * k / n))) for k in range(n + 1)]
+
+        def _glyph_unit(ch_):
+            if ch_ == 'M':
+                return _SP([(-0.36, -0.5), (-0.36, 0.5), (-0.36 + st, 0.5), (0, -0.06),
+                            (0.36 - st, 0.5), (0.36, 0.5), (0.36, -0.5), (0.36 - st, -0.5),
+                            (0, -0.06 - 1.35 * st), (-0.36 + st, -0.5)])
+            if ch_ == 'P':
+                _yt, _yb = 0.5 - st, -0.07 + st
+                _outer = [(-0.31, -0.5), (-0.31, 0.5), (0.01, 0.5)] + \
+                         _arc(0.01, 0.20, 0.30, 0.30, 90, -58, 6)[1:] + \
+                         [(0.08, -0.07), (-0.31 + st, -0.07), (-0.31 + st, -0.5)]
+                _hole = [(-0.31 + st, _yb), (-0.31 + st, _yt), (0.01, _yt)] + \
+                        _arc(0.01, 0.5 * (_yt + _yb), 0.30 - st - 0.02, 0.5 * (_yt - _yb), 90, -90, 5)[1:-1] + \
+                        [(0.01, _yb)]
+                return _SP(_outer, [_hole])
+            if ch_ == 'U':
+                _ring = [(-0.31, 0.5), (-0.31, -0.22)] + _arc(0, -0.22, 0.31, 0.28, 180, 360, 7)[1:] + \
+                        [(0.31, 0.5), (0.31 - st, 0.5), (0.31 - st, -0.16)] + \
+                        _arc(0, -0.16, 0.31 - st, 0.28 - st, 0, -180, 6)[1:] + [(-0.31 + st, 0.5)]
+                return _SP(_ring)
+            if ch_ == 'D':
+                _outer = [(-0.33, -0.5), (-0.33, 0.5), (-0.02, 0.5)] + \
+                         _arc(-0.02, 0, 0.35, 0.5, 90, -90, 8)[1:]
+                _hole = [(-0.33 + st, -0.5 + st), (-0.33 + st, 0.5 - st), (-0.02, 0.5 - st)] + \
+                        _arc(-0.02, 0, 0.35 - st, 0.5 - st, 90, -90, 7)[1:-1] + [(-0.02, -0.5 + st)]
+                return _SP(_outer, [_hole])
+            if ch_ == 'G':
+                _cring = _SP(_arc(0.02, 0, 0.32, 0.5, 55, 305, 14) +
+                             _arc(0.02, 0, 0.32 - st, 0.5 - st, 305, 55, 14))
+                _spur = _SP([(-0.04, -0.05), (0.34, -0.05), (0.34, 0.13), (-0.04, 0.13)])
+                return _uu([_cring, _spur])
+            if ch_ == 'E':
+                _my = 0.02
+                return _SP([(-0.28, -0.5), (-0.28, 0.5), (0.28, 0.5), (0.28, 0.5 - st),
+                            (-0.28 + st, 0.5 - st), (-0.28 + st, _my + st / 2), (0.16, _my + st / 2),
+                            (0.16, _my - st / 2), (-0.28 + st, _my - st / 2), (-0.28 + st, -0.5 + st),
+                            (0.28, -0.5 + st), (0.28, -0.5)])
+            if ch_ == 'I':
+                _hw = max(st, 0.18) / 2
+                return _SP([(-_hw, -0.5), (_hw, -0.5), (_hw, 0.5), (-_hw, 0.5)])
+            raise KeyError(ch_)
+
         gap_t = 0.16 * H_total
-        total_w = sum(ADV[ch_] * H_total for ch_ in text) + gap_t * (len(text) - 1)
+        total_w = sum(ADV15[ch_] * H_total for ch_ in text) + gap_t * (len(text) - 1)
         pen = -total_w / 2
-        _step = max(0.25, 0.35 * stroke)
         out_polys = []
         for ch_ in text:
+            _gu = _glyph_unit(ch_)
+            _cx = pen + ADV15[ch_] * H_total / 2
+            def _scale(pts, _cx=_cx):
+                return [(_cx + _x * H_total, _y * H_total + cy) for _x, _y in pts]
+            _geoms = [_gu] if _gu.geom_type == 'Polygon' else list(_gu.geoms)
             _parts = []
-            for poly_ in GLYPH[ch_]:
-                pts_l = [(pen + px * Hc + ADV[ch_] * H_total / 2, py * Hc + cy) for px, py in poly_]
-                if len(pts_l) >= 3:
-                    _ext = [pts_l[0]] + list(pts_l) + [pts_l[-1]]
-                    _dense = [pts_l[0]]
-                    for _i in range(1, len(_ext) - 2):
-                        _p0, _p1, _p2, _p3 = _ext[_i - 1], _ext[_i], _ext[_i + 1], _ext[_i + 2]
-                        _sl = math.hypot(_p2[0] - _p1[0], _p2[1] - _p1[1])
-                        _ns = max(2, int(math.ceil(_sl / _step)))
-                        for _k in range(1, _ns + 1):
-                            _t = _k / _ns; _t2 = _t * _t; _t3 = _t2 * _t
-                            _dense.append(tuple(0.5 * ((2 * _p1[_d]) + (-_p0[_d] + _p2[_d]) * _t
-                                                       + (2 * _p0[_d] - 5 * _p1[_d] + 4 * _p2[_d] - _p3[_d]) * _t2
-                                                       + (-_p0[_d] + 3 * _p1[_d] - 3 * _p2[_d] + _p3[_d]) * _t3) for _d in (0, 1)))
-                else:
-                    _dense = pts_l
-                _parts.append(_LS(_dense).buffer(stroke / 2, cap_style=2, join_style=2, mitre_limit=3.0))
-            _u = _uu(_parts).simplify(0.04, preserve_topology=True)
-            out_polys.append(_u)
-            pen += ADV[ch_] * H_total + gap_t
+            for _g in _geoms:
+                _ext = _scale(list(_g.exterior.coords[:-1]))
+                _holes = [_scale(list(_r.coords[:-1])) for _r in _g.interiors]
+                _parts.append(_SP(_ext, _holes))
+            out_polys.append(_uu(_parts) if len(_parts) > 1 else _parts[0])
+            pen += ADV15[ch_] * H_total + gap_t
         return out_polys
 
     def _applique_solid(poly_, extra_base, thick_r, mat_, subname):
@@ -3328,7 +3356,7 @@ def cloth_armband_parts_v10(body, p0, p1, t_center, width_cm=10.16, peak_cm=0.0,
                 _ring_ends.append(len(_V2))
             _idx = _ec.triangulate_float64(np.asarray(_V2, dtype=np.float64), np.asarray(_ring_ends, dtype=np.uint32))
             _T2 = [(int(_idx[_i]), int(_idx[_i + 1]), int(_idx[_i + 2])) for _i in range(0, len(_idx), 3)]
-            for _sub in range(2):
+            for _sub in range(3):  # v15: x3 subdivision - curvature facets ~0.1cm shade smoothly
                 _Vold = _V2
                 _emap = {}
                 _Vnew = list(_Vold)
@@ -3379,9 +3407,9 @@ def cloth_armband_parts_v10(body, p0, p1, t_center, width_cm=10.16, peak_cm=0.0,
                 _tot = max(_cum[-1], 1e-6)
                 for _i in range(len(_lp)):
                     _a = _lp[_i]; _b = _lp[(_i + 1) % len(_lp)]
-                    _ua = 0.996 * _cum[_i] / _tot; _ub = 0.996 * _cum[_i + 1] / _tot  # stay inside MeshBuilder clip [0.002, 0.998]
-                    _Pt3.append([_Pb[_a], _Pb[_b], _Pt[_b]]); _Ut3.append([[_ua, 0.0], [_ub, 0.0], [_ub, 1.0]])
-                    _Pt3.append([_Pb[_a], _Pt[_b], _Pt[_a]]); _Ut3.append([[_ua, 0.0], [_ub, 1.0], [_ua, 1.0]])
+                    _ua = 0.004 + 0.988 * _cum[_i] / _tot; _ub = 0.004 + 0.988 * _cum[_i + 1] / _tot  # v15: strictly inside [0.002,0.998] clip band (u=0/v=0,1 collapsed micro wall tris at glyph seams)
+                    _Pt3.append([_Pb[_a], _Pb[_b], _Pt[_b]]); _Ut3.append([[_ua, 0.004], [_ub, 0.004], [_ub, 0.992]])
+                    _Pt3.append([_Pb[_a], _Pt[_b], _Pt[_a]]); _Ut3.append([[_ua, 0.004], [_ub, 0.992], [_ua, 0.992]])
             _P_arr = np.array(_Pt3); _U_arr = np.array(_Ut3)
             _vol = float(np.einsum('ij,ij->', _P_arr[:, 0, :], np.cross(_P_arr[:, 1, :], _P_arr[:, 2, :])).sum() / 6.0)
             if _vol < 0:
@@ -3418,9 +3446,9 @@ def cloth_armband_parts_v10(body, p0, p1, t_center, width_cm=10.16, peak_cm=0.0,
         _ex = ro_base - 0.05 if extra is None else extra
         _inset = min(0.30, 0.32 * stroke)
         for _pl in _glyph_polys(text, H_total, stroke, cy=cy):
-            parts.extend(_applique_solid(_pl, _ex, 0.14, mat_, subname))
+            parts.extend(_applique_solid(_pl, _ex, 0.10, mat_, subname))  # v15: 0.10 thick felt (was chunky 0.14 walls)
             if stitch:
-                parts.extend(_applique_stitch(_pl, _ex + 0.14 - 0.035, stitch, subname + '_st', _inset))
+                parts.extend(_applique_stitch(_pl, _ex + 0.10 - 0.035, stitch, subname + '_st', _inset))
 
     def ribbon_letter(pts_l, width_r, mat, subname, cy=0.0, extra=None, thick_r=0.14, stitch=None):
         dense = [pts_l[0]]
@@ -3499,17 +3527,17 @@ def cloth_armband_parts_v10(body, p0, p1, t_center, width_cm=10.16, peak_cm=0.0,
         Ov, Aw = 3.2, 2.13
         _cross_poly = _uu_cross([_SPc([(-Aw / 2, -Ov), (Aw / 2, -Ov), (Aw / 2, Ov), (-Aw / 2, Ov)]),
                                  _SPc([(-Ov, -Aw / 2), (Ov, -Aw / 2), (Ov, Aw / 2), (-Ov, Aw / 2)])])
-        parts.extend(_applique_solid(_cross_poly, ro_base - 0.05, 0.14, symbol_mat, 'applique_cross'))
+        parts.extend(_applique_solid(_cross_poly, ro_base - 0.05, 0.10, symbol_mat, 'applique_cross'))
         if stitch_mat:
-            parts.extend(_applique_stitch(_cross_poly, ro_base - 0.05 + 0.14 - 0.035, stitch_mat, 'applique_cross_st', 0.30))
+            parts.extend(_applique_stitch(_cross_poly, ro_base - 0.05 + 0.10 - 0.035, stitch_mat, 'applique_cross_st', 0.30))
     elif symbol == 'diamond':
         from shapely.geometry import Polygon as _SPd, Point as _SPdPt
         _dia_outer = _SPd([(0, 10.54), (2.05, 8.0), (0, 5.46), (-2.05, 8.0)])
         _dia_ring = _dia_outer.difference(_dia_outer.buffer(-0.50, join_style=2))
-        parts.extend(_applique_solid(_dia_ring, ro_base - 0.05, 0.14, symbol_mat, 'applique_diamond'))
+        parts.extend(_applique_solid(_dia_ring, ro_base - 0.05, 0.10, symbol_mat, 'applique_diamond'))
         if symbol2_mat:
             _dot_poly = _SPdPt(0, 8.0).buffer(0.85, quad_segs=10)
-            parts.extend(_applique_solid(_dot_poly, ro_base - 0.05, 0.14, symbol2_mat, 'applique_disc'))
+            parts.extend(_applique_solid(_dot_poly, ro_base - 0.05, 0.10, symbol2_mat, 'applique_disc'))
             _text_applique('GUIDE', 2.9, 0.52, symbol2_mat, 'applique_text', cy=3.2)
     if panel_mat:
         parts.extend(panel_patch(theta_out, 4.10 / r_mid, 4.8, ro_base - 0.04, panel_mat, 'id_panel'))
