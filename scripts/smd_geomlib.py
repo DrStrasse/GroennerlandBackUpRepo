@@ -1668,30 +1668,59 @@ def tactical_canteen(center, yaw_rad=0.0, tilt_rad=0.0, detail=False):
     P_cap, U_cap = loft_closed_solid(np.array(neck_rings))
     parts.append(('canteen_cap', P_cap, U_cap))
 
-    # 3. Fabric cover lower sleeve + overhanging front flap
-    P_cov, U_cov = beveled_box([0.0, 0.1, -0.12 * H], [W * 1.04, D * 1.06, H * 0.72], bevel=2.0, n_corner=3)
+    # 3. v18: sculpted fabric cover following the canteen profile + yoke cone to the neck,
+    #    flap swept on the front curvature with rounded tip and round snap (was: boxy crate + slab flap)
+    def _cov_prof(tz):
+        if tz < 0.14:
+            s_ = math.sin(0.5 * math.pi * tz / 0.14)
+            return 0.44 * W * (0.55 + 0.45 * s_), 0.48 * D * (0.55 + 0.45 * s_)
+        if tz > 0.82:
+            s_ = math.cos(0.5 * math.pi * (tz - 0.82) / 0.18)
+            return 0.44 * W * (0.35 + 0.65 * s_), 0.48 * D * (0.45 + 0.55 * s_)
+        return 0.46 * W, 0.50 * D
+    def _cov_cy(z):
+        # ellipse-centre y drift: body centre y=0, neck-tube centre y=+0.3; blend near the top
+        t_ = min(max((z - 6.0) / 2.2, 0.0), 1.0)
+        return 0.3 * t_ * t_ * (3.0 - 2.0 * t_)
+    def _cov_ring(z, nu2=28):
+        tz = min(max((z + 0.5 * H) / H, 0.0), 1.0)
+        wx, dy = _cov_prof(tz)
+        wx += 0.42; dy += 0.42
+        if z > 7.6:
+            wx = max(wx, 2.72); dy = max(dy, 2.72)
+        waist = 1.0 - 0.12 * math.sin(math.pi * tz)
+        cy_ = _cov_cy(z)
+        ring = []
+        for iu in range(nu2):
+            a_ = 2.0 * math.pi * iu / nu2
+            xb = wx * math.cos(a_); yb = dy * math.sin(a_)
+            if yb < 0:
+                yb += 0.85 * (1.0 - (xb / max(wx, 1e-3)) ** 2) * abs(yb) / max(dy, 1e-3)
+            ring.append([xb * waist, cy_ + yb, z])
+        return ring
+    def _front_y(x, z):
+        tz = min(max((z + 0.5 * H) / H, 0.02), 0.98)
+        wx, dy = _cov_prof(tz); wx += 0.42; dy += 0.42
+        if z > 7.6:
+            wx = max(wx, 2.72); dy = max(dy, 2.72)
+        wx *= 1.0 - 0.12 * math.sin(math.pi * tz)
+        return _cov_cy(z) + dy * math.sqrt(max(0.02, 1.0 - (x / wx) ** 2))
+    cov_rings = [_cov_ring(z) for z in (-8.85, -8.45, -7.6, -6.0, -4.0, -2.0, 0.0, 1.5, 2.6, 3.6, 4.8, 5.9, 6.7, 7.3, 7.9, 8.35)]
+    P_cov, U_cov = loft_closed_solid(np.array(cov_rings, dtype=np.float64))
     parts.append(('canteen_cover', P_cov, U_cov))
-    # Upper cover yoke wrapping around neck
-    P_yoke, U_yoke = beveled_box([0.0, -0.1, 0.34 * H], [W * 0.90, D * 1.02, H * 0.26], bevel=1.1, n_corner=3)
-    parts.append(('canteen_yoke', P_yoke, U_yoke))
-    # Front cover flap extending downward with pointed rounded tip + piping + snap
-    P_fl, U_fl = beveled_box([0.0, 0.54 * D, 0.10 * H], [W * 0.62, 0.55, H * 0.52], bevel=0.22, n_corner=3)
+    # flap: thin lofted panel hugging the front curvature, widths tapering to a rounded tip
+    _flap_secs = [(7.3, 3.05), (6.2, 3.25), (4.8, 3.3), (3.0, 3.3), (1.0, 3.2), (-0.9, 3.0), (-1.7, 2.2), (-2.15, 1.2), (-2.4, 0.35)]
+    fl_rings = []
+    for (fz_, hw_) in _flap_secs:
+        xs = np.linspace(-hw_, hw_, 9)
+        fr = [(float(x), _front_y(float(x), fz_) + 0.36, fz_) for x in xs]
+        bk = [(float(x), _front_y(float(x), fz_) + 0.05, fz_) for x in xs[::-1]]
+        fl_rings.append(fr + bk)
+    P_fl, U_fl = loft_closed_solid(np.array(fl_rings, dtype=np.float64))
     parts.append(('canteen_flap', P_fl, U_fl))
-    # Stitched border on cover front
-    cov_border = np.array([
-        [-0.40 * W, 0.55 * D,  0.28 * H],
-        [-0.46 * W, 0.54 * D,  0.12 * H],
-        [-0.46 * W, 0.54 * D, -0.34 * H],
-        [-0.30 * W, 0.54 * D, -0.47 * H],
-        [ 0.30 * W, 0.54 * D, -0.47 * H],
-        [ 0.46 * W, 0.54 * D, -0.34 * H],
-        [ 0.46 * W, 0.54 * D,  0.12 * H],
-        [ 0.40 * W, 0.55 * D,  0.28 * H],
-    ], dtype=np.float64)
-    P_cb, U_cb = piping_along_path(cov_border, radius_cm=0.18, closed=True, n_rad=6)
-    parts.append(('canteen_piping', P_cb, U_cb))
-    # Snap button on flap
-    P_sn, U_sn = beveled_box([0.0, 0.58 * D, -0.06 * H], [1.4, 0.45, 1.4], bevel=0.14, n_corner=3)
+    # round snap button on the flap (near tip), seated on the flap front surface
+    _snap_y = _front_y(0.0, -1.35) + 0.36
+    P_sn, U_sn = disc_part([0.0, _snap_y + 0.06, -1.35], [0.0, 1.0, 0.0], [1.0, 0.0, 0.0], 0.52, 0.20, n=18, r_end_frac=0.9)
     parts.append(('canteen_snap', P_sn, U_sn))
     # Two CLOSED ellipse belt loops tangent to the cover back at upper back (local z=+5.5):
     # channel = belt cross-section (half-height 2.64, half-depth 0.55) so the belt band
@@ -1706,9 +1735,13 @@ def tactical_canteen(center, yaw_rad=0.0, tilt_rad=0.0, detail=False):
         u_x = np.tile([1.0, 0.0, 0.0], (len(lp_c), 1))
         P_lp, U_lp = swept_closed_strap(np.array(lp_c), u_x, np.array(lp_n), width_cm=2.4, thick_cm=0.24, n_sec=8)
         parts.append((f'canteen_belt_loop_{int(np.sign(sx))}', P_lp, U_lp))
-        for bz_ in (5.5 + 2.64, 5.5 - 2.64):
-            P_b, U_b = beveled_box([sx, -4.28, bz_], [2.4, 0.95, 0.85], bevel=0.10, n_corner=2)
-            parts.append((f'canteen_loop_bridge_{int(np.sign(sx))}', P_b, U_b))
+        P_b, U_b = beveled_box([sx, -3.92, 2.86], [2.4, 1.75, 0.9], bevel=0.10, n_corner=2)
+        parts.append((f'canteen_loop_bridge_{int(np.sign(sx))}', P_b, U_b))
+        _conn = np.array([[sx, -3.18, 3.2], [sx, -3.05, 4.4], [sx, -3.25, 5.6], [sx, -3.75, 6.8], [sx, -4.02, 7.15], [sx, -4.22, 7.42]])
+        _cn = np.tile([0.0, -1.0, 0.0], (len(_conn), 1))
+        _ux2 = np.tile([1.0, 0.0, 0.0], (len(_conn), 1))
+        P_cn, U_cn = swept_closed_strap(_conn, _ux2, _cn, width_cm=2.4, thick_cm=0.26, n_sec=8)
+        parts.append((f'canteen_loop_connector_{int(np.sign(sx))}', P_cn, U_cn))
 
     if detail:
         _AX = [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]]
@@ -1719,17 +1752,24 @@ def tactical_canteen(center, yaw_rad=0.0, tilt_rad=0.0, detail=False):
             tan_k = np.array([-math.sin(aa_), math.cos(aa_), 0.0])
             P_k, U_k = micro_box([2.50 * math.cos(aa_), 0.30 + 2.50 * math.sin(aa_), 0.62 * H], [0.55, 0.20, 1.10], [tan_k, rad_k, [0.0, 0.0, 1.0]])
             parts.append((f'canteen_cap_knurl_{ki_}', P_k, U_k))
-        # Round snap stud on the flap snap base
-        P_ss, U_ss = disc_part([0.0, 0.58 * D + 0.24, -0.06 * H], [0.0, 1.0, 0.0], [1.0, 0.0, 0.0], 0.34, 0.30, n=14)
+        # Round snap stud dome on the flap snap
+        P_ss, U_ss = disc_part([0.0, _snap_y + 0.20, -1.35], [0.0, 1.0, 0.0], [1.0, 0.0, 0.0], 0.30, 0.22, n=16, r_end_frac=0.75)
         parts.append(('canteen_snap_stud', P_ss, U_ss))
-        # Stitch columns down both flap edges + a stitch row along the cover bottom front
+        # Stitches seated ON the curved surfaces: flap edge columns, cover front columns, bottom row
         si_ = 0
-        for sx_ in (-3.65, 3.65):
-            for z_ in np.arange(-2.5, 5.1, 1.15):
-                P_d, U_d = micro_box([sx_, 0.54 * D + 0.30, float(z_)], [0.34, 0.14, 0.62], _AX)
+        _fz = [s[0] for s in _flap_secs]; _fh = [s[1] for s in _flap_secs]
+        for sx_ in (-1.0, 1.0):
+            for z_ in np.arange(-1.9, 6.9, 0.85):
+                hw_ = float(np.interp(z_, _fz[::-1], _fh[::-1]))
+                x_ = sx_ * (hw_ - 0.38)
+                P_d, U_d = micro_box([x_, _front_y(x_, float(z_)) + 0.34, float(z_)], [0.30, 0.12, 0.50], _AX)
                 parts.append((f'canteen_flap_stitch_{si_}', P_d, U_d)); si_ += 1
-        for x_ in np.arange(-4.0, 4.01, 1.3):
-            P_d, U_d = micro_box([float(x_), 4.14, -7.4], [0.62, 0.14, 0.32], _AX)
+        for sx_ in (-4.9, 4.9):
+            for z_ in np.arange(-7.2, 2.7, 1.05):
+                P_d, U_d = micro_box([sx_, _front_y(sx_, float(z_)) - 0.01, float(z_)], [0.32, 0.12, 0.55], _AX)
+                parts.append((f'canteen_cover_stitch_{si_}', P_d, U_d)); si_ += 1
+        for x_ in np.arange(-5.0, 5.01, 1.25):
+            P_d, U_d = micro_box([float(x_), _front_y(float(x_), -7.3) - 0.01, -7.3], [0.62, 0.12, 0.32], _AX)
             parts.append((f'canteen_cover_stitch_{si_}', P_d, U_d)); si_ += 1
 
     out = []
@@ -1882,7 +1922,7 @@ def field_knife_in_sheath(center, yaw_rad=0.0, cant_rad=0.0, lean_rad=0.0, detai
 
     # 3. Anatomical handle with 5 finger-grip ridges (Z from 2.0 to 12.2 cm)
     h_rings = []
-    n_zh = 18
+    n_zh = 46  # v18: denser loft (18-ring aliasing made faceted grip washers)
     for i in range(n_zh):
         t = i / (n_zh - 1)
         z = 2.0 + 10.0 * t
@@ -1891,28 +1931,38 @@ def field_knife_in_sheath(center, yaw_rad=0.0, cant_rad=0.0, lean_rad=0.0, detai
         ridge = 0.22 * math.sin(10.0 * math.pi * t) if (0.12 < t < 0.88) else 0.0
         hw = (1.65 + ridge) * swell
         hd = (1.25 + ridge * 0.7) * swell
-        c2 = _round_rect_2d(hw, hd, min(hw, hd) * 0.62, n_corner=3)
+        c2 = _round_rect_2d(hw, hd, min(hw, hd) * 0.62, n_corner=4)
         h_rings.append(np.column_stack([c2[:, 0], c2[:, 1] + 0.25 * math.sin(math.pi * t), np.full(len(c2), z)]))
     P_hd, U_hd = loft_closed_solid(np.array(h_rings))
     parts.append(('knife_handle', P_hd, U_hd))
-    # Pommel cap at top of handle
-    P_pm, U_pm = beveled_box([0.0, 0.0, 12.35], [3.6, 2.8, 1.2], bevel=0.45, n_corner=3)
+    # Pommel cap at top of handle (v18: seated deeper, no shadow-gap ledge)
+    P_pm, U_pm = beveled_box([0.0, 0.0, 12.18], [3.5, 2.7, 1.15], bevel=0.38, n_corner=3)
     parts.append(('knife_pommel', P_pm, U_pm))
 
     # 4. Handle retention strap wrapping front of grip + metal snap
-    ret_c = np.array([
-        [-2.6, -0.6, 1.2],
-        [-2.6,  0.6, 2.8],
-        [-1.4,  1.55, 4.1],
-        [ 1.4,  1.55, 4.1],
-        [ 2.6,  0.6, 2.8],
-        [ 2.6, -0.6, 1.2],
+    ret_c = np.array([  # v18: path hugs the grip sides (wide swing made a sail fin clear of the grip)
+        [-2.62, -0.95, 0.75],
+        [-2.05, -0.25, 1.60],
+        [-1.80, 0.30, 2.75],
+        [-1.20, 1.22, 3.75],
+        [-0.55, 1.58, 4.05],
+        [ 0.55, 1.58, 4.05],
+        [ 1.20, 1.22, 3.75],
+        [ 1.80, 0.30, 2.75],
+        [ 2.05, -0.25, 1.60],
+        [ 2.62, -0.95, 0.75],
     ])
-    u_z = np.tile([0.0, 0.0, 1.0], (len(ret_c), 1))
-    r_y = np.tile([0.0, 1.0, 0.0], (len(ret_c), 1))
+    # per-station frames: radial = from handle axis, width = radial x tangent (constant refs made a sail fin)
+    _tg = np.gradient(ret_c, axis=0)
+    _tg = _tg / np.linalg.norm(_tg, axis=1, keepdims=True)
+    _rd = ret_c.copy(); _rd[:, 2] = 0.0; _rd[:, 1] -= 0.15
+    _rd = _rd / np.linalg.norm(_rd, axis=1, keepdims=True)
+    u_z = np.cross(_rd, _tg)
+    u_z = u_z / np.linalg.norm(u_z, axis=1, keepdims=True)
+    r_y = np.cross(_tg, u_z)
     P_rs, U_rs = swept_closed_strap(ret_c, u_z, r_y, width_cm=1.8, thick_cm=0.38, n_sec=8)
     parts.append(('knife_retention_strap', P_rs, U_rs))
-    P_ks, U_ks = beveled_box([0.0, 1.75, 4.1], [1.1, 0.38, 1.1], bevel=0.12, n_corner=2)
+    P_ks, U_ks = disc_part([0.0, 1.78, 4.05], [0.0, 1.0, 0.0], [1.0, 0.0, 0.0], 0.48, 0.22, n=18, r_end_frac=0.92)
     parts.append(('knife_snap', P_ks, U_ks))
 
     # 5. Belt hanger backplate + TWO closed belt loops (-Y side)
@@ -1939,19 +1989,15 @@ def field_knife_in_sheath(center, yaw_rad=0.0, cant_rad=0.0, lean_rad=0.0, detai
         _hw = np.array([0.95, 1.85, 2.15, 2.25, 2.45, 2.50])
         def _fy(z): return float(np.interp(z, _zs, _front))
         def _hwz(z): return float(np.interp(z, _zs, _hw))
-        # Stitch rows flanking the front spine rib + along both sheath side edges (raised dashes!)
+        # v18: subtle edge stitches only (rib-flank columns read as a white ladder); rivets carry the seam logic
         si_ = 0
-        for sx_ in (-0.80, 0.80):
-            for z_ in np.arange(-12.6, -1.3, 0.95):
-                P_d, U_d = micro_box([sx_, _fy(z_) + 0.02, float(z_)], [0.36, 0.18, 0.60], _AX)
-                parts.append((f'knife_sheath_stitch_rib{si_}', P_d, U_d)); si_ += 1
         for sx_ in (-1.0, 1.0):
-            for z_ in np.arange(-12.2, -1.1, 1.25):
-                P_d, U_d = micro_box([sx_ * (_hwz(z_) - 0.38), _fy(z_) + 0.02, float(z_)], [0.36, 0.18, 0.60], _AX)
+            for z_ in np.arange(-12.2, -1.1, 1.15):
+                P_d, U_d = micro_box([sx_ * (_hwz(z_) - 0.40), _fy(z_) - 0.01, float(z_)], [0.30, 0.10, 0.45], _AX)
                 parts.append((f'knife_sheath_stitch_edge{si_}', P_d, U_d)); si_ += 1
         # 3 steel rivets down the spine rib
         for ri_, z_ in enumerate((-10.6, -6.8, -3.0)):
-            P_r, U_r = disc_part([0.0, 1.30, z_], [0.0, 1.0, 0.0], [1.0, 0.0, 0.0], 0.30, 0.34, n=14)
+            P_r, U_r = disc_part([0.0, 1.24, z_], [0.0, 1.0, 0.0], [1.0, 0.0, 0.0], 0.30, 0.26, n=14)
             parts.append((f'knife_sheath_rivet_{ri_}', P_r, U_r))
         # Steel throat band over the sheath mouth + its 4 rivets + dark mouth liner strips
         P_tb, U_tb = placed_box([0.0, 0.0, 0.78], [5.7, 2.9, 0.80], _AX, bevel=0.18)
@@ -1981,22 +2027,27 @@ def field_knife_in_sheath(center, yaw_rad=0.0, cant_rad=0.0, lean_rad=0.0, detai
         for bi_, hz_ in enumerate((1.95, -5.15)):
             P_b, U_b = micro_box([0.0, -1.62, hz_], [3.2, 0.16, 0.42], _AX)
             parts.append((f'knife_hanger_stitch_{bi_}', P_b, U_b))
-        # Handle scale pins (steel, through both grip faces) — bayonet grip construction!
-        for pi_, (pz_, py_) in enumerate([(4.2, 0.16), (7.0, 0.25), (9.8, 0.16)]):
+        # Handle scale pins (steel, through both grip faces) — v18: seated flush by the grip profile
+        for pi_, pz_ in enumerate((4.2, 7.0, 9.8)):
+            _t = (pz_ - 2.0) / 10.0
+            _sw = 0.92 + 0.14 * math.sin(math.pi * _t)
+            _rd = 0.22 * math.sin(10.0 * math.pi * _t) if (0.12 < _t < 0.88) else 0.0
+            _hw_g = (1.65 + _rd) * _sw
+            _py_g = 0.25 * math.sin(math.pi * _t)
             for sx_ in (-1.0, 1.0):
-                P_r, U_r = disc_part([sx_ * 1.72, py_, pz_], [sx_, 0.0, 0.0], [0.0, 1.0, 0.0], 0.32, 0.40, n=14)
+                P_r, U_r = disc_part([sx_ * (_hw_g - 0.14), _py_g, pz_], [sx_, 0.0, 0.0], [0.0, 1.0, 0.0], 0.30, 0.34, n=14)
                 parts.append((f'knife_handle_rivet_{pi_}_{int(sx_ > 0)}', P_r, U_r))
-        # Bayonet pommel latch button (round, on pommel front face)
-        P_lb, U_lb = disc_part([0.95, 1.38, 12.35], [0.0, 1.0, 0.0], [1.0, 0.0, 0.0], 0.36, 0.34, n=14)
+        # Bayonet pommel latch button (round, on the pommel END face — M9 pattern)
+        P_lb, U_lb = disc_part([0.0, 0.0, 12.70], [0.0, 0.0, 1.0], [1.0, 0.0, 0.0], 0.34, 0.30, n=14)
         parts.append(('knife_pommel_latch', P_lb, U_lb))
         # Crossguard muzzle ring at the right guard end (barrel ring — the bayonet signature!)
-        P_mr, U_mr = torus_part([3.05, 0.0, 1.45], [0.0, 0.0, 1.0], [1.0, 0.0, 0.0], 0.95, 0.27, n=22, m=9)
+        P_mr, U_mr = torus_part([2.80, 0.0, 1.45], [0.0, 0.0, 1.0], [1.0, 0.0, 0.0], 0.88, 0.24, n=22, m=9)
         parts.append(('knife_guard_muzzle_ring', P_mr, U_mr))
         # Retention strap: stitch dashes along its top edge + round snap stud on the square snap base
         for xi_, x_ in enumerate(np.arange(-1.2, 1.21, 0.6)):
             P_d, U_d = micro_box([float(x_), 1.72, 4.82], [0.42, 0.14, 0.24], _AX)
             parts.append((f'knife_retention_stitch_{xi_}', P_d, U_d))
-        P_ss, U_ss = disc_part([0.0, 1.92, 4.1], [0.0, 1.0, 0.0], [1.0, 0.0, 0.0], 0.40, 0.34, n=16)
+        P_ss, U_ss = disc_part([0.0, 1.92, 4.05], [0.0, 1.0, 0.0], [1.0, 0.0, 0.0], 0.30, 0.26, n=16, r_end_frac=0.8)
         parts.append(('knife_snap_stud', P_ss, U_ss))
 
     out = []
@@ -3805,9 +3856,13 @@ def lc2_canteen_cover_v11(center, yaw_rad=0.0, tilt_rad=0.0, detail=False):
     parts.append(('canteen_cover', P_cov, U_cov))
 
     # Collar rim piping + horizontal seam piping (LC-2 two-panel construction)
+    # v18: full-density ring path pushed out ~half the tube radius (subsampled chords floated as fins)
     for pname, pz_, pr_ in (('canteen_collar_pipe', 7.58, 0.17), ('canteen_seam_pipe', 1.20, 0.13)):
         hw_, hd_ = cover_wh(pz_)
-        path = np.array(cover_ring(pz_, hw_, hd_)[::2], dtype=np.float64)
+        path = np.array(cover_ring(pz_, hw_, hd_), dtype=np.float64)
+        _rad = path.copy(); _rad[:, 2] = 0.0
+        _rad = _rad / np.linalg.norm(_rad, axis=1, keepdims=True)
+        path = path + _rad * (pr_ * 0.45)
         P_pp, U_pp = piping_along_path(path, radius_cm=pr_, closed=True, n_rad=6)
         parts.append((pname, P_pp, U_pp))
 
@@ -3829,24 +3884,52 @@ def lc2_canteen_cover_v11(center, yaw_rad=0.0, tilt_rad=0.0, detail=False):
         P_th2, U_th2 = piping_along_path(tether, radius_cm=0.14, closed=False, n_rad=6)
         parts.append(('canteen_cap_tether', P_th2, U_th2))
 
-    # Two LC-2 flap ears lying on the front shoulder over the collar, brass snaps (refs 02/05)
+    # Two LC-2 flap ears on the front shoulder over the collar, brass snaps (refs 02/05)
+    # v18: ears swept on the cover curvature (rotated slabs cut into / floated off the shoulder)
     for sgn in (-1.0, 1.0):
-        Re_ = rot_z(-sgn * 0.42) @ rot_x(0.30)
-        axes = [Re_ @ np.array([1.0, 0.0, 0.0]), Re_ @ np.array([0.0, 1.0, 0.0]), Re_ @ np.array([0.0, 0.0, 1.0])]
-        c_ear = np.array([sgn * 2.70, 3.55, 5.15])
-        P_e, U_e = beveled_box([0.0, 0.0, 0.0], [4.5, 0.34, 3.4], bevel=0.50, n_corner=3, rot_R=np.column_stack(axes))
-        parts.append((f'canteen_flap_ear_{int(sgn)}', P_e + c_ear[None, None, :], U_e))
-        c_sn = c_ear + Re_ @ np.array([0.0, 0.30, -1.20])
-        P_sd, U_sd = disc_part(c_sn, axes[1], axes[0], 0.52, 0.26, n=16)
+        _ec = sgn * 2.55
+        _esec = [(6.9, 1.45), (6.0, 1.62), (5.0, 1.68), (4.0, 1.52), (3.3, 1.05), (2.9, 0.45)]
+        _erings = []
+        for (ez_, hw_e) in _esec:
+            _cw = cover_wh(ez_)
+            _xs = np.linspace(_ec - hw_e, _ec + hw_e, 7)
+            _fr = [(float(x_), _se_front_y(float(x_), _cw[0], _cw[1], e_exp) + 0.34, ez_) for x_ in _xs]
+            _bk = [(float(x_), _se_front_y(float(x_), _cw[0], _cw[1], e_exp) + 0.04, ez_) for x_ in _xs[::-1]]
+            _erings.append(_fr + _bk)
+        P_e, U_e = loft_closed_solid(np.array(_erings, dtype=np.float64))
+        parts.append((f'canteen_flap_ear_{int(sgn)}', P_e, U_e))
+        _cw3 = cover_wh(3.55)
+        _sy = _se_front_y(_ec, _cw3[0], _cw3[1], e_exp) + 0.34
+        P_sd, U_sd = disc_part([_ec, _sy + 0.08, 3.55], [sgn * 0.30, 0.95, 0.05], [1.0, 0.0, 0.0], 0.46, 0.26, n=16)
         parts.append((f'canteen_snap_ear_{int(sgn)}', P_sd, U_sd))
 
     # Front pocket with flap + snap (lower front, refs 02)
-    y_pk = _se_front_y(0.9, *cover_wh(-4.2), e_exp) + 0.42
-    P_pk, U_pk = beveled_box([0.9, y_pk, -4.6], [6.4, 1.05, 5.6], bevel=0.42, n_corner=3)
+    # v18: pocket/flap swept on the cover curvature (flat slabs floated off the curved wall)
+    def _pk_off(x_, z_):
+        _cw = cover_wh(z_)
+        _tx = min(max(abs(x_ - 0.9) / 3.2, 0.0), 1.0)
+        _edge = 0.5 + 0.5 * math.cos(math.pi * _tx)
+        _tz = min(max((z_ + 7.3) / 0.7, 0.0), 1.0) * min(max((-2.35 - z_) / 0.7, 0.0), 1.0)
+        return _se_front_y(x_, _cw[0], _cw[1], e_exp) + 0.14 + 0.81 * _edge * _tz
+    _pk_rows = []
+    for _pz in (-7.35, -6.9, -5.5, -4.2, -3.2, -2.75, -2.45):
+        _xs = np.linspace(-2.3, 4.1, 9)
+        _fr = [(float(x_), _pk_off(float(x_), _pz), _pz) for x_ in _xs]
+        _cw = cover_wh(_pz)
+        _bk = [(float(x_), _se_front_y(float(x_), _cw[0], _cw[1], e_exp) + 0.03, _pz) for x_ in _xs[::-1]]
+        _pk_rows.append(_fr + _bk)
+    P_pk, U_pk = loft_closed_solid(np.array(_pk_rows, dtype=np.float64))
     parts.append(('canteen_pocket', P_pk, U_pk))
-    P_pf, U_pf = beveled_box([0.9, y_pk + 0.30, -2.15], [6.4, 0.32, 1.9], bevel=0.28, n_corner=3)
+    _pf_rows = []
+    for _pz in (-3.15, -2.7, -2.1, -1.75):
+        _xs = np.linspace(-2.15, 3.95, 9)
+        _fr = [(float(x_), _pk_off(float(x_), _pz) + 0.24, _pz) for x_ in _xs]
+        _bk = [(float(x_), _pk_off(float(x_), _pz) - 0.06, _pz) for x_ in _xs[::-1]]
+        _pf_rows.append(_fr + _bk)
+    P_pf, U_pf = loft_closed_solid(np.array(_pf_rows, dtype=np.float64))
     parts.append(('canteen_pocket_flap', P_pf, U_pf))
-    P_sd2, U_sd2 = disc_part([0.9, y_pk + 0.54, -2.45], [0.0, 1.0, 0.0], [1.0, 0.0, 0.0], 0.46, 0.26, n=16)
+    y_pk = _pk_off(0.9, -2.95) + 0.24
+    P_sd2, U_sd2 = disc_part([0.9, y_pk + 0.06, -2.95], [0.0, 1.0, 0.0], [1.0, 0.0, 0.0], 0.44, 0.26, n=16)
     parts.append(('canteen_snap_pocket', P_sd2, U_sd2))
 
     # Two closed ellipse belt loops + bridges (identical centres to tactical_canteen, v10 logic;
@@ -3881,8 +3964,8 @@ def lc2_canteen_cover_v11(center, yaw_rad=0.0, tilt_rad=0.0, detail=False):
             y_ = _se_front_y(float(x_), hw_h, hd_h, e_exp) + 0.04
             P_d, U_d = micro_box([float(x_), y_, -7.55], [0.62, 0.13, 0.30], _AX)
             parts.append((f'canteen_hem_stitch_{si_}', P_d, U_d)); si_ += 1
-        for x_ in np.arange(-1.9, 3.71, 1.15):  # pocket flap stitch row
-            P_d, U_d = micro_box([float(x_), y_pk + 0.50, -1.78], [0.62, 0.13, 0.30], _AX)
+        for x_ in np.arange(-1.9, 3.71, 1.15):  # pocket flap stitch row (on the curved flap front)
+            P_d, U_d = micro_box([float(x_), _pk_off(float(x_), -1.95) + 0.26, -1.95], [0.62, 0.13, 0.30], _AX)
             parts.append((f'canteen_pocket_stitch_{si_}', P_d, U_d)); si_ += 1
         # Drain grommet at the cover bottom centre
         P_gr, U_gr = disc_part([0.0, 0.0, -8.62], [0.0, 0.0, -1.0], [1.0, 0.0, 0.0], 0.46, 0.18, n=16)
