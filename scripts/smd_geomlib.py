@@ -1511,9 +1511,10 @@ def military_frame_buckle(center, width_cm=6.2, height_cm=5.2, thick_cm=0.72, ro
     P, U = beveled_box([0.0, 0.02, 0.0], [bar_t * 0.92, thick_cm * 0.94, height_cm - bar_t], bevel=0.10, n_corner=2)
     parts.append(('buckle_centerbar', P, U))
     # v14: twin prongs hinged on the center bar front, fronts flush with the rails
+    # v19: narrower + offset outboard so the two needles read separately from the center bar
     for _psx in (-1.0, 1.0):
-        P, U = beveled_box([_psx * bar_t * 0.61, thick_cm * 0.5 - 0.13, -0.15],
-                           [0.34, 0.26, height_cm * 0.74], bevel=0.06, n_corner=2)
+        P, U = beveled_box([_psx * (bar_t * 0.5 + 0.16), thick_cm * 0.5 - 0.13, -0.05],
+                           [0.22, 0.26, height_cm * 0.62], bevel=0.06, n_corner=2)
         parts.append((f'buckle_prong_{1 if _psx > 0 else -1}', P, U))
     out = []
     for sn, P, U in parts:
@@ -3733,11 +3734,23 @@ def alice_mag_pouch_v11(center, size_wdh, yaw_rad=0.0, tilt_rad=0.0, side_bellow
     P_bp, U_bp = piping_along_path(np.array(path_b, dtype=np.float64), radius_cm=0.12, closed=True, n_rad=6)
     parts.append(('pouch_bottom_piping', P_bp, U_bp))
 
-    # Front flap: proud panel (bottom edge at ~10% H) + top wrap over the lid
-    tz_f = 0.72
-    hw_f, hd_f = prof(tz_f)
-    y_front_f = _se_front_y(0.0, hw_f, hd_f, e_exp) + pillow(0.0, tz_f)
-    P_fl, U_fl = beveled_box([0.0, y_front_f + 0.24, H * 0.24], [W * 0.96, 0.42, H * 0.50], bevel=0.18, n_corner=3)  # v11b: bevel < half-thick (uvdeg fix)
+    # Front flap: panel swept on the front curvature (v19: flat slab floated ~1.3cm off at the edges)
+    def _flap_surf(x_, z_):
+        tz_ = min(max((z_ + 0.5 * H) / H, 0.0), 1.0)
+        hw_z, hd_z = prof(tz_)
+        return _se_front_y(x_, hw_z, hd_z, e_exp) + pillow(x_, tz_)
+    def _flap_front(x_, z_):
+        _tx = min(max(abs(x_) / (0.48 * W), 0.0), 1.0)
+        _off = 0.06 + 0.28 * (1.0 - _tx ** 2) ** 0.7
+        _tzr = min(max((z_ + 0.25) / 0.85, 0.0), 1.0)
+        return _flap_surf(x_, z_) + 0.07 + _off * (0.35 + 0.65 * _tzr)  # v19: min 0.07 wall (zero-thick edge row gave uvdeg)
+    _fl_rows = []
+    for _fz in (-0.25, 0.6, 2.0, 3.6, 5.0, 6.15):
+        _xs = np.linspace(-0.48 * W, 0.48 * W, 9)
+        _fr = [(float(x_), _flap_front(float(x_), _fz), _fz) for x_ in _xs]
+        _bk = [(float(x_), _flap_surf(float(x_), _fz) + 0.02, _fz) for x_ in _xs[::-1]]
+        _fl_rows.append(_fr + _bk)
+    P_fl, U_fl = loft_closed_solid(np.array(_fl_rows, dtype=np.float64))
     parts.append(('pouch_flap', P_fl, U_fl))
     # top wrap as swept strap over the lid (v11c: box wrap gave uvdeg tris; swept strap is watertight)
     wr_path = np.array([[0.0, -2.45, 5.55], [0.0, -2.30, 6.15], [0.0, -1.20, 6.48], [0.0, 0.60, 6.52], [0.0, 2.20, 6.30], [0.0, 2.95, 5.75]], dtype=np.float64)
@@ -3746,7 +3759,7 @@ def alice_mag_pouch_v11(center, size_wdh, yaw_rad=0.0, tilt_rad=0.0, side_bellow
     wr_rad = wr_rad / np.linalg.norm(wr_rad, axis=1, keepdims=True)
     P_wr, U_wr = swept_closed_strap(wr_path, wr_up, wr_rad, width_cm=W * 0.90, thick_cm=0.34, n_sec=8)
     parts.append(('pouch_flap_wrap', P_wr, U_wr))
-    flap_front_y = y_front_f + 0.45
+    flap_front_y = _flap_front(0.0, H * 0.10)  # centre front at clasp-tab height (v19)
 
     # Centre snap tab + clasp over the flap bottom edge (LC-2 buckle fastener)
     P_tab, U_tab = beveled_box([0.0, flap_front_y + 0.14, H * 0.10], [2.3, 0.30, 3.6], bevel=0.12, n_corner=2)
@@ -3759,12 +3772,12 @@ def alice_mag_pouch_v11(center, size_wdh, yaw_rad=0.0, tilt_rad=0.0, side_bellow
     # Geometry stitch detail: flap perimeter, two front panel seams, bottom seam row
     _AX = [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]]
     si = 0
-    for x_ in np.arange(-4.05, 4.06, 1.15):  # flap bottom edge row
-        P_d, U_d = micro_box([float(x_), flap_front_y + 0.03, 0.55], [0.62, 0.13, 0.30], _AX)
+    for x_ in np.arange(-4.05, 4.06, 1.15):  # flap bottom edge row (v19: follows curved flap front)
+        P_d, U_d = micro_box([float(x_), _flap_front(float(x_), 0.55) + 0.02, 0.55], [0.62, 0.13, 0.30], _AX)
         parts.append((f'pouch_flap_stitch_b{si}', P_d, U_d)); si += 1
-    for sx_ in (-4.32, 4.32):  # flap side columns
+    for sx_ in (-4.32, 4.32):  # flap side columns (v19: follows curved flap front)
         for z_ in np.arange(1.15, 5.4, 1.15):
-            P_d, U_d = micro_box([sx_, flap_front_y + 0.03, float(z_)], [0.30, 0.13, 0.62], _AX)
+            P_d, U_d = micro_box([sx_, _flap_front(sx_, float(z_)) + 0.02, float(z_)], [0.30, 0.13, 0.62], _AX)
             parts.append((f'pouch_flap_stitch_s{si}', P_d, U_d)); si += 1
     for sx_ in (-0.26 * W, 0.26 * W):  # body front panel seams below flap
         for z_ in np.arange(-4.6, -0.75, 1.15):  # v14: start above hem row (corner dash overlap fix)
@@ -3778,6 +3791,20 @@ def alice_mag_pouch_v11(center, size_wdh, yaw_rad=0.0, tilt_rad=0.0, side_bellow
         y_ = _se_front_y(float(x_), hw_b, hd_b, e_exp) + pillow(float(x_), 0.09) + 0.02
         P_d, U_d = micro_box([float(x_), y_, -0.5 * H + 1.05], [0.62, 0.13, 0.30], _AX)
         parts.append((f'pouch_hem_stitch_{si}', P_d, U_d)); si += 1
+    # v19: X-bartacks at bottom panel corners (load points — duffel lesson, study §6)
+    _hwc, _hdc = prof(0.10)
+    _zc = -0.5 * H + 1.30
+    for _sx in (-1.0, 1.0):
+        _xc = _sx * (_hwc - 0.62)
+        _yf = _se_front_y(_xc, _hwc, _hdc, e_exp) + pillow(_xc, 0.10) + 0.02
+        _yb = -_se_front_y(_xc, _hwc, _hdc, e_exp) - 0.02
+        for _sgn in (-1.0, 1.0):
+            _ry = rot_y(_sgn * 0.72)
+            _axes = [_ry @ np.array([1.0, 0.0, 0.0]), np.array([0.0, 1.0, 0.0]), _ry @ np.array([0.0, 0.0, 1.0])]
+            P_d, U_d = micro_box([_xc, _yf, _zc], [0.95, 0.13, 0.30], _axes)
+            parts.append((f'pouch_xbartack_f{si}', P_d, U_d)); si += 1
+            P_d, U_d = micro_box([_xc, _yb, _zc], [0.95, 0.13, 0.30], _axes)
+            parts.append((f'pouch_xbartack_b{si}', P_d, U_d)); si += 1
     for sgn_x in (-1.0, 1.0):  # side-face stitch columns following the bellows pleat
         for z_ in np.arange(-4.4, 4.41, 1.15):
             tz_ = (float(z_) + 0.5 * H) / H
@@ -5065,3 +5092,402 @@ def transfer_github_smd_to_body(src_path, target_body, scale=1.0, rot_R=None, of
             new_vs.append(nv)
         tris_out.append((mat_name, new_vs))
     return {'nodes': dict(nodes_t), 'frames': {0: dict(target_body.frame0)}, 'triangles': tris_out}
+
+
+# =============================================================================
+# v19: ALICE medium backpack (refs_logic/backpack_alice, study §3)
+# Local frame: origin at pack centre on torso axis, +X wearer-left, +Y back/outward
+# (pocket side), +Z up. Torso-following parts (shoulder straps, sternum strap,
+# kidney pad, waist belt) sample the wearer's torso slices passed via `torso`.
+# =============================================================================
+def torso_profile_local(body, center, yaw_rad=0.0, z_lo=92.0, z_hi=154.0, step=4.0, n_ang=96):
+    """Sample torso slices (world z) into a local-frame profile dict for alice_pack."""
+    center = np.asarray(center, dtype=np.float64)
+    Rz = rot_z(-yaw_rad)
+    zs, ctrs, rs = [], [], []
+    z = float(z_lo)
+    while z <= z_hi + 1e-6:
+        s = body.slice_torso_z(float(z), n_ang=n_ang)
+        c3 = np.array([s['ctr_xy'][0], s['ctr_xy'][1], float(z)])
+        cl = Rz @ (c3 - center)
+        zs.append(float(cl[2])); ctrs.append((float(cl[0]), float(cl[1])))
+        rs.append(np.asarray(s['r'], dtype=np.float64))
+        z += step
+    rs = np.array(rs)
+    if yaw_rad:
+        shift = int(round(yaw_rad / (2 * math.pi) * n_ang)) % n_ang
+        rs = np.roll(rs, -shift, axis=1)
+    th = np.linspace(0.0, 2.0 * math.pi, n_ang, endpoint=False)
+    return {'zs': np.array(zs), 'ctrs': np.array(ctrs), 'rs': rs, 'thetas': th, 'body': body}
+
+
+def _torso_pt(torso, z_local, phi_deg, off=0.0):
+    """Torso surface point (local) at height z_local, azimuth phi_deg (0=+X, 90=+Y back), offset outward off."""
+    zs = torso['zs']; ctrs = torso['ctrs']; rs = torso['rs']; th = torso['thetas']
+    zc = min(max(float(z_local), zs[0]), zs[-1])
+    iz = int(np.searchsorted(zs, zc))
+    if iz == 0:
+        i0 = i1 = 0; fz = 0.0
+    elif iz >= len(zs):
+        i0 = i1 = len(zs) - 1; fz = 0.0
+    else:
+        i0, i1 = iz - 1, iz
+        fz = (zc - zs[i0]) / max(zs[i1] - zs[i0], 1e-9)
+    phi = math.radians(phi_deg) % (2 * math.pi)
+    n = len(th)
+    pos = phi / (2 * math.pi) * n
+    ia0 = int(math.floor(pos)) % n; ia1 = (ia0 + 1) % n
+    fa = pos - math.floor(pos)
+    def _r(iz_):
+        return rs[iz_, ia0] * (1 - fa) + rs[iz_, ia1] * fa
+    r = _r(i0) * (1 - fz) + _r(i1) * fz
+    cx = ctrs[i0][0] * (1 - fz) + ctrs[i1][0] * fz
+    cy = ctrs[i0][1] * (1 - fz) + ctrs[i1][1] * fz
+    return np.array([cx + (r + off) * math.cos(phi), cy + (r + off) * math.sin(phi), float(z_local)])
+
+
+def _nominal_torso(center_y=0.0):
+    """Fallback ellipse torso (male_04 sampled radii) when no body profile is passed."""
+    tab = [(96, 18.4, 15.4, 0.3), (104, 17.8, 14.2, -0.2), (112, 16.8, 13.0, -0.8),
+           (120, 16.5, 12.6, -0.9), (128, 17.1, 12.6, -0.1), (136, 19.6, 13.4, 0.8),
+           (142, 23.1, 13.2, 1.8), (146, 23.6, 12.3, 2.3), (150, 22.9, 10.5, 2.5), (154, 21.0, 8.0, 2.6)]
+    th = np.linspace(0.0, 2.0 * math.pi, 96, endpoint=False)
+    zs, ctrs, rs = [], [], []
+    for (zw, rx, ry, cyy) in tab:
+        zs.append(zw - 116.0)  # nominal centre z=116 world
+        ctrs.append((0.0, cyy - center_y))
+        rs.append(rx * ry / np.sqrt((ry * np.cos(th)) ** 2 + (rx * np.sin(th)) ** 2))
+    return {'zs': np.array(zs), 'ctrs': np.array(ctrs), 'rs': np.array(rs), 'thetas': th}
+
+
+def alice_pack(center, yaw_rad=0.0, torso=None, detail=True):
+    """ALICE medium pack worn: sack + lid + carry handle + drawstring collar, 3 front cargo
+    pockets (flap + strap + frame buckle + snaps), 2 compression straps with D-rings,
+    aluminium H-frame with hangers, torso-following padded shoulder straps + load lifters,
+    sternum strap, kidney pad, waist belt with fastex (study §3 anatomy)."""
+    center = np.asarray(center, dtype=np.float64)
+    R = rot_z(yaw_rad)
+    parts = []
+    if torso is None:
+        torso = _nominal_torso(center_y=float(center[1]))
+    e_exp = 2.7
+
+    def _frames(path):
+        path = np.asarray(path, dtype=np.float64)
+        tg = np.gradient(path, axis=0)
+        tg = tg / np.maximum(np.linalg.norm(tg, axis=1, keepdims=True), 1e-9)
+        return tg
+
+    def _strap_frames(path, ctr_at):
+        tg = _frames(path)
+        rd0 = np.asarray(path, dtype=np.float64).copy()
+        for i in range(len(path)):
+            c = ctr_at(path[i])
+            rd0[i] = [path[i][0] - c[0], path[i][1] - c[1], 0.0]
+        rd0 = rd0 / np.maximum(np.linalg.norm(rd0, axis=1, keepdims=True), 1e-9)
+        up = np.cross(rd0, tg)
+        up = up / np.maximum(np.linalg.norm(up, axis=1, keepdims=True), 1e-9)
+        rad = np.cross(tg, up)
+        return up, rad
+
+    # ---------- main sack: superellipse loft, stuffed front pillow ----------
+    _sz = np.array([-13.0, -10.0, -4.0, 4.0, 12.0, 19.0, 22.5, 24.0, 25.2])
+    _shw = np.array([16.4, 17.6, 18.2, 18.2, 18.0, 17.4, 16.4, 15.0, 11.5])
+    _shd = np.array([10.6, 11.2, 11.7, 11.8, 11.5, 11.0, 10.4, 9.4, 7.6])
+    _scy = np.array([31.0, 31.1, 31.25, 31.3, 31.25, 31.15, 31.05, 30.95, 30.9])
+    def _sack_prof(z):
+        return (float(np.interp(z, _sz, _shw)), float(np.interp(z, _sz, _shd)), float(np.interp(z, _sz, _scy)))
+    def _pillow(x, z):
+        hw, hd, cy = _sack_prof(z)
+        tz = min(max((z + 13.0) / 38.2, 0.0), 1.0)
+        return 1.15 * max(0.0, 1.0 - (x / hw) ** 2) * math.sin(math.pi * min(1.0, 0.10 + 0.82 * tz)) ** 0.7
+    def _sack_front_y(x, z):
+        hw, hd, cy = _sack_prof(z)
+        return cy + _se_front_y(x, hw, hd, e_exp) + _pillow(x, z)
+    s_rings = []
+    for z_ in _sz:
+        hw, hd, cy = _sack_prof(float(z_))
+        ring = []
+        for iu in range(28):
+            a = 2.0 * math.pi * iu / 28
+            ca, sa = math.cos(a), math.sin(a)
+            x = hw * (1.0 if ca >= 0 else -1.0) * abs(ca) ** (2.0 / e_exp)
+            y = cy + hd * (1.0 if sa >= 0 else -1.0) * abs(sa) ** (2.0 / e_exp)
+            if sa > 0:
+                y += _pillow(x, float(z_))
+            ring.append([x, y, float(z_)])
+        s_rings.append(ring)
+    P_sk, U_sk = loft_closed_solid(np.array(s_rings), cap_start=True, cap_end=True)
+    parts.append(('alice_sack', P_sk, U_sk))
+    if detail:
+        P_gr, U_gr = disc_part([0.0, _sack_prof(-13.0)[2], -13.15], [0.0, 0.0, -1.0], [1.0, 0.0, 0.0], 0.85, 0.22, n=16)
+        parts.append(('alice_drain_grommet', P_gr, U_gr))
+
+    # ---------- lid over the top + carry handle ----------
+    _lid_sec = [(42.75, 20.1, 17.6), (42.25, 23.3, 18.2), (39.95, 25.5, 18.6), (35.35, 26.7, 18.8),
+                (30.35, 27.1, 18.8), (25.6, 26.3, 18.6), (22.7, 24.2, 17.6)]
+    _lid_rows = []
+    for si_, (ly, lz, lhw) in enumerate(_lid_sec):
+        if si_ == 0:
+            dy, dz = _lid_sec[1][0] - ly, _lid_sec[1][1] - lz
+        elif si_ == len(_lid_sec) - 1:
+            dy, dz = ly - _lid_sec[-2][0], lz - _lid_sec[-2][1]
+        else:
+            dy, dz = _lid_sec[si_ + 1][0] - _lid_sec[si_ - 1][0], _lid_sec[si_ + 1][1] - _lid_sec[si_ - 1][1]
+        nl = math.hypot(dy, dz) or 1.0
+        ny, nz = dz / nl, -dy / nl  # outward normal in (y,z)
+        crown = 0.7 if 0 < si_ < len(_lid_sec) - 1 else 0.25
+        xs = np.linspace(-lhw, lhw, 9)
+        fr = [(float(x_), ly + 0.12 * math.sin(math.pi * (float(x_) / lhw) ** 2 * 0.5), lz + crown * (1.0 - (float(x_) / lhw) ** 2)) for x_ in xs]
+        bk = [(float(x_), ly - ny * 0.55, lz - nz * 0.55 + crown * (1.0 - (float(x_) / lhw) ** 2) - 0.55 * 0.0) for x_ in xs[::-1]]
+        _lid_rows.append(fr + bk)
+    P_ld, U_ld = loft_closed_solid(np.array(_lid_rows, dtype=np.float64))
+    parts.append(('alice_lid', P_ld, U_ld))
+    _hnd_path = np.array([[0.0, 38.35, 27.0], [0.0, 35.85, 29.7], [0.0, 31.35, 30.4], [0.0, 26.85, 29.7], [0.0, 24.35, 27.2]])
+    _hnd_up = np.tile([1.0, 0.0, 0.0], (len(_hnd_path), 1))
+    _hnd_rd = np.array([[0.0, 0.35, 1.0], [0.0, 0.12, 1.0], [0.0, 0.0, 1.0], [0.0, -0.12, 1.0], [0.0, -0.35, 1.0]])
+    _hnd_rd = _hnd_rd / np.linalg.norm(_hnd_rd, axis=1, keepdims=True)
+    P_hn, U_hn = swept_closed_strap(_hnd_path, _hnd_up, _hnd_rd, width_cm=3.6, thick_cm=0.35, n_sec=8)
+    parts.append(('alice_handle', P_hn, U_hn))
+
+    # ---------- drawstring collar band + cord ----------
+    _col_pts = []
+    for a_ in np.linspace(0, 2 * math.pi, 21):
+        _col_pts.append([17.35 * math.cos(a_), 31.15 + 11.35 * math.sin(a_), 20.3])
+    _col_pts = np.array(_col_pts)
+    _col_rd = _col_pts.copy(); _col_rd[:, 2] = 0.0; _col_rd[:, 1] -= 31.15
+    _col_rd = _col_rd / np.linalg.norm(_col_rd, axis=1, keepdims=True)
+    _col_up = np.tile([0.0, 0.0, 1.0], (len(_col_pts), 1))
+    P_cl2, U_cl2 = swept_closed_strap(_col_pts, _col_up, _col_rd, width_cm=2.6, thick_cm=0.35, n_sec=8)
+    parts.append(('alice_collar', P_cl2, U_cl2))
+    if detail:
+        _cord = np.array([[0.0, 42.6, 20.3], [0.5, 43.7, 15.5], [-0.4, 44.2, 11.0], [0.3, 44.0, 7.2]])
+        P_cd2, U_cd2 = piping_along_path(_cord, radius_cm=0.17, closed=False, n_rad=6)
+        parts.append(('alice_drawstring', P_cd2, U_cd2))
+        P_tg, U_tg = disc_part([0.35, 44.1, 9.6], [0.1, 0.35, -1.0], [1.0, 0.0, 0.0], 0.44, 1.35, n=12, r_end_frac=0.9)
+        parts.append(('alice_toggle', P_tg, U_tg))
+
+    # ---------- three front cargo pockets (flap + strap + buckle + snaps) ----------
+    def _pk_depth(z):
+        _tz = np.array([-12.0, -9.0, -3.0, 3.0, 6.0, 8.5])
+        _td = np.array([1.2, 4.4, 5.6, 5.4, 4.0, 1.2])
+        return float(np.interp(z, _tz, _td))
+    def _pk_front_y(px, hw_p, x, z):
+        s_ = max(0.0, 1.0 - abs((x - px) / hw_p) ** e_exp) ** (1.0 / e_exp)
+        return _sack_front_y(x, z) + 0.25 + _pk_depth(z) * s_
+    for pi_, (px, hw_p) in enumerate(((-11.8, 5.9), (0.0, 6.4), (11.8, 5.9))):
+        _pk_rows = []
+        for _pz in (-12.0, -9.0, -3.0, 3.0, 6.0, 8.5):
+            _xs = np.linspace(px - hw_p, px + hw_p, 7)
+            _fr = [(float(x_), _pk_front_y(px, hw_p, float(x_), _pz), _pz) for x_ in _xs]
+            _bk = [(float(x_), _sack_front_y(float(x_), _pz) - 1.8, _pz) for x_ in _xs[::-1]]
+            _pk_rows.append(_fr + _bk)
+        P_pk2, U_pk2 = loft_closed_solid(np.array(_pk_rows, dtype=np.float64))
+        parts.append((f'alice_pocket_{pi_}', P_pk2, U_pk2))
+        _fl_rows2 = []
+        for (_fz, _off) in ((8.8, 0.05), (7.2, 0.30), (4.4, 0.36), (1.4, 0.36), (-0.2, 0.14)):
+            _zz = min(_fz, 6.0)
+            _xs = np.linspace(px - hw_p + 0.35, px + hw_p - 0.35, 7)
+            _fr = [(float(x_), _pk_front_y(px, hw_p, float(x_), _zz) + _off, _fz) for x_ in _xs]
+            _bk = [(float(x_), _pk_front_y(px, hw_p, float(x_), _zz) + 0.04, _fz) for x_ in _xs[::-1]]
+            _fl_rows2.append(_fr + _bk)
+        P_pf2, U_pf2 = loft_closed_solid(np.array(_fl_rows2, dtype=np.float64))
+        parts.append((f'alice_pocketflap_{pi_}', P_pf2, U_pf2))
+        _st_path = []
+        for _pz in (7.6, 5.0, 2.0, -1.0, -4.0, -8.0, -10.5, -12.2):
+            _fz2 = min(max((_pz + 0.2) / 1.2, 0.0), 1.0)
+            _st_path.append([px, _pk_front_y(px, hw_p, px, min(_pz, 6.0)) + 0.14 + 0.38 * _fz2, _pz])
+        _st_path = np.array(_st_path)
+        _st_up = np.tile([1.0, 0.0, 0.0], (len(_st_path), 1))
+        _st_rd = np.tile([0.0, 1.0, 0.0], (len(_st_path), 1))
+        P_st2, U_st2 = swept_closed_strap(_st_path, _st_up, _st_rd, width_cm=2.7, thick_cm=0.28, n_sec=8)
+        parts.append((f'alice_pocketstrap_{pi_}', P_st2, U_st2))
+        _bk_y = _pk_front_y(px, hw_p, px, 3.0) + 0.66
+        for sn_b, P_b2, U_b2 in military_frame_buckle([px, _bk_y, 3.0], width_cm=3.8, height_cm=4.4, thick_cm=0.5):
+            parts.append((f'alice_pocketbuckle_{pi_}_{sn_b}', P_b2, U_b2))
+        if detail:
+            for _kz, _zz in enumerate((-9.8, -11.4)):
+                P_sd3, U_sd3 = disc_part([px, _pk_front_y(px, hw_p, px, _zz) + 0.30, _zz], [0.0, 1.0, 0.0], [1.0, 0.0, 0.0], 0.42, 0.24, n=14)
+                parts.append((f'alice_pocketstud_{pi_}_{_kz}', P_sd3, U_sd3))
+            for _sx2 in (-1.0, 1.0):  # pocket side stitch columns
+                for _zz in np.arange(-9.5, 5.5, 1.7):
+                    _xs2 = px + _sx2 * (hw_p - 0.55)
+                    P_d2, U_d2 = micro_box([_xs2, _pk_front_y(px, hw_p, _xs2, float(_zz)) + 0.02, float(_zz)], [0.30, 0.13, 0.62], [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]])
+                    parts.append((f'alice_pocketstitch_{pi_}_{_sx2}_{_zz}', P_d2, U_d2))
+
+    # ---------- two compression straps over lid + D-rings ----------
+    def _front_y_at(x_, z_):
+        yv = _sack_front_y(x_, z_)
+        for (px2, hw2) in ((-11.8, 5.9), (0.0, 6.4), (11.8, 5.9)):
+            if abs(x_ - px2) < hw2:
+                yv = max(yv, _pk_front_y(px2, hw2, x_, z_))
+        return yv
+    for sgn in (-1.0, 1.0):
+        _cx = sgn * 9.5
+        _cp = [(_cx, 23.6, 26.0), (_cx, 30.0, 27.6), (_cx, 38.0, 26.3), (_cx, 42.2, 23.1),
+               (_cx, _front_y_at(_cx, 12.0) + 0.30, 12.0), (_cx, _front_y_at(_cx, 2.0) + 0.30, 2.0),
+               (_cx, _front_y_at(_cx, -8.0) + 0.30, -8.0), (_cx, _front_y_at(_cx, -12.3) + 0.30, -12.3),
+               (_cx, _front_y_at(_cx, -12.8) + 0.05, -12.8)]
+        _cp = np.array(_cp)
+        _cp_up = np.tile([1.0, 0.0, 0.0], (len(_cp), 1))
+        _cp_tg = _frames(_cp)
+        _cp_rd = np.cross(_cp_up, _cp_tg)
+        _cp_rd = _cp_rd / np.maximum(np.linalg.norm(_cp_rd, axis=1, keepdims=True), 1e-9)
+        P_cs, U_cs = swept_closed_strap(_cp, _cp_up, _cp_rd, width_cm=3.8, thick_cm=0.24, n_sec=8)
+        parts.append((f'alice_compstrap_{int(sgn)}', P_cs, U_cs))
+        P_dr, U_dr = torus_part([_cx, _front_y_at(_cx, -11.8) + 0.28, -11.8], [0.0, 1.0, 0.0], [1.0, 0.0, 0.0], 1.05, 0.26, n=18, m=8)
+        parts.append((f'alice_dring_{int(sgn)}', P_dr, U_dr))
+
+    # ---------- aluminium H-frame behind the sack ----------
+    for sgn in (-1.0, 1.0):
+        _up_path = np.array([[sgn * 14.5, 20.4, -25.5], [sgn * 14.5, 20.1, -14.0], [sgn * 14.3, 19.5, 6.0],
+                             [sgn * 13.0, 19.8, 14.0], [sgn * 11.5, 20.1, 18.0]])
+        P_up2, U_up2 = piping_along_path(_up_path, radius_cm=1.02, closed=False, n_rad=10)
+        parts.append((f'alice_frame_up_{int(sgn)}', P_up2, U_up2))
+    for _bn, _ba, _bb in (('top', [11.5, 20.1, 18.0], [-11.5, 20.1, 18.0]),
+                          ('mid', [14.35, 19.6, 4.0], [-14.35, 19.6, 4.0]),
+                          ('bot', [14.5, 20.9, -21.5], [-14.5, 20.9, -21.5])):
+        P_ba2, U_ba2 = piping_along_path(np.array([_ba, _bb]), radius_cm=1.02, closed=False, n_rad=10)
+        parts.append((f'alice_frame_bar_{_bn}', P_ba2, U_ba2))
+    # sack hanger straps (sack to frame)
+    for sgn in (-1.0, 1.0):
+        for _hn, _hp in (('top', [[sgn * 8.0, 20.35, 20.5], [sgn * 9.8, 20.25, 19.3], [sgn * 11.5, 20.1, 18.3]]),
+                         ('bot', [[sgn * 8.0, 20.1, -12.2], [sgn * 11.0, 20.25, -13.2], [sgn * 14.2, 20.2, -14.5]])):
+            _hp = np.array(_hp)
+            _h_up = np.tile([1.0, 0.0, 0.0], (len(_hp), 1))
+            _h_tg = _frames(_hp)
+            _h_rd = np.cross(_h_up, _h_tg)
+            _h_rd = _h_rd / np.maximum(np.linalg.norm(_h_rd, axis=1, keepdims=True), 1e-9)
+            P_hg, U_hg = swept_closed_strap(_hp, _h_up, _h_rd, width_cm=3.2, thick_cm=0.28, n_sec=8)
+            parts.append((f'alice_hanger_{_hn}_{int(sgn)}', P_hg, U_hg))
+
+    # ---------- torso-following carry system ----------
+    def _push_clear(path_local, half_w, half_t, target=0.62):
+        """Push strap centreline (local) off the body surface along closest-point directions
+        until full-section-ring probes reach `target` clearance (v13 suspender method).
+        Centreline densified x2 first so inter-station chords cannot dip in. No-op without body."""
+        _body = torso.get('body') if isinstance(torso, dict) else None
+        if _body is None:
+            return path_local
+        Pw = np.asarray(path_local, dtype=np.float64) @ R.T + center[None, :]
+        _dense = [Pw[0]]
+        for i in range(len(Pw) - 1):
+            _dense.append(0.5 * (Pw[i] + Pw[i + 1]))
+            _dense.append(Pw[i + 1])
+        Pw = np.array(_dense)
+        _sm = Pw.copy()
+        _sm[1:-1] = 0.25 * Pw[:-2] + 0.5 * Pw[1:-1] + 0.25 * Pw[2:]
+        Pw = _sm
+        _cr = min(half_t * 0.28 * 2.0, half_w * 0.45)
+        _sec = _round_rect_2d(half_w, half_t, _cr, n_corner=2)
+        def _wctr(pw):
+            pl = (pw - center) @ R
+            iz = int(np.argmin(np.abs(torso['zs'] - pl[2])))
+            cl = np.array([torso['ctrs'][iz][0], torso['ctrs'][iz][1], pl[2]])
+            return cl @ R.T + center
+        for _it in range(6):
+            tg = np.gradient(Pw, axis=0)
+            tg = tg / np.maximum(np.linalg.norm(tg, axis=1, keepdims=True), 1e-9)
+            rd0 = np.array([Pw[i] - _wctr(Pw[i]) for i in range(len(Pw))])
+            rd0[:, 2] = 0.0
+            rd0 = rd0 / np.maximum(np.linalg.norm(rd0, axis=1, keepdims=True), 1e-9)
+            up = np.cross(rd0, tg)
+            up = up / np.maximum(np.linalg.norm(up, axis=1, keepdims=True), 1e-9)
+            rad = np.cross(tg, up)
+            probes = (Pw[:, None, :] + _sec[None, :, 0:1] * up[:, None, :] + _sec[None, :, 1:2] * rad[:, None, :]).reshape(-1, 3)
+            clr = _body.signed_clearance_cm(probes, region='torso').reshape(len(Pw), len(_sec))
+            mn = clr.min(axis=1)
+            if float(mn.min()) >= target - 1e-3:
+                break
+            bad = np.where(mn < target)[0]
+            wpts = probes.reshape(len(Pw), len(_sec), 3)[bad, np.argmin(clr[bad], axis=1)]
+            Qc, _, _ = closest_tri_bary(wpts, _body.tris_all)
+            dirs = wpts - Qc
+            dl = np.linalg.norm(dirs, axis=1, keepdims=True)
+            dirs = np.where(dl > 1e-9, dirs / np.maximum(dl, 1e-9), rad[bad])
+            Pw[bad] = Pw[bad] + dirs * ((target - mn[bad]) * 1.15)[:, None]
+        return (Pw - center[None, :]) @ R
+
+    def _ctr_at(p):
+        iz = int(np.argmin(np.abs(torso['zs'] - p[2])))
+        return torso['ctrs'][iz]
+    _strap_wps = [(27.5, 80.0, 3.3), (29.5, 62.0, 3.9), (31.5, 44.0, 3.9), (32.5, 24.0, 3.3),
+                  (32.0, -2.0, 2.9), (30.0, -28.0, 2.9), (25.0, -48.0, 2.5), (17.0, -62.0, 2.1),
+                  (8.0, -70.0, 1.7), (0.0, -73.0, 1.6), (-7.0, -75.0, 1.5), (-11.8, -70.0, 1.6)]
+    for sgn in (-1.0, 1.0):
+        _sp = [np.array([sgn * 11.5, 19.9, 18.2])]
+        for (_wz, _wphi, _woff) in _strap_wps:
+            _phi = _wphi if sgn > 0 else 180.0 - _wphi
+            _sp.append(_torso_pt(torso, _wz, _phi, _woff))
+        _sp = np.array(_sp)
+        _sp = _push_clear(_sp, half_w=3.4, half_t=0.275)
+        _s_up, _s_rd = _strap_frames(_sp, _ctr_at)
+        P_ss2, U_ss2 = swept_closed_strap(_sp, _s_up, _s_rd, width_cm=6.8, thick_cm=0.55, n_sec=8)
+        parts.append((f'alice_shoulderstrap_{int(sgn)}', P_ss2, U_ss2))
+        _apx = _torso_pt(torso, 31.5, 20.0 if sgn > 0 else 160.0, 3.6)
+        _llp = np.array([_apx, 0.5 * (_apx + np.array([sgn * 11.5, 19.9, 18.2])) + np.array([0.0, 1.8, 1.0]), [sgn * 11.5, 19.9, 18.2]])
+        _llp = _push_clear(_llp, half_w=1.1, half_t=0.125, target=0.5)
+        _ll_up, _ll_rd = _strap_frames(_llp, _ctr_at)
+        P_ll, U_ll = swept_closed_strap(_llp, _ll_up, _ll_rd, width_cm=2.2, thick_cm=0.25, n_sec=8)
+        parts.append((f'alice_loadlifter_{int(sgn)}', P_ll, U_ll))
+    # sternum strap across the chest
+    _st_pts = np.array([_torso_pt(torso, 15.0, float(_phi), 3.1) for _phi in range(-118, -61, 8)])
+    _st_pts = _push_clear(_st_pts, half_w=1.6, half_t=0.125, target=0.5)
+    _st_up, _st_rd = _strap_frames(_st_pts, _ctr_at)
+    P_stn, U_stn = swept_closed_strap(_st_pts, _st_up, _st_rd, width_cm=3.2, thick_cm=0.25, n_sec=8)
+    parts.append(('alice_sternum', P_stn, U_stn))
+    _sb_c = _torso_pt(torso, 15.0, -90.0, 3.45)
+    P_sb, U_sb = beveled_box(_sb_c, [3.8, 0.6, 2.9], bevel=0.12, n_corner=2)
+    parts.append(('alice_sternumbuckle', P_sb, U_sb))
+    # kidney pad following the lower back
+    _kp_rows = []
+    for _kz, _ko, _ki in ((-19.5, 3.8, 1.9), (-16.0, 3.3, 1.9), (-12.5, 2.7, 2.0), (-9.0, 2.2, 2.1)):
+        _phis = np.arange(52.0, 129.0, 9.5)
+        _outer = [_torso_pt(torso, _kz, float(_phi), _ko) for _phi in _phis]
+        _inner = [_torso_pt(torso, _kz, float(_phi), _ki) for _phi in _phis[::-1]]
+        _kp_rows.append([tuple(_p) for _p in _outer] + [tuple(_p) for _p in _inner])
+    P_kp2, U_kp2 = loft_closed_solid(np.array(_kp_rows, dtype=np.float64))
+    parts.append(('alice_kidneypad', P_kp2, U_kp2))
+    if detail:
+        for _phi in np.arange(62.0, 119.0, 14.0):
+            _pc = _torso_pt(torso, -10.2, float(_phi), 3.02)
+            _rad = np.array([math.cos(math.radians(_phi)), math.sin(math.radians(_phi)), 0.0])
+            _tan = np.array([-math.sin(math.radians(_phi)), math.cos(math.radians(_phi)), 0.0])
+            P_d3, U_d3 = micro_box(_pc, [0.72, 0.14, 0.30], [_tan, _rad, [0.0, 0.0, 1.0]])
+            parts.append((f'alice_kidneystitch_{_phi}', P_d3, U_d3))
+    # waist belt around the torso + fastex + adjusters
+    _wb_pts = np.array([_torso_pt(torso, -12.0, float(_phi), 1.5) for _phi in range(55, -236, -12)])
+    _wb_pts = _push_clear(_wb_pts, half_w=2.8, half_t=0.15, target=0.5)
+    _wb_up = np.tile([0.0, 0.0, 1.0], (len(_wb_pts), 1))
+    _wb_rd = []
+    for _p in _wb_pts:
+        _c = _ctr_at(_p)
+        _v = np.array([_p[0] - _c[0], _p[1] - _c[1], 0.0])
+        _wb_rd.append(_v / max(np.linalg.norm(_v), 1e-9))
+    _wb_rd = np.array(_wb_rd)
+    P_wb, U_wb = swept_closed_strap(_wb_pts, _wb_up, _wb_rd, width_cm=5.6, thick_cm=0.3, n_sec=8)
+    parts.append(('alice_waistbelt', P_wb, U_wb))
+    _fb_c = _torso_pt(torso, -12.0, -90.0, 1.95)
+    P_fb, U_fb = beveled_box(_fb_c, [4.8, 0.7, 3.6], bevel=0.14, n_corner=2)
+    parts.append(('alice_waistbuckle', P_fb, U_fb))
+    for _sgn2 in (-1.0, 1.0):
+        P_bt, U_bt = beveled_box(_fb_c + np.array([_sgn2 * 1.95, 0.18, 0.0]), [0.85, 0.45, 1.25], bevel=0.08, n_corner=2)
+        parts.append((f'alice_waistbuckle_btn_{int(_sgn2)}', P_bt, U_bt))
+    for _ai, _aphi in enumerate((-35.0, -145.0)):
+        _ac = _torso_pt(torso, -12.0, _aphi, 1.95)
+        _ar = np.array([math.cos(math.radians(_aphi)), math.sin(math.radians(_aphi)), 0.0])
+        _at = np.array([-math.sin(math.radians(_aphi)), math.cos(math.radians(_aphi)), 0.0])
+        for sn_a, P_a2, U_a2 in military_frame_buckle(_ac, width_cm=6.0, height_cm=6.6, thick_cm=0.45, rot_R=np.column_stack([_at, _ar, [0.0, 0.0, 1.0]])):
+            parts.append((f'alice_adjuster_{_ai}_{sn_a}', P_a2, U_a2))
+    if detail:
+        for _phi in np.arange(-230.0, 52.0, 24.0):  # waist belt stitch dashes along top edge
+            _pc = _torso_pt(torso, -10.1, float(_phi), 1.72)
+            _rad = np.array([math.cos(math.radians(_phi)), math.sin(math.radians(_phi)), 0.0])
+            _tan = np.array([-math.sin(math.radians(_phi)), math.cos(math.radians(_phi)), 0.0])
+            P_d4, U_d4 = micro_box(_pc, [0.85, 0.14, 0.32], [_tan, _rad, [0.0, 0.0, 1.0]])
+            parts.append((f'alice_beltstitch_{_phi}', P_d4, U_d4))
+
+    out = []
+    for sn, P, U in parts:
+        out.append((sn, P @ R.T + center[None, None, :], U))
+    return out

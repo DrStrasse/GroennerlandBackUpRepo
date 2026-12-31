@@ -143,7 +143,7 @@ def build_tactical_belt_v3(body: G.BodySurface, z_center=104.0, gap_cm=0.52, bel
         b_leather.add_solid(P_cd, U_cd, bone='ValveBiped.Bip01_Pelvis', sub_name=f'belt_edge_cord_{int(sz)}')
 
     # 5 closed belt keepers (loops around the strap!) placed cleanly at front-left, front-right, left, right, back
-    for idx_k, ang_deg in enumerate([-104.0, -76.0, 22.0, 158.0, -162.0]):
+    for idx_k, ang_deg in enumerate([-104.0, -54.0, 22.0, 158.0, -162.0]):
         ang = math.radians(ang_deg)
         p_k, u_rad = belt_pt(ang, extra_r=0.05)
         u_tan = np.array([-math.sin(ang), math.cos(ang), 0.0])
@@ -188,14 +188,15 @@ def build_tactical_belt_v3(body: G.BodySurface, z_center=104.0, gap_cm=0.52, bel
         b_steel.add_solid(Pb, Ub, bone='ValveBiped.Bip01_Pelvis', sub_name=sn)
 
     # 5 metal eyelet grommets along belt tongue!
+    # v19: ROUND grommets (square plates read as rivet plates; study §9 eyelets are round punched rings)
     for k_e in range(5):
         a_e = ang_f + 0.13 + k_e * 0.072
-        p_e, u_r = belt_pt(a_e, extra_r=0.5 * thick + 0.35)  # v14: eyelets embedded 0.06 into tongue (were floating 0.11)
-        # Small crisp beveled metal grommet
-        P_e, U_e = G.beveled_box(p_e, [0.55, 0.22, 0.65], bevel=0.07, rot_R=np.column_stack([np.array([-math.sin(a_e), math.cos(a_e), 0.0]), u_r, np.array([0.0, 0.0, 1.0])]), n_corner=2)
+        p_e, u_r = belt_pt(a_e, extra_r=0.5 * thick + 0.28)
+        tan_e = np.array([-math.sin(a_e), math.cos(a_e), 0.0])
+        P_e, U_e = G.disc_part(p_e, u_r, tan_e, 0.34, 0.22, n=16)
         b_steel.add_solid(P_e, U_e, bone='ValveBiped.Bip01_Pelvis', sub_name=f'belt_eyelet_{k_e}')
-        # dark punched hole centred on the eyelet outer face (v12)
-        P_h, U_h = G.disc_part(p_e + u_r * 0.085, u_r, np.array([-math.sin(a_e), math.cos(a_e), 0.0]), 0.17, 0.07, n=12)  # v14: hole disc face ~flush with eyelet front
+        # dark punched hole centred on the eyelet outer face
+        P_h, U_h = G.disc_part(p_e + u_r * 0.09, u_r, tan_e, 0.17, 0.07, n=12)
         b_leather.add_solid(P_h, U_h, bone='ValveBiped.Bip01_Pelvis', sub_name=f'belt_eyelet_hole_{k_e}')
 
     # Metal end tip cap at end of tongue
@@ -220,7 +221,7 @@ def build_tactical_belt_v3(body: G.BodySurface, z_center=104.0, gap_cm=0.52, bel
                 c_d = p_d + np.array([0.0, 0.0, sz * (0.5 * belt_w_cm - 0.55)])
                 P_d, U_d = G.micro_box(c_d, [0.9, 0.16, 0.34], [tan_d, u_d, np.array([0.0, 0.0, 1.0])])
                 b_leather.add_solid(P_d, U_d, bone='ValveBiped.Bip01_Pelvis', sub_name=f'belt_stitch_{int(sz)}_{k_d}')
-        for idx_k, ang_deg in enumerate([-104.0, -76.0, 22.0, 158.0, -162.0]):
+        for idx_k, ang_deg in enumerate([-104.0, -54.0, 22.0, 158.0, -162.0]):
             ang_k = math.radians(ang_deg)
             p_k2, u_k2 = belt_pt(ang_k, extra_r=0.05)
             tan_k2 = np.array([-math.sin(ang_k), math.cos(ang_k), 0.0])
