@@ -3891,6 +3891,180 @@ def lc2_canteen_cover_v11(center, yaw_rad=0.0, tilt_rad=0.0, detail=False):
     return [(sn, P @ R.T + center[None, None, :], U) for sn, P, U in parts]
 
 
+
+# =============================================================================
+# v17: flat-panel printed labels for the PRC-148 (block glyphs -> prism along +Y)
+# =============================================================================
+def _radio_glyphs():
+    """Unit-height block glyphs as shapely polygons (stroke 0.17). Returns {char: (advance, geom)}."""
+    from shapely.geometry import Polygon as _SP, box as _box
+    from shapely.ops import unary_union as _uu
+    import math as _m
+    def _arc(cx, cy, ro, ri, a0, a1, n=14):
+        pts = [(cx + ro * _m.cos(_m.radians(a)), cy + ro * _m.sin(_m.radians(a)))
+               for a in [a0 + (a1 - a0) * i / n for i in range(n + 1)]]
+        pts += [(cx + ri * _m.cos(_m.radians(a)), cy + ri * _m.sin(_m.radians(a)))
+                for a in [a1 - (a1 - a0) * i / n for i in range(n + 1)]]
+        return _SP(pts)
+    def _ell(cx, cy, rx, ry, n=20):
+        return _SP([(cx + rx * _m.cos(2 * _m.pi * i / n), cy + ry * _m.sin(2 * _m.pi * i / n)) for i in range(n)])
+    s = 0.17
+    G = {}
+    def _def(ch, adv, geoms):
+        G[ch] = (adv, _uu(geoms))  # keep every piece: diagonal strokes may only touch stems at a point
+    _def('A', 0.72, [_SP([(0.0, 0.0), (0.17, 0.0), (0.43, 1.0), (0.26, 1.0)]),
+                     _SP([(0.55, 0.0), (0.72, 0.0), (0.46, 1.0), (0.29, 1.0)]), _box(0.14, 0.34, 0.58, 0.50)])
+    _def('C', 0.74, [_arc(0.37, 0.5, 0.50, 0.33, 52, 308)])
+    _def('D', 0.66, [_box(0, 0, s, 1), _box(0, 0.83, 0.62, 1.0), _box(0.45, 0, 0.62, 1.0), _box(0, 0, 0.62, s)])
+    _def('E', 0.62, [_box(0, 0, s, 1), _box(0, 0.83, 0.62, 1.0), _box(0, 0.415, 0.52, 0.585), _box(0, 0, 0.62, s)])
+    _def('G', 0.78, [_arc(0.37, 0.5, 0.50, 0.33, 52, 308), _box(0.61, 0.16, 0.78, 0.55), _box(0.39, 0.40, 0.78, 0.57)])
+    _def('H', 0.72, [_box(0, 0, s, 1), _box(0.55, 0, 0.72, 1), _box(s, 0.415, 0.55, 0.585)])
+    _def('K', 0.68, [_box(0, 0, s, 1),
+                     _SP([(0.06, 0.50), (0.33, 0.63), (0.68, 1.0), (0.47, 1.0)]),
+                     _SP([(0.06, 0.48), (0.41, 0.34), (0.68, 0.0), (0.47, 0.0)])])
+    _def('L', 0.60, [_box(0, 0, s, 1), _box(0, 0, 0.60, s)])
+    _def('M', 0.88, [_box(0, 0, s, 1), _box(0.71, 0, 0.88, 1),
+                     _SP([(0.06, 1.0), (0.39, 1.0), (0.53, 0.33), (0.40, 0.33)]),
+                     _SP([(0.49, 1.0), (0.82, 1.0), (0.48, 0.33), (0.35, 0.33)])])
+    _def('N', 0.74, [_box(0, 0, s, 1), _box(0.57, 0, 0.74, 1),
+                     _SP([(0.08, 1.0), (0.30, 1.0), (0.66, 0.0), (0.44, 0.0)])])
+    _def('O', 0.80, [_ell(0.40, 0.5, 0.40, 0.50).difference(_ell(0.40, 0.5, 0.23, 0.33))])
+    _def('P', 0.66, [_box(0, 0, s, 1), _box(0, 0.83, 0.62, 1.0), _box(0.45, 0.48, 0.62, 1.0), _box(0, 0.48, 0.62, 0.65)])
+    _def('R', 0.68, [_box(0, 0, s, 1), _box(0, 0.83, 0.64, 1.0), _box(0.47, 0.48, 0.64, 1.0), _box(0, 0.48, 0.64, 0.65),
+                     _SP([(0.28, 0.52), (0.45, 0.52), (0.68, 0.0), (0.50, 0.0)])])
+    _def('S', 0.62, [_box(0.06, 0.83, 0.56, 1.0), _box(0.06, 0.55, 0.24, 1.0),
+                     _SP([(0.28, 0.68), (0.48, 0.68), (0.30, 0.32), (0.10, 0.32)]),
+                     _box(0.38, 0.0, 0.56, 0.45), _box(0.06, 0.0, 0.56, 0.17)])
+    _def('T', 0.68, [_box(0, 0.83, 0.68, 1.0), _box(0.255, 0, 0.425, 1.0)])
+    _def('U', 0.72, [_box(0, 0.30, s, 1), _box(0.55, 0.30, 0.72, 1), _box(0, 0, 0.72, 0.30)])
+    _def('\u25bc', 0.62, [_SP([(0.0, 0.80), (0.62, 0.80), (0.31, 0.14)])])
+    _def('\u25b2', 0.62, [_SP([(0.0, 0.20), (0.62, 0.20), (0.31, 0.86)])])
+    return G
+
+
+def _radio_text_parts(text, cx, cz, y_base, H, subname, thick=0.05):
+    """Printed label/legend as flat prisms on the radio face plane (x right, z up, extrude +Y).
+    Returns [(subname, P, U)] in prc148 local frame; y_base = back plane (embed ~0.03 into seat)."""
+    import mapbox_earcut as _ec
+    glyphs = _radio_glyphs()
+    gap = 0.18
+    widths = [glyphs[c][0] for c in text]
+    total = (sum(widths) + gap * (len(text) - 1)) * H
+    x0 = cx - total / 2.0
+    out = []
+    for ci, ch in enumerate(text):
+        adv, geom = glyphs[ch]
+        gx = x0 + sum(widths[:ci]) * H + gap * ci * H
+        geoms = [geom] if geom.geom_type == 'Polygon' else list(geom.geoms)
+        for g in geoms:
+            if g.is_empty:
+                continue
+            rings = [[(float(x), float(y)) for x, y in g.exterior.coords[:-1]]]
+            for ri in g.interiors:
+                rings.append([(float(x), float(y)) for x, y in ri.coords[:-1]])
+            def _dec(_r):
+                o, n = [], len(_r)
+                for i in range(n):
+                    a, b, c = _r[i - 1], _r[i], _r[(i + 1) % n]
+                    ux, uy = b[0] - a[0], b[1] - a[1]
+                    vx, vy = c[0] - b[0], c[1] - b[1]
+                    lu, lv = math.hypot(ux, uy), math.hypot(vx, vy)
+                    if lu > 1e-12 and lv > 1e-12 and abs(ux * vy - uy * vx) / (lu * lv) < 1e-7 \
+                            and (ux * vx + uy * vy) / (lu * lv) > 0:
+                        continue
+                    o.append(b)
+                return o
+            def _clean(_r):
+                _g = []
+                for _p in _r:
+                    _q = (round(_p[0] * 30) / 30.0, round(_p[1] * 30) / 30.0)
+                    if not _g or math.hypot(_q[0] - _g[-1][0], _q[1] - _g[-1][1]) > 0.032:
+                        _g.append(_q)
+                if len(_g) > 1 and math.hypot(_g[0][0] - _g[-1][0], _g[0][1] - _g[-1][1]) <= 0.032:
+                    _g.pop()
+                return _dec(_g)
+            rings = [_clean(r) for r in rings]
+            rings = [r for r in rings if len(r) >= 3]
+            if not rings:
+                continue
+            def _triangulate(_rings):
+                _V2, _ends, _loops = [], [], []
+                for _r in _rings:
+                    _s0 = len(_V2)
+                    _loops.append(list(range(_s0, _s0 + len(_r))))
+                    _V2.extend(_r)
+                    _ends.append(len(_V2))
+                _idx = _ec.triangulate_float64(np.asarray(_V2, dtype=np.float64), np.asarray(_ends, dtype=np.uint32))
+                _T2 = [(int(_idx[i]), int(_idx[i + 1]), int(_idx[i + 2])) for i in range(0, len(_idx), 3)]
+                return _V2, _ends, _loops, _T2
+            V2, ends, loops, T2 = _triangulate(rings)
+            # earcut can emit zero-area tris (vertex on a diagonal): add_solid would filter them
+            # leaving boundary holes. Remove the collinear middle vertex and re-triangulate.
+            for _try in range(32):
+                _bad = None
+                for _a, _b, _c in T2:
+                    _pa, _pb, _pc = V2[_a], V2[_b], V2[_c]
+                    if abs((_pb[0] - _pa[0]) * (_pc[1] - _pa[1]) - (_pb[1] - _pa[1]) * (_pc[0] - _pa[0])) < 1e-9:
+                        def _between(_p, _q, _r):
+                            return abs((_p[0] - _q[0]) * (_r[1] - _q[1]) - (_p[1] - _q[1]) * (_r[0] - _q[0])) < 1e-9 \
+                                and min(_q[0], _r[0]) - 1e-9 <= _p[0] <= max(_q[0], _r[0]) + 1e-9 \
+                                and min(_q[1], _r[1]) - 1e-9 <= _p[1] <= max(_q[1], _r[1]) + 1e-9
+                        for _cand, _q1, _q2 in ((_a, _b, _c), (_b, _a, _c), (_c, _a, _b)):
+                            if _between(V2[_cand], V2[_q1], V2[_q2]):
+                                _bad = _cand
+                                break
+                        break
+                if _bad is None:
+                    break
+                _off = 0
+                for _ri in range(len(rings)):
+                    if _off <= _bad < _off + len(rings[_ri]) and len(rings[_ri]) > 3:
+                        rings[_ri] = [p for j, p in enumerate(rings[_ri]) if j != _bad - _off]
+                        break
+                    _off += len(rings[_ri])
+                else:
+                    break
+                V2, ends, loops, T2 = _triangulate(rings)
+            nV = len(V2)
+            def _v3(i, yy):
+                # mirror X about cx: viewed head-on from +Y the text must read left-to-right
+                return (2 * cx - gx - V2[i][0] * H, yy, cz - 0.5 * H + V2[i][1] * H)
+            tris, uvs = [], []
+            us = [p[0] for p in V2]; vs = [p[1] for p in V2]
+            u0_, u1_, v0_, v1_ = min(us), max(us), min(vs), max(vs)
+            du_, dv_ = max(u1_ - u0_, 1e-6), max(v1_ - v0_, 1e-6)
+            def _uvcap(i):
+                return (0.004 + 0.992 * (V2[i][0] - u0_) / du_, 0.004 + 0.992 * (V2[i][1] - v0_) / dv_)
+            for a, b, c in T2:
+                tris.append((_v3(c, y_base), _v3(b, y_base), _v3(a, y_base)))
+                uvs.append((_uvcap(c), _uvcap(b), _uvcap(a)))
+                tris.append((_v3(a, y_base + thick), _v3(b, y_base + thick), _v3(c, y_base + thick)))
+                uvs.append((_uvcap(a), _uvcap(b), _uvcap(c)))
+            cum = [0.0]
+            per = []
+            for lp in loops:
+                for i in range(len(lp)):
+                    p, q = V2[lp[i]], V2[lp[(i + 1) % len(lp)]]
+                    cum.append(cum[-1] + math.hypot(q[0] * H - p[0] * H, q[1] * H - p[1] * H))
+            tot = max(cum[-1], 1e-9)
+            ci2 = 0
+            for lp in loops:
+                for i in range(len(lp)):
+                    ia, ib = lp[i], lp[(i + 1) % len(lp)]
+                    ua = 0.004 + 0.988 * cum[ci2] / tot; ub = 0.004 + 0.988 * cum[ci2 + 1] / tot
+                    ci2 += 1
+                    A0, B0, A1, B1 = _v3(ia, y_base), _v3(ib, y_base), _v3(ia, y_base + thick), _v3(ib, y_base + thick)
+                    tris.append((A0, B0, B1)); uvs.append(((ua, 0.004), (ub, 0.004), (ub, 0.992)))
+                    tris.append((A0, B1, A1)); uvs.append(((ua, 0.004), (ub, 0.992), (ua, 0.992)))
+            P = np.array(tris, dtype=np.float64)
+            vol = float(np.sum(np.einsum('ij,ij->i', P[:, 0], np.cross(P[:, 1], P[:, 2])))) / 6.0
+            if vol < 0:
+                P = P[:, ::-1, :].copy()
+                uvs = [tuple(reversed(t)) for t in uvs]
+            out.append((subname, P, np.array(uvs, dtype=np.float64)))
+    return out
+
+
 def prc148_radio_v11(center, yaw_rad=0.0, pitch_rad=0.0, roll_rad=0.0, detail=False):
     """AN/PRC-148 MBITR exact front (refs: speaker slots, LCD, 2x3 oval keys + ALT, faceplate
     screws, top knobs + blade antenna, side PTT). Frame/envelope/loop identical to tactical_radio."""
@@ -3905,39 +4079,70 @@ def prc148_radio_v11(center, yaw_rad=0.0, pitch_rad=0.0, roll_rad=0.0, detail=Fa
         P_bp, U_bp = beveled_box([sx * (W * 0.49), 0.0, 1.0], [0.45, D * 0.82, 10.2], bevel=0.16, n_corner=2)
         parts.append((f'radio_bumper_{int(sx)}', P_bp, U_bp))
 
-    # Faceplate + speaker slots + LCD + keys (PRC-148 layout, front +Y)
+    # Faceplate + speaker band + control sub-panel (v17: photo anatomy — horizontal speaker
+    # slots across the top; framed panel below with LCD, labels over a 3x2 oval key pad with
+    # legends, round ALT bottom-left, LAMP label, horizontal THALES brand plate; cross screws)
     P_fp, U_fp = beveled_box([0.0, D * 0.5 + 0.08, 2.4], [5.9, 0.45, 9.2], bevel=0.38, n_corner=3)
     parts.append(('radio_faceplate', P_fp, U_fp))
-    fy = D * 0.5 + 0.30
-    _fp_front = D * 0.5 + 0.08 + 0.225  # v14: faceplate front face plane (all front smalls reseat on it)
-    for k_, zs_ in enumerate((6.18, 6.50, 6.82)):
-        P_sl, U_sl = beveled_box([0.0, _fp_front + 0.03 - 0.08, zs_], [4.7, 0.16, 0.24], bevel=0.06, n_corner=1)  # v14: proud only 0.03 (reads as slot, no raised bar)
+    _fp_front = D * 0.5 + 0.08 + 0.225  # 2.505 faceplate front plane
+    for k_, zs_ in enumerate((5.62, 5.92, 6.22, 6.50)):
+        P_sl, U_sl = beveled_box([0.0, _fp_front - 0.05, zs_], [4.6, 0.16, 0.17], bevel=0.05, n_corner=1)  # dark groove inserts, proud 0.03
         parts.append((f'radio_speaker_slot_{k_}', P_sl, U_sl))
-    P_bz, U_bz = beveled_box([0.0, fy + 0.08, 4.85], [4.75, 0.28, 2.35], bevel=0.32, n_corner=3)
+    _PF = _fp_front + 0.24  # control panel front plane (panel embedded 0.06 into faceplate)
+    P_pn, U_pn = beveled_box([0.0, _fp_front + 0.09, 2.95], [5.0, 0.30, 4.8], bevel=0.30, n_corner=3)
+    parts.append(('radio_control_panel', P_pn, U_pn))
+    # LCD bezel + recessed pale screen with dark pixel bars (channel text suggestion)
+    _bz_front = _PF + 0.18
+    P_bz, U_bz = beveled_box([0.0, _PF + 0.05, 4.62], [4.35, 0.26, 1.15], bevel=0.20, n_corner=3)
     parts.append(('radio_lcd_bezel', P_bz, U_bz))
-    P_sc, U_sc = beveled_box([0.0, fy + 0.08 + 0.14 - 0.03 - 0.07, 4.85], [4.15, 0.14, 1.75], bevel=0.10, n_corner=2)  # v14: screen recessed 0.03 below bezel front
+    _sc_front = _bz_front + 0.015  # glass flush-proud of the solid bezel front (solid bezel would hide a recessed screen)
+    P_sc, U_sc = beveled_box([0.0, _sc_front - 0.07, 4.62], [3.7, 0.14, 0.80], bevel=0.08, n_corner=2)
     parts.append(('radio_lcd_screen', P_sc, U_sc))
-    bi = 0
-    for zr_ in (3.45, 2.45):
-        for xc_ in (-1.85, 0.0, 1.85):
-            P_kb, U_kb = beveled_box([xc_, _fp_front - 0.15 + 0.25, zr_], [1.65, 0.50, 0.95], bevel=0.38, n_corner=3)  # v14: keys embedded 0.15 (were floating 0.045)
-            parts.append((f'radio_button_{bi}', P_kb, U_kb)); bi += 1
-    P_alt, U_alt = disc_part([-1.85, _fp_front - 0.10 + 0.22, 1.35], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0], 0.66, 0.44, n=18)  # v14: ALT embedded 0.10
-    parts.append(('radio_button_alt', P_alt, U_alt))
-    P_np, U_np = beveled_box([1.05, _fp_front - 0.08 + 0.11, 1.35], [3.1, 0.22, 0.85], bevel=0.10, n_corner=2)  # v14: nameplate embedded 0.08
+    for pi_, (px_, pw_, pz_) in enumerate([(0.40, 1.15, 4.78), (0.70, 0.85, 4.62), (-0.30, 1.35, 4.46), (-1.30, 0.55, 4.78)]):
+        P_px, U_px = micro_box([px_ + pw_ / 2.0, _sc_front + 0.005, pz_], [pw_, 0.05, 0.09], [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]])
+        parts.append((f'radio_lcd_pixel_{pi_}', P_px, U_px))
+    # labels printed over the key columns (MENU/SCAN/LOCK) + key legends on the oval pads
+    _key_cols = (1.62, 0.0, -1.62)  # viewer-left column (head-on from +Y) carries MENU/MODE
+    for li_, (lt_, lx_) in enumerate(zip(('MENU', 'SCAN', 'LOCK'), _key_cols)):
+        parts += _radio_text_parts(lt_, lx_, 3.84, _PF - 0.03, 0.32, f'radio_label_{li_}')
+    def _oval_key(kx_, kz_, legend, sub_):
+        c_ = np.array([kx_, _PF + 0.10, kz_])
+        P_k0, U_k0 = disc_part(c_, [0.0, 1.0, 0.0], [0.0, 0.0, 1.0], 0.36, 0.42, n=20, r_end_frac=0.94)
+        P_k0 = c_[None, None, :] + (P_k0 - c_[None, None, :]) * np.array([1.9, 1.0, 1.0])[None, None, :]
+        parts.append((sub_, P_k0, U_k0))
+        parts.extend(_radio_text_parts(legend, kx_, kz_, _PF + 0.28, 0.30, sub_ + '_legend'))
+    for ki_, (kx_, kz_, lg_) in enumerate([(1.62, 3.28, 'MODE'), (0.0, 3.28, 'GR'), (-1.62, 3.28, 'ESC'),
+                                           (1.62, 2.48, '\u25bc'), (0.0, 2.48, '\u25b2'), (-1.62, 2.48, 'ENT')]):
+        _oval_key(kx_, kz_, lg_, f'radio_key_{ki_}')
+    # round ALT key bottom-left of the pad + LAMP printed label bottom-right
+    P_alt, U_alt = disc_part([1.62, _PF + 0.08, 1.62], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0], 0.40, 0.30, n=20, r_end_frac=0.94)
+    parts.append(('radio_key_alt', P_alt, U_alt))
+    parts += _radio_text_parts('ALT', 1.62, 1.62, _PF + 0.20, 0.26, 'radio_legend_alt')
+    parts += _radio_text_parts('LAMP', -1.62, 1.74, _PF - 0.03, 0.28, 'radio_label_lamp')
+    # horizontal brand plate with THALES legend (bottom centre of the panel)
+    P_np, U_np = beveled_box([-0.55, _PF + 0.02, 1.30], [2.5, 0.16, 0.52], bevel=0.08, n_corner=2)
     parts.append(('radio_nameplate', P_np, U_np))
-    # Six faceplate screws with slots
-    for sj_, (scx_, scz_) in enumerate([(-2.55, 6.55), (2.55, 6.55), (-2.55, 2.95), (2.55, 2.95), (-2.55, -1.55), (2.55, -1.55)]):
-        P_scr, U_scr = disc_part([scx_, _fp_front - 0.06 + 0.08, scz_], [0.0, 1.0, 0.0], [1.0, 0.0, 0.0], 0.27, 0.16, n=12)  # v14: screw heads embedded 0.06 (were floating)
-        parts.append((f'radio_screw_{sj_}', P_scr, U_scr))
-        P_slot, U_slot = micro_box([scx_, _fp_front - 0.06 + 0.16 + 0.01 - 0.04, scz_], [0.36, 0.08, 0.11], [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]])  # v14: slot insert proud 0.01 only
-        parts.append((f'radio_screw_slot_{sj_}', P_slot, U_slot))
+    parts += _radio_text_parts('THALES', -0.55, 1.30, _PF + 0.07, 0.30, 'radio_label_thales')
+    # cross-head screws: panel corners, LCD bezel top, faceplate top/bottom corners
+    _AX_id = [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]]
+    def _cross_screw(sx_, sz_, plane_, r_, sub_):
+        P_s1, U_s1 = disc_part([sx_, plane_ + 0.02, sz_], [0.0, 1.0, 0.0], [1.0, 0.0, 0.0], r_, 0.14, n=14)
+        parts.append((sub_, P_s1, U_s1))
+        for si2_, ss_ in enumerate(([2.4 * r_, 0.05, 0.85 * r_], [0.85 * r_, 0.05, 2.4 * r_])):
+            P_s2, U_s2 = micro_box([sx_, plane_ + 0.095, sz_], ss_, _AX_id)
+            parts.append((f'{sub_}_slot{si2_}', P_s2, U_s2))
+    for sj_, (scx_, scz_) in enumerate([(-2.28, 1.02), (2.28, 1.02)]):
+        _cross_screw(scx_, scz_, _PF, 0.17, f'radio_screw_pan{sj_}')
+    for sj_, scx_ in enumerate((-1.98, 1.98)):
+        _cross_screw(scx_, 4.30, _bz_front - 0.06, 0.12, f'radio_screw_lcd{sj_}')
+    for sj_, (scx_, scz_) in enumerate([(-2.48, 6.42), (2.48, 6.42), (-2.48, -1.55), (2.48, -1.55)]):
+        _cross_screw(scx_, scz_, _fp_front, 0.17, f'radio_screw_fp{sj_}')
 
     # Top deck: antenna collar + blade whip (left), volume + channel knobs (knurled)
     ant_rings = []
-    for za_, rr_ in [(7.0, 0.80), (7.5, 0.80), (7.75, 0.62), (8.15, 0.55)]:
+    for za_, rr_ in [(6.6, 0.80), (7.0, 0.82), (7.5, 0.80), (7.75, 0.62), (8.15, 0.55)]:
         th = np.linspace(0, 2 * math.pi, 16, endpoint=False)
-        ant_rings.append(np.column_stack([-2.0 + rr_ * np.cos(th), rr_ * np.sin(th), np.full(16, za_)]))
+        ant_rings.append(np.column_stack([-2.0 + rr_ * np.cos(th), 1.0 + rr_ * np.sin(th), np.full(16, za_)]))
     P_ac, U_ac = loft_closed_solid(np.array(ant_rings))
     parts.append(('radio_antenna_collar', P_ac, U_ac))
     blade = []
@@ -3947,7 +4152,7 @@ def prc148_radio_v11(center, yaw_rad=0.0, pitch_rad=0.0, roll_rad=0.0, detail=Fa
         rx_ = 0.40 - 0.27 * t_
         ry_ = 0.19 - 0.13 * t_
         th = np.linspace(0, 2 * math.pi, 14, endpoint=False)
-        blade.append(np.column_stack([-2.0 + 0.12 * (t_ ** 1.4) + rx_ * np.cos(th), -0.35 * (t_ ** 1.6) + ry_ * np.sin(th), np.full(14, zb)]))
+        blade.append(np.column_stack([-2.0 + 0.12 * (t_ ** 1.4) + rx_ * np.cos(th), 1.0 - 0.35 * (t_ ** 1.6) + ry_ * np.sin(th), np.full(14, zb)]))
     P_bl, U_bl = loft_closed_solid(np.array(blade))
     parts.append(('radio_antenna', P_bl, U_bl))
     for fi_, zb_ in enumerate((12.6, 16.4)):  # blade ferrule rings
@@ -3957,14 +4162,14 @@ def prc148_radio_v11(center, yaw_rad=0.0, pitch_rad=0.0, roll_rad=0.0, detail=Fa
             rx_ = 0.40 - 0.27 * t_ + 0.05
             ry_ = 0.19 - 0.13 * t_ + 0.05
             th = np.linspace(0, 2 * math.pi, 14, endpoint=False)
-            fr.append(np.column_stack([-2.0 + 0.12 * (t_ ** 1.4) + rx_ * np.cos(th), -0.35 * (t_ ** 1.6) + ry_ * np.sin(th), np.full(14, zz_)]))
+            fr.append(np.column_stack([-2.0 + 0.12 * (t_ ** 1.4) + rx_ * np.cos(th), 1.0 - 0.35 * (t_ ** 1.6) + ry_ * np.sin(th), np.full(14, zz_)]))
         P_fr, U_fr = loft_closed_solid(np.array(fr))
         parts.append((f'radio_antenna_ferrule_{fi_}', P_fr, U_fr))
-    for kname_, kx_ in (('radio_knob_vol', 0.15), ('radio_knob_chan', 2.15)):
+    for kname_, kx_ in (('radio_knob_vol', -0.15), ('radio_knob_chan', 1.95)):
         kr = []
-        for zk_, rk_ in [(7.0, 0.98), (7.18, 1.02), (8.25, 1.02), (8.45, 0.88)]:
+        for zk_, rk_ in [(6.85, 0.98), (7.18, 1.02), (8.25, 1.02), (8.45, 0.88)]:
             th = np.linspace(0, 2 * math.pi, 16, endpoint=False)
-            kr.append(np.column_stack([kx_ + rk_ * np.cos(th), rk_ * np.sin(th), np.full(16, zk_)]))
+            kr.append(np.column_stack([kx_ + rk_ * np.cos(th), -0.15 + rk_ * np.sin(th), np.full(16, zk_)]))
         P_kn, U_kn = loft_closed_solid(np.array(kr))
         parts.append((kname_, P_kn, U_kn))
         if detail:
@@ -3972,9 +4177,9 @@ def prc148_radio_v11(center, yaw_rad=0.0, pitch_rad=0.0, roll_rad=0.0, detail=Fa
                 aa_ = 2 * math.pi * ki_ / 12 + 0.13
                 rad_k = np.array([math.cos(aa_), math.sin(aa_), 0.0])
                 tan_k = np.array([-math.sin(aa_), math.cos(aa_), 0.0])
-                P_k, U_k = micro_box([kx_ + 1.04 * math.cos(aa_), 1.04 * math.sin(aa_), 7.70], [0.34, 0.16, 1.05], [tan_k, rad_k, [0.0, 0.0, 1.0]])  # v14: ribs end inside knob straight section
+                P_k, U_k = micro_box([kx_ + 1.04 * math.cos(aa_), -0.15 + 1.04 * math.sin(aa_), 7.70], [0.34, 0.16, 1.05], [tan_k, rad_k, [0.0, 0.0, 1.0]])  # v14: ribs end inside knob straight section
                 parts.append((f'{kname_}_knurl_{ki_}', P_k, U_k))
-            P_im, U_im = micro_box([kx_, 0.55, 8.44], [0.75, 0.20, 0.10], [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]])  # v14: indicator embedded 0.06
+            P_im, U_im = micro_box([kx_, 0.40, 8.44], [0.75, 0.20, 0.10], [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]])  # v14: indicator embedded 0.06
             parts.append((f'{kname_}_indicator', P_im, U_im))
 
     # Side PTT (+X) with guard rails; accessory connector cap (-X)
@@ -4028,7 +4233,7 @@ def prc148_radio_v11(center, yaw_rad=0.0, pitch_rad=0.0, roll_rad=0.0, detail=Fa
             aa_ = 2 * math.pi * ki_ / 10 + 0.31
             rad_k = np.array([math.cos(aa_), math.sin(aa_), 0.0])
             tan_k = np.array([-math.sin(aa_), math.cos(aa_), 0.0])
-            P_k, U_k = micro_box([-2.0 + 0.82 * math.cos(aa_), 0.82 * math.sin(aa_), 7.25], [0.30, 0.16, 0.5], [tan_k, rad_k, [0.0, 0.0, 1.0]])
+            P_k, U_k = micro_box([-2.0 + 0.82 * math.cos(aa_), 1.0 + 0.82 * math.sin(aa_), 7.25], [0.30, 0.16, 0.5], [tan_k, rad_k, [0.0, 0.0, 1.0]])
             parts.append((f'radio_antenna_knurl_{ki_}', P_k, U_k))
 
     return [(sn, P @ R.T + center[None, None, :], U) for sn, P, U in parts]
